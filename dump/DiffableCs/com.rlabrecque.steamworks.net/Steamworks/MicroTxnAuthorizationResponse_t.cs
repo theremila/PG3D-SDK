@@ -1,0 +1,11 @@
+namespace Steamworks;
+
+[CallbackIdentity(152)]
+public struct MicroTxnAuthorizationResponse_t
+{
+	public const int k_iCallback; //Field offset: 0x0
+	public uint m_unAppID; //Field offset: 0x0
+	public ulong m_ulOrderID; //Field offset: 0x8
+	public byte m_bAuthorized; //Field offset: 0x10
+
+}

@@ -1,0 +1,71 @@
+namespace PGCompany;
+
+internal static class 丑丘丂丝丝丈丌万丌
+{
+	internal const string 丆丌丁丆丙丒与专丄; //Field offset: 0x0
+	internal const string 业丝一丕一与丘丝丗; //Field offset: 0x0
+	internal const string 丘丞丁丗丈世丁且丑; //Field offset: 0x0
+	internal const string 丛丛上丙丕丏丅丘世; //Field offset: 0x0
+	internal const string 丈不丐不丝东丝且丁; //Field offset: 0x0
+	internal const string 丅丘丟丒丏上丄专七; //Field offset: 0x0
+	internal const string 上丐三万丕丟丐丆丛; //Field offset: 0x0
+	internal const string 东东丘丟丙不一丕与; //Field offset: 0x0
+	internal const string 丘东丒万丝丑丂三丑; //Field offset: 0x0
+	internal const string 万丕丒丑丆丄七丝丙; //Field offset: 0x0
+	internal const string 下三丁丛世七丈上丄; //Field offset: 0x0
+	internal const string 丘专丑与丟丆东业丂; //Field offset: 0x0
+	internal const string 业下与丞东且丘丞丄; //Field offset: 0x0
+	internal const string 世不丒丑丒上丒丒丝; //Field offset: 0x0
+	internal const string 丅上不一丒丞三不专; //Field offset: 0x0
+	internal const string 东丁丟丝万丐丝丕丆; //Field offset: 0x0
+	internal const string 万丌丐一丑丞丙丙不; //Field offset: 0x0
+	internal const string 丝七七万丂丛丆丘丙; //Field offset: 0x0
+	internal const string 丛专丝丑且世专丌丁; //Field offset: 0x0
+	internal const string 丟丝丛三丂与丞三丟; //Field offset: 0x0
+	internal const string 不丛上丕丂不七丟不; //Field offset: 0x0
+	internal const string 丟丂七不七丐东丄丛; //Field offset: 0x0
+	internal const string 丘东七丝丒下丟下业; //Field offset: 0x0
+	internal const string 丒业丞丟万丌且丅丙; //Field offset: 0x0
+	internal const string 丙丙丒业一丏丏丅丄; //Field offset: 0x0
+	internal const string 且丛万上世不且三东; //Field offset: 0x0
+	internal const string 丗丆下下世丟一与丟; //Field offset: 0x0
+	internal const string 世丈上丛一丏上丘下; //Field offset: 0x0
+	internal const string 丅与丟丙丁东丁不丞; //Field offset: 0x0
+	internal const string 上丐不丅东下七丈丏; //Field offset: 0x0
+	internal const string 丑丁丌东丗业丙丟七; //Field offset: 0x0
+	internal const string 丂上下丁丈上丌丝七; //Field offset: 0x0
+	internal const string 丟丈丛丌丆业丒丌且; //Field offset: 0x0
+	internal const string 丙丆丁不不专丌世丐; //Field offset: 0x0
+	internal const string 丕丘七丏东专丅不专; //Field offset: 0x0
+	internal const string 丒与且丅与与下与世; //Field offset: 0x0
+	internal const string 且丁专丏丟丄丘丆丌; //Field offset: 0x0
+	internal const string 与丗丝丝业东丕丘丐; //Field offset: 0x0
+	internal const string 丝丈上丅丞丅下专上; //Field offset: 0x0
+	internal const string 下丟丗丒丌丄业丝丗; //Field offset: 0x0
+	internal const string 丁业七丁丙丟七一丑; //Field offset: 0x0
+	internal const string 下丑世丘丙万丄上丆; //Field offset: 0x0
+	internal const string 下专下丙丏万丑丕丌; //Field offset: 0x0
+	internal const string 丌丏丁七丕且东丏与; //Field offset: 0x0
+	internal const string 丘下丈世丌丑丝丂三; //Field offset: 0x0
+	internal const string 丝丗丙丛下三不不丘; //Field offset: 0x0
+	internal const string 世丈业丆丝丁丌一世; //Field offset: 0x0
+	internal const string 与丞世三丛丅一丒三; //Field offset: 0x0
+	internal const string 丈专与丙万丙万七丁; //Field offset: 0x0
+	internal const string 丆不业与丑丛下丂丘; //Field offset: 0x0
+	internal const string 下七丆世专不丌丏丛; //Field offset: 0x0
+	internal const string 丅丈丗丛丝丆丐丏与; //Field offset: 0x0
+	internal const string 丁丟丞丞丟丂东一丙; //Field offset: 0x0
+	internal const string 丘丙丑丏丕东丂世下; //Field offset: 0x0
+	internal const string 丒丄丌丘丆丗丐丕丒; //Field offset: 0x0
+	internal const string 东丐三七与且业丞丛; //Field offset: 0x0
+	internal const string 万三不丆七丟丆丕业; //Field offset: 0x0
+	internal const string 业丌万丑丝丗上专与; //Field offset: 0x0
+	internal const string 三不上万万专丝丞丟; //Field offset: 0x0
+	internal const string 丝丕丆七丏与丙与且; //Field offset: 0x0
+	internal const string 上丂丛丈丂丌丗东丁; //Field offset: 0x0
+	internal const string 丏下丙丐丁世丆东丆; //Field offset: 0x0
+	internal const string 万上丘业丂丟丄丟三; //Field offset: 0x0
+	internal const string 丆东丗丂业丕丒七与; //Field offset: 0x0
+	internal const int 不丁丅不业不万丞三; //Field offset: 0x0
+
+}

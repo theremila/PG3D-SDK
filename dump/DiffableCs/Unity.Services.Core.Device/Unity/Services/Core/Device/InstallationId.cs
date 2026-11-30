@@ -1,0 +1,20 @@
+namespace Unity.Services.Core.Device;
+
+internal class InstallationId : IInstallationId, IServiceComponent
+{
+	internal string Identifier; //Field offset: 0x10
+	internal IUserIdentifierProvider UnityAdsIdentifierProvider; //Field offset: 0x18
+	internal IUserIdentifierProvider UnityAnalyticsIdentifierProvider; //Field offset: 0x20
+	internal IUserIdentifierProvider UnityEngineIdentifierProvider; //Field offset: 0x28
+
+	public InstallationId(IEngineInstallationId engineInstallationId) { }
+
+	public void CreateIdentifier() { }
+
+	private static string GenerateGuid() { }
+
+	private static string ReadIdentifierFromFile() { }
+
+	private static void WriteIdentifierToFile(string identifier) { }
+
+}

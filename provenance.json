@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-11-30T18:46:14.252984+00:00",
+  "tool": "Cpp2IL 2022.1.0-pre-release.21",
+  "format": "diffable-cs",
+  "class_files": 23691,
+  "files": {
+    "GameAssembly.dll": "c0ff64bee5f9b12f5005e964b020f438c1dbf4266b0bdaf4a676c20ae1bd4eac",
+    "Pixel Gun 3D_Data/il2cpp_data/Metadata/global-metadata.dat": "79ddcacd34b27f75fc33f09f7aa7c299858d12a620ff2bb83970dbcec0b0a8a5"
+  },
+  "field_initializers": "omitted together with decoded RVA data blobs in published dump and references"
+}

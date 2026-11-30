@@ -1,0 +1,75 @@
+namespace System.Security.Cryptography;
+
+internal static class Constants
+{
+	internal const int S_OK; //Field offset: 0x0
+	internal const int PROV_RSA_AES; //Field offset: 0x0
+	internal const int AT_KEYEXCHANGE; //Field offset: 0x0
+	internal const int AT_SIGNATURE; //Field offset: 0x0
+	internal const int PUBLICKEYBLOB; //Field offset: 0x0
+	internal const int PRIVATEKEYBLOB; //Field offset: 0x0
+	internal const int CRYPT_OAEP; //Field offset: 0x0
+	internal const uint CRYPT_VERIFYCONTEXT; //Field offset: 0x0
+	internal const uint CRYPT_NEWKEYSET; //Field offset: 0x0
+	internal const uint CRYPT_DELETEKEYSET; //Field offset: 0x0
+	internal const uint CRYPT_MACHINE_KEYSET; //Field offset: 0x0
+	internal const uint CRYPT_SILENT; //Field offset: 0x0
+	internal const uint CRYPT_EXPORTABLE; //Field offset: 0x0
+	internal const uint CLR_KEYLEN; //Field offset: 0x0
+	internal const uint CLR_PUBLICKEYONLY; //Field offset: 0x0
+	internal const uint CLR_EXPORTABLE; //Field offset: 0x0
+	internal const uint CLR_REMOVABLE; //Field offset: 0x0
+	internal const uint CLR_HARDWARE; //Field offset: 0x0
+	internal const string OID_OIWSEC_SHA384; //Field offset: 0x0
+	internal const string OID_OIWSEC_SHA256; //Field offset: 0x0
+	internal const string OID_OIWSEC_SHA1; //Field offset: 0x0
+	internal const string OID_OIWSEC_desCBC; //Field offset: 0x0
+	internal const string OID_RSA_DES_EDE3_CBC; //Field offset: 0x0
+	internal const string OID_RSA_RC2CBC; //Field offset: 0x0
+	internal const int PROV_DSS_DH; //Field offset: 0x0
+	internal const string OID_RSA_MD5; //Field offset: 0x0
+	internal const uint CLR_PP_PIN; //Field offset: 0x0
+	internal const uint CLR_PP_CLIENT_HWND; //Field offset: 0x0
+	internal const uint CLR_ALGID; //Field offset: 0x0
+	internal const uint CLR_UNIQUE_CONTAINER; //Field offset: 0x0
+	internal const uint CLR_PROTECTED; //Field offset: 0x0
+	internal const uint CLR_ACCESSIBLE; //Field offset: 0x0
+	internal const string OID_RSA_SMIMEalgCMS3DESwrap; //Field offset: 0x0
+	internal const string OID_OIWSEC_SHA512; //Field offset: 0x0
+	internal const int PROV_RSA_FULL; //Field offset: 0x0
+	internal const int CALG_AES_256; //Field offset: 0x0
+	internal const int NTE_FILENOTFOUND; //Field offset: 0x0
+	internal const int NTE_NO_KEY; //Field offset: 0x0
+	internal const int NTE_BAD_KEYSET; //Field offset: 0x0
+	internal const int NTE_KEYSET_NOT_DEF; //Field offset: 0x0
+	internal const int KP_IV; //Field offset: 0x0
+	internal const int KP_MODE; //Field offset: 0x0
+	internal const int KP_MODE_BITS; //Field offset: 0x0
+	internal const int KP_EFFECTIVE_KEYLEN; //Field offset: 0x0
+	internal const int ALG_CLASS_SIGNATURE; //Field offset: 0x0
+	internal const int ALG_CLASS_DATA_ENCRYPT; //Field offset: 0x0
+	internal const int ALG_CLASS_HASH; //Field offset: 0x0
+	internal const int ALG_CLASS_KEY_EXCHANGE; //Field offset: 0x0
+	internal const int ALG_TYPE_DSS; //Field offset: 0x0
+	internal const int ALG_TYPE_RSA; //Field offset: 0x0
+	internal const int ALG_TYPE_BLOCK; //Field offset: 0x0
+	internal const int ALG_TYPE_STREAM; //Field offset: 0x0
+	internal const int ALG_TYPE_ANY; //Field offset: 0x0
+	internal const int CALG_AES_192; //Field offset: 0x0
+	internal const int CALG_AES_128; //Field offset: 0x0
+	internal const int CALG_3DES_112; //Field offset: 0x0
+	internal const int CALG_3DES; //Field offset: 0x0
+	internal const int CALG_RC2; //Field offset: 0x0
+	internal const int CALG_DES; //Field offset: 0x0
+	internal const int CALG_RC4; //Field offset: 0x0
+	internal const int CALG_DSS_SIGN; //Field offset: 0x0
+	internal const int CALG_RSA_KEYX; //Field offset: 0x0
+	internal const int CALG_SHA_512; //Field offset: 0x0
+	internal const int CALG_SHA_384; //Field offset: 0x0
+	internal const int CALG_SHA_256; //Field offset: 0x0
+	internal const int CALG_SHA1; //Field offset: 0x0
+	internal const int CALG_MD5; //Field offset: 0x0
+	internal const int CALG_RSA_SIGN; //Field offset: 0x0
+	internal const string OID_OIWSEC_RIPEMD160; //Field offset: 0x0
+
+}

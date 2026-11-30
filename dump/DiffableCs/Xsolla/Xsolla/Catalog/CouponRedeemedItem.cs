@@ -1,0 +1,25 @@
+namespace Xsolla.Catalog;
+
+public class CouponRedeemedItem
+{
+	internal class Group
+	{
+		public string external_id; //Field offset: 0x10
+		public string name; //Field offset: 0x18
+
+		public Group() { }
+
+	}
+
+	public string sku; //Field offset: 0x10
+	public Group[] groups; //Field offset: 0x18
+	public string name; //Field offset: 0x20
+	public string type; //Field offset: 0x28
+	public string description; //Field offset: 0x30
+	public string image_url; //Field offset: 0x38
+	public int quantity; //Field offset: 0x40
+	public bool is_free; //Field offset: 0x44
+
+	public CouponRedeemedItem() { }
+
+}

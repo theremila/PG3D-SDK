@@ -1,0 +1,20 @@
+namespace UnityEngine.Purchasing;
+
+internal class CoreServicesEnvironmentSubject
+{
+	private static CoreServicesEnvironmentSubject s_Instance; //Field offset: 0x0
+	private string m_LastKnownEnvironment; //Field offset: 0x10
+	private readonly List<ICoreServicesEnvironmentObserver> m_Observers; //Field offset: 0x18
+
+	public CoreServicesEnvironmentSubject() { }
+
+	internal static CoreServicesEnvironmentSubject Instance() { }
+
+	private void NotifyObservers() { }
+
+	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
+	private static void ResetStaticsOnLoad() { }
+
+	internal void UpdateCurrentEnvironment(string currentEnvironment) { }
+
+}

@@ -1,0 +1,8 @@
+namespace BestHTTP.Authentication;
+
+public enum AuthenticationTypes : int
+{
+	Unknown = 0,
+	Basic = 1,
+	Digest = 2,
+}

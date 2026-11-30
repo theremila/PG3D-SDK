@@ -1,0 +1,23 @@
+//Type is in global namespace
+
+[CompilerGenerated]
+internal sealed class <>f__AnonymousType1
+{
+	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
+	private readonly <expression>j__TPar <expression>i__Field; //Field offset: 0x0
+	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
+	private readonly <contextId>j__TPar <contextId>i__Field; //Field offset: 0x0
+
+	[DebuggerHidden]
+	public <>f__AnonymousType1`2(<expression>j__TPar expression, <contextId>j__TPar contextId) { }
+
+	[DebuggerHidden]
+	public virtual bool Equals(object value) { }
+
+	[DebuggerHidden]
+	public virtual int GetHashCode() { }
+
+	[DebuggerHidden]
+	public virtual string ToString() { }
+
+}

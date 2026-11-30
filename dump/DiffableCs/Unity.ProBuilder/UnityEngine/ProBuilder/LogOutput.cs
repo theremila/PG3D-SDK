@@ -1,0 +1,9 @@
+namespace UnityEngine.ProBuilder;
+
+[Flags]
+internal enum LogOutput : int
+{
+	None = 0,
+	Console = 1,
+	File = 2,
+}

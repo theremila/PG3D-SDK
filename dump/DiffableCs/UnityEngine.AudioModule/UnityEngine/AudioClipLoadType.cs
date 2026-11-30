@@ -1,0 +1,8 @@
+namespace UnityEngine;
+
+public enum AudioClipLoadType : int
+{
+	DecompressOnLoad = 0,
+	CompressedInMemory = 1,
+	Streaming = 2,
+}

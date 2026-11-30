@@ -1,0 +1,11 @@
+namespace Steamworks;
+
+[CallbackIdentity(344)]
+public struct FriendsGetFollowerCount_t
+{
+	public const int k_iCallback; //Field offset: 0x0
+	public EResult m_eResult; //Field offset: 0x0
+	public CSteamID m_steamID; //Field offset: 0x4
+	public int m_nCount; //Field offset: 0xC
+
+}

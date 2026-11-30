@@ -1,0 +1,10 @@
+namespace Steamworks;
+
+[CallbackIdentity(513)]
+public struct LobbyCreated_t
+{
+	public const int k_iCallback; //Field offset: 0x0
+	public EResult m_eResult; //Field offset: 0x0
+	public ulong m_ulSteamIDLobby; //Field offset: 0x8
+
+}

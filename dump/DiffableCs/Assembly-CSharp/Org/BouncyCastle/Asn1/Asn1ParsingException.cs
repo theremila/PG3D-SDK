@@ -1,0 +1,12 @@
+namespace Org.BouncyCastle.Asn1;
+
+public class Asn1ParsingException : InvalidOperationException
+{
+
+	public Asn1ParsingException() { }
+
+	public Asn1ParsingException(string message) { }
+
+	public Asn1ParsingException(string message, Exception exception) { }
+
+}

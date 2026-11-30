@@ -1,0 +1,12 @@
+namespace Steamworks;
+
+[CallbackIdentity(1030)]
+public struct TimedTrialStatus_t
+{
+	public const int k_iCallback; //Field offset: 0x0
+	public AppId_t m_unAppID; //Field offset: 0x0
+	public bool m_bIsOffline; //Field offset: 0x4
+	public uint m_unSecondsAllowed; //Field offset: 0x8
+	public uint m_unSecondsPlayed; //Field offset: 0xC
+
+}

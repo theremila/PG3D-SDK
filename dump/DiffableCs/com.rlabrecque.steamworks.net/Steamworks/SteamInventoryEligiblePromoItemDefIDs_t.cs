@@ -1,0 +1,12 @@
+namespace Steamworks;
+
+[CallbackIdentity(4703)]
+public struct SteamInventoryEligiblePromoItemDefIDs_t
+{
+	public const int k_iCallback; //Field offset: 0x0
+	public EResult m_result; //Field offset: 0x0
+	public CSteamID m_steamID; //Field offset: 0x4
+	public int m_numEligiblePromoItemDefs; //Field offset: 0xC
+	public bool m_bCachedData; //Field offset: 0x10
+
+}

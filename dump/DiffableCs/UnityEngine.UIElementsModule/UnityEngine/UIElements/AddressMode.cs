@@ -1,0 +1,8 @@
+namespace UnityEngine.UIElements;
+
+public enum AddressMode : int
+{
+	Wrap = 0,
+	Clamp = 1,
+	Mirror = 2,
+}
