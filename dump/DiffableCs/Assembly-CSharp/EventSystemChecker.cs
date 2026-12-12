@@ -3,7 +3,7 @@
 public class EventSystemChecker : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丂一上丞丝与丐丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛万丕东丄东丂丝三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class EventSystemChecker : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆丂一上丞丝与丐丆(int <>1__state) { }
+		public 丛万丕东丄东丂丝三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,7 +44,7 @@ public class EventSystemChecker : MonoBehaviour
 
 	public EventSystemChecker() { }
 
-	[IteratorStateMachine(typeof(丆丂一上丞丝与丐丆))]
+	[IteratorStateMachine(typeof(丛万丕东丄东丂丝三))]
 	private IEnumerator Start() { }
 
 }

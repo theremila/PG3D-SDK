@@ -4,19 +4,19 @@ public class NestEggClickHandler : MonoBehaviour
 {
 	[SerializeField]
 	private NestBanner _banner; //Field offset: 0x20
-	private Quaternion 业丆丗丘丟丈万丈万; //Field offset: 0x28
+	private Quaternion 与丙万且一万丆丅丗; //Field offset: 0x28
 	[SerializeField]
 	private GameObject _eggObject; //Field offset: 0x38
-	private bool 丑丙丕丈丙丕丆三丒; //Field offset: 0x40
-	private bool 三丘丂丞丂丘东上丝; //Field offset: 0x41
-	private Vector3 丌丕东丕丛丑丘丝不; //Field offset: 0x44
-	private Vector3 与丕丐丒世丑丆下业; //Field offset: 0x50
+	private bool 丕丐万丒丌丁与丕丅; //Field offset: 0x40
+	private bool 丄丒与一丑不与丞七; //Field offset: 0x41
+	private Vector3 丟上上丑丄七丞丑业; //Field offset: 0x44
+	private Vector3 丅万丙丝丛丗丂丈上; //Field offset: 0x50
 	[SerializeField]
 	private float _sensitivity; //Field offset: 0x5C
 	[SerializeField]
 	private float _thresholdPercent; //Field offset: 0x60
 
-	private float 丗东丈丁一且不丛三
+	private float 丝东世丞丞与丗丝丙
 	{
 		private get { } //Length: 42
 	}
@@ -27,10 +27,10 @@ public class NestEggClickHandler : MonoBehaviour
 
 	private void Update() { }
 
-	private float 丆丅丆丞与下丙丝丕() { }
+	private void 且下丛丗丂三丒丟丅() { }
 
-	private void 上三丕且丆丗与万万() { }
+	private float 丙丛丈丏丝丝与丄丞() { }
 
-	private void 丌不丆丞上丙且丏丛() { }
+	private void 丛丕丈丞专一丘丝丛() { }
 
 }

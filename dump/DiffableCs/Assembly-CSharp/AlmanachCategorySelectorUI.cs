@@ -5,17 +5,17 @@ public class AlmanachCategorySelectorUI : SelectableButtonController
 	[SerializeField]
 	private AlmanachMainUI almanachMainUI; //Field offset: 0x68
 
-	private AlmanachCategoryButton 丘丙下丗丂一东上丞
+	private AlmanachCategoryButton 丄丒丂丁丝丕上丛丘
 	{
 		private get { } //Length: 190
 	}
 
 	public AlmanachCategorySelectorUI() { }
 
-	public virtual bool SelectButton(SelectableButton 丞丌丑丕业丕丑丁三) { }
+	public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
 
-	public void SelectButton(丒丟一丌丘丒万不不 丛丄丏丛丟丐不丞丐, 下不丈丙丆专丗与丐 丂且丄且丙丂下丁丂) { }
+	public void SelectButton(丞三东丟丌专一下七 丗一专丁不丘下丞东, 丐丄丈丌七丝东下丑 丒东七且不丈丈七丂) { }
 
-	private AlmanachCategoryButton 丄丅丄三丘七丝且上() { }
+	private AlmanachCategoryButton 丟丙丌不丌与且丂一() { }
 
 }

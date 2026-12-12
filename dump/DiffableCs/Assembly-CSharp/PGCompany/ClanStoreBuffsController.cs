@@ -9,16 +9,16 @@ internal sealed class ClanStoreBuffsController : PGBehaviour
 		[JsonProperty("ite")]
 		internal int IndexTimeToEnd; //Field offset: 0x4
 
-		internal BuffTimeExtendParams(int 丞丒业下三东丒业与, int 东专一丗丞丅丐世不) { }
+		internal BuffTimeExtendParams(int 丝东丟丕丛丘丌丑丅, int 丅丆且东丑丝丗丌与) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑丞下上丄丑三丈万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不与东上丂丒专下世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 丂七丙丟丛东丄丑丑 obtainItem; //Field offset: 0x20
+		public 上丕丂业丈丐七丆上 obtainItem; //Field offset: 0x20
 		public ClanStoreBuffsController <>4__this; //Field offset: 0x60
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -34,7 +34,7 @@ internal sealed class ClanStoreBuffsController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑丞下上丄丑三丈万(int <>1__state) { }
+		public 不与东上丂丒专下世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -52,25 +52,25 @@ internal sealed class ClanStoreBuffsController : PGBehaviour
 
 	}
 
-	internal static readonly string 下一与丘丕且一丟且; //Field offset: 0x0
-	internal static readonly string 且丆且专丙丄丁不丂; //Field offset: 0x8
-	internal static readonly List<String> 与丗世东三丏丁业丗; //Field offset: 0x10
-	internal static readonly Dictionary<String, 丕丝丏丝丐丞丄与丑> 丟上丒丁且丞丑丄三; //Field offset: 0x18
+	internal static readonly string 丌丂业丗丁丙上丙世; //Field offset: 0x0
+	internal static readonly string 丁丛下且丞丗丗丁丏; //Field offset: 0x8
+	internal static readonly List<String> 万丕丁三丗丆不且丅; //Field offset: 0x10
+	internal static readonly Dictionary<String, 三丗丐丟业丞三丝丑> 丒丅丟业丝万不丆下; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action 丅一丗上丑丂丑丆丞; //Field offset: 0x20
+	private static Action 丞丗丈东下丗七与三; //Field offset: 0x20
 	[CompilerGenerated]
-	private static Action<丂七丙丟丛东丄丑丑> 丁丅丆丘丌专丁丙三; //Field offset: 0x28
-	private static ClanStoreBuffsController 丑丝丈下下下丁丗丒; //Field offset: 0x30
+	private static Action<上丕丂业丈丐七丆上> 丐一丁业七七丟丟一; //Field offset: 0x28
+	private static ClanStoreBuffsController 丛丗丝丌丒专丘丏丂; //Field offset: 0x30
 	[SerializeField]
 	private Dictionary<Int32, BuffTimeExtendParams> _buffTimeExtend; //Field offset: 0x50
-	private readonly Dictionary<Int32, 丌与丁丆丞丂下一丙> 上丄业丕丛丑丅东丝; //Field offset: 0x58
-	private readonly Dictionary<Int32, 丌与丁丆丞丂下一丙> 丑下丕上东世世丗丗; //Field offset: 0x60
-	private readonly Dictionary<Int32, 丌与丁丆丞丂下一丙> 丑丌丄丌丞丘一七丞; //Field offset: 0x68
-	private readonly Dictionary<Int32, ClanStoreBuffSetting> 丅丟丘下不七且丑丟; //Field offset: 0x70
+	private readonly Dictionary<Int32, 丁万丟丒丒丕一丂丝> 丆丒丛与一丝丑丗一; //Field offset: 0x58
+	private readonly Dictionary<Int32, 丁万丟丒丒丕一丂丝> 丂专丛专与丄丂丈丁; //Field offset: 0x60
+	private readonly Dictionary<Int32, 丁万丟丒丒丕一丂丝> 丈且丏丝丈丐丒丞七; //Field offset: 0x68
+	private readonly Dictionary<Int32, ClanStoreBuffSetting> 丐丘丈业丗丑一业业; //Field offset: 0x70
 	[CompilerGenerated]
-	private ClanStoreBuffsConfig <丒东丁下东丐东丕且>k__BackingField; //Field offset: 0x78
+	private ClanStoreBuffsConfig <与丌丈丄丆丆上丏不>k__BackingField; //Field offset: 0x78
 
-	internal static event Action<丂七丙丟丛东丄丑丑> 丁丅丆丘丌专丁丙三
+	internal static event Action<上丕丂业丈丐七丆上> 丐一丁业七七丟丟一
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -78,7 +78,7 @@ internal sealed class ClanStoreBuffsController : PGBehaviour
 		internal remove { } //Length: 261
 	}
 
-	internal static event Action 丅一丗上丑丂丑丆丞
+	internal static event Action 丞丗丈东下丗七与三
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -86,17 +86,7 @@ internal sealed class ClanStoreBuffsController : PGBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal List<丌与丁丆丞丂下一丙> 一丂东丆且三丝丕丙
-	{
-		internal get { } //Length: 95
-	}
-
-	internal static ClanStoreBuffsController 丒丘丆丒丟丕万东东
-	{
-		internal get { } //Length: 340
-	}
-
-	internal ClanStoreBuffsConfig 丘丂丐丌东专丈丛专
+	internal ClanStoreBuffsConfig 丌丟不与世丂一丑丅
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -104,14 +94,24 @@ internal sealed class ClanStoreBuffsController : PGBehaviour
 		private set { } //Length: 13
 	}
 
-	internal List<丌与丁丆丞丂下一丙> 业一下丙丁丑丐下丄
+	internal static ClanStoreBuffsController 丑一三丏不丞上丅万
 	{
-		internal get { } //Length: 1319
+		internal get { } //Length: 340
 	}
 
-	private Dictionary<Int32, BuffTimeExtendParams> 丞世丕丄丙专七一世
+	internal List<丁万丟丒丒丕一丂丝> 丒丗下丐丆丝丒丅丘
+	{
+		internal get { } //Length: 95
+	}
+
+	private Dictionary<Int32, BuffTimeExtendParams> 丗七上丄丅丕丘丂丒
 	{
 		private get { } //Length: 43
+	}
+
+	internal List<丁万丟丒丒丕一丂丝> 世一丟丈丕世丆业七
+	{
+		internal get { } //Length: 1319
 	}
 
 	private static ClanStoreBuffsController() { }
@@ -122,77 +122,77 @@ internal sealed class ClanStoreBuffsController : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 一丁丁与东丗丙东丂() { }
-
-	internal List<丌与丁丆丞丂下一丙> 一丅丏丛业丈上丁下() { }
-
-	private void 丂上丆三且丛丕三万() { }
-
-	internal static 上丏丅东业丒三万丄 丂丑丐不世丂丁七万() { }
-
-	private void 丂丗丏三丄三丕不专(object 丂且一丙丅丄丆丕下, 一丏丏丈东丒且上丂 三丆专丒丆丙丗丕上) { }
-
-	internal 丌与丁丆丞丂下一丙 丅丂丐一与丒不丈与(int 丏丛七专三丕丆世一) { }
-
-	private void 丅丐丐东丞丁丘七丝() { }
+	internal static 且与丄丕业七丝业丌 一下丛丄丒丗丘丛丞() { }
 
 	[CompilerGenerated]
-	internal static void 丆丂丌丂与且丌丗丁(Action<丂七丙丟丛东丄丑丑> 丞丟丟上七丗不下丐) { }
+	internal static void 丁丆丗专丟七丌上丞(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丆业丄丗丂丛丌万丝() { }
+	private void 七丌丏丈三且丌丘上() { }
 
-	internal bool 丈丝丗丐丘丏丝丝丌() { }
+	internal void 七丑丒且丝业丛丐丝(int 东三丑丗丟丟丑丘与) { }
 
-	internal 丌与丁丆丞丂下一丙 三丅丞丗专丞丟丗丆(int 丏丛七专三丕丆世一) { }
+	internal int 丄丛丝丝丈上丂下三() { }
 
-	internal int 上七丝丆丌万丕丟丘() { }
+	private void 丅丟丙丞丙东世七丌() { }
 
-	internal void 上东丒丐丞丛业一世(int 丏丛七专三丕丆世一) { }
+	private void 丆丂丌丄丝业丅不上(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆, List<上丕丂业丈丐七丆上> 丗下一东丒丟丙七东, 丆上一丕万丙业丒且 丙且丆丌丂丘七丐丞) { }
 
-	private void 丌丑丗不上丞丈七与(int 丏丛七专三丕丆世一, int 丞丒业下三东丒业与, int 东专一丗丞丅丐世不) { }
+	internal static 且与丄丕业七丝业丌 万丆丆不一丆丅与丄() { }
 
-	private void 丌丙丑下丙丐丛丄一() { }
-
-	internal static ClanStoreBuffsController 丑下与丕一丈丅丁丛() { }
-
-	internal List<丌与丁丆丞丂下一丙> 丒丆下丅上七丁世丌() { }
+	private void 丈专且下丙丑丐丒丏(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	internal ClanStoreBuffsConfig 丒上东万与万万丄上() { }
+	internal static void 丈丛万丕七业丏丈丑(Action 丞丟丙丅下万丒丙七) { }
 
-	internal List<BuffData> 丒不万丂下世丁丟丄() { }
+	private void 三丑且一丞与七丟上(int 东三丑丗丟丟丑丘与, int 丝东丟丕丛丘丌丑丅, int 丅丆且东丑丝丗丌与) { }
 
-	private void 丒丙万丐且丕丞下东() { }
+	internal void 丌丁不丙丑与丐三不(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
 
-	[CompilerGenerated]
-	internal static void 专丗丆丘丕万丗丆业(Action 丞丟丟上七丗不下丐) { }
+	internal 丁万丟丒丒丕一丂丝 丌专专一且一丌丅丗(int 东三丑丗丟丟丑丘与) { }
 
-	[IteratorStateMachine(typeof(丑丞下上丄丑三丈万))]
-	private IEnumerator 丗丄丁业丁世世丞丂(丂七丙丟丛东丄丑丑 丅丙丁丏丐丞丌且七) { }
+	internal static ClanStoreBuffsController 丌丗丆丌不丑丝世下() { }
 
-	[CompilerGenerated]
-	internal static void 丗丙丈丁丒丌丆丑丏(Action<丂七丙丟丛东丄丑丑> 丞丟丟上七丗不下丐) { }
+	internal List<丁万丟丒丒丕一丂丝> 与丆丗万丐丑丈下专() { }
 
-	private void 且丕不丆且业丝上七(string 业丏与且丛丐丑丁丙) { }
+	private Dictionary<Int32, BuffTimeExtendParams> 与东丕丗丅丄一且丏() { }
 
-	private void 且丕不丆且业丝上七() { }
+	internal ClanStoreBuffSetting 专三专丘丐与一丅丟(int 东三丑丗丟丟丑丘与) { }
 
-	private void 丘丕丙丘世丛且一丅(丌与丁丆丞丂下一丙 丟丈丝丞与丏丕丞丕, List<丂七丙丟丛东丄丑丑> 丗丞丟业丑丗上丞丛, 丅三丝丂丑东丘丈业 丗一且一专丆丄一丁) { }
+	private void 专丑业丗丟丐专丟东() { }
 
-	internal void 业丑下丐三丐七且丗(专三业七丟下丟丗丐 三丘世丂七丞业丐丆) { }
+	private void 丗丐丛丏丛丂丅业丄(string 万丟丈不丅丙丁丄不) { }
 
-	[CompilerGenerated]
-	private void 业丛东丝万丁丁丙丙(ClanStoreBuffsConfig 丞丟丟上七丗不下丐) { }
+	private void 丗丐丛丏丛丂丅业丄() { }
 
-	private void 丛与丁下丅丌上丕丅(int 丏丛七专三丕丆世一) { }
+	internal bool 丗专万丂丄丟与且专() { }
 
-	internal static 上丏丅东业丒三万丄 东丗丅与丞三丐丕万() { }
+	internal 丁万丟丒丒丕一丂丝 且丆丆丏业丑丁丈丆(int 东三丑丗丟丟丑丘与) { }
+
+	private void 世丑丕丂世丌丙丗丁() { }
 
 	[CompilerGenerated]
-	internal static void 丝丄丗业丂上丄丈业(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丘丕东不丟且丅丏丛(Action<上丕丂业丈丐七丆上> 丞丟丙丅下万丒丙七) { }
 
-	private Dictionary<Int32, BuffTimeExtendParams> 丝丞丆丁三下丁丕丅() { }
+	[CompilerGenerated]
+	internal ClanStoreBuffsConfig 丙下丟丒专一与丒丐() { }
 
-	internal ClanStoreBuffSetting 丞七东丂专万丙专世(int 丏丛七专三丕丆世一) { }
+	[CompilerGenerated]
+	internal static void 丙丌万丐丄丑丏专且(Action<上丕丂业丈丐七丆上> 丞丟丙丅下万丒丙七) { }
+
+	private void 丙专与丛丛丟与上丐() { }
+
+	private void 丛丆专丘下丘业丝丙() { }
+
+	[CompilerGenerated]
+	private void 丛不一丐上万丐上丌(ClanStoreBuffsConfig 丞丟丙丅下万丒丙七) { }
+
+	[IteratorStateMachine(typeof(不与东上丂丒专下世))]
+	private IEnumerator 东丆丟丐万世丛东一(上丕丂业丈丐七丆上 丐丈丆丟下丂且万三) { }
+
+	internal List<BuffData> 东丌一丐一丌丝丆上() { }
+
+	private void 丝丌丙丗三丄丒丙丂(int 东三丑丗丟丟丑丘与) { }
+
+	internal List<丁万丟丒丒丕一丂丝> 丟丘丐丄一与丞丗丆() { }
 
 }

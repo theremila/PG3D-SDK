@@ -2,7 +2,7 @@
 
 internal sealed class GetMyPlayerUtility : PGBehaviour
 {
-	private const string 丐一且丝丕与不丑丁; //Field offset: 0x0
+	private const string 下丙丟丝且丒丒丌丟; //Field offset: 0x0
 	[SerializeField]
 	internal Player_move_c myPlayer; //Field offset: 0x50
 	public float minX; //Field offset: 0x58
@@ -12,6 +12,6 @@ internal sealed class GetMyPlayerUtility : PGBehaviour
 
 	private void LateUpdate() { }
 
-	private void 丕下丏东一专丆专丅() { }
+	private void 万专丈丞丆下丛丄东() { }
 
 }

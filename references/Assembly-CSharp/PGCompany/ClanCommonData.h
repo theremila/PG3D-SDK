@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanCommonData.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany"sv, "class"sv, "ClanCommonData"sv, "internal class ClanCommonData"sv, ""sv, 3, -1},
-    {"PGCompany.ClanCommonData"sv, "field"sv, "Products"sv, "internal List<世丂丂丁上丅丘与丝> Products; //Field offset: 0x10"sv, "[JsonProperty(\"p\")]"sv, 6, 16},
+    {"PGCompany.ClanCommonData"sv, "field"sv, "Products"sv, "internal List<且一丕万世丄丘下专> Products; //Field offset: 0x10"sv, "[JsonProperty(\"p\")]"sv, 6, 16},
     {"PGCompany.ClanCommonData"sv, "field"sv, "TabStoreItems"sv, "internal Dictionary<ClanStoreTab, List`1<StoreItemSettings>> TabStoreItems; //Field offset: 0x18"sv, "[JsonProperty(\"tsi\")]"sv, 8, 24},
-    {"PGCompany.ClanCommonData"sv, "field"sv, "Offers"sv, "internal 丗丘与三七万丈下与 Offers; //Field offset: 0x20"sv, "[JsonProperty(\"o\")]"sv, 10, 32},
+    {"PGCompany.ClanCommonData"sv, "field"sv, "Offers"sv, "internal 七业丙东不与丞上丏 Offers; //Field offset: 0x20"sv, "[JsonProperty(\"o\")]"sv, 10, 32},
     {"PGCompany.ClanCommonData"sv, "field"sv, "ClanStoreData"sv, "internal ClanStoreData ClanStoreData; //Field offset: 0x28"sv, "[JsonProperty(\"cs\")]"sv, 12, 40},
     {"PGCompany.ClanCommonData"sv, "field"sv, "TabStorePromotions"sv, "internal Dictionary<ClanStoreTab, List`1<StorePromotionSettings>> TabStorePromotions; //Field offset: 0x30"sv, "[JsonProperty(\"tsp\")]"sv, 14, 48},
     {"PGCompany.ClanCommonData"sv, "field"sv, "ClanTimeRestrictions"sv, "internal Dictionary<String, Int32> ClanTimeRestrictions; //Field offset: 0x38"sv, "[JsonProperty(\"rs\")]"sv, 16, 56},

@@ -1,34 +1,34 @@
 namespace Rilisoft;
 
-internal sealed class GameEventSetsViewMain : GameEventSetsViewBase, 丕丘一丅丄且丕下丟
+internal sealed class GameEventSetsViewMain : GameEventSetsViewBase, 丛七上专丄七丁与丈
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丕丗东丑丒专丒丆丛, Int32> <>9__39_0; //Field offset: 0x8
+		public static Func<业东业且丅丆三世丛, Int32> <>9__39_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 东万丁东丅七丛丁丘(丕丗东丑丒专丒丆丛 c) { }
+		internal int 丙丝丗丌世与丛下丟(业东业且丅丆三世丛 c) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丐丅业上丛上丅丝
+	private sealed class 一上一丏丒丗丏丈丘
 	{
 		public string toShopButtonText; //Field offset: 0x10
 
-		public 丏丐丅业上丛上丅丝() { }
+		public 一上一丏丒丗丏丈丘() { }
 
-		internal void 业与丁东不丞不上丁(UILabel l) { }
+		internal void 丗丗丘丒三丈丒丕不(UILabel l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗世丟不上丝丑丝丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丝与丅丙一丈丗丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -49,7 +49,7 @@ internal sealed class GameEventSetsViewMain : GameEventSetsViewBase, 丕丘一�
 		}
 
 		[DebuggerHidden]
-		public 丗世丟不上丝丑丝丗(int <>1__state) { }
+		public 丁丝与丅丙一丈丗丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -68,24 +68,24 @@ internal sealed class GameEventSetsViewMain : GameEventSetsViewBase, 丕丘一�
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘丈不不丝丞且三丌
+	private sealed class 丄丑丆业东丗七万丑
 	{
 		public string eventName; //Field offset: 0x10
 
-		public 丘丈不不丝丞且三丌() { }
+		public 丄丑丆业东丗七万丑() { }
 
-		internal void 不上丞万七与丐业丝(UILabel l) { }
+		internal void 丂且世丟丗丐与丄丑(UILabel l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞三丂丆上且丈与丘
+	private sealed class 丗丂丟丒丐世丁且一
 	{
 		public int minId; //Field offset: 0x10
 
-		public 丞三丂丆上且丈与丘() { }
+		public 丗丂丟丒丐世丁且一() { }
 
-		internal bool 世丐丘一七一丌丛丟(丕丗东丑丒专丒丆丛 c) { }
+		internal bool 丁专七上丛不上丌万(业东业且丅丆三世丛 c) { }
 
 	}
 
@@ -127,54 +127,54 @@ internal sealed class GameEventSetsViewMain : GameEventSetsViewBase, 丕丘一�
 	private UILabel _combatLevelLabel; //Field offset: 0xF0
 	[SerializeField]
 	private GameObject _spinButtonNotif; //Field offset: 0xF8
-	private FogSettings 丑一业丌丝丌丝丞丛; //Field offset: 0x100
-	private WindowAnimator 专七丟世不丄丂丌万; //Field offset: 0x108
-	private Color 丈丅丕丗丙丆丂丏丏; //Field offset: 0x110
-	private Light 丄下丘丑丑丛上丘三; //Field offset: 0x120
-	private float 七业万丄丁丕七丅丟; //Field offset: 0x128
-	private Coroutine 七丝东三丐丝丝丘东; //Field offset: 0x130
-	private Color 万不丞丅丄丛丒丈丂; //Field offset: 0x138
+	private FogSettings 丝丆万丟下丏下丄专; //Field offset: 0x100
+	private WindowAnimator 丄专丂不丂七万丝丒; //Field offset: 0x108
+	private Color 丑丅丙丕丝丗丛世一; //Field offset: 0x110
+	private Light 丈三下丌丗丈与丄世; //Field offset: 0x120
+	private float 业丂丝下东丗丝丟且; //Field offset: 0x128
+	private Coroutine 七丈且丝丛丐丟丙下; //Field offset: 0x130
+	private Color 不丂万东下世丈业丄; //Field offset: 0x138
 
-	private FogSettings 一七丘丌世丕丞七东
-	{
-		private get { } //Length: 190
-	}
-
-	internal virtual string 丁七丙丆丙三丟丘丞
+	internal virtual string 丒丆丟下丆丟丅丏不
 	{
 		internal get { } //Length: 44
 	}
 
-	public virtual 丕丗东丑丒专丒丆丛 丁业三丅丕丆丁丑世
+	public List<EventWinterButton> 专专上下丅专丒上丁
+	{
+		 get { } //Length: 5
+	}
+
+	public virtual 业东业且丅丆三世丛 丗丁丞丛丑丗丛丙丂
 	{
 		 get { } //Length: 5
 		 set { } //Length: 53
 	}
 
-	internal PropertiesArmoryItemContainer 丑七与丆丛下丑与丏
+	private FogSettings 丕丒七丁丞丘丕业丄
 	{
-		internal get { } //Length: 5
+		private get { } //Length: 190
 	}
 
-	private Color 丒业丝丟丝丙万上丑
+	private Color 世下丟丂丙丂丝丈上
 	{
 		private get { } //Length: 199
 	}
 
-	public List<EventWinterButton> 专丝不三丆丗丄世丈
+	internal PropertiesArmoryItemContainer 丟丑专丞丟专丑丛与
 	{
-		 get { } //Length: 5
+		internal get { } //Length: 5
 	}
 
 	public GameEventSetsViewMain() { }
 
-	public override void AnimationStarting(WindowAnimator 业丂丄且丞丁七丒下) { }
+	public override void AnimationStarting(WindowAnimator 丂且丈丙且丑丏丗上) { }
 
 	public override void AnimationStopped() { }
 
 	public List<EventWinterButton> get_ChestButtons() { }
 
-	public virtual 丕丗东丑丒专丒丆丛 get_Parameter() { }
+	public virtual 业东业且丅丆三世丛 get_Parameter() { }
 
 	public virtual void HideWindow() { }
 
@@ -184,43 +184,43 @@ internal sealed class GameEventSetsViewMain : GameEventSetsViewBase, 丕丘一�
 
 	protected virtual void OnEnable() { }
 
-	public void SelectChest(丕丗东丑丒专丒丆丛 丏丆一丌专丁丙东丞, bool 丑丕万不丝丟不丑丄, bool 丗丈丑三业三丂丐丝) { }
+	public void SelectChest(业东业且丅丆三世丛 丑且丁世丙下七丏丝, bool 下丛丌丕丂丛一丑且, bool 丗丗丆与业丑丙东七) { }
 
-	public virtual void set_Parameter(丕丗东丑丒专丒丆丛 丞丟丟上七丗不下丐) { }
+	public virtual void set_Parameter(业东业且丅丆三世丛 丞丟丙丅下万丒丙七) { }
 
-	public virtual void Setup(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丕丗东丑丒专丒丆丛 业丕丆且丞与万上丈) { }
+	public virtual void Setup(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 业东业且丅丆三世丛 丁丘丙丏丙丏万丝世) { }
 
 	public virtual void ShowWindow() { }
 
 	protected virtual void Update() { }
 
-	protected virtual void 丁业专丗丐且丌丆丙() { }
+	private void 一丅与丕丝东丝业丑() { }
 
-	internal virtual string 丂丒下丘丛丐丝丄丅() { }
+	private void 丁丙丝丆丙丏世丄万(RadioButton 丑丑东且上不丅丛丙, bool 丅丌丌丈万业丆且七) { }
 
-	[IteratorStateMachine(typeof(丗世丟不上丝丑丝丗))]
-	private IEnumerator 丄丝一三专丆万且与() { }
+	private Color 丂丞业丟丄丌丛丁丝() { }
 
-	private string 丆丈三丂丟丟丈丆专() { }
+	private void 丄一丅丅丝上丏丘上() { }
 
-	private void 丈东丗下丏丆丙丟与(RadioButton 不丌丕三丛丘万丙丐, bool 丄且丝丘丑丏丝丈丅) { }
+	internal void 三世业专丗下丒丌与() { }
 
-	private void 上万且万一丐专丝丞(int 与下七丁丅丞万丈丗) { }
+	private void 丌丅与一丛丌丙丕东(int 丏下与丆七丄丛丂丏) { }
 
-	protected virtual void 丌丈七丁七不丟上上() { }
+	internal PropertiesArmoryItemContainer 不丘与丁业丝丑且东() { }
 
-	private void 不丂万丆丐三丆丏不() { }
+	protected virtual string 丏七丙专丕与丆世东() { }
 
-	private void 与丆不丄丂不丆专与() { }
+	private FogSettings 丐上专下丐丞丁下丁() { }
 
-	private FogSettings 丐不丏丘丞丟七万丟() { }
+	protected virtual void 丒万下上丕丒三丙专() { }
 
-	internal PropertiesArmoryItemContainer 丘丘丟丘丘万丈上丌() { }
+	internal virtual string 专丌七丌丈丈万丝丐() { }
 
-	internal void 业丈丗下东上丝丟与() { }
+	protected virtual void 世业丗丅丙丒与专丕() { }
 
-	protected virtual string 丛丕专丝丙且丑万不() { }
+	[IteratorStateMachine(typeof(丁丝与丅丙一丈丗丌))]
+	private IEnumerator 丛丒丞万丙丂一不丏() { }
 
-	private Color 丞丐丝丄丞丁东丛三() { }
+	private string 东七不丌丟三世专丑() { }
 
 }

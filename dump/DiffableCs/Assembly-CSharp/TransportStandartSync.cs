@@ -1,56 +1,56 @@
 //Type is in global namespace
 
-internal class TransportStandartSync : TransportSyncBase, 三上丏丆东丙下丂丐
+internal class TransportStandartSync : TransportSyncBase, 丌三业丗丞与丕下丅
 {
-	protected bool 丒丌丑与丘与丏一七; //Field offset: 0x40
-	protected float 丘三不下丝专丏丟七; //Field offset: 0x44
+	protected bool 丄下且丕丌丛丞丝丘; //Field offset: 0x40
+	protected float 丂丁丐丐丆万丘丄丕; //Field offset: 0x44
 	public PhotonView photonViewStream; //Field offset: 0x48
 	public TransportControllerBase controller; //Field offset: 0x50
-	private Rigidbody 丝丒丞与丅业丑丒不; //Field offset: 0x58
-	private Transform 专丆与一丒丄丞丘丕; //Field offset: 0x60
-	protected readonly float 丕业不丌丑丈上丈丈; //Field offset: 0x68
-	protected Vector3 丟与东丗上丝下丙且; //Field offset: 0x6C
-	protected Vector3 上与丆不丄与丏丌丁; //Field offset: 0x78
-	protected Quaternion 丕丄三一专七丌丘不; //Field offset: 0x84
-	protected Vector3 东丞三丟丞不丙丈一; //Field offset: 0x94
-	private bool 丐不丄丁丆丟一丞万; //Field offset: 0xA0
+	private Rigidbody 丐丅丂丝业三丙与丐; //Field offset: 0x58
+	private Transform 一丞且下七三丄丑丒; //Field offset: 0x60
+	protected readonly float 且丌丘丌不丂与不专; //Field offset: 0x68
+	protected Vector3 与东专丞丁三专业丘; //Field offset: 0x6C
+	protected Vector3 丈七一丏丌丛丏丝不; //Field offset: 0x78
+	protected Quaternion 且专丈丕东上业丄且; //Field offset: 0x84
+	protected Vector3 丞万一丅与丒丙丄丁; //Field offset: 0x94
+	private bool 丟丟七上东丂东下丞; //Field offset: 0xA0
 
-	internal virtual PhotonView 丂专丘丙丅丂丅丅且
-	{
-		internal get { } //Length: 5
-	}
-
-	protected override bool 且七三七丛万丆丄丈
+	protected override bool 七丅丂东丛专三丄世
 	{
 		 get { } //Length: 42
+	}
+
+	internal virtual PhotonView 丞万丙业丄丂丕丄三
+	{
+		internal get { } //Length: 5
 	}
 
 	internal TransportStandartSync() { }
 
 	protected virtual void Awake() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	public override void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	public override void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	internal override void OnPhotonSerializeView(万万丐专世丟七丝丏 丁万丟丐与丌丒丒丅, 丙专三丏丌丒业一且 世丐丗丙丙丒丒丏丄) { }
+	internal override void OnPhotonSerializeView(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗, 业且东丕三丁丟与世 丄丞专且世丞丗丘万) { }
 
 	protected override void Update() { }
 
-	protected override void 丌丞丟丒专丑丂业丈(Vector3 上上与丈一七丂东丘, Vector3 丝不丗丙丏丌万丌丂, Quaternion 丒七丂专东丝丄丛与, bool 丌丟一专丌丐丆丕业) { }
+	private void 丂专与丈且丂三世丗(Vector3 上丁丄东专丅丂丏下, Quaternion 丆丗世世丟与一丁下) { }
 
-	protected override void 丏丘丝丒丗与丌下丘() { }
+	internal virtual void 不丑上三东丝一一丈(丐下丏丘三丙上三三 一丐丈世丐世丙丙一 = null) { }
 
-	internal virtual PhotonView 丐与丑丈一业上下与() { }
+	protected override void 丐丕七上丌丙丆丐业(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗) { }
 
-	protected override bool 丐且下专万丕东万丏() { }
+	internal virtual PhotonView 丑丝丕丅业丞丈七丟() { }
 
-	protected override void 丒万丑丗下丘丗上上(万万丐专世丟七丝丏 丁万丟丐与丌丒丒丅) { }
+	protected override void 专三一丘七专一丞与(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗) { }
 
-	internal virtual void 业一丌三且丑丏万丏(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌 = null) { }
+	protected override void 丘上与世丑丏丗三丁() { }
 
-	private void 业丐世三下且丁与丐(Vector3 三三丟丝丕丝上丕专, Quaternion 丞与丘丈丈丗丌丟丑) { }
+	protected override bool 丛丌世丕丂丌丝且丘() { }
 
-	protected override void 东丆丟且丑丈丂丈丗(万万丐专世丟七丝丏 丁万丟丐与丌丒丒丅) { }
+	protected override void 丟专丐丏丒丅与丏丁(Vector3 丕丌丌一上丘丂与与, Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, bool 且丑东业丒丝丟上丘) { }
 
 }

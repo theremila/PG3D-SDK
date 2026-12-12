@@ -3,9 +3,9 @@
 public class PlusMinusController : MonoBehaviour
 {
 	public int stepValue; //Field offset: 0x20
-	internal 丁丕三丟业丟七专不 且丑丗丟丗丅丏丝丂; //Field offset: 0x24
-	internal 丁丕三丟业丟七专不 丆专业丁不丛丕世丈; //Field offset: 0x2C
-	internal 丁丕三丟业丟七专不 丞丟丟上七丗不下丐; //Field offset: 0x34
+	internal 丑丑丗丂丝丗丕三专 业丆丗专丅丕下丙丑; //Field offset: 0x24
+	internal 丑丑丗丂丝丗丕三专 丑丅丕三上丘东三丄; //Field offset: 0x2C
+	internal 丑丑丗丂丝丗丕三专 丞丟丙丅下万丒丙七; //Field offset: 0x34
 	public GameObject plusButton; //Field offset: 0x40
 	public GameObject minusButton; //Field offset: 0x48
 	public UILabel countLabel; //Field offset: 0x50
@@ -19,8 +19,8 @@ public class PlusMinusController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 不东丕东丏丘上丂丟(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丁下东丏世丈下丁丛(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丙不世丗七七业丒丑(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丆且丕丐丙丅丗丂丕(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

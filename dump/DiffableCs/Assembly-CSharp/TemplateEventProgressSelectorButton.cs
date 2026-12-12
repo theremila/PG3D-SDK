@@ -26,10 +26,10 @@ internal sealed class TemplateEventProgressSelectorButton : PGBehaviour
 	internal GameObject notification; //Field offset: 0xA0
 	[SerializeField]
 	internal TemplateEventViewComponentFirstShow firstShow; //Field offset: 0xA8
-	private 三丌三丘丑七丏东丆 丑丟丏东专七丈丝一; //Field offset: 0xB0
-	private 七一东丅丛丞东不丙 丙丟丒三丈丁一丘丆; //Field offset: 0xB8
+	private 丟与三业丗万丟丝下 三万丐丞丅上丆下与; //Field offset: 0xB0
+	private 与万丒丆丟丏丂丘万 不丛丌丄丙且七丑丂; //Field offset: 0xB8
 
-	internal 七一东丅丛丞东不丙 世丙丂业丁丈丘丘丅
+	internal 与万丒丆丟丏丂丘万 且丅丞丙丌丄丈丒丄
 	{
 		internal get { } //Length: 8
 	}
@@ -40,24 +40,24 @@ internal sealed class TemplateEventProgressSelectorButton : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 七丘丟且丞业丂世业() { }
+	private void 丁万丁丁丈不丘七专(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
 
-	private void 丅一丌丈丅丗一业丏(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三) { }
+	private void 丁丑丈丘上世丐下丗() { }
 
-	private void 万七丝东丅七专世丌(专三业七丟下丟丗丐 三丘世丂七丞业丐丆) { }
+	private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 万上丗丘丏丑丐三丕(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
-	private void 丐丘丈丐丗丒丘且东() { }
+	internal 与万丒丆丟丏丂丘万 万丟与丝世三丝丈丌() { }
 
-	private void 丐丞上不丅丁专丐丅(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	private void 下且丕丐不丞丐丗专(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
-	private void 丑专丞丞丞丙丂丂世(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	internal void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
-	private void 丙丅丌一一与三丆丌() { }
+	private void 丛丑下丙世丆丈丙万() { }
 
-	internal 七一东丅丛丞东不丙 丙丟世专专丌不丁业() { }
+	private void 丛丗东丁丈万不上丆() { }
 
 }

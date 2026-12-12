@@ -10,6 +10,6 @@ public class CoinsShopButton : MonoBehaviour
 
 	private void Start() { }
 
-	private void 东世丟丏丏丅东世丅() { }
+	private void 丒世丝丁丂丙与下丙() { }
 
 }

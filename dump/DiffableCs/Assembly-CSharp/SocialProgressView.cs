@@ -19,6 +19,6 @@ internal class SocialProgressView : ProgressViewBase
 
 	public SocialProgressView() { }
 
-	protected virtual void 丝丆业万不丆丗丟专(丐丌丌丄不丄丏且丌 丗不专下丒丗丞丝丄) { }
+	protected virtual void 三丐丅丘丅七丝丅丟(丘丆业上丟上业三万 上丗丝万七丅丏万且) { }
 
 }

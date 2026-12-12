@@ -5,16 +5,16 @@ public sealed class BlindEffectsController : PGBehaviour
 	[SerializeField]
 	private PlayGadgetSFX defaultEffect; //Field offset: 0x50
 	[SerializeField]
-	private List<丄与下丞下下丄丏丟> names; //Field offset: 0x58
+	private List<丙不丄丗丐丗东与三> names; //Field offset: 0x58
 	[SerializeField]
 	private List<PlayGadgetSFX> effects; //Field offset: 0x60
 
 	public BlindEffectsController() { }
 
-	internal void 七丆丆下丘上丏一丝() { }
+	internal void 丁丗七丈上丁且七与(丙不丄丗丐丗东与三 丐丌丏丈丝专丕丗丘, float 丏一丒上丛丝丏三丌) { }
 
-	internal void 三丐丟东一丙丌万丞(丄与下丞下下丄丏丟 丄三丗丞丌专丈丗一) { }
+	internal void 丈丅三丂丅东丝上且() { }
 
-	internal void 丝与丝丙丟世丁万丄(丄与下丞下下丄丏丟 丂丙丟丞丈丆丄丟丄, float 与丒丘一丌不万万丘) { }
+	internal void 东丙一业丝东业丞丗(丙不丄丗丐丗东与三 丄丅专专丏丂丝七丑) { }
 
 }

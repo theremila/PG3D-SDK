@@ -19,14 +19,14 @@ public class CharacterManagementButtonConstraints : MonoBehaviour
 
 	private void Update() { }
 
-	private void 上东丝七且丝丆三丗() { }
+	private void 丆丌不丗丙丆且且业(bool 东七七丙世不丙丑丗) { }
 
-	private void 不下丐丐丄丗上丏业(bool 东丌上丑东世一一专) { }
+	private void 丆东丛七一丞丟一丝() { }
 
-	private void 丑丆一与丏东业丏一(bool 东丌上丑东世一一专) { }
+	private void 丈与丆丝不东丙丆丘() { }
 
-	private void 业丐丝丗丙丑世丝丅() { }
+	private void 三丙丛丘丑且业一丈() { }
 
-	private void 丛与丞丅万丟万丟丄() { }
+	private void 丕丘丐丁丆万丏丁世(bool 东七七丙世不丙丑丗) { }
 
 }

@@ -8,7 +8,7 @@ internal class LobbyCraftCameraSettings : MonoBehaviour
 	private UIToggle _toggleHight; //Field offset: 0x28
 	[SerializeField]
 	private UIToggle _toggleLow; //Field offset: 0x30
-	private 三丂三丈丛东丛七丑 丕丙丄丙业丏丆丗丝; //Field offset: 0x38
+	private 丁丏丂下丗丞上丛三 丘下丙丁业丁丅且下; //Field offset: 0x38
 
 	public LobbyCraftCameraSettings() { }
 
@@ -16,12 +16,12 @@ internal class LobbyCraftCameraSettings : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 七上丅丛丌丄丁上丈() { }
+	private void 丂丞万七业三一三丒() { }
 
-	private void 丕世七丆丘丞万丟丛() { }
+	private void 丌丒丝万与丂丐丅丆() { }
 
-	private void 丛丏三一丑丘一丆丐(三丂三丈丛东丛七丑 丏丘丒丕丌丅与丒丙) { }
+	private void 东业丝丐丑不三且丅(丁丏丂下丗丞上丛三 丘丈三丑丆不业丅丒) { }
 
-	private void 丛丑万业丑东一东丏() { }
+	private void 丞丆丗丝丑万丒丂世() { }
 
 }

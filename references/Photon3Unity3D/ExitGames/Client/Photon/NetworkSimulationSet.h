@@ -28,7 +28,7 @@ inline constexpr std::array<Declaration, 60> declarations{{
     {"ExitGames.Client.Photon.NetworkSimulationSet.IncomingLag"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 30, -1},
     {"ExitGames.Client.Photon.NetworkSimulationSet.IncomingLag"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 31, -1},
     {"ExitGames.Client.Photon.NetworkSimulationSet"sv, "property"sv, "IncomingLossPercentage"sv, "public int IncomingLossPercentage"sv, ""sv, 34, -1},
-    {"ExitGames.Client.Photon.NetworkSimulationSet.IncomingLossPercentage"sv, "accessor"sv, "get"sv, "get { } //Length: 3212"sv, ""sv, 36, -1},
+    {"ExitGames.Client.Photon.NetworkSimulationSet.IncomingLossPercentage"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 36, -1},
     {"ExitGames.Client.Photon.NetworkSimulationSet.IncomingLossPercentage"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 37, -1},
     {"ExitGames.Client.Photon.NetworkSimulationSet"sv, "property"sv, "IsSimulationEnabled"sv, "protected private bool IsSimulationEnabled"sv, ""sv, 40, -1},
     {"ExitGames.Client.Photon.NetworkSimulationSet.IsSimulationEnabled"sv, "accessor"sv, "get"sv, "private get { } //Length: 7"sv, ""sv, 42, -1},

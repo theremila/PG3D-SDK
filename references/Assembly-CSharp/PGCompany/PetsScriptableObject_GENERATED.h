@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "IdToIndexJson"sv, "public string IdToIndexJson; //Field offset: 0x38"sv, "[HideInInspector] [SerializeField]"sv, 13, 56},
     {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "IndexToIdJson"sv, "public string IndexToIdJson; //Field offset: 0x40"sv, "[HideInInspector] [SerializeField]"sv, 16, 64},
     {"PGCompany.PetsScriptableObject_GENERATED"sv, "method"sv, "PetsScriptableObject_GENERATED"sv, "public PetsScriptableObject_GENERATED() { }"sv, ""sv, 18, -1},
-    {"PGCompany.PetsScriptableObject_GENERATED"sv, "method"sv, "丝万丝丗丟丙丆业丁"sv, "public void 丝万丝丗丟丙丆业丁() { }"sv, ""sv, 20, -1},
+    {"PGCompany.PetsScriptableObject_GENERATED"sv, "method"sv, "丑万丆丈丁丕丟丁丒"sv, "public void 丑万丆丈丁丕丟丁丒() { }"sv, ""sv, 20, -1},
 }};
 }

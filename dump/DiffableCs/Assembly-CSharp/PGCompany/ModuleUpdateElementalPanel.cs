@@ -3,7 +3,7 @@ namespace PGCompany;
 internal class ModuleUpdateElementalPanel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝不万丄万丝上七丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛业一丅丅丅且丘下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal class ModuleUpdateElementalPanel : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝不万丄万丝上七丁(int <>1__state) { }
+		public 丛业一丅丅丅且丘下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,9 +60,9 @@ internal class ModuleUpdateElementalPanel : MonoBehaviour
 	private OfferItemType _itemType; //Field offset: 0x54
 	[SerializeField]
 	private string _itemId; //Field offset: 0x58
-	private 丂七丙丟丛东丄丑丑 丆丁丞丟丏上不丟下; //Field offset: 0x60
-	private 丆东丛万七一丗与七 丈万丞丑万七专与下; //Field offset: 0xA0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0xA8
+	private 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0x60
+	private 丟七世丄一世一丘上 且专丆与丞丐业且丑; //Field offset: 0xA0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0xA8
 
 	public ModuleUpdateElementalPanel() { }
 
@@ -70,15 +70,15 @@ internal class ModuleUpdateElementalPanel : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丝不万丄万丝上七丁))]
+	[IteratorStateMachine(typeof(丛业一丅丅丅且丘下))]
 	private IEnumerator Start() { }
 
 	public void U_ChangeContainer() { }
 
 	public void U_GiveReward() { }
 
-	private void 上丞世丏丌丑丏丞且() { }
+	private void 七下丘专丐丕上丒上() { }
 
-	private void 丏三与丒世丙与丁丆() { }
+	private void 丝下丗丄业丅丙丟丘() { }
 
 }

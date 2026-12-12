@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"InGameGUIPart_Campaign_loop_break"sv, "method"sv, "InGameGUIPart_Campaign_loop_break"sv, "public InGameGUIPart_Campaign_loop_break() { }"sv, ""sv, 8, -1},
     {"InGameGUIPart_Campaign_loop_break"sv, "method"sv, "ActivateTargetsCount"sv, "public void ActivateTargetsCount() { }"sv, ""sv, 10, -1},
     {"InGameGUIPart_Campaign_loop_break"sv, "method"sv, "DeactivateTargetsCount"sv, "public void DeactivateTargetsCount() { }"sv, ""sv, 12, -1},
-    {"InGameGUIPart_Campaign_loop_break"sv, "method"sv, "SetTargets"sv, "public void SetTargets(int 丆东东万丟丁东丂丌) { }"sv, ""sv, 14, -1},
+    {"InGameGUIPart_Campaign_loop_break"sv, "method"sv, "SetTargets"sv, "public void SetTargets(int 丈丌丒万三丐一丂丅) { }"sv, ""sv, 14, -1},
 }};
 }

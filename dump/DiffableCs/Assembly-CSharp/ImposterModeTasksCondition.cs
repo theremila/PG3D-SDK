@@ -5,10 +5,10 @@ internal sealed class ImposterModeTasksCondition : BaseConditionEndRound
 
 	public ImposterModeTasksCondition() { }
 
-	private void 且丂丟丑丟丝丈东上() { }
+	internal virtual void 三丛丑丈丘世专丈下() { }
 
-	internal virtual void 且不丆丒丑一丑下丞() { }
+	private void 丌万万丌丑丘丅丝万() { }
 
-	internal virtual void 丘且专与丑丐丗业丏() { }
+	internal virtual void 丝丝丙万一丏丛丁世() { }
 
 }

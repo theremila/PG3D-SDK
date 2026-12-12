@@ -5,7 +5,7 @@ internal struct PlayerEffectSettings
 	[SerializeField]
 	internal string idEffect; //Field offset: 0x0
 	[SerializeField]
-	internal 丒丏三七业丈上丗丒 playerEffects; //Field offset: 0x8
+	internal 丞丄丁丏下丒丕一一 playerEffects; //Field offset: 0x8
 	[SerializeField]
 	internal float factor; //Field offset: 0xC
 	[SerializeField]

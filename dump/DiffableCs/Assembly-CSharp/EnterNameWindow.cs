@@ -2,28 +2,28 @@
 
 public class EnterNameWindow : MonoBehaviour
 {
-	private const string 万丒一与不丆与万丙; //Field offset: 0x0
+	private const string 丆世丂专专丟下丙三; //Field offset: 0x0
 	[SerializeField]
 	private UIInput _nameInput; //Field offset: 0x20
 	public GameObject characterError; //Field offset: 0x28
 	public GameObject tapToEditNickLabel; //Field offset: 0x30
 	public UIInput inputField; //Field offset: 0x38
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x40
-	private string 丘七丕世丞东专丝丕; //Field offset: 0x48
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x40
+	private string 丛丏东万专丗丐丐不; //Field offset: 0x48
 	[CompilerGenerated]
-	private TaskCompletionSource<String> <丑专下丁不丈丘丒丌>k__BackingField; //Field offset: 0x50
+	private TaskCompletionSource<String> <业丄丟丂丗丛丝不下>k__BackingField; //Field offset: 0x50
 
-	private TaskCompletionSource<String> 丏丞丂业丟三丈与丑
+	internal Task<String> 与丞丐丘且万丒丈丞
+	{
+		internal get { } //Length: 155
+	}
+
+	private TaskCompletionSource<String> 丏丘三下丝丂丄丅上
 	{
 		[CompilerGenerated]
 		private get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
-	}
-
-	internal Task<String> 丗丅丆丅东世丅与一
-	{
-		internal get { } //Length: 155
 	}
 
 	public EnterNameWindow() { }
@@ -38,20 +38,20 @@ public class EnterNameWindow : MonoBehaviour
 
 	public void U_Hide() { }
 
-	[CompilerGenerated]
-	private TaskCompletionSource<String> 七丂丌丙丐丕丕万丛() { }
+	internal static EnterNameWindow 丂三丁丗丘丛与下丁(Transform 不丘丗世丛丗丈不丏) { }
 
-	internal Task<String> 丅丑丙东丁丁丛丁丄() { }
+	internal void 丆三丟上丏丆丈丝且() { }
 
-	internal static EnterNameWindow 上业万丘丆业丑丝丝(Transform 三业丆丁丞下丒丌万) { }
-
-	internal void 下丄丅丞丁与与丟丈() { }
-
-	private void 丏丅丈万一七且丙东() { }
-
-	internal void 丘丂业丁丗丗丟丗丗() { }
+	private void 丈不丆不丑东不丕丁() { }
 
 	[CompilerGenerated]
-	private void 丘丆万七丟丕丙业丛(TaskCompletionSource<String> 丞丟丟上七丗不下丐) { }
+	private TaskCompletionSource<String> 丈世丅七丂丗世丂丛() { }
+
+	internal Task<String> 与丕丏专丄丏与丒丝() { }
+
+	internal void 丏丙业世三上三世一() { }
+
+	[CompilerGenerated]
+	private void 丒丈丑不丐丕丏三丁(TaskCompletionSource<String> 丞丟丙丅下万丒丙七) { }
 
 }

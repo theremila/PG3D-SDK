@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RealTime.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "RealTime"sv, "public class RealTime : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RealTime"sv, "property"sv, "丁三丒丏丒一上专丂"sv, "public static float 丁三丒丏丒一上专丂"sv, ""sv, 6, -1},
-    {"RealTime.丁三丒丏丒一上专丂"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 8, -1},
-    {"RealTime"sv, "property"sv, "与丒丘一丌不万万丘"sv, "public static float 与丒丘一丌不万万丘"sv, ""sv, 11, -1},
-    {"RealTime.与丒丘一丌不万万丘"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 13, -1},
+    {"RealTime"sv, "property"sv, "丏一丒上丛丝丏三丌"sv, "public static float 丏一丒上丛丝丏三丌"sv, ""sv, 6, -1},
+    {"RealTime.丏一丒上丛丝丏三丌"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 8, -1},
+    {"RealTime"sv, "property"sv, "东丌丏丁丆七丐七东"sv, "public static float 东丌丏丁丆七丐七东"sv, ""sv, 11, -1},
+    {"RealTime.东丌丏丁丆七丐七东"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 13, -1},
     {"RealTime"sv, "method"sv, "RealTime"sv, "public RealTime() { }"sv, ""sv, 16, -1},
     {"RealTime"sv, "method"sv, "get_deltaTime"sv, "public static float get_deltaTime() { }"sv, ""sv, 18, -1},
     {"RealTime"sv, "method"sv, "get_time"sv, "public static float get_time() { }"sv, ""sv, 20, -1},

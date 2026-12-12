@@ -4,7 +4,7 @@
 internal sealed class TextMeshCountdown : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七一丄丟丌业下丙下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世专专丌丟业丟丐不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class TextMeshCountdown : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七一丄丟丌业下丙下(int <>1__state) { }
+		public 世专专丌丟业丟丐不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,16 +46,16 @@ internal sealed class TextMeshCountdown : PGBehaviour
 	private float TimeInSeconds; //Field offset: 0x50
 	[SerializeField]
 	private bool isStartOnEnable; //Field offset: 0x54
-	private TextMesh 上丕专不万丐丝上下; //Field offset: 0x58
-	private Coroutine 丏专东丆世与专丞世; //Field offset: 0x60
+	private TextMesh 丅与丆上丛与万丄下; //Field offset: 0x58
+	private Coroutine 不丌三丞丑丆且业上; //Field offset: 0x60
 
 	public TextMeshCountdown() { }
 
 	private void Awake() { }
 
-	public void SetCountdown(float 与丒丘一丌不万万丘) { }
+	public void SetCountdown(float 丏一丒上丛丝丏三丌) { }
 
-	[IteratorStateMachine(typeof(七一丄丟丌业下丙下))]
-	private IEnumerator 丐丄世一与丌下丄三(float 与丒丘一丌不万万丘) { }
+	[IteratorStateMachine(typeof(世专专丌丟业丟丐不))]
+	private IEnumerator 不专三丅丝丅世丐专(float 丏一丒上丛丝丏三丌) { }
 
 }

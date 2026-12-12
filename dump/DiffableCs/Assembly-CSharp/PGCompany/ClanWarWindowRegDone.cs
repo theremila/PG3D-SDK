@@ -4,7 +4,7 @@ internal sealed class ClanWarWindowRegDone : PGBehaviour
 {
 	[SerializeField]
 	private TimerUI _timer; //Field offset: 0x50
-	private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x58
+	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x58
 
 	public ClanWarWindowRegDone() { }
 
@@ -14,6 +14,6 @@ internal sealed class ClanWarWindowRegDone : PGBehaviour
 
 	public void U_Close() { }
 
-	internal void 丙一丈丞上万丑业丝(int 丈专七丟丐下丐丛丑) { }
+	internal void 世丅专与且万丌丗七(int 七不专不下丂万且且) { }
 
 }

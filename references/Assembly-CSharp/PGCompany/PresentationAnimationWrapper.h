@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PresentationAnimationWrapper.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany"sv, "class"sv, "PresentationAnimationWrapper"sv, "public sealed class PresentationAnimationWrapper : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.PresentationAnimationWrapper"sv, "field"sv, "丒丆丒下上且丟一丅"sv, "internal Action 丒丆丒下上且丟一丅; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.PresentationAnimationWrapper"sv, "field"sv, "丕丟丒丗丏丏丝丂三"sv, "internal Action 丕丟丒丗丏丏丝丂三; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"PGCompany.PresentationAnimationWrapper"sv, "method"sv, "PresentationAnimationWrapper"sv, "public PresentationAnimationWrapper() { }"sv, ""sv, 7, -1},
     {"PGCompany.PresentationAnimationWrapper"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 9, -1},
     {"PGCompany.PresentationAnimationWrapper"sv, "method"sv, "PresentationEndAnimationEvent"sv, "public void PresentationEndAnimationEvent() { }"sv, ""sv, 11, -1},

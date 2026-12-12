@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FortDefenceAlienGravitronController"sv, "field"sv, "teleportDistance"sv, "public float teleportDistance; //Field offset: 0xF8"sv, ""sv, 5, 248},
     {"FortDefenceAlienGravitronController"sv, "method"sv, "FortDefenceAlienGravitronController"sv, "public FortDefenceAlienGravitronController() { }"sv, ""sv, 7, -1},
     {"FortDefenceAlienGravitronController"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 9, -1},
-    {"FortDefenceAlienGravitronController"sv, "method"sv, "丏丑丟东丄三万专三"sv, "private void 丏丑丟东丄三万专三() { }"sv, ""sv, 11, -1},
-    {"FortDefenceAlienGravitronController"sv, "method"sv, "世万丁丛丈丅与三不"sv, "private void 世万丁丛丈丅与三不() { }"sv, ""sv, 13, -1},
+    {"FortDefenceAlienGravitronController"sv, "method"sv, "丆丁丘丛与丞丂丞丆"sv, "private void 丆丁丘丛与丞丂丞丆() { }"sv, ""sv, 11, -1},
+    {"FortDefenceAlienGravitronController"sv, "method"sv, "丞丗下世专三丞不丌"sv, "private void 丞丗下世专三丞不丌() { }"sv, ""sv, 13, -1},
 }};
 }

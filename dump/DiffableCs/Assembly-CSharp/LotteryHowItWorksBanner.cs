@@ -3,15 +3,15 @@
 internal sealed class LotteryHowItWorksBanner : BannerWindow
 {
 
-	internal static bool 万丂丆丒丐万丅丗丘
+	internal static bool 专三上不丐三丗丈与
 	{
 		internal get { } //Length: 157
 	}
 
 	public LotteryHowItWorksBanner() { }
 
-	internal static bool 丄丙丅且丞丄丂业丂() { }
+	internal static void 丁丄丟丅世丂丄七丛() { }
 
-	internal static void 不丅三丘一不丏丏不() { }
+	internal static bool 世丞丟业丑三丗丕业() { }
 
 }

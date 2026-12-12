@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_b6ea8047b69a2f8818ae {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ContextMenuBase.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {""sv, "class"sv, "ContextMenuBase"sv, "public class ContextMenuBase : MonoBehaviour, 下丘上丆丙东丟三丐"sv, ""sv, 3, -1},
-    {"ContextMenuBase"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {""sv, "class"sv, "ContextMenuBase"sv, "public class ContextMenuBase : MonoBehaviour, 丁三三丕丟丐三一丙"sv, ""sv, 3, -1},
+    {"ContextMenuBase"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ContextMenuBase"sv, "field"sv, "MenuItems"sv, "public List<ContextMenuItemBase> MenuItems; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ContextMenuBase"sv, "field"sv, "Pointer"sv, "public Transform Pointer; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ContextMenuBase"sv, "method"sv, "ContextMenuBase"sv, "public ContextMenuBase() { }"sv, ""sv, 9, -1},
     {"ContextMenuBase"sv, "method"sv, "Close"sv, "public override void Close() { }"sv, ""sv, 11, -1},
     {"ContextMenuBase"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 13, -1},
     {"ContextMenuBase"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 15, -1},
-    {"ContextMenuBase"sv, "method"sv, "OnInteractWithItem"sv, "public override void OnInteractWithItem(丙丅丈东丘且上丁丛 与七东丟丄下丝丅丘) { }"sv, ""sv, 17, -1},
-    {"ContextMenuBase"sv, "method"sv, "Show"sv, "public override void Show(Transform 下丑丞丛丛丏世丐丆, Vector3 丑丌且丆丛丞与丌丒) { }"sv, ""sv, 19, -1},
-    {"ContextMenuBase"sv, "method"sv, "万与丟丌丕三丈世丑"sv, "protected override void 万与丟丌丕三丈世丑(丙丅丈东丘且上丁丛 与七东丟丄下丝丅丘) { }"sv, ""sv, 21, -1},
+    {"ContextMenuBase"sv, "method"sv, "OnInteractWithItem"sv, "public override void OnInteractWithItem(丗专专丂丒不丟不丁 业丟业丐一丕丘业丝) { }"sv, ""sv, 17, -1},
+    {"ContextMenuBase"sv, "method"sv, "Show"sv, "public override void Show(Transform 上世业且丁丝且丆丘, Vector3 丅丞丗丄不丙丞上一) { }"sv, ""sv, 19, -1},
+    {"ContextMenuBase"sv, "method"sv, "与丅东下丞上业丕丒"sv, "protected override void 与丅东下丞上业丕丒(丗专专丂丒不丟不丁 业丟业丐一丕丘业丝) { }"sv, ""sv, 21, -1},
 }};
 }

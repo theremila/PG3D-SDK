@@ -30,15 +30,15 @@ internal sealed class MainMenuGooglePlayGamesButtonController : MonoBehaviour
 
 	private void Start() { }
 
-	private void 七万丝一一东丝与丈() { }
+	private void 一上世丙下下丝不丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 万与丙丘丛丘世丈丏(bool 丐七业与丒丏且三不) { }
+	private void 丂丕七丞世三上万丂(bool 且丙丆一丑不丙三丈) { }
 
-	private void 下丈世丕一丘丑丗专(object 丂且一丙丅丄丆丕下, 丝丝专世丑与丘万且 三丆专丒丆丙丗丕上) { }
+	private void 丌丟丈丗丟上丝丝一() { }
+
+	private void 不丏东丙与世与丗与(object 丑丝东不且丂七且丞, 丙丐不丅丗丏一一一 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	private void 丑丟上丂一且丆丄东(bool 一丕业丏丟丙丌一世) { }
-
-	private void 丝丗丑丆丘下丂丝丝(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 业一丟一丘丐丄丅丑(bool 丆与且专专丆丟丑丅) { }
 
 }

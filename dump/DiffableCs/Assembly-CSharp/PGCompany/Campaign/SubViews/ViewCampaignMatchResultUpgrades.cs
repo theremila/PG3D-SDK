@@ -1,8 +1,8 @@
 namespace PGCompany.Campaign.SubViews;
 
-internal class ViewCampaignMatchResultUpgrades : ViewComponent<丝三丛丑丘丛丌不七>
+internal class ViewCampaignMatchResultUpgrades : ViewComponent<且上丌丄世业专东丈>
 {
-	private 丄丐丈丄三业与丁上<丆业丄业丆丘丟丈专> 业丏丐丆丆丄丘丝丌; //Field offset: 0x30
+	private 丕七丄不世丛丁丁丁<丟丆丞丕丝上丅业丈> 丅丐丅丕丒丈丟下业; //Field offset: 0x30
 
 	public ViewCampaignMatchResultUpgrades() { }
 
@@ -10,12 +10,12 @@ internal class ViewCampaignMatchResultUpgrades : ViewComponent<丝三丛丑丘�
 
 	private void OnDestroy() { }
 
-	protected virtual void 一专丘东且丁丕丗丛() { }
+	private void 丁三丁丘丈一业万与() { }
 
-	private void 丅丛丗不专与东世丈() { }
+	private void 与丂丏丝一不丑七世(丟丆丞丕丝上丅业丈 丕世上丌丆丌丑丆且) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 与七东丞丐不且丕与(丆业丄业丆丘丟丈专 且丄丐丄丒丌东丙万) { }
+	protected virtual void 丒世丕丞丛丂三丒丆() { }
 
 }

@@ -7,23 +7,27 @@
 namespace pg3d::sdk_reference::file_d06c8db506c1cd65bbcd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/USPViewComponentLootBoxWithCharacter.cs"sv;
-inline constexpr std::array<Declaration, 17> declarations{{
+inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "USPViewComponentLootBoxWithCharacter"sv, "internal sealed class USPViewComponentLootBoxWithCharacter : USPViewComponentLootBox"sv, ""sv, 3, -1},
     {"USPViewComponentLootBoxWithCharacter"sv, "field"sv, "shootButtonUI"sv, "private GameObject shootButtonUI; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
     {"USPViewComponentLootBoxWithCharacter"sv, "field"sv, "_character"sv, "private StoreCharacterHelper _character; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"USPViewComponentLootBoxWithCharacter"sv, "field"sv, "itemSelector"sv, "private LoopedScrollItemSelector itemSelector; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"USPViewComponentLootBoxWithCharacter"sv, "field"sv, "disableOnShowInfo"sv, "private List<GameObject> disableOnShowInfo; //Field offset: 0x88"sv, "[SerializeField]"sv, 12, 136},
-    {"USPViewComponentLootBoxWithCharacter"sv, "field"sv, "东专丞丕丙丘丟丄丟"sv, "private 丆东丛万七一丗与七 东专丞丕丙丘丟丄丟; //Field offset: 0x90"sv, ""sv, 13, 144},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "USPViewComponentLootBoxWithCharacter"sv, "public USPViewComponentLootBoxWithCharacter() { }"sv, ""sv, 15, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 21, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丑业丂且丐丌丏丌丛"sv, "private void 丑业丂且丐丌丏丌丛() { }"sv, ""sv, 23, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丗丕丗丂一丅丏丌专"sv, "private void 丗丕丗丂一丅丏丌专() { }"sv, ""sv, 25, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丕丒七丞丂东丞丑与"sv, "private void 丕丒七丞丂东丞丑与() { }"sv, ""sv, 27, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈, 丂七丙丟丛东丄丑丑 世世丈下丆丟丆业下) { }"sv, ""sv, 29, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "业万丙丌丁上丄业丒"sv, "private void 业万丙丌丁上丄业丒() { }"sv, ""sv, 31, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丛丆丁丗上三与万世"sv, "private void 丛丆丁丗上三与万世() { }"sv, ""sv, 33, -1},
-    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "东下丘丑丘丄丈丐丄"sv, "internal void 东下丘丑丘丄丈丐丄() { }"sv, ""sv, 35, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "field"sv, "与丛七丝丅专丂丗丒"sv, "private 丟七世丄一世一丘上 与丛七丝丅专丂丗丒; //Field offset: 0x90"sv, ""sv, 13, 144},
+    {"USPViewComponentLootBoxWithCharacter"sv, "field"sv, "丞丐丘丕丁下东丁丘"sv, "private Coroutine 丞丐丘丕丁下东丁丘; //Field offset: 0x98"sv, ""sv, 14, 152},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "USPViewComponentLootBoxWithCharacter"sv, "public USPViewComponentLootBoxWithCharacter() { }"sv, ""sv, 16, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 18, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 20, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 24, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丆丂不丄丏丞丑上且"sv, "internal static bool 丆丂不丄丏丞丑上且(object 丘丁丌丟专丝业丙丒, object 丁丟世三丒且东丛世) { }"sv, ""sv, 26, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丌上一丕七丂丈丟丒"sv, "private void 丌上一丕七丂丈丟丒() { }"sv, ""sv, 28, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丐丆丒专丛丙丏东丕"sv, "private void 丐丆丒专丛丙丏东丕() { }"sv, ""sv, 30, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丕七下七丌三丌丘丆"sv, "internal void 丕七下七丌三丌丘丆() { }"sv, ""sv, 32, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, 上丕丂业丈丐七丆上 丙一下丒丗万一三丐) { }"sv, ""sv, 34, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "业丐丙下丌业业与丈"sv, "private void 业丐丙下丌业业与丈() { }"sv, ""sv, 36, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "业世业一下丞一三丆"sv, "private void 业世业一下丞一三丆() { }"sv, ""sv, 38, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丛丈七丝上一丆丛东"sv, "private void 丛丈七丝上一丆丛东() { }"sv, ""sv, 40, -1},
+    {"USPViewComponentLootBoxWithCharacter"sv, "method"sv, "丛不业丑丒丛丈丛丟"sv, "internal void 丛不业丑丒丛丈丛丟() { }"sv, ""sv, 42, -1},
 }};
 }

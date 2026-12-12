@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AudioSourcesManager.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "AudioSourcesManager"sv, "internal sealed class AudioSourcesManager : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AudioSourcesManager"sv, "field"sv, "丂三不丙上丒丂丗丞"sv, "private Dictionary<AudioSourseOnOff, Single> 丂三不丙上丒丂丗丞; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"AudioSourcesManager"sv, "field"sv, "万丛业七下丝与丝丟"sv, "private HashSet<AudioSource> 万丛业七下丝与丝丟; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"AudioSourcesManager"sv, "field"sv, "不东业丆丘丛世丑丅"sv, "private List<AudioSourseOnOff> 不东业丆丘丛世丑丅; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"AudioSourcesManager"sv, "field"sv, "丛万世丑丙丟下三不"sv, "private bool 丛万世丑丙丟下三不; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"AudioSourcesManager"sv, "field"sv, "丅丏丛丄丕七丏且东"sv, "private Vector3 丅丏丛丄丕七丏且东; //Field offset: 0x3C"sv, ""sv, 9, 60},
+    {"AudioSourcesManager"sv, "field"sv, "丘专丟七东丞丛丟丂"sv, "private Dictionary<AudioSourseOnOff, Single> 丘专丟七东丞丛丟丂; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AudioSourcesManager"sv, "field"sv, "丗丑丗丗七一丁专上"sv, "private HashSet<AudioSource> 丗丑丗丗七一丁专上; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"AudioSourcesManager"sv, "field"sv, "万丈上丟丙万业丕万"sv, "private List<AudioSourseOnOff> 万丈上丟丙万业丕万; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"AudioSourcesManager"sv, "field"sv, "丕丘三丝丘下丒且丟"sv, "private bool 丕丘三丝丘下丒且丟; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"AudioSourcesManager"sv, "field"sv, "丏丁世丈且东专丗丒"sv, "private Vector3 丏丁世丈且东专丗丒; //Field offset: 0x3C"sv, ""sv, 9, 60},
     {"AudioSourcesManager"sv, "method"sv, "AudioSourcesManager"sv, "public AudioSourcesManager() { }"sv, ""sv, 11, -1},
     {"AudioSourcesManager"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
     {"AudioSourcesManager"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"AudioSourcesManager"sv, "method"sv, "三丞丈丅专且丒丌专"sv, "private void 三丞丈丅专且丒丌专(AudioSourseOnOff 丌丞丞东一万丕丄丝, float 丁丕丘世丐专世丁三, Vector3 丛丕业不丙丅丗丒丄) { }"sv, ""sv, 17, -1},
-    {"AudioSourcesManager"sv, "method"sv, "丗丘丌丏丛丏丌与丐"sv, "internal void 丗丘丌丏丛丏丌与丐(AudioSourseOnOff 丌与上丆专丅丆丒三) { }"sv, ""sv, 19, -1},
-    {"AudioSourcesManager"sv, "method"sv, "丘丆丈万三万丒丌下"sv, "internal void 丘丆丈万三万丒丌下(AudioSourseOnOff 丌与上丆专丅丆丒三) { }"sv, ""sv, 21, -1},
+    {"AudioSourcesManager"sv, "method"sv, "万业丙下下且世丆东"sv, "private void 万业丙下下且世丆东(AudioSourseOnOff 业下世丗丝丛丏丈上, float 万丌不丏丟与不丐丞, Vector3 丑丝丆丅东丙丙丂丗) { }"sv, ""sv, 17, -1},
+    {"AudioSourcesManager"sv, "method"sv, "丗丑丞下上丆且丂三"sv, "internal void 丗丑丞下上丆且丂三(AudioSourseOnOff 专丞三丆且丘丕丙世) { }"sv, ""sv, 19, -1},
+    {"AudioSourcesManager"sv, "method"sv, "且丝丘丁丆世丁三下"sv, "internal void 且丝丘丁丆世丁三下(AudioSourseOnOff 专丞三丆且丘丕丙世) { }"sv, ""sv, 21, -1},
 }};
 }

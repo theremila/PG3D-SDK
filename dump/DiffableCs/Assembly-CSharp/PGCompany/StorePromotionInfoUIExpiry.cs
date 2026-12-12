@@ -6,13 +6,13 @@ internal sealed class StorePromotionInfoUIExpiry : StorePromotionInfoUI
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丝万专丙丈上丏丞上> <>9__3_0; //Field offset: 0x8
+		public static Predicate<丟丕丆丑丞丏世丂万> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丒业丅丑且丌下七丙(丝万专丙丈上丏丞上 p) { }
+		internal bool 丁丁上丑丐东东不专(丟丕丆丑丞丏世丂万 p) { }
 
 	}
 
@@ -23,8 +23,8 @@ internal sealed class StorePromotionInfoUIExpiry : StorePromotionInfoUI
 
 	public StorePromotionInfoUIExpiry() { }
 
-	protected virtual void 三丄丕丟丕三业丞丝() { }
+	private void 一东丛不业丅丐丗丄() { }
 
-	private void 且与丙与业且专一丟() { }
+	protected virtual void 丒丁万丄与丕一专丆() { }
 
 }

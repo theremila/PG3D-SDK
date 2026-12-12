@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public class Base_BuildingUI : PGBehaviour, 三一丈七东丆丙丟丞
+public class Base_BuildingUI : PGBehaviour, 丞且世东丟世万丒东
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -17,27 +17,27 @@ public class Base_BuildingUI : PGBehaviour, 三一丈七东丆丙丟丞
 
 		public <>c() { }
 
-		internal void 一专不丅专丝丕丛世(GameObject x) { }
+		internal void 一丝一丟丂丟丝与且(GameObject x) { }
 
-		internal void 丆下丝与丛上东丆丑(GameObject x) { }
+		internal void 丄丅东不七丗丝三万(GameObject x) { }
 
-		internal void 丌丝世丌且丙丄三丆(GameObject x) { }
+		internal void 下世业丅世丌丌且丙(GameObject x) { }
 
-		internal void 专东丈丆且东丁下丟(GameObject x) { }
+		internal void 专丌世世不丒丁且丅(GameObject x) { }
 
-		internal void 且丌与丅与丅丘东丟(GameObject x) { }
+		internal void 丙业万丞东丕丈东世(GameObject x) { }
 
-		internal void 丙丘业七丁七下一丞(GameObject x) { }
+		internal void 丞三业七丂世丕一世(GameObject x) { }
 
 	}
 
 	public static Base_BuildingUI instance; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 万不丗业丅丅丏丁丄; //Field offset: 0x50
+	private Action 丘东丂与丟专丟丄三; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 一丂世丂丑且三专丗; //Field offset: 0x58
+	private Action 不专三丟万丞一丅丄; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 东丌下一一丒丙丕丝; //Field offset: 0x60
+	private Action 丕丏东丁丆专东丛且; //Field offset: 0x60
 	public string supercategory; //Field offset: 0x68
 	[SerializeField]
 	private Transform holder; //Field offset: 0x70
@@ -75,9 +75,9 @@ public class Base_BuildingUI : PGBehaviour, 三一丈七东丆丙丟丞
 	public GameObject cameraObject; //Field offset: 0x140
 	[SerializeField]
 	private List<GameObject> devUI; //Field offset: 0x148
-	private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x150
+	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x150
 
-	internal event Action 一丂世丂丑且三专丗
+	internal event Action 不专三丟万丞一丅丄
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -85,7 +85,7 @@ public class Base_BuildingUI : PGBehaviour, 三一丈七东丆丙丟丞
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 万不丗业丅丅丏丁丄
+	internal event Action 丕丏东丁丆专东丛且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -93,7 +93,7 @@ public class Base_BuildingUI : PGBehaviour, 三一丈七东丆丙丟丞
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 东丌下一一丒丙丕丝
+	internal event Action 丘东丂与丟专丟丄三
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -111,7 +111,7 @@ public class Base_BuildingUI : PGBehaviour, 三一丈七东丆丙丟丞
 
 	public override float GetDelayTurnOff() { }
 
-	public override void GoToStore(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override void GoToStore(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
 	public override bool IsEnabledLobbyCamera() { }
 
@@ -141,46 +141,46 @@ public class Base_BuildingUI : PGBehaviour, 三一丈七东丆丙丟丞
 
 	protected override void Update() { }
 
-	protected override void 丄丑丂专下丅丈丄丐() { }
+	[CompilerGenerated]
+	internal void 丁丈三丒丄丏万世丒(Action 丞丟丙丅下万丒丙七) { }
+
+	internal override void 丂三丁丗丘丛与下丁(PlaceableItemSettings 万丙且丕丑丛丕下下) { }
+
+	internal override void 丂三丁丗丘丛与下丁(string 丗一专丁不丘下丞东 = "", string 丝丞丌上丟丏丁一丂 = "", string 万丙且丕丑丛丕下下 = "") { }
+
+	protected override void 七丌下一丞丟一丆丒() { }
+
+	protected override void 七丐丒丂业丗丅丆丐() { }
+
+	internal void 丅丂丙丟丑丈上丛七(bool 丟三丘且丅专东丒丙 = false) { }
+
+	private void 万丅世丐专丄不七世() { }
+
+	protected override void 万丏丝丐丕丐丈丅丁() { }
+
+	private void 三且丒上丛丁丕业万() { }
 
 	[CompilerGenerated]
-	internal void 丄世丒丈丈世与与专(Action 丞丟丟上七丗不下丐) { }
+	internal void 下丌丝丙七丅东万丁(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 万与丑丒业丐丈丅丁(Action 丞丟丟上七丗不下丐) { }
+	internal void 丌丏上丄不三丘下丙(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 万丒丕东上丐且丏专(Action 丞丟丟上七丗不下丐) { }
+	internal void 丑且丗丂丈万丞丂世(Action 丞丟丙丅下万丒丙七) { }
 
-	internal override void 上业万丘丆业丑丝丝(string 丛丄丏丛丟丐不丞丐 = "", string 万上丕丞丒万丑丘业 = "", string 世丅丐丆丘业丂丒丂 = "") { }
-
-	internal override void 上业万丘丆业丑丝丝(PlaceableItemSettings 世丅丐丆丘业丂丒丂) { }
+	private void 丕丅丅上丏丘丝七丌() { }
 
 	[CompilerGenerated]
-	internal void 下上丝丟丗丙三丏不(Action 丞丟丟上七丗不下丐) { }
+	internal void 丙七丁丟丄丏丈丅上(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丌丌且东丌且丗七专(bool 不丒世三丟三丞专丐 = false) { }
+	private void 丙丅丟丆丕丒丒丈万() { }
 
-	private void 丌丟丛专丙七三丁且() { }
-
-	protected override void 丏丁万与丁三丆丘丒() { }
-
-	private void 丑丈万业丁世上丗丒() { }
-
-	private void 丒世丏丂七丆丑丈东() { }
-
-	internal void 丛丂上三丟不世丏丘(bool 不丒世三丟三丞专丐 = false) { }
-
-	private void 丛丌丌丙且丄丝东丁() { }
+	protected override void 丛不业丑丒丛丈丛丟() { }
 
 	[CompilerGenerated]
-	internal void 东丅丒三万丐不丞万(Action 丞丟丟上七丗不下丐) { }
+	internal void 丟丁丄丘丕丟业丐丞(Action 丞丟丙丅下万丒丙七) { }
 
-	protected override void 东丆上三丅与丟丘且() { }
-
-	protected override void 东下丘丑丘丄丈丐丄() { }
-
-	[CompilerGenerated]
-	internal void 丞下丟丈万世丒丞丙(Action 丞丟丟上七丗不下丐) { }
+	internal void 丟丏丑丕三东丘一下(bool 丟三丘且丅专东丒丙 = false) { }
 
 }

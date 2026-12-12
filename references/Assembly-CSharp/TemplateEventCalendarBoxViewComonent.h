@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "TemplateEventCalendarBoxViewComonent"sv, "internal sealed class TemplateEventCalendarBoxViewComonent : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventCalendarBoxViewComonent"sv, "field"sv, "dayLabels"sv, "private List<TextMesh> dayLabels; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
     {"TemplateEventCalendarBoxViewComonent"sv, "method"sv, "TemplateEventCalendarBoxViewComonent"sv, "public TemplateEventCalendarBoxViewComonent() { }"sv, ""sv, 8, -1},
-    {"TemplateEventCalendarBoxViewComonent"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 10, -1},
+    {"TemplateEventCalendarBoxViewComonent"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 10, -1},
 }};
 }

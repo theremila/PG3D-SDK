@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"FonTableRanksController"sv, "field"sv, "countPlace"sv, "public UILabel countPlace; //Field offset: 0x88"sv, ""sv, 18, 136},
     {"FonTableRanksController"sv, "field"sv, "undrheadLabels"sv, "public UILabel[] undrheadLabels; //Field offset: 0x90"sv, ""sv, 19, 144},
     {"FonTableRanksController"sv, "method"sv, "FonTableRanksController"sv, "public FonTableRanksController() { }"sv, ""sv, 21, -1},
-    {"FonTableRanksController"sv, "method"sv, "SetCommand"sv, "public void SetCommand(int 丛下三专不丝七丌丐) { }"sv, ""sv, 23, -1},
+    {"FonTableRanksController"sv, "method"sv, "SetCommand"sv, "public void SetCommand(int 且丑丆一与丆丗且七) { }"sv, ""sv, 23, -1},
     {"FonTableRanksController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 25, -1},
     {"FonTableRanksController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 27, -1},
 }};

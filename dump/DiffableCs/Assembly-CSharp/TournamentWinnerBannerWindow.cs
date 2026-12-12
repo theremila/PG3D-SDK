@@ -17,22 +17,22 @@ public class TournamentWinnerBannerWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 七不丅专丘丕丛丆东(GameObject o) { }
+		internal void 万丈且丅世丁与丗业(GameObject o) { }
 
-		internal void 丆与丐丏上东且三丁(TextGroup t) { }
+		internal void 万不东丒七万世丝丏(TextGroup t) { }
 
-		internal void 丏丈丗且丘丌丂丝丟(GameObject o) { }
+		internal void 下丗上一不下世丕与(TextGroup t) { }
 
-		internal void 专丁丈专东丙丗丆丝(GameObject o) { }
+		internal void 且丁东丗东丏业世东(GameObject o) { }
 
-		internal void 丛丐丗世丅丁丑万与(GameObject o) { }
+		internal void 丕丅丄丆丛丟上丐丗(GameObject o) { }
 
-		internal void 丟丛丞上上业业丗与(TextGroup t) { }
+		internal void 业丆丅丞丟丄丛丗七(GameObject o) { }
 
 	}
 
-	private static readonly 且丁丁丐不下万丑一 丘丅丂业丏业丌丕丐; //Field offset: 0x0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A0
+	private static readonly 丒万专丁丛丈丕丟丈 世丌与丕丞七丂不丈; //Field offset: 0x0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0
 	[SerializeField]
 	private GameObject _coinsIconObj; //Field offset: 0x1A8
 	[SerializeField]
@@ -42,7 +42,7 @@ public class TournamentWinnerBannerWindow : BannerWindow
 	[SerializeField]
 	private TextGroup _RewardGemsTextGroup; //Field offset: 0x1C0
 
-	internal static bool 与丒丅丐丝丟不专专
+	internal static bool 丄丑三丄丌丐丝丌且
 	{
 		internal get { } //Length: 111
 		internal set { } //Length: 120
@@ -62,8 +62,8 @@ public class TournamentWinnerBannerWindow : BannerWindow
 
 	public virtual void Show() { }
 
-	internal static bool 丏丗不丘丒丕丒专丛() { }
+	internal static bool 丈丙丘万丌东丑丛丝() { }
 
-	internal static void 丕丄丑丟上世丛丞丗(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丕丛与且万丌丘一世(bool 丞丟丙丅下万丒丙七) { }
 
 }

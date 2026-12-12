@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"BattleRoyaleSquadUI"sv, "method"sv, "BattleRoyaleSquadUI"sv, "public BattleRoyaleSquadUI() { }"sv, ""sv, 11, -1},
     {"BattleRoyaleSquadUI"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"BattleRoyaleSquadUI"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"BattleRoyaleSquadUI"sv, "method"sv, "丆万丄丏丁下下东与"sv, "private void 丆万丄丏丁下下东与() { }"sv, ""sv, 17, -1},
+    {"BattleRoyaleSquadUI"sv, "method"sv, "世丞丅丈丄不丝世丁"sv, "private void 世丞丅丈丄不丝世丁() { }"sv, ""sv, 17, -1},
 }};
 }

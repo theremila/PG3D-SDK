@@ -3,7 +3,7 @@
 [AddComponentMenu("NJG MiniMap/NGUI/Interaction/Tooltip")]
 public class UICustomTooltip : MonoBehaviour
 {
-	private static UICustomTooltip 丏丙丗丝下三一与上; //Field offset: 0x0
+	private static UICustomTooltip 丒丝丄东下丘丞丄丝; //Field offset: 0x0
 	public Camera uiCamera; //Field offset: 0x20
 	public UILabel text; //Field offset: 0x28
 	public UISprite background; //Field offset: 0x30
@@ -12,12 +12,12 @@ public class UICustomTooltip : MonoBehaviour
 	public bool followMousePosition; //Field offset: 0x3D
 	public Vector2 backgroundPadding; //Field offset: 0x40
 	public Vector2 positionOffset; //Field offset: 0x48
-	private Transform 七丘七丘丁丁专丄七; //Field offset: 0x50
-	private float 丞丏丝专三丁一丕下; //Field offset: 0x58
-	private float 丄下一上丘丟与丟与; //Field offset: 0x5C
-	private Vector3 业丟丑丌丈丑丏丈业; //Field offset: 0x60
-	private Vector3 丂丅与七且万丞不业; //Field offset: 0x6C
-	private UIWidget[] 丒一一丈上丁专丝不; //Field offset: 0x78
+	private Transform 七三业专丙丄丝上丈; //Field offset: 0x50
+	private float 不七七万丗专丁三世; //Field offset: 0x58
+	private float 且七丟且丆丛不丐万; //Field offset: 0x5C
+	private Vector3 丂业世丙丆丐丙丞业; //Field offset: 0x60
+	private Vector3 丙丙丅丄一丝业丆丅; //Field offset: 0x6C
+	private UIWidget[] 丛丕丆东丁丅三不丂; //Field offset: 0x78
 
 	public UICustomTooltip() { }
 
@@ -27,18 +27,18 @@ public class UICustomTooltip : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public static void Show(string 丅丞万不丈丙丌丛丘) { }
+	public static void Show(string 东丁万丂东丅丛丑且) { }
 
-	public static void Show(string 丅丞万不丈丙丌丛丘, Color 下三东上丆三丘丟丈) { }
+	public static void Show(string 东丁万丂东丅丛丑且, Color 丘东专丑七丗丌业世) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丌丆丗丒丆丘不且与() { }
+	private void 万与丏专上且丐丗丁() { }
 
-	private void 丘三七丂丝丘与丛丅(float 世丑业丄东丁世丙丕) { }
+	private void 与下上丐丁上七不三(string 丙万七丅与丄一丝丞, Color 丘一丙丑不丒丏下丗) { }
 
-	private void 东丆业万丅与专不丕(string 且丒丒且丛丐丈丘不, Color 丂丅世丌东业丟七丌) { }
+	private void 专世业丗丏世丐丟丞(float 丟不丏丐三丈丏不业) { }
 
 }

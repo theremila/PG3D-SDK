@@ -8,27 +8,27 @@ internal sealed class ScrollSwiper : PGBehaviour
 	private MyLittleScroller scroller; //Field offset: 0x58
 	[SerializeField]
 	private Transform center; //Field offset: 0x60
-	private Transform 丕丘上丞不丗丙丂丕; //Field offset: 0x68
+	private Transform 七丂丕丘丁丄下与丗; //Field offset: 0x68
 
-	internal Transform 丂专丒业丒丑丟丑上
+	internal Transform 下下不丄三丐丟丘不
 	{
 		internal get { } //Length: 5
 	}
 
 	public ScrollSwiper() { }
 
-	internal List<Transform> 一丘丘丂一丙业丘丅() { }
+	internal Transform 七丐上业丛丞丒丕丞() { }
 
-	internal Transform 一丝丗丕业丗丈丗丕() { }
+	internal List<Transform> 丅丐且上丈丘丑且丕() { }
 
-	internal Transform 丂上丙且万专丒丟东() { }
+	internal void 丏万东三丒与丏丝业(bool 七且丞丂丁丑丙丝丘 = true) { }
 
-	internal int 不丂丐丕万专七丒丈() { }
+	internal Transform 丒世丒丙三三丐一丌() { }
 
-	internal void 不七业丟上丞丈下丝(bool 万丑丘丂与丄丝丐丛 = true) { }
+	internal void 且三丞丆东丈丄丑丟(Transform 上世业且丁丝且丆丘, bool 七且丞丂丁丑丙丝丘 = true) { }
 
-	internal void 业与丄丝丂丑丈业万(Transform 下丑丞丛丛丏世丐丆, bool 万丑丘丂与丄丝丐丛 = true) { }
+	internal void 世专万业不丝丕三丌(bool 七且丞丂丁丑丙丝丘 = true) { }
 
-	internal void 东丁专丏与专世丁业(bool 万丑丘丂与丄丝丐丛 = true) { }
+	internal int 丛与丒丒丌世万万丏() { }
 
 }

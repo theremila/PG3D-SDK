@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExtractionSecret.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ExtractionSecret"sv, "internal sealed class ExtractionSecret : PGBehaviour"sv, ""sv, 3, -1},
-    {"ExtractionSecret"sv, "field"sv, "丕丈丑丝丄与丄上丕"sv, "private bool 丕丈丑丝丄与丄上丕; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ExtractionSecret"sv, "field"sv, "丅丞业东世丝丙且世"sv, "private bool 丅丞业东世丝丙且世; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"ExtractionSecret"sv, "method"sv, "ExtractionSecret"sv, "public ExtractionSecret() { }"sv, ""sv, 7, -1},
     {"ExtractionSecret"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 9, -1},
     {"ExtractionSecret"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},

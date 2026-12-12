@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.GiftUniversalRewardShower"sv, "field"sv, "_delayForUniversalRewardWindow"sv, "private float _delayForUniversalRewardWindow; //Field offset: 0x64"sv, "[SerializeField]"sv, 12, 100},
     {"PGCompany.GiftUniversalRewardShower"sv, "method"sv, "GiftUniversalRewardShower"sv, "public GiftUniversalRewardShower() { }"sv, ""sv, 14, -1},
     {"PGCompany.GiftUniversalRewardShower"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"PGCompany.GiftUniversalRewardShower"sv, "method"sv, "丆丝一丆丘丞七专上"sv, "private void 丆丝一丆丘丞七专上() { }"sv, ""sv, 18, -1},
-    {"PGCompany.GiftUniversalRewardShower"sv, "method"sv, "丟丕丗丟丞丄丐丗与"sv, "private void 丟丕丗丟丞丄丐丗与() { }"sv, ""sv, 20, -1},
-    {"PGCompany.GiftUniversalRewardShower"sv, "method"sv, "丟丞不不丕丅七丕丘"sv, "private void 丟丞不不丕丅七丕丘() { }"sv, ""sv, 22, -1},
+    {"PGCompany.GiftUniversalRewardShower"sv, "method"sv, "丂万丙一下业与丛丏"sv, "private void 丂万丙一下业与丛丏() { }"sv, ""sv, 18, -1},
+    {"PGCompany.GiftUniversalRewardShower"sv, "method"sv, "丌丁七丝丟专丝万丘"sv, "private void 丌丁七丝丟专丝万丘() { }"sv, ""sv, 20, -1},
+    {"PGCompany.GiftUniversalRewardShower"sv, "method"sv, "丌丌丞丐与专丌与丆"sv, "private void 丌丌丞丐与专丌与丆() { }"sv, ""sv, 22, -1},
 }};
 }

@@ -3,22 +3,22 @@
 internal sealed class AvgFpsCounter : PGBehaviour
 {
 	[CompilerGenerated]
-	private static AvgFpsCounter <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
-	private const float 且一下丝丟丆丄且且; //Field offset: 0x0
-	private static bool 丂丈且丆下丄丟专上; //Field offset: 0x8
-	private readonly Int32[] 丈东世丂一丌下三不; //Field offset: 0x50
-	private float 丘丆专丞丗一丞丐丛; //Field offset: 0x58
-	private int 下三丝丐丏丛丆与丐; //Field offset: 0x5C
-	private float 丞丗丈丑丆丅与丈丒; //Field offset: 0x60
-	private bool 一丐一丝世且丛丌东; //Field offset: 0x64
-	private float 下万万丐丈与丙不不; //Field offset: 0x68
+	private static AvgFpsCounter <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
+	private const float 丂丆丐世世丘丁丘丄; //Field offset: 0x0
+	private static bool 与且一丈丙万丏丞与; //Field offset: 0x8
+	private readonly Int32[] 丘丒一上东丕丈丙丞; //Field offset: 0x50
+	private float 丒下下丄丕丄且丙丝; //Field offset: 0x58
+	private int 万七七丅上丌丆且丛; //Field offset: 0x5C
+	private float 上东丛丄丏丐下丕三; //Field offset: 0x60
+	private bool 丕丕且丟丞丗丅丄且; //Field offset: 0x64
+	private float 丌丂专专丞丟丆下且; //Field offset: 0x68
 
-	internal float 丏与一万上丏丙丗丕
+	internal float 万七世丑三丕东丝世
 	{
 		internal get { } //Length: 6
 	}
 
-	internal static AvgFpsCounter 丒丘丆丒丟丕万东东
+	internal static AvgFpsCounter 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
@@ -26,7 +26,7 @@ internal sealed class AvgFpsCounter : PGBehaviour
 		private set { } //Length: 105
 	}
 
-	internal static bool 丞丕丌七丟世丘一七
+	internal static bool 东丁一不丆丁世不丒
 	{
 		internal get { } //Length: 79
 		internal set { } //Length: 126
@@ -42,26 +42,26 @@ internal sealed class AvgFpsCounter : PGBehaviour
 
 	private void Update() { }
 
-	internal static void 一丙丛上业丂七专丑(bool 丞丟丟上七丗不下丐) { }
+	internal float 丅丞万丌丙七丂丐世() { }
 
-	private void 一丝三丄丕三上丕丐() { }
-
-	internal static bool 丁七丗丁东丒不丟丅() { }
+	internal static void 丆丏且下一专业丝丘() { }
 
 	[CompilerGenerated]
-	internal static AvgFpsCounter 丑下与丕一丈丅丁丛() { }
-
-	private void 丗且丌丐丄三东丅万(东丆丟丕三万丄丑丝 且丄丐丄丒丌东丙万) { }
+	internal static AvgFpsCounter 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(AvgFpsCounter 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(AvgFpsCounter 丞丟丙丅下万丒丙七) { }
 
-	internal float 丙且丄丝一专丞丁万() { }
+	internal static void 不不丛丐丁丘万不丑(bool 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丛丑丆上丟三下丌丈() { }
+	private void 与丒一丗三丂丒丗丏(上丕丞丒丄丈专专丏 丕世上丌丆丌丑丆且) { }
 
-	private void 丝下丒丟丗且丘丙丘(东丆丟丕三万丄丑丝 且丄丐丄丒丌东丙万) { }
+	private void 丑上丒丂丆上一丗丟(上丕丞丒丄丈专专丏 丕世上丌丆丌丑丆且) { }
 
-	private void 丞一三丝丈丟丐丘专() { }
+	internal static bool 且与与业丈丒不丆丅() { }
+
+	private void 世丛丝且丒丛丆三丕() { }
+
+	private void 丙丌三丈丂丒与世丛() { }
 
 }

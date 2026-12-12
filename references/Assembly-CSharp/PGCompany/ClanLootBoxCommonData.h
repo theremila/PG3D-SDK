@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany"sv, "class"sv, "ClanLootBoxCommonData"sv, "internal class ClanLootBoxCommonData"sv, ""sv, 3, -1},
     {"PGCompany.ClanLootBoxCommonData"sv, "field"sv, "LootBoxes"sv, "internal List<ClanLootBoxData> LootBoxes; //Field offset: 0x10"sv, "[JsonProperty(\"lootboxes\")]"sv, 6, 16},
     {"PGCompany.ClanLootBoxCommonData"sv, "field"sv, "Promotions"sv, "internal List<StorePromotionSettings> Promotions; //Field offset: 0x18"sv, "[JsonProperty(\"promotions\")]"sv, 8, 24},
-    {"PGCompany.ClanLootBoxCommonData"sv, "field"sv, "Offers"sv, "internal List<丗丘与三七万丈下与> Offers; //Field offset: 0x20"sv, "[JsonProperty(\"o\")]"sv, 10, 32},
+    {"PGCompany.ClanLootBoxCommonData"sv, "field"sv, "Offers"sv, "internal List<七业丙东不与丞上丏> Offers; //Field offset: 0x20"sv, "[JsonProperty(\"o\")]"sv, 10, 32},
     {"PGCompany.ClanLootBoxCommonData"sv, "method"sv, "ClanLootBoxCommonData"sv, "public ClanLootBoxCommonData() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -35,11 +35,11 @@ internal sealed class LevelProgressMemento : IEquatable<LevelProgressMemento>
 		internal set { } //Length: 4
 	}
 
-	public LevelProgressMemento(string 丛上三业丕不且专三) { }
+	public LevelProgressMemento(string 一丑上丄不业且丄万) { }
 
-	public override bool Equals(LevelProgressMemento 东丙丘丘万七且专丗) { }
+	public override bool Equals(LevelProgressMemento 丙丁不下下丅东丄三) { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 	internal int get_CoinCount() { }
 
@@ -51,16 +51,16 @@ internal sealed class LevelProgressMemento : IEquatable<LevelProgressMemento>
 
 	public virtual int GetHashCode() { }
 
-	internal void set_CoinCount(int 丞丟丟上七丗不下丐) { }
+	internal void set_CoinCount(int 丞丟丙丅下万丒丙七) { }
 
-	internal void set_GemCount(int 丞丟丟上七丗不下丐) { }
+	internal void set_GemCount(int 丞丟丙丅下万丒丙七) { }
 
-	internal void set_LevelId(string 丞丟丟上七丗不下丐) { }
+	internal void set_LevelId(string 丞丟丙丅下万丒丙七) { }
 
-	internal void set_StarCount(int 丞丟丟上七丗不下丐) { }
+	internal void set_StarCount(int 丞丟丙丅下万丒丙七) { }
 
 	public virtual string ToString() { }
 
-	internal static LevelProgressMemento 丟丅丅不丟丝世丑丗(LevelProgressMemento 万丟一专一下与下下, LevelProgressMemento 业万丑东不丗丆下七) { }
+	internal static LevelProgressMemento 下丆丂丘世世丗且丆(LevelProgressMemento 丅丄丆且丑丕七丂丞, LevelProgressMemento 七丅与东与丌与丌丒) { }
 
 }

@@ -12,14 +12,14 @@ internal sealed class GMHRecommendationHolder : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 与丑万丘业且丂丝三(object o) { }
+		internal bool 专丄丗丂丞丟丏万与(object o) { }
 
 	}
 
-	private static readonly HashSet<GMHRecommendationHolder> 且丘丛丗下下丒丘且; //Field offset: 0x0
-	private static readonly HashSet<Object> 丆丈七专丙且与业七; //Field offset: 0x8
+	private static readonly HashSet<GMHRecommendationHolder> 丌上丕丟东丒上丂丆; //Field offset: 0x0
+	private static readonly HashSet<Object> 与世丁专丄世下世万; //Field offset: 0x8
 	public GMHRecommendationView tooltip; //Field offset: 0x50
-	private int 东东与世且上七七丒; //Field offset: 0x58
+	private int 丒丝丙丑丄丛丂丏不; //Field offset: 0x58
 
 	private static GMHRecommendationHolder() { }
 
@@ -33,10 +33,10 @@ internal sealed class GMHRecommendationHolder : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 上三丛与且丁丝上下() { }
 
-	private void 世丏丈丕丟丟上丆世() { }
+	internal static void 丑且不丟丛丝丞且丅(object 万丙丕下丏三丐七丘, bool 一下丕丝丒且一丞与) { }
 
-	internal static void 丞丛不丟丏丑丒丁丙(object 丛上上丕万丐三丘且, bool 丒与丝丘丌一且丒丟) { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

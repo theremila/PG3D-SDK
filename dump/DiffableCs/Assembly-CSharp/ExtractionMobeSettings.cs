@@ -10,20 +10,20 @@ internal sealed class ExtractionMobeSettings : IMobeSettings
 	private int attackSpeed; //Field offset: 0x50
 	[SerializeField]
 	private double attackDistance; //Field offset: 0x58
-	private bool 七丕丗丏万丅丛丗丁; //Field offset: 0x60
+	private bool 丝丆下丆丑丘且下丟; //Field offset: 0x60
 
 	public ExtractionMobeSettings() { }
 
-	internal int 丆丘下三丙丘专丁丘() { }
+	internal double 丄不丘丝万不不丈丏() { }
 
-	internal float 丈丗专丏丌丟丕丟世() { }
+	internal virtual bool 丅世与丈丛且丆丙丛() { }
 
-	internal virtual bool 三丟丗丈丝上东丆丅() { }
+	internal int 不丛万不丆丒丈世丒() { }
 
-	internal virtual float 东丂东丗丟丝丈与专(Object[] 一万丒下丑丕丗丙丙) { }
+	internal float 丏业丙不丏一丅丄下() { }
 
-	internal virtual void 东不丞东丂不丄不丕(string 丐下丄丆丏世丁一一) { }
+	internal virtual float 丕丝万丙丈丘丞丏丈(Object[] 丏丏丄世丂东专丘世) { }
 
-	internal double 东丞丟丛丅与丘丌世() { }
+	internal virtual void 丝丞丄下丝且丞丙丒(string 丞七专万丞丐一三丒) { }
 
 }

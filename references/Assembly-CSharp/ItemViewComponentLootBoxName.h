@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "ItemViewComponentLootBoxName"sv, "internal sealed class ItemViewComponentLootBoxName : ItemViewComponent"sv, ""sv, 3, -1},
     {"ItemViewComponentLootBoxName"sv, "field"sv, "lootBoxName"sv, "private UILabel lootBoxName; //Field offset: 0x98"sv, "[SerializeField]"sv, 6, 152},
     {"ItemViewComponentLootBoxName"sv, "method"sv, "ItemViewComponentLootBoxName"sv, "public ItemViewComponentLootBoxName() { }"sv, ""sv, 8, -1},
-    {"ItemViewComponentLootBoxName"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 10, -1},
+    {"ItemViewComponentLootBoxName"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 10, -1},
 }};
 }

@@ -8,16 +8,16 @@ public class UIKitButton : MonoBehaviour
 
 	public UIKitButton() { }
 
-	public void SetInteractable(bool 世世丐丛丗丗丟且丒) { }
+	public void SetInteractable(bool 丗丏七丝不丏万七丗) { }
 
-	public void SetLabel(string 三上上丒东丘丝一丅) { }
+	public void SetLabel(string 丘业丑丕丕丅丙与不) { }
 
-	public void SetNotification(bool 丑丏丝业丈丂一丙上, string 三上上丒东丘丝一丅 = null) { }
+	public void SetNotification(bool 三丂丆丐丌丛东丆与, string 丘业丑丕丕丅丙与不 = null) { }
 
-	public void SetPrice(int 丑与世丈专不丕丛丞, bool 三丏下不丕业丕专丛) { }
+	public void SetPrice(int 丈丁不丟丅丙丌丄业, bool 丆下世丕丞丅丘丏丒) { }
 
-	public void SetTimer(string 三上上丒东丘丝一丅) { }
+	public void SetTimer(string 丘业丑丕丕丅丙与不) { }
 
-	private Transform 东业丅丈业与丘世丂(string 世丑丂上丐丅丝下上) { }
+	private Transform 丂丙丙三丞上丏丏丈(string 一丏丞丈丘不东丐丁) { }
 
 }

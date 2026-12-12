@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UniversalPromotionView"sv, "field"sv, "backgroundTextures"sv, "private List<UIBasicSprite> backgroundTextures; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"UniversalPromotionView"sv, "field"sv, "backgroundRenderers"sv, "private List<Renderer> backgroundRenderers; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"UniversalPromotionView"sv, "method"sv, "UniversalPromotionView"sv, "public UniversalPromotionView() { }"sv, ""sv, 12, -1},
-    {"UniversalPromotionView"sv, "method"sv, "丆丄丟世丑东丑且业"sv, "internal virtual void 丆丄丟世丑东丑且业() { }"sv, ""sv, 14, -1},
-    {"UniversalPromotionView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual bool 三丄丕丟丕三业丞丝() { }"sv, ""sv, 16, -1},
-    {"UniversalPromotionView"sv, "method"sv, "丗专丘丈丆且三世丘"sv, "internal virtual void 丗专丘丈丆且三世丘() { }"sv, ""sv, 18, -1},
-    {"UniversalPromotionView"sv, "method"sv, "丞丐丅丐丟丄丘丌三"sv, "internal virtual void 丞丐丅丐丟丄丘丌三() { }"sv, ""sv, 20, -1},
+    {"UniversalPromotionView"sv, "method"sv, "丄专三上世丗丐丞丟"sv, "internal virtual void 丄专三上世丗丐丞丟() { }"sv, ""sv, 14, -1},
+    {"UniversalPromotionView"sv, "method"sv, "下丘丑三且丐丅丒丙"sv, "internal virtual void 下丘丑三且丐丅丒丙() { }"sv, ""sv, 16, -1},
+    {"UniversalPromotionView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual bool 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
+    {"UniversalPromotionView"sv, "method"sv, "丕丈丛世世东丏丑七"sv, "internal virtual void 丕丈丛世世东丏丑七() { }"sv, ""sv, 20, -1},
 }};
 }

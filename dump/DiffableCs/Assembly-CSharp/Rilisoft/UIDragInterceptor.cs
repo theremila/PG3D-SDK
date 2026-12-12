@@ -2,17 +2,17 @@ namespace Rilisoft;
 
 public class UIDragInterceptor : MonoBehaviour
 {
-	private bool 不丌丆丞丛与与且丂; //Field offset: 0x20
+	private bool 丛丁丄丐丕东一丕丛; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 丁丑不下丒一且丞世; //Field offset: 0x28
+	private Action 东丏万丁七丂丟丅丛; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action 丆丕丒丕丞丙下丑且; //Field offset: 0x30
+	private Action 丐下东丏丗丈与丗不; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<Vector2> 丈东丕下上丘丐上丈; //Field offset: 0x38
+	private Action<Vector2> 丙上丞上业下世与丅; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action 丄一一东丐丑世丕丗; //Field offset: 0x40
+	private Action 丟不丙东下丟丏丒专; //Field offset: 0x40
 
-	public event Action 丁丑不下丒一且丞世
+	public event Action 丐下东丏丗丈与丗不
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -20,23 +20,7 @@ public class UIDragInterceptor : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 丄一一东丐丑世丕丗
-	{
-		[CompilerGenerated]
-		 add { } //Length: 158
-		[CompilerGenerated]
-		 remove { } //Length: 158
-	}
-
-	public event Action 丆丕丒丕丞丙下丑且
-	{
-		[CompilerGenerated]
-		 add { } //Length: 158
-		[CompilerGenerated]
-		 remove { } //Length: 158
-	}
-
-	public event Action<Vector2> 丈东丕下上丘丐上丈
+	public event Action<Vector2> 丙上丞上业下世与丅
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -44,19 +28,35 @@ public class UIDragInterceptor : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
+	public event Action 东丏万丁七丂丟丅丛
+	{
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
+	}
+
+	public event Action 丟不丙东下丟丏丒专
+	{
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
+	}
+
 	public UIDragInterceptor() { }
 
 	[CompilerGenerated]
-	public void add_OnClicked(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnClicked(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_OnDragEnded(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnDragEnded(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_OnDragging(Action<Vector2> 丞丟丟上七丗不下丐) { }
+	public void add_OnDragging(Action<Vector2> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_OnDragStarted(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnDragStarted(Action 丞丟丙丅下万丒丙七) { }
 
 	private void OnClick() { }
 
@@ -67,15 +67,15 @@ public class UIDragInterceptor : MonoBehaviour
 	private void OnDragStart() { }
 
 	[CompilerGenerated]
-	public void remove_OnClicked(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnClicked(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OnDragEnded(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnDragEnded(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OnDragging(Action<Vector2> 丞丟丟上七丗不下丐) { }
+	public void remove_OnDragging(Action<Vector2> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OnDragStarted(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnDragStarted(Action 丞丟丙丅下万丒丙七) { }
 
 }

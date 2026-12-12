@@ -20,6 +20,6 @@ public class HatchingAnimationHelper : MonoBehaviour
 
 	public void OnGetPetCards() { }
 
-	public void StartCardLerp(int 丟丝万丏丟丑丈丗业) { }
+	public void StartCardLerp(int 三丄丛丛丌丂三丂丏) { }
 
 }

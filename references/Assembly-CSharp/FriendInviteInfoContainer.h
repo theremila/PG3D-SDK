@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FriendInviteInfoContainer.cs"sv;
 inline constexpr std::array<Declaration, 34> declarations{{
     {""sv, "class"sv, "FriendInviteInfoContainer"sv, "public class FriendInviteInfoContainer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"FriendInviteInfoContainer"sv, "field"sv, "丑丁业丐丑丐不且上"sv, "private const string 丑丁业丐丑丐不且上; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"FriendInviteInfoContainer"sv, "field"sv, "丄丆专丙且丗一丛三"sv, "private const string 丄丆专丙且丗一丛三; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"FriendInviteInfoContainer"sv, "field"sv, "与丌上下丆三丕与丄"sv, "internal static List<String> 与丌上下丆三丕与丄; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"FriendInviteInfoContainer"sv, "field"sv, "万万丘丘不丐一丁丒"sv, "private const string 万万丘丘不丐一丁丒; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"FriendInviteInfoContainer"sv, "field"sv, "丟丒丏丁七丒丒上丌"sv, "private const string 丟丒丏丁七丒丒上丌; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"FriendInviteInfoContainer"sv, "field"sv, "丟丝丙丝三丟业丁专"sv, "private const string 丟丝丙丝三丟业丁专; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"FriendInviteInfoContainer"sv, "field"sv, "万丁丞业丛丂与东丘"sv, "internal static List<String> 万丁丞业丛丂与东丘; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"FriendInviteInfoContainer"sv, "field"sv, "丅丟丏东丏与丆丏丏"sv, "private const string 丅丟丏东丏与丆丏丏; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"FriendInviteInfoContainer"sv, "field"sv, "myWrapIndex"sv, "public int myWrapIndex; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"FriendInviteInfoContainer"sv, "field"sv, "p_Name"sv, "public UILabel p_Name; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"FriendInviteInfoContainer"sv, "field"sv, "p_Clan"sv, "public UILabel p_Clan; //Field offset: 0x30"sv, ""sv, 11, 48},
@@ -36,11 +36,11 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"FriendInviteInfoContainer"sv, "method"sv, "FriendInviteInfoContainer"sv, "private static FriendInviteInfoContainer() { }"sv, ""sv, 33, -1},
     {"FriendInviteInfoContainer"sv, "method"sv, "FriendInviteInfoContainer"sv, "public FriendInviteInfoContainer() { }"sv, ""sv, 35, -1},
     {"FriendInviteInfoContainer"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 37, -1},
-    {"FriendInviteInfoContainer"sv, "method"sv, "SetUpPlayerInfo"sv, "public void SetUpPlayerInfo(丕丛丅专一七丑丘下 世丐丗丙丙丒丒丏丄) { }"sv, ""sv, 39, -1},
-    {"FriendInviteInfoContainer"sv, "method"sv, "U_HandleInviteButton"sv, "public void U_HandleInviteButton(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 41, -1},
+    {"FriendInviteInfoContainer"sv, "method"sv, "SetUpPlayerInfo"sv, "public void SetUpPlayerInfo(丕丌丛世丑丟丈一业 丄丞专且世丞丗丘万) { }"sv, ""sv, 39, -1},
+    {"FriendInviteInfoContainer"sv, "method"sv, "U_HandleInviteButton"sv, "public void U_HandleInviteButton(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 41, -1},
     {"FriendInviteInfoContainer"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 43, -1},
-    {"FriendInviteInfoContainer"sv, "method"sv, "丈丁丑丐一丞丗万丏"sv, "private void 丈丁丑丐一丞丗万丏(string 丅丆丁万丒丌东且丄, string 丐下丄丆丏世丁一一, int 专丗丘一丏丈丌东丌, 业丞丅丙丐丆丐丄丟 丛丛丌丄丘丄丕三七, Texture2D 丟丗专专三下丂上丌, int 下东丕丟丘且丅丐三, int 丗丙丏丟丛一上丄丙, bool 丙业丛万丗丅丆丁下, string 一丘世丑丟专七不一 = \"\", string 丕专三丝丅下专不七 = \"\") { }"sv, ""sv, 45, -1},
-    {"FriendInviteInfoContainer"sv, "method"sv, "与七三东万丘一丛上"sv, "private void 与七三东万丘一丛上() { }"sv, ""sv, 47, -1},
-    {"FriendInviteInfoContainer"sv, "method"sv, "丟七万丄丕丏丂丂丅"sv, "private void 丟七万丄丕丏丂丂丅() { }"sv, ""sv, 49, -1},
+    {"FriendInviteInfoContainer"sv, "method"sv, "且丞丑下且丟丘且丌"sv, "private void 且丞丑下且丟丘且丌() { }"sv, ""sv, 45, -1},
+    {"FriendInviteInfoContainer"sv, "method"sv, "丛三丟丛丄丘不与七"sv, "private void 丛三丟丛丄丘不与七() { }"sv, ""sv, 47, -1},
+    {"FriendInviteInfoContainer"sv, "method"sv, "丞丞专丏上丗东丞丆"sv, "private void 丞丞专丏上丗东丞丆(string 且丌专七丄丁丐下一, string 丞七专万丞丐一三丒, int 丝下丏丕丆丂万丑上, 丆不丞东丏丞丅丄丒 丕世不丈与下下丌丌, Texture2D 万一专丁丙丄东丝丒, int 丒丒一且且上三七丁, int 丗不丅丆且丛上丘丕, bool 丐丕万一且丘丏丙丁, string 丁丟丕七丌万丘业丆 = \"\", string 东丏丒丙且与丞三丁 = \"\") { }"sv, ""sv, 49, -1},
 }};
 }

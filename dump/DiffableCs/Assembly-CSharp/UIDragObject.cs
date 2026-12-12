@@ -4,7 +4,7 @@
 [ExecuteInEditMode]
 public class UIDragObject : MonoBehaviour
 {
-	internal enum 七丏丏下丐丌丟东下 : int
+	internal enum 业东丈丁万丘丏丄丁 : int
 	{
 		None = 0,
 		Momentum = 1,
@@ -16,24 +16,24 @@ public class UIDragObject : MonoBehaviour
 	public Vector3 scrollMomentum; //Field offset: 0x30
 	public bool restrictWithinPanel; //Field offset: 0x3C
 	public UIRect contentRect; //Field offset: 0x40
-	public 七丏丏下丐丌丟东下 dragEffect; //Field offset: 0x48
+	public 业东丈丁万丘丏丄丁 dragEffect; //Field offset: 0x48
 	public float momentumAmount; //Field offset: 0x4C
 	[SerializeField]
 	protected Vector3 scale; //Field offset: 0x50
 	[HideInInspector]
 	[SerializeField]
 	private float scrollWheelFactor; //Field offset: 0x5C
-	private Plane 上三丝三丆丐丒丅不; //Field offset: 0x60
-	private Vector3 丁万丏丄丟下三丘上; //Field offset: 0x70
-	private Vector3 上丗丞丑万丒丐丞丈; //Field offset: 0x7C
-	private Vector3 丁丏下且七万丈丕丗; //Field offset: 0x88
-	private Vector3 丄七丄丏丟丛万丅丞; //Field offset: 0x94
-	private Bounds 下丏丒丘专丟丅七三; //Field offset: 0xA0
-	private int 丈与与丁丘丑丈业丂; //Field offset: 0xB8
-	private bool 丈丑丂丑万丁业七世; //Field offset: 0xBC
-	private bool 丂丅丝三丟上丌丕东; //Field offset: 0xBD
+	private Plane 丅丛万丂丆世丌三丌; //Field offset: 0x60
+	private Vector3 丅丛世东丝且万万丈; //Field offset: 0x70
+	private Vector3 丑不与丛专丑丄七丞; //Field offset: 0x7C
+	private Vector3 丌丕丙世丒三丕丌丅; //Field offset: 0x88
+	private Vector3 业丅丏丆丝一丝丛丛; //Field offset: 0x94
+	private Bounds 丛丏业上一与丌丘丛; //Field offset: 0xA0
+	private int 丘三丝专丆丘专上丕; //Field offset: 0xB8
+	private bool 丈丅丑万世丘丏与丁; //Field offset: 0xBC
+	private bool 世业业一专丁丙七丂; //Field offset: 0xBD
 
-	public Vector3 丐世丟万世专万丛丘
+	public Vector3 丅世丌与东丂丝丅丆
 	{
 		 get { } //Length: 19
 		 set { } //Length: 16
@@ -51,20 +51,20 @@ public class UIDragObject : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private void OnDrag(Vector2 丏丟七东上上且丑且) { }
+	private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 丏不七丁丑丞东丁下) { }
+	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
 
-	private void OnScroll(float 丏丟七东上上且丑且) { }
+	private void OnScroll(float 一丏上丌丈丈丘万丁) { }
 
-	public void set_dragMovement(Vector3 丞丟丟上七丗不下丐) { }
+	public void set_dragMovement(Vector3 丞丟丙丅下万丒丙七) { }
 
-	private void 三丌世上丂丕丌上下(Vector3 七丌下与丂且丅万一) { }
+	private void 丘丛丟丈不专不丌丆(Vector3 丝三丒丙丆丂丒业丁) { }
 
-	private void 丏不丁上专丝丄一东() { }
+	private void 丘丝丑丐丙丆丘丈且() { }
 
-	private void 且与业丏东东世丗丏() { }
+	private void 丘丞丅丕丗七丐丏业() { }
 
 }

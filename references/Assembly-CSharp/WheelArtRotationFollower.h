@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/WheelArtRotationFoll
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "WheelArtRotationFollower"sv, "internal sealed class WheelArtRotationFollower : MonoBehaviour"sv, ""sv, 3, -1},
     {"WheelArtRotationFollower"sv, "field"sv, "source"sv, "private Transform source; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"WheelArtRotationFollower"sv, "field"sv, "专丄丄且丌丏丐世且"sv, "private Quaternion 专丄丄且丌丏丐世且; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"WheelArtRotationFollower"sv, "field"sv, "七丕丗丙丒丄与丞七"sv, "private Quaternion 七丕丗丙丒丄与丞七; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"WheelArtRotationFollower"sv, "method"sv, "WheelArtRotationFollower"sv, "public WheelArtRotationFollower() { }"sv, ""sv, 9, -1},
     {"WheelArtRotationFollower"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"WheelArtRotationFollower"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 13, -1},

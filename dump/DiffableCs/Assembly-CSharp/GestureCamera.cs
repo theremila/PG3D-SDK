@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class GestureCamera : PGBehaviour, 丆业且七业业丂丂东
+internal sealed class GestureCamera : PGBehaviour, 且丘丘下一丄丛丂丆
 {
 	public static GestureCamera instance; //Field offset: 0x0
 	public Camera camera; //Field offset: 0x50
@@ -14,50 +14,50 @@ internal sealed class GestureCamera : PGBehaviour, 丆业且七业业丂丂东
 	public Vector3 cameraMoveRect; //Field offset: 0x8C
 	public float minZoomValue; //Field offset: 0x98
 	public float maxZoomValue; //Field offset: 0x9C
-	private float 丛丙丏世丅丙丙丈下; //Field offset: 0xA0
+	private float 丈丝万丝丟丄丕专与; //Field offset: 0xA0
 	public bool isClanWar; //Field offset: 0xA4
 	[Range(0, 1)]
 	[SerializeField]
 	internal float minZoomForTopDownView; //Field offset: 0xA8
-	internal bool 丁三丐丟丑丑专丘与; //Field offset: 0xAC
-	internal bool 丈丞丄一丒丝东下丝; //Field offset: 0xAD
-	private float 丆丞丕丑丟与一丛且; //Field offset: 0xB0
-	private GameObject 丞丕丁丅上丁丞业不; //Field offset: 0xB8
-	private Vector3 万丙丝且丘丄业丂丛; //Field offset: 0xC0
-	private float 丐丂丕丂七丗七不丕; //Field offset: 0xCC
-	private bool 丏三丐丙丂丕丌东丕; //Field offset: 0xD0
-	private float 丙丁丌不三丑丂不丞; //Field offset: 0xD4
-	private float 不丂丕丗丌丅东丞丄; //Field offset: 0xD8
-	private bool 丞丂丈且七专丈三丁; //Field offset: 0xDC
-	private Vector3 丛丌丄且专丐丞七一; //Field offset: 0xE0
-	private float 专不丟丅丑丏万三七; //Field offset: 0xEC
-	private bool 丝上丗丄专丅丒下一; //Field offset: 0xF0
-	private Quaternion 七丒丛一丘丟丐下丁; //Field offset: 0xF4
-	private bool 三下万丈丌且丘丘丗; //Field offset: 0x104
-	private Quaternion 丌丅专三丞专丈不丟; //Field offset: 0x108
-	private float 一下丝丛一与丌丌一; //Field offset: 0x118
+	internal bool 七不世丞丆专丛丏丕; //Field offset: 0xAC
+	internal bool 丛丄丕丁上丕丛且丘; //Field offset: 0xAD
+	private float 丁且且与世世丝下业; //Field offset: 0xB0
+	private GameObject 东丅丝不专上与丛丕; //Field offset: 0xB8
+	private Vector3 丘丆丙业丛丈不丙丌; //Field offset: 0xC0
+	private float 万丕丟三丌丙万上丄; //Field offset: 0xCC
+	private bool 丈业丑三一万丄且丕; //Field offset: 0xD0
+	private float 与一丆且丕丙不世不; //Field offset: 0xD4
+	private float 丆丗不不且丑一东与; //Field offset: 0xD8
+	private bool 丙丐丛丘丏丝丘丑七; //Field offset: 0xDC
+	private Vector3 丂丕上上且丕上七丟; //Field offset: 0xE0
+	private float 丐一丟丆业三丈且丕; //Field offset: 0xEC
+	private bool 三丝上丆丗丞丁不东; //Field offset: 0xF0
+	private Quaternion 一丂与丟丂丅丁丟丄; //Field offset: 0xF4
+	private bool 一七一世下一丞丒且; //Field offset: 0x104
+	private Quaternion 丘七丘世万丞与业丅; //Field offset: 0x108
+	private float 丅丒七丁世丈丝丆东; //Field offset: 0x118
 
-	public override Transform 与丛丒与丝不丈丌丄
+	public override Transform 丂丄丈丈丙丐丝下业
 	{
 		 get { } //Length: 7
 	}
 
-	public static float 丑丐世丗丆丘不世丗
+	public Vector3 七丆丐东丂丌丅丈丅
+	{
+		 get { } //Length: 71
+		 set { } //Length: 128
+	}
+
+	public static float 丐业丐丒丛丏专丂丐
 	{
 		 get { } //Length: 183
 		 set { } //Length: 146
 	}
 
-	public float 丘丘一丂东业丗下一
+	public float 丑丄丄专丈丄丒丝下
 	{
 		 get { } //Length: 9
 		 set { } //Length: 1147
-	}
-
-	public Vector3 业丕丏丕丟丈丛丆丛
-	{
-		 get { } //Length: 71
-		 set { } //Length: 128
 	}
 
 	public GestureCamera() { }
@@ -78,42 +78,42 @@ internal sealed class GestureCamera : PGBehaviour, 丆业且七业业丂丂东
 
 	private void OnEnable() { }
 
-	public void set_Position(Vector3 丞丟丟上七丗不下丐) { }
+	public void set_Position(Vector3 丞丟丙丅下万丒丙七) { }
 
-	public void set_ZoomValue(float 丞丟丟上七丗不下丐) { }
+	public void set_ZoomValue(float 丞丟丙丅下万丒丙七) { }
 
-	public static void set_ZoomValue01(float 丞丟丟上七丗不下丐) { }
+	public static void set_ZoomValue01(float 丞丟丙丅下万丒丙七) { }
 
-	public override void SmoothMove(Vector3 三三丟丝丕丝上丕专, float 丛丌万不丌东丗专世) { }
+	public override void SmoothMove(Vector3 上丁丄东专丅丂丏下, float 丛丞丌一丒且丑丛丈) { }
 
-	public override void SmoothRotate(Quaternion 上一业且丈丈丂丏丅, float 一下丝丛一与丌丌一) { }
+	public override void SmoothRotate(Quaternion 丈丝丕万丗上东丄不, float 丅丒七丁世丈丝丆东) { }
 
-	public override void SmoothRotate(Vector3 丟不丝丕丆丏丞丟一, float 一下丝丛一与丌丌一) { }
+	public override void SmoothRotate(Vector3 与东丐丆丅丅下丑丈, float 丅丒七丁世丈丝丆东) { }
 
-	public override void SmoothRotateX(Vector3 丟不丝丕丆丏丞丟一, float 一下丝丛一与丌丌一) { }
+	public override void SmoothRotateX(Vector3 与东丐丆丅丅下丑丈, float 丅丒七丁世丈丝丆东) { }
 
-	public override void SmoothRotateY(Vector3 丟不丝丕丆丏丞丟一, float 一下丝丛一与丌丌一) { }
+	public override void SmoothRotateY(Vector3 与东丐丆丅丅下丑丈, float 丅丒七丁世丈丝丆东) { }
 
-	public override void SmoothZoom(float 专丕丐上丑上丏东下, float 丑丛丘丌上丑丕丘丄) { }
+	public override void SmoothZoom(float 丈丈上丛专世且不一, float 万一丏三丕业三下丙) { }
 
-	private void 丄一一丄丞丘丟七东() { }
+	internal Vector3 一丈丙丒丝不丑丕七(Vector2 丆与丛丟丞丒丅丐丈, bool 丄业丏且丛万万丏丂 = false) { }
 
-	private void 万不丆丈丒丏丆丐上() { }
+	private void 不丌东三丙万三七一() { }
 
-	private void 万丟专专丟丆丒丄丛() { }
+	internal Vector3 丕丗丑七三与不丂丛(Vector3 丂丕上上且丕上七丟) { }
 
-	private void 上专三丐下一丘专丆() { }
+	private void 世丛七与与丈丕下丈() { }
 
-	private void 丙丄丘专丞七丑丙丘() { }
+	private void 世丞丟且丗丁丝丑万() { }
 
-	internal Vector3 丛七丝丑丙七丐与丑(Vector2 且三丏丂东丕上专七, bool 丁不丘丅丗丒丞丛业 = false) { }
+	private void 丘上业且丌丈丕丌万() { }
 
-	internal void 东丗丝丏上业丒丈丟(Vector3 三下丁七丕一丒上丄) { }
+	internal void 业丐丝丌世一丑世七(Vector3 丈丈丄东上七丁与三) { }
 
-	private void 丟一丐丕下丅专丛下() { }
+	private void 业丛下丞下丙丑丌丁() { }
 
-	internal Vector3 丟丏丕东丅丏丗下东(Vector3 丛丌丄且专丐丞七一) { }
+	private void 东丕丘业业一丌丅万() { }
 
-	private void 丟丟丟丆且丌世业丄() { }
+	private void 丞丏专丆丝丘丒丌丂() { }
 
 }

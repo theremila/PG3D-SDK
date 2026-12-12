@@ -9,8 +9,8 @@ internal class ModuleArmorInfoScreen : MonoBehaviour
 	private ModuleStoragePropertiesView _moduleStoragePropertiesView; //Field offset: 0x28
 	[SerializeField]
 	private GameObject _clanContainer; //Field offset: 0x30
-	private 专丘丝丁不丈与丈业 业丏丑丁专丟丁丒丆; //Field offset: 0x38
-	private bool 三专东丛丂下丂业且; //Field offset: 0x40
+	private 丐丞丗丕丛丘丐万不 丙丒丁丆丟万丏丈丕; //Field offset: 0x38
+	private bool 下业三丒丒丂七下不; //Field offset: 0x40
 
 	public ModuleArmorInfoScreen() { }
 
@@ -24,12 +24,12 @@ internal class ModuleArmorInfoScreen : MonoBehaviour
 
 	public void U_GoToClanShopInClanLootbox() { }
 
-	internal void 丂一丏专世丗世丙业(丆丛丅业丕丆丛一丁 上专专专丗丏不且七, List<String> 丄丁丈上丂丟丑丑丏 = null) { }
+	internal void 丁丘万丕不丕丝丘丛(丄万丈世丄业丂丅与 丆万东丈丄丈且丂丕, List<String> 丝且丁专丟丑丌丄丝 = null) { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 丏丞丝丅丑丏专丕上() { }
 
-	private void 丐丝丂丟业东丏丙丁() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	private void 丕不三丌丅世丂丅丂() { }
+	private void 且丂丘业丐丙上专丒() { }
 
 }

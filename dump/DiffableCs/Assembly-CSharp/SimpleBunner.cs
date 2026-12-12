@@ -3,22 +3,22 @@
 public class SimpleBunner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action 且丂丘丆丒丗万万丒; //Field offset: 0x20
+	private Action 丁丛丘丏业丈下丛丛; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 世丙不专丙业丙上丁; //Field offset: 0x28
+	private Action 丞七丆丂下丁丟下丂; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action 丒不三丟丅与不丟丌; //Field offset: 0x30
+	private Action 丞与丟丕丆丑万丆丆; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action 万丂丄世丟丞丞丒专; //Field offset: 0x38
+	private Action 丂丌丐丒专丒丘丘丑; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action 与不万专丑上专与丑; //Field offset: 0x40
+	private Action 丈上且下丅万丞万万; //Field offset: 0x40
 	[SerializeField]
 	internal bool blockBackButton; //Field offset: 0x48
 	[SerializeField]
 	internal SlidesScrollController slidesScrollController; //Field offset: 0x50
-	private IDisposable 丗丟丐七下不丆丅丕; //Field offset: 0x58
+	private IDisposable 下丞专一业丙世丝丂; //Field offset: 0x58
 
-	public event Action 万丂丄世丟丞丞丒专
+	public event Action 丁丛丘丏业丈下丛丛
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -26,7 +26,7 @@ public class SimpleBunner : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 与不万专丑上专与丑
+	public event Action 丂丌丐丒专丒丘丘丑
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -34,7 +34,7 @@ public class SimpleBunner : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 丒不三丟丅与不丟丌
+	public event Action 丈上且下丅万丞万万
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -42,7 +42,7 @@ public class SimpleBunner : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 且丂丘丆丒丗万万丒
+	public event Action 丞七丆丂下丁丟下丂
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -50,7 +50,7 @@ public class SimpleBunner : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 世丙不专丙业丙上丁
+	public event Action 丞与丟丕丆丑万丆丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -58,12 +58,12 @@ public class SimpleBunner : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public bool 万世业下丑世下业东
+	public bool 丁不七且丞世一三与
 	{
 		 get { } //Length: 35
 	}
 
-	internal IDisposable 且丞万丆丕丌丆丛丂
+	internal IDisposable 丅业丒专一丆丙丙丅
 	{
 		internal get { } //Length: 5
 	}
@@ -71,19 +71,19 @@ public class SimpleBunner : MonoBehaviour
 	public SimpleBunner() { }
 
 	[CompilerGenerated]
-	public void add_onDisable(Action 丞丟丟上七丗不下丐) { }
+	public void add_onDisable(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onEnable(Action 丞丟丟上七丗不下丐) { }
+	public void add_onEnable(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onHide(Action 丞丟丟上七丗不下丐) { }
+	public void add_onHide(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onShow(Action 丞丟丟上七丗不下丐) { }
+	public void add_onShow(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onToggle(Action 丞丟丟上七丗不下丐) { }
+	public void add_onToggle(Action 丞丟丙丅下万丒丙七) { }
 
 	public bool get_IsActive() { }
 
@@ -94,26 +94,26 @@ public class SimpleBunner : MonoBehaviour
 	protected override void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_onDisable(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onDisable(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onEnable(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onEnable(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onHide(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onHide(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onShow(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onShow(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onToggle(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onToggle(Action 丞丟丙丅下万丒丙七) { }
 
 	public override void Show() { }
 
 	public override void Toggle() { }
 
-	internal void 丌丈七丁七不丟上上() { }
+	internal IDisposable 一丕丅三丅丙不丒业() { }
 
-	internal IDisposable 不一丞丆丑丅丅丗且() { }
+	internal void 丒万下上丕丒三丙专() { }
 
 }

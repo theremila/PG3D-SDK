@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NJGMap.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "NJGMap"sv, "public class NJGMap : NJGMapBase"sv, "[AddComponentMenu(\"NJG MiniMap/NGUI/Map\")] [ExecuteInEditMode]"sv, 5, -1},
-    {"NJGMap"sv, "field"sv, "丐不丂丘丂丝丕丒丆"sv, "private static NJGMap 丐不丂丘丂丝丕丒丆; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"NJGMap"sv, "field"sv, "丕丘丅且丙一万丞东"sv, "private static NJGMap 丕丘丅且丙一万丞东; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"NJGMap"sv, "field"sv, "atlas"sv, "public UIAtlas atlas; //Field offset: 0x1A8"sv, ""sv, 8, 424},
     {"NJGMap"sv, "field"sv, "defaultSprite"sv, "public UISpriteData defaultSprite; //Field offset: 0x1B0"sv, ""sv, 9, 432},
     {"NJGMap"sv, "field"sv, "uiCam"sv, "public UICamera uiCam; //Field offset: 0x1B8"sv, ""sv, 10, 440},
-    {"NJGMap"sv, "property"sv, "上专丆一专与丕下丗"sv, "public virtual bool 上专丆一专与丕下丗"sv, ""sv, 12, -1},
-    {"NJGMap.上专丆一专与丕下丗"sv, "accessor"sv, "get"sv, "get { } //Length: 187"sv, ""sv, 14, -1},
-    {"NJGMap"sv, "property"sv, "下万丝丛业丁一丕丁"sv, "public static NJGMap 下万丝丛业丁一丕丁"sv, ""sv, 17, -1},
-    {"NJGMap.下万丝丛业丁一丕丁"sv, "accessor"sv, "get"sv, "get { } //Length: 391"sv, ""sv, 19, -1},
+    {"NJGMap"sv, "property"sv, "丂丙业丑且丁三丘与"sv, "public virtual bool 丂丙业丑且丁三丘与"sv, ""sv, 12, -1},
+    {"NJGMap.丂丙业丑且丁三丘与"sv, "accessor"sv, "get"sv, "get { } //Length: 187"sv, ""sv, 14, -1},
+    {"NJGMap"sv, "property"sv, "上业三三专丝世业世"sv, "public static NJGMap 上业三三专丝世业世"sv, ""sv, 17, -1},
+    {"NJGMap.上业三三专丝世业世"sv, "accessor"sv, "get"sv, "get { } //Length: 391"sv, ""sv, 19, -1},
     {"NJGMap"sv, "method"sv, "NJGMap"sv, "public NJGMap() { }"sv, ""sv, 22, -1},
     {"NJGMap"sv, "method"sv, "get_instance"sv, "public static NJGMap get_instance() { }"sv, ""sv, 24, -1},
     {"NJGMap"sv, "method"sv, "get_isMouseOver"sv, "public virtual bool get_isMouseOver() { }"sv, ""sv, 26, -1},
-    {"NJGMap"sv, "method"sv, "GetArrowSprite"sv, "public UISpriteData GetArrowSprite(int 专万丁丌且丌万丟丘) { }"sv, ""sv, 28, -1},
-    {"NJGMap"sv, "method"sv, "GetSprite"sv, "public UISpriteData GetSprite(int 专万丁丌且丌万丟丘) { }"sv, ""sv, 30, -1},
-    {"NJGMap"sv, "method"sv, "GetSpriteBorder"sv, "public UISpriteData GetSpriteBorder(int 专万丁丌且丌万丟丘) { }"sv, ""sv, 32, -1},
+    {"NJGMap"sv, "method"sv, "GetArrowSprite"sv, "public UISpriteData GetArrowSprite(int 丐丄丈业丆七丆不丕) { }"sv, ""sv, 28, -1},
+    {"NJGMap"sv, "method"sv, "GetSprite"sv, "public UISpriteData GetSprite(int 丐丄丈业丆七丆不丕) { }"sv, ""sv, 30, -1},
+    {"NJGMap"sv, "method"sv, "GetSpriteBorder"sv, "public UISpriteData GetSpriteBorder(int 丐丄丈业丆七丆不丕) { }"sv, ""sv, 32, -1},
     {"NJGMap"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 34, -1},
 }};
 }

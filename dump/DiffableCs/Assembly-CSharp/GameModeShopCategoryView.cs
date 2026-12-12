@@ -6,20 +6,20 @@ internal sealed class GameModeShopCategoryView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丟丁丑丆专丏丌下丄, Boolean> <>9__25_0; //Field offset: 0x8
+		public static Func<世丙业丌丕丙丘下上, Boolean> <>9__25_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丛丗丝丏丝万丒丞业(丟丁丑丆专丏丌下丄 x) { }
+		internal bool 丝丞与东丈不丑丅丘(世丙业丌丕丙丘下上 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 丆丕丘丕丌丆丂专七; //Field offset: 0x50
+	private Action 东丟下一丙丆丞丂丌; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<丂七丙丟丛东丄丑丑> 丂丅丐一丂丌三且丈; //Field offset: 0x58
+	private Action<上丕丂业丈丐七丆上> 丈丐且丝丛丞丘万与; //Field offset: 0x58
 	[SerializeField]
 	private GameModeShopCellListView cellListView; //Field offset: 0x60
 	[SerializeField]
@@ -40,9 +40,9 @@ internal sealed class GameModeShopCategoryView : PGBehaviour
 	private GameObject state_Equipped; //Field offset: 0xA0
 	[SerializeField]
 	private AudioClip buySucessClip; //Field offset: 0xA8
-	private 丏与丂丗丒丌丈专丑 丐三丆丟七上东七上; //Field offset: 0xB0
+	private 一丘丞丑丑与丅丄丆 丑丈丘丞丅丑丂丒且; //Field offset: 0xB0
 
-	internal event Action<丂七丙丟丛东丄丑丑> 丂丅丐一丂丌三且丈
+	internal event Action<上丕丂业丈丐七丆上> 丈丐且丝丛丞丘万与
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -50,7 +50,7 @@ internal sealed class GameModeShopCategoryView : PGBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal event Action 丆丕丘丕丌丆丂专七
+	internal event Action 东丟下一丙丆丞丂丌
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -58,14 +58,14 @@ internal sealed class GameModeShopCategoryView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 丟丁丑丆专丏丌下丄 上丆丐丒且一丏东专
-	{
-		internal get { } //Length: 27
-	}
-
-	internal 丏与丂丗丒丌丈专丑 丏丄丞一丕丝且与丝
+	internal 一丘丞丑丑与丅丄丆 且三丄三丐一七丑七
 	{
 		internal get { } //Length: 8
+	}
+
+	internal 世丙业丌丕丙丘下上 业丁业丄丌七与专丂
+	{
+		internal get { } //Length: 27
 	}
 
 	public GameModeShopCategoryView() { }
@@ -81,27 +81,27 @@ internal sealed class GameModeShopCategoryView : PGBehaviour
 	public void U_Equip() { }
 
 	[CompilerGenerated]
-	internal void 丈丌丄丐丐丆业丑且(Action<丂七丙丟丛东丄丑丑> 丞丟丟上七丗不下丐) { }
-
-	internal void 三丄丕丟丕三业丞丝() { }
-
-	internal 丟丁丑丆专丏丌下丄 三丒丈丐专丈丛世与() { }
-
-	internal 丏与丂丗丒丌丈专丑 上丈七专丙丘丗专丑() { }
+	internal void 丅与下万丘丘不丆不(Action<上丕丂业丈丐七丆上> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 下丛万世不七三丙东(Action 丞丟丟上七丗不下丐) { }
+	internal void 丅丛业且且丌七丞与(Action<上丕丂业丈丐七丆上> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 不丆下丘三一七丁丙(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丏丌丞三丏上七丝万() { }
-
-	private void 丗东丟与三丙丁丒丘(丟丁丑丆专丏丌下丄 丐下丝丁丁丏丆万丁) { }
-
-	internal void 丙一丈丞上万丑业丝(丏与丂丗丒丌丈专丑 丛丄丏丛丟丐不丞丐, 丟丁丑丆专丏丌下丄 三丅丁丝三丝丒丗下) { }
+	internal void 三丞一丅丗丝丄东专(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 业丄东丂专一业丗丗(Action<丂七丙丟丛东丄丑丑> 丞丟丟上七丗不下丐) { }
+	internal void 下丛丁丘丛丟七与不(Action 丞丟丙丅下万丒丙七) { }
+
+	internal void 丒丁万丄与丕一专丆() { }
+
+	private void 丗丛丁与丙丁不上且(世丙业丌丕丙丘下上 丗丞丏与万业丘专业) { }
+
+	internal 一丘丞丑丑与丅丄丆 丕丂丌七不丑万丌丒() { }
+
+	private void 丕丑与丗丝丛丆丗世() { }
+
+	internal void 世丅专与且万丌丗七(一丘丞丑丑与丅丄丆 丗一专丁不丘下丞东, 世丙业丌丕丙丘下上 丐丂丈下丏丘丆不丏) { }
+
+	internal 世丙业丌丕丙丘下上 东丈丆丘东与上丅丐() { }
 
 }

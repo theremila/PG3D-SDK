@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NotificationBannerContentHolder.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "NotificationBannerContentHolder"sv, "public class NotificationBannerContentHolder"sv, ""sv, 3, -1},
-    {"NotificationBannerContentHolder"sv, "class"sv, "丗丏与丂丝与丗三东"sv, "private sealed class 丗丏与丂丝与丗三东"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"NotificationBannerContentHolder.丗丏与丂丝与丗三东"sv, "field"sv, "bannerType"sv, "public Nullable<丞上丄丛丅万不丒丛> bannerType; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"NotificationBannerContentHolder.丗丏与丂丝与丗三东"sv, "method"sv, "丗丏与丂丝与丗三东"sv, "public 丗丏与丂丝与丗三东() { }"sv, ""sv, 10, -1},
-    {"NotificationBannerContentHolder.丗丏与丂丝与丗三东"sv, "method"sv, "东丗丂丌七丄丈丈东"sv, "internal bool 东丗丂丌七丄丈丈东(NotificationBannerContent x) { }"sv, ""sv, 12, -1},
+    {"NotificationBannerContentHolder"sv, "class"sv, "不一丏丅丗上丐丐丏"sv, "private sealed class 不一丏丅丗上丐丐丏"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"NotificationBannerContentHolder.不一丏丅丗上丐丐丏"sv, "field"sv, "bannerType"sv, "public Nullable<丁丝与丑丏丒丆丕与> bannerType; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"NotificationBannerContentHolder.不一丏丅丗上丐丐丏"sv, "method"sv, "不一丏丅丗上丐丐丏"sv, "public 不一丏丅丗上丐丐丏() { }"sv, ""sv, 10, -1},
+    {"NotificationBannerContentHolder.不一丏丅丗上丐丐丏"sv, "method"sv, "一专丅丞丆丈丑下业"sv, "internal bool 一专丅丞丆丈丑下业(NotificationBannerContent x) { }"sv, ""sv, 12, -1},
     {"NotificationBannerContentHolder"sv, "field"sv, "Banners"sv, "public List<NotificationBannerContent> Banners; //Field offset: 0x10"sv, ""sv, 16, 16},
     {"NotificationBannerContentHolder"sv, "method"sv, "NotificationBannerContentHolder"sv, "public NotificationBannerContentHolder() { }"sv, ""sv, 18, -1},
-    {"NotificationBannerContentHolder"sv, "method"sv, "丘世上丏专丞丑专丗"sv, "internal NotificationBannerContent 丘世上丏专丞丑专丗(Nullable<丞上丄丛丅万不丒丛> 丗下丏丄丝东丒三丞) { }"sv, ""sv, 20, -1},
+    {"NotificationBannerContentHolder"sv, "method"sv, "与一东丝丝丁丄上世"sv, "internal NotificationBannerContent 与一东丝丝丁丄上世(Nullable<丁丝与丑丏丒丆丕与> 丁丒丏丁下丕丝丂丘) { }"sv, ""sv, 20, -1},
 }};
 }

@@ -22,12 +22,12 @@ public class GameEventData
 	public int UniqueId; //Field offset: 0x5C
 	[JsonProperty("pp")]
 	public List<GameCurrencyData> СurrencyPrices; //Field offset: 0x60
-	[JsonConverter(typeof(下丑丕丈丘丁丕一三))]
+	[JsonConverter(typeof(丏且丝丛下丒下丏万))]
 	[JsonProperty(PropertyName = "br", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 七丈丂专丐丒丄专东 BloggerReward; //Field offset: 0x68
-	[JsonConverter(typeof(东丝丛丞丄万丒丒下))]
+	internal 丘丒七万丁丅下且丆 BloggerReward; //Field offset: 0x68
+	[JsonConverter(typeof(专丙丄丕丆万丕专丟))]
 	[JsonProperty(PropertyName = "pity_mode", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	public 下东业与上丒业与一 PityMode; //Field offset: 0x70
+	public 丈丄丁丟不不丐万丝 PityMode; //Field offset: 0x70
 	[JsonProperty(PropertyName = "pity_first_mark", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public int PityFirstMark; //Field offset: 0x74
 	[JsonProperty(PropertyName = "pity_mark_step", DefaultValueHandling = DefaultValueHandling::Ignore (1))]

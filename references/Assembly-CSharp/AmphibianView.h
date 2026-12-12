@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"AmphibianView"sv, "field"sv, "maxRotorSpeed"sv, "private float maxRotorSpeed; //Field offset: 0x100"sv, "[SerializeField]"sv, 8, 256},
     {"AmphibianView"sv, "field"sv, "waterVfx"sv, "private GameObject waterVfx; //Field offset: 0x108"sv, "[SerializeField]"sv, 10, 264},
     {"AmphibianView"sv, "field"sv, "windVfx"sv, "private GameObject[] windVfx; //Field offset: 0x110"sv, "[SerializeField]"sv, 12, 272},
-    {"AmphibianView"sv, "field"sv, "一且与万丌三不且丟"sv, "internal float 一且与万丌三不且丟; //Field offset: 0x118"sv, ""sv, 13, 280},
-    {"AmphibianView"sv, "field"sv, "业丈丒与不丟丄丏丟"sv, "private float 业丈丒与不丟丄丏丟; //Field offset: 0x11C"sv, ""sv, 14, 284},
+    {"AmphibianView"sv, "field"sv, "三丛丑专丕丒丟丂丑"sv, "internal float 三丛丑专丕丒丟丂丑; //Field offset: 0x118"sv, ""sv, 13, 280},
+    {"AmphibianView"sv, "field"sv, "丞丐丑七丆丏世上不"sv, "private float 丞丐丑七丆丏世上不; //Field offset: 0x11C"sv, ""sv, 14, 284},
     {"AmphibianView"sv, "method"sv, "AmphibianView"sv, "public AmphibianView() { }"sv, ""sv, 16, -1},
     {"AmphibianView"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 18, -1},
-    {"AmphibianView"sv, "method"sv, "丈丂丁且丛万上丄丛"sv, "private void 丈丂丁且丛万上丄丛() { }"sv, ""sv, 20, -1},
-    {"AmphibianView"sv, "method"sv, "丕丘东万丑丆七丙丅"sv, "internal virtual void 丕丘东万丑丆七丙丅(HoverCarEngine 七七三三世丁三丌丂) { }"sv, ""sv, 22, -1},
+    {"AmphibianView"sv, "method"sv, "不丄丑一且一丙丏丁"sv, "private void 不丄丑一且一丙丏丁() { }"sv, ""sv, 20, -1},
+    {"AmphibianView"sv, "method"sv, "东丂丈丅且专丐丂万"sv, "internal virtual void 东丂丈丅且专丐丂万(HoverCarEngine 丅业丄丁丕万丏三东) { }"sv, ""sv, 22, -1},
 }};
 }

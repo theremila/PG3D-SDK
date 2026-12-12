@@ -12,12 +12,12 @@ internal sealed class TemplateEventCellViewComponentTreasure : TemplateEventCell
 	private List<GameObject> state_Available; //Field offset: 0x78
 	[SerializeField]
 	private List<GameObject> state_Completed; //Field offset: 0x80
-	private 丞丐丘丂丏七丐丂业 丒一丄丒丝丝丁丅丐; //Field offset: 0x88
+	private 东丞三丛丈不丄东东 丛丕丏不丘丅丕与丕; //Field offset: 0x88
 
 	public TemplateEventCellViewComponentTreasure() { }
 
 	public void U_ShowUnavailableMessage() { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝) { }
+	internal virtual void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }
 
 }

@@ -3,10 +3,10 @@
 internal sealed class GMHRecommendationsListView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丒不三丟丅与不丟丌; //Field offset: 0x0
+	private static Action 丞与丟丕丆丑万丆丆; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 且丂丘丆丒丗万万丒; //Field offset: 0x8
-	internal static readonly 三丒丂丏丞丐万与丛<Boolean> 丂专丘丐一丑且丛丂; //Field offset: 0x10
+	private static Action 丁丛丘丏业丈下丛丛; //Field offset: 0x8
+	internal static readonly 且丟世上丟且丙专且<Boolean> 上丂业丂且世丘上七; //Field offset: 0x10
 	[SerializeField]
 	private MiniPoolMonoBehaviour recommendationViewPool; //Field offset: 0x50
 	[SerializeField]
@@ -15,18 +15,10 @@ internal sealed class GMHRecommendationsListView : PGBehaviour
 	private SimpleBunner simpleBunner; //Field offset: 0x60
 	[SerializeField]
 	private MessageBannerView messageBannerView; //Field offset: 0x68
-	private List<专且丄丝七与丌丌与> 丕丒丈下丞专丘丌丆; //Field offset: 0x70
-	private List<GMHRecommendationView> 业丗丒丈丅东下丁下; //Field offset: 0x78
+	private List<一一丛丌丕业丏丂丈> 丛丈三丌丘上丛丄专; //Field offset: 0x70
+	private List<GMHRecommendationView> 专丒万丆丕七丆且东; //Field offset: 0x78
 
-	internal static event Action 丒不三丟丅与不丟丌
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 238
-		[CompilerGenerated]
-		internal remove { } //Length: 238
-	}
-
-	internal static event Action 且丂丘丆丒丗万万丒
+	internal static event Action 丁丛丘丏业丈下丛丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -34,7 +26,15 @@ internal sealed class GMHRecommendationsListView : PGBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal List<专且丄丝七与丌丌与> 丁丌且不一世上丗世
+	internal static event Action 丞与丟丕丆丑万丆丆
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 238
+		[CompilerGenerated]
+		internal remove { } //Length: 238
+	}
+
+	internal List<一一丛丌丕业丏丂丈> 业东丞丗丙丗不专丐
 	{
 		internal get { } //Length: 5
 	}
@@ -51,36 +51,36 @@ internal sealed class GMHRecommendationsListView : PGBehaviour
 
 	public void U_Show() { }
 
-	private void 一丝丗丝丘丂业丞丗() { }
-
-	internal List<专且丄丝七与丌丌与> 丄丗万丐三业丒且不() { }
+	private void 万专业与三上丌与丐(一一丛丌丕业丏丂丈 丞丅世丈丕丙丏丁七) { }
 
 	[CompilerGenerated]
-	internal static void 丄东丑万与丘且丕专(Action 丞丟丟上七丗不下丐) { }
+	internal static void 三丅东不丈丄且专业(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丆与丗丐丏万丈丈丌() { }
+	private void 三丌丘丘丞丙与专丌() { }
 
-	private void 丆且东万丅下七丕世() { }
-
-	[CompilerGenerated]
-	internal static void 上东丌丗专万专且丏(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丒三万丑丈且丑上丐() { }
-
-	private void 专丛与丝七东丛不一() { }
-
-	private void 丗业丛丑丛丄七丒三(专且丄丝七与丌丌与 丄丅丛丕东丘丏万万) { }
-
-	private void 丗丝丘丏下与与丞且() { }
+	internal List<一一丛丌丕业丏丂丈> 三丗丄三丝丅丛丟下() { }
 
 	[CompilerGenerated]
-	internal static void 世丆下丐丒上下上丌(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丐与业丐下世下七丅(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙一丈丞上万丑业丝(List<专且丄丝七与丌丌与> 丂丘不丕且丘丒丟丆 = null) { }
+	private void 丐且世万丏世丘一丌() { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	private void 专丞丁东与专不丄丏() { }
+
+	private void 世一三丏丄丑七七丛() { }
+
+	internal void 世丅专与且万丌丗七(List<一一丛丌丕业丏丂丈> 丕丛下丗丏一丟且丙 = null) { }
 
 	[CompilerGenerated]
-	internal static void 东丂东东三丂丒丟丑(Action 丞丟丟上七丗不下丐) { }
+	internal static void 世丐专丘丌且丛不丆(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 业丗丆东上丑东丛世() { }
+
+	private void 丛丏丄丅丟丞丏丕丆() { }
+
+	[CompilerGenerated]
+	internal static void 丟不丅不世不丒丟丐(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丟丙丝且丟上丗丙下() { }
 
 }

@@ -7,6 +7,6 @@ public class FlagPedestalController : MonoBehaviour
 
 	public FlagPedestalController() { }
 
-	public void SetColor(int 丑丈丟丘与与三东专) { }
+	public void SetColor(int 下东丟丁东丑七丅丅) { }
 
 }

@@ -5,13 +5,13 @@ public class Localize : MonoBehaviour
 	public string mTerm; //Field offset: 0x20
 	public string mTermSecondary; //Field offset: 0x28
 
-	public string 万丝一丄丝丙丝丆七
+	public string 不七丛丗七与业丗不
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public string 下上丅丐丐丑专专丝
+	public string 丟丒下世丌三丏七丘
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -23,8 +23,8 @@ public class Localize : MonoBehaviour
 
 	public string get_Term() { }
 
-	public void set_SecondaryTerm(string 丞丟丟上七丗不下丐) { }
+	public void set_SecondaryTerm(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_Term(string 丞丟丟上七丗不下丐) { }
+	public void set_Term(string 丞丟丙丅下万丒丙七) { }
 
 }

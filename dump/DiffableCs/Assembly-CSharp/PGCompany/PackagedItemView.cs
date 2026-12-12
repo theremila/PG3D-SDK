@@ -3,15 +3,15 @@ namespace PGCompany;
 internal class PackagedItemView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丗万业丁丑丗且业世; //Field offset: 0x0
+	private static Action 丘丐丐世丆业且丆业; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 七丂下丆丁丂丄不业; //Field offset: 0x50
+	private Action 丕丑且东丁三业丏丟; //Field offset: 0x50
 	[SerializeField]
 	private ItemListUI rewardsListUi; //Field offset: 0x58
-	protected 丟丄丘丌三与下与丘 三不丗丁丕丕丈丘丐; //Field offset: 0x60
-	protected IDisposable 丁丌业丌万丌丗丗丑; //Field offset: 0x68
+	protected 下下业三七万丝丐上 不一丙丝上七丕一上; //Field offset: 0x60
+	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x68
 
-	internal event Action 七丂下丆丁丂丄不业
+	internal event Action 丕丑且东丁三业丏丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -19,7 +19,7 @@ internal class PackagedItemView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal static event Action 丗万业丁丑丗且业世
+	internal static event Action 丘丐丐世丆业且丆业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -27,7 +27,7 @@ internal class PackagedItemView : PGBehaviour
 		internal remove { } //Length: 180
 	}
 
-	internal 丟丄丘丌三与下与丘 丄三丙下七丄七丕丐
+	internal 下下业三七万丝丐上 东世丛丁丑三丂丄丄
 	{
 		internal get { } //Length: 5
 	}
@@ -42,22 +42,22 @@ internal class PackagedItemView : PGBehaviour
 
 	public override void U_Open() { }
 
-	[CompilerGenerated]
-	internal void 丁丁丘不丙下丒丈东(Action 丞丟丟上七丗不下丐) { }
+	internal 下下业三七万丝丐上 丄三丒世一丕丛下丆() { }
 
 	[CompilerGenerated]
-	internal static void 丁丆丈丛丅丒丝下丁(Action 丞丟丟上七丗不下丐) { }
-
-	protected override void 三丄丕丟丕三业丞丝() { }
-
-	internal 丟丄丘丌三与下与丘 专丝丁丟丑丌丈且一() { }
-
-	internal override void 丙一丈丞上万丑业丝(丟丄丘丌三与下与丘 下东丝不丟丘与丏丘) { }
+	internal void 下丗丈七丌丈世丌丈(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丙丗丒丘丆上丌丕丒(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丌丑丌上丝丌丈七丝(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 东三丘丁且且丟世丛(Action 丞丟丟上七丗不下丐) { }
+	internal static void 不万七丄丗丝下丏且(Action 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 丐不丟七丙上世世下(Action 丞丟丙丅下万丒丙七) { }
+
+	protected override void 丒丁万丄与丕一专丆() { }
+
+	internal override void 世丅专与且万丌丗七(下下业三七万丝丐上 与丐且丁丟丂丗万东) { }
 
 }

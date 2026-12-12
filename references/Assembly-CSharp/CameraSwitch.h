@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CameraSwitch.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "CameraSwitch"sv, "public class CameraSwitch : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CameraSwitch"sv, "field"sv, "丙丐丌丁万三万丈丒"sv, "private int 丙丐丌丁万三万丈丒; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"CameraSwitch"sv, "field"sv, "丂丑丘丄丕丞丅丟一"sv, "private int 丂丑丘丄丕丞丅丟一; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"CameraSwitch"sv, "field"sv, "objects"sv, "public GameObject[] objects; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"CameraSwitch"sv, "field"sv, "text"sv, "public Text text; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"CameraSwitch"sv, "method"sv, "CameraSwitch"sv, "public CameraSwitch() { }"sv, ""sv, 9, -1},

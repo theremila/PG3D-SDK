@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"RadioToggle"sv, "field"sv, "OnSelectedObj"sv, "private GameObject OnSelectedObj; //Field offset: 0x40"sv, "[Header(\"Toggle\")] [SerializeField]"sv, 7, 64},
     {"RadioToggle"sv, "field"sv, "OnUnselectedObj"sv, "private GameObject OnUnselectedObj; //Field offset: 0x48"sv, "[SerializeField]"sv, 9, 72},
     {"RadioToggle"sv, "method"sv, "RadioToggle"sv, "public RadioToggle() { }"sv, ""sv, 11, -1},
-    {"RadioToggle"sv, "method"sv, "丏丐世丅丑丄丛丕七"sv, "protected virtual void 丏丐世丅丑丄丛丕七() { }"sv, ""sv, 13, -1},
+    {"RadioToggle"sv, "method"sv, "丝万三丕一丛丌丒丂"sv, "protected virtual void 丝万三丕一丛丌丒丂() { }"sv, ""sv, 13, -1},
 }};
 }

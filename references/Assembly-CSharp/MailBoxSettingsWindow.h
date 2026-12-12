@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"MailBoxSettingsWindow"sv, "field"sv, "Entertainment"sv, "private UIToggle Entertainment; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"MailBoxSettingsWindow"sv, "field"sv, "Upcoming"sv, "private UIToggle Upcoming; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"MailBoxSettingsWindow"sv, "field"sv, "Updates"sv, "private UIToggle Updates; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
-    {"MailBoxSettingsWindow"sv, "field"sv, "丘丐专与不且七不万"sv, "private Int32[] 丘丐专与不且七不万; //Field offset: 0x78"sv, ""sv, 15, 120},
+    {"MailBoxSettingsWindow"sv, "field"sv, "东丛东一丐丄丙丌丏"sv, "private Int32[] 东丛东一丐丄丙丌丏; //Field offset: 0x78"sv, ""sv, 15, 120},
     {"MailBoxSettingsWindow"sv, "method"sv, "MailBoxSettingsWindow"sv, "public MailBoxSettingsWindow() { }"sv, ""sv, 17, -1},
     {"MailBoxSettingsWindow"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
     {"MailBoxSettingsWindow"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 21, -1},
     {"MailBoxSettingsWindow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 23, -1},
-    {"MailBoxSettingsWindow"sv, "method"sv, "与丒一三丘丄专丘丏"sv, "private void 与丒一三丘丄专丘丏(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 25, -1},
+    {"MailBoxSettingsWindow"sv, "method"sv, "丛与丑丕不东丂丞三"sv, "private void 丛与丑丕不东丂丞三(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 25, -1},
 }};
 }

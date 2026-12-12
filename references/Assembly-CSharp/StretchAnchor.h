@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/StretchAnchor.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "StretchAnchor"sv, "internal class StretchAnchor : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"StretchAnchor"sv, "field"sv, "ExecuteMode"sv, "internal 一东丄丁三丕万七丈 ExecuteMode; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
+    {"StretchAnchor"sv, "field"sv, "ExecuteMode"sv, "internal 丌不丁丘且丅丕丁且 ExecuteMode; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"StretchAnchor"sv, "field"sv, "_leftAnchor"sv, "internal GameObject _leftAnchor; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"StretchAnchor"sv, "field"sv, "_rightAnchor"sv, "internal GameObject _rightAnchor; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
-    {"StretchAnchor"sv, "field"sv, "丞丕丏丗不丌丟业丁"sv, "private UIWidget 丞丕丏丗不丌丟业丁; //Field offset: 0x38"sv, ""sv, 12, 56},
-    {"StretchAnchor"sv, "field"sv, "业丟上七丈丒丆丙丄"sv, "private float 业丟上七丈丒丆丙丄; //Field offset: 0x40"sv, ""sv, 13, 64},
+    {"StretchAnchor"sv, "field"sv, "丟丏与丅一上丘丌万"sv, "private UIWidget 丟丏与丅一上丘丌万; //Field offset: 0x38"sv, ""sv, 12, 56},
+    {"StretchAnchor"sv, "field"sv, "丂丘丐丈丐丄丁丅丅"sv, "private float 丂丘丐丈丐丄丁丅丅; //Field offset: 0x40"sv, ""sv, 13, 64},
     {"StretchAnchor"sv, "field"sv, "pos1"sv, "public Vector3 pos1; //Field offset: 0x44"sv, ""sv, 14, 68},
     {"StretchAnchor"sv, "field"sv, "pos2"sv, "public Vector3 pos2; //Field offset: 0x50"sv, ""sv, 15, 80},
     {"StretchAnchor"sv, "field"sv, "distance"sv, "public float distance; //Field offset: 0x5C"sv, ""sv, 16, 92},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"StretchAnchor"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 20, -1},
     {"StretchAnchor"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"StretchAnchor"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 24, -1},
-    {"StretchAnchor"sv, "method"sv, "丁丌丁业与丐与万一"sv, "private void 丁丌丁业与丐与万一() { }"sv, ""sv, 26, -1},
-    {"StretchAnchor"sv, "method"sv, "业丕丗世与世专与丞"sv, "private void 业丕丗世与世专与丞() { }"sv, ""sv, 28, -1},
+    {"StretchAnchor"sv, "method"sv, "丅三一丗业丗丅丞丁"sv, "private void 丅三一丗业丗丅丞丁() { }"sv, ""sv, 26, -1},
+    {"StretchAnchor"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 28, -1},
 }};
 }

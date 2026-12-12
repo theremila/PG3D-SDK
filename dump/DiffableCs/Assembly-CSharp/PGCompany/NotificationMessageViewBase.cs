@@ -2,15 +2,15 @@ namespace PGCompany;
 
 internal abstract class NotificationMessageViewBase : PGBehaviour
 {
-	internal 七丘丁与丏世业与下 七丘丁与丏世业与下; //Field offset: 0x50
-	private Coroutine 丈丂丆丑丌丌丅一丆; //Field offset: 0x70
+	internal 丁万丐上丒不且丌一 丁万丐上丒不且丌一; //Field offset: 0x50
+	private Coroutine 三东且丂丑丝丑丟东; //Field offset: 0x70
 
 	protected NotificationMessageViewBase() { }
 
-	internal void 上业万丘丆业丑丝丝() { }
+	internal void 丂三丁丗丘丛与下丁() { }
 
-	private void 丑且丂丆万世世丄丅() { }
+	private void 丅三丏丂且丘丒丁丘() { }
 
-	internal abstract void 丙一丈丞上万丑业丝() { }
+	internal abstract void 世丅专与且万丌丗七() { }
 
 }

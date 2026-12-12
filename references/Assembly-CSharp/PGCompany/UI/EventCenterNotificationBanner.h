@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
     {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 10, -1},
     {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "ToEventCenter"sv, "public void ToEventCenter() { }"sv, ""sv, 12, -1},
-    {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "与丒丅丐丝丟不专专"sv, "internal static bool 与丒丅丐丝丟不专专() { }"sv, ""sv, 14, -1},
+    {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "丄丑三丄丌丐丝丌且"sv, "internal static bool 丄丑三丄丌丐丝丌且() { }"sv, ""sv, 14, -1},
 }};
 }

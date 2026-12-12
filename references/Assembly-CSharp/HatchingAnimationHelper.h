@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"HatchingAnimationHelper"sv, "method"sv, "OnCardShown"sv, "public void OnCardShown() { }"sv, ""sv, 17, -1},
     {"HatchingAnimationHelper"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
     {"HatchingAnimationHelper"sv, "method"sv, "OnGetPetCards"sv, "public void OnGetPetCards() { }"sv, ""sv, 21, -1},
-    {"HatchingAnimationHelper"sv, "method"sv, "StartCardLerp"sv, "public void StartCardLerp(int 丟丝万丏丟丑丈丗业) { }"sv, ""sv, 23, -1},
+    {"HatchingAnimationHelper"sv, "method"sv, "StartCardLerp"sv, "public void StartCardLerp(int 三丄丛丛丌丂三丂丏) { }"sv, ""sv, 23, -1},
 }};
 }

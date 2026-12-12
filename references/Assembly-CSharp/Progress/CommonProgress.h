@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Progress.CommonProgress.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Func<CategoryNames, Int32> <>9__2_0; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"Progress.CommonProgress.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"Progress.CommonProgress.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"Progress.CommonProgress.<>c"sv, "method"sv, "丆与丕丟丄下丞丐丛"sv, "internal int 丆与丕丟丄下丞丐丛(CategoryNames i) { }"sv, ""sv, 16, -1},
-    {"Progress.CommonProgress.<>c"sv, "method"sv, "丝丘丛与丐专世丘业"sv, "internal int 丝丘丛与丐专世丘业(CategoryNames i) { }"sv, ""sv, 18, -1},
+    {"Progress.CommonProgress.<>c"sv, "method"sv, "丘专丕下一丐世丑丐"sv, "internal int 丘专丕下一丐世丑丐(CategoryNames i) { }"sv, ""sv, 16, -1},
+    {"Progress.CommonProgress.<>c"sv, "method"sv, "丙业东丙业三与丄三"sv, "internal int 丙业东丙业三与丄三(CategoryNames i) { }"sv, ""sv, 18, -1},
     {"Progress.CommonProgress"sv, "field"sv, "LastBougthWeaponCategories"sv, "internal List<CategoryNames> LastBougthWeaponCategories; //Field offset: 0x10"sv, "[JsonProperty(\"wc\")]"sv, 23, 16},
     {"Progress.CommonProgress"sv, "method"sv, "CommonProgress"sv, "public CommonProgress() { }"sv, ""sv, 25, -1},
     {"Progress.CommonProgress"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 27, -1},
-    {"Progress.CommonProgress"sv, "method"sv, "一丆丅专一丛与世丌"sv, "internal static Dictionary<String, Object> 一丆丅专一丛与世丌(CommonProgress 下与丟丞丕且丄丏不, CommonProgress 世万一丅丞丑丟丐丂) { }"sv, ""sv, 29, -1},
-    {"Progress.CommonProgress"sv, "method"sv, "丛丂且丛且与丏七丄"sv, "internal static Dictionary<String, Object> 丛丂且丛且与丏七丄(CommonProgress 万上与丗丏丒且丁丐) { }"sv, ""sv, 31, -1},
+    {"Progress.CommonProgress"sv, "method"sv, "丕丕下丛万丏丛丆丕"sv, "internal static Dictionary<String, Object> 丕丕下丛万丏丛丆丕(CommonProgress 且上丈不丕丁丟丗一, CommonProgress 丕下丅丞业丝丐七丁) { }"sv, ""sv, 29, -1},
+    {"Progress.CommonProgress"sv, "method"sv, "丘丆丙丐丈七业不丏"sv, "internal static Dictionary<String, Object> 丘丆丙丐丈七业不丏(CommonProgress 丘一丅丑丏丗丐万丞) { }"sv, ""sv, 31, -1},
 }};
 }

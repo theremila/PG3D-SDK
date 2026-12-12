@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"GuiApplyer"sv, "method"sv, "get_Group"sv, "public GuiApplyersGroup get_Group() { }"sv, ""sv, 18, -1},
     {"GuiApplyer"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 20, -1},
     {"GuiApplyer"sv, "method"sv, "OnEnable"sv, "internal override void OnEnable() { }"sv, ""sv, 22, -1},
-    {"GuiApplyer"sv, "method"sv, "丄丝丏下丕丅丁丝丝"sv, "internal override bool 丄丝丏下丕丅丁丝丝() { }"sv, ""sv, 24, -1},
-    {"GuiApplyer"sv, "method"sv, "丏三丙上且一与三丙"sv, "protected override void 丏三丙上且一与三丙() { }"sv, ""sv, 26, -1},
-    {"GuiApplyer"sv, "method"sv, "丘七丈丁一丝丛丕丐"sv, "internal override bool 丘七丈丁一丝丛丕丐() { }"sv, ""sv, 28, -1},
-    {"GuiApplyer"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal override void 丙一丈丞上万丑业丝(GuiApplyersGroup 丞丟丒不丕七业丛七) { }"sv, ""sv, 30, -1},
+    {"GuiApplyer"sv, "method"sv, "丁一丟丁不丙丙七丗"sv, "protected override void 丁一丟丁不丙丙七丗() { }"sv, ""sv, 24, -1},
+    {"GuiApplyer"sv, "method"sv, "丗丆丅且不下东丛丞"sv, "internal override bool 丗丆丅且不下东丛丞() { }"sv, ""sv, 26, -1},
+    {"GuiApplyer"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal override void 世丅专与且万丌丗七(GuiApplyersGroup 丌下三丟丁三丕丛丌) { }"sv, ""sv, 28, -1},
+    {"GuiApplyer"sv, "method"sv, "世且不丕丟万世丐三"sv, "internal override bool 世且不丕丟万世丐三() { }"sv, ""sv, 30, -1},
 }};
 }

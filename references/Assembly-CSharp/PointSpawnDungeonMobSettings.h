@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PointSpawnDungeonMobSettings"sv, "field"sv, "nameMob"sv, "public string nameMob; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PointSpawnDungeonMobSettings"sv, "field"sv, "patrolListArea"sv, "public List<BoxCollider> patrolListArea; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PointSpawnDungeonMobSettings"sv, "field"sv, "chaseListArea"sv, "public List<BoxCollider> chaseListArea; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"PointSpawnDungeonMobSettings"sv, "field"sv, "typeComplexyty"sv, "public 上业七东一丘丞丄丄 typeComplexyty; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"PointSpawnDungeonMobSettings"sv, "field"sv, "typeSpawnDungeonTask"sv, "public 上七丞丘业不丙世不 typeSpawnDungeonTask; //Field offset: 0x3C"sv, ""sv, 9, 60},
+    {"PointSpawnDungeonMobSettings"sv, "field"sv, "typeComplexyty"sv, "public 丙东三丙丁七丂专丏 typeComplexyty; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"PointSpawnDungeonMobSettings"sv, "field"sv, "typeSpawnDungeonTask"sv, "public 丅下下丛丂世丗丄丈 typeSpawnDungeonTask; //Field offset: 0x3C"sv, ""sv, 9, 60},
     {"PointSpawnDungeonMobSettings"sv, "field"sv, "checkWeight"sv, "public bool checkWeight; //Field offset: 0x40"sv, ""sv, 10, 64},
     {"PointSpawnDungeonMobSettings"sv, "method"sv, "PointSpawnDungeonMobSettings"sv, "public PointSpawnDungeonMobSettings() { }"sv, ""sv, 12, -1},
 }};

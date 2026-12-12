@@ -1,12 +1,12 @@
 //Type is in global namespace
 
-internal sealed class PixelPassBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class PixelPassBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
-	internal static PixelPassBanner 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static PixelPassBanner 丑一三丏不丞上丅万; //Field offset: 0x0
 	[SerializeField]
 	private PixelPassView pixelPassView; //Field offset: 0x1A8
-	private readonly List<GameObject> 丞丝万一下丌一一丄; //Field offset: 0x1B0
-	private Coroutine 专丛丛丘一丂丘三丆; //Field offset: 0x1B8
+	private readonly List<GameObject> 丂丙丛丟丟业丗丁下; //Field offset: 0x1B0
+	private Coroutine 一业丝三万丆丘七丂; //Field offset: 0x1B8
 
 	public PixelPassBanner() { }
 
@@ -30,12 +30,12 @@ internal sealed class PixelPassBanner : BannerWindowWithBack, 三一丈七东丆
 
 	public override void TurnOn() { }
 
-	private void 丄下下业七丐不与丙() { }
+	private void 丁丂丏丛丛丅世丑且(string 七丌丝丂丁丁丄丄丌) { }
 
-	private void 下丞丑丕专业丞丌七() { }
+	private void 万丌东业丟丁世上丐() { }
 
-	private void 丕丐丂上丗丄三丞丑(string 业不丙上万丕三东丅) { }
+	private void 丐丈丐丝上丗专下丛() { }
 
-	private void 丙一下丕万丌东丑丑() { }
+	private void 业丆世丘丈丁丑世丟() { }
 
 }

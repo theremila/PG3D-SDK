@@ -10,8 +10,8 @@ public class FortKilledByUI : MonoBehaviour
 
 	public FortKilledByUI() { }
 
-	internal void 上业万丘丆业丑丝丝(string 丄万上丆与丘且一丆) { }
+	internal void 丂三丁丗丘丛与下丁(string 一丐丅世丑丑丙丞且) { }
 
-	internal void 丑且丂丆万世世丄丅() { }
+	internal void 丅三丏丂且丘丒丁丘() { }
 
 }

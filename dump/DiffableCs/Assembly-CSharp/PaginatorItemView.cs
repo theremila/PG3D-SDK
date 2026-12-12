@@ -11,6 +11,6 @@ internal sealed class PaginatorItemView : PGBehaviour
 
 	public PaginatorItemView() { }
 
-	internal void 丑丁七丙丙上丏丒丐(bool 丄且丝丘丑丏丝丈丅, bool 一一丑一不东丐与下) { }
+	internal void 丏丆丒丘三丑丙不丑(bool 丅丌丌丈万业丆且七, bool 万丐丆丞丂丈不丒丁) { }
 
 }

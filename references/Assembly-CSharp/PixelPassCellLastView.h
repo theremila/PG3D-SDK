@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PixelPassCellLastView"sv, "field"sv, "openNumberLabel"sv, "private UILabel openNumberLabel; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"PixelPassCellLastView"sv, "field"sv, "progressIndicator"sv, "private GameObject progressIndicator; //Field offset: 0x88"sv, "[SerializeField]"sv, 12, 136},
     {"PixelPassCellLastView"sv, "method"sv, "PixelPassCellLastView"sv, "public PixelPassCellLastView() { }"sv, ""sv, 14, -1},
-    {"PixelPassCellLastView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丞丂七丄且三专丒东 丟丌下东丌世世专丏) { }"sv, ""sv, 16, -1},
+    {"PixelPassCellLastView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(丅丝丏不丙丗与丒专 专专丈丁一七丗不不) { }"sv, ""sv, 16, -1},
 }};
 }

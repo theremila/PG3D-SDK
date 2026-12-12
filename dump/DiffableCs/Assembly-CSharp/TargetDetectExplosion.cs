@@ -2,7 +2,7 @@
 
 public class TargetDetectExplosion : MonoBehaviour
 {
-	private bool 下丌世丒丆丘丏丞丆; //Field offset: 0x20
+	private bool 丐业专东上丗世不七; //Field offset: 0x20
 	[Header("Detect settings")]
 	public float durationBeforeExplosion; //Field offset: 0x24
 	[SerializeField]
@@ -14,8 +14,8 @@ public class TargetDetectExplosion : MonoBehaviour
 
 	private void OnTargetEnter() { }
 
-	private void OnTriggerEnter(Collider 丌世丏丗丒业丙丘丙) { }
+	private void OnTriggerEnter(Collider 丛不丌丐丕丕东丌丘) { }
 
-	private bool 专东丌丁丗三丂丝上(Transform 丄下丐丆下下丗三丗) { }
+	private bool 东且专业丟下丈丕丆(Transform 丆丕丞万丁丗东且丝) { }
 
 }

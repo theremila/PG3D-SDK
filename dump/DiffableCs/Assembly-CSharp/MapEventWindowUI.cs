@@ -12,7 +12,7 @@ public class MapEventWindowUI : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 丕万万丌丌三丈上丗(MapEventRewardItem x) { }
+		internal bool 丐丂丈业丄丕与东且(MapEventRewardItem x) { }
 
 	}
 
@@ -73,11 +73,11 @@ public class MapEventWindowUI : PGBehaviour
 	public GameObject likeRateIcon; //Field offset: 0x1B0
 	public GameObject progressSeparator; //Field offset: 0x1B8
 	public GameObject progressSeparatorContainer; //Field offset: 0x1C0
-	private List<GameObject> 世丙东七丐丆丈丂丒; //Field offset: 0x1C8
-	private 丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏; //Field offset: 0x1D0
-	private OfferItem 专丝丝七丟丈丝丄丙; //Field offset: 0x1D8
-	private bool 专丝丞丒丝不丂丝与; //Field offset: 0x1E0
-	private bool 丁丈丕丞丏丌丈上且; //Field offset: 0x1E1
+	private List<GameObject> 丗世七丟丝丘丝丝丞; //Field offset: 0x1C8
+	private 世不上丒丈丅三丄丛 丝下丕丕上丌上七七; //Field offset: 0x1D0
+	private OfferItem 丝东丕东丅东三世上; //Field offset: 0x1D8
+	private bool 丆业丂丂丝专一丁丑; //Field offset: 0x1E0
+	private bool 丟丈丒专一丙丙且丗; //Field offset: 0x1E1
 	[SerializeField]
 	private GameObject _brawlSettings; //Field offset: 0x1E8
 	[SerializeField]
@@ -96,7 +96,7 @@ public class MapEventWindowUI : PGBehaviour
 	private GameObject iconFlagCapture; //Field offset: 0x220
 	[SerializeField]
 	private GameObject iconCapturePoints; //Field offset: 0x228
-	private GameEventExtendedEventInfoView 业万且三万丈丈下丑; //Field offset: 0x230
+	private GameEventExtendedEventInfoView 丑不丏专丒专丛万不; //Field offset: 0x230
 	[SerializeField]
 	private UILabel SizeMapLabel; //Field offset: 0x238
 	[SerializeField]
@@ -107,13 +107,13 @@ public class MapEventWindowUI : PGBehaviour
 	private GameObject TouchToCloseLabel; //Field offset: 0x250
 	[SerializeField]
 	private UILabel NoSpecialConditions; //Field offset: 0x258
-	private List<且丕丝不丐七一一丂> 丑专东不与万专七丐; //Field offset: 0x260
-	private bool 一与丆三专世丄丂丑; //Field offset: 0x268
-	private bool 丒丈丕丈丄上丛丟三; //Field offset: 0x269
-	private IDisposable 丐丕丈七东丁业丅丟; //Field offset: 0x270
-	private IDisposable 东丘上一丁七丑丒丑; //Field offset: 0x278
+	private List<三丞丙丒丐丐丛世一> 丟下丕丆丅丕丟世丕; //Field offset: 0x260
+	private bool 七上万一业业丐一世; //Field offset: 0x268
+	private bool 东七丗丌东丆丌世丁; //Field offset: 0x269
+	private IDisposable 业丆丒一丕丝专丒七; //Field offset: 0x270
+	private IDisposable 丞三丝三丕不世丐世; //Field offset: 0x278
 
-	private GameEventExtendedEventInfoView 三上丌三万丟三丁丗
+	private GameEventExtendedEventInfoView 万丐三七一业丌一上
 	{
 		private get { } //Length: 375
 	}
@@ -138,50 +138,50 @@ public class MapEventWindowUI : PGBehaviour
 
 	public void UpdateEquipLabelStatus() { }
 
-	private void 一丂丞丅丟丙世三丂(bool 三东上业专丆丑三丟) { }
+	private void 丁专丗丞丟丐丘专东() { }
 
-	internal void 一丄专丟七丄丆一且(Nullable<东丗丝万世丝一丛丁> 丏且丟一丞丁丙丗与) { }
+	private void 丁丘丆丁业且丅丟业(int 东三丑丗丟丟丑丘与, 三丞丙丒丐丐丛世一 丁且上与东七丐丒丄, KeyValuePair<CategoryNames, Single> 丘专丅三丝丞世丒丄) { }
 
-	private void 丁丄下上丞丕业丞丙(上上世丏丟丁丝一三 丏丆一丌专丁丙东丞) { }
+	private void 丄丁丝丕丗丝上万丗() { }
 
-	private void 丁丈丈丒世丂丁东业(int 丏丛七专三丕丆世一, 且丕丝不丐七一一丂 且丘世世丗专丌七丈, KeyValuePair<CategoryNames, Single> 一丆丘丑丁一与丄七) { }
+	private void 丈万一丆丄丂丐一丆() { }
 
-	private void 丄丗专丏丑丏与世与() { }
+	internal void 丈丘丗业业丘丕丘丝(Nullable<且且三丂东且不丘七> 且一与丗丕丌丒丘丌) { }
 
-	private void 丄丙业不下丁丄丙丆() { }
+	private void 上丘万丄专丙且下丗(丕丈丁丌丌丂东丆世 三丕丝丈丞丟丞丂与) { }
 
-	private void 丅专丁一丑丆业丙丛(int 丏丛七专三丕丆世一, 万丝七东万丗丁一且 丐丄丗丑丗丁丆万丁) { }
-
-	private GameEventExtendedEventInfoView 丆一丈丟不业丅丞与() { }
-
-	private void 丈业专上丕三丕丝丝() { }
-
-	internal void 上世且丘丘丟丌世丄() { }
-
-	private void 下世丌丈丈与专世丄(int 丏丛七专三丕丆世一, 且丕丝不丐七一一丂 且丘世世丗专丌七丈) { }
-
-	private void 丌丛丂丁丗丒七世丈() { }
-
-	private void 与丂丈丙丗万世丑下() { }
-
-	private void 丑丒业丌东丕三专一() { }
-
-	private void 丑丙丗且丟丁一世丄(万丝七东万丗丁一且 丌世丏一世丁不丏丐) { }
-
-	private void 丙一丌丗业一一七且() { }
+	private void 上业丗丗丘三丁丞丟(int 东三丑丗丟丟丑丘与, 丕丈丁丌丌丂东丆世 与丟丒下上世丒丗上) { }
 
 	[CompilerGenerated]
-	private void 丙且丌专与丑丞丄丗(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丏丄丒丒丑丞业丕万(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 业丁丞上丅丕专三丄(丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏, bool 不丆七丛丌丅丕且一) { }
+	private void 丏丅七万丛丏丘世丄() { }
 
-	private void 丛七不丁丟丝专丞东() { }
+	internal void 丐且世万丏世丘一丌(世不上丒丈丅三丄丛 丝下丕丕上丌上七七, bool 一丅丘丛丆丛丐与丕) { }
 
-	private void 东东丑下丄丞专丐上() { }
+	private void 丒丈七丞丈上与丟丁(bool 丗与七丏丝丄丙上丅) { }
+
+	private void 专丏东上丗业万丏丗() { }
+
+	private GameEventExtendedEventInfoView 专丟丘不业专丁万丅() { }
 
 	[CompilerGenerated]
-	private void 丞丛丏丝丆世不七丅(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 且丐东东丌丈下丘七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丟丂丁三一丟丌丁丙() { }
+	private void 丕丞七世丑丝丗丌丄() { }
+
+	private void 丙业且丗与丛专丕丕() { }
+
+	private void 业丘与丅业丐丟丄与() { }
+
+	internal void 丛丁丈丂丝丛上丙丒() { }
+
+	private void 丛丙丝丟丏东丘丄三(丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝) { }
+
+	private void 丝丁丒丅上东东丐东(int 东三丑丗丟丟丑丘与, 三丞丙丒丐丐丛世一 丁且上与东七丐丒丄) { }
+
+	private void 丝与丟下丕七且丒丛() { }
+
+	private void 丝专丄七丄丗业丈不() { }
 
 }

@@ -3,15 +3,15 @@ namespace PGCompany.Gui;
 internal sealed class PlayerDamagesIndicationStack : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static PlayerDamagesIndicationStack <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
+	private static PlayerDamagesIndicationStack <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private int _stackSize; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _playerLastDamagesIndication; //Field offset: 0x28
-	private PlayerLastDamagesIndication[] 丌一与丁丛专丐丟且; //Field offset: 0x30
-	private HashSet<丗世三且丑三上丂一> 丗三丌专丗丝丕丄下; //Field offset: 0x38
+	private PlayerLastDamagesIndication[] 一专下丙丘专丆丛业; //Field offset: 0x30
+	private HashSet<丕丏丞与三丝丟三丙> 世与丄丏三丌七丄不; //Field offset: 0x38
 
-	internal static PlayerDamagesIndicationStack 丒丘丆丒丟丕万东东
+	internal static PlayerDamagesIndicationStack 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -25,26 +25,26 @@ internal sealed class PlayerDamagesIndicationStack : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 丁三东业专丕七丐丕(丗世三且丑三上丂一 下丑丞丛丛丏世丐丆) { }
+	internal void 丄万丅丘丗丁丒不丆(丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }
 
-	private void 七一丟下丛三丝七七(丗世三且丑三上丂一 丅丂万丁业业丒且丑) { }
+	private PlayerDamagesIndication 丄万三丞丕丌丞丁上(PlayerDamagesIndication[] 与业世世万丙上世丒, 丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }
 
-	private void 与丘世丂丟丑丞丆东() { }
+	private void 丆丄丄丘丁丗七丁丞(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	private PlayerDamagesIndication 丐七东丞丞丆丙丆上(PlayerDamagesIndication[] 丅世与业丂且专丒三, 丗世三且丑三上丂一 下丑丞丛丛丏世丐丆) { }
-
-	internal void 丑七业丆丝丅与丂一(丗世三且丑三上丂一 下丑丞丛丛丏世丐丆) { }
+	private void 丈丗丈丏丕丁丛与东(丕丏丞与三丝丟三丙 三丁与世东上丗丗丕) { }
 
 	[CompilerGenerated]
-	internal static PlayerDamagesIndicationStack 丑下与丕一丈丅丁丛() { }
-
-	private void 丗下七丗丗丞丐丈丙(丑丁七丟东丙三一专 世丐丗丙丙丒丒丏丄) { }
+	internal static PlayerDamagesIndicationStack 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(PlayerDamagesIndicationStack 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(PlayerDamagesIndicationStack 丞丟丙丅下万丒丙七) { }
 
-	private void 丕与不丞丆丞业丝东(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	private void 丏丄丝不三三丌丁丐(丈丞丑丕丄丟专丐丁 丄丞专且世丞丗丘万) { }
 
-	private PlayerLastDamagesIndication 丙丅丆丞与七丗丅丕() { }
+	private void 丏丐一业丕三不且东() { }
+
+	internal void 且业丆东万东丌且丐(丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }
+
+	private PlayerLastDamagesIndication 世丙三丅丁丒且丛丐() { }
 
 }

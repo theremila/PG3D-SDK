@@ -3,14 +3,14 @@
 internal class BattleEmojiController : EmojiController
 {
 	public bool testEmoji; //Field offset: 0x38
-	private EmojiChat 与丆丏丙世万丂丁丄; //Field offset: 0x40
+	private EmojiChat 上与丁不三下东丄丘; //Field offset: 0x40
 	public EmojiPanel emojiPanel; //Field offset: 0x48
 	public UISprite bgForRect; //Field offset: 0x50
 	public UISprite bgForLeftRect; //Field offset: 0x58
-	private Vector3 业且丟丗丐丁且丌丂; //Field offset: 0x60
-	private Vector3 业丛丟上七不世七世; //Field offset: 0x6C
-	private bool 丈且下丂丘下且世七; //Field offset: 0x78
-	private Camera 丂丈三丑下专丛万丆; //Field offset: 0x80
+	private Vector3 丆丈三一丈下丂丗三; //Field offset: 0x60
+	private Vector3 丕丆七丛丘丞丈丏丕; //Field offset: 0x6C
+	private bool 丈丘丟丅七丑丏丈世; //Field offset: 0x78
+	private Camera 与丌世丘丞下三丆七; //Field offset: 0x80
 
 	public BattleEmojiController() { }
 
@@ -18,18 +18,18 @@ internal class BattleEmojiController : EmojiController
 
 	protected virtual void OnEnable() { }
 
-	public virtual void SendEmoji(string 业丆且不丗丂丙丝与) { }
+	public virtual void SendEmoji(string 丝丌丒一三丘世专丛) { }
 
-	internal virtual void 丁丄丈世万七丅丞丌(NetworkStartTable 七丆业专丒丌丌丏丄, string 业丆且不丗丂丙丝与) { }
+	internal void 丁丟丙丛丗丈丒万丁(bool 丛丝丄丄丅万一不与 = false) { }
 
-	internal virtual bool 丄丂东一丝万丆丞丝(NetworkStartTable 上不丝三丟丟上丟业) { }
+	internal virtual void 七丐丒丒不下丏丞丐(NetworkStartTable 且丆丑不丄且丂东与, string 丝丌丒一三丘世专丛) { }
 
-	protected virtual EmojiChat 丅丛丂专东与丙丏丕() { }
+	internal bool 七丙下丈丝世丒丘上(Vector2 不丂万丕上丛丌丝丗) { }
 
-	internal bool 丏三丙万上世上丝丟(Vector2 丄世丗东万丆丑不七) { }
+	protected virtual EmojiChat 三一丝丞丈丐丈丏丆() { }
 
-	protected virtual void 业且丂业丁丈丗下丞(EmojiChat 与东丅丑丈丟丅丛丝) { }
+	protected virtual void 下丏七丏一丁丆专丞(EmojiChat 世与丑丑丐下丕下与) { }
 
-	internal void 丛丘东丞且且丄一下(bool 丈丌丞丂上不丌丐下 = false) { }
+	internal virtual bool 丏丛丆丈丌丆丁丗业(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
 
 }

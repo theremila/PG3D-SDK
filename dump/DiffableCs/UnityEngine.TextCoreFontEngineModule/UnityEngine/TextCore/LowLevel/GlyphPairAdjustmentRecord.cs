@@ -15,7 +15,7 @@ public struct GlyphPairAdjustmentRecord : IEquatable<GlyphPairAdjustmentRecord>
 
 	public FontFeatureLookupFlags featureLookupFlags
 	{
-		 get { } //Length: 3212
+		 get { } //Length: 6
 	}
 
 	public GlyphAdjustmentRecord firstAdjustmentRecord

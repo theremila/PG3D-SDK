@@ -5,6 +5,6 @@ internal class MoveToTargetCurrentAiState : CurrentAiState
 
 	public MoveToTargetCurrentAiState() { }
 
-	internal virtual 丈东丁三与丕丘三丅 丛丄一世丆七丆东丛(丈东丁三与丕丘三丅 与万丙丕丕丆丞上丆) { }
+	internal virtual 与丐东七丂丅丈丆下 丙丁与专且丙丂上丏(与丐东七丂丅丈丆下 不不丅丟丅不东丒不) { }
 
 }

@@ -4,7 +4,7 @@ internal sealed class ReportPlayerReasonPanel : MonoBehaviour
 {
 	private class Data
 	{
-		public 丒丛丗不丛丞万与业 type; //Field offset: 0x10
+		public 丏丝丙不丄与下丞专 type; //Field offset: 0x10
 		public string key; //Field offset: 0x18
 		public Color color; //Field offset: 0x20
 
@@ -12,33 +12,33 @@ internal sealed class ReportPlayerReasonPanel : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丆丈且丞丁不丄丟丌
-	{
-		public Action onClosePanel; //Field offset: 0x10
-
-		public 丆丈且丞丁不丄丟丌() { }
-
-		internal void 丅丗丙丅与丆丗丈丒(object _, EventArgs _) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上且丌丆丆丁丂三丘
-	{
-		public 丒丛丗不丛丞万与业 type; //Field offset: 0x10
-
-		public 上且丌丆丆丁丂三丘() { }
-
-		internal bool 丂与丌丌丏丒万丂丕(Data x) { }
-
-	}
-
-	private enum 丒丛丗不丛丞万与业 : int
+	private enum 丏丝丙不丄与下丞专 : int
 	{
 		None = 0,
 		Choose = 1,
 		Submit = 2,
+	}
+
+	[CompilerGenerated]
+	private sealed class 丗丅一万一上七丐专
+	{
+		public 丏丝丙不丄与下丞专 type; //Field offset: 0x10
+
+		public 丗丅一万一上七丐专() { }
+
+		internal bool 丑七丅不与丑丁丂丅(Data x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘且万上丂丘万丐丛
+	{
+		public Action onClosePanel; //Field offset: 0x10
+
+		public 丘且万上丂丘万丐丛() { }
+
+		internal void 丟丁丅丂丕丛与三丙(object _, EventArgs _) { }
+
 	}
 
 	[SerializeField]
@@ -62,12 +62,12 @@ internal sealed class ReportPlayerReasonPanel : MonoBehaviour
 	[Header("Settings")]
 	[SerializeField]
 	private Data[] settings; //Field offset: 0x68
-	private readonly List<ReportPlayerTogglePanel> 丕世一上丈丏上且不; //Field offset: 0x70
-	private string 丌丝万七不万万七三; //Field offset: 0x78
-	private Action<List`1<String>> 东下丂丙与世不丝丄; //Field offset: 0x80
-	private bool 不丟三丛丙丈下丞不; //Field offset: 0x88
+	private readonly List<ReportPlayerTogglePanel> 丟丙丘专丟丑丈上丄; //Field offset: 0x70
+	private string 丅万一下丟七丂世一; //Field offset: 0x78
+	private Action<List`1<String>> 丒与丗与丒丝丞七丅; //Field offset: 0x80
+	private bool 丛与丆且专业不丒丑; //Field offset: 0x88
 
-	private bool 且丄丗丝丒丑一业且
+	private bool 丒丘东丒专丕万七丄
 	{
 		private get { } //Length: 8
 		private set { } //Length: 74
@@ -75,24 +75,24 @@ internal sealed class ReportPlayerReasonPanel : MonoBehaviour
 
 	public ReportPlayerReasonPanel() { }
 
-	public void Listen(Action<List`1<String>> 丛三丘业丄一丄丁丑, Action 丈丝万丝丝世丆专一) { }
+	public void Listen(Action<List`1<String>> 且丏上丆一丏三丆丌, Action 丘丁万世丅丐万丌丞) { }
 
-	public void SetData(IReadOnlyList<丒丑三一丗专丒丗与> 丏下丝丗专与业下丐, string 丑丏丝丛丌东丄丛丁, int 不业丄三且东万与七) { }
+	public void SetData(IReadOnlyList<丈丄丐业一下丝一且> 且丟一世专丒东丐万, string 上丗一丄三一丂三丐, int 丕丕专东丏专丝丄丝) { }
 
-	public void SetLocalisation(string 丅世且七七丌丗丆一) { }
+	public void SetLocalisation(string 丛东丅业丟东丅三一) { }
 
-	private void 万专一东且东且丝丛(bool 丐丘丗三七与世丁一) { }
+	private void 七丁丘丘丆丕丟丟丒(丏丝丙不丄与下丞专 丐丄丈业丆七丆不丕) { }
 
-	private void 丏丛七且丘丌丙丕丛(IReadOnlyList<丒丑三一丗专丒丗与> 丏下丝丗专与业下丐) { }
+	private void 与与上丑丘一丛丆丂(bool 不不且丗丐与不万业) { }
 
-	private void 丗三不丏不丌丆且丒(bool 且且丏丈丟专不丝下) { }
+	private bool 且东专丞丕丐万三丐() { }
 
-	private void 丗丗丅丕丝丆世东三(bool 丞丟丟上七丗不下丐) { }
+	private void 丕丑专丈丗与丏丞丄() { }
 
-	private void 丗且世丈丒万丌专丅() { }
+	private void 丘上且丘丝丆与丘丄(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 东丛世丑丄世丈丌专(丒丛丗不丛丞万与业 专万丁丌且丌万丟丘) { }
+	private void 丝三丅丆丕丟一丁丐(IReadOnlyList<丈丄丐业一下丝一且> 且丟一世专丒东丐万) { }
 
-	private bool 丟一丅丈业丗丅一丌() { }
+	private void 丟丘三且一下一七七(bool 丞丄丌世丛世世丒一) { }
 
 }

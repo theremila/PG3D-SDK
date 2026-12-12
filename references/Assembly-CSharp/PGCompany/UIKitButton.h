@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.UIKitButton"sv, "field"sv, "colorApplier"sv, "public UIKitButtonColorApplier colorApplier; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PGCompany.UIKitButton"sv, "field"sv, "sizeApplier"sv, "public UIKitButtonSizeApplier sizeApplier; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PGCompany.UIKitButton"sv, "method"sv, "UIKitButton"sv, "public UIKitButton() { }"sv, ""sv, 9, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetInteractable"sv, "public void SetInteractable(bool 世世丐丛丗丗丟且丒) { }"sv, ""sv, 11, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetLabel"sv, "public void SetLabel(string 三上上丒东丘丝一丅) { }"sv, ""sv, 13, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetNotification"sv, "public void SetNotification(bool 丑丏丝业丈丂一丙上, string 三上上丒东丘丝一丅 = null) { }"sv, ""sv, 15, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetPrice"sv, "public void SetPrice(int 丑与世丈专不丕丛丞, bool 三丏下不丕业丕专丛) { }"sv, ""sv, 17, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetTimer"sv, "public void SetTimer(string 三上上丒东丘丝一丅) { }"sv, ""sv, 19, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "东业丅丈业与丘世丂"sv, "private Transform 东业丅丈业与丘世丂(string 世丑丂上丐丅丝下上) { }"sv, ""sv, 21, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetInteractable"sv, "public void SetInteractable(bool 丗丏七丝不丏万七丗) { }"sv, ""sv, 11, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetLabel"sv, "public void SetLabel(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 13, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetNotification"sv, "public void SetNotification(bool 三丂丆丐丌丛东丆与, string 丘业丑丕丕丅丙与不 = null) { }"sv, ""sv, 15, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetPrice"sv, "public void SetPrice(int 丈丁不丟丅丙丌丄业, bool 丆下世丕丞丅丘丏丒) { }"sv, ""sv, 17, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetTimer"sv, "public void SetTimer(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 19, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "丂丙丙三丞上丏丏丈"sv, "private Transform 丂丙丙三丞上丏丏丈(string 一丏丞丈丘不东丐丁) { }"sv, ""sv, 21, -1},
 }};
 }

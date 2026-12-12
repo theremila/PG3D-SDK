@@ -12,12 +12,12 @@ internal class ScenarioController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丏三且七丙东且下丕(ScenarioZoneSettings x) { }
+		internal bool 丛丈专丝丛丘丒丙万(ScenarioZoneSettings x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丟丘下三丄丆丕专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆业与且专丘不丄一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ internal class ScenarioController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丟丘下三丄丆丕专(int <>1__state) { }
+		public 丆业与且专丘不丄一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,7 +56,45 @@ internal class ScenarioController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丑丒丛丝与丗世不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒世丗丈丄丗丑一丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public ScenarioController <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丒世丗丈丄丗丑一丌(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丒丙丘丅丄丑丕丌专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -76,7 +114,7 @@ internal class ScenarioController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗丑丒丛丝与丗世不(int <>1__state) { }
+		public 丒丙丘丅丄丑丕丌专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -94,58 +132,20 @@ internal class ScenarioController : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丞丗七丁丝丒丐丄万 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public ScenarioController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丞丗七丁丝丒丐丄万(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal static ScenarioController 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static ScenarioController 上业三三专丝世业世; //Field offset: 0x0
 	public List<ScenarioZoneSettings> listZones; //Field offset: 0x20
 	[SerializeField]
 	private ScenarioZoneSettings scenarioSettings; //Field offset: 0x28
 	[SerializeField]
 	private List<ScenarioZoneSettings> listGenerateScenario; //Field offset: 0x30
 	[SerializeField]
-	private List<上七丞丘业不丙世不> _listTypeScenario; //Field offset: 0x38
+	private List<丅下下丛丂世丗丄丈> _listTypeScenario; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action 上下下七业丁下世丟; //Field offset: 0x40
-	private bool 丐三不丈七丁万丐三; //Field offset: 0x48
-	private bool 丌丏业丑丝丐七丐丘; //Field offset: 0x49
-	private int 七七与东丙丛丄丟东; //Field offset: 0x4C
-	private int 丝专丌丆丂丞丝丝丅; //Field offset: 0x50
+	private Action 上丌丂丏专丑丘丁下; //Field offset: 0x40
+	private bool 丐丗万专万丟上业丙; //Field offset: 0x48
+	private bool 丘下丘下丘丂丞不业; //Field offset: 0x49
+	private int 丝丗世不丅丒丑丞上; //Field offset: 0x4C
+	private int 丑一一丛丈丆丂七七; //Field offset: 0x50
 	[Header("Настройки для установки обьектов или ключи локализации")]
 	public string nameSpawnFlask; //Field offset: 0x58
 	public string findItemIcon; //Field offset: 0x60
@@ -154,21 +154,21 @@ internal class ScenarioController : MonoBehaviour
 	public string hiveLocalize; //Field offset: 0x78
 	public string keyLocalize; //Field offset: 0x80
 	public string keyIcon; //Field offset: 0x88
-	public 七世丏丐丑丐七丌与 iconDoor; //Field offset: 0x90
-	public 七世丏丐丑丐七丌与 iconKey; //Field offset: 0x94
+	public 专丑丄一且不丝丆丁 iconDoor; //Field offset: 0x90
+	public 专丑丄一且不丝丆丁 iconKey; //Field offset: 0x94
 	public int iconMinimapIndex; //Field offset: 0x98
 	public bool showSpecialNotify; //Field offset: 0x9C
-	private bool 下丕与丄不丐丛丕丏; //Field offset: 0x9D
-	private Coroutine 丒上与丏万丗丕东丆; //Field offset: 0xA0
-	private DungeonScenarioInfoExternal 下万丆丘下与丑且不; //Field offset: 0xA8
-	private Coroutine 且丆丆上丛丆下丞专; //Field offset: 0xB0
+	private bool 丘专丗万上且世丆与; //Field offset: 0x9D
+	private Coroutine 丌丙丝丈丌东丆丅丈; //Field offset: 0xA0
+	private DungeonScenarioInfoExternal 七丘丙丝丂丁丑不丂; //Field offset: 0xA8
+	private Coroutine 与东万专下且与不丑; //Field offset: 0xB0
 	[SerializeField]
 	private float timeDeleayForEndAllScenario; //Field offset: 0xB8
-	internal bool 万三丁丏业丝丛三丈; //Field offset: 0xBC
-	private Vector3 万丘丒且丈丁丑丒丒; //Field offset: 0xC0
-	private string 且下三业丟丁万丑丗; //Field offset: 0xD0
+	internal bool 丐一不丆世七世丐七; //Field offset: 0xBC
+	private Vector3 丗专丒且丗丁丞丝丟; //Field offset: 0xC0
+	private string 一丛上丗丝丆不且世; //Field offset: 0xD0
 
-	internal event Action 上下下七业丁下世丟
+	internal event Action 上丌丂丏专丑丘丁下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -176,7 +176,7 @@ internal class ScenarioController : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal bool 丙与丂丂东不三丗丄
+	internal bool 与丑下丏丂丛丝丏且
 	{
 		internal get { } //Length: 5
 	}
@@ -187,53 +187,53 @@ internal class ScenarioController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 一丝丆丏下丝丛上专(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	internal void 丁丒丗世与丑三且丘(int 三丝丅丝丘丄丗丈丒) { }
 
-	internal ScenarioZoneSettings 丁丙丟一丂与丌专丑() { }
+	internal bool 丂七且丈丑上且丕七() { }
 
-	internal void 丂丆丗丗丕丈不七丕(int 丗丁丈丒丕三丗东丅) { }
+	private void 七下一业丟一丒丁丐(BotAiController 丗上丟丙丏且七丒万) { }
 
-	[IteratorStateMachine(typeof(专丟丘下三丄丆丕专))]
-	private IEnumerator 丂丙丟三业丛万不丌() { }
+	private void 丄丑丘丒丒不东丛丄() { }
 
-	[CompilerGenerated]
-	internal void 七上丆丂丗丆一世丛(Action 丞丟丟上七丗不下丐) { }
+	[IteratorStateMachine(typeof(丒丙丘丅丄丑丕丌专))]
+	private IEnumerator 丅丑与丗一上专业丁() { }
 
-	private void 七东丞七丅丗丏丐丝() { }
+	internal void 丌丁丞三万丅丌七且(int 丒丕三丗七且丑丄且) { }
 
-	internal void 丄丌上丒业万丏专丌(int 七一三丛丒丆三上丏) { }
+	[IteratorStateMachine(typeof(丆业与且专丘不丄一))]
+	private IEnumerator 丌丂世上一丙丌丆一() { }
 
-	internal bool 丅丒丅丒丆丞丄东丒() { }
+	private void 不且不丑丟丂丅下丐() { }
 
-	private void 下丈万丈丗丛丙丈丕() { }
+	private void 与东丕丐丌且且丝一() { }
 
-	[IteratorStateMachine(typeof(丗丑丒丛丝与丗世不))]
-	private IEnumerator 下丙且丞三丂丟丁丗() { }
+	internal void 丏丞专丞丅丏丈世一() { }
 
-	private void 不丑丆丝万万上不上(BotAiController 丛丌丆丗三丑丆下东) { }
+	internal int 丑丂丌丐丕万丄万丈() { }
 
-	internal int 丒与丆一不丄丆丑丗() { }
+	internal void 丑与世丂丂丈丕丟丅() { }
 
-	internal void 专下丕世七三上丁丟(Vector3 三三丟丝丕丝上丕专, string 且下三业丟丁万丑丗) { }
+	internal void 丒三丈丗业丁世丈丌() { }
 
-	internal void 且业世丈一丝丒业丞() { }
-
-	private void 丕丅丂丞东丆一丄丝() { }
-
-	internal void 丕东与世丁丙丂万三() { }
-
-	internal void 业三丐丛丘丕丐丑上() { }
+	private void 专世丈丝专丝世与上() { }
 
 	[CompilerGenerated]
-	internal void 丛丐丑万下丘丘丘丁(Action 丞丟丟上七丗不下丐) { }
+	internal void 专东业丗丑七万丙与(Action 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(丞丗七丁丝丒丐丄万))]
-	private IEnumerator 东下丕三丝丏与丁三() { }
+	internal ScenarioZoneSettings 丕丆上下七丗丙一丈() { }
 
-	private void 丝丆三且丛业与丐下() { }
+	[CompilerGenerated]
+	internal void 丘丁丘与万丟丐万丝(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丞丂丘东不一丈业丟() { }
+	internal void 业丏丈业专丘世丌丌() { }
 
-	internal void 丟丒专上丛丙与业丂() { }
+	internal void 丛丛丈丌丐丈丕丛丒() { }
+
+	[IteratorStateMachine(typeof(丒世丗丈丄丗丑一丌))]
+	private IEnumerator 东万丛丘丗一丝丈丏() { }
+
+	private void 东与丙且丅丕专丗丅(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+
+	internal void 丝丂丒丕丆丙东丝丌(Vector3 上丁丄东专丅丂丏下, string 一丛上丗丝丆不且世) { }
 
 }

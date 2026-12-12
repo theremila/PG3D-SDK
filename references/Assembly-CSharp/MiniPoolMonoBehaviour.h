@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/MiniPoolMonoBehaviou
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "MiniPoolMonoBehaviour"sv, "public class MiniPoolMonoBehaviour : MonoBehaviour"sv, ""sv, 3, -1},
     {"MiniPoolMonoBehaviour"sv, "field"sv, "addExampleToThePool"sv, "public bool addExampleToThePool; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"MiniPoolMonoBehaviour"sv, "field"sv, "丆一专万丟丆世丞丅"sv, "private bool 丆一专万丟丆世丞丅; //Field offset: 0x21"sv, ""sv, 6, 33},
+    {"MiniPoolMonoBehaviour"sv, "field"sv, "业且丂丛且丂业一丈"sv, "private bool 业且丂丛且丂业一丈; //Field offset: 0x21"sv, ""sv, 6, 33},
     {"MiniPoolMonoBehaviour"sv, "field"sv, "example"sv, "public MonoBehaviour example; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"MiniPoolMonoBehaviour"sv, "field"sv, "pool"sv, "public List<MonoBehaviour> pool; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"MiniPoolMonoBehaviour"sv, "method"sv, "MiniPoolMonoBehaviour"sv, "public MiniPoolMonoBehaviour() { }"sv, ""sv, 10, -1},
     {"MiniPoolMonoBehaviour"sv, "method"sv, "ClearPool"sv, "public void ClearPool() { }"sv, ""sv, 12, -1},
     {"MiniPoolMonoBehaviour"sv, "method"sv, "Get"sv, "public T Get() { }"sv, ""sv, 14, -1},
-    {"MiniPoolMonoBehaviour"sv, "method"sv, "Return"sv, "public void Return(MonoBehaviour 且丄丐丄丒丌东丙万) { }"sv, ""sv, 16, -1},
-    {"MiniPoolMonoBehaviour"sv, "method"sv, "Return"sv, "public void Return(List<MonoBehaviour> 丏与万七丕下丈丈且) { }"sv, ""sv, 18, -1},
-    {"MiniPoolMonoBehaviour"sv, "method"sv, "SetupExample"sv, "public void SetupExample(MonoBehaviour 丟业丟丑世三丛丝丑) { }"sv, ""sv, 20, -1},
+    {"MiniPoolMonoBehaviour"sv, "method"sv, "Return"sv, "public void Return(MonoBehaviour 丕世上丌丆丌丑丆且) { }"sv, ""sv, 16, -1},
+    {"MiniPoolMonoBehaviour"sv, "method"sv, "Return"sv, "public void Return(List<MonoBehaviour> 万丝七万万丈丟下丟) { }"sv, ""sv, 18, -1},
+    {"MiniPoolMonoBehaviour"sv, "method"sv, "SetupExample"sv, "public void SetupExample(MonoBehaviour 业丙七丄万丕丙丂丞) { }"sv, ""sv, 20, -1},
 }};
 }

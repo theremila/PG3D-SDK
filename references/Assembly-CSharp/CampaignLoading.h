@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CampaignLoading.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "CampaignLoading"sv, "public sealed class CampaignLoading : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CampaignLoading"sv, "field"sv, "丑丒上上东万丐丂上"sv, "internal static readonly string 丑丒上上东万丐丂上; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"CampaignLoading"sv, "field"sv, "七丏丟丏三下丟与世"sv, "internal static readonly string 七丏丟丏三下丟与世; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"CampaignLoading"sv, "field"sv, "backgroundUiTexture"sv, "public UITexture backgroundUiTexture; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"CampaignLoading"sv, "field"sv, "survivalNotesOverlay"sv, "public GameObject survivalNotesOverlay; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"CampaignLoading"sv, "field"sv, "campaignNotesOverlay"sv, "public GameObject campaignNotesOverlay; //Field offset: 0x30"sv, ""sv, 8, 48},

@@ -4,17 +4,17 @@ internal sealed class LootBoxMeschView : PGBehaviour
 {
 	[SerializeField]
 	private Transform lootBoxHolder; //Field offset: 0x50
-	private 丐上万世丆丕丌上且 丈且东丟丛不三丂一; //Field offset: 0x58
-	private ModuleChestAnimationController 与三业丘且丁下专丑; //Field offset: 0x60
+	private 与与丂丝丝下丌丅上 丄丅东丙丘丗丐丆丙; //Field offset: 0x58
+	private ModuleChestAnimationController 万下丞丅丞上丟丘丁; //Field offset: 0x60
 
 	public LootBoxMeschView() { }
 
-	private ModuleChestAnimationController 丄三丐丘不丘七一三(丐上万世丆丕丌上且 丝丈丝丝丄丐丛上丒) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 一三丒丟一丒下丂丈) { }
 
-	internal void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 世不丛七丈三丏丝丆) { }
+	internal void 世丅专与且万丌丗七(与与丂丝丝下丌丅上 七专世丒丏丈七丈丂) { }
 
-	internal void 丙一丈丞上万丑业丝(丐上万世丆丕丌上且 丅丏一且丑丆丄三丕) { }
+	private ModuleChestAnimationController 丘丟丄丕丘丑丟丘万(与与丂丝丝下丌丅上 丏丐丄丟丝丏专丌丟) { }
 
 }

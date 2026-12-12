@@ -18,7 +18,7 @@ internal sealed class ScalerByCameraDistance : MonoBehaviour
 	private bool scaleByFOV; //Field offset: 0x40
 	[SerializeField]
 	private float defaultFOV; //Field offset: 0x44
-	private float 与世东万丂丒丏东丒; //Field offset: 0x48
+	private float 丗万丙世丞业丝不且; //Field offset: 0x48
 
 	public ScalerByCameraDistance() { }
 

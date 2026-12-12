@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NewItemsSupercategoryGuiNotification.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "NewItemsSupercategoryGuiNotification"sv, "internal class NewItemsSupercategoryGuiNotification : GuiNotification"sv, ""sv, 3, -1},
-    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "field"sv, "_supercategory"sv, "private 丏七丛且三丁丄万丛 _supercategory; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
-    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "property"sv, "专丐丆世丘丄丐丐世"sv, "public 丏七丛且三丁丄万丛 专丐丆世丘丄丐丐世"sv, ""sv, 8, -1},
-    {"PGCompany.NewItemsSupercategoryGuiNotification.专丐丆世丘丄丐丐世"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 10, -1},
+    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "field"sv, "_supercategory"sv, "private 丘与丕且丕世与丄丞 _supercategory; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
+    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "property"sv, "丛专丝丕丛下东一丝"sv, "public 丘与丕且丕世与丄丞 丛专丝丕丛下东一丝"sv, ""sv, 8, -1},
+    {"PGCompany.NewItemsSupercategoryGuiNotification.丛专丝丕丛下东一丝"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 10, -1},
     {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "NewItemsSupercategoryGuiNotification"sv, "public NewItemsSupercategoryGuiNotification() { }"sv, ""sv, 13, -1},
-    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "get_SuperCategory"sv, "public 丏七丛且三丁丄万丛 get_SuperCategory() { }"sv, ""sv, 15, -1},
-    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "不不上丌下专丗业下"sv, "protected virtual 丘丌丟丁丂丗丏且不 不不上丌下专丗业下(丘丌丟丁丂丗丏且不 丂三上丅丛丁丂且丏) { }"sv, ""sv, 17, -1},
+    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "get_SuperCategory"sv, "public 丘与丕且丕世与丄丞 get_SuperCategory() { }"sv, ""sv, 15, -1},
+    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 17, -1},
 }};
 }

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Sources/Scripts/NewsInLobby/RejectGiftView.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {"PGCompany.Sources.Scripts.NewsInLobby"sv, "class"sv, "RejectGiftView"sv, "internal sealed class RejectGiftView : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "丆丒七丗丘丁丂不专"sv, "private 丏丘丑一三万上且专 丆丒七丗丘丁丂不专; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "丟下业且丏一丛丒丂"sv, "private 丆上丏丐一丈丆丈东 丟下业且丏一丛丒丂; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "丂丝丂丈丕丁与不丅"sv, "private 不丅丏万万丘一丅丑 丂丝丂丈丕丁与不丅; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "不丌东丅丒丁下且丁"sv, "private 不业丐丌一不丛丏下 不丌东丅丒丁下且丁; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "_itemTexture"sv, "private UITexture _itemTexture; //Field offset: 0x68"sv, "[SerializeField]"sv, 9, 104},
     {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "_playerName"sv, "private UILabel _playerName; //Field offset: 0x70"sv, "[SerializeField]"sv, 11, 112},
     {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "field"sv, "_playerClanRank"sv, "private UISprite _playerClanRank; //Field offset: 0x78"sv, "[SerializeField]"sv, 13, 120},
@@ -22,12 +22,12 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 24, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "U_Back"sv, "public void U_Back() { }"sv, ""sv, 26, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "U_Reject"sv, "public void U_Reject() { }"sv, ""sv, 28, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "丈丂丗丙丆丘万下三"sv, "internal void 丈丂丗丙丆丘万下三(丏丘丑一三万上且专 丆且丙丙七丗丝丟丝, 丆上丏丐一丈丆丈东 丒东丌丘与丟东下且) { }"sv, ""sv, 30, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 32, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "三丕丒业丁东专丝万"sv, "private void 三丕丒业丁东专丝万() { }"sv, ""sv, 34, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "三业专丄专丙三丘世"sv, "private void 三业专丄专丙三丘世() { }"sv, ""sv, 36, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "与丕丗且万丅丐下丅"sv, "private void 与丕丗且万丅丐下丅() { }"sv, ""sv, 38, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "丛丙下一与不丝丛世"sv, "private void 丛丙下一与不丝丛世() { }"sv, ""sv, 40, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "丞丒不业丅丛丞丛丗"sv, "private void 丞丒不业丅丛丞丛丗() { }"sv, ""sv, 42, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "丁丐业丒丕丈万丆丏"sv, "private void 丁丐业丒丕丈万丆丏() { }"sv, ""sv, 30, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "丄丄丏万丌东万丈丏"sv, "private void 丄丄丏万丌东万丈丏() { }"sv, ""sv, 32, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "丄世丕丑三丄丈丈上"sv, "private void 丄世丕丑三丄丈丈上() { }"sv, ""sv, 34, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "上上与丛专丏丒丆业"sv, "internal void 上上与丛专丏丒丆业(不丅丏万万丘一丅丑 东丒东丟丏一丂一下, 不业丐丌一不丛丏下 丞丘上丐丘丘丁丛专) { }"sv, ""sv, 36, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "上丕七丕丛业不丙丗"sv, "private void 上丕七丕丛业不丙丗() { }"sv, ""sv, 38, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 40, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.RejectGiftView"sv, "method"sv, "丞丆丙丆丟丅丌业丗"sv, "private void 丞丆丙丆丟丅丌业丗() { }"sv, ""sv, 42, -1},
 }};
 }

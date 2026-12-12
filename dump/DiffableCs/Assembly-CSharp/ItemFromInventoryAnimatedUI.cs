@@ -13,21 +13,21 @@ internal sealed class ItemFromInventoryAnimatedUI : PGBehaviour
 	[SerializeField]
 	private bool SelfUpdateOnDisable; //Field offset: 0x69
 	[SerializeField]
-	private 三七丙丟丆丒丐丛丄 itemId; //Field offset: 0x6C
+	private 东业丞丝一丝丑丈丞 itemId; //Field offset: 0x6C
 	[SerializeField]
 	private float speed; //Field offset: 0x70
-	private 丂七丙丟丛东丄丑丑 丂且三丙丕下丐专丙; //Field offset: 0x78
-	private int 东东丈上丘丁下丌丗; //Field offset: 0xB8
-	private float 丘丗丏丘三丅丛世丒; //Field offset: 0xBC
-	private bool 万丕丅与丝世丝且丄; //Field offset: 0xC0
-	private bool 三丟丕万丁丕七丏不; //Field offset: 0xC1
+	private 上丕丂业丈丐七丆上 丗丅丈不丒七丁丑上; //Field offset: 0x78
+	private int 丒万丅万丆丄丁一一; //Field offset: 0xB8
+	private float 业丈万丞上丂丐业丘; //Field offset: 0xBC
+	private bool 且丘丟丐丏丑七丅丌; //Field offset: 0xC0
+	private bool 一丙丗业丆丈世专丙; //Field offset: 0xC1
 
-	internal bool 万七丑丌下丞丒丏下
+	internal bool 丌丌与一丏上丏丕一
 	{
 		internal get { } //Length: 8
 	}
 
-	internal bool 丈丞丆丁且与丛丆丌
+	internal bool 丘丘丙与丗万三丅业
 	{
 		internal get { } //Length: 8
 	}
@@ -40,22 +40,22 @@ internal sealed class ItemFromInventoryAnimatedUI : PGBehaviour
 
 	private void Update() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal bool 丁业一丐世且不且下() { }
 
-	private void 丗丁七丅丏专丆世丛(丏丗且丟三丏丐不一 丌丗与丈丂下丂丛七) { }
+	internal void 三业丂丕丅丑世丒丝(bool 丞丟丙丅下万丒丙七) { }
 
-	internal void 世一丈丒丟丗丆丏一() { }
+	internal void 上丙东丕与丞下丒丏() { }
 
-	internal bool 世丐业丑丑丐业三丌() { }
+	internal bool 丑丏丒上丗丑丁丞一() { }
 
-	internal void 世丗万丁丞且万丟丕(bool 丞丟丟上七丗不下丐) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(三七丙丟丆丒丐丛丄 万丅三且丏丗丘业与) { }
+	internal void 世丅专与且万丌丗七(东业丞丝一丝丑丈丞 世丂东上一三丈与不) { }
 
-	internal void 丙一丈丞上万丑业丝(int 万丅三且丏丗丘业与) { }
+	internal void 世丅专与且万丌丗七(int 世丂东上一三丈与不) { }
 
-	internal void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	internal bool 丛下丅丅丟上七丐丒() { }
+	private void 丞丁下丝丙丅万丟丐(与一丁丛丆且丁不专 丐丂丑丁且上一三丟) { }
 
 }

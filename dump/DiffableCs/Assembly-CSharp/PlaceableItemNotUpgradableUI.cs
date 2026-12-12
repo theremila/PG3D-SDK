@@ -2,7 +2,7 @@
 
 public class PlaceableItemNotUpgradableUI : PGBehaviour
 {
-	private PlaceableItemButton 专丟世丞与业丆丘丄; //Field offset: 0x50
+	private PlaceableItemButton 七下丈丌丄丄世丈丄; //Field offset: 0x50
 	[SerializeField]
 	private ItemCurrencyUI itemCurrencyUI; //Field offset: 0x58
 	[SerializeField]
@@ -20,7 +20,7 @@ public class PlaceableItemNotUpgradableUI : PGBehaviour
 
 	public PlaceableItemNotUpgradableUI() { }
 
-	public void Setup(PlaceableItemButton 丞丆丗丌东丆丞三丌) { }
+	public void Setup(PlaceableItemButton 业不丑下丛一丈丛东) { }
 
 	public void UpdateUI() { }
 

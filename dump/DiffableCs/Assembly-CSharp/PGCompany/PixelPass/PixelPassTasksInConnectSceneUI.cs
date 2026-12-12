@@ -6,33 +6,33 @@ internal sealed class PixelPassTasksInConnectSceneUI : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丐丝丐丂一不丌丐丏, Boolean> <>9__12_0; //Field offset: 0x8
-		public static Predicate<丐丝丐丂一不丌丐丏> <>9__12_1; //Field offset: 0x10
-		public static Func<丐丝丐丂一不丌丐丏, Boolean> <>9__12_2; //Field offset: 0x18
-		public static Func<丐丝丐丂一不丌丐丏, Boolean> <>9__12_3; //Field offset: 0x20
-		public static Func<丐丝丐丂一不丌丐丏, Boolean> <>9__12_4; //Field offset: 0x28
-		public static Func<丐丝丐丂一不丌丐丏, Boolean> <>9__12_5; //Field offset: 0x30
+		public static Func<丞丁丙专东丌丟丕业, Boolean> <>9__12_0; //Field offset: 0x8
+		public static Predicate<丞丁丙专东丌丟丕业> <>9__12_1; //Field offset: 0x10
+		public static Func<丞丁丙专东丌丟丕业, Boolean> <>9__12_2; //Field offset: 0x18
+		public static Func<丞丁丙专东丌丟丕业, Boolean> <>9__12_3; //Field offset: 0x20
+		public static Func<丞丁丙专东丌丟丕业, Boolean> <>9__12_4; //Field offset: 0x28
+		public static Func<丞丁丙专东丌丟丕业, Boolean> <>9__12_5; //Field offset: 0x30
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 下东一丐与丄上丌与(丐丝丐丂一不丌丐丏 task) { }
+		internal bool 丅丑丛丏世丙丄万丄(丞丁丙专东丌丟丕业 task) { }
 
-		internal bool 不丅丐三丞丆世丌丄(丐丝丐丂一不丌丐丏 task) { }
+		internal bool 丈业丁丑丙丏丘丂丑(丞丁丙专东丌丟丕业 task) { }
 
-		internal bool 丙丏丟丑丏丌丞丌不(丐丝丐丂一不丌丐丏 task) { }
+		internal bool 丑专丏丟丟与专丒丈(丞丁丙专东丌丟丕业 task) { }
 
-		internal bool 丙丕七下丏丏丏丌业(丐丝丐丂一不丌丐丏 task) { }
+		internal bool 专东丈且下丁万丌丅(丞丁丙专东丌丟丕业 task) { }
 
-		internal bool 业丑丙世丟丅丙丛丏(丐丝丐丂一不丌丐丏 task) { }
+		internal bool 丘丂上上七丅丏丘丂(丞丁丙专东丌丟丕业 task) { }
 
-		internal bool 东业丑丟丒丝且东丑(丐丝丐丂一不丌丐丏 task) { }
+		internal bool 丘丅丁丌丛丘世丘七(丞丁丙专东丌丟丕业 task) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丘丝丂丅丞丕万丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丗业丝三丘丗一与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -52,7 +52,7 @@ internal sealed class PixelPassTasksInConnectSceneUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丘丝丂丅丞丕万丛(int <>1__state) { }
+		public 丟丗业丝三丘丗一与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -82,11 +82,11 @@ internal sealed class PixelPassTasksInConnectSceneUI : PGBehaviour
 	private float _seconds; //Field offset: 0x70
 	[SerializeField]
 	private GuiApplyersGroup _guiApplyersGroup; //Field offset: 0x78
-	private 丒丏专下一丅丆上丐 丗丄丅丛与下丑丛丆; //Field offset: 0x80
-	private Coroutine 丂丂丅丈专专万专丘; //Field offset: 0x88
-	private List<丐丝丐丂一不丌丐丏> 世丂丂与丒丌丕丏丗; //Field offset: 0x90
-	private 丐丝丐丂一不丌丐丏 且丈与三丐丌三丛且; //Field offset: 0x98
-	private int 不且丘丕万丏万丄丙; //Field offset: 0xA0
+	private 丕丞丙丆专七且丁丝 丈丂丞业丑上丞丑丒; //Field offset: 0x80
+	private Coroutine 一丅丛丘丝丁丈丘丈; //Field offset: 0x88
+	private List<丞丁丙专东丌丟丕业> 丙丝丗丟丈丅丌七与; //Field offset: 0x90
+	private 丞丁丙专东丌丟丕业 下下世丅万丁七丄万; //Field offset: 0x98
+	private int 且丕一专丟丏丛上丘; //Field offset: 0xA0
 
 	public PixelPassTasksInConnectSceneUI() { }
 
@@ -98,15 +98,15 @@ internal sealed class PixelPassTasksInConnectSceneUI : PGBehaviour
 
 	public void U_GoToTask() { }
 
-	private void 万且一专丂丟世三与() { }
+	private void 一一专丂专丐专丘丙(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丆且丐丏丑丟丒不丒() { }
 
-	private void 下上丟丞丆一三东与() { }
+	private void 不不丁丄丗丙丒丁丂() { }
 
-	private void 丏且丅专丈丁万且一(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	[IteratorStateMachine(typeof(丕丘丝丂丅丞丕万丛))]
-	private IEnumerator 丟专丄丒丝丈且下丑() { }
+	[IteratorStateMachine(typeof(丟丗业丝三丘丗一与))]
+	private IEnumerator 丗东上丂丝丘丑丒且() { }
 
 }

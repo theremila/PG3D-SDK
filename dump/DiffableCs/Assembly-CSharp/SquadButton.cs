@@ -2,7 +2,7 @@
 
 internal sealed class SquadButton : PGBehaviour
 {
-	private enum 上丁与万丒专丅七丐 : int
+	private enum 丈丑丝上专丐丆丂三 : int
 	{
 		invite = 0,
 		leave = 1,
@@ -13,24 +13,24 @@ internal sealed class SquadButton : PGBehaviour
 		unknown = 6,
 	}
 
-	private const float 丘丏丌丏东不丐丝丛; //Field offset: 0x0
+	private const float 七三三与丁不丕三与; //Field offset: 0x0
 	public GameObject InviteButton; //Field offset: 0x50
 	public GameObject InfoButton; //Field offset: 0x58
 	public GameObject LeaveButton; //Field offset: 0x60
 	public GameObject reloadButton; //Field offset: 0x68
 	public UILabel leaveTimerLabel; //Field offset: 0x70
-	private 丒七丂丌丆不丘且丂 丘业丛丝丆世丗丕丒; //Field offset: 0x78
-	private readonly Rect 丟丑丄丁丒丞业丅万; //Field offset: 0x80
-	private Rect 丆三专丑与丟丅业业; //Field offset: 0x90
-	private Player_move_c 丒丐丈上丐丈丆丞丘; //Field offset: 0xA0
-	private Player_move_c 三东业丁丏丄丐专七; //Field offset: 0xA8
-	private Player_move_c 专丌业丆丌丑丂业与; //Field offset: 0xB0
-	private Texture 丛丛丗丄业丁丘丂丁; //Field offset: 0xB8
-	private 上丁与万丒专丅七丐 业丙丗丌不不东一丏; //Field offset: 0xC0
-	private float 东丙且丛丞丙三不丝; //Field offset: 0xC4
-	private bool 丛丅下丈业丂与万丙; //Field offset: 0xC8
-	private bool 下三丞丑丆东专丂下; //Field offset: 0xC9
-	private float 丕丄丁专丕业丗丈一; //Field offset: 0xCC
+	private 丅丂业万世世东丂丁 专丒且东丟丞一丕丌; //Field offset: 0x78
+	private readonly Rect 丈丝丑一丁丄三丟且; //Field offset: 0x80
+	private Rect 丛丝丑丁丄丛丘丏丞; //Field offset: 0x90
+	private Player_move_c 七丏丈东不与丐丆上; //Field offset: 0xA0
+	private Player_move_c 丑丗丒上专与一丝丝; //Field offset: 0xA8
+	private Player_move_c 丏东丝丈与万丏丂丕; //Field offset: 0xB0
+	private Texture 丏丛丕不丛丗丌一丒; //Field offset: 0xB8
+	private 丈丑丝上专丐丆丂三 丒丛专丆丒专且丐丞; //Field offset: 0xC0
+	private float 不不不丁丒丑丁东一; //Field offset: 0xC4
+	private bool 一丙丘丁丂下下与丘; //Field offset: 0xC8
+	private bool 且三丗丏东丑且东且; //Field offset: 0xC9
+	private float 丑丆丅七上丆丟下且; //Field offset: 0xCC
 
 	public SquadButton() { }
 
@@ -40,24 +40,24 @@ internal sealed class SquadButton : PGBehaviour
 
 	public void onClick() { }
 
-	internal void 一丄与上七世丗丅丙(float 丞丟丟上七丗不下丐) { }
+	private void 丆不不丂万专万丁丞() { }
 
-	private void 丁一丕丅丐专七丙丒() { }
+	internal void 丌丆上丑万丕丂业不() { }
 
-	private void 丁不丗且三丏丙丘万() { }
+	internal void 与丑丑丈一丝丞丏丛() { }
 
-	internal void 丂专七丏丕世上丈不() { }
+	private void 丐万丛丆丐丁丗丄丐() { }
 
-	internal void 上专一丝专下丏万丗() { }
+	internal void 丑丘一业丒丒上丝万(丅丂业万世世东丂丁 丞丟丙丅下万丒丙七) { }
 
-	internal void 不不丙丆业丅丌丅上(丒七丂丌丆不丘且丂 丞丟丟上七丗不下丐) { }
+	private void 丗丝丌丕丛丕一丝且() { }
 
-	private void 专下一丘丏万丈丆丛() { }
+	private void 且丏丏世丞丟丞业三(Nullable<Boolean> 丞丟丙丅下万丒丙七) { }
 
-	private void 业丟丒丞与万丒丞丕(Nullable<Boolean> 丞丟丟上七丗不下丐) { }
+	internal void 丕丞丏下丙丄丝丌丏(float 丞丟丙丅下万丒丙七) { }
 
-	internal void 东丝丂丗丞丕丏东且(Player_move_c 上丒丕三丛一丐丕东, bool 下三丞丑丆东专丂下) { }
+	internal void 丘丅上丞与七业丟下(Player_move_c 丐不专丞丗丛丁丘丌, bool 且三丗丏东丑且东且) { }
 
-	private void 丝丏丁丑丄丘世丂专(Nullable<Boolean> 丞丟丟上七丗不下丐) { }
+	private void 丙丐不丟丂下不丒丛(Nullable<Boolean> 丞丟丙丅下万丒丙七) { }
 
 }

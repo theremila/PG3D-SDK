@@ -20,10 +20,10 @@ internal sealed class TaskHubModeMapTaskListView : PGBehaviour
 	private UILabel labelAllCount; //Field offset: 0x88
 	[SerializeField]
 	private UILabel labelCompletedCount; //Field offset: 0x90
-	private NetworkStartTableNGUIController 丌丌丝丑丗丌三上三; //Field offset: 0x98
-	private List<丌万上丐专丅丈一丂> 世丑丑丟一丒丑丟丆; //Field offset: 0xA0
+	private NetworkStartTableNGUIController 丛万丂专丐一东一丄; //Field offset: 0x98
+	private List<万下丏与与不万世丞> 东丘东三丈丂丅不丘; //Field offset: 0xA0
 
-	internal NetworkStartTableNGUIController 丆七丅世三不与丝丑
+	internal NetworkStartTableNGUIController 万丙上丁丁丕一丂丛
 	{
 		internal get { } //Length: 155
 	}
@@ -38,12 +38,12 @@ internal sealed class TaskHubModeMapTaskListView : PGBehaviour
 
 	public void U_Prev() { }
 
-	private void 丌丞丘丄丕丝丈与丂(GameObject 丈七万丏丏专专丁丛) { }
+	internal NetworkStartTableNGUIController 丁丝与丕丒丙且丝丟() { }
 
-	internal void 丙一丈丞上万丑业丝(业与东丞七丛万且丝 与下丝专丒上丅业丙, string 东丂三丑不东一丛丙) { }
+	private void 七丒丁且丕丌丗丕丕() { }
 
-	private void 东丘且与专丌不丆丟() { }
+	private void 丑世丝丏丛丞丝与万(GameObject 七丈丈上三东丏丐丆) { }
 
-	internal NetworkStartTableNGUIController 丟丅业且且丙且丈丁() { }
+	internal void 世丅专与且万丌丗七(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, string 丐且丈丑丏丌专丂不) { }
 
 }

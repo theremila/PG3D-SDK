@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SPViewComponentBuyLimit.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "SPViewComponentBuyLimit"sv, "internal sealed class SPViewComponentBuyLimit : SPViewComponentBase"sv, ""sv, 3, -1},
-    {"SPViewComponentBuyLimit"sv, "class"sv, "丗丏与丂丝与丗三东"sv, "private sealed class 丗丏与丂丝与丗三东"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"SPViewComponentBuyLimit.丗丏与丂丝与丗三东"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"SPViewComponentBuyLimit.丗丏与丂丝与丗三东"sv, "method"sv, "丗丏与丂丝与丗三东"sv, "public 丗丏与丂丝与丗三东() { }"sv, ""sv, 10, -1},
-    {"SPViewComponentBuyLimit.丗丏与丂丝与丗三东"sv, "method"sv, "一丂丐丝业丛业丄丁"sv, "internal bool 一丂丐丝业丛业丄丁(且业丁丏丒下丙上丌 offer) { }"sv, ""sv, 12, -1},
+    {"SPViewComponentBuyLimit"sv, "class"sv, "不一丏丅丗上丐丐丏"sv, "private sealed class 不一丏丅丗上丐丐丏"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"SPViewComponentBuyLimit.不一丏丅丗上丐丐丏"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"SPViewComponentBuyLimit.不一丏丅丗上丐丐丏"sv, "method"sv, "不一丏丅丗上丐丐丏"sv, "public 不一丏丅丗上丐丐丏() { }"sv, ""sv, 10, -1},
+    {"SPViewComponentBuyLimit.不一丏丅丗上丐丐丏"sv, "method"sv, "与丗且丆东丈丏下三"sv, "internal bool 与丗且丆东丈丏下三(丛上且与丁丟专丌三 offer) { }"sv, ""sv, 12, -1},
     {"SPViewComponentBuyLimit"sv, "field"sv, "label"sv, "private UILabel label; //Field offset: 0x58"sv, "[SerializeField]"sv, 17, 88},
     {"SPViewComponentBuyLimit"sv, "method"sv, "SPViewComponentBuyLimit"sv, "public SPViewComponentBuyLimit() { }"sv, ""sv, 19, -1},
-    {"SPViewComponentBuyLimit"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 21, -1},
+    {"SPViewComponentBuyLimit"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 21, -1},
 }};
 }

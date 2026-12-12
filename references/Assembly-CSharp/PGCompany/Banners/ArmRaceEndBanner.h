@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_924a85354f9b91286a2a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Banners/ArmRaceEndBanner.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"PGCompany.Banners"sv, "class"sv, "ArmRaceEndBanner"sv, "public class ArmRaceEndBanner : BannerWindow, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {"PGCompany.Banners"sv, "class"sv, "ArmRaceEndBanner"sv, "public class ArmRaceEndBanner : BannerWindow, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"PGCompany.Banners.ArmRaceEndBanner"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
-    {"PGCompany.Banners.ArmRaceEndBanner"sv, "property"sv, "不与上丐丕丕上东丑"sv, "private static 丂下丆业丟且与专丈 不与上丐丕丕上东丑"sv, ""sv, 8, -1},
-    {"PGCompany.Banners.ArmRaceEndBanner.不与上丐丕丕上东丑"sv, "accessor"sv, "get"sv, "private get { } //Length: 90"sv, ""sv, 10, -1},
+    {"PGCompany.Banners.ArmRaceEndBanner"sv, "property"sv, "三不下三丌下一万业"sv, "private static 丗丗丒丕丕丑七丁丙 三不下三丌下一万业"sv, ""sv, 8, -1},
+    {"PGCompany.Banners.ArmRaceEndBanner.三不下三丌下一万业"sv, "accessor"sv, "get"sv, "private get { } //Length: 90"sv, ""sv, 10, -1},
     {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "ArmRaceEndBanner"sv, "public ArmRaceEndBanner() { }"sv, ""sv, 13, -1},
     {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "GetCanShow"sv, "public static bool GetCanShow() { }"sv, ""sv, 15, -1},
     {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 17, -1},
@@ -21,9 +21,9 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 25, -1},
     {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 27, -1},
     {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "U_CollectRewards"sv, "public void U_CollectRewards() { }"sv, ""sv, 29, -1},
-    {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "丄丛世丐丆丛丏一七"sv, "private static bool 丄丛世丐丆丛丏一七() { }"sv, ""sv, 31, -1},
-    {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "下丏丒下丐丒丁一丟"sv, "private static List<丂七丙丟丛东丄丑丑> 下丏丒下丐丒丁一丟() { }"sv, ""sv, 33, -1},
-    {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "与丒丝业丄一丏丌丑"sv, "private static 丂下丆业丟且与专丈 与丒丝业丄一丏丌丑() { }"sv, ""sv, 35, -1},
-    {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "丗丛七上且东丟上丈"sv, "private static List<丂七丙丟丛东丄丑丑> 丗丛七上且东丟上丈() { }"sv, ""sv, 37, -1},
+    {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "一丂丌丑且丒丄丁丁"sv, "private static List<上丕丂业丈丐七丆上> 一丂丌丑且丒丄丁丁() { }"sv, ""sv, 31, -1},
+    {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "丆丐东丛丐丟专丞丛"sv, "private static List<上丕丂业丈丐七丆上> 丆丐东丛丐丟专丞丛() { }"sv, ""sv, 33, -1},
+    {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "丈丄丝丐丑丆丂丆丛"sv, "private static bool 丈丄丝丐丑丆丂丆丛() { }"sv, ""sv, 35, -1},
+    {"PGCompany.Banners.ArmRaceEndBanner"sv, "method"sv, "上丘丛丞丞丛业世与"sv, "private static 丗丗丒丕丕丑七丁丙 上丘丛丞丞丛业世与() { }"sv, ""sv, 37, -1},
 }};
 }

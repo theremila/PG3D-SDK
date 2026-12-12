@@ -2,7 +2,7 @@
 
 public class HitBox : MonoBehaviour
 {
-	internal enum 不且三且丞丄丑丄三 : int
+	internal enum 三丞上东丌丌丁三丘 : int
 	{
 		None = 0,
 		Body = 1,
@@ -12,15 +12,15 @@ public class HitBox : MonoBehaviour
 	}
 
 	[SerializeField]
-	internal 不且三且丞丄丑丄三 bodyPart; //Field offset: 0x20
+	internal 三丞上东丌丌丁三丘 bodyPart; //Field offset: 0x20
 	[SerializeField]
 	internal MonoBehaviour owner; //Field offset: 0x28
 	[SerializeField]
 	private bool isTargetingCollider; //Field offset: 0x30
 	[CompilerGenerated]
-	private 东与一丈丄丅丒丟丁 <七下下丅丌丙丐下丈>k__BackingField; //Field offset: 0x38
+	private 世一世丝三丅丗东丏 <三丘上丛一且丝丈丙>k__BackingField; //Field offset: 0x38
 
-	internal 东与一丈丄丅丒丟丁 丙丄丒丄丙丄丕丕专
+	internal 世一世丝三丅丗东丏 丙丂丕丏三丏三世丄
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -34,14 +34,14 @@ public class HitBox : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal static 东与一丈丄丅丒丟丁 三丆丙丞东丞丁丈万(Collider 丕丈丞丝丝丞丆丌且) { }
+	internal static 三丞上东丌丌丁三丘 丄丗丐丘丏下下丈世(Collider 丙丅丝一一丈丝上下) { }
 
 	[CompilerGenerated]
-	internal 东与一丈丄丅丒丟丁 下丘丙丘丑丝丂七万() { }
+	private void 丄世丁东专世三丌丞(世一世丝三丅丗东丏 丞丟丙丅下万丒丙七) { }
+
+	internal static 世一世丝三丅丗东丏 丐七丁丕丛丞丙丁丞(Collider 丙丅丝一一丈丝上下) { }
 
 	[CompilerGenerated]
-	private void 丒丂丏业不且三丏与(东与一丈丄丅丒丟丁 丞丟丟上七丗不下丐) { }
-
-	internal static 不且三且丞丄丑丄三 业丐东且丟上丒丆丟(Collider 丕丈丞丝丝丞丆丌且) { }
+	internal 世一世丝三丅丗东丏 业丞丆丘丟丆上丏丅() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_71a8721c87cbc15f3b97 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EventCenterBanner.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {""sv, "class"sv, "EventCenterBanner"sv, "internal sealed class EventCenterBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "EventCenterBanner"sv, "internal sealed class EventCenterBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"EventCenterBanner"sv, "field"sv, "eventCenterView"sv, "private EventCenterView eventCenterView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"EventCenterBanner"sv, "method"sv, "EventCenterBanner"sv, "public EventCenterBanner() { }"sv, ""sv, 8, -1},
     {"EventCenterBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"EventCenterBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 22, -1},
     {"EventCenterBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 24, -1},
     {"EventCenterBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 26, -1},
-    {"EventCenterBanner"sv, "method"sv, "丕丝丐且下一丛丝丑"sv, "private void 丕丝丐且下一丛丝丑() { }"sv, ""sv, 28, -1},
+    {"EventCenterBanner"sv, "method"sv, "丒世业东丂且与丕业"sv, "private void 丒世业东丂且与丕业() { }"sv, ""sv, 28, -1},
 }};
 }

@@ -2,7 +2,7 @@
 
 public class OffsetFromCurve : MonoBehaviour
 {
-	private Vector3 万丐三丑丁东业七不; //Field offset: 0x20
+	private Vector3 世东丌与丕丕三下万; //Field offset: 0x20
 	public float timeSpeed; //Field offset: 0x2C
 	public float randomSpeedMin; //Field offset: 0x30
 	public float randomSpeedMax; //Field offset: 0x34

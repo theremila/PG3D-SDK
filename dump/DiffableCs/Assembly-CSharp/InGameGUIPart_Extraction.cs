@@ -2,19 +2,19 @@
 
 internal sealed class InGameGUIPart_Extraction : InGameGUIPartContainer
 {
-	internal struct 丑上丝丙丙且丈丐丗
+	internal struct 东丕丞丆三丙丞丌丂
 	{
-		public float 与三一上丆不丞丑东; //Field offset: 0x0
-		public float 丁丑丘丑下丕万上与; //Field offset: 0x4
-		public int 与丝丞丅东丆专丅丏; //Field offset: 0x8
-		public bool 业丘业丛丕丟且丆业; //Field offset: 0xC
-		public bool 丛丐丁下丄丟丏丐丈; //Field offset: 0xD
+		public float 丙丝丟一七世丕三丙; //Field offset: 0x0
+		public float 一丙丘丄丐丈上丒丏; //Field offset: 0x4
+		public int 万下丗不专丒东丛丛; //Field offset: 0x8
+		public bool 丂丟丅专三丂业下上; //Field offset: 0xC
+		public bool 东万七专丐丑丌丑不; //Field offset: 0xD
 
-		public 丑上丝丙丙且丈丐丗(int 丅东丗丝丛三丏且丕 = 0, bool 下丂丏丈丝七丅三丘 = false, float 专万业三丙丝与与万 = 0, float 丌丛丅专丘丁丏专丟 = 0, bool 与丞丒且东丗丒一丟 = false) { }
+		public 东丕丞丆三丙丞丌丂(int 丄丗丑丈业丈一且丆 = 0, bool 丆世丁七丒业丄三上 = false, float 丆丅丁丁丁丆三丑丈 = 0, float 丂丈丈专丂万丗丁丙 = 0, bool 丈三丐丗下丛丞上丈 = false) { }
 
 	}
 
-	private const float 不丕丑丟丁七专丐丕; //Field offset: 0x0
+	private const float 丟一丌丐丘东丙且丟; //Field offset: 0x0
 	public GameObject messageObject_onMatchStart; //Field offset: 0x28
 	public GameObject messageObject_onMatchStartOutro; //Field offset: 0x30
 	public GameObject messageObject_evacuationStart; //Field offset: 0x38
@@ -62,20 +62,20 @@ internal sealed class InGameGUIPart_Extraction : InGameGUIPartContainer
 	public GameObject portaliumProgressBarHolderGather; //Field offset: 0x168
 	public GameObject portaliumProgressBarHolderOpened; //Field offset: 0x170
 	public GameObject holderHaunted; //Field offset: 0x178
-	private bool 丝上万丙业丟七丒丏; //Field offset: 0x180
-	public Dictionary<GameObject, 丑上丝丙丙且丈丐丗> messagesBase; //Field offset: 0x188
+	private bool 东丑丌丐丒业三丟丒; //Field offset: 0x180
+	public Dictionary<GameObject, 东丕丞丆三丙丞丌丂> messagesBase; //Field offset: 0x188
 	[SerializeField]
 	private GameObject healthBarHolder; //Field offset: 0x190
 	[SerializeField]
 	private GameObject armorBarHolder; //Field offset: 0x198
-	private float 丕丙上万丙丂丑丌丒; //Field offset: 0x1A0
-	private float 丁世万丑与丆丏世丞; //Field offset: 0x1A4
+	private float 丅丑丘东且不与丈丐; //Field offset: 0x1A0
+	private float 丑丝丈且丝三业丙丒; //Field offset: 0x1A4
 	[SerializeField]
 	private GameObject healthBarHDamage; //Field offset: 0x1A8
 	[SerializeField]
 	private GameObject healthBarHHeal; //Field offset: 0x1B0
-	private float 丆丘丗丗丂丂丄一丈; //Field offset: 0x1B8
-	private float 丌且与丆丈世丟业丞; //Field offset: 0x1BC
+	private float 七七丕丁一丄丑丁七; //Field offset: 0x1B8
+	private float 三丐丅丁丗上与丈丈; //Field offset: 0x1BC
 	[SerializeField]
 	private GameObject armorBarHDamage; //Field offset: 0x1C0
 	[SerializeField]
@@ -88,19 +88,19 @@ internal sealed class InGameGUIPart_Extraction : InGameGUIPartContainer
 
 	public void HideAllMessages() { }
 
-	public void SetBossHpFill(float 丌丆丛与丙丕丑三且) { }
+	public void SetBossHpFill(float 东三世世东不丄丝丄) { }
 
-	public void ShowMessageBossHp(bool 专丂丘与下丕专一东 = true) { }
+	public void ShowMessageBossHp(bool 上丈丂丒丒丆丑丝东 = true) { }
 
 	public void ShowMessageBossSpawn() { }
 
-	public void ShowMessageBriefing(bool 专丂丘与下丕专一东 = true, float 丑世万丝与上七丗丗 = 3) { }
+	public void ShowMessageBriefing(bool 上丈丂丒丒丆丑丝东 = true, float 丝丟丟下七丟三且丞 = 3) { }
 
-	public void ShowMessageEvacuationStart(bool 且三丆丈丙丏东丏业 = true) { }
+	public void ShowMessageEvacuationStart(bool 专丙丏丒不三三三与 = true) { }
 
 	public void ShowMessageLose() { }
 
-	public void ShowMessageOnEvacuationZone(bool 专丂丘与下丕专一东 = true) { }
+	public void ShowMessageOnEvacuationZone(bool 上丈丂丒丒丆丑丝东 = true) { }
 
 	public void ShowMessageOnMatchStart() { }
 
@@ -108,28 +108,28 @@ internal sealed class InGameGUIPart_Extraction : InGameGUIPartContainer
 
 	public void ShowMessageWanted() { }
 
-	public void ShowMessageWin(string 丈专不丞三丆丗丈上) { }
+	public void ShowMessageWin(string 丐丛丙丏七东丆丟丂) { }
 
-	public void ShowTotalScoreHolder(bool 专丂丘与下丕专一东 = true) { }
+	public void ShowTotalScoreHolder(bool 上丈丂丒丒丆丑丝东 = true) { }
 
-	public void ShowWorldMap(bool 且三丆丈丙丏东丏业) { }
+	public void ShowWorldMap(bool 专丙丏丒不三三三与) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丂丝上丅丗丌东丂丆() { }
+	private void 三丈丝丏世丒丙业专() { }
 
-	private void 与万丄丞下万丁丅东(GameObject 丕丆万业丗丛七专且, bool 且三丆丈丙丏东丏业, float 丗不七丘且丘世东丂 = 3, float 丈丒丆世丂丞丛丕业 = 0) { }
+	private void 不上七世七丝丝丗丈() { }
 
-	private void 丏七三不与丗丙下丘() { }
+	private void 不丙丘万丗与万丕业() { }
 
-	private void 丗丐丅丑上专丂丝丙() { }
+	private void 丙丁世丁且丄丛丕万() { }
 
-	internal void 且三七丁一丗丂丑丐() { }
+	private void 丝丌丁丄丝丘丄丒与() { }
 
-	private void 且丛业七不世丆七丑() { }
+	private void 丟且且东丌丑丄丅丟(GameObject 丏丘东丗万东丕丗丑, bool 专丙丏丒不三三三与, float 上丞上三万且丆且丏 = 3, float 丗丘丅七丕丘丂丟丐 = 0) { }
 
-	private void 丞七三丂丟丙丌丌丘() { }
+	internal void 丟丘丕丌丅丟上丅丒() { }
 
 }

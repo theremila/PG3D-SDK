@@ -3,12 +3,12 @@
 [ExecuteInEditMode]
 internal sealed class SecretsFreemodeController : PGBehaviour
 {
-	internal static SecretsFreemodeController 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static SecretsFreemodeController 丑一三丏不丞上丅万; //Field offset: 0x0
 	public FreemodeSecretPoint[] secretPoints; //Field offset: 0x50
-	private string 世丞丞业且丒与丅东; //Field offset: 0x58
-	private bool 且专丒下丒丙世丞丙; //Field offset: 0x60
-	private bool 丘丞与丌丐丝丗三东; //Field offset: 0x61
-	private Vector3 丛丕业不丙丅丗丒丄; //Field offset: 0x64
+	private string 丑不丌丗上万丌丂丝; //Field offset: 0x58
+	private bool 丞丌东下丗丏业丘丘; //Field offset: 0x60
+	private bool 不丄七丑专丈上丙丌; //Field offset: 0x61
+	private Vector3 丑丝丆丅东丙丙丂丗; //Field offset: 0x64
 
 	public SecretsFreemodeController() { }
 
@@ -22,10 +22,10 @@ internal sealed class SecretsFreemodeController : PGBehaviour
 
 	private void Update() { }
 
-	private void 丑丞不七专丘丟丕丆() { }
+	private void 一丙世七丆下七与丙() { }
 
-	internal int 丗上下与专丈专丆丒() { }
+	internal void 三业东丗世丁丂丈丘(FreemodeSecret 丗丂业丝一七三丕东) { }
 
-	internal void 且丘专丆丘丒且丁丐(FreemodeSecret 七丅丙丈丐下万丄丛) { }
+	internal int 世不丞丏丟丅丝丂丐() { }
 
 }

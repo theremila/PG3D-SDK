@@ -6,24 +6,24 @@ internal sealed class TemplateEventProgressViewComonentCanBuyCell : TemplateEven
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<七世丒丂不万上丅东> <>9__10_0; //Field offset: 0x8
+		public static Predicate<与丙丐丄丟万丏专东> <>9__10_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丒丁丐丈上万丙丂丐(七世丒丂不万上丅东 x) { }
+		internal bool 丞世上下七万丑业丞(与丙丐丄丟万丏专东 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丅不业丆不丕丑丌
+	private sealed class 不丞丆丗丞丒丂专丟
 	{
-		public 专三业七丟下丟丗丐 obtainSpec; //Field offset: 0x10
+		public 丅丛丘丂丅丂丙丕丄 obtainSpec; //Field offset: 0x10
 
-		public 下丅不业丆不丕丑丌() { }
+		public 不丞丆丗丞丒丂专丟() { }
 
-		internal bool 丛上丛世丌丝丑丞丝(七世丒丂不万上丅东 x) { }
+		internal bool 东丘丄丝丟与丈下业(与丙丐丄丟万丏专东 x) { }
 
 	}
 
@@ -46,12 +46,12 @@ internal sealed class TemplateEventProgressViewComonentCanBuyCell : TemplateEven
 
 	public void U_SetAsShown() { }
 
-	private void 万七丝东丅七专世丌(专三业七丟下丟丗丐 三丘世丂七丞业丐丆) { }
+	private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
 
-	private void 丈东上丌丁丟丒丒三(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, 丏丄上丑丆丏丝丘业 不七一一与丗丈丕丗) { }
+	private void 丆业丙丅丄丒丁专丏(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 东东丒丟丄丗丁丁丑) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
 }

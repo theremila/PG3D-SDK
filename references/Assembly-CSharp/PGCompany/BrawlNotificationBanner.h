@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
     {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 12, -1},
     {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "ToGameModeBrawl"sv, "public void ToGameModeBrawl() { }"sv, ""sv, 14, -1},
-    {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "一上七丄丞专丝丂东"sv, "private void 一上七丄丞专丝丂东(IEnumerable<Object> 专丒世丆三丞上专丛) { }"sv, ""sv, 16, -1},
+    {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "丕丄丆丆丁一上丕丁"sv, "private void 丕丄丆丆丁一上丕丁(IEnumerable<Object> 丟丌丌东世且三丟丄) { }"sv, ""sv, 16, -1},
 }};
 }

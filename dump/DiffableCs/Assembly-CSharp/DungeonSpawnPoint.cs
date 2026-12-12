@@ -3,7 +3,7 @@
 internal class DungeonSpawnPoint : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<Boolean, DungeonSpawnPoint> 世万与下丌丌丕丝丒; //Field offset: 0x0
+	private static Action<Boolean, DungeonSpawnPoint> 丕丄三业三丘丙七丏; //Field offset: 0x0
 	public string nameZone; //Field offset: 0x20
 	public PlayerSpawnPoint spawnPoint; //Field offset: 0x28
 	[SerializeField]
@@ -11,7 +11,7 @@ internal class DungeonSpawnPoint : MonoBehaviour
 	[SerializeField]
 	private GameObject _deactivatePlatform; //Field offset: 0x38
 
-	public static event Action<Boolean, DungeonSpawnPoint> 世万与下丌丌丕丝丒
+	public static event Action<Boolean, DungeonSpawnPoint> 丕丄三业三丘丙七丏
 	{
 		[CompilerGenerated]
 		 add { } //Length: 215
@@ -22,19 +22,19 @@ internal class DungeonSpawnPoint : MonoBehaviour
 	public DungeonSpawnPoint() { }
 
 	[CompilerGenerated]
-	public static void add_OnEnterTrogger(Action<Boolean, DungeonSpawnPoint> 丞丟丟上七丗不下丐) { }
+	public static void add_OnEnterTrogger(Action<Boolean, DungeonSpawnPoint> 丞丟丙丅下万丒丙七) { }
 
-	private void OnTriggerEnter(Collider 丕丈丞丝丝丞丆丌且) { }
+	private void OnTriggerEnter(Collider 丙丅丝一一丈丝上下) { }
 
-	private void OnTriggerExit(Collider 丕丈丞丝丝丞丆丌且) { }
+	private void OnTriggerExit(Collider 丙丅丝一一丈丝上下) { }
 
 	[CompilerGenerated]
-	public static void remove_OnEnterTrogger(Action<Boolean, DungeonSpawnPoint> 丞丟丟上七丗不下丐) { }
+	public static void remove_OnEnterTrogger(Action<Boolean, DungeonSpawnPoint> 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
-	internal void 专丞且七丕东丒七业() { }
+	internal void 万丌丌三丂丝丝丁丟() { }
 
-	internal void 且丙丗丅不丘丏丛丘() { }
+	internal void 业万丈万丈丄万丕丕() { }
 
 }

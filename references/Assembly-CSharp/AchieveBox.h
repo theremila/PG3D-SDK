@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AchieveBox.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
     {""sv, "class"sv, "AchieveBox"sv, "public class AchieveBox : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AchieveBox"sv, "field"sv, "世丅丆丌丙丛且丒万"sv, "private bool 世丅丆丌丙丛且丒万; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AchieveBox"sv, "field"sv, "丁三业且丁上丁丟与"sv, "private bool 丁三业且丁上丁丟与; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AchieveBox"sv, "field"sv, "deltaY"sv, "public float deltaY; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"AchieveBox"sv, "field"sv, "且万世丛一丛上丟丟"sv, "private Vector3 且万世丛一丛上丟丟; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"AchieveBox"sv, "field"sv, "七丕丏不丙丈丏丏丏"sv, "private Vector3 七丕丏不丙丈丏丏丏; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"AchieveBox"sv, "field"sv, "isOpened"sv, "public bool isOpened; //Field offset: 0x34"sv, "[HideInInspector]"sv, 9, 52},
-    {"AchieveBox"sv, "field"sv, "丕七上丁东三丅上丗"sv, "private UISprite 丕七上丁东三丅上丗; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"AchieveBox"sv, "field"sv, "三上丛东丌上不丙下"sv, "private Vector3 三上丛东丌上不丙下; //Field offset: 0x40"sv, ""sv, 11, 64},
-    {"AchieveBox"sv, "field"sv, "丅一丁上且上丑丒丕"sv, "private Vector3 丅一丁上且上丑丒丕; //Field offset: 0x4C"sv, ""sv, 12, 76},
+    {"AchieveBox"sv, "field"sv, "丙东丗丒三丄万上世"sv, "private UISprite 丙东丗丒三丄万上世; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"AchieveBox"sv, "field"sv, "丕专丆丝丈且丐丄世"sv, "private Vector3 丕专丆丝丈且丐丄世; //Field offset: 0x40"sv, ""sv, 11, 64},
+    {"AchieveBox"sv, "field"sv, "丄丏业丑丂丝丛丈丘"sv, "private Vector3 丄丏业丑丂丝丛丈丘; //Field offset: 0x4C"sv, ""sv, 12, 76},
     {"AchieveBox"sv, "field"sv, "speed"sv, "public float speed; //Field offset: 0x58"sv, ""sv, 13, 88},
     {"AchieveBox"sv, "field"sv, "startFromShowPosition"sv, "public bool startFromShowPosition; //Field offset: 0x5C"sv, ""sv, 14, 92},
-    {"AchieveBox"sv, "field"sv, "丘下丟丏上丘丛丟东"sv, "private bool 丘下丟丏上丘丛丟东; //Field offset: 0x5D"sv, ""sv, 15, 93},
+    {"AchieveBox"sv, "field"sv, "与专世丘且上世与丂"sv, "private bool 与专世丘且上世与丂; //Field offset: 0x5D"sv, ""sv, 15, 93},
     {"AchieveBox"sv, "field"sv, "useSpriteHeight"sv, "public bool useSpriteHeight; //Field offset: 0x5E"sv, ""sv, 16, 94},
     {"AchieveBox"sv, "method"sv, "AchieveBox"sv, "public AchieveBox() { }"sv, ""sv, 18, -1},
     {"AchieveBox"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 20, -1},
@@ -27,6 +27,6 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"AchieveBox"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 26, -1},
     {"AchieveBox"sv, "method"sv, "ShowBox"sv, "public void ShowBox() { }"sv, ""sv, 28, -1},
     {"AchieveBox"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 30, -1},
-    {"AchieveBox"sv, "method"sv, "丞与丙且世丙丗丂三"sv, "internal void 丞与丙且世丙丗丂三() { }"sv, ""sv, 32, -1},
+    {"AchieveBox"sv, "method"sv, "与七下上丛丄丕丄丙"sv, "internal void 与七下上丛丄丕丄丙() { }"sv, ""sv, 32, -1},
 }};
 }

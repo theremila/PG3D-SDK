@@ -3,9 +3,9 @@ namespace PGCompany;
 internal sealed class TutorialShootSettingsBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private static Action 丐丄一东丄丕与下七; //Field offset: 0x0
+	private static Action 丞与丕丙上专不丗丗; //Field offset: 0x0
 
-	internal static event Action 丐丄一东丄丕与下七
+	internal static event Action 丞与丕丙上专不丗丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -22,9 +22,9 @@ internal sealed class TutorialShootSettingsBanner : BannerWindowWithBack
 	public void U_GoToSettings() { }
 
 	[CompilerGenerated]
-	internal static void 万丛丑丌丘丞丟丝丘(Action 丞丟丟上七丗不下丐) { }
+	internal static void 万且三专丒丂世三三(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 世万丛丌东丘丑七丂(Action 丞丟丟上七丗不下丐) { }
+	internal static void 不专三丘上万丑东七(Action 丞丟丙丅下万丒丙七) { }
 
 }

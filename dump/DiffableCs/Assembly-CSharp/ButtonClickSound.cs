@@ -2,7 +2,7 @@
 
 public sealed class ButtonClickSound : MonoBehaviour
 {
-	internal static ButtonClickSound 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static ButtonClickSound 丑一三丏不丞上丅万; //Field offset: 0x0
 	public AudioClip Click; //Field offset: 0x20
 
 	public ButtonClickSound() { }
@@ -11,6 +11,6 @@ public sealed class ButtonClickSound : MonoBehaviour
 
 	private void Start() { }
 
-	internal static void 丄丄丙丒丄三丄业且() { }
+	internal static void 丆七且下丗下丕丘丛() { }
 
 }

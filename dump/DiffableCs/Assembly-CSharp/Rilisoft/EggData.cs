@@ -2,10 +2,10 @@ namespace Rilisoft;
 
 public class EggData
 {
-	private Nullable<与丁丈世与丙丛七上> _hatchedType; //Field offset: 0x10
+	private Nullable<丞万丄丒东上万专丘> _hatchedType; //Field offset: 0x10
 	private long _secs; //Field offset: 0x18
 	[Tooltip("уникальный идентификатор")]
-	public 丑丒万丈丐丘与丙一 serverID; //Field offset: 0x20
+	public 丅且三世丁丒丂下丂 serverID; //Field offset: 0x20
 	[Tooltip("выдавать это яйцо в случайной выборке")]
 	public bool DropEnabled; //Field offset: 0x24
 	[Tooltip("яйцо вылупляется при достижении этой лиги")]

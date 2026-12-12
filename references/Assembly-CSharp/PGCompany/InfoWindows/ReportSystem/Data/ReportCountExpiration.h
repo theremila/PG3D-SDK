@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/InfoWindow
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.InfoWindows.ReportSystem.Data"sv, "class"sv, "ReportCountExpiration"sv, "internal class ReportCountExpiration : ExpirationDataValue"sv, ""sv, 3, -1},
     {"PGCompany.InfoWindows.ReportSystem.Data.ReportCountExpiration"sv, "field"sv, "countDailyReports"sv, "public int countDailyReports; //Field offset: 0x18"sv, "[JsonProperty(\"c\")]"sv, 6, 24},
-    {"PGCompany.InfoWindows.ReportSystem.Data.ReportCountExpiration"sv, "method"sv, "ReportCountExpiration"sv, "public ReportCountExpiration(long 丆丁上三丂万丕与下, int 一东丂上丐上业不丕 = 0) { }"sv, ""sv, 8, -1},
+    {"PGCompany.InfoWindows.ReportSystem.Data.ReportCountExpiration"sv, "method"sv, "ReportCountExpiration"sv, "public ReportCountExpiration(long 丛丌七丞丁专下七丘, int 业万世三业且丗万丏 = 0) { }"sv, ""sv, 8, -1},
 }};
 }

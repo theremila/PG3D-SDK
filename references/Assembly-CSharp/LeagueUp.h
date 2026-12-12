@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"LeagueUp"sv, "field"sv, "cupsParrent"sv, "public Transform cupsParrent; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"LeagueUp"sv, "field"sv, "cups"sv, "public Transform[] cups; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"LeagueUp"sv, "method"sv, "LeagueUp"sv, "public LeagueUp() { }"sv, ""sv, 10, -1},
-    {"LeagueUp"sv, "method"sv, "丞且一丒丙东丛丏业"sv, "private void 丞且一丒丙东丛丏业() { }"sv, ""sv, 12, -1},
+    {"LeagueUp"sv, "method"sv, "丁且七丐丞丈丗丆丂"sv, "private void 丁且七丐丞丈丗丆丂() { }"sv, ""sv, 12, -1},
 }};
 }

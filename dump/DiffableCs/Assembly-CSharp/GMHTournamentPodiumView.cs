@@ -6,83 +6,83 @@ internal sealed class GMHTournamentPodiumView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<专万丗丒丞丏丕一丗, Boolean> <>9__55_0; //Field offset: 0x8
-		public static Func<专万丗丒丞丏丕一丗, String> <>9__55_1; //Field offset: 0x10
+		public static Func<丞丟丛丗丛丝丅专丈, Boolean> <>9__55_0; //Field offset: 0x8
+		public static Func<丞丟丛丗丛丝丅专丈, String> <>9__55_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 一丑丆丗丙丒三丈丒(专万丗丒丞丏丕一丗 e) { }
+		internal string 丅丐世丟丙丅丂上七(丞丟丛丗丛丝丅专丈 e) { }
 
-		internal bool 丞丂不丗丆丆丅丅万(专万丗丒丞丏丕一丗 e) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丂且丐世下丗丏一丏
-	{
-		public GMHTournamentPodiumView <>4__this; //Field offset: 0x10
-		public 东七不丐丁丈丘丑丌 leader; //Field offset: 0x18
-
-		public 丂且丐世下丗丏一丏() { }
-
-		internal void 丝丞丆丁丟丟业丄一(GameObject _) { }
+		internal bool 丝东丐七丌丏三三且(丞丟丛丗丛丝丅专丈 e) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丙下一丁东丈丂丏
+	private sealed class 丅丘丆丒丏丟丁七且
 	{
 		public RaycastHit hit; //Field offset: 0x10
 
-		public 丅丙下一丁东丈丂丏() { }
+		public 丅丘丆丒丏丟丁七且() { }
 
-		internal bool 一一下丈三丗丝东东(东七不丐丁丈丘丑丌 l) { }
+		internal bool 丞万世丞三丛且丄丘(东丝丑丂丞丝丙世丂 l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丟与丒丛东七且一
+	private sealed class 丌丐丟上东丈东且丒
+	{
+		public GMHTournamentPodiumView <>4__this; //Field offset: 0x10
+		public 东丝丑丂丞丝丙世丂 leader; //Field offset: 0x18
+
+		public 丌丐丟上东丈东且丒() { }
+
+		internal void 丒丑三丗丌丕万丗不(GameObject _) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 且丞丙丅丌丑丞丙丏
 	{
 		public HashSet<String> ids; //Field offset: 0x10
 		public Func<String, Boolean> <>9__2; //Field offset: 0x18
 
-		public 丌丟与丒丛东七且一() { }
+		public 且丞丙丅丌丑丞丙丏() { }
 
-		internal bool 丏丂上丒业三丕专与(string id) { }
+		internal bool 丒丗下丛丅丈丈世业(string id) { }
 
 	}
 
-	private sealed class 东七不丐丁丈丘丑丌
+	private sealed class 东丝丑丂丞丝丙世丂
 	{
-		internal GameObject 丄上上世一一上业与; //Field offset: 0x10
-		internal CharacterView 一丙丟丝下东丏丐丞; //Field offset: 0x18
-		internal Collider 丐丙业丅与丅三丌三; //Field offset: 0x20
+		internal GameObject 丒丌丕丕世丁丙丛丐; //Field offset: 0x10
+		internal CharacterView 丟七且丛丘一丞不三; //Field offset: 0x18
+		internal Collider 东丌东丘丂丈丕丐丆; //Field offset: 0x20
 		[CanBeNull]
-		internal UILabel 业一丕丗丌丙丕与丒; //Field offset: 0x28
+		internal UILabel 下上一一丞丒丏丞下; //Field offset: 0x28
 		[CanBeNull]
-		internal GameObject 丏丑丈丛丁丗丑丞丞; //Field offset: 0x30
+		internal GameObject 丛丝下丁三丅丙丅万; //Field offset: 0x30
 		[CanBeNull]
-		internal UISprite 世丛丁丄丞丟丄与与; //Field offset: 0x38
+		internal UISprite 丌丟七上丈丌且丂丑; //Field offset: 0x38
 		[CanBeNull]
-		internal UIKitPriceBadgeApplier 业专世丘三丑业丛一; //Field offset: 0x40
+		internal UIKitPriceBadgeApplier 丐丆丘丟上下丂丂丑; //Field offset: 0x40
 		[CanBeNull]
-		internal UISprite 世丕丏一七丝与丗丂; //Field offset: 0x48
+		internal UISprite 丙与下业业与业丅丏; //Field offset: 0x48
 		[CanBeNull]
-		internal Renderer[] 下世丄七丐丆丏专丙; //Field offset: 0x50
+		internal Renderer[] 丅丑丂丏丅业世且世; //Field offset: 0x50
 		[CanBeNull]
-		internal 专万丗丒丞丏丕一丗 丟丄丗丝丟丈丛丁丂; //Field offset: 0x58
+		internal 丞丟丛丗丛丝丅专丈 三丞丒下东丐丙不丕; //Field offset: 0x58
 		[CanBeNull]
-		internal string 丘世丂丅丂上丝且三; //Field offset: 0x60
-		internal Nullable<Single> 丅丏丌丘丅一上不丟; //Field offset: 0x68
-		internal float 丘丕丄专丂丟七丒丒; //Field offset: 0x70
-		internal bool 东三丞东丞丒丏七上; //Field offset: 0x74
+		internal string 万丝且丌丞丗三七上; //Field offset: 0x60
+		internal Nullable<Single> 业且下丕业丐世世世; //Field offset: 0x68
+		internal float 万万与丕丕丕上丏七; //Field offset: 0x70
+		internal bool 丘丞丑丟丌专且丐丏; //Field offset: 0x74
 		[CanBeNull]
-		internal Animation 丅专丞丈丝与丆世丄; //Field offset: 0x78
-		internal int 与丟七丟丗专业七丒; //Field offset: 0x80
+		internal Animation 丟丘世七丒丞丅不与; //Field offset: 0x78
+		internal int 丁业丛丛下丑丘丅世; //Field offset: 0x80
 
-		public 东七不丐丁丈丘丑丌() { }
+		public 东丝丑丂丞丝丙世丂() { }
 
 	}
 
@@ -124,27 +124,27 @@ internal sealed class GMHTournamentPodiumView : PGBehaviour
 	private float _infoGap; //Field offset: 0xC8
 	[SerializeField]
 	private float _addFriendGap; //Field offset: 0xCC
-	private readonly 东七不丐丁丈丘丑丌[] 且专丌丛丘与丞丘丑; //Field offset: 0xD0
-	private readonly HashSet<String> 丛丙世七丕丒丗东丂; //Field offset: 0xD8
+	private readonly 东丝丑丂丞丝丙世丂[] 丙七丐世万丈一丆丕; //Field offset: 0xD0
+	private readonly HashSet<String> 丒丅丝丅不与且丝丗; //Field offset: 0xD8
 	[CanBeNull]
-	private UIWidget 万丈万丈专丏丅丘丞; //Field offset: 0xE0
+	private UIWidget 丙且丝丟丞丛世下且; //Field offset: 0xE0
 	[CanBeNull]
-	private Collider 丐丞三丌丏上丞丌丙; //Field offset: 0xE8
-	private Vector3 丁丙且丏东丟丟丌东; //Field offset: 0xF0
-	private Rect 七丕与丙丁与一丂丞; //Field offset: 0xFC
-	private Vector3 丄世丅丘丞东三丛丞; //Field offset: 0x10C
-	private int 不丕丘不丟万下丏丆; //Field offset: 0x118
-	private int 上业丂丅丗万丟丘一; //Field offset: 0x11C
-	private float 丟丘丈不丈丟丛与丁; //Field offset: 0x120
+	private Collider 业一丏丙丘丂下万丈; //Field offset: 0xE8
+	private Vector3 七丝丆上丛丅一丑丝; //Field offset: 0xF0
+	private Rect 世下丞下上丆东下丟; //Field offset: 0xFC
+	private Vector3 丑丙丏丆丂业丈丒丁; //Field offset: 0x10C
+	private int 万七丆丟东下专业三; //Field offset: 0x118
+	private int 丏一丟丒丕丏且一且; //Field offset: 0x11C
+	private float 丕丙丒丏丆丄业世七; //Field offset: 0x120
 	[CanBeNull]
-	private RenderTexture 万丘丂且丙丆丆丆丄; //Field offset: 0x128
+	private RenderTexture 且丄万丏丕丒业丑丑; //Field offset: 0x128
 	[CanBeNull]
-	private GMHCustomViewTournament 东丅下丐专上且丕丂; //Field offset: 0x130
+	private GMHCustomViewTournament 丒不东上业专丂丞丝; //Field offset: 0x130
 	[CanBeNull]
-	private UIWidget 下丅丛丟丏与丈丕丂; //Field offset: 0x138
-	private bool 丛万不七丟三丅丑丌; //Field offset: 0x140
-	private bool 丅丙丟丘丞丂且业七; //Field offset: 0x141
-	private 丆丛丟丅丄专丙丄丞 丒不丐丞专专七丄业; //Field offset: 0x144
+	private UIWidget 丆丒丆七丌丄下丏丐; //Field offset: 0x138
+	private bool 万业丙丆东业丛丄丝; //Field offset: 0x140
+	private bool 不丑丆世丌东丟七丄; //Field offset: 0x141
+	private 丐丗一丑丞丞下丑丏 不丘丘且世专三丙专; //Field offset: 0x144
 
 	public GMHTournamentPodiumView() { }
 
@@ -154,92 +154,92 @@ internal sealed class GMHTournamentPodiumView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丁丈万万业不丄三丄() { }
+	private static Vector3 一丁一丞丝业万丙丕(UILabel 丛一不三丅丞丐与丒, float 丂丒不下丂丞丗丂一) { }
 
-	private void 丁丕下专丘丛丌丙丐(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private void 一丝东丅丆丛一世三() { }
 
-	private void 丂七丆丒丕下丅不万(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private float 丂丙下下丗丒专丝丁() { }
 
-	private void 丄一下丙丆丂专丛丕(bool 丈丌丞丂上不丌丐下) { }
+	private void 七专丂丟上丂丄丒丒() { }
 
-	private static bool 丄丘且丞丑业丐丁与(GameObject[] 丌丆东丒万丝业丛丘) { }
+	private void 七专丕丝丅下一丟丆(bool 丛丝丄丄丅万一不与) { }
 
-	private void 丅丙丟专丁且丛丟丝() { }
+	private bool 丆与与业丝丞丅丛七() { }
 
-	private void 丆丄世丘下与丛东丛(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private static void 丆丒丞世丌丂三丁丏(UILabel 丛一不三丅丞丐与丒) { }
 
-	private static void 丆且丝丒丗业丏七专(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private bool 万丘一丕丝万万丞丅() { }
 
-	private void 丆丘上丟丝丗三与上() { }
-
-	private void 丆丙丞丄东专三丅丌(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
-
-	private void 万丌专丙丅七丘专丑(GameObject 上且不丌万丒丛一丆) { }
-
-	private void 丈丕丑且丈不三丘下(丂下丆业丟且与专丈 丗东丛丌丌丙且丞丟) { }
-
-	private static void 丈丛业且丌与丛丄业(Animation 一丅七东丐丐丆丙丅, float 丈东丏世丗丈丏丈丐) { }
+	private void 丈上一丂不下丈专丈(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
 
 	[CanBeNull]
-	private static Animation 丈丟丙丐丄世丘丅丐(CharacterInterfaceV2 与业专世七丝七上丗) { }
+	private static Animation 丈且丏且丘东一丘丙(CharacterInterfaceV2 丙丘丈丂丈丈丄世丄) { }
 
-	private bool 下不丁丟丒七万专业() { }
+	private void 三丞丞专丁与丄丝三(丅一下三三三丈丄丝 丐丂丑丁且上一三丟) { }
 
-	private void 下丒丈丐丐丈丘且丙(string 丟丝万丏丟丑丈丗业) { }
+	private static void 上上业上丑万丆三丟(Animation 下七丒三丗丏丟丈丏, float 不丄且业丗七一丟下) { }
 
-	private void 下丘专与丈且业丟专() { }
+	private void 丌丁丙上丘万丘与丒(string 三丄丛丛丌丂三丂丏) { }
 
-	[CanBeNull]
-	private UILabel 丌且下下万业丙丝丑() { }
+	private void 丌下丁丐丝丛丟三专(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
 
-	private void 与丆丄上一丟丁丐世(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private static bool 不丅丒丛丅与丅丂丗(GameObject[] 与万丒东东丗丕下丑) { }
 
-	private void 与丐丒丒业丐丁丞丄(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private void 不丗七三一且丟丙世(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
 
-	private void 与东不业下上丙丄丝(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private void 与丌丛七丐与丟世丈(丞丟丛丗丛丝丅专丈[] 与一专与丁丝东丆丝) { }
 
-	private void 丏不丟丏丕业丛三丌() { }
+	private void 与丑丄丌丏专丘业丑(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
 
-	private float 丐万丆丐专丏东丑七(UILabel 丒丛上丈丅丞丈丘丗) { }
+	private static bool 与丒丑与世与丏世丆(int 丘专丝丄一三不丁丂) { }
 
-	private static bool 丐丏一丐丁丟丘丛丘(int 丞且丗万丞专丂丟丁) { }
+	private void 丑七丒丟丙且东世上() { }
 
-	private static bool 丐丒丝丈业一一丌业() { }
+	private static void 丑丞不与丁丟一世万(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
 
-	private void 丒一东且丅东且丙丑(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
-
-	private static void 专丆且东丛丕丐丛一(UILabel 丒丛上丈丅丞丈丘丗) { }
-
-	private void 且与丕且一丛东东丝() { }
-
-	private void 丕七丑丑业丑业丘丆() { }
-
-	private void 丕上丟丑丙丂丅丂丕(专万丗丒丞丏丕一丗[] 丄上丆丗丟专且丁丛) { }
+	private static bool 丒丐丕丑丕七丅丝丈() { }
 
 	[CanBeNull]
-	private 东七不丐丁丈丘丑丌 丕丗上丗业世专三丂(Vector2 且三丏丂东丕上专七) { }
+	private 东丝丑丂丞丝丙世丂 专丁丂且丗丟三丑丈(Vector2 丆与丛丟丞丒丅丐丈) { }
 
-	private static void 丕业丛三丞丂万上丈(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private void 专丕下丑丟丙丙一丆(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
+
+	private void 丗下七丁一东丟丛丆() { }
+
+	private void 丗业丈丄丒丕丆丞丐(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
+
+	private void 且不丄万丈七一丁东(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
+
+	private void 丕万丝丙丛万丈业丄(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
+
+	private static bool 世丑丑丕上丌丅与丏() { }
 
 	[CanBeNull]
-	private static 专万丗丒丞丏丕一丗 世丄丏三丅丗丑万丂(丗下与东丐丗丕与业 丝丆丈丌丟丄丑下丌) { }
+	private static 丞丟丛丗丛丝丅专丈 世丟丑丐不与丆下丂(丙丁丐丐丌万丛丆一 一丐丈世丐世丙丙一) { }
 
-	private bool 世与上与七专丝三丐() { }
+	private static void 丘下丘专丘专一丞丕(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
 
-	private void 丘专与丘丈丂万丄东() { }
+	private void 丙丌丌丝丐丂万世业() { }
 
-	private float 丙与丑丐丐业丒丆丛(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private void 业丆丏下丗丐上丘丄() { }
 
-	private float 丛丄七丟世专丅丞世() { }
+	private float 丛万七丈下丙丛一世(UILabel 丛一不三丅丞丐与丒) { }
 
-	private void 东下世丆丆且丏东丂(东七不丐丁丈丘丑丌 上丘一丘丌丈丁丞丟) { }
+	private void 丛丌专不丞下丕世且(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
 
-	private void 东丒三丅下丈丈丅丙(东丞不丄丅丞丄丒丏 丌丗与丈丂下丂丛七) { }
+	private void 丛丗丏丕丝丒丑专上(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
 
-	private void 丝且世丏丆三丈丏丌() { }
+	private float 丛丛丏丏丗丑丑万丈(东丝丑丂丞丝丙世丂 丕丘丞三丐丗丒丂七) { }
 
-	private static bool 丞专一不丁且丄专下() { }
+	private void 丛东不丞丈一丕上下() { }
 
-	private static Vector3 丟专世丄丌丑专丞世(UILabel 丒丛上丈丅丞丈丘丗, float 下丛丞丞丆丐丌丈丞) { }
+	private void 丝一丗万丘丝丁上丐() { }
+
+	[CanBeNull]
+	private UILabel 丞丆与丁与丟丆丟丙() { }
+
+	private void 丟不三与丈万世丛不() { }
+
+	private void 丟丙丙丌世丁丐丟专(GameObject 丂丄丝丂业一丝丆丟) { }
 
 }

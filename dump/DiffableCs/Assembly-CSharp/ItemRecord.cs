@@ -12,7 +12,7 @@ public class ItemRecord
 
 		public <>c() { }
 
-		internal FilterMaps 下业丂一一与七丂上(int x) { }
+		internal FilterMaps 一丗三世丞七丒丑丏(int x) { }
 
 	}
 
@@ -42,7 +42,7 @@ public class ItemRecord
 	private float impulseForce; //Field offset: 0x54
 	private int initialAmmo; //Field offset: 0x58
 	[SerializeField]
-	private List<不上丗丞七丟丛万丄> inShopEffects; //Field offset: 0x60
+	private List<丑不七丐万三业七丟> inShopEffects; //Field offset: 0x60
 	[SerializeField]
 	private bool isGrenadeWeapon; //Field offset: 0x68
 	[SerializeField]
@@ -101,7 +101,7 @@ public class ItemRecord
 	private int _weaponNumber; //Field offset: 0xE8
 	[SerializeField]
 	private bool _useImagesFromFirstUpgrade; //Field offset: 0xEC
-	private KeyValuePair<Int32, 七丈丂专丐丒丄专东> _cachedPriceItemRecord; //Field offset: 0xF0
+	private KeyValuePair<Int32, 丘丒七万丁丅下且丆> _cachedPriceItemRecord; //Field offset: 0xF0
 
 	internal string AlternativeName
 	{
@@ -180,7 +180,7 @@ public class ItemRecord
 		internal get { } //Length: 4
 	}
 
-	internal 丙世丑东且三上世且 CurrentUpgrade
+	internal 万丙丑业七丆丛丐东 CurrentUpgrade
 	{
 		internal get { } //Length: 78
 	}
@@ -240,7 +240,7 @@ public class ItemRecord
 		internal get { } //Length: 110
 	}
 
-	internal 丙世丑东且三上世且 FirstUp
+	internal 万丙丑业七丆丛丐东 FirstUp
 	{
 		internal get { } //Length: 975
 	}
@@ -271,7 +271,7 @@ public class ItemRecord
 		internal get { } //Length: 394
 	}
 
-	internal List<不上丗丞七丟丛万丄> InShopEffects
+	internal List<丑不七丐万三业七丟> InShopEffects
 	{
 		internal get { } //Length: 5
 	}
@@ -372,7 +372,7 @@ public class ItemRecord
 		private set { } //Length: 19
 	}
 
-	internal 七丈丂专丐丒丄专东 PriceItemRecord
+	internal 丘丒七万丁丅下且丆 PriceItemRecord
 	{
 		internal get { } //Length: 193
 	}
@@ -454,7 +454,7 @@ public class ItemRecord
 
 	private ItemRecord() { }
 
-	internal ItemRecord(string 丒丈且丘丁丅丗且三, string 丑一丛且七一一丘且, string 丟丅上丕丟丌世丛丐, string 世丈丕世丁专且丅丑, bool 丘丗丕丒与丐一丙丁, bool 上不丟丞丂与万丒丌, List<Int32> 丐丄业一东丌丄丟丈, int 丝下丙丁丒下丛下丁, int 丈丁丘丛丐丐七丂丞, bool 丟丈上业丒丝七与丄, List<不上丗丞七丟丛万丄> 不丘丟丑丑丝丈丌丐, bool 下世丅且万专丆丘上, int 丕七东丒丟万丆丟丘, int 丐业业业丌专丌丁丕, int 丟专万与专丟丙七且, int 丑丈丝丛丗丅丙不丛, int 丐丏业丂丙丅世下万, bool 世丒不丗丙三丒丐丐, bool 丘上万与丆丂东丁丒, string 丟丙丙丞丆丆丏专丞, bool 丐丈丂专丆丙丘丞丒, bool 万丄不七丕丂丈丝东, string 丁下丌三与丄丛且丙, int 三丂丆丘丛七业丘丅, Single[] 下万丙丄丁七丌业丝, Single[] 丂且丏丑丐丌不万万, ItemRarity 丟不世丕丗七丟丘丕, float 下丘上三丆且下上丙, int 不上丄七专东丘三丛, int 万七上一丆三丑丏三, string 丂丞丆丈一七东丁万, float 世不丌丗且丗丁不三, int 丐一丞业丂东丅业丒, bool 三丘东丕丙丅世丟丁, int 丟丁丗丈下专丒丐万, bool 丑丟专世丝丙东丄丞, int 且下专世下丙丄丝丕, int 丏丛七专三丕丆世一 = -1, string 丁七且丗丛专上丂丁 = "", int 万丂丛业丌丆丈万丆 = 0, bool 与丂丛一丐丙业专丁 = false, bool 丂丈不丌三丟丈丗丞 = false, float 不丂丙丅丄丘丕丒丞 = 1, bool 丘丛丝专与丝不东上 = false, bool 丂丙丝丛丁丐丝下丘 = false, bool 丏丟丐丘丛丈上丙丑 = false, bool 与与丒丘丅上与丁世 = false) { }
+	internal ItemRecord(string 世丑丞丄一与丞业专, string 丕丅丌丆专下丝丝丂, string 丈专丘丄丈丛东丛丞, string 专七丆与丂丘丂上与, bool 丒世丒丂丟一七下丁, bool 不且丂丂丕丑丈七丘, List<Int32> 七三丑下丐丆丄丗丘, int 丑万专丟专东不业丈, int 与丒业丌丝丕丂丟七, bool 丞丂丕丂丆丝东丞丐, List<丑不七丐万三业七丟> 丟丒东丐与一丅丁丑, bool 丄业三丕万专丁一丂, int 丕丄丏上丝丛丈且丑, int 下东丂丞丑丂丈七专, int 丌三丈丈丕与丕不丑, int 万丐丁丐丕与下丘丝, int 丏世东上丈丈一三上, bool 丗丒三世丛丑丏丂三, bool 丙丈丞丛万不丅丂丒, string 丈丑丄丆丙三万丘丝, bool 丙丙丐丏丈下丝丄丁, bool 丏丛业上世丟东丕专, string 丙一丞上丞与东丆与, int 丘丞丒且丗东万三与, Single[] 丁丝专丈丒业丈业万, Single[] 丆且丕丕丕丄万丈丈, ItemRarity 下丐丆且丆与丝丁上, float 业且丏丂丛丅丛丒七, int 业下丞丄丂上丈丏专, int 丑丅专丅丈三与丐丒, string 丈丐且业丂丈与与丘, float 丒万丑七七丂世与丐, int 上丕丟丑丗丕丑业丌, bool 丘世三丟丑丂不上丕, int 丅丌且丝东丗丘丌丏, bool 丕丙丂七一丌丟丕丏, int 丟万七丝丆丝世丝丑, int 东三丑丗丟丟丑丘与 = -1, string 丑丛下丐丟丕丕丁业 = "", int 丘丈丑三丐丑上丞专 = 0, bool 丘丝丂丛丄不丗丞业 = false, bool 丒丑丘万丛丁丅丌丗 = false, float 业业丁丑丗丅丅丂丙 = 1, bool 丅丈丙丟丑丘丙丛七 = false, bool 丁且丄丏丁丟丁丈世 = false, bool 不丌丞上丅丘丆丐与 = false, bool 万一丆与丁丄与与丂 = false) { }
 
 	internal string get_AlternativeName() { }
 
@@ -486,7 +486,7 @@ public class ItemRecord
 
 	internal int get_CategoryNabor() { }
 
-	internal 丙世丑东且三上世且 get_CurrentUpgrade() { }
+	internal 万丙丑业七丆丛丐东 get_CurrentUpgrade() { }
 
 	internal int get_damageShop() { }
 
@@ -510,7 +510,7 @@ public class ItemRecord
 
 	internal int get_FireRateShop() { }
 
-	internal 丙世丑东且三上世且 get_FirstUp() { }
+	internal 万丙丑业七丆丛丐东 get_FirstUp() { }
 
 	internal float get_HeadShotCoef() { }
 
@@ -522,7 +522,7 @@ public class ItemRecord
 
 	internal int get_InitialAmmoWithEffectsApplied() { }
 
-	internal List<不上丗丞七丟丛万丄> get_InShopEffects() { }
+	internal List<丑不七丐万三业七丟> get_InShopEffects() { }
 
 	internal bool get_IsCampaignWeapon() { }
 
@@ -562,7 +562,7 @@ public class ItemRecord
 
 	public string get_PrefabName() { }
 
-	internal 七丈丂专丐丒丄专东 get_PriceItemRecord() { }
+	internal 丘丒七万丁丅下且丆 get_PriceItemRecord() { }
 
 	internal float get_RagdollImpulse() { }
 
@@ -592,46 +592,46 @@ public class ItemRecord
 
 	internal int get_ZoomShop() { }
 
-	private void set_Blik(bool 丞丟丟上七丗不下丐) { }
+	private void set_Blik(bool 丞丟丙丅下万丒丙七) { }
 
-	private void set_BundleName(string 丞丟丟上七丗不下丐) { }
+	private void set_BundleName(string 丞丟丙丅下万丒丙七) { }
 
-	private void set_Index(int 丞丟丟上七丗不下丐) { }
+	private void set_Index(int 丞丟丙丅下万丒丙七) { }
 
-	private void set_PrefabName(string 丞丟丟上七丗不下丐) { }
+	private void set_PrefabName(string 丞丟丙丅下万丒丙七) { }
 
-	private void set_ShopId(string 丞丟丟上七丗不下丐) { }
+	private void set_ShopId(string 丞丟丙丅下万丒丙七) { }
 
-	private void set_StorageId(string 丞丟丟上七丗不下丐) { }
+	private void set_StorageId(string 丞丟丙丅下万丒丙七) { }
 
-	private void set_Tag(string 丞丟丟上七丗不下丐) { }
+	private void set_Tag(string 丞丟丙丅下万丒丙七) { }
 
-	private void set_UseImagesFromFirstUpgrade(bool 丞丟丟上七丗不下丐) { }
+	private void set_UseImagesFromFirstUpgrade(bool 丞丟丙丅下万丒丙七) { }
 
-	private void set_WeaponNumber(int 丞丟丟上七丗不下丐) { }
+	private void set_WeaponNumber(int 丞丟丙丅下万丒丙七) { }
 
 	public virtual string ToString() { }
 
-	private ItemRarity 丄专丄一丕且专东丟() { }
+	internal float 丁丂丙丞与丞丆丙三(Nullable<ItemRarity> 下丐丆且丆与丝丁上) { }
 
-	private int 万丆丁丒专丞下丐丁() { }
+	internal void 丂丟丌丄丙丅丛与丟() { }
 
-	private 七丈丂专丐丒丄专东 下世丁专东专丆且七() { }
+	private int 丆且丏丝三不丂丂下(int 丞丟丙丅下万丒丙七) { }
 
-	public bool 丌专专丕丅不东丏三(FilterMaps 下丈丒七丅且业丒丅) { }
+	private int 丆丞业业万东丏丒上() { }
 
-	internal void 丌丙丝且丗业上丌丕() { }
+	public bool 万三丆业上业且丙丑(FilterMaps 丈丝与丙世丄丝丝丘) { }
 
-	internal void 丒不丕世丟丈不且丙() { }
+	internal void 丈业丏丁丏丌丗丟丁() { }
 
-	internal float 且一丌丛丂下丂丅丝(Nullable<ItemRarity> 丟不世丕丗七丟丘丕) { }
+	private ItemRarity 下丛丞丅不丂不丗丞() { }
 
-	private 七丈丂专丐丒丄专东 丕一丕一丘一丙丌上() { }
+	private 丘丒七万丁丅下且丆 丏丗东一丆不三上丝() { }
 
-	private int 业丆七一且丙丈丐丕(int 丞丟丟上七丗不下丐) { }
+	internal ItemRarity 丐不且三下不丄丟东() { }
 
-	internal ItemRarity 丛丕上下丂三丈下一() { }
+	internal void 丐专三丐一不丅丆丄(List<FilterMaps> 丄丆丕万丒丞丄上丏) { }
 
-	internal void 东万七万上丐丒上且(List<FilterMaps> 丏丑与丌丄上一丟丁) { }
+	private 丘丒七万丁丅下且丆 世丆丟业与丄丛与丁() { }
 
 }

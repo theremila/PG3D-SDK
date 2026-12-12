@@ -1,11 +1,11 @@
 //Type is in global namespace
 
-internal sealed class ScoreTopRoundInfo : PGBehaviour, 丈丞丏与不丂丌且不
+internal sealed class ScoreTopRoundInfo : PGBehaviour, 世丁上与丂万业东丌
 {
-	private string 世丆丕丆世三业上丛; //Field offset: 0x50
+	private string 丏丙丏七万不丟丙世; //Field offset: 0x50
 	[SerializeField]
 	private string _iconName; //Field offset: 0x58
-	private int 东丁丝与丂东丅万与; //Field offset: 0x60
+	private int 上丏丄丙丏丏丈与丝; //Field offset: 0x60
 
 	public ScoreTopRoundInfo() { }
 
@@ -15,7 +15,7 @@ internal sealed class ScoreTopRoundInfo : PGBehaviour, 丈丞丏与不丂丌且�
 
 	public override string GetNameSprite() { }
 
-	public override void SetIndexMiniPool(int 丏丛七专三丕丆世一) { }
+	public override void SetIndexMiniPool(int 东三丑丗丟丟丑丘与) { }
 
 	private void Update() { }
 

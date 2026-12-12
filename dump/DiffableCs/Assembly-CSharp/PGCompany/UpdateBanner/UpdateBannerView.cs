@@ -12,7 +12,7 @@ internal sealed class UpdateBannerView : PGBehaviour
 
 		public <>c() { }
 
-		internal int 丌丟专万与丏丅丅与(UpdateBannerBlockView x) { }
+		internal int 丕万丘丝丏丕一丑业(UpdateBannerBlockView x) { }
 
 	}
 
@@ -30,10 +30,10 @@ internal sealed class UpdateBannerView : PGBehaviour
 	private UIWidget _headerCellWidget; //Field offset: 0x78
 	[SerializeField]
 	private UIWidget _bottomCellWidget; //Field offset: 0x80
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x88
-	private Action 不东丈丙丑丙业一专; //Field offset: 0x90
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x88
+	private Action 下与专丙丈一万不丌; //Field offset: 0x90
 
-	internal int 东七丂与丕丆万东丒
+	internal int 丛丅丈丁且丏东丙丟
 	{
 		internal get { } //Length: 72
 	}
@@ -46,10 +46,10 @@ internal sealed class UpdateBannerView : PGBehaviour
 
 	public void U_OkClicked() { }
 
-	internal int 丁丞七世七丅万丕下() { }
+	internal void 世丅专与且万丌丗七(丛丌与下世东丌一不 下丌丆丟七丏万丙丁, Action 七丄且丂丈丂七丗丑, Action<丅丌丅专丝丂丐丏一> 丅丐一丕世与丌丒丟) { }
 
-	private void 专丈东下丛丄丁丌丟(丘与丒丌丌与且丘丄 丗丛丈七丘与万丙丘, Action<下丁且丛丑一丞丕不> 下丏丟丗丌丁七下丟) { }
+	internal int 业东一丁万七丑丒丌() { }
 
-	internal void 丙一丈丞上万丑业丝(丘与丒丌丌与且丘丄 丗丛丈七丘与万丙丘, Action 丒七下丄专丐丗丞三, Action<下丁且丛丑一丞丕不> 下丏丟丗丌丁七下丟) { }
+	private void 丞丞丑丌丑丗丙上不(丛丌与下世东丌一不 下丌丆丟七丏万丙丁, Action<丅丌丅专丝丂丐丏一> 丅丐一丕世与丌丒丟) { }
 
 }

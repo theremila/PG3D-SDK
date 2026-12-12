@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "ClanLobbyMessageLogEntryView"sv, "public class ClanLobbyMessageLogEntryView : DynamicStringWrapGridItem"sv, ""sv, 3, -1},
     {"PGCompany.ClanLobbyMessageLogEntryView"sv, "field"sv, "_messageEntryLabel"sv, "private UILabel _messageEntryLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
     {"PGCompany.ClanLobbyMessageLogEntryView"sv, "method"sv, "ClanLobbyMessageLogEntryView"sv, "public ClanLobbyMessageLogEntryView() { }"sv, ""sv, 8, -1},
-    {"PGCompany.ClanLobbyMessageLogEntryView"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(string 且丒丒且丛丐丈丘不) { }"sv, ""sv, 10, -1},
+    {"PGCompany.ClanLobbyMessageLogEntryView"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(string 丙万七丅与丄一丝丞) { }"sv, ""sv, 10, -1},
 }};
 }

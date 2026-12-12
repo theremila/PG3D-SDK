@@ -3,12 +3,12 @@ namespace Boosters;
 internal sealed class BoosterButtonLobbyView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗下丟东专丟丈东丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟且丄丙丐丌丛七世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BoosterButtonLobbyView <>4__this; //Field offset: 0x20
-		public 丂七丙丟丛东丄丑丑 boosterIp; //Field offset: 0x28
+		public 上丕丂业丈丐七丆上 boosterIp; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -23,7 +23,7 @@ internal sealed class BoosterButtonLobbyView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗下丟东专丟丈东丘(int <>1__state) { }
+		public 丟且丄丙丐丌丛七世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,7 +49,7 @@ internal sealed class BoosterButtonLobbyView : PGBehaviour
 	private GameObject _defaultContainer; //Field offset: 0x60
 	[SerializeField]
 	private BoosterView _activeBoosterView; //Field offset: 0x68
-	private Coroutine 丒丆与七丌七丙丆丙; //Field offset: 0x70
+	private Coroutine 三不丑丟东丈丙丝丆; //Field offset: 0x70
 
 	public BoosterButtonLobbyView() { }
 
@@ -59,17 +59,17 @@ internal sealed class BoosterButtonLobbyView : PGBehaviour
 
 	public void U_ShowContainsBoosters() { }
 
-	private bool 丕丈丙丌丝一丁丛丌() { }
+	[IteratorStateMachine(typeof(丟且丄丙丐丌丛七世))]
+	private IEnumerator 丄丘丄上七丞三万上(上丕丂业丈丐七丆上 上三丆七与丗与业丑) { }
 
-	private void 丙一丈丞上万丑业丝(专三业七丟下丟丗丐 三丘世丂七丞业丐丆) { }
+	private bool 丌丑三丟丝丝七上丒() { }
 
-	private void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private bool 丏丞丌不丁丄丙不丁() { }
 
-	private void 丙一丈丞上万丑业丝() { }
+	private void 世丅专与且万丌丗七(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
 
-	private bool 丛下上丐丈一丆不一() { }
+	private void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	[IteratorStateMachine(typeof(丗下丟东专丟丈东丘))]
-	private IEnumerator 丟丗丈丈三丄不三丘(丂七丙丟丛东丄丑丑 丆业万不下丒且丛且) { }
+	private void 世丅专与且万丌丗七() { }
 
 }

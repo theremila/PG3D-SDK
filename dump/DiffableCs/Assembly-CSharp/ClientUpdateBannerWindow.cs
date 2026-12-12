@@ -2,7 +2,7 @@
 
 public class ClientUpdateBannerWindow : BannerWindow
 {
-	internal enum 专下业丒丆业丅丗业 : int
+	internal enum 七丗丁丘丛丏三丙丄 : int
 	{
 		None = 0,
 		_3to4 = 1,
@@ -10,15 +10,15 @@ public class ClientUpdateBannerWindow : BannerWindow
 		_2to4 = 3,
 	}
 
-	private static 丗丞七丛丑七丅丁丕<专下业丒丆业丅丗业> 专丈丕丐与丒三不丛; //Field offset: 0x0
-	private const int 丕丐丁七丅丑三丌丝; //Field offset: 0x0
-	private static 丂丗丌三丗下不丛世 丝一丗丞世不丞丒丂; //Field offset: 0x8
-	private static GameObject 丌七上丟丝丆丟丅丈; //Field offset: 0x10
+	private static 丈与丄丘丐专丆三丝<七丗丁丘丛丏三丙丄> 不丘上丛下三丘丐丗; //Field offset: 0x0
+	private const int 下丆丑丞丂不丂丏丙; //Field offset: 0x0
+	private static 丆丟下丅丟丛专丐丅 三七上丁丞丂七丞三; //Field offset: 0x8
+	private static GameObject 与丄专丅丕世丂丄世; //Field offset: 0x10
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private NewGameBalance12_5WindowController _bannerComponent; //Field offset: 0x1A0
 
-	internal static 专下业丒丆业丅丗业 业丆丄丏业丟丌丈丕
+	internal static 七丗丁丘丛丏三丙丄 东丄三三丂丐且丟七
 	{
 		internal get { } //Length: 313
 		internal set { } //Length: 427
@@ -32,12 +32,12 @@ public class ClientUpdateBannerWindow : BannerWindow
 
 	private void Update() { }
 
-	internal static 专下业丒丆业丅丗业 下上丏丟不东丟丝与() { }
+	internal static bool 丄丑三丄丌丐丝丌且() { }
 
-	internal static bool 与丒丅丐丝丟不专专() { }
+	internal static 七丗丁丘丛丏三丙丄 丏丌七上丞丏丟丑七() { }
 
-	internal static void 与且专丂万且不丐丌() { }
+	internal static void 丒世丐且丁不丈丞三(七丗丁丘丛丏三丙丄 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丕丙东丛丑丑业丆丗(专下业丒丆业丅丗业 丞丟丟上七丗不下丐) { }
+	internal static void 丝丑丝上丕丑专丄业() { }
 
 }

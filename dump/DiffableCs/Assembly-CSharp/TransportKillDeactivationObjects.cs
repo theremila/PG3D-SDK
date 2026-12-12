@@ -2,8 +2,8 @@
 
 internal class TransportKillDeactivationObjects : MonoBehaviour
 {
-	private static readonly int 丕丂丂丗不丆丒三丗; //Field offset: 0x0
-	private static readonly int 与下丒丅丛世丗下丛; //Field offset: 0x4
+	private static readonly int 与丌三丆丅三丕丘丂; //Field offset: 0x0
+	private static readonly int 丝丑丘下不三万丈不; //Field offset: 0x4
 	[SerializeField]
 	private GameObject[] objects; //Field offset: 0x20
 	[SerializeField]
@@ -15,6 +15,6 @@ internal class TransportKillDeactivationObjects : MonoBehaviour
 
 	public TransportKillDeactivationObjects() { }
 
-	internal void 不丐三丛东业东专上(bool 东丂下丁丕丆丄一丒) { }
+	internal void 丏丐丅丙一一与下丛(bool 丅丐丛丛丞丟万丆丕) { }
 
 }

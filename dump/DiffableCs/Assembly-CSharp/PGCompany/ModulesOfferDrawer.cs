@@ -1,9 +1,9 @@
 namespace PGCompany;
 
-internal class ModulesOfferDrawer : BaseOfferPackDrawer, 丌专上丂世与世上上
+internal class ModulesOfferDrawer : BaseOfferPackDrawer, 丂丑且丅业丁不丅丁
 {
-	private Dictionary<String, String> 丛业丈丞丝丛丆丈七; //Field offset: 0x150
-	private ItemViewer 丛且业丌七丐丆万丐; //Field offset: 0x158
+	private Dictionary<String, String> 丟且丂丝不下丂丑丐; //Field offset: 0x150
+	private ItemViewer 三万三与丄丆丄丈丝; //Field offset: 0x158
 	[SerializeField]
 	private UIGrid _itemGrid; //Field offset: 0x160
 	[SerializeField]
@@ -11,7 +11,7 @@ internal class ModulesOfferDrawer : BaseOfferPackDrawer, 丌专上丂世与世�
 	[SerializeField]
 	private UILabel _moduleDescription; //Field offset: 0x170
 
-	public virtual int 丅东丟万丛丕一丄与
+	public virtual int 丂不丅与丒三丐业丒
 	{
 		 get { } //Length: 6
 	}
@@ -22,12 +22,12 @@ internal class ModulesOfferDrawer : BaseOfferPackDrawer, 丌专上丂世与世�
 
 	protected virtual void OnDisable() { }
 
-	public virtual bool Show(丘丗一三下丕丐业丑 丝世丅七丂丂一且七, BonusData 丂丘丙丏世丟丂丅丕) { }
+	public virtual bool Show(丈丌不丟丟万丌上世 丌丈上丈不丛丁丕一, BonusData 丄丝丁业且丙丛丈丐) { }
 
-	public void U_ItemView(InventoryItemView 丅丙丌一丝丒丐专丌) { }
+	public void U_ItemView(InventoryItemView 且丈丅丕丐上丅丟万) { }
 
-	private string 东七丆丐上丌与且丗() { }
+	private string 丂丐下丞丞丟丝丛万() { }
 
-	private string 东且与丒业不丐不丂() { }
+	private string 丕丟丙世丈与丁丒丑() { }
 
 }

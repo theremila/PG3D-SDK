@@ -7,18 +7,18 @@ internal class FirstPersonCamera : BaseCamera
 
 	protected virtual void Awake() { }
 
-	internal virtual void 七丒专东丗一丏一三(Vector2 丏丟七东上上且丑且, bool 丕万东七与业专且丘 = false) { }
+	[Obsolete]
+	internal virtual void 丌丗丝丞专东丒丝三() { }
 
-	internal virtual void 下不丏业三丁丅丕丁(Vector2 丏丟七东上上且丑且, float 万丏东且东丕丞业上, bool 三万上专丛上丞丝世, bool 一七不丕三业三上丄 = false, bool 与与万丁万丘丟与丞 = false) { }
+	internal virtual void 丒上丝下且三丑下丝(Vector2 一丏上丌丈丈丘万丁, float 三业且且万丗丁下丁, bool 丑丁丞丄丙丄丞丒东, bool 七丒不专丗丞丆且专 = false, bool 下丆七丅且业丏上丗 = false) { }
+
+	internal virtual void 且丌世丆丘丅丞丌丂(Quaternion 丆丗世世丟与一丁下 = null) { }
+
+	internal virtual void 丛且且丏与不与丝世(float 三三丈七丄上丛丐下, float 万一丏三丕业三下丙 = 0) { }
 
 	[Obsolete]
-	internal virtual void 不不丈丛丘丏万丗东() { }
+	internal virtual void 东丑丅不东丁丌下丑() { }
 
-	internal virtual void 专世丌丌丄七且丞丟(float 丁丕丗与丟丌丙下丒, float 丑丛丘丌上丑丕丘丄 = 0) { }
-
-	internal virtual void 丕业丘丟丌丈丆不三(Quaternion 丞与丘丈丈丗丌丟丑 = null) { }
-
-	[Obsolete]
-	internal virtual void 世且丞业万万上丏丝() { }
+	internal virtual void 丝万丑丏丞丗丗三丘(Vector2 一丏上丌丈丈丘万丁, bool 丒丙丐丅丆丒不丗不 = false) { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "ScaleForRatio"sv, "public class ScaleForRatio : MonoBehaviour"sv, ""sv, 3, -1},
     {"ScaleForRatio"sv, "field"sv, "objectsForScale"sv, "public Transform[] objectsForScale; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ScaleForRatio"sv, "field"sv, "multipler"sv, "public float multipler; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ScaleForRatio"sv, "field"sv, "且七丄丞不丞万万丄"sv, "private Vector3[] 且七丄丞不丞万万丄; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"ScaleForRatio"sv, "field"sv, "与丞丒丑且专丐下丝"sv, "private Vector3[] 与丞丒丑且专丐下丝; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ScaleForRatio"sv, "method"sv, "ScaleForRatio"sv, "public ScaleForRatio() { }"sv, ""sv, 9, -1},
     {"ScaleForRatio"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"ScaleForRatio"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, "[ContextMenu(\"Execute\")]"sv, 14, -1},

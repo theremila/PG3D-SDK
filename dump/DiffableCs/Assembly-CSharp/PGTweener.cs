@@ -3,7 +3,7 @@
 internal class PGTweener : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝丌丌丂专丘丏丘世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑下不一不专丟丑丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class PGTweener : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝丌丌丂专丘丏丘世(int <>1__state) { }
+		public 丑下不一不专丟丑丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,19 +41,19 @@ internal class PGTweener : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private Action 丙下丝丒丌下丛七丌; //Field offset: 0x20
-	protected bool 丆丕丅丑丏丈丁丘丌; //Field offset: 0x28
-	protected float 丒东丟与下七万丛丗; //Field offset: 0x2C
+	private Action 一丝丙一丅三不丒丞; //Field offset: 0x20
+	protected bool 三一万丟丕业丞丐丟; //Field offset: 0x28
+	protected float 丆丘丑丝丁丌丄东丗; //Field offset: 0x2C
 	[SerializeField]
 	protected bool localSpace; //Field offset: 0x30
-	private float 东下丆万丝丏专丁且; //Field offset: 0x34
+	private float 丂不丝不上东丆万三; //Field offset: 0x34
 	[SerializeField]
 	protected float duration; //Field offset: 0x38
 	[SerializeField]
 	protected AnimationCurve animationCurve; //Field offset: 0x40
-	private Coroutine 丅丘一且且丅丙不三; //Field offset: 0x48
+	private Coroutine 上一丂七丄丗丅丕专; //Field offset: 0x48
 
-	internal event Action 丙下丝丒丌下丛七丌
+	internal event Action 一丝丙一丅三不丒丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -61,17 +61,17 @@ internal class PGTweener : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal bool 万世业下丑世下业东
+	internal bool 丁不七且丞世一三与
 	{
 		internal get { } //Length: 5
 	}
 
-	internal float 丗丈专丘丙丄丌丁丈
+	internal float 三丂不丐丁万丂不丆
 	{
 		internal get { } //Length: 6
 	}
 
-	internal float 世上七丐丄丅专丒丙
+	internal float 世丄丙世丕七一丐三
 	{
 		internal get { } //Length: 6
 	}
@@ -82,39 +82,39 @@ internal class PGTweener : MonoBehaviour
 
 	internal override void Reset() { }
 
-	private void 丂万与丁丄七丗丑丞() { }
+	protected override void 一丄丌上丏世丙业丂() { }
 
-	[IteratorStateMachine(typeof(丝丌丌丂专丘丏丘世))]
-	private IEnumerator 丂上世丅下专与下丌() { }
+	private void 丁丒丒不万丟专下下() { }
 
-	internal float 丂与丛丆丏与丅一丛() { }
+	internal void 丁丘三不丒丂丆丕七() { }
 
-	internal void 丄丁七一下东丑专万(float 丑丒丆丛专万丗丐三) { }
-
-	internal void 丆丗丗三一丘丈丘万() { }
+	protected override void 丂且丑与东七丒东不() { }
 
 	[CompilerGenerated]
-	internal void 万丗丕丐且世丏东丞(Action 丞丟丟上七丗不下丐) { }
+	internal void 七丒下丌丙丄三丘业(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 三丒丆丌丐丏丑万世() { }
+	[IteratorStateMachine(typeof(丑下不一不专丟丑丒))]
+	private IEnumerator 丄丈丒丏业丏丙丁丘() { }
+
+	private void 万专丄丑与且丕不丗() { }
 
 	[CompilerGenerated]
-	internal void 三丞东世丞丌丈上丈(Action 丞丟丟上七丗不下丐) { }
+	internal void 丈丑丌丕七丗丝一世(Action 丞丟丙丅下万丒丙七) { }
 
-	protected override void 丌丅丆丘万丈七丞三(float 丞丟丟上七丗不下丐) { }
+	internal float 与丏与丗丈七与丘丑() { }
 
-	protected override void 丌东三丛丁丝专丅七() { }
+	internal void 与丏且丂丅丛丑丈丆(float 丂丐世万上上七丈丞) { }
 
-	internal bool 丐丕且丞丅与丄上万() { }
+	private void 与专丟与且丟丅一丏() { }
 
-	private void 丐丞丆丙丙东一七丌() { }
+	internal float 丒丟上丁丟丟丛下丈() { }
 
-	internal float 丒丂丞下丗一与万世() { }
+	internal bool 且丕丕丈一下业下丅() { }
 
-	protected override void 丗丘三丂丑且万一与() { }
+	protected override void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }
 
-	internal void 丗丟东丅丘且丙丗丕() { }
+	protected override void 业一丙丅丟丝东丑世() { }
 
-	protected override void 丞丘丙下下丐东一丕() { }
+	internal void 丟丕丟丑丒丂下万与() { }
 
 }

@@ -1,9 +1,9 @@
 namespace Rilisoft;
 
-public class GameEventDiceView : MonoBehaviour, 丞业丐不丙丙丒丏东<Int32>, 丏专东且万三且一丕
+public class GameEventDiceView : MonoBehaviour, 丕世丆丐万丆三业丒<Int32>, 丌上丛一不业丗丕且
 {
 	[CompilerGenerated]
-	private sealed class 丂专丒世丐世万上业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丈丆业丈专丗丏不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class GameEventDiceView : MonoBehaviour, 丞业丐不丙丙丒丏东<Int3
 		}
 
 		[DebuggerHidden]
-		public 丂专丒世丐世万上业(int <>1__state) { }
+		public 不丈丆业丈专丗丏不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,17 +42,17 @@ public class GameEventDiceView : MonoBehaviour, 丞业丐不丙丙丒丏东<Int3
 
 	}
 
-	private const string 丞丌丛一丐丈丏且万; //Field offset: 0x0
-	private const string 丏丞丝丟三丝与丅丆; //Field offset: 0x0
-	private Coroutine 丞丅三丒丘丒丑下丐; //Field offset: 0x20
+	private const string 业丘丞万丂丟丞上丅; //Field offset: 0x0
+	private const string 丗业丅丝丕丏丏丕丆; //Field offset: 0x0
+	private Coroutine 不丕丛一一丙一世丗; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _body; //Field offset: 0x28
 	[SerializeField]
 	private Animator _animator; //Field offset: 0x30
 	[CompilerGenerated]
-	private int <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x38
+	private int <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x38
 
-	public private override int 与丐七与下丞丘丘丐
+	public private override int 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -65,14 +65,14 @@ public class GameEventDiceView : MonoBehaviour, 丞业丐不丙丙丒丏东<Int3
 	[CompilerGenerated]
 	public override int get_Context() { }
 
-	public override void PlayAnimation(丌万专上丅丛丑东丝 业丝丁世丒丒七一丂, Action 丅丑三丘三丆丐丄专) { }
+	public override void PlayAnimation(一下下下与丈丅业七 丐丒丕丟丞业丘丝七, Action 上下丏丄丂丘世丆业) { }
 
-	public override void Setup(int 丁与丆丞且丄七下与) { }
+	public override void Setup(int 丁丝七丟丅丑丁丛丌) { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(int 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(int 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(丂专丒世丐世万上业))]
-	private IEnumerator 丄与丐丌丘丗业丑丄(Action 丅丑三丘三丆丐丄专) { }
+	[IteratorStateMachine(typeof(不丈丆业丈专丗丏不))]
+	private IEnumerator 丄丅丄丘丝不上丟丘(Action 上下丏丄丂丘世丆业) { }
 
 }

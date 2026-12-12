@@ -1,58 +1,58 @@
 //Type is in global namespace
 
-internal class FortEquipmentController : BaseEquipmentController, 三上丏丆东丙下丂丐
+internal class FortEquipmentController : BaseEquipmentController, 丌三业丗丞与丕下丅
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<三丆丑与世丐丞丏丆, String>, Boolean> <>9__20_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<三丆丑与世丐丞丏丆, String>, Boolean> <>9__20_1; //Field offset: 0x10
-		public static Func<KeyValuePair`2<三丆丑与世丐丞丏丆, String>, 三丆丑与世丐丞丏丆> <>9__20_2; //Field offset: 0x18
+		public static Func<KeyValuePair`2<丏一七丁丞丈丈丞业, String>, Boolean> <>9__20_0; //Field offset: 0x8
+		public static Func<KeyValuePair`2<丏一七丁丞丈丈丞业, String>, Boolean> <>9__20_1; //Field offset: 0x10
+		public static Func<KeyValuePair`2<丏一七丁丞丈丈丞业, String>, 丏一七丁丞丈丈丞业> <>9__20_2; //Field offset: 0x18
 		public static Func<Transform, String> <>9__20_4; //Field offset: 0x20
-		public static Func<KeyValuePair`2<三丆丑与世丐丞丏丆, String>, String> <>9__20_3; //Field offset: 0x28
+		public static Func<KeyValuePair`2<丏一七丁丞丈丈丞业, String>, String> <>9__20_3; //Field offset: 0x28
 		public static Func<KeyValuePair`2<String, Dictionary`2<String, Object>>, Boolean> <>9__23_0; //Field offset: 0x30
-		public static Func<KeyValuePair`2<String, Dictionary`2<String, Object>>, <>f__AnonymousType1`2<三丆丑与世丐丞丏丆, String>> <>9__23_1; //Field offset: 0x38
-		public static Func<<>f__AnonymousType1`2<三丆丑与世丐丞丏丆, String>, 三丆丑与世丐丞丏丆> <>9__23_2; //Field offset: 0x40
-		public static Func<<>f__AnonymousType1`2<三丆丑与世丐丞丏丆, String>, String> <>9__23_3; //Field offset: 0x48
+		public static Func<KeyValuePair`2<String, Dictionary`2<String, Object>>, <>f__AnonymousType1`2<丏一七丁丞丈丈丞业, String>> <>9__23_1; //Field offset: 0x38
+		public static Func<<>f__AnonymousType1`2<丏一七丁丞丈丈丞业, String>, 丏一七丁丞丈丈丞业> <>9__23_2; //Field offset: 0x40
+		public static Func<<>f__AnonymousType1`2<丏一七丁丞丈丈丞业, String>, String> <>9__23_3; //Field offset: 0x48
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal 三丆丑与世丐丞丏丆 丆丏丟丘上与丅丞丕(<>f__AnonymousType1<三丆丑与世丐丞丏丆, String> item) { }
+		internal bool 一三万上且丁丘丐下(KeyValuePair<丏一七丁丞丈丈丞业, String> kvp) { }
 
-		internal bool 丈万一丈东不丗丆丁(KeyValuePair<String, Dictionary`2<String, Object>> kvp) { }
+		internal 丏一七丁丞丈丈丞业 丅与丑与丛丂丈丘丐(<>f__AnonymousType1<丏一七丁丞丈丈丞业, String> item) { }
 
-		internal bool 上上丝不不业丘丙丁(KeyValuePair<三丆丑与世丐丞丏丆, String> kvp) { }
+		internal string 丆丗东丂丐七一丕丝(<>f__AnonymousType1<丏一七丁丞丈丈丞业, String> item) { }
 
-		internal string 丌丕丏丘丌丘丞一丂(<>f__AnonymousType1<三丆丑与世丐丞丏丆, String> item) { }
+		internal 丏一七丁丞丈丈丞业 万七不丏上东丏丑丒(KeyValuePair<丏一七丁丞丈丈丞业, String> kvp) { }
 
-		internal string 且万丙丑丑丌丘世丅(Transform t) { }
+		internal string 万丑专丟丈万丂世丆(KeyValuePair<丏一七丁丞丈丈丞业, String> kvp) { }
 
-		internal string 且上东一丙丄不万上(KeyValuePair<三丆丑与世丐丞丏丆, String> kvp) { }
+		internal <>f__AnonymousType1<丏一七丁丞丈丈丞业, String> 丌丆丟丂丗丈东丝丐(KeyValuePair<String, Dictionary`2<String, Object>> kvp) { }
 
-		internal 三丆丑与世丐丞丏丆 且丐丕丛东且丕且东(KeyValuePair<三丆丑与世丐丞丏丆, String> kvp) { }
+		internal string 丙丁丈与丒丌不丟丏(Transform t) { }
 
-		internal <>f__AnonymousType1<三丆丑与世丐丞丏丆, String> 东且丞丐丛一不丄丏(KeyValuePair<String, Dictionary`2<String, Object>> kvp) { }
+		internal bool 丙且丄丏丝丂丑丑上(KeyValuePair<丏一七丁丞丈丈丞业, String> kvp) { }
 
-		internal bool 丟东丁丟丝丏丄三丁(KeyValuePair<三丆丑与世丐丞丏丆, String> kvp) { }
+		internal bool 丟业专丗万专丕丟丕(KeyValuePair<String, Dictionary`2<String, Object>> kvp) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丗丏丙业丅万丁丛
+	private sealed class 丌丙丌丌丄业丛丞丕
 	{
-		public List<三丆丑与世丐丞丏丆> slotForAnalytics; //Field offset: 0x10
+		public List<丏一七丁丞丈丈丞业> slotForAnalytics; //Field offset: 0x10
 
-		public 丅丗丏丙业丅万丁丛() { }
+		public 丌丙丌丌丄业丛丞丕() { }
 
-		internal bool 三丈丙丝丅丐丙一丕(KeyValuePair<三丆丑与世丐丞丏丆, String> kvp) { }
+		internal bool 丄丄丛丅丕丈不三丛(KeyValuePair<丏一七丁丞丈丈丞业, String> kvp) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丄七丑七丘丞不一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丙丏丕丆世丝丟丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -72,7 +72,7 @@ internal class FortEquipmentController : BaseEquipmentController, 三上丏丆�
 		}
 
 		[DebuggerHidden]
-		public 专丄七丑七丘丞不一(int <>1__state) { }
+		public 丘丙丏丕丆世丝丟丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -90,15 +90,15 @@ internal class FortEquipmentController : BaseEquipmentController, 三上丏丆�
 
 	}
 
-	internal static FortEquipmentController 下万丝丛业丁一丕丁; //Field offset: 0x0
-	internal const string 丈上且丘丝丕且业丆; //Field offset: 0x0
-	private static Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 下业丛丙世丆丑丛丞; //Field offset: 0x8
-	private static Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 丗三不丟丆丟丏丄丈; //Field offset: 0x10
+	internal static FortEquipmentController 上业三三专丝世业世; //Field offset: 0x0
+	internal const string 与丙丘万丈世丂世东; //Field offset: 0x0
+	private static Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 三丘一丄丟丙一且丝; //Field offset: 0x8
+	private static Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 丒业下丈丂且丅丝且; //Field offset: 0x10
 	public bool equipInitialized; //Field offset: 0x38
-	private List<Single> 丂下且且且丝丕专下; //Field offset: 0x40
-	private List<Single> 丛与七丂丟业丏丒丆; //Field offset: 0x48
+	private List<Single> 丂丛丒丁下七丄丈丛; //Field offset: 0x40
+	private List<Single> 丏与七万丘下上丑丟; //Field offset: 0x48
 	public float gateHealthMax; //Field offset: 0x50
-	private float 丞丕丅专丗七丐丟丛; //Field offset: 0x54
+	private float 丛世丕一丝且下丂东; //Field offset: 0x54
 
 	private static FortEquipmentController() { }
 
@@ -106,11 +106,11 @@ internal class FortEquipmentController : BaseEquipmentController, 三上丏丆�
 
 	private void Awake() { }
 
-	public float CheckGateHealth(float 丙世上丂业万丅丝丛) { }
+	public float CheckGateHealth(float 丛东丁业丅一东七丐) { }
 
-	public FortEquipObject GetEquipmentByID(byte 丟丝万丏丟丑丈丗业) { }
+	public FortEquipObject GetEquipmentByID(byte 三丄丛丛丌丂三丂丏) { }
 
-	public int GetItemsConfigForFortFillingAnalytics(int 丌业丄丅丑丘丙三丛) { }
+	public int GetItemsConfigForFortFillingAnalytics(int 上三丐一丙丙上丞丙) { }
 
 	public bool IsGatesBroken() { }
 
@@ -118,27 +118,27 @@ internal class FortEquipmentController : BaseEquipmentController, 三上丏丆�
 
 	public void OnGateBroken() { }
 
-	private void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	public void ResetForNewMatch(bool 不三专丛七丒丐世丆) { }
+	public void ResetForNewMatch(bool 业丑业世丆丅不丈与) { }
 
-	public void ResetFortItems(Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 东丘丑世丂专与东丛, Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 丝丌下东丁三丏丂东, bool 三丙丈丌专且丘丁丒) { }
+	public void ResetFortItems(Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 丞且业业专丏丟丅专, Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 丅丕丘世丗丗三与东, bool 丂世丙丅七丕丘丁东) { }
 
-	public void SetEquipForFortDefence(List<FortEquipObject> 丂丘丟丝丄丒丙丙丕) { }
+	public void SetEquipForFortDefence(List<FortEquipObject> 与丄丐丌丑丅丐丙专) { }
 
 	private void Start() { }
 
-	public void UpdateGateHealth(float 丏丂丛丄专丕丒三世) { }
+	public void UpdateGateHealth(float 丌一下且丘丗下丙世) { }
 
-	private Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 不丙丒丌丟丞下一丗(int 丛下三专不丝七丌丐) { }
+	[IteratorStateMachine(typeof(丘丙丏丕丆世丝丟丄))]
+	private static IEnumerator 丆丕丒丒丝丐丄丆丙(List<String> 与万丒东东丗丕下丑) { }
 
-	private static int 丗且且丞丕丞丐七业(Dictionary<String, Dictionary`2<String, Object>> 一丑世丗世东与丟丕) { }
+	private static Dictionary<丏一七丁丞丈丈丞业, String> 丈丑丝丌一丁下世丁(Dictionary<String, Dictionary`2<String, Object>> 丛东丝丂丌丝丒丝东) { }
 
-	[IteratorStateMachine(typeof(专丄七丑七丘丞不一))]
-	private static IEnumerator 丘东三丆与丂丟丌万(List<String> 丌丆东丒万丝业丛丘) { }
+	private Dictionary<String, Dictionary`2<String, Dictionary`2<String, Object>>> 丌且一与丞专丘七下(int 且丑丆一与丆丗且七) { }
 
-	private static Dictionary<三丆丑与世丐丞丏丆, String> 业丘万丌丂专与丙丑(Dictionary<String, Dictionary`2<String, Object>> 东丄上丆丘丛丈丂业) { }
+	protected virtual void 丐丟丗丄丂丘丏丗丌(float 丛世丕一丝且下丂东, Single[] 万丏丌业东丈丏丅丗, Single[] 丌且丛丒不丅不世丝) { }
 
-	protected virtual void 东丙下丘下丐与下三(float 丞丕丅专丗七丐丟丛, Single[] 丄丞七世不一丘专丐, Single[] 上丌不丛一丙丆丟丙) { }
+	private static int 丘下万与三丒业丞不(Dictionary<String, Dictionary`2<String, Object>> 丗丄丈丙丐世丄丄业) { }
 
 }

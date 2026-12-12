@@ -7,6 +7,6 @@ internal sealed class ItemButtonAddDetail : ItemButtonAbstract
 
 	public ItemButtonAddDetail() { }
 
-	protected virtual void 丆丒万三专不丞丟万() { }
+	protected virtual void 丈不丁丘丕丐丈世下() { }
 
 }

@@ -1,15 +1,15 @@
 //Type is in global namespace
 
-internal sealed class BonusPickupsController : VTableHolder, 三上丏丆东丙下丂丐
+internal sealed class BonusPickupsController : VTableHolder, 丌三业丗丞与丕下丅
 {
-	internal static BonusPickupsController 下万丝丛业丁一丕丁; //Field offset: 0x0
-	private BonusPickup[] 丌丆东丒万丝业丛丘; //Field offset: 0x30
+	internal static BonusPickupsController 上业三三专丝世业世; //Field offset: 0x0
+	private BonusPickup[] 与万丒东东丗丕下丑; //Field offset: 0x30
 	[HideInInspector]
 	public PhotonView photonView; //Field offset: 0x38
-	private double 下上丝丑丑丑丏丒一; //Field offset: 0x40
-	private List<Byte> 业专丙丁丝丟丌且不; //Field offset: 0x48
-	private List<Byte> 丂下且且且丝丕专下; //Field offset: 0x50
-	private List<Int16> 一世丆下丏丟丈丅丈; //Field offset: 0x58
+	private double 且且且一丂专七上丙; //Field offset: 0x40
+	private List<Byte> 丟丏业丘丈丁三丏不; //Field offset: 0x48
+	private List<Byte> 丂丛丒丁下七丄丈丛; //Field offset: 0x50
+	private List<Int16> 丝上下丆下丆丑世七; //Field offset: 0x58
 
 	internal BonusPickupsController() { }
 
@@ -17,22 +17,22 @@ internal sealed class BonusPickupsController : VTableHolder, 三上丏丆东丙�
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	public void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
 	public void ResetState() { }
 
-	public void SendPlayDestroyEffect(short 丏丛七专三丕丆世一) { }
+	public void SendPlayDestroyEffect(short 东三丑丗丟丟丑丘与) { }
 
 	private void Update() { }
 
-	private void 丄丞世丆丕东一丙丄() { }
+	private void 丄丈专丝下丐世万丆() { }
 
-	internal void 上丂丛丛一世丆丟上(Int16[] 东丁丝与丂东丅万与, Byte[] 东丞且丂丐丑丕业丙) { }
+	private void 不丘上东与丞与与丗(int 东三丑丗丟丟丑丘与) { }
 
-	private void 丑丆且丝三与东丌丏(int 丏丛七专三丕丆世一) { }
+	private void 不丘上东与丞与与丗(short 东三丑丗丟丟丑丘与) { }
 
-	private void 丑丆且丝三与东丌丏(short 丏丛七专三丕丆世一) { }
+	internal void 丞丗丆丟丘专世丛与(Int16[] 上丏丄丙丏丏丈与丝, Byte[] 丝丏专东丆东一一丆) { }
 
 }

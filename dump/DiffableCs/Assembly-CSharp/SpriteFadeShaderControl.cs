@@ -3,7 +3,7 @@
 [ExecuteInEditMode]
 public class SpriteFadeShaderControl : MonoBehaviour
 {
-	private UI2DSprite 丁丛丅下七三丑丂丞; //Field offset: 0x20
+	private UI2DSprite 专下丌与丆丞丛世丗; //Field offset: 0x20
 	public AnimationCurve controlCurve; //Field offset: 0x28
 
 	public SpriteFadeShaderControl() { }

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class EventCenterBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class EventCenterBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
 	[SerializeField]
 	private EventCenterView eventCenterView; //Field offset: 0x1A8
@@ -25,6 +25,6 @@ internal sealed class EventCenterBanner : BannerWindowWithBack, 三一丈七东�
 
 	public override void TurnOn() { }
 
-	private void 丕丝丐且下一丛丝丑() { }
+	private void 丒世业东丂且与丕业() { }
 
 }

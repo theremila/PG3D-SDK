@@ -1,35 +1,35 @@
 namespace PickUpObjectSystem;
 
-internal class PickUpObject : PGBehaviour, 丞丑丁与上东丗丝丌
+internal class PickUpObject : PGBehaviour, 专丂不丅丂丄与丄丙
 {
-	private int 下万丂丟丐丝丘丈三; //Field offset: 0x50
-	private bool 丐丄丈丗丌东三丞且; //Field offset: 0x54
-	protected WeaponSounds 丑业丙丕专丂丙丐丞; //Field offset: 0x58
-	protected bool 丌七丙丌丅丙丌下丆; //Field offset: 0x60
-	private bool 业丁丘丅且东丂丄丟; //Field offset: 0x61
-	internal BasePickUpTrigger 丆丘丒丂丌丂七丒丐; //Field offset: 0x68
-	internal List<东丒世业万下丁下万> 东丗世万丝丏与下丞; //Field offset: 0x70
-	protected 丘丂上丒与丂与不东 上丁专丞丆丛七丝专; //Field offset: 0x78
+	private int 下丕丆三丅丁丝丄丘; //Field offset: 0x50
+	private bool 三专丄丞专丕且业丛; //Field offset: 0x54
+	protected WeaponSounds 丂业丘丙专专上丛丞; //Field offset: 0x58
+	protected bool 下丟与与丟下丄丌丄; //Field offset: 0x60
+	private bool 上丁丝丈业丈与一丘; //Field offset: 0x61
+	internal BasePickUpTrigger 与丑一一且上丆丙丏; //Field offset: 0x68
+	internal List<丄丄丏与东一不丛世> 且下丄丆丙世丒丞丙; //Field offset: 0x70
+	protected 业业七一丝下世三丒 下不丒三与丑丙万丒; //Field offset: 0x78
 
-	public override bool 丂丕不丒丂万丂东丅
+	internal int 丂丒丂丅丐丐东一丟
 	{
-		 get { } //Length: 5
+		internal get { } //Length: 4
+		internal set { } //Length: 4
 	}
 
-	public override 业丌丂丐丐丛丕不丑 上丑上丟丏七丈丒丕
-	{
-		 get { } //Length: 27
-	}
-
-	internal 丘丂上丒与丂与不东 丐丟丝丝一丗丝丗丐
+	internal 业业七一丝下世三丒 丂丕丙丝丏三丙世且
 	{
 		internal get { } //Length: 5
 	}
 
-	internal int 业丈丝丞下丄丏上不
+	public override 丘丟下专丞丁上一与 丆丐上丛丂丏丈东丅
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 27
+	}
+
+	public override bool 万丆丐丗丆丐丄万下
+	{
+		 get { } //Length: 5
 	}
 
 	public PickUpObject() { }
@@ -42,7 +42,7 @@ internal class PickUpObject : PGBehaviour, 丞丑丁与上东丗丝丌
 
 	public override bool get_IsPlayerInsideAutoPickUpArea() { }
 
-	public override 业丌丂丐丐丛丕不丑 get_objectType() { }
+	public override 丘丟下专丞丁上一与 get_objectType() { }
 
 	public override int GetCurrentAmmoInBackpack() { }
 
@@ -60,28 +60,28 @@ internal class PickUpObject : PGBehaviour, 丞丑丁与上东丗丝丌
 
 	protected override void Update() { }
 
-	private override Transform 一专丒丗丅丆丈一不() { }
+	protected void 丂丒万世丄一不一丞() { }
 
-	private void 七丏丆丙丗东丈丑七() { }
+	internal void 七一丂丑不丄丑世丆(int 丞丟丙丅下万丒丙七) { }
 
-	internal int 丅专不丁丒丌丛丞丑() { }
+	internal 业业七一丝下世三丒 丄不丁丅与丗丟丁丘() { }
 
-	internal void 丅东丟业专丂且东业(int 三世丈丐丘不七东万) { }
+	internal void 丅丐不下专丂丞丅丗(int 丂丌万丞下一且丁丁) { }
 
-	internal void 下丆上丆丘上丞丐丆(int 丞丟丟上七丗不下丐) { }
+	private void 万丒世丂三丝世下丝() { }
 
-	protected void 丌丕丆七且丝丆丁丏() { }
+	private override Transform 与与七一丙丞下万丁() { }
 
-	private void 丐丐一丗一且世丌与() { }
+	internal void 丒丗丕专一丅丟丕丝(WeaponSounds 丑丗丟上丕且丑丞丈) { }
 
-	private void 丐丗丅与丛东东七丒() { }
+	internal int 世与丗丌与丄丆一三() { }
 
-	internal 丘丂上丒与丂与不东 丘丗与业丙且万丒丘() { }
+	internal void 丝丞丄下丝且丞丙丒(string 三丄丛丛丌丂三丂丏, int 丗丟世下不不丂丄丁, 丘丟下专丞丁上一与 丆丐上丛丂丏丈东丅) { }
 
-	internal void 东不丞东丂不丄不丕(string 丟丝万丏丟丑丈丗业, int 且丌丑丟丟一世不丙, 业丌丂丐丐丛丕不丑 上丑上丟丏七丈丒丕) { }
+	internal void 丝丞丄下丝且丞丙丒(string 三丄丛丛丌丂三丂丏, int 丗丟世下不不丂丄丁, int 且丏东丄丕丁丅丝下, 丘丟下专丞丁上一与 丆丐上丛丂丏丈东丅) { }
 
-	internal void 东不丞东丂不丄不丕(string 丟丝万丏丟丑丈丗业, int 且丌丑丟丟一世不丙, int 丁丆万丂丁丌与三丄, 业丌丂丐丐丛丕不丑 上丑上丟丏七丈丒丕) { }
+	private void 丞且七丅丙丁丅不丅() { }
 
-	internal void 丟丅丞与专丅丞万万(WeaponSounds 业丌业丂且丙丑丐丘) { }
+	private void 丟丒丈世丙世世七丌() { }
 
 }

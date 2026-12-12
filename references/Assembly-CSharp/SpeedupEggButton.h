@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "SpeedupEggButton"sv, "public sealed class SpeedupEggButton : PGBehaviour"sv, ""sv, 3, -1},
     {"SpeedupEggButton"sv, "field"sv, "price"sv, "private UILabel price; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"SpeedupEggButton"sv, "field"sv, "time"sv, "private UILabel time; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"SpeedupEggButton"sv, "field"sv, "丆丂丞丟丆丂丅丑不"sv, "private float 丆丂丞丟丆丂丅丑不; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"SpeedupEggButton"sv, "field"sv, "丏三下丗丅丁丂丌丙"sv, "private 丈东且与上丕丅丟丄 丏三下丗丅丁丂丌丙; //Field offset: 0x68"sv, ""sv, 10, 104},
+    {"SpeedupEggButton"sv, "field"sv, "世上丕丏且上丂丟丅"sv, "private float 世上丕丏且上丂丟丅; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"SpeedupEggButton"sv, "field"sv, "丁东丂东丘丄世一丞"sv, "private 世丘下丅不丗丂丗丌 丁东丂东丘丄世一丞; //Field offset: 0x68"sv, ""sv, 10, 104},
     {"SpeedupEggButton"sv, "method"sv, "SpeedupEggButton"sv, "public SpeedupEggButton() { }"sv, ""sv, 12, -1},
     {"SpeedupEggButton"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"SpeedupEggButton"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 16, -1},
-    {"SpeedupEggButton"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝) { }"sv, ""sv, 18, -1},
+    {"SpeedupEggButton"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 16, -1},
+    {"SpeedupEggButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗) { }"sv, ""sv, 18, -1},
 }};
 }

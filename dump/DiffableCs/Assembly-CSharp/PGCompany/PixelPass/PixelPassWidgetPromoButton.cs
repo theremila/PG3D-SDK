@@ -3,7 +3,7 @@ namespace PGCompany.PixelPass;
 internal sealed class PixelPassWidgetPromoButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丗一东丙丒上丞丘丅; //Field offset: 0x0
+	private static Action 丞丞丂丈丗丞丐七七; //Field offset: 0x0
 	[SerializeField]
 	private GuiApplyersGroup applyersGroup; //Field offset: 0x20
 	[SerializeField]
@@ -11,7 +11,7 @@ internal sealed class PixelPassWidgetPromoButton : MonoBehaviour
 	[SerializeField]
 	private GameObject openPassButton; //Field offset: 0x30
 
-	internal static event Action 丗一东丙丒上丞丘丅
+	internal static event Action 丞丞丂丈丗丞丐七七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -27,14 +27,14 @@ internal sealed class PixelPassWidgetPromoButton : MonoBehaviour
 
 	public void U_OpenPixelPass() { }
 
-	private void 丅一丌丈丅丗一业丏(丝万丗丆丂丐丂丏丟 上东丄世丂丁七丈丝) { }
+	private void 丁万丁丁丈不丘七专(丈丆丒丑丅下丁丝丛 丅丙与丈专丑丅丝业) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
-
-	[CompilerGenerated]
-	internal static void 不丏丐专七丈丞万万(Action 丞丟丟上七丗不下丐) { }
+	private void 丒丁万丄与丕一专丆() { }
 
 	[CompilerGenerated]
-	internal static void 丘丒丒下丌万不丏丗(Action 丞丟丟上七丗不下丐) { }
+	internal static void 专世丒丒丞专丛丒丆(Action 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal static void 丘丒上丗下一丟七三(Action 丞丟丙丅下万丒丙七) { }
 
 }

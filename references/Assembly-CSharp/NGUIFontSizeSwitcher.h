@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"NGUIFontSizeSwitcher"sv, "field"sv, "targetLabels"sv, "private List<UILabel> targetLabels; //Field offset: 0x20"sv, "[Header(\"Target Labels\")] [SerializeField] [Tooltip(\"Add the UILabels you want to affect here.\")]"sv, 8, 32},
     {"NGUIFontSizeSwitcher"sv, "field"sv, "prebakedFontSize"sv, "private int prebakedFontSize; //Field offset: 0x28"sv, "[Header(\"Font Sizes\")] [SerializeField] [Tooltip(\"Font size to use when an NGUI prebaked font (Bitmap Font) is active.\")]"sv, 12, 40},
     {"NGUIFontSizeSwitcher"sv, "field"sv, "dynamicFontSize"sv, "private int dynamicFontSize; //Field offset: 0x2C"sv, "[SerializeField] [Tooltip(\"Font size to use when a Unity dynamic font (True Type Font) is active.\")]"sv, 15, 44},
-    {"NGUIFontSizeSwitcher"sv, "field"sv, "丆七丘丂丆三丟一世"sv, "private bool 丆七丘丂丆三丟一世; //Field offset: 0x30"sv, ""sv, 16, 48},
+    {"NGUIFontSizeSwitcher"sv, "field"sv, "丈丌三丕丂不丗一业"sv, "private bool 丈丌三丕丂不丗一业; //Field offset: 0x30"sv, ""sv, 16, 48},
     {"NGUIFontSizeSwitcher"sv, "method"sv, "NGUIFontSizeSwitcher"sv, "public NGUIFontSizeSwitcher() { }"sv, ""sv, 18, -1},
     {"NGUIFontSizeSwitcher"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 20, -1},
     {"NGUIFontSizeSwitcher"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"NGUIFontSizeSwitcher"sv, "method"sv, "UpdateFontSizes"sv, "public void UpdateFontSizes() { }"sv, ""sv, 24, -1},
-    {"NGUIFontSizeSwitcher"sv, "method"sv, "丛世不不丝专七丅一"sv, "private void 丛世不不丝专七丅一() { }"sv, ""sv, 26, -1},
+    {"NGUIFontSizeSwitcher"sv, "method"sv, "丆上丄丛丙专万丂丆"sv, "private void 丆上丄丛丙专万丂丆() { }"sv, ""sv, 26, -1},
 }};
 }

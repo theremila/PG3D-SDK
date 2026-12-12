@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnitySourceGeneratedAssemblyMonoScriptTypes_v1.MonoScriptData"sv, "field"sv, "TotalFiles"sv, "public int TotalFiles; //Field offset: 0x14"sv, ""sv, 13, 20},
     {"UnitySourceGeneratedAssemblyMonoScriptTypes_v1.MonoScriptData"sv, "field"sv, "IsEditorOnly"sv, "public bool IsEditorOnly; //Field offset: 0x18"sv, ""sv, 14, 24},
     {"UnitySourceGeneratedAssemblyMonoScriptTypes_v1"sv, "method"sv, "UnitySourceGeneratedAssemblyMonoScriptTypes_v1"sv, "public UnitySourceGeneratedAssemblyMonoScriptTypes_v1() { }"sv, ""sv, 19, -1},
-    {"UnitySourceGeneratedAssemblyMonoScriptTypes_v1"sv, "method"sv, "与与万不丏丗丘丏东"sv, "private static MonoScriptData 与与万不丏丗丘丏东() { }"sv, ""sv, 21, -1},
+    {"UnitySourceGeneratedAssemblyMonoScriptTypes_v1"sv, "method"sv, "一丘丁丝丗不丅丟丙"sv, "private static MonoScriptData 一丘丁丝丗不丅丟丙() { }"sv, ""sv, 21, -1},
 }};
 }

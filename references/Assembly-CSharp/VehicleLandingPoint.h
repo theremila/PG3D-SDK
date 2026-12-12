@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "VehicleLandingPoint"sv, "public class VehicleLandingPoint : MonoBehaviour"sv, ""sv, 3, -1},
     {"VehicleLandingPoint"sv, "field"sv, "thisTransform"sv, "public Transform thisTransform; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"VehicleLandingPoint"sv, "method"sv, "VehicleLandingPoint"sv, "public VehicleLandingPoint() { }"sv, ""sv, 7, -1},
-    {"VehicleLandingPoint"sv, "method"sv, "IsFree"sv, "public bool IsFree(BoxCollider 丞不丁丞丛东丐丛丙) { }"sv, ""sv, 9, -1},
+    {"VehicleLandingPoint"sv, "method"sv, "IsFree"sv, "public bool IsFree(BoxCollider 丙丌丒丕丂丂丁丑东) { }"sv, ""sv, 9, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AddToFriendMenuItem.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "AddToFriendMenuItem"sv, "public class AddToFriendMenuItem : ContextMenuItemBase"sv, ""sv, 3, -1},
-    {"AddToFriendMenuItem"sv, "field"sv, "丄不丟且丘丂丄一不"sv, "private UIButton 丄不丟且丘丂丄一不; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"AddToFriendMenuItem"sv, "field"sv, "丁丝万丏万东丗丑世"sv, "private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"AddToFriendMenuItem"sv, "method"sv, "AddToFriendMenuItem"sv, "public AddToFriendMenuItem() { }"sv, ""sv, 7, -1},
     {"AddToFriendMenuItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"AddToFriendMenuItem"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 11, -1},

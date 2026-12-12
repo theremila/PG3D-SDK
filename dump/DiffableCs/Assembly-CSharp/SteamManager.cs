@@ -3,19 +3,19 @@
 [DisallowMultipleComponent]
 public class SteamManager : MonoBehaviour
 {
-	protected static bool 不丅丆世丆且丝且丞; //Field offset: 0x0
-	protected static SteamManager 丝丞丛丆东丐且丌丌; //Field offset: 0x8
-	protected bool 丆不丝丐丄丏丞丌丒; //Field offset: 0x20
-	protected SteamAPIWarningMessageHook_t 上丄与丄丒与下丆丕; //Field offset: 0x28
+	protected static bool 专丘不丗丆下业丈业; //Field offset: 0x0
+	protected static SteamManager 丞丞丂丏七丛丝世丘; //Field offset: 0x8
+	protected bool 丈且一丞丄丛世丂丝; //Field offset: 0x20
+	protected SteamAPIWarningMessageHook_t 丝上与世丞丗丛丝不; //Field offset: 0x28
 
-	public static bool 七丐业丕专万丞一丁
-	{
-		 get { } //Length: 231
-	}
-
-	protected static SteamManager 丒丘丆丒丟丕万东东
+	protected static SteamManager 丑一三丏不丞上丅万
 	{
 		 get { } //Length: 225
+	}
+
+	public static bool 丝丝丁丄丈一世丟下
+	{
+		 get { } //Length: 231
 	}
 
 	public SteamManager() { }
@@ -33,9 +33,9 @@ public class SteamManager : MonoBehaviour
 
 	protected override void Update() { }
 
-	protected static SteamManager 丑下与丕一丈丅丁丛() { }
-
 	[MonoPInvokeCallback(typeof(SteamAPIWarningMessageHook_t))]
-	protected static void 丘丁与与丌丝世丂丈(int 世丅丗万丑丑万丆丑, StringBuilder 三一丄不七丐且丝东) { }
+	protected static void 丄丟丘丅丕丌丝上不(int 上一与丆专丝丛三丆, StringBuilder 七丆丗丄丌丟丙丑丆) { }
+
+	protected static SteamManager 丌丗丆丌不丑丝世下() { }
 
 }

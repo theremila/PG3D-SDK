@@ -2,20 +2,20 @@
 
 internal sealed class MoveJoystickAdjust : ButtonJoystickAdjust
 {
-	private AutorunButtonAdjust 业丕丘不丂三丙丈业; //Field offset: 0x90
+	private AutorunButtonAdjust 丙丌专丏东丂丕丅三; //Field offset: 0x90
 
 	public MoveJoystickAdjust() { }
 
-	internal void 丄丞丙丅不与万一业(AutorunButtonAdjust 不丌丕三丛丘万丙丐) { }
+	protected virtual bool 万丟丒七丐与与丒丑(Vector3 上丁丄东专丅丂丏下, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, out Vector2[] 一丟丏丐丏丗且丌丛, bool 丞丄一一丐世丞丗丁 = true) { }
 
-	protected virtual bool 丅万丝丗万丞世丂不(Vector3 三三丟丝丕丝上丕专, float 丂丘丟丂丁丐三不丕, Vector3 丂不丆丏丏一专丁丏, out Vector2[] 丂丛业不丏上丒东不, bool 丈丂丘丙业丟且丙丈 = true) { }
+	internal void 下丘三专万丛丟丙丄(AutorunButtonAdjust 丑丑东且上不丅丛丙) { }
 
-	internal virtual void 上丝丕专丐丕业丏专(float 丝上丏一与丘丅丞丈) { }
+	internal void 丑丘丁丌丈丈丟上丌() { }
 
-	internal void 专一丄丒丞丈丅丁丂() { }
+	protected virtual Vector3 丗丐不业丑丗丟且丁(Vector3 上丁丄东专丅丂丏下, Vector3 与丒丝丕丏丂丆丐丘, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一, bool 丞丄一一丐世丞丗丁 = true) { }
 
-	protected virtual void 丗丆丏丈丏业丛丁专(Vector3 三三丟丝丕丝上丕专) { }
+	internal virtual void 丕且丞丙丗下万丏丕(float 丗丑丝丛不丄业丁万) { }
 
-	protected virtual Vector3 丕丝不丂丙业丈丒丒(Vector3 三三丟丝丕丝上丕专, Vector3 万丄丁丂丅世上丒东, float 丂丘丟丂丁丐三不丕, Vector3 丂不丆丏丏一专丁丏, bool 丘专丅丘丐丄且丂不, bool 丈丂丘丙业丟且丙丈 = true) { }
+	protected virtual void 世丑丒万上业且世丞(Vector3 上丁丄东专丅丂丏下) { }
 
 }

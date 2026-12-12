@@ -8,10 +8,10 @@ internal sealed class HoldPositions_TimerUI : MonoBehaviour
 	private HoldPositions_PointCircleUI[] myPointCircles; //Field offset: 0x28
 	[SerializeField]
 	private UITable indicatorContainer; //Field offset: 0x30
-	private bool 丛七丁丐丐丌七丄丑; //Field offset: 0x38
-	private HoldPositionsController 上下三丙与丝丛丝丆; //Field offset: 0x40
-	private bool 三丞丆丘与万丂丞丐; //Field offset: 0x48
-	private HoldPositions_PointCircleUI 丂丛世丝丛专丌丄东; //Field offset: 0x50
+	private bool 丏业丞丛七丘与上丘; //Field offset: 0x38
+	private HoldPositionsController 丆与丄上丝丕丂且不; //Field offset: 0x40
+	private bool 丘丆东一丂丗丒业丞; //Field offset: 0x48
+	private HoldPositions_PointCircleUI 丟业上丝丕丑丘丐丟; //Field offset: 0x50
 
 	public HoldPositions_TimerUI() { }
 
@@ -23,14 +23,14 @@ internal sealed class HoldPositions_TimerUI : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丈丛一丕丑东世万丞() { }
+	private void 一丈丒丕丛东七丗丐() { }
 
-	private void 丈丛一丕丑东世万丞(int 且丌丑丟丟一世不丙, bool 丛丞丌东三丝丘七不 = false) { }
+	internal void 三专与七三三丕丄专(HoldPositionsPoint 上丅丟丂丌东丛下丝) { }
 
-	internal void 丕丛下丆七与丘丞丁(HoldPositionsPoint 丟不丐三且丒且丙丕) { }
+	private void 三丞世一三丕丘万丛() { }
 
-	private void 丛三上东专世丙丈上() { }
+	private void 三丞世一三丕丘万丛(int 丗丟世下不不丂丄丁, bool 一上丗丑七且上业丌 = false) { }
 
-	private void 东丂丙丂丁专万丐不() { }
+	private void 且丛丑丝七且丅三东() { }
 
 }

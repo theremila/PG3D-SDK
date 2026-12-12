@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal class ClanWarTributeChestController : Singleton<ClanWarTributeChestController>
 {
-	private enum 丕丆丄丑三世世丑不 : int
+	private enum 丈不丄丄丑丘世与丑 : int
 	{
 		None = 0,
 		NotInClanWar = 1,
@@ -35,9 +35,9 @@ internal class ClanWarTributeChestController : Singleton<ClanWarTributeChestCont
 	private TextMeshBounds _silverBuffTextMeshBounds; //Field offset: 0x68
 	[SerializeField]
 	private TextMeshBounds _valorTextMeshBounds; //Field offset: 0x70
-	private 丕丆丄丑三世世丑不 丈不专丝专丈丕丅三; //Field offset: 0x78
-	private Dictionary<丕丆丄丑三世世丑不, GameObject> 不丏专丐丅三专丑丅; //Field offset: 0x80
-	private Coroutine 东丝丌下与丈业丘下; //Field offset: 0x88
+	private 丈不丄丄丑丘世与丑 业丑专丛三世丈丞丟; //Field offset: 0x78
+	private Dictionary<丈不丄丄丑丘世与丑, GameObject> 丞丆丛丙丄丁与上下; //Field offset: 0x80
+	private Coroutine 与丂业丑丆丌东丒丑; //Field offset: 0x88
 
 	public ClanWarTributeChestController() { }
 
@@ -47,12 +47,12 @@ internal class ClanWarTributeChestController : Singleton<ClanWarTributeChestCont
 
 	private void OnEnable() { }
 
-	private void 丅丝业丛东丛不专丈() { }
+	private void 丌丛不丒丝丏丄丂丙(丈不丄丄丑丘世与丑 丒丕三丗七且丑丄且) { }
 
-	private void 且丘丟丈三一一七上(List<上丏丅东业丒三万丄> 丌丆东丒万丝业丛丘) { }
+	private void 丒不丑一丑上上业丟(List<且与丄丕业七丝业丌> 与万丒东东丗丕下丑) { }
 
-	private void 丙丕丂丐丒丞丆东下(丕丆丄丑三世世丑不 丗丁丈丒丕三丗东丅) { }
+	private void 丒丐不下七三丅上上() { }
 
-	internal void 丟丏丗丗三世丁丛且() { }
+	internal void 世业不世世东丑丒丐() { }
 
 }

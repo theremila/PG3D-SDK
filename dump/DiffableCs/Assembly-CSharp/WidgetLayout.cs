@@ -12,22 +12,22 @@ public class WidgetLayout : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 专丌丟丛不丟上丌一(UIWidget x) { }
+		internal bool 不丅丗丂丏不丐东万(UIWidget x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万七上丂丝丑丄丂下
+	private sealed class 丐万专丄东丁下三丆
 	{
 		public Func<GameObject, Int32> sorter; //Field offset: 0x10
 
-		public 万七上丂丝丑丄丂下() { }
+		public 丐万专丄东丁下三丆() { }
 
-		internal int 丗一丐世专丙万丑丘(UIWidget w) { }
+		internal int 上丙丏丘上与世三一(UIWidget w) { }
 
 	}
 
-	public 丟丕丝丝丅与丘丆丕 layoutType; //Field offset: 0x20
+	public 丏万丂万丈万且下不 layoutType; //Field offset: 0x20
 	public float spacing; //Field offset: 0x24
 	public bool addAditinalSpacing; //Field offset: 0x28
 	[FormerlySerializedAs("useHalfSize")]
@@ -38,37 +38,37 @@ public class WidgetLayout : MonoBehaviour
 
 	public WidgetLayout() { }
 
-	public void AddElement(UIWidget 东丟丏业丅且丞一一) { }
+	public void AddElement(UIWidget 一丟业丝七丕与三东) { }
 
-	public void AddElement(MonoBehaviour 上丞丑丂业丟丄上丞) { }
+	public void AddElement(MonoBehaviour 与丘丒丑丅且丟丄丑) { }
 
-	public void AddElement(GameObject 上丞丑丂业丟丄上丞) { }
+	public void AddElement(GameObject 与丘丒丑丅且丟丄丑) { }
 
 	public void CollectWidgets() { }
 
 	public int GetCount() { }
 
-	public float GetSize(UIWidget 东丟丏业丅且丞一一) { }
+	public float GetSize(UIWidget 一丟业丝七丕与三东) { }
 
 	public float GetSize() { }
 
-	public void RemoveAll(bool 丈丑七七丐七丆七丙) { }
+	public void RemoveAll(bool 专与丂丙丅万东丂丘) { }
 
-	public void RemoveElement(MonoBehaviour 上丞丑丂业丟丄上丞) { }
+	public void RemoveElement(MonoBehaviour 与丘丒丑丅且丟丄丑) { }
 
-	public void RemoveElement(GameObject 上丞丑丂业丟丄上丞) { }
+	public void RemoveElement(GameObject 与丘丒丑丅且丟丄丑) { }
 
-	public void RemoveElement(UIWidget 东丟丏业丅且丞一一, bool 丈丑七七丐七丆七丙) { }
+	public void RemoveElement(UIWidget 一丟业丝七丕与三东, bool 专与丂丙丅万东丂丘) { }
 
 	[ContextMenu("Reposition")]
 	public void Reposition() { }
 
-	internal void 丁东丝七丏丑下与与(UIWidget 东丟丏业丅且丞一一, int 丏丛七专三丕丆世一) { }
+	private void 上丆且丈东丆丑业七(float 丞丟丙丅下万丒丙七) { }
 
-	private Vector3 丅丂万丁业业上丟丗(UIWidget 东丟丏业丅且丞一一) { }
+	internal void 下丝一东丟业丈丑上(Func<GameObject, Int32> 万一七丙丙丘丛专丕) { }
 
-	internal void 丆丘丈丈丑上业与丗(Func<GameObject, Int32> 七丁丒与丒丌与丝不) { }
+	private Vector3 丒世丁丁专丌业丄世(UIWidget 一丟业丝七丕与三东) { }
 
-	private void 丏与丆上丞丅与上丗(float 丞丟丟上七丗不下丐) { }
+	internal void 丘丐丝丅丑丅丄丟丟(UIWidget 一丟业丝七丕与三东, int 东三丑丗丟丟丑丘与) { }
 
 }

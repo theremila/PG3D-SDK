@@ -3,7 +3,7 @@
 internal class GeneratorControllerScene : FortEquipObject
 {
 
-	public float 业丅丂不丕丒一丘丈
+	public float 下丛丟丐丝丙且丆丕
 	{
 		 get { } //Length: 21
 	}

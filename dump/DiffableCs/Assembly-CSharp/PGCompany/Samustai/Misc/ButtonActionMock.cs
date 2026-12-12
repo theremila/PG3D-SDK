@@ -3,7 +3,7 @@ namespace PGCompany.Samustai.Misc;
 public class ButtonActionMock : PGBehaviour
 {
 	[SerializeField]
-	private 三丕丏丌丐丈丅专上 action; //Field offset: 0x50
+	private 丌丅丈万丅丑三丛丘 action; //Field offset: 0x50
 	[SerializeField]
 	private UIButton target; //Field offset: 0x58
 
@@ -13,6 +13,6 @@ public class ButtonActionMock : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丅上上一丟丕丙丘(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	private void 丘丙丌专丒丝丛业上(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
 }

@@ -11,6 +11,6 @@ public class GameEventChestPriceContainer
 
 	public virtual string ToString() { }
 
-	internal static GameEventChestPriceContainer 三业丕下丞丕业业丁(string 丛丁且不丏丑七丛丁) { }
+	internal static GameEventChestPriceContainer 一丐丛一下丑丝下专(string 丁丅七专东上丗丁与) { }
 
 }

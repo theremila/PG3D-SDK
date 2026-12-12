@@ -12,14 +12,14 @@ public class EnemyPortal : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丄丐不丑丂丒丈上丘() { }
+		internal void 业丕专丆与丕丞东与() { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 丅丝丁与丏且与丘与; //Field offset: 0x20
+	private Action 丟丌丒丝丑万丐丑丆; //Field offset: 0x20
 
-	public event Action 丅丝丁与丏且与丘与
+	public event Action 丟丌丒丝丑万丐丑丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -30,15 +30,15 @@ public class EnemyPortal : MonoBehaviour
 	public EnemyPortal() { }
 
 	[CompilerGenerated]
-	public void add_OnHided(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnHided(Action 丞丟丙丅下万丒丙七) { }
 
 	public void OnAnimationOff() { }
 
 	[CompilerGenerated]
-	public void remove_OnHided(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnHided(Action 丞丟丙丅下万丒丙七) { }
 
-	public void Show(Vector3 三三丟丝丕丝上丕专) { }
+	public void Show(Vector3 上丁丄东专丅丂丏下) { }
 
-	private void 万上且丐丂丏丏下丁(bool 丗丁丈丒丕三丗东丅, Action 丙下丝丒丌下丛七丌 = null) { }
+	private void 七丅业且丞三丏丂丁(bool 丒丕三丗七且丑丄且, Action 一丝丙一丅三不丒丞 = null) { }
 
 }

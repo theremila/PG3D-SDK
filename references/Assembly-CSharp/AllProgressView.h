@@ -26,6 +26,6 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"AllProgressView"sv, "field"sv, "_levelContainer"sv, "private GameObject _levelContainer; //Field offset: 0x98"sv, "[SerializeField]"sv, 34, 152},
     {"AllProgressView"sv, "field"sv, "_banContainer"sv, "private GameObject _banContainer; //Field offset: 0xA0"sv, "[SerializeField]"sv, 36, 160},
     {"AllProgressView"sv, "method"sv, "AllProgressView"sv, "public AllProgressView() { }"sv, ""sv, 38, -1},
-    {"AllProgressView"sv, "method"sv, "丝丆业万不丆丗丟专"sv, "protected virtual void 丝丆业万不丆丗丟专(丐丌丌丄不丄丏且丌 丗不专下丒丗丞丝丄) { }"sv, ""sv, 40, -1},
+    {"AllProgressView"sv, "method"sv, "三丐丅丘丅七丝丅丟"sv, "protected virtual void 三丐丅丘丅七丝丅丟(丘丆业上丟上业三万 上丗丝万七丅丏万且) { }"sv, ""sv, 40, -1},
 }};
 }

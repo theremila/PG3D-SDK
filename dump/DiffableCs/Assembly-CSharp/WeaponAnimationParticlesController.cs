@@ -3,8 +3,8 @@
 internal sealed class WeaponAnimationParticlesController : PGBehaviour
 {
 	public WeaponParticlesControllerAnimationData[] animationDatas; //Field offset: 0x50
-	private Animation 丂万上专业丗七七不; //Field offset: 0x58
-	private string 丟丄丈丅丙上丄丞丄; //Field offset: 0x60
+	private Animation 上丆与三丈与丏丛丗; //Field offset: 0x58
+	private string 专丕丝七丌丝一丒丈; //Field offset: 0x60
 
 	public WeaponAnimationParticlesController() { }
 
@@ -12,14 +12,14 @@ internal sealed class WeaponAnimationParticlesController : PGBehaviour
 
 	private void LateUpdate() { }
 
-	private string 丅丟丌业七丅丐丘丟() { }
+	private void 丁七丏丗一丗丑丙丑(string 专丁且丄丏丈专丄丏, string 丅丕丈世丙丆丏业丂) { }
 
-	private void 丌丂与丗丄丟丏丌专(string 上丕丕七一东丘丑丄, string 丂丛丒专丌丝上上上) { }
+	private void 丏丟丈丘丆上与专与(GameObject 丏丘东丗万东丕丗丑, bool 上丈丂丒丒丆丑丝东) { }
 
-	private bool 丌丂且丘丒丈丅丁丕(WeaponParticlesControllerAnimationData 三一东与丆专丞丐丐, bool 世世丅专业三丒世丐, string 丄三丕不七与丁丆丐) { }
+	private string 丛丌丝专且与专与世() { }
 
-	private void 丒丞与丘丟丑下不丌(GameObject 丕丆万业丗丛七专且, bool 专丂丘与下丕专一东) { }
+	private void 东下且且下世丐丈丂(ParticleSystem 丘一丅丑丏丗丐万丞, bool 上丈丂丒丒丆丑丝东) { }
 
-	private void 专且丘丛下三丛不专(ParticleSystem 万上与丗丏丒且丁丐, bool 专丂丘与下丕专一东) { }
+	private bool 丟丘丄丛且与丆一丅(WeaponParticlesControllerAnimationData 丕丌丐丙丄一丂丟上, bool 丅丂与一丅上丕丒一, string 丙东丛丅丙世且丄七) { }
 
 }

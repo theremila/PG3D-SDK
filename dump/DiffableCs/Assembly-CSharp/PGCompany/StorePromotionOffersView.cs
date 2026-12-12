@@ -3,13 +3,13 @@ namespace PGCompany;
 internal sealed class StorePromotionOffersView : StorePromotionView
 {
 	[CompilerGenerated]
-	private sealed class 业丁万一丏下丐丛丈
+	private sealed class 丕与东世丒丆丑一丄
 	{
-		public 丆东丛万七一丗与七 defaultItem; //Field offset: 0x10
+		public 丟七世丄一世一丘上 defaultItem; //Field offset: 0x10
 
-		public 业丁万一丏下丐丛丈() { }
+		public 丕与东世丒丆丑一丄() { }
 
-		internal void 丑与丛丏下一万丑丟(UISprite sprite) { }
+		internal void 丙七丒下专业丕丕丝(UISprite sprite) { }
 
 	}
 
@@ -47,6 +47,6 @@ internal sealed class StorePromotionOffersView : StorePromotionView
 
 	public StorePromotionOffersView() { }
 
-	internal virtual bool 三丄丕丟丕三业丞丝() { }
+	internal virtual bool 丒丁万丄与丕一专丆() { }
 
 }

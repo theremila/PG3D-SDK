@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal class TEMPShowUpgradeBanner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丗丆七一下七且且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三上丒不丆丑丅丄上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class TEMPShowUpgradeBanner : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丗丆七一下七且且(int <>1__state) { }
+		public 三上丒不丆丑丅丄上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal class TEMPShowUpgradeBanner : MonoBehaviour
 
 	}
 
-	private bool 一丂丂万丁业丟丁与; //Field offset: 0x20
+	private bool 丅丐丂与丆专丐丙丗; //Field offset: 0x20
 
 	public TEMPShowUpgradeBanner() { }
 
@@ -49,7 +49,7 @@ internal class TEMPShowUpgradeBanner : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(万丗丆七一下七且且))]
-	private IEnumerator 丐丛丁丌丛业丌丕万() { }
+	[IteratorStateMachine(typeof(三上丒不丆丑丅丄上))]
+	private IEnumerator 万丛丐丁三丛丁三三() { }
 
 }

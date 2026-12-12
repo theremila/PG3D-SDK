@@ -8,21 +8,21 @@ namespace pg3d::sdk_reference::file_b137d1330b4f78bbb852 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/SubscribeToBloggerBanner.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"Rilisoft"sv, "class"sv, "SubscribeToBloggerBanner"sv, "internal class SubscribeToBloggerBanner : MonoBehaviour, 丞业丐不丙丙丒丏东<丘丌丑专七专七世丈>"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "class"sv, "SubscribeToBloggerBanner"sv, "internal class SubscribeToBloggerBanner : MonoBehaviour, 丕世丆丐万丆三业丒<丝丒七不丟丄丕下丄>"sv, ""sv, 3, -1},
     {"Rilisoft.SubscribeToBloggerBanner"sv, "field"sv, "_reward"sv, "private PriceView _reward; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"Rilisoft.SubscribeToBloggerBanner"sv, "field"sv, "<与丌丄专东业上丐丑>k__BackingField"sv, "private 丘丌丑专七专七世丈 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
-    {"Rilisoft.SubscribeToBloggerBanner"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"Rilisoft.SubscribeToBloggerBanner"sv, "property"sv, "与丐七与下丞丘丘丐"sv, "public private override 丘丌丑专七专七世丈 与丐七与下丞丘丘丐"sv, ""sv, 11, -1},
-    {"Rilisoft.SubscribeToBloggerBanner.与丐七与下丞丘丘丐"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"Rilisoft.SubscribeToBloggerBanner.与丐七与下丞丘丘丐"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"Rilisoft.SubscribeToBloggerBanner"sv, "field"sv, "<三丛上万丗丆专与七>k__BackingField"sv, "private 丝丒七不丟丄丕下丄 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
+    {"Rilisoft.SubscribeToBloggerBanner"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"Rilisoft.SubscribeToBloggerBanner"sv, "property"sv, "东三丕东丟万世专丆"sv, "public private override 丝丒七不丟丄丕下丄 东三丕东丟万世专丆"sv, ""sv, 11, -1},
+    {"Rilisoft.SubscribeToBloggerBanner.东三丕东丟万世专丆"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"Rilisoft.SubscribeToBloggerBanner.东三丕东丟万世专丆"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 16, -1},
     {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "SubscribeToBloggerBanner"sv, "public SubscribeToBloggerBanner() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "get_Context"sv, "public override 丘丌丑专七专七世丈 get_Context() { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "get_Context"sv, "public override 丝丒七不丟丄丕下丄 get_Context() { }"sv, "[CompilerGenerated]"sv, 22, -1},
     {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 24, -1},
     {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 26, -1},
     {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 28, -1},
     {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 30, -1},
-    {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "Setup"sv, "public override void Setup(丘丌丑专七专七世丈 丁与丆丞且丄七下与) { }"sv, ""sv, 32, -1},
+    {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "Setup"sv, "public override void Setup(丝丒七不丟丄丕下丄 丁丝七丟丅丑丁丛丌) { }"sv, ""sv, 32, -1},
     {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "Subscribe"sv, "public void Subscribe() { }"sv, ""sv, 34, -1},
-    {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "丁丐七丂丄丌与不丒"sv, "private void 丁丐七丂丄丌与不丒(丘丌丑专七专七世丈 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 37, -1},
+    {"Rilisoft.SubscribeToBloggerBanner"sv, "method"sv, "丁丘丈丝丐丗下七丕"sv, "private void 丁丘丈丝丐丗下七丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 37, -1},
 }};
 }

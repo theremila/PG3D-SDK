@@ -14,8 +14,8 @@ public sealed class PhotonEventAgent : MonoBehaviour
 	public List<EventObject> eventObjects; //Field offset: 0x20
 	public Dictionary<Byte, PhotonEventBehaviour> eventBehaviourByID; //Field offset: 0x28
 	public byte eventCode; //Field offset: 0x30
-	private Object[] 丕丕且丘与万丛丈丒; //Field offset: 0x38
-	private Int32[] 丝专丛丕丞丟丅丏丅; //Field offset: 0x40
+	private Object[] 丘与丂丘丐万下世丄; //Field offset: 0x38
+	private Int32[] 丗不丏三丏与丄万丗; //Field offset: 0x40
 
 	public PhotonEventAgent() { }
 
@@ -23,12 +23,12 @@ public sealed class PhotonEventAgent : MonoBehaviour
 
 	internal void OnDestroy() { }
 
-	internal void 且丒丒丈专丑丁丈丅(byte 丅丕三三丞一丈丝丗, byte 丂七东丐下丗东丁丄, ReceiverGroup 丈丙丟丟丏三世丄东, bool 一上上丑丄丛丆丂上, bool 丈不丏下七丞丗丌丅, Object[] 丑丆专丗丝丙一丝业) { }
+	internal void 七七丌丕丙丗世一丐(byte 万上丆丐丐丆丏丐丙, byte 丑丙不丕丘丛丂七丛, ReceiverGroup 丏下丂丆丘且东与世, bool 丁万丝上丈下三东万, bool 丄三三东且一万业丙, Object[] 万丈且不世业不丌丕) { }
 
-	internal void 且丒丒丈专丑丁丈丅(byte 丅丕三三丞一丈丝丗, byte 丂七东丐下丗东丁丄, 丆与丘万丌丒丒丌丁 下丑丞丛丛丏世丐丆, bool 丈不丏下七丞丗丌丅, Object[] 丑丆专丗丝丙一丝业) { }
+	internal void 七七丌丕丙丗世一丐(byte 万上丆丐丐丆丏丐丙, byte 丑丙不丕丘丛丂七丛, 丐下丏丘三丙上三三 上世业且丁丝且丆丘, bool 丄三三东且一万业丙, Object[] 万丈且不世业不丌丕) { }
 
-	private void 丙业丁一东七丒且丙() { }
+	private void 丌丛专丟丗东与丞丕(byte 丆丄丟丛丏丂丆丗万, object 丙万七丅与丄一丝丞, int 丅丕不且丙业丏丄丛) { }
 
-	private void 丝业丈丑专上七丝丟(byte 业丐丗与丝丅丂丟丌, object 且丒丒且丛丐丈丘不, int 世丑丙专东世七丑丘) { }
+	private void 且万丒丗世丒丏丗七() { }
 
 }

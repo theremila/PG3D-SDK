@@ -13,6 +13,6 @@ internal sealed class TaskHubLobbyButtonHint : PGBehaviour
 
 	public void UpdateView() { }
 
-	private void 且与丑丌业丘丂且丄(BannerWindow 丌丅万万与专丌丝丗) { }
+	private void 丑丒丁不且一丕世丂(BannerWindow 七丄三专丙丘七且与) { }
 
 }

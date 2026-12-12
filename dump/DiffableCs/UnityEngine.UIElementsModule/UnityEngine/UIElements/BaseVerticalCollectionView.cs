@@ -445,7 +445,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	[CreateProperty]
 	public CollectionVirtualizationMethod virtualizationMethod
 	{
-		 get { } //Length: 258
+		 get { } //Length: 7
 		 set { } //Length: 156
 	}
 

@@ -13,21 +13,21 @@ public class ArmorViewController : MonoBehaviour
 
 		public <>c() { }
 
-		internal string 丞与七专丗丏丅业丒(ShopCarouselElement x) { }
+		internal string 丛世上丝业业专万上(ShopCarouselElement x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东专丐丗万丗丂上丛
+	private sealed class 万丏与丑下东丑丁丈
 	{
 		public ShopCarouselElement sce; //Field offset: 0x10
-		public 与专丆丈丘丄万丄不<GameObject, Vector3, Vector3, String, Single, Int32, Int32> <>9__1; //Field offset: 0x18
+		public 上丗上丐丟丁与丄丘<GameObject, Vector3, Vector3, String, Single, Int32, Int32> <>9__1; //Field offset: 0x18
 
-		public 东专丐丗万丗丂上丛() { }
+		public 万丏与丑下东丑丁丈() { }
 
-		internal void 丄丈七丆丙丝丒丈丙(GameObject loadedOBject, CategoryNames category) { }
+		internal void 丆与丝丅丆三与下丝(GameObject loadedOBject, CategoryNames category) { }
 
-		internal void 上世丑丆丑丈上一丗(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
+		internal void 丝丝丁三丛与下丂丗(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
 
 	}
 
@@ -44,19 +44,19 @@ public class ArmorViewController : MonoBehaviour
 	public Transform onlyArmorPosition; //Field offset: 0x60
 	public Transform arrowPosition; //Field offset: 0x68
 	[CompilerGenerated]
-	private bool <丟丄一与专丏下丄丗>k__BackingField; //Field offset: 0x70
+	private bool <不丐丌专下三丏丏丆>k__BackingField; //Field offset: 0x70
 	public GameObject arrowObject; //Field offset: 0x78
 	[SerializeField]
 	private GameObject elementsParent; //Field offset: 0x80
 	public UILabel timeToUp; //Field offset: 0x88
-	private float 丕一不东丆丄丙丛丒; //Field offset: 0x90
-	private UIButton 丄一不丗丙丈丛丑丏; //Field offset: 0x98
-	private int 万不三七丑丅丛丟丞; //Field offset: 0xA0
+	private float 丕下丐丆丌丞下上丌; //Field offset: 0x90
+	private UIButton 与业丈一丞丄不丛丂; //Field offset: 0x98
+	private int 丞丘丙丒与丁且丏万; //Field offset: 0xA0
 	[CompilerGenerated]
-	private 丆丛丅业丕丆丛一丁 <丙与上丗丂丛丁下丒>k__BackingField; //Field offset: 0xA8
-	private bool 丐丈丏丄丐丞上丟丌; //Field offset: 0xB0
+	private 丄万丈世丄业丂丅与 <下丅丛专丝丄丛一业>k__BackingField; //Field offset: 0xA8
+	private bool 丑丞丄丂丅丅丗丄世; //Field offset: 0xB0
 
-	internal 丆丛丅业丕丆丛一丁 丆万丆一丏一丂丗丅
+	internal 丄万丈世丄业丂丅与 丁丙且丅万丁丏与下
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -64,17 +64,17 @@ public class ArmorViewController : MonoBehaviour
 		private set { } //Length: 19
 	}
 
-	internal ModuleArmorInfoScreen 且丑万丅业丐与丝丆
+	internal ModuleArmorInfoScreen 丒七丒专丟不不丅丛
 	{
 		internal get { } //Length: 5
 	}
 
-	public ShopCarouselElement[] 世丏丅与东丏与丘丗
+	public ShopCarouselElement[] 丛丑丟丟世丌东下丌
 	{
 		 get { } //Length: 152
 	}
 
-	public private bool 丞与丂一丆丐上不丆
+	public private bool 丞丒丏丕丄丞丕丒丅
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -84,9 +84,9 @@ public class ArmorViewController : MonoBehaviour
 
 	public ArmorViewController() { }
 
-	public void ChangeArrowScale(float 三丏丒三七下丈丕专) { }
+	public void ChangeArrowScale(float 万丟丟世东专丑丐丘) { }
 
-	public void ChooseItem(丆丛丅业丕丆丛一丁 上专专专丗丏不且七, List<String> 丄丁丈上丂丟丑丑丏 = null) { }
+	public void ChooseItem(丄万丈世丄业丂丅与 丆万东丈丄丈且丂丕, List<String> 丝且丁专丟丑丌丄丝 = null) { }
 
 	public ShopCarouselElement[] get_Elements() { }
 
@@ -97,29 +97,29 @@ public class ArmorViewController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void ShowCurrentArmor(丆丛丅业丕丆丛一丁 丝七且丂下业丕丛丗) { }
+	public void ShowCurrentArmor(丄万丈世丄业丂丅与 东且丆上下丕七丑丂) { }
 
-	internal void 丂丄丈丌丙七业丆丅() { }
+	private static List<String> 丂丈丛东丟专丌业丆(CategoryNames 丗一专丁不丘下丞东) { }
 
-	internal List<String> 丂丙世丒万丕且丁专() { }
+	internal ModuleArmorInfoScreen 丄且丙上丛东丄世丁() { }
 
-	[CompilerGenerated]
-	private void 三丟丐与丆丈丅丏七(丆丛丅业丕丆丛一丁 丞丟丟上七丗不下丐) { }
-
-	private void 不丆丈不丘东万丒丙(List<String> 丛丒丒专一丌丈丄丘, 丆丛丅业丕丆丛一丁 丝七且丂下业丕丛丗) { }
-
-	private static List<String> 丑与世丒丝世一丛丙(CategoryNames 丛丄丏丛丟丐不丞丐) { }
+	private void 丆丌且丗不且丟不丐(string 丙丟丏专东万丞丕丙, Transform 不丘丗世丛丗丈不丏) { }
 
 	[CompilerGenerated]
-	private void 且七丄丆与丏丏业业(bool 丞丟丟上七丗不下丐) { }
+	private void 三不七丁丈丙丝三世(bool 丞丟丙丅下万丒丙七) { }
 
-	internal ModuleArmorInfoScreen 世丝上与丁世丆上丏() { }
+	internal void 下丐丕专丁下丙丕丌() { }
 
-	private void 业东丕丕万七不上世(List<String> 丛丒丒专一丌丈丄丘, 丆丛丅业丕丆丛一丁 丝七且丂下业丕丛丗) { }
+	private void 丏三一丞一丈七与丛(List<String> 东业丛不丏专丞一丑, 丄万丈世丄业丂丅与 东且丆上下丕七丑丂) { }
 
-	private void 丛丆丐丂东一专丗丕(string 丞丕丞丝丟丏丌丗丟, Transform 三业丆丁丞下丒丌万) { }
+	internal List<String> 丗丐丗丘丝一丝七丛() { }
 
 	[CompilerGenerated]
-	internal 丆丛丅业丕丆丛一丁 丛与丑丑与东东丝下() { }
+	internal 丄万丈世丄业丂丅与 丕丁丂丌一丟万丅三() { }
+
+	[CompilerGenerated]
+	private void 东世七丂丙丗丈丕七(丄万丈世丄业丂丅与 丞丟丙丅下万丒丙七) { }
+
+	private void 丝丅丏三万七丘东丘(List<String> 东业丛不丏专丞一丑, 丄万丈世丄业丂丅与 东且丆上下丕七丑丂) { }
 
 }

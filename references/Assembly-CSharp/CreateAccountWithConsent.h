@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"CreateAccountWithConsent"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
     {"CreateAccountWithConsent"sv, "method"sv, "OnPrivacyCheckboxChanged"sv, "public void OnPrivacyCheckboxChanged() { }"sv, ""sv, 20, -1},
     {"CreateAccountWithConsent"sv, "method"sv, "OnTargetingCheckboxChanged"sv, "public void OnTargetingCheckboxChanged() { }"sv, ""sv, 22, -1},
-    {"CreateAccountWithConsent"sv, "method"sv, "丁一丕丅丐专七丙丒"sv, "private void 丁一丕丅丐专七丙丒() { }"sv, ""sv, 24, -1},
+    {"CreateAccountWithConsent"sv, "method"sv, "丐万丛丆丐丁丗丄丐"sv, "private void 丐万丛丆丐丁丗丄丐() { }"sv, ""sv, 24, -1},
 }};
 }

@@ -12,10 +12,10 @@ internal sealed class RefundCloseButtonUI : PGBehaviour
 	private BoxCollider _boxCollider; //Field offset: 0x68
 	[SerializeField]
 	private float _animationSpeed; //Field offset: 0x70
-	private bool 丟专万丌丕丌丅万丂; //Field offset: 0x74
-	private bool 专丏丂丒丆丟专丄三; //Field offset: 0x75
-	private float 丞丆丘丞丟丟丝丂一; //Field offset: 0x78
-	private float 一上丏一丏丞丒世下; //Field offset: 0x7C
+	private bool 业丝丝业万世专专丆; //Field offset: 0x74
+	private bool 丗丝丞丏丒下丈丑下; //Field offset: 0x75
+	private float 万丝丟丛丟上万丏丈; //Field offset: 0x78
+	private float 不丏丁丛上丒丑丅丗; //Field offset: 0x7C
 
 	public RefundCloseButtonUI() { }
 
@@ -25,10 +25,10 @@ internal sealed class RefundCloseButtonUI : PGBehaviour
 
 	private void Update() { }
 
-	private void 一丂丅丕万丌丗丏万() { }
+	private void 丑且三丐七丑丅丄丂() { }
 
-	private void 丅丕万丂丅专丂丐丈() { }
+	private void 丙丗丗不丐且与且万() { }
 
-	private void 丐丆丄万丅一丒丄业() { }
+	private void 丟七万丄丏丈丘丗丛() { }
 
 }

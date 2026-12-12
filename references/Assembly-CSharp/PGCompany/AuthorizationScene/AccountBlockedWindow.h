@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/AuthorizationScene/AccountBlockedWindow.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"PGCompany.AuthorizationScene"sv, "class"sv, "AccountBlockedWindow"sv, "internal class AccountBlockedWindow : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "丏下丘三上世丛丞丌"sv, "private const string 丏下丘三上世丛丞丌; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "丙丐丙丌不丆丁万世"sv, "private Action 丙丐丙丌不丆丁万世; //Field offset: 0x50"sv, ""sv, 6, 80},
-    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "丑丘三丛丂万专丟丈"sv, "private Action 丑丘三丛丂万专丟丈; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "世丙下三世丅丘东三"sv, "private int 世丙下三世丅丘东三; //Field offset: 0x60"sv, ""sv, 8, 96},
-    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "丅丁丞丂丟丐丂丈丝"sv, "private float 丅丁丞丂丟丐丂丈丝; //Field offset: 0x64"sv, ""sv, 9, 100},
+    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "丏东一丘丅丕丒业丁"sv, "private const string 丏东一丘丅丕丒业丁; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "一世丌三七且东与丅"sv, "private Action 一世丌三七且东与丅; //Field offset: 0x50"sv, ""sv, 6, 80},
+    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "丞丂丂万丙丐丌一丈"sv, "private Action 丞丂丂万丙丐丌一丈; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "丅丟业专丒丁世丒丁"sv, "private int 丅丟业专丒丁世丒丁; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "丗丗丄丂万不丞丂且"sv, "private float 丗丗丄丂万不丞丂且; //Field offset: 0x64"sv, ""sv, 9, 100},
     {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "_startNewGameButton"sv, "private UIButton _startNewGameButton; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
     {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "_startNewGameButtonLabel"sv, "private UILabel _startNewGameButtonLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 13, 112},
     {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "field"sv, "_startNewGameButtonGo"sv, "private GameObject _startNewGameButtonGo; //Field offset: 0x78"sv, "[SerializeField]"sv, 15, 120},
@@ -32,8 +32,8 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "U_OnInputFieldSubmitted"sv, "public void U_OnInputFieldSubmitted() { }"sv, ""sv, 41, -1},
     {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "U_StartNewGameClicked"sv, "public void U_StartNewGameClicked() { }"sv, ""sv, 43, -1},
     {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 45, -1},
-    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "丁且世丛业世丂丑丒"sv, "private void 丁且世丛业世丂丑丒() { }"sv, ""sv, 47, -1},
-    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 49, -1},
-    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal void 不丆与丅丟丑七下丝(int 丗上东业万万丕三专, Action 七丑且丟丑丁与丞专, Action 专丗东专丘丛一丒丒) { }"sv, ""sv, 51, -1},
+    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "丂丛丂丒不不丌丗丟"sv, "private void 丂丛丂丒不不丌丗丟() { }"sv, ""sv, 47, -1},
+    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal void 丈不万丟东专丟业丒(int 丏丙丙与丐丈七丙丆, Action 业与丕三不上且且丌, Action 丅与上丕丞业丘丟丙) { }"sv, ""sv, 49, -1},
+    {"PGCompany.AuthorizationScene.AccountBlockedWindow"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 51, -1},
 }};
 }

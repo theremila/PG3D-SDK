@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "AmbientLightSwitcher"sv, "internal sealed class AmbientLightSwitcher : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.AmbientLightSwitcher"sv, "field"sv, "_fog"sv, "private bool _fog; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.AmbientLightSwitcher"sv, "field"sv, "_ambientLight"sv, "private Color _ambientLight; //Field offset: 0x54"sv, "[SerializeField]"sv, 8, 84},
-    {"PGCompany.AmbientLightSwitcher"sv, "field"sv, "三丈丐丅丁东丂丕丙"sv, "private 专上一丒专丗丟丙丘 三丈丐丅丁东丂丕丙; //Field offset: 0x68"sv, ""sv, 9, 104},
+    {"PGCompany.AmbientLightSwitcher"sv, "field"sv, "丄丘丏一丗丁与丆丛"sv, "private 丗丅丘丕丌丏下上三 丄丘丏一丗丁与丆丛; //Field offset: 0x68"sv, ""sv, 9, 104},
     {"PGCompany.AmbientLightSwitcher"sv, "method"sv, "AmbientLightSwitcher"sv, "public AmbientLightSwitcher() { }"sv, ""sv, 11, -1},
     {"PGCompany.AmbientLightSwitcher"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 13, -1},
     {"PGCompany.AmbientLightSwitcher"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},

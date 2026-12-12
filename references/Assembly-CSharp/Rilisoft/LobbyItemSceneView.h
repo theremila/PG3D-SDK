@@ -8,21 +8,21 @@ namespace pg3d::sdk_reference::file_3efc82cb81f1ed6aba7a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyItemSceneView.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"Rilisoft"sv, "class"sv, "LobbyItemSceneView"sv, "public class LobbyItemSceneView : LobbyItemSceneViewBase, 丄七丟且丕与丅专世"sv, ""sv, 3, -1},
-    {"Rilisoft.LobbyItemSceneView"sv, "field"sv, "丁万世业世丞业丕丙"sv, "private String[] 丁万世业世丞业丕丙; //Field offset: 0x58"sv, ""sv, 5, 88},
-    {"Rilisoft.LobbyItemSceneView"sv, "property"sv, "与丐丂世不丏丏万丌"sv, "private String[] 与丐丂世不丏丏万丌"sv, ""sv, 7, -1},
-    {"Rilisoft.LobbyItemSceneView.与丐丂世不丏丏万丌"sv, "accessor"sv, "get"sv, "private get { } //Length: 183"sv, ""sv, 9, -1},
-    {"Rilisoft.LobbyItemSceneView"sv, "property"sv, "专不东丆丏丘不与丙"sv, "protected virtual GameObject 专不东丆丏丘不与丙"sv, ""sv, 12, -1},
-    {"Rilisoft.LobbyItemSceneView.专不东丆丏丘不与丙"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 14, -1},
+    {"Rilisoft"sv, "class"sv, "LobbyItemSceneView"sv, "public class LobbyItemSceneView : LobbyItemSceneViewBase, 丄下下丒丗丄丝丗丘"sv, ""sv, 3, -1},
+    {"Rilisoft.LobbyItemSceneView"sv, "field"sv, "七七万丐业三丘世丙"sv, "private String[] 七七万丐业三丘世丙; //Field offset: 0x58"sv, ""sv, 5, 88},
+    {"Rilisoft.LobbyItemSceneView"sv, "property"sv, "三东丄丛丝丕东丄与"sv, "protected virtual GameObject 三东丄丛丝丕东丄与"sv, ""sv, 7, -1},
+    {"Rilisoft.LobbyItemSceneView.三东丄丛丝丕东丄与"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 9, -1},
+    {"Rilisoft.LobbyItemSceneView"sv, "property"sv, "东上丄丁东七丛世丘"sv, "private String[] 东上丄丁东七丛世丘"sv, ""sv, 12, -1},
+    {"Rilisoft.LobbyItemSceneView.东上丄丁东七丛世丘"sv, "accessor"sv, "get"sv, "private get { } //Length: 183"sv, ""sv, 14, -1},
     {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "LobbyItemSceneView"sv, "public LobbyItemSceneView() { }"sv, ""sv, 17, -1},
     {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 19, -1},
     {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "Kill"sv, "public virtual void Kill() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "Setup"sv, "public virtual void Setup(Transform 世丆七丆丐丝丗七丁, 上丝与丘丅丕丄丝一 世丅丐丆丘业丂丒丂) { }"sv, ""sv, 23, -1},
+    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "Setup"sv, "public virtual void Setup(Transform 下丑丆丘专丙丌与丆, 丁下丝丕丞丈不丘与 万丙且丕丑丛丕下下) { }"sv, ""sv, 23, -1},
     {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "UpdateView"sv, "public virtual void UpdateView() { }"sv, ""sv, 25, -1},
-    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "丁丟丈丆丑丛七丞丘"sv, "private bool 丁丟丈丆丑丛七丞丘(Mesh 且上万丁丙丌丘且一) { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "丄一一东丐丑世丕丗"sv, "protected virtual void 丄一一东丐丑世丕丗() { }"sv, ""sv, 30, -1},
-    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "丈下丂丞丞丙丗丝东"sv, "protected virtual GameObject 丈下丂丞丞丙丗丝东() { }"sv, ""sv, 32, -1},
-    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "三丘且丘与丅丛不不"sv, "protected virtual void 三丘且丘与丅丛不不() { }"sv, ""sv, 34, -1},
-    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "丘丒与东一三丞丞七"sv, "private String[] 丘丒与东一三丞丞七() { }"sv, ""sv, 36, -1},
+    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "丁丒上丙专丐丘七丌"sv, "protected virtual void 丁丒上丙专丐丘七丌() { }"sv, ""sv, 27, -1},
+    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "丂业丕下丏专丒且万"sv, "private String[] 丂业丕下丏专丒且万() { }"sv, ""sv, 29, -1},
+    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "世丁丝丈七丟三丅丁"sv, "protected virtual GameObject 世丁丝丈七丟三丅丁() { }"sv, ""sv, 31, -1},
+    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "丟丄不丁丁丂三丄东"sv, "private bool 丟丄不丁丁丂三丄东(Mesh 东万丄丐与下丈丅丁) { }"sv, "[CompilerGenerated]"sv, 34, -1},
+    {"Rilisoft.LobbyItemSceneView"sv, "method"sv, "丟不丙东下丟丏丒专"sv, "protected virtual void 丟不丙东下丟丏丒专() { }"sv, ""sv, 36, -1},
 }};
 }

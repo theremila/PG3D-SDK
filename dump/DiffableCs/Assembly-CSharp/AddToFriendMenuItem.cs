@@ -2,7 +2,7 @@
 
 public class AddToFriendMenuItem : ContextMenuItemBase
 {
-	private UIButton 丄不丟且丘丂丄一不; //Field offset: 0x28
+	private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28
 
 	public AddToFriendMenuItem() { }
 

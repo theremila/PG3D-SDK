@@ -3,7 +3,7 @@
 internal class KeyDungeonObject : SubscribeOnTriggerObject
 {
 	[CompilerGenerated]
-	private sealed class 丅不丝且丛丈丒业丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂下世业七丕丝世丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class KeyDungeonObject : SubscribeOnTriggerObject
 		}
 
 		[DebuggerHidden]
-		public 丅不丝且丛丈丒业丅(int <>1__state) { }
+		public 丂下世业七丕丝世丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,13 +41,13 @@ internal class KeyDungeonObject : SubscribeOnTriggerObject
 	}
 
 	[CompilerGenerated]
-	private static Action 丗专丗一丝业丂东丁; //Field offset: 0x0
-	private WorldPosIndicationItem_Distanced 且东丑丂丏丑业七七; //Field offset: 0x30
-	private bool 三下丒下丌丅丝丌丑; //Field offset: 0x38
+	private static Action 丗丁丞丗业丕一丘丘; //Field offset: 0x0
+	private WorldPosIndicationItem_Distanced 丈丟丏丆与上丈东不; //Field offset: 0x30
+	private bool 丛丌与上丘丝丞丘丁; //Field offset: 0x38
 	[SerializeField]
 	private AudioClip _clip; //Field offset: 0x40
 
-	internal static event Action 丗专丗一丝业丂东丁
+	internal static event Action 丗丁丞丗业丕一丘丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -59,19 +59,19 @@ internal class KeyDungeonObject : SubscribeOnTriggerObject
 
 	private void OnDestroy() { }
 
-	private void OnMasterClientSwitched(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	private void OnMasterClientSwitched(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	[IteratorStateMachine(typeof(丅不丝且丛丈丒业丅))]
+	[IteratorStateMachine(typeof(丂下世业七丕丝世丕))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	protected virtual void 丁上丄不丂下丘万丒(int 三世丈丐丘不七东万) { }
+	[CompilerGenerated]
+	internal static void 丄不东与三与丁世三(Action 丞丟丙丅下万丒丙七) { }
+
+	protected virtual void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }
 
 	[CompilerGenerated]
-	internal static void 丘专与丄丟丙丐丙丐(Action 丞丟丟上七丗不下丐) { }
-
-	[CompilerGenerated]
-	internal static void 业丞不丕丐三丙丗一(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丙丟不丂东万丐七丟(Action 丞丟丙丅下万丒丙七) { }
 
 }

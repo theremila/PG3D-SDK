@@ -12,12 +12,12 @@ internal sealed class TmpPrefsFilesCleaner : MonoBehaviour
 
 		public <>c() { }
 
-		internal DateTime 丁丕丟丂丕三丈丅丝(FileInfo x) { }
+		internal DateTime 丞丕丅万丝丏丌丗且(FileInfo x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丒东一专上与丙丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丂专一丞三丑丘与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ internal sealed class TmpPrefsFilesCleaner : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丒东一专上与丙丟(int <>1__state) { }
+		public 七丂专一丞三丑丘与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,9 +55,9 @@ internal sealed class TmpPrefsFilesCleaner : MonoBehaviour
 
 	}
 
-	private static TmpPrefsFilesCleaner 丑丝丈下下下丁丗丒; //Field offset: 0x0
+	private static TmpPrefsFilesCleaner 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
 
-	internal static TmpPrefsFilesCleaner 丒丘丆丒丟丕万东东
+	internal static TmpPrefsFilesCleaner 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 288
 	}
@@ -66,9 +66,9 @@ internal sealed class TmpPrefsFilesCleaner : MonoBehaviour
 
 	private void Start() { }
 
-	internal static TmpPrefsFilesCleaner 丑下与丕一丈丅丁丛() { }
+	internal static TmpPrefsFilesCleaner 丌丗丆丌不丑丝世下() { }
 
-	[IteratorStateMachine(typeof(万丒东一专上与丙丟))]
-	private IEnumerator 东丄丅丛三丗万丂一() { }
+	[IteratorStateMachine(typeof(七丂专一丞三丑丘与))]
+	private IEnumerator 且丛丕且丛业丘且世() { }
 
 }

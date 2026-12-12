@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"ClanBuildingGraphicView"sv, "field"sv, "mainColor"sv, "private List<UIWidget> mainColor; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"ClanBuildingGraphicView"sv, "field"sv, "secondaryColor"sv, "private List<UIWidget> secondaryColor; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"ClanBuildingGraphicView"sv, "field"sv, "extraColor"sv, "private List<UIWidget> extraColor; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
-    {"ClanBuildingGraphicView"sv, "field"sv, "丆东且且丘丏世世专"sv, "internal 丂丑丒业七丆上不专 丆东且且丘丏世世专; //Field offset: 0x80"sv, ""sv, 17, 128},
+    {"ClanBuildingGraphicView"sv, "field"sv, "丄丐且丏丂丙丒丐丙"sv, "internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0x80"sv, ""sv, 17, 128},
     {"ClanBuildingGraphicView"sv, "method"sv, "ClanBuildingGraphicView"sv, "public ClanBuildingGraphicView() { }"sv, ""sv, 19, -1},
     {"ClanBuildingGraphicView"sv, "method"sv, "UpdateView"sv, "public void UpdateView() { }"sv, ""sv, 21, -1},
-    {"ClanBuildingGraphicView"sv, "method"sv, "丈丟丐丁丕东专丞世"sv, "private void 丈丟丐丁丕东专丞世(UIBasicSprite 丈丞丗丞丞丂世丆丒) { }"sv, "[CompilerGenerated]"sv, 24, -1},
-    {"ClanBuildingGraphicView"sv, "method"sv, "三丌丈三不三上丁丂"sv, "private void 三丌丈三不三上丁丂(UIBasicSprite 丈丞丗丞丞丂世丆丒) { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"ClanBuildingGraphicView"sv, "method"sv, "且业七三丂专丛丏丗"sv, "private void 且业七三丂专丛丏丗(UIBasicSprite 丈丞丗丞丞丂世丆丒) { }"sv, "[CompilerGenerated]"sv, 30, -1},
-    {"ClanBuildingGraphicView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丂丑丒业七丆上不专 丞丘不上丅丏一下三) { }"sv, ""sv, 32, -1},
+    {"ClanBuildingGraphicView"sv, "method"sv, "丄上专丂丟丕丟七世"sv, "private void 丄上专丂丟丕丟七世(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"ClanBuildingGraphicView"sv, "method"sv, "丅丐不丛丌丘下世丐"sv, "private void 丅丐不丛丌丘下世丐(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"ClanBuildingGraphicView"sv, "method"sv, "上三丄丕专丟丆丏丝"sv, "private void 上三丄丕专丟丆丏丝(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }"sv, "[CompilerGenerated]"sv, 30, -1},
+    {"ClanBuildingGraphicView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }"sv, ""sv, 32, -1},
 }};
 }

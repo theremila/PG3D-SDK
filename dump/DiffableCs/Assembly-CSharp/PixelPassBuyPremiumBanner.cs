@@ -14,9 +14,9 @@ internal sealed class PixelPassBuyPremiumBanner : PGBehaviour
 	private UILabel lavelLabel; //Field offset: 0x70
 	[SerializeField]
 	private List<UIRect> rectsToUpdate; //Field offset: 0x78
-	private 世且东且且丟丄上丗 丈专与东丄丘丂一上; //Field offset: 0x80
-	private PixelPassLevelView 东丅下丙专七丒丒丑; //Field offset: 0x88
-	private IDisposable 丗丟丐七下不丆丅丕; //Field offset: 0x90
+	private 与一丌不丞丕丗七丈 丝丝七丆上上丒且一; //Field offset: 0x80
+	private PixelPassLevelView 三一丂专上丅业丌丛; //Field offset: 0x88
+	private IDisposable 下丞专一业丙世丝丂; //Field offset: 0x90
 
 	public PixelPassBuyPremiumBanner() { }
 
@@ -32,10 +32,10 @@ internal sealed class PixelPassBuyPremiumBanner : PGBehaviour
 
 	public void UpdateRects() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal void 丂三丁丗丘丛与下丁(与一丌不丞丕丗七丈 下与丐七丞丅业丛不, PixelPassLevelView 业丙世丙且丒丐专丏) { }
 
-	internal void 上业万丘丆业丑丝丝(世且东且且丟丄上丗 丘丄下七业七丕东世, PixelPassLevelView 上丆丂丁与且丞三东) { }
+	internal void 丅三丏丂且丘丒丁丘(bool 丑万丝且丈丌丄丄丂) { }
 
-	internal void 丑且丂丆万世世丄丅(bool 丞不丐东三万丟专世) { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

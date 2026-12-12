@@ -3,9 +3,9 @@
 internal sealed class BranchedProgressCellView : BaseProgressCellView
 {
 	[CompilerGenerated]
-	private static Action<BranchedProgressCellView> 丄丗世丌一丗丌与东; //Field offset: 0x0
+	private static Action<BranchedProgressCellView> 丑一一丌丁且专丐且; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<BranchedProgressCellView> 丟三专专不丒专万与; //Field offset: 0x8
+	private static Action<BranchedProgressCellView> 丞丘万丄万东丅丆丅; //Field offset: 0x8
 	[SerializeField]
 	private List<InventoryItemView> priceView; //Field offset: 0x88
 	[SerializeField]
@@ -40,13 +40,13 @@ internal sealed class BranchedProgressCellView : BaseProgressCellView
 	private List<GameObject> enableIfPremiumAndBought; //Field offset: 0xF8
 	[SerializeField]
 	private MiniPoolMonoBehaviour pointersPool; //Field offset: 0x100
-	private TemplateEventCellColumnView 丕与专丏丛丌丏丛三; //Field offset: 0x108
-	private List<BranchedCellPointerView> 丛一专专丙丆丕丕不; //Field offset: 0x110
+	private TemplateEventCellColumnView 丏七丘世与一丐世与; //Field offset: 0x108
+	private List<BranchedCellPointerView> 丏丑丛丘不东专丅丗; //Field offset: 0x110
 	[CompilerGenerated]
-	private 业丂一丒七与七上丆 <不丙一丂世丘东丞丞>k__BackingField; //Field offset: 0x118
-	private List<BranchedProgressCellView> 专丘丏业上且一丗丂; //Field offset: 0x120
+	private 三丘丘不下丟一丟丘 <七万专丝丟丞丛不丘>k__BackingField; //Field offset: 0x118
+	private List<BranchedProgressCellView> 业丁丝世且丒业丟丈; //Field offset: 0x120
 
-	internal static event Action<BranchedProgressCellView> 丄丗世丌一丗丌与东
+	internal static event Action<BranchedProgressCellView> 丑一一丌丁且专丐且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -54,7 +54,7 @@ internal sealed class BranchedProgressCellView : BaseProgressCellView
 		internal remove { } //Length: 215
 	}
 
-	internal static event Action<BranchedProgressCellView> 丟三专专不丒专万与
+	internal static event Action<BranchedProgressCellView> 丞丘万丄万东丅丆丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -62,7 +62,7 @@ internal sealed class BranchedProgressCellView : BaseProgressCellView
 		internal remove { } //Length: 223
 	}
 
-	internal 业丂一丒七与七上丆 丗丑下且万丂丅上丌
+	internal 三丘丘不下丟一丟丘 三一世丆东丆丑丙且
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -80,37 +80,37 @@ internal sealed class BranchedProgressCellView : BaseProgressCellView
 
 	public void U_LockedClicked() { }
 
-	private void 丂丕丐丌丘丛丌且丛() { }
+	[CompilerGenerated]
+	private void 一丂丈上七丂丐一下(三丘丘不下丟一丟丘 丞丟丙丅下万丒丙七) { }
+
+	private void 七丅丛丗丌与且丟且() { }
 
 	[CompilerGenerated]
-	internal 业丂一丒七与七上丆 丅丑丐丟上丛丕丌且() { }
+	private void 七不丂丈丒与专丏丟(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
+
+	private void 丈丑下丑与丙丑丏丂(List<BranchedProgressCellView> 丑丒丙丄不丐且丕不) { }
 
 	[CompilerGenerated]
-	internal static void 万丌万丛业丏丁丗丁(Action<BranchedProgressCellView> 丞丟丟上七丗不下丐) { }
-
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal static void 三丄丗丆丕丘丝一丛(Action<BranchedProgressCellView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 上丑一万三丐丆万业(Action<BranchedProgressCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 三业丘丑且丅丒丘东(Action<BranchedProgressCellView> 丞丟丙丅下万丒丙七) { }
 
-	private void 下三不上丙丏丌丌下(List<BranchedProgressCellView> 与与世丟丆万万丅上) { }
-
-	[CompilerGenerated]
-	private void 专丘世丂东丕丂三专(业丂一丒七与七上丆 丞丟丟上七丗不下丐) { }
-
-	internal static 丂七丙丟丛东丄丑丑 丗丒三下一丏世丈丆(丂七丙丟丛东丄丑丑 丑与世丈专不丕丛丞) { }
+	internal static 上丕丂业丈丐七丆上 丌丌上丞丈七不上且(上丕丂业丈丐七丆上 丈丁不丟丅丙丌丄业) { }
 
 	[CompilerGenerated]
-	internal static void 且丂丞丙丒专东丟专(Action<BranchedProgressCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 与丗丟丙丁万丒丄丙(Action<BranchedProgressCellView> 丞丟丙丅下万丒丙七) { }
+
+	internal void 丑丌丆丈三丌丕丈丝() { }
+
+	internal virtual void 丒丁万丄与丕一专丆() { }
+
+	internal void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌, TemplateEventCellColumnView 东一丏丌丘丆专丙世) { }
 
 	[CompilerGenerated]
-	internal static void 且丆七丑丂专世与不(Action<BranchedProgressCellView> 丞丟丟上七丗不下丐) { }
+	internal 三丘丘不下丟一丟丘 丘与世七丙与世万且() { }
 
 	[CompilerGenerated]
-	private void 丘丟丄丁不丅丗丟丅(InventoryItemView 丈丞丗丞丞丂世丆丒) { }
-
-	internal void 丙一丈丞上万丑业丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝, TemplateEventCellColumnView 丏丙丞丛丂七丒不世) { }
-
-	internal void 丛下业与丕三丅丗丏() { }
+	internal static void 丞丛丟东不三业丌丄(Action<BranchedProgressCellView> 丞丟丙丅下万丒丙七) { }
 
 }

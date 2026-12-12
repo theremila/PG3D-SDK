@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.Gui.HealthBarData"sv, "field"sv, "maxAlphaChanelHpLine"sv, "public float maxAlphaChanelHpLine; //Field offset: 0x30"sv, ""sv, 13, 48},
     {"PGCompany.Gui.HealthBarData"sv, "field"sv, "isNeedToUseThroughWall"sv, "public bool isNeedToUseThroughWall; //Field offset: 0x34"sv, "[Header(\"Settings for use some materials\")] [Space(10)]"sv, 16, 52},
     {"PGCompany.Gui.HealthBarData"sv, "field"sv, "isNeedToShowTeammate"sv, "public bool isNeedToShowTeammate; //Field offset: 0x35"sv, ""sv, 17, 53},
-    {"PGCompany.Gui.HealthBarData"sv, "field"sv, "ShowingMaterialType"sv, "public 下丅丙丂丈上丌下丟 ShowingMaterialType; //Field offset: 0x38"sv, ""sv, 18, 56},
+    {"PGCompany.Gui.HealthBarData"sv, "field"sv, "ShowingMaterialType"sv, "public 丟丁专东下丈丕上丈 ShowingMaterialType; //Field offset: 0x38"sv, ""sv, 18, 56},
     {"PGCompany.Gui.HealthBarData"sv, "method"sv, "HealthBarData"sv, "public HealthBarData() { }"sv, ""sv, 20, -1},
 }};
 }

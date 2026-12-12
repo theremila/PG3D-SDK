@@ -2,8 +2,8 @@
 
 internal sealed class GMHTournamentPodiumFog : MonoBehaviour
 {
-	private bool 丝丅业丁丈上丄丏七; //Field offset: 0x20
-	private bool 丁丌专丛业万丑一丄; //Field offset: 0x21
+	private bool 不丁丛丙与丈丈丝丁; //Field offset: 0x20
+	private bool 丆丘丂丕丕丂且丞丆; //Field offset: 0x21
 
 	public GMHTournamentPodiumFog() { }
 
@@ -13,10 +13,10 @@ internal sealed class GMHTournamentPodiumFog : MonoBehaviour
 
 	private void OnPreRender() { }
 
-	internal void 世业七丟丙下三丑丂() { }
+	internal void 丂丐丄丒丌丆丒与东() { }
 
-	internal static void 丟丕丘且丐不丈丒丒(Camera 丂与世与丛丁丂三不) { }
+	internal static void 丈专丏丞下上丗丆丞(Camera 专丅丌专三且专世下) { }
 
-	internal void 丟丛业丟丂丝丙丒丘() { }
+	internal void 丝且丂丅丂丗丏七业() { }
 
 }

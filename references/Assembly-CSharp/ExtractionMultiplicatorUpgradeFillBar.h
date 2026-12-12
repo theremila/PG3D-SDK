@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ExtractionMultiplicatorUpgradeFillBar"sv, "internal sealed class ExtractionMultiplicatorUpgradeFillBar : PGBehaviour"sv, ""sv, 3, -1},
     {"ExtractionMultiplicatorUpgradeFillBar"sv, "field"sv, "texFill"sv, "public UITexture texFill; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"ExtractionMultiplicatorUpgradeFillBar"sv, "field"sv, "onFill"sv, "public GameObject onFill; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"ExtractionMultiplicatorUpgradeFillBar"sv, "property"sv, "业丁丞上丅丕专三丄"sv, "public float 业丁丞上丅丕专三丄"sv, ""sv, 8, -1},
-    {"ExtractionMultiplicatorUpgradeFillBar.业丁丞上丅丕专三丄"sv, "accessor"sv, "get"sv, "get { } //Length: 31"sv, ""sv, 10, -1},
-    {"ExtractionMultiplicatorUpgradeFillBar.业丁丞上丅丕专三丄"sv, "accessor"sv, "set"sv, "set { } //Length: 98"sv, ""sv, 11, -1},
+    {"ExtractionMultiplicatorUpgradeFillBar"sv, "property"sv, "丐且世万丏世丘一丌"sv, "public float 丐且世万丏世丘一丌"sv, ""sv, 8, -1},
+    {"ExtractionMultiplicatorUpgradeFillBar.丐且世万丏世丘一丌"sv, "accessor"sv, "get"sv, "get { } //Length: 31"sv, ""sv, 10, -1},
+    {"ExtractionMultiplicatorUpgradeFillBar.丐且世万丏世丘一丌"sv, "accessor"sv, "set"sv, "set { } //Length: 98"sv, ""sv, 11, -1},
     {"ExtractionMultiplicatorUpgradeFillBar"sv, "method"sv, "ExtractionMultiplicatorUpgradeFillBar"sv, "public ExtractionMultiplicatorUpgradeFillBar() { }"sv, ""sv, 14, -1},
     {"ExtractionMultiplicatorUpgradeFillBar"sv, "method"sv, "get_Fill"sv, "public float get_Fill() { }"sv, ""sv, 16, -1},
-    {"ExtractionMultiplicatorUpgradeFillBar"sv, "method"sv, "set_Fill"sv, "public void set_Fill(float 丞丟丟上七丗不下丐) { }"sv, ""sv, 18, -1},
+    {"ExtractionMultiplicatorUpgradeFillBar"sv, "method"sv, "set_Fill"sv, "public void set_Fill(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 18, -1},
 }};
 }

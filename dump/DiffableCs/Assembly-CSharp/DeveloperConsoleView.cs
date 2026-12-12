@@ -2,7 +2,7 @@
 
 internal sealed class DeveloperConsoleView : MonoBehaviour
 {
-	internal static DeveloperConsoleView 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static DeveloperConsoleView 上业三三专丝世业世; //Field offset: 0x0
 	public UILabel graphicsDeviceType; //Field offset: 0x20
 	public UIInput socialIdInput; //Field offset: 0x28
 	[SerializeField]
@@ -126,223 +126,223 @@ internal sealed class DeveloperConsoleView : MonoBehaviour
 	public UILabel blockMessageLabel; //Field offset: 0x390
 	public UILabel lastDevice; //Field offset: 0x398
 
-	public bool 丁一一七且万丁丂东
+	public float 一专丟丁丂一东丏丈
+	{
+		 get { } //Length: 134
+		 set { } //Length: 167
+	}
+
+	public int 丁丌丟丑专丁且丑丛
+	{
+		 set { } //Length: 144
+	}
+
+	public bool 丁丒丗丕万与三专丂
+	{
+		 set { } //Length: 139
+	}
+
+	public bool 丁业丙丄与丑上三万
 	{
 		 get { } //Length: 128
 		 set { } //Length: 136
 	}
 
-	public int 丁丆丟丆丕丕丕丑丞
-	{
-		 set { } //Length: 144
-	}
-
-	public int 丁世丈丕丐丄丟专丅
-	{
-		 set { } //Length: 188
-	}
-
-	public string 七丛丕丞丗上万丟丈
+	public string 丁丞丙业丆专丕丏且
 	{
 		 set { } //Length: 138
 	}
 
-	public int 丄一一与一七丑不万
-	{
-		 set { } //Length: 188
-	}
-
-	public float 丆与一下丞上丞下丂
+	public float 丂丐丐上丘一上三丈
 	{
 		 get { } //Length: 134
 		 set { } //Length: 167
 	}
 
-	public float 丆丙三丟丆专丆丛与
+	public string 七下丌世丞上丁专七
 	{
-		 get { } //Length: 134
-		 set { } //Length: 167
+		 set { } //Length: 138
 	}
 
-	public bool 万丂丞丅丐且一丌丄
+	public string 七专七不丂丄丗丌七
+	{
+		 set { } //Length: 138
+	}
+
+	public bool 丄万业丕丘丄且专丁
 	{
 		 set { } //Length: 139
 	}
 
-	public string 万丌七下万丗丙且丟
+	public string 丅丗东丂下业一丅丐
+	{
+		 set { } //Length: 138
+	}
+
+	public float 万下不丐不丐丆下上
+	{
+		 get { } //Length: 134
+		 set { } //Length: 167
+	}
+
+	public float 万业上丘丐丐丄丁丂
+	{
+		 get { } //Length: 134
+		 set { } //Length: 167
+	}
+
+	public bool 丈上丝丝世丌丟下丟
+	{
+		 set { } //Length: 139
+	}
+
+	public string 三丗一丆丄丝丅丁丅
 	{
 		 set { } //Length: 132
 	}
 
-	public string 万丗丝丛与丕丂丟上
-	{
-		 set { } //Length: 138
-	}
-
-	public bool 万丝专丝且丅丁丏丒
+	public bool 丌世丄与丞上丅专世
 	{
 		 set { } //Length: 139
 	}
 
-	public string 丈一丅丂丗丛丌世丁
+	public string 丌丘万丛丕丄丁万世
 	{
 		 set { } //Length: 138
 	}
 
-	public string 三丌丈丟一与三业丑
+	public string 不万丕丌东丐丝丛丙
 	{
 		 set { } //Length: 138
 	}
 
-	public bool 上下丒丒丑七丝丆且
+	public string 丏一丕丅丆不万丅丞
 	{
-		 get { } //Length: 128
-		 set { } //Length: 136
+		 set { } //Length: 138
 	}
 
-	public string 下上专一丈丕丂专丂
+	public bool 丐上丏一不丅下丅丛
+	{
+		 set { } //Length: 139
+	}
+
+	public string 丑丗丟丌东世丄丛丟
+	{
+		 set { } //Length: 138
+	}
+
+	public string 丒丏丌东不丒丁丁丈
 	{
 		 set { } //Length: 132
 	}
 
-	public string 与七东下丗丄上丌丐
-	{
-		 set { } //Length: 138
-	}
-
-	public int 与丒丆东不东丝世丙
-	{
-		 set { } //Length: 182
-	}
-
-	public bool 丏丌丐丗世丅丟丄且
+	public bool 专丐丘世七丑丐丌丅
 	{
 		 set { } //Length: 139
 	}
 
-	public string 丏东丞不下丅世上丗
-	{
-		 set { } //Length: 171
-	}
-
-	public float 丐与世七且与丂丑上
-	{
-		 get { } //Length: 134
-		 set { } //Length: 167
-	}
-
-	public float 丐专与万与丌下丒丒
-	{
-		 get { } //Length: 134
-		 set { } //Length: 167
-	}
-
-	public bool 丐丗丂丆丁丞丆东万
-	{
-		 set { } //Length: 139
-	}
-
-	public int 丑七业丝丟且丕与丏
-	{
-		 set { } //Length: 144
-	}
-
-	public bool 专上丄丅丏一万丞不
-	{
-		 set { } //Length: 139
-	}
-
-	public int 丗丟丞东下丙丛丅与
-	{
-		 set { } //Length: 144
-	}
-
-	internal float 且丟丏东丁七丘一丒
+	internal float 专丒且万丒丐业丄丈
 	{
 		internal get { } //Length: 128
 		internal set { } //Length: 161
 	}
 
-	public bool 丕下丘丕丕丟七丙上
+	public int 丗万丅丈丈丕三丕丏
+	{
+		 set { } //Length: 182
+	}
+
+	public bool 且上一丘丂世丒丝丞
 	{
 		 set { } //Length: 139
 	}
 
-	public bool 丕且丘丘丐丙丑下七
+	public string 丕丏丛下一丙丂丕丑
 	{
-		 set { } //Length: 139
+		 set { } //Length: 138
 	}
 
-	public int 世丁上丕东丞丘丅丆
+	public string 世丕丂且万丝丘丐丒
+	{
+		 set { } //Length: 171
+	}
+
+	public int 丘不一丒丝业世丁一
 	{
 		 set { } //Length: 144
 	}
 
-	public int 世丝丞且且丏下丈丑
+	public bool 丘丘丗丙三丛丙东专
+	{
+		 set { } //Length: 139
+	}
+
+	public float 丙丗丑丛业不丑丂丝
+	{
+		 get { } //Length: 134
+		 set { } //Length: 167
+	}
+
+	public int 业一丌业丟丙丂丒世
 	{
 		 set { } //Length: 138
 	}
 
-	public string 丘丁三与丕一丛下丌
+	public float 业上丆丒丛丗丏三世
 	{
-		 set { } //Length: 132
+		 get { } //Length: 134
+		 set { } //Length: 167
 	}
 
-	public string 丘与三丞丂丄丌专丙
+	public int 业上下丐丙丕东丏三
+	{
+		 set { } //Length: 144
+	}
+
+	public string 丛丑与丙东上且丌丘
+	{
+		 set { } //Length: 138
+	}
+
+	public bool 丛丕万业丕丆与丝一
+	{
+		 get { } //Length: 128
+		 set { } //Length: 136
+	}
+
+	public string 东丑下丅专丏丌东丁
 	{
 		 set { } //Length: 154
 	}
 
-	public string 丙下丁丗丌上丛丑世
+	public string 东专丟且专丐东丈丟
 	{
-		 set { } //Length: 138
+		 set { } //Length: 132
 	}
 
-	public string 丙下丕业不丄丟丌丏
-	{
-		 set { } //Length: 138
-	}
-
-	public float 丙丌丂下三丄丒专与
-	{
-		 get { } //Length: 134
-		 set { } //Length: 167
-	}
-
-	public string 业万丂丁丂下丕三丗
-	{
-		 set { } //Length: 138
-	}
-
-	public string 业与丌且专丟丛丅丅
-	{
-		 set { } //Length: 138
-	}
-
-	public float 丛且丒一世丅世丏丌
-	{
-		 get { } //Length: 134
-		 set { } //Length: 167
-	}
-
-	public string 丝一丞丆丁丄丝丄一
-	{
-		 set { } //Length: 138
-	}
-
-	public bool 丞七世丒丛丁专丕丏
+	public bool 丞丄丄丈丏上丒不专
 	{
 		 set { } //Length: 139
 	}
 
-	public bool 丞丏丒丝丘丗三丏丁
-	{
-		 set { } //Length: 139
-	}
-
-	public string 丟丌丝丌丘丒业世七
+	public string 丞三与三三丛下丏丞
 	{
 		 set { } //Length: 138
+	}
+
+	public int 丞丌且丌丝且丂丗丑
+	{
+		 set { } //Length: 188
+	}
+
+	public int 丟上丛丌三东丌东不
+	{
+		 set { } //Length: 188
+	}
+
+	public int 丟丗万丒丛丄丁东七
+	{
+		 set { } //Length: 144
 	}
 
 	public DeveloperConsoleView() { }
@@ -367,90 +367,90 @@ internal sealed class DeveloperConsoleView : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void set_AppVersionInput(string 丞丟丟上七丗不下丐) { }
+	public void set_AppVersionInput(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_BatteryLevelNotificationString(string 丞丟丟上七丗不下丐) { }
+	public void set_BatteryLevelNotificationString(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_ClanExperienceLabel(string 丞丟丟上七丗不下丐) { }
+	public void set_ClanExperienceLabel(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_ClanExperiencePercentage(float 丞丟丟上七丗不下丐) { }
+	public void set_ClanExperiencePercentage(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_ClanLevelLabel(string 丞丟丟上七丗不下丐) { }
+	public void set_ClanLevelLabel(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_ClanLevelPercentage(float 丞丟丟上七丗不下丐) { }
+	public void set_ClanLevelPercentage(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_CoinsInput(int 丞丟丟上七丗不下丐) { }
+	public void set_CoinsInput(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_Days(int 丞丟丟上七丗不下丐) { }
+	public void set_Days(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_DevicePushTokenInput(string 丞丟丟上七丗不下丐) { }
+	public void set_DevicePushTokenInput(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_EnemiesInCampaignInput(int 丞丟丟上七丗不下丐) { }
+	public void set_EnemiesInCampaignInput(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_EnemiesInSurvivalWaveInput(int 丞丟丟上七丗不下丐) { }
+	public void set_EnemiesInSurvivalWaveInput(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_EventInput(int 丞丟丟上七丗不下丐) { }
+	public void set_EventInput(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_ExperienceLabel(string 丞丟丟上七丗不下丐) { }
+	public void set_ExperienceLabel(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_ExperiencePercentage(float 丞丟丟上七丗不下丐) { }
+	public void set_ExperiencePercentage(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_GameGUIOffMode(bool 丞丟丟上七丗不下丐) { }
+	public void set_GameGUIOffMode(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_GemsInput(int 丞丟丟上七丗不下丐) { }
+	public void set_GemsInput(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_GraphicsDeviceType(string 丞丟丟上七丗不下丐) { }
+	public void set_GraphicsDeviceType(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_IsPayingUser(bool 丞丟丟上七丗不下丐) { }
+	public void set_IsPayingUser(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_LastDevice(string 丞丟丟上七丗不下丐) { }
+	public void set_LastDevice(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_LeagueLabel(string 丞丟丟上七丗不下丐) { }
+	public void set_LeagueLabel(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_LeaguePercentage(float 丞丟丟上七丗不下丐) { }
+	public void set_LeaguePercentage(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_LevelLabel(string 丞丟丟上七丗不下丐) { }
+	public void set_LevelLabel(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_LevelPercentage(float 丞丟丟上七丗不下丐) { }
+	public void set_LevelPercentage(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_MemoryInfoActive(bool 丞丟丟上七丗不下丐) { }
+	public void set_MemoryInfoActive(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_PlayerIdInput(string 丞丟丟上七丗不下丐) { }
+	public void set_PlayerIdInput(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_PlayerPaymentTypeLabel(string 丞丟丟上七丗不下丐) { }
+	public void set_PlayerPaymentTypeLabel(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_RatingLabel(string 丞丟丟上七丗不下丐) { }
+	public void set_RatingLabel(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_RatingPercentage(float 丞丟丟上七丗不下丐) { }
+	public void set_RatingPercentage(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_ReviewActive(bool 丞丟丟上七丗不下丐) { }
+	public void set_ReviewActive(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_Set60FPSActive(bool 丞丟丟上七丗不下丐) { }
+	public void set_Set60FPSActive(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_SetFBReward(bool 丞丟丟上七丗不下丐) { }
+	public void set_SetFBReward(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_SetMouseControll(bool 丞丟丟上七丗不下丐) { }
+	public void set_SetMouseControll(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_SetSpectatorMode(bool 丞丟丟上七丗不下丐) { }
+	public void set_SetSpectatorMode(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_SilverInput(int 丞丟丟上七丗不下丐) { }
+	public void set_SilverInput(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_SocialIdInput(string 丞丟丟上七丗不下丐) { }
+	public void set_SocialIdInput(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_SocialUserName(string 丞丟丟上七丗不下丐) { }
+	public void set_SocialUserName(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_StrongDevice(bool 丞丟丟上七丗不下丐) { }
+	public void set_StrongDevice(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_SumExpLabel(string 丞丟丟上七丗不下丐) { }
+	public void set_SumExpLabel(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_TempGunActive(bool 丞丟丟上七丗不下丐) { }
+	public void set_TempGunActive(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_TicketsInput(int 丞丟丟上七丗不下丐) { }
+	public void set_TicketsInput(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_TrainingCompleted(bool 丞丟丟上七丗不下丐) { }
+	public void set_TrainingCompleted(bool 丞丟丙丅下万丒丙七) { }
 
-	internal float 与七丝丆丈七丁丅一() { }
+	internal void 一丈丞丙七与下丑丈(float 丞丟丙丅下万丒丙七) { }
 
-	internal void 丐丆丒与不丅丒丌丐(float 丞丟丟上七丗不下丐) { }
+	internal float 丒不丆三专丌不业丁() { }
 
 }

@@ -2,8 +2,8 @@
 
 public class SorryWeaponAndArmorBanner : BannerWindow
 {
-	private 丁丕三丟业丟七专不 七不下丑丌七丒丆下; //Field offset: 0x1A0
-	private 丁丕三丟业丟七专不 上东丕丈丞丅丅且丗; //Field offset: 0x1A8
+	private 丑丑丗丂丝丗丕三专 丆专丞丅不万下不丑; //Field offset: 0x1A0
+	private 丑丑丗丂丝丗丕三专 丆下业三丅丘丌丌丌; //Field offset: 0x1A8
 	public UIWidget gemsContainer; //Field offset: 0x1B0
 	public UIWidget goldContainer; //Field offset: 0x1B8
 	public UILabel[] labelGemsCompensations; //Field offset: 0x1C0
@@ -17,6 +17,6 @@ public class SorryWeaponAndArmorBanner : BannerWindow
 
 	public void SorryWeaponAndArmorExitClick() { }
 
-	private void 三丐世丁上丛丕丛专() { }
+	private void 不丗丆丝丆丗丐世三() { }
 
 }

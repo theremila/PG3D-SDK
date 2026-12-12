@@ -15,6 +15,6 @@ internal class TrophyRoadConnectSceneButton : PGBehaviour
 
 	public void U_Click() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

@@ -4,18 +4,18 @@ public class HitNumberGenerator : MonoBehaviour
 {
 	[SerializeField]
 	private TextMesh[] textStack; //Field offset: 0x20
-	private Transform[] 丙丌丙万与丛三丘丒; //Field offset: 0x28
+	private Transform[] 丂丞丐丙东丞七丑丛; //Field offset: 0x28
 	[SerializeField]
 	private Transform[] tweenPoints; //Field offset: 0x30
-	private Vector3[] 业丅丑七丝丏丌丛上; //Field offset: 0x38
-	private Quaternion[] 丆世且且万万丏万丁; //Field offset: 0x40
-	private Boolean[] 万万业七东丈丙丙专; //Field offset: 0x48
-	private Single[] 丂万丙丄丞丛万万丈; //Field offset: 0x50
+	private Vector3[] 丐丘东丌丗专丒丄丕; //Field offset: 0x38
+	private Quaternion[] 丗丅世丁万一丐上七; //Field offset: 0x40
+	private Boolean[] 丆丟三丌上三不下一; //Field offset: 0x48
+	private Single[] 万东七丏专且七丆业; //Field offset: 0x50
 	[SerializeField]
 	private float animTime; //Field offset: 0x58
 	[SerializeField]
 	private float timeBetween; //Field offset: 0x5C
-	private float 且世丈丈丟丐丄一三; //Field offset: 0x60
+	private float 丙东业专丐业丈丆丆; //Field offset: 0x60
 	[SerializeField]
 	private AnimationCurve alphaCurve; //Field offset: 0x68
 	[SerializeField]
@@ -27,18 +27,18 @@ public class HitNumberGenerator : MonoBehaviour
 
 	private void Awake() { }
 
-	public void ShowText(int 丙世上丂业万丅丝丛, Color 下三东上丆三丘丟丈) { }
+	public void ShowText(int 丛东丁业丅一东七丐, Color 丘东专丑七丗丌业世) { }
 
 	private void Update() { }
 
-	private void 万丂丝丝三且丘上业() { }
+	private void 三丄万丒七上东丟丟() { }
 
-	private void 上丏丕丆丂不三业丑() { }
+	private int 丌丅丑丑丟丒丆与不() { }
 
-	private void 丛丌丞业业丄世丕丏(int 业丈丝丞下丄丏上不) { }
+	private void 且丛东丁丕七专不丑() { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private void 丛东世丁丂丑东丞一(int 丂丒丂丅丐丐东一丟) { }
 
-	private int 丟东万专丛丌丛东万() { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
 }

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/FreeTicketsControlle
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "FreeTicketsController"sv, "public class FreeTicketsController : MonoBehaviour"sv, ""sv, 3, -1},
     {"FreeTicketsController"sv, "method"sv, "FreeTicketsController"sv, "public FreeTicketsController() { }"sv, ""sv, 6, -1},
-    {"FreeTicketsController"sv, "method"sv, "下丈丆丂与丗丆丒丞"sv, "private void 下丈丆丂与丗丆丒丞() { }"sv, ""sv, 8, -1},
+    {"FreeTicketsController"sv, "method"sv, "丛三世一下且丘且丏"sv, "private void 丛三世一下且丘且丏() { }"sv, ""sv, 8, -1},
 }};
 }

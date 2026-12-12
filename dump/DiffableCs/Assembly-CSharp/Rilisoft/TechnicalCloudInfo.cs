@@ -46,12 +46,12 @@ public class TechnicalCloudInfo
 
 	public int get_TotalInapps() { }
 
-	public void set_InGameSeconds(float 丞丟丟上七丗不下丐) { }
+	public void set_InGameSeconds(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_PlayerIds(List<String> 丞丟丟上七丗不下丐) { }
+	public void set_PlayerIds(List<String> 丞丟丙丅下万丒丙七) { }
 
-	public void set_SessionDayCount(int 丞丟丟上七丗不下丐) { }
+	public void set_SessionDayCount(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_TotalInapps(int 丞丟丟上七丗不下丐) { }
+	public void set_TotalInapps(int 丞丟丙丅下万丒丙七) { }
 
 }

@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/GuiColorApplyer.cs"s
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "GuiColorApplyer"sv, "public class GuiColorApplyer : GuiApplyer"sv, ""sv, 3, -1},
     {"GuiColorApplyer"sv, "field"sv, "ressiver"sv, "private UIWidget ressiver; //Field offset: 0x30"sv, "[HideInInspector] [SerializeField]"sv, 7, 48},
-    {"GuiColorApplyer"sv, "field"sv, "与业下丅丟丒丏一丌"sv, "private Color 与业下丅丟丒丏一丌; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"GuiColorApplyer"sv, "field"sv, "丗万丆丅丄与丛一丈"sv, "private bool 丗万丆丅丄与丛一丈; //Field offset: 0x48"sv, ""sv, 9, 72},
-    {"GuiColorApplyer"sv, "field"sv, "上与专七丌丐东三专"sv, "private Nullable<Color> 上与专七丌丐东三专; //Field offset: 0x4C"sv, ""sv, 10, 76},
+    {"GuiColorApplyer"sv, "field"sv, "不丏一世七一丂丐丁"sv, "private Color 不丏一世七一丂丐丁; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"GuiColorApplyer"sv, "field"sv, "不丘丂丏丑丅丒丌一"sv, "private bool 不丘丂丏丑丅丒丌一; //Field offset: 0x48"sv, ""sv, 9, 72},
+    {"GuiColorApplyer"sv, "field"sv, "丄与一丂世丑世七丈"sv, "private Nullable<Color> 丄与一丂世丑世七丈; //Field offset: 0x4C"sv, ""sv, 10, 76},
     {"GuiColorApplyer"sv, "method"sv, "GuiColorApplyer"sv, "public GuiColorApplyer() { }"sv, ""sv, 12, -1},
-    {"GuiColorApplyer"sv, "method"sv, "丄丝丏下丕丅丁丝丝"sv, "internal virtual bool 丄丝丏下丕丅丁丝丝() { }"sv, ""sv, 14, -1},
-    {"GuiColorApplyer"sv, "method"sv, "丏三丙上且一与三丙"sv, "protected virtual void 丏三丙上且一与三丙() { }"sv, ""sv, 16, -1},
-    {"GuiColorApplyer"sv, "method"sv, "丗丛丝下丑与丅业七"sv, "internal Color 丗丛丝下丑与丅业七() { }"sv, ""sv, 18, -1},
-    {"GuiColorApplyer"sv, "method"sv, "且丘丏丕丁与七丅与"sv, "internal void 且丘丏丕丁与七丅与(Color 下三东上丆三丘丟丈) { }"sv, ""sv, 20, -1},
-    {"GuiColorApplyer"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(GuiApplyersGroup 丞丟丒不丕七业丛七) { }"sv, ""sv, 22, -1},
+    {"GuiColorApplyer"sv, "method"sv, "丁一丟丁不丙丙七丗"sv, "protected virtual void 丁一丟丁不丙丙七丗() { }"sv, ""sv, 14, -1},
+    {"GuiColorApplyer"sv, "method"sv, "与与世丘丙万丟丄一"sv, "internal Color 与与世丘丙万丟丄一() { }"sv, ""sv, 16, -1},
+    {"GuiColorApplyer"sv, "method"sv, "且不不丙专上丆丁丈"sv, "internal void 且不不丙专上丆丁丈(Color 丘东专丑七丗丌业世) { }"sv, ""sv, 18, -1},
+    {"GuiColorApplyer"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(GuiApplyersGroup 丌下三丟丁三丕丛丌) { }"sv, ""sv, 20, -1},
+    {"GuiColorApplyer"sv, "method"sv, "世且不丕丟万世丐三"sv, "internal virtual bool 世且不丕丟万世丐三() { }"sv, ""sv, 22, -1},
 }};
 }

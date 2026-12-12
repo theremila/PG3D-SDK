@@ -3,7 +3,7 @@
 internal sealed class GMHFastBattleEntityView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<GMHFastBattleEntityView> 三丒丝丂不丆丑世业; //Field offset: 0x0
+	private static Action<GMHFastBattleEntityView> 东丄丐丈丑丈丄丙丑; //Field offset: 0x0
 	[SerializeField]
 	private GMHMapTab mapView; //Field offset: 0x50
 	[SerializeField]
@@ -14,10 +14,10 @@ internal sealed class GMHFastBattleEntityView : PGBehaviour
 	private List<GameObject> enableIfSelected; //Field offset: 0x68
 	[SerializeField]
 	private List<GameObject> disableIfSelected; //Field offset: 0x70
-	private bool 丞丙一下丈不丑与丆; //Field offset: 0x78
-	private 且丂丅丑上丙丙丗丙 专丗丁专丑丒三丗上; //Field offset: 0x80
+	private bool 丌业不丌丗下上丑丐; //Field offset: 0x78
+	private 且不丑丗丈七丒丐丙 且一专丛丗丌业且丟; //Field offset: 0x80
 
-	internal static event Action<GMHFastBattleEntityView> 三丒丝丂不丆丑世业
+	internal static event Action<GMHFastBattleEntityView> 东丄丐丈丑丈丄丙丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -25,50 +25,50 @@ internal sealed class GMHFastBattleEntityView : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal bool 与丈下丌丏丁不丅丟
+	internal bool 三丐不丂下丐丒丒丕
+	{
+		internal get { } //Length: 31
+	}
+
+	internal bool 丒专丄丈丐丝东下且
 	{
 		internal get { } //Length: 27
 	}
 
-	internal 且丂丅丑上丙丙丗丙 丗丗丟且丙万与丕丄
+	internal 且不丑丗丈七丒丐丙 丒业丌东丒上丑丑三
 	{
 		internal get { } //Length: 8
 	}
 
-	internal bool 丞丆下丗丅丗丙业丈
+	internal bool 业丏丑三与丁东与且
 	{
 		internal get { } //Length: 5
-	}
-
-	internal bool 丞业不丂丐丅丆丁丝
-	{
-		internal get { } //Length: 31
 	}
 
 	public GMHFastBattleEntityView() { }
 
 	public void U_ToggleSelection() { }
 
-	internal 且丂丅丑上丙丙丗丙 一丈丂丆上业业且万() { }
+	internal bool 七丙丞且七丁专丟丑() { }
 
 	[CompilerGenerated]
-	internal static void 一业丄丌丞三万东丁(Action<GMHFastBattleEntityView> 丞丟丟上七丗不下丐) { }
+	internal static void 下丂且丈丛丞丑且丙(Action<GMHFastBattleEntityView> 丞丟丙丅下万丒丙七) { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丌专丙丙不世丈丘丂() { }
 
 	[CompilerGenerated]
-	internal static void 丌不丛东丌丂一世与(Action<GMHFastBattleEntityView> 丞丟丟上七丗不下丐) { }
+	internal static void 与丈一不万丂丞不东(Action<GMHFastBattleEntityView> 丞丟丙丅下万丒丙七) { }
 
-	internal void 不专东丒丕丈一与丅(bool 丞丟丟上七丗不下丐) { }
+	internal bool 与上丅丈丕万丅丐丁() { }
 
-	internal bool 丏丝业丆丐丙丕世专() { }
+	internal bool 丐一世丁丟丏丌且丝() { }
 
-	internal bool 丕丁丐业业不丐东丟() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 世万丞世下丐丄业丙() { }
+	internal 且不丑丗丈七丒丐丙 且丕丙丈丈丈丗丞下() { }
 
-	internal void 丙一丈丞上万丑业丝(且丂丅丑上丙丙丗丙 丁七丝丌丞三丕七丏) { }
+	internal void 世丅专与且万丌丗七(且不丑丗丈七丒丐丙 丂丑三下万三世丟世) { }
 
-	internal bool 业丂丑丑且不丂丝丁() { }
+	internal void 世丞丈丁丛七丘上丅(bool 丞丟丙丅下万丒丙七) { }
 
 }

@@ -13,14 +13,14 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"TimeLeftInMatch"sv, "field"sv, "waitLabel"sv, "public GameObject waitLabel; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"TimeLeftInMatch"sv, "field"sv, "waitOpponents"sv, "public GameObject waitOpponents; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"TimeLeftInMatch"sv, "field"sv, "timeToStartLabel"sv, "public UILabel timeToStartLabel; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"TimeLeftInMatch"sv, "field"sv, "丆业丌丌丑丝丈丏业"sv, "private float 丆业丌丌丑丝丈丏业; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"TimeLeftInMatch"sv, "field"sv, "丏丏丘丁丄丂丄且丅"sv, "private bool 丏丏丘丁丄丂丄且丅; //Field offset: 0x44"sv, ""sv, 10, 68},
+    {"TimeLeftInMatch"sv, "field"sv, "丏三丞丏丞丞丒三丙"sv, "private float 丏三丞丏丞丞丒三丙; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"TimeLeftInMatch"sv, "field"sv, "丆丑不丒丝丆丂丒不"sv, "private bool 丆丑不丒丝丆丂丒不; //Field offset: 0x44"sv, ""sv, 10, 68},
     {"TimeLeftInMatch"sv, "method"sv, "TimeLeftInMatch"sv, "public TimeLeftInMatch() { }"sv, ""sv, 12, -1},
     {"TimeLeftInMatch"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 14, -1},
     {"TimeLeftInMatch"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"TimeLeftInMatch"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
     {"TimeLeftInMatch"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"TimeLeftInMatch"sv, "method"sv, "七丑一与万丄丐万业"sv, "private void 七丑一与万丄丐万业() { }"sv, ""sv, 22, -1},
-    {"TimeLeftInMatch"sv, "method"sv, "不丐东世三丗丟业丞"sv, "internal static bool 不丐东世三丗丟业丞() { }"sv, ""sv, 24, -1},
+    {"TimeLeftInMatch"sv, "method"sv, "丌丌上丐与丝丝丗专"sv, "private void 丌丌上丐与丝丝丗专() { }"sv, ""sv, 22, -1},
+    {"TimeLeftInMatch"sv, "method"sv, "丐丙丄丏丑上与丝丘"sv, "internal static bool 丐丙丄丏丑上与丝丘() { }"sv, ""sv, 24, -1},
 }};
 }

@@ -13,16 +13,16 @@ public class NJGMapZone : MonoBehaviour
 	public bool generateOnTrigger; //Field offset: 0x3C
 	[SerializeField]
 	private SphereCollider mCollider; //Field offset: 0x40
-	private NJGMapBase 东丂三丑不东一丛丙; //Field offset: 0x48
+	private NJGMapBase 丐且丈丑丏丌专丂不; //Field offset: 0x48
 
-	public Color 下三东上丆三丘丟丈
-	{
-		 get { } //Length: 167
-	}
-
-	public SphereCollider 东丑丞丁东万丒不丏
+	public SphereCollider 丘东万万丆丒丏丞丆
 	{
 		 get { } //Length: 243
+	}
+
+	public Color 丘东专丑七丗丌业世
+	{
+		 get { } //Length: 167
 	}
 
 	private static NJGMapZone() { }
@@ -39,6 +39,6 @@ public class NJGMapZone : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnTriggerEnter(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }
 
 }

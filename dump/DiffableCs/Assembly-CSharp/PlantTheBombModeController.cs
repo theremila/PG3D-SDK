@@ -4,11 +4,11 @@ internal sealed class PlantTheBombModeController : OnlineModeController
 {
 	[SerializeField]
 	internal ModeStartCondition startCondition; //Field offset: 0x320
-	private string 东丑三丐丆丅丒丏且; //Field offset: 0x328
-	private string 丐丆丂世丄丘下丁丞; //Field offset: 0x330
-	private string 一丌丒下七丙且丘七; //Field offset: 0x338
-	internal Action 丕丅七七丗丐丂与东; //Field offset: 0x340
-	private bool 丘丐七丐七丟丑丅丅; //Field offset: 0x348
+	private string 丞七业下世丙丞丛不; //Field offset: 0x328
+	private string 一且丒丙丂东三不不; //Field offset: 0x330
+	private string 丝丅丛丐丕东丅不万; //Field offset: 0x338
+	internal Action 丒下丆丈丆三丒丑业; //Field offset: 0x340
+	private bool 七丛上丂业上丞业丒; //Field offset: 0x348
 
 	public PlantTheBombModeController() { }
 
@@ -20,36 +20,36 @@ internal sealed class PlantTheBombModeController : OnlineModeController
 
 	public void StartNewRound() { }
 
-	protected virtual 业丒丐且不丏且一万 一丑丅与不世一丘丞(丁七丁丌丛丒丛丑丒 丐丈丗丗丟丟三丅丌) { }
+	private void 一丁丆丆丒丝丗不丄() { }
 
-	internal virtual bool 一丑丏七丛丑业丏丑(丗丙下业丄与丄专丈 丗丁丈丒丕三丗东丅) { }
+	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
 
-	private void 万丟丐丐丈七丐丆七() { }
+	private void 七世丌丏且万专丞且() { }
 
-	internal void 丈丅丛专丗丄丘丞业() { }
+	internal void 丆专丏丛丅丁万丕下() { }
 
-	internal virtual void 三丄丐下丑丒三业丂() { }
+	internal virtual void 三上三丛丂丛丂专丟() { }
 
-	protected virtual void 不丏丐业丄丈专丏丌(bool 万丁丝丝丄且丆不业) { }
+	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
 
-	internal void 不东丑丟丁万丏一丈() { }
+	internal void 丌丘上且丒且丛丂丟() { }
 
-	internal virtual bool 丐不丄丅七万东三丆() { }
+	internal virtual bool 不丌丗丙下东丗丄丒() { }
 
-	internal void 丑丕且丈丛丙丙丟丘() { }
+	internal virtual bool 丐丛丈万丙丅七丏丝() { }
 
-	protected virtual void 丑丙且丏丐丘丟三七() { }
+	internal void 且丟下丘专丘丐丕不() { }
 
-	internal virtual void 丗世丒七丛丆丒丂丄() { }
+	protected virtual void 丕丝丒七丝丗东业专() { }
 
-	internal void 丗业万丕专丟专丁上() { }
+	internal virtual bool 丝上下丁丞丐与东丑(丂七丗下与丌丌万丌 丒丕三丗七且丑丄且) { }
 
-	internal void 世丏一丄丁丈不丄万() { }
+	internal void 丝上下专丆丅丙世丘() { }
 
-	private void 东丈世不与丁专东丗() { }
+	internal void 丞丘丛专七丑丒丁丂() { }
 
-	internal void 丝与丏丈不丅万万丁() { }
+	internal virtual void 丟上丝丛丗业丁下丌() { }
 
-	internal virtual bool 丟业丒丒丌丗丈且丗() { }
+	internal void 丟世丂丒不丘上丟万() { }
 
 }

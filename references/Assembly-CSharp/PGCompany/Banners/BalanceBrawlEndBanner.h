@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_2080afdd11491bd66f54 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Banners/BalanceBrawlEndBanner.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
-    {"PGCompany.Banners"sv, "class"sv, "BalanceBrawlEndBanner"sv, "public class BalanceBrawlEndBanner : BannerWindow, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {"PGCompany.Banners"sv, "class"sv, "BalanceBrawlEndBanner"sv, "public class BalanceBrawlEndBanner : BannerWindow, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "field"sv, "<>9__3_0"sv, "public static Action<丂下丆业丟且与专丈> <>9__3_0; //Field offset: 0x8"sv, ""sv, 9, 8},
-    {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Action<丂下丆业丟且与专丈> <>9__4_0; //Field offset: 0x10"sv, ""sv, 10, 16},
+    {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "field"sv, "<>9__3_0"sv, "public static Action<丗丗丒丕丕丑七丁丙> <>9__3_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Action<丗丗丒丕丕丑七丁丙> <>9__4_0; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "method"sv, "丒丈丙丕丟丟丅丌丁"sv, "internal void 丒丈丙丕丟丟丅丌丁(丂下丆业丟且与专丈 fetched) { }"sv, ""sv, 16, -1},
-    {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "method"sv, "且下丒丁丅丑丛专业"sv, "internal void 且下丒丁丅丑丛专业(丂下丆业丟且与专丈 fetched) { }"sv, ""sv, 18, -1},
-    {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "field"sv, "丐丟丕上上东丛三丄"sv, "private static 丂下丆业丟且与专丈 丐丟丕上上东丛三丄; //Field offset: 0x0"sv, "[CanBeNull]"sv, 23, 0},
+    {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "method"sv, "丅业一上与丙丘万丈"sv, "internal void 丅业一上与丙丘万丈(丗丗丒丕丕丑七丁丙 fetched) { }"sv, ""sv, 16, -1},
+    {"PGCompany.Banners.BalanceBrawlEndBanner.<>c"sv, "method"sv, "丛丄丛业丝与万一丐"sv, "internal void 丛丄丛业丝与万一丐(丗丗丒丕丕丑七丁丙 fetched) { }"sv, ""sv, 18, -1},
+    {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "field"sv, "丒东丆且不丆不丟丞"sv, "private static 丗丗丒丕丕丑七丁丙 丒东丆且不丆不丟丞; //Field offset: 0x0"sv, "[CanBeNull]"sv, 23, 0},
     {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 25, 416},
     {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "field"sv, "_checkUntakenReward"sv, "private bool _checkUntakenReward; //Field offset: 0x1A8"sv, "[SerializeField] [Tooltip(\"Проверять сначала награду а не завершение лидерборда\")]"sv, 28, 424},
     {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "method"sv, "BalanceBrawlEndBanner"sv, "public BalanceBrawlEndBanner() { }"sv, ""sv, 30, -1},
@@ -30,6 +30,6 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 44, -1},
     {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 46, -1},
     {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "method"sv, "U_CollectRewards"sv, "public void U_CollectRewards() { }"sv, ""sv, 48, -1},
-    {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "method"sv, "丗世三丗世丝东丕不"sv, "private bool 丗世三丗世丝东丕不() { }"sv, ""sv, 50, -1},
+    {"PGCompany.Banners.BalanceBrawlEndBanner"sv, "method"sv, "丝丐丒丈专且业丘丑"sv, "private bool 丝丐丒丈专且业丘丑() { }"sv, ""sv, 50, -1},
 }};
 }

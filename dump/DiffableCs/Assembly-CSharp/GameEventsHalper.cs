@@ -5,8 +5,8 @@ public class GameEventsHalper : ScriptableObject
 {
 	public class AnimationSettings
 	{
-		[Header("Roulettes")]
 		[Header("Dice")]
+		[Header("Roulettes")]
 		[SerializeField]
 		[Space(10)]
 		internal float diceStep; //Field offset: 0x10
@@ -78,50 +78,52 @@ public class GameEventsHalper : ScriptableObject
 
 	internal static GameEventsHalper get_Instance() { }
 
-	internal static string 一丌世一丂丂丁丏下(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一) { }
+	internal static void 丁专世丑业一专万丕(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒, Color 丘东专丑七丗丌业世) { }
 
-	internal static string 一丌世一丂丂丁丏下(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, string 丐下丄丆丏世丁一一) { }
+	internal static Texture 丂万丁丅万丑且丂丂(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
 
-	internal static Material 一丏丏丈且上丈东丆(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一) { }
+	internal static Texture 丂万丁丅万丑且丂丂(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
 
-	internal static Material 一丏丏丈且上丈东丆(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, string 丐下丄丆丏世丁一一) { }
+	internal static T 丂丗丌丙丗万丝上上(string 丄丁丛七丟丛丗丄丄, string 丞七专万丞丐一三丒, bool 丅丂一丈七不丞丆丟 = false) { }
 
-	internal static void 丂丐世不丂丟一且世(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一, Color 下三东上丆三丘丟丈) { }
+	internal static Color 七丛丝下丕丐七七丑(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
 
-	internal static Color 丄丈丟万且一且丅三(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一) { }
+	internal static Color 七丛丝下丕丐七七丑(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
 
-	internal static Color 丄丈丟万且一且丅三(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, string 丐下丄丆丏世丁一一) { }
+	public static EventGuiSettings 丅丑丂丛丑丒业万丂(string 丙丝不一且一七下丈) { }
 
-	public static void 丄业丛丅丘业丄与丗() { }
+	internal static string 丆专业东东丒与丞丈(string 丞七专万丞丐一三丒) { }
 
-	public static EventGuiSettings 丅上丂丂东丘丄下东(string 上三丗业丟上丆三丌) { }
+	internal static Material 丏丟丛丙丈万万丝万(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
 
-	internal static void 丈丆丘万丏丝丕世三(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一, string 丏丄东东丈世丒业丒) { }
+	internal static Material 丏丟丛丙丈万万丝万(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
 
-	internal static void 下世与专不丘东三丅(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一, string 不丟丅上丒丄丛丐丆) { }
+	internal static void 丑万与丙七万东一上(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒, string 丕东丟专且丁丒丁丑) { }
 
-	internal static T 与丗丈丑丛专专一丕(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一) { }
+	internal static void 丑业丒且三丞丟丈丌(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒, string 丗上与丕丘丌七丕丐) { }
 
-	internal static Texture 丏丘且丟上丗丗丕丄(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, string 丐下丄丆丏世丁一一) { }
+	internal static T 专丝业丄丂丟丟丒三(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
 
-	internal static Texture 丏丘且丟上丗丗丕丄(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一) { }
+	internal static string 且丑丞专丞专丄下丛(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
 
-	internal static string 丑业丞丘与丙丅丘丑(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, string 丐下丄丆丏世丁一一) { }
+	internal static string 且丑丞专丞专丄下丛(丈丄丁丟不不丐万丝 丗丙世丗万东丌丈丆, string 丞七专万丞丐一三丒) { }
 
-	internal static string 丒业与丕业万丛丑丆(GameEventType 上丂下丄丁且丄丈东) { }
+	internal static void 丕丛丞三与丄七丝丐(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒, string 丘丐且专业万丙丑丈) { }
 
-	internal static string 丒业与丕业万丛丑丆(丘丌丑专七专七世丈 丘下丘丘一上丌且丕) { }
+	internal static string 业丌上丙下上丞专下(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
 
-	internal static T 专丝不丆一三世丁下(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, string 丐下丄丆丏世丁一一, Transform 三业丆丁丞下丒丌万, bool 丒与丐丐丁不丁且东) { }
+	internal static string 业丌上丙下上丞专下(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
 
-	internal static T 专丝不丆一三世丁下(string 丕丁丞丐丛丛且丒与, string 丐下丄丆丏世丁一一, Transform 三业丆丁丞下丒丌万, bool 丒与丐丐丁不丁且东) { }
+	public static void 东七丂丅丕丂三业丑() { }
 
-	internal static string 丗丘丕丞丞丆丒丄丕(string 丄丏且三丘一丛丁丄, string 丐下丄丆丏世丁一一) { }
+	internal static string 东丄丄丏丕丕东丐丟(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
 
-	internal static T 且丑东与丂丁丛丂丂(string 丄丏且三丘一丛丁丄, string 丐下丄丆丏世丁一一, bool 丏丄丂上丒丅下世三 = false) { }
+	internal static string 东丄丄丏丕丕东丐丟(GameEventType 世下丘东专丏丏业与) { }
 
-	internal static string 且丘丐下丗丘丏丏丘(string 丐下丄丆丏世丁一一) { }
+	internal static T 丝丅丞东丁东且下丅(string 丒丝上世丝且三三丗, string 丞七专万丞丐一三丒, Transform 不丘丗世丛丗丈不丏, bool 丘专不丌丘丑丘丄且) { }
 
-	internal static void 丙上丆东三业丑丄业(string 上三丗业丟上丆三丌, string 丐下丄丆丏世丁一一, string 三一丕丐丞与丈丕三) { }
+	internal static T 丝丅丞东丁东且下丅(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒, Transform 不丘丗世丛丗丈不丏, bool 丘专不丌丘丑丘丄且) { }
+
+	internal static string 丞丌丑丛丞七丂丝丞(string 丄丁丛七丟丛丗丄丄, string 丞七专万丞丐一三丒) { }
 
 }

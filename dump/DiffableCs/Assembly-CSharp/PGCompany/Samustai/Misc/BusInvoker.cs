@@ -5,6 +5,6 @@ public class BusInvoker : PGBehaviour
 
 	public BusInvoker() { }
 
-	public void Invoke(string 丟丝万丏丟丑丈丗业) { }
+	public void Invoke(string 三丄丛丛丌丂三丂丏) { }
 
 }

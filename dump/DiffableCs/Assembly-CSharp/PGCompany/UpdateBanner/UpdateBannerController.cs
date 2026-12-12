@@ -6,35 +6,35 @@ internal sealed class UpdateBannerController : BannerWindow
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丘与丒丌丌与且丘丄, Boolean> <>9__7_0; //Field offset: 0x8
+		public static Func<丛丌与下世东丌一不, Boolean> <>9__7_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 一丕丗丁三上丑丙丒(丘与丒丌丌与且丘丄 x) { }
+		internal bool 七丙三专专丙丘丗上(丛丌与下世东丌一不 x) { }
 
 	}
 
-	private static 丘与丒丌丌与且丘丄 丞七下丂世丕下与一; //Field offset: 0x0
-	private static bool 下与丂专丏丗丞下不; //Field offset: 0x8
-	private static bool 专专丅丙七上丈丗丈; //Field offset: 0x9
+	private static 丛丌与下世东丌一不 且丟下丝上丈一且丛; //Field offset: 0x0
+	private static bool 万东丄业丞丄丘三丙; //Field offset: 0x8
+	private static bool 丘丕且世丛七丂丗丕; //Field offset: 0x9
 	[CompilerGenerated]
-	private static bool <丛东丄丌丒一三万丑>k__BackingField; //Field offset: 0xA
+	private static bool <丐三丂丘丐丟丛世丏>k__BackingField; //Field offset: 0xA
 	[SerializeField]
 	private UpdateBannerView _view; //Field offset: 0x1A0
 
-	internal static bool 丅且丝丆丈与丘东下
+	internal static bool 丆不丕丄七丕专下丗
 	{
 		internal get { } //Length: 1309
 	}
 
-	internal static bool 且丄丆上丌丁东上丕
+	internal static bool 上丏丝世丁丙三丝专
 	{
 		internal get { } //Length: 503
 	}
 
-	internal static bool 丛专丐丏丙丈世七丁
+	internal static bool 丟万万丒丑丅三丕丝
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -48,22 +48,22 @@ internal sealed class UpdateBannerController : BannerWindow
 
 	public virtual void Show() { }
 
-	private void 万丁丂业丈业丟丟下() { }
+	private void 丅万丐丒专丌丒世丐() { }
+
+	private static void 不丈丕丅三丞丆丝丞(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+
+	private void 与丝丈与丕丌丙下丈() { }
+
+	internal static bool 丏丂丆丅业丅丐专丆() { }
 
 	[CompilerGenerated]
-	internal static void 上丕与丐下丏不下丆(bool 丞丟丟上七丗不下丐) { }
-
-	private void 丌丏业一丑与丈且丅(下丁且丛丑一丞丕不 与丝不丂世七东与万) { }
-
-	private static void 丏丂丞三下丙丌丛丕(object 丂且一丙丅丄丆丕下, 一丏丏丈东丒且上丂 三丆专丒丆丙丗丕上) { }
+	internal static bool 丒业与下七丅丈七丄() { }
 
 	[CompilerGenerated]
-	internal static bool 丑丈丗丅不丞丕业丕() { }
+	internal static void 且丗七丛下与丝东下(bool 丞丟丙丅下万丒丙七) { }
 
-	internal static bool 专世不丌丙不上丏与() { }
+	internal static bool 丘不丂与三丕丅业与() { }
 
-	private void 且丝东世丑丞丛上丑() { }
-
-	internal static bool 东丈且专万万丞丛丏() { }
+	private void 丟上业丌丕一丌三丈(丅丌丅专丝丂丐丏一 一万丞东丈丆丗丗万) { }
 
 }

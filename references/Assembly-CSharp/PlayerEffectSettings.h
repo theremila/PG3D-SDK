@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PlayerEffectSettings
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "struct"sv, "PlayerEffectSettings"sv, "internal struct PlayerEffectSettings"sv, ""sv, 3, -1},
     {"PlayerEffectSettings"sv, "field"sv, "idEffect"sv, "internal string idEffect; //Field offset: 0x0"sv, "[SerializeField]"sv, 6, 0},
-    {"PlayerEffectSettings"sv, "field"sv, "playerEffects"sv, "internal 丒丏三七业丈上丗丒 playerEffects; //Field offset: 0x8"sv, "[SerializeField]"sv, 8, 8},
+    {"PlayerEffectSettings"sv, "field"sv, "playerEffects"sv, "internal 丞丄丁丏下丒丕一一 playerEffects; //Field offset: 0x8"sv, "[SerializeField]"sv, 8, 8},
     {"PlayerEffectSettings"sv, "field"sv, "factor"sv, "internal float factor; //Field offset: 0xC"sv, "[SerializeField]"sv, 10, 12},
     {"PlayerEffectSettings"sv, "field"sv, "additionalFactor"sv, "internal float additionalFactor; //Field offset: 0x10"sv, "[SerializeField]"sv, 12, 16},
     {"PlayerEffectSettings"sv, "field"sv, "arrayId"sv, "internal Int32[] arrayId; //Field offset: 0x18"sv, "[SerializeField]"sv, 14, 24},

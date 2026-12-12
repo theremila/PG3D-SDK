@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CapturedPointConditionEndRound.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "CapturedPointConditionEndRound"sv, "internal sealed class CapturedPointConditionEndRound : BaseConditionEndRound"sv, ""sv, 3, -1},
-    {"CapturedPointConditionEndRound"sv, "field"sv, "丞丗丄丕丂七下丄一"sv, "private AltarePoint 丞丗丄丕丂七下丄一; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"CapturedPointConditionEndRound"sv, "field"sv, "世丏丆世丗一且与丐"sv, "private AltarePoint 世丏丆世丗一且与丐; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"CapturedPointConditionEndRound"sv, "method"sv, "CapturedPointConditionEndRound"sv, "public CapturedPointConditionEndRound() { }"sv, ""sv, 7, -1},
     {"CapturedPointConditionEndRound"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 9, -1},
-    {"CapturedPointConditionEndRound"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal virtual void 不丆与丅丟丑七下丝(Object[] 一万丒下丑丕丗丙丙) { }"sv, ""sv, 11, -1},
-    {"CapturedPointConditionEndRound"sv, "method"sv, "丏丘丁丅专丄丑且丕"sv, "private void 丏丘丁丅专丄丑且丕(float 丟不丐三且丒且丙丕) { }"sv, ""sv, 13, -1},
-    {"CapturedPointConditionEndRound"sv, "method"sv, "且不丆丒丑一丑下丞"sv, "internal virtual void 且不丆丒丑一丑下丞() { }"sv, ""sv, 15, -1},
-    {"CapturedPointConditionEndRound"sv, "method"sv, "丘且专与丑丐丗业丏"sv, "internal virtual void 丘且专与丑丐丗业丏() { }"sv, ""sv, 17, -1},
+    {"CapturedPointConditionEndRound"sv, "method"sv, "万丕万与丙丄业东一"sv, "private void 万丕万与丙丄业东一(float 上丅丟丂丌东丛下丝) { }"sv, ""sv, 11, -1},
+    {"CapturedPointConditionEndRound"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }"sv, ""sv, 13, -1},
+    {"CapturedPointConditionEndRound"sv, "method"sv, "三丛丑丈丘世专丈下"sv, "internal virtual void 三丛丑丈丘世专丈下() { }"sv, ""sv, 15, -1},
+    {"CapturedPointConditionEndRound"sv, "method"sv, "丝丝丙万一丏丛丁世"sv, "internal virtual void 丝丝丙万一丏丛丁世() { }"sv, ""sv, 17, -1},
 }};
 }

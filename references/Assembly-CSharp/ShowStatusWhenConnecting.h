@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"ShowStatusWhenConnecting"sv, "field"sv, "Skin"sv, "public GUISkin Skin; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ShowStatusWhenConnecting"sv, "method"sv, "ShowStatusWhenConnecting"sv, "public ShowStatusWhenConnecting() { }"sv, ""sv, 7, -1},
     {"ShowStatusWhenConnecting"sv, "method"sv, "OnGUI"sv, "private void OnGUI() { }"sv, ""sv, 9, -1},
-    {"ShowStatusWhenConnecting"sv, "method"sv, "丐丞丒丏东七丘东不"sv, "private string 丐丞丒丏东七丘东不() { }"sv, ""sv, 11, -1},
+    {"ShowStatusWhenConnecting"sv, "method"sv, "上上东丙丅世三丕丞"sv, "private string 上上东丙丅世三丕丞() { }"sv, ""sv, 11, -1},
 }};
 }

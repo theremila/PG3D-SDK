@@ -10,14 +10,14 @@ internal sealed class RewardItemStackUI : PGBehaviour
 	private UILabel countLabel; //Field offset: 0x60
 	[SerializeField]
 	private MiniPoolMonoBehaviour miniPool; //Field offset: 0x68
-	private List<ItemRewardView> 东丙三丈上丞七七一; //Field offset: 0x70
+	private List<ItemRewardView> 丗丕一丘丏丙丕丛一; //Field offset: 0x70
 
 	public RewardItemStackUI() { }
 
-	private void 丑丗丞丙七丒丕丘且(int 且丌丑丟丟一世不丙) { }
+	internal void 丒丅七三丅专丆业丞(不丟丄三丞丑丛丏丘 丌丐丈丅丏丌丆丙丟) { }
 
-	internal void 专丛与丝七东丛不一() { }
+	internal void 专丞丁东与专不丄丏() { }
 
-	internal void 丙丟业丆万一世一丁(丁丁专丙丐东与丛丅 丐不丄业丛丆丂东世) { }
+	private void 丞丄丙东世丐且丞丘(int 丗丟世下不不丂丄丁) { }
 
 }

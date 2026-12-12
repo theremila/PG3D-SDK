@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"RespawnWindow_Healthbar"sv, "field"sv, "healthIcon"sv, "public GameObject healthIcon; //Field offset: 0x50"sv, ""sv, 11, 80},
     {"RespawnWindow_Healthbar"sv, "field"sv, "healthTable"sv, "public UITable healthTable; //Field offset: 0x58"sv, ""sv, 12, 88},
     {"RespawnWindow_Healthbar"sv, "method"sv, "RespawnWindow_Healthbar"sv, "public RespawnWindow_Healthbar() { }"sv, ""sv, 14, -1},
-    {"RespawnWindow_Healthbar"sv, "method"sv, "丗丕丌丄下丞不一且"sv, "internal void 丗丕丌丄下丞不一且(万专不丅七丂丁下丈 丝一世世丐上丘丌丛) { }"sv, ""sv, 16, -1},
-    {"RespawnWindow_Healthbar"sv, "method"sv, "且丄万业丘专与一丗"sv, "internal void 且丄万业丘专与一丗(Player_move_c 丝丆丈丌丟丄丑下丌) { }"sv, ""sv, 18, -1},
-    {"RespawnWindow_Healthbar"sv, "method"sv, "业丁丞上丅丕专三丄"sv, "internal void 业丁丞上丅丕专三丄(float 且丟七丆三世世丐丟, float 丏丅丒丌丗七下一且, float 且万不丝丈丄丐丄不, float 丏世万丅丛丕七丛世) { }"sv, ""sv, 20, -1},
+    {"RespawnWindow_Healthbar"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(float 丞丝一上丆丌丞下上, float 业一且三丗丅丙丈不, float 丝业丁丕且丈丞上丆, float 丛丒丐三丌丒丒丄丘) { }"sv, ""sv, 16, -1},
+    {"RespawnWindow_Healthbar"sv, "method"sv, "丛东丄不丄下丗丂丈"sv, "internal void 丛东丄不丄下丗丂丈(Player_move_c 一丐丈世丐世丙丙一) { }"sv, ""sv, 18, -1},
+    {"RespawnWindow_Healthbar"sv, "method"sv, "丞丐丁丅丙三丒丌丘"sv, "internal void 丞丐丁丅丙三丒丌丘(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }"sv, ""sv, 20, -1},
 }};
 }

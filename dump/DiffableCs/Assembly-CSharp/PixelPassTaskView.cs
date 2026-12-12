@@ -3,7 +3,7 @@
 internal sealed class PixelPassTaskView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丈与且下下东丒丗万; //Field offset: 0x50
+	private Action 业丅丞丗丁三丑三丗; //Field offset: 0x50
 	[SerializeField]
 	private UISprite icon; //Field offset: 0x58
 	[SerializeField]
@@ -64,10 +64,10 @@ internal sealed class PixelPassTaskView : PGBehaviour
 	private GameObject notificationGO; //Field offset: 0x138
 	[SerializeField]
 	private GuiApplyersGroup _guiApplyersGroup; //Field offset: 0x140
-	private Transform 丁丆丐下丒丟丏丆东; //Field offset: 0x148
-	private 丐丝丐丂一不丌丐丏 丝不丌业东三且丏丕; //Field offset: 0x150
+	private Transform 丌丒不业世丝丛万丟; //Field offset: 0x148
+	private 丞丁丙专东丌丟丕业 丒丙丁世丈一不世专; //Field offset: 0x150
 
-	internal event Action 丈与且下下东丒丗万
+	internal event Action 业丅丞丗丁三丑三丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -75,7 +75,7 @@ internal sealed class PixelPassTaskView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 丐丝丐丂一不丌丐丏 丗丟与丞业一上万丁
+	internal 丞丁丙专东丌丟丕业 下丛与丝丈与丑丅丙
 	{
 		internal get { } //Length: 8
 	}
@@ -96,32 +96,32 @@ internal sealed class PixelPassTaskView : PGBehaviour
 
 	public void U_Transition() { }
 
-	private void 一丌世不丟不下丌丂(丂丟丟一七丄丌且丘 一专丂丏丝丞与不丐) { }
+	internal void 一东丞下三万丈丕丗() { }
 
-	internal void 丁丝丏世上丝丌丕万() { }
+	private void 丁万丁丁丈不丘七专(丈丆丒丑丅下丁丝丛 丅丙与丈专丑丅丝业) { }
 
-	internal 丐丝丐丂一不丌丐丏 丂丅业且东丆与丑丘() { }
-
-	private void 丅一丌丈丅丗一业丏(丝万丗丆丂丐丂丏丟 上东丄世丂丁七丈丝) { }
-
-	private void 丆且丁一丆与业与专() { }
-
-	private void 三丄丕丟丕三业丞丝() { }
-
-	private void 丏上丑丁丈丛丅七丒(丐丝丐丂一不丌丐丏 一专丂丏丝丞与不丐) { }
-
-	internal void 丐丞丑丒丕丌丐不与() { }
-
-	private void 丗丘三丂丑且万一与(丂丟丟一七丄丌且丘 一专丂丏丝丞与不丐, bool 丞丟丟上七丗不下丐) { }
+	private void 七七丕七业丄一丘丛() { }
 
 	[CompilerGenerated]
-	internal void 世三丐且丁三丏七东(Action 丞丟丟上七丗不下丐) { }
+	internal void 万一上丏世丕丑与丆(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丘丂丏丒丗丕丘丕丁() { }
+	internal void 丈丑一一东丛与丒丄() { }
 
-	internal void 丙一丈丞上万丑业丝(丐丝丐丂一不丌丐丏 一专丂丏丝丞与不丐, Transform 丏不三丘与丗且丞丂 = null) { }
+	private void 上丝丄丏下丝丁丝三(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐) { }
+
+	private void 下丈丈上且丒丒丑丒(丞丁丙专东丌丟丕业 丒丘丙丘丏丒丕丒丐) { }
+
+	private void 丒丁万丄与丕一专丆() { }
+
+	internal 丞丁丙专东丌丟丕业 专下东丝东万与丏丂() { }
 
 	[CompilerGenerated]
-	internal void 丞专专丏且与丄专丙(Action 丞丟丟上七丗不下丐) { }
+	internal void 丗万三且专丄丛丄专(Action 丞丟丙丅下万丒丙七) { }
+
+	internal void 世丅专与且万丌丗七(丞丁丙专东丌丟丕业 丒丘丙丘丏丒丕丒丐, Transform 业丂世丂不与丞东丝 = null) { }
+
+	internal void 丙丒丝丕丙业业丞丑() { }
+
+	private void 业一丙丅丟丝东丑世(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐, bool 丞丟丙丅下万丒丙七) { }
 
 }

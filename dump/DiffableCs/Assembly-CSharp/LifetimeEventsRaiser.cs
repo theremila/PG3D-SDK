@@ -2,21 +2,13 @@
 
 internal sealed class LifetimeEventsRaiser : MonoBehaviour
 {
-	private static LifetimeEventsRaiser 丝丞丛丆东丐且丌丌; //Field offset: 0x0
+	private static LifetimeEventsRaiser 丞丞丂丏七丛丝世丘; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<Boolean> 丈丐丕丆丟丝丑七丏; //Field offset: 0x20
+	private Action<Boolean> 一东丈丈丈丟七且丐; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 丅万一丘世丘丒三与; //Field offset: 0x28
+	private Action 丘与丛世丄丂世世一; //Field offset: 0x28
 
-	internal event Action 丅万一丘世丘丒三与
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
-	internal event Action<Boolean> 丈丐丕丆丟丝丑七丏
+	internal event Action<Boolean> 一东丈丈丈丟七且丐
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -24,7 +16,15 @@ internal sealed class LifetimeEventsRaiser : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal static LifetimeEventsRaiser 丒丘丆丒丟丕万东东
+	internal event Action 丘与丛世丄丂世世一
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 158
+		[CompilerGenerated]
+		internal remove { } //Length: 158
+	}
+
+	internal static LifetimeEventsRaiser 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 500
 	}
@@ -33,22 +33,22 @@ internal sealed class LifetimeEventsRaiser : MonoBehaviour
 
 	public LifetimeEventsRaiser() { }
 
-	private void OnApplicationPause(bool 且丞且丄丂东一且丏) { }
+	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
 
 	private void OnApplicationQuit() { }
 
 	[CompilerGenerated]
-	internal void 丁世且丅丈丕丅丐丏(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	internal void 丅一丁丒丄东丝丛丆(Action 丞丟丙丅下万丒丙七) { }
+
+	internal static LifetimeEventsRaiser 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	internal void 七东上丌七与不丆东(Action 丞丟丟上七丗不下丐) { }
+	internal void 且丑丗且万丞丄下万(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丌丅丅丘丑丝丄世丞(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	internal void 且丒七丝丕丙丏与丏(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丐东丟业专丙丌丕业(Action 丞丟丟上七丗不下丐) { }
-
-	internal static LifetimeEventsRaiser 丑下与丕一丈丅丁丛() { }
+	internal void 丛丟丈一丈丞不丄丆(Action 丞丟丙丅下万丒丙七) { }
 
 }

@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EqqIndicator.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "EqqIndicator"sv, "public class EqqIndicator : MonoBehaviour"sv, ""sv, 3, -1},
-    {"EqqIndicator"sv, "field"sv, "丈丗丞一丐丆下丅世"sv, "private GameObject 丈丗丞一丐丆下丅世; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"EqqIndicator"sv, "field"sv, "丐丘与上七丐丄且丑"sv, "private GameObject 丐丘与上七丐丄且丑; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"EqqIndicator"sv, "method"sv, "EqqIndicator"sv, "public EqqIndicator() { }"sv, ""sv, 7, -1},
     {"EqqIndicator"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 9, -1},
     {"EqqIndicator"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},
-    {"EqqIndicator"sv, "method"sv, "东丂一丕丟丆不世丏"sv, "private void 东丂一丕丟丆不世丏() { }"sv, ""sv, 13, -1},
+    {"EqqIndicator"sv, "method"sv, "业丆东与丌且东丟万"sv, "private void 业丆东与丌且东丟万() { }"sv, ""sv, 13, -1},
 }};
 }

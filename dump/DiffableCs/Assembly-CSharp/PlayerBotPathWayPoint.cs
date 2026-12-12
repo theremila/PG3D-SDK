@@ -15,16 +15,16 @@ public class PlayerBotPathWayPoint : MonoBehaviour
 	internal List<PlayerBotPath> startedPaths; //Field offset: 0x30
 	[SerializeField]
 	internal List<PlayerBotPathWayPoint> reachableWayPoints; //Field offset: 0x38
-	private List<Vector3[]> 万丒丙七丅丐且一丂; //Field offset: 0x40
-	internal Transform 丌丙下丆业丒且一丄; //Field offset: 0x48
-	internal Color 丆丞丏丟丌与下丕丑; //Field offset: 0x50
-	private Color 丞丗万丄丌东下丗丐; //Field offset: 0x60
-	private Color 丁丘丂东世东丅万丈; //Field offset: 0x70
+	private List<Vector3[]> 丄万三专丞七一与东; //Field offset: 0x40
+	internal Transform 上专七万丂丅丑七丙; //Field offset: 0x48
+	internal Color 丘丕丘七丅东与不丐; //Field offset: 0x50
+	private Color 与丛丏丑丘丅丒业丆; //Field offset: 0x60
+	private Color 万丅丁丝丘业三世丑; //Field offset: 0x70
 
 	public PlayerBotPathWayPoint() { }
 
 	private void Awake() { }
 
-	public Vector3 randomPoint(float 三不丐丗丟业丑丄丌) { }
+	public Vector3 randomPoint(float 一丅与下丂世丞与丘) { }
 
 }

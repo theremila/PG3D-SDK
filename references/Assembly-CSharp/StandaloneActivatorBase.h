@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "StandaloneActivatorBase"sv, "public abstract class StandaloneActivatorBase : PGBehaviour"sv, ""sv, 3, -1},
     {"StandaloneActivatorBase"sv, "field"sv, "executeOnAwake"sv, "private bool executeOnAwake; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"StandaloneActivatorBase"sv, "field"sv, "isActiveOnStandalone"sv, "private bool isActiveOnStandalone; //Field offset: 0x51"sv, "[SerializeField]"sv, 8, 81},
-    {"StandaloneActivatorBase"sv, "property"sv, "且七下丏与与丈一下"sv, "public bool 且七下丏与与丈一下"sv, ""sv, 10, -1},
-    {"StandaloneActivatorBase.且七下丏与与丈一下"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 12, -1},
+    {"StandaloneActivatorBase"sv, "property"sv, "丂丞七不丝丘丞丌丝"sv, "public bool 丂丞七不丝丘丞丌丝"sv, ""sv, 10, -1},
+    {"StandaloneActivatorBase.丂丞七不丝丘丞丌丝"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 12, -1},
     {"StandaloneActivatorBase"sv, "method"sv, "StandaloneActivatorBase"sv, "protected StandaloneActivatorBase() { }"sv, ""sv, 15, -1},
     {"StandaloneActivatorBase"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"StandaloneActivatorBase"sv, "method"sv, "Execute"sv, "public void Execute() { }"sv, "[UsedImplicitly]"sv, 20, -1},
     {"StandaloneActivatorBase"sv, "method"sv, "get_IsStandalone"sv, "public bool get_IsStandalone() { }"sv, ""sv, 22, -1},
-    {"StandaloneActivatorBase"sv, "method"sv, "万丘丌丟不丛丛丑丂"sv, "protected abstract void 万丘丌丟不丛丛丑丂(bool 下丛万丄丈一丗丘丕) { }"sv, ""sv, 24, -1},
+    {"StandaloneActivatorBase"sv, "method"sv, "一丄丈且丐东不丅专"sv, "protected abstract void 一丄丈且丐东不丅专(bool 一丕丝且丌业丕不业) { }"sv, ""sv, 24, -1},
 }};
 }

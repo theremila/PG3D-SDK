@@ -12,15 +12,15 @@ public class FreeTicketsTimer : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丁丞丞丗丅世丛丌业(FreeTicketsTimer timer) { }
+		internal bool 丐丅丈丕丘七与下丒(FreeTicketsTimer timer) { }
 
 	}
 
-	private static List<FreeTicketsTimer> 不一丒丑且丝丑东丙; //Field offset: 0x0
+	private static List<FreeTicketsTimer> 丌业丐丄上专与业丏; //Field offset: 0x0
 	public List<UILabel> periodicalFreeTicketsTimerLabels; //Field offset: 0x20
 	public GameObject periodicalFreeTicketsTimer; //Field offset: 0x28
 
-	internal static bool 丞丆丕丘丂三丙丞丑
+	internal static bool 专业丆丘丑七丛三丟
 	{
 		internal get { } //Length: 436
 	}
@@ -35,8 +35,8 @@ public class FreeTicketsTimer : MonoBehaviour
 
 	private void Update() { }
 
-	private void 上专世丕丄专且丌丄() { }
+	internal static bool 丈丂丈世丁丏丄丞七() { }
 
-	internal static bool 丕丈丄东万一丛丑一() { }
+	private void 丘丈丟丒世业下丏丙() { }
 
 }

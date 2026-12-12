@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-internal sealed class GameEventGuiHandler : BannerWindow, 三一丈七东丆丙丟丞
+internal sealed class GameEventGuiHandler : BannerWindow, 丞且世东丟世万丒东
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,21 +12,21 @@ internal sealed class GameEventGuiHandler : BannerWindow, 三一丈七东丆丙�
 
 		public <>c() { }
 
-		internal void 东丆丁不不丁东专丌() { }
+		internal void 丄丅一丘丛丛丟丕丐() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<丘丌丑专七专七世丈> 丐丄一东丄丕与下七; //Field offset: 0x0
-	internal static string 丑丈丝丆丛丅丘丞七; //Field offset: 0x8
+	private static Action<丝丒七不丟丄丕下丄> 丞与丕丙上专不丗丗; //Field offset: 0x0
+	internal static string 上七丘丒世丘丕丝丟; //Field offset: 0x8
 	[CompilerGenerated]
-	private static GameEventGuiHandler <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x10
+	private static GameEventGuiHandler <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private static AbstractGameEventGui <下丙丞与丆丒丈丆世>k__BackingField; //Field offset: 0x18
-	private static bool 丛上丙一世丙不丘业; //Field offset: 0x20
-	private Action 丁东丟不丈且丐丌丝; //Field offset: 0x1A0
+	private static AbstractGameEventGui <丐丛丟丌丐业丟三丙>k__BackingField; //Field offset: 0x18
+	private static bool 丁丞丏丛丆下丁三万; //Field offset: 0x20
+	private Action 专丒丘上丂丐丛下专; //Field offset: 0x1A0
 
-	internal static event Action<丘丌丑专七专七世丈> 丐丄一东丄丕与下七
+	internal static event Action<丝丒七不丟丄丕下丄> 丞与丕丙上专不丗丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -34,17 +34,12 @@ internal sealed class GameEventGuiHandler : BannerWindow, 三一丈七东丆丙�
 		internal remove { } //Length: 215
 	}
 
-	internal static bool 丄丘丄丈一下专丕丕
-	{
-		internal get { } //Length: 249
-	}
-
-	internal static bool 上丐丗不万丆与丈丏
+	internal static bool 一丙下丑与丟东不丙
 	{
 		internal get { } //Length: 55
 	}
 
-	internal static AbstractGameEventGui 上丛不丐七专世丛七
+	internal static AbstractGameEventGui 丁丒七不丕世丟丅丞
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -52,12 +47,17 @@ internal sealed class GameEventGuiHandler : BannerWindow, 三一丈七东丆丙�
 		private set { } //Length: 86
 	}
 
-	private static GameEventGuiHandler 丒丘丆丒丟丕万东东
+	private static GameEventGuiHandler 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		private get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 86
+	}
+
+	internal static bool 丙丌丟丑不与丁上丐
+	{
+		internal get { } //Length: 249
 	}
 
 	public GameEventGuiHandler() { }
@@ -78,38 +78,38 @@ internal sealed class GameEventGuiHandler : BannerWindow, 三一丈七东丆丙�
 
 	public override void TurnOn() { }
 
-	internal static void 丂丝丕丝丂丕丅与丐(bool 丞丟丟上七丗不下丐) { }
+	[CompilerGenerated]
+	internal static AbstractGameEventGui 一上丑且丈万下三丗() { }
+
+	internal static bool 七七丈专丛丕下七丞() { }
+
+	internal static void 丆丅丌丞世专丁丂不(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static AbstractGameEventGui 丄丕丕丝东丂业丒万() { }
-
-	internal static void 万专上丆一专丒与世(string 上三丗业丟上丆三丌, Nullable<Vector3> 业不一丏且丞丐七一 = null, bool 业丙上东三丅丗万丄 = false, string 丌丘且三丏东七三丌 = "") { }
+	internal static void 万且三专丒丂世三三(Action<丝丒七不丟丄丕下丄> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 万丛丑丌丘丞丟丝丘(Action<丘丌丑专七专七世丈> 丞丟丟上七丗不下丐) { }
-
-	internal static void 丌丈七丁七不丟上上() { }
+	private static GameEventGuiHandler 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 与丂东丂专丒上专丑(AbstractGameEventGui 丞丟丟上七丗不下丐) { }
-
-	internal static bool 丏丘上世与丝且丄丟() { }
+	private static void 丌且丏丗且丞丐丟东(GameEventGuiHandler 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private static GameEventGuiHandler 丑下与丕一丈丅丁丛() { }
+	internal static void 不专三丘上万丑东七(Action<丝丒七不丟丄丕下丄> 丞丟丙丅下万丒丙七) { }
 
-	private void 丒丈丗丙丟与丕丙东() { }
+	internal static bool 丒丁丄丄一丄丙丂丙() { }
 
-	internal static bool 丒上世专丕丞东东丞() { }
-
-	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(GameEventGuiHandler 丞丟丟上七丗不下丐) { }
-
-	internal static void 且丅东丐三万七丟丏(Action 丁东丟不丈且丐丌丝) { }
+	internal static void 丒万下上丕丒三丙专() { }
 
 	[CompilerGenerated]
-	internal static void 世万丛丌东丘丑七丂(Action<丘丌丑专七专七世丈> 丞丟丟上七丗不下丐) { }
+	private static void 丗丟丛上丙一丝与丘(AbstractGameEventGui 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丛与丄丙业丌与世丂() { }
+	private void 丕下丑丂丄丂丒且丞() { }
+
+	internal static void 世丛丄一丗丆丛丌下(Action 专丒丘上丂丐丛下专) { }
+
+	internal static void 丞丙专丅丐丈且丈万(string 丙丝不一且一七下丈, Nullable<Vector3> 丒丁丐丟丅丐不专丆 = null, bool 专万且丞丏万且丘丑 = false, string 与丄丄专三丕丗上下 = "") { }
+
+	internal static void 丟丂东丕丞业丏丁丕() { }
 
 }

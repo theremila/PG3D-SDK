@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"CellInfoView"sv, "field"sv, "holder"sv, "private Transform holder; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"CellInfoView"sv, "field"sv, "mainItemView"sv, "private InventoryItemView mainItemView; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"CellInfoView"sv, "field"sv, "alternativeItemView"sv, "private InventoryItemView alternativeItemView; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"CellInfoView"sv, "field"sv, "丗下丈丘且一七一丟"sv, "private 丂七丙丟丛东丄丑丑 丗下丈丘且一七一丟; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"CellInfoView"sv, "field"sv, "不丏丄丒丆丒丛丘丗"sv, "private 丂七丙丟丛东丄丑丑 不丏丄丒丆丒丛丘丗; //Field offset: 0xA8"sv, ""sv, 12, 168},
+    {"CellInfoView"sv, "field"sv, "丑丒丘丙丝一丘世丈"sv, "private 上丕丂业丈丐七丆上 丑丒丘丙丝一丘世丈; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"CellInfoView"sv, "field"sv, "上不一丘丆丕且与丕"sv, "private 上丕丂业丈丐七丆上 上不一丘丆丕且与丕; //Field offset: 0xA8"sv, ""sv, 12, 168},
     {"CellInfoView"sv, "method"sv, "CellInfoView"sv, "public CellInfoView() { }"sv, ""sv, 14, -1},
     {"CellInfoView"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 16, -1},
-    {"CellInfoView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 18, -1},
-    {"CellInfoView"sv, "method"sv, "上业万丘丆业丑丝丝"sv, "internal void 上业万丘丆业丑丝丝(丂七丙丟丛东丄丑丑 丈丝下三七丌且七丌, 丂七丙丟丛东丄丑丑 丙一且专三丟丕专丁, Transform 丟不丐三且丒且丙丕) { }"sv, ""sv, 20, -1},
+    {"CellInfoView"sv, "method"sv, "丂三丁丗丘丛与下丁"sv, "internal void 丂三丁丗丘丛与下丁(上丕丂业丈丐七丆上 业丝丙万专上下下丗, 上丕丂业丈丐七丆上 丟丅丅三业丟三一丙, Transform 上丅丟丂丌东丛下丝) { }"sv, ""sv, 18, -1},
+    {"CellInfoView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 20, -1},
 }};
 }

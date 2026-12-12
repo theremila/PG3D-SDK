@@ -2,11 +2,11 @@
 
 internal sealed class EquippedCarPreview : MonoBehaviour
 {
-	private string 丏丑丕丞一丐丗丅上; //Field offset: 0x20
+	private string 丝丗丞丕丌一丕三专; //Field offset: 0x20
 	[SerializeField]
 	private UIBasicSprite vehicleIcon; //Field offset: 0x28
 
-	private UIBasicSprite 丆下丐丗不丑丂丆丆
+	private UIBasicSprite 丒且丏丑七丂丒丗丐
 	{
 		private get { } //Length: 107
 	}
@@ -15,6 +15,6 @@ internal sealed class EquippedCarPreview : MonoBehaviour
 
 	private void Update() { }
 
-	private UIBasicSprite 丄丆丕下丆丌业丝丏() { }
+	private UIBasicSprite 东三且上丕丞丅东丅() { }
 
 }

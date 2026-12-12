@@ -10,6 +10,6 @@ public sealed class PlaceableItemsScriptableObject_GENERATED : ScriptableObject
 
 	public PlaceableItemsScriptableObject_GENERATED() { }
 
-	public void 丅不上上丁丐丈七丈() { }
+	public void 丕丂丛一丐丄丘丆世() { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "AnimatedWidget"sv, "public class AnimatedWidget : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
     {"AnimatedWidget"sv, "field"sv, "width"sv, "public float width; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"AnimatedWidget"sv, "field"sv, "height"sv, "public float height; //Field offset: 0x24"sv, ""sv, 7, 36},
-    {"AnimatedWidget"sv, "field"sv, "丆业丏下万与丐且东"sv, "private UIWidget 丆业丏下万与丐且东; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"AnimatedWidget"sv, "field"sv, "丕丅丕丙丄不丄丑三"sv, "private UIWidget 丕丅丕丙丄不丄丑三; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"AnimatedWidget"sv, "method"sv, "AnimatedWidget"sv, "public AnimatedWidget() { }"sv, ""sv, 10, -1},
     {"AnimatedWidget"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 12, -1},
     {"AnimatedWidget"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},

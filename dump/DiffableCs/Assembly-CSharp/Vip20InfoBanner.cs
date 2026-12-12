@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class Vip20InfoBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class Vip20InfoBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
 	[SerializeField]
 	private UILabel fightsCountLabel; //Field offset: 0x1A8

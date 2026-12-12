@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"<>f__AnonymousType4"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, "[DebuggerHidden]"sv, 25, -1},
     {"<>f__AnonymousType4"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[DebuggerHidden]"sv, 28, -1},
     {"<>f__AnonymousType4"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[DebuggerHidden]"sv, 31, -1},
-    {"<>f__AnonymousType4"sv, "method"sv, "三丘丄业丑丐丏丌丘"sv, "public <AmmoInClip>j__TPar 三丘丄业丑丐丏丌丘() { }"sv, ""sv, 33, -1},
-    {"<>f__AnonymousType4"sv, "method"sv, "不丞丕丅丟丛不不丏"sv, "public <AmmoInBackpack>j__TPar 不丞丕丅丟丛不不丏() { }"sv, ""sv, 35, -1},
+    {"<>f__AnonymousType4"sv, "method"sv, "丈三丟丙丂丆丈丒丈"sv, "public <AmmoInClip>j__TPar 丈三丟丙丂丆丈丒丈() { }"sv, ""sv, 33, -1},
+    {"<>f__AnonymousType4"sv, "method"sv, "丘丘专丂下丟业三丅"sv, "public <AmmoInBackpack>j__TPar 丘丘专丂下丟业三丅() { }"sv, ""sv, 35, -1},
 }};
 }

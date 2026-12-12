@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Sources/Scripts/NewsInLobby/NewsInLobbyWindow.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"PGCompany.Sources.Scripts.NewsInLobby"sv, "class"sv, "NewsInLobbyWindow"sv, "internal sealed class NewsInLobbyWindow : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "<专业东丑丐丘丈丞丟>k__BackingField"sv, "private static NewsInLobbyWindow <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "万丒丟丈七世丕丅专"sv, "private 丆上丏丐一丈丆丈东 万丒丟丈七世丕丅专; //Field offset: 0x50"sv, ""sv, 7, 80},
+    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "<丛三七七丛世世丆丏>k__BackingField"sv, "private static NewsInLobbyWindow <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "丘丂丝丞丛丁一丞专"sv, "private 不业丐丌一不丛丏下 丘丂丝丞丛丁一丞专; //Field offset: 0x50"sv, ""sv, 7, 80},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "_newsLobbyController"sv, "private NewsLobbyController _newsLobbyController; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "_giftsToMeViewGO"sv, "private GameObject _giftsToMeViewGO; //Field offset: 0x60"sv, "[SerializeField]"sv, 11, 96},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "_giftsState"sv, "private GameObject _giftsState; //Field offset: 0x68"sv, "[SerializeField]"sv, 13, 104},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "_settingsWindow"sv, "private GameObject _settingsWindow; //Field offset: 0x70"sv, "[SerializeField]"sv, 15, 112},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "field"sv, "_showSettingWindowButton"sv, "private ButtonHandler _showSettingWindowButton; //Field offset: 0x78"sv, "[SerializeField]"sv, 17, 120},
-    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "property"sv, "丒丘丆丒丟丕万东东"sv, "internal static NewsInLobbyWindow 丒丘丆丒丟丕万东东"sv, ""sv, 19, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow.丒丘丆丒丟丕万东东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow.丒丘丆丒丟丕万东东"sv, "accessor"sv, "set"sv, "private set { } //Length: 81"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "property"sv, "丑一三丏不丞上丅万"sv, "internal static NewsInLobbyWindow 丑一三丏不丞上丅万"sv, ""sv, 19, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow.丑一三丏不丞上丅万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow.丑一三丏不丞上丅万"sv, "accessor"sv, "set"sv, "private set { } //Length: 81"sv, "[CompilerGenerated]"sv, 24, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "NewsInLobbyWindow"sv, "public NewsInLobbyWindow() { }"sv, ""sv, 27, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 29, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 31, -1},
@@ -28,8 +28,8 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "U_OpenGifts"sv, "public void U_OpenGifts() { }"sv, "[ContextMenu(\"Open Gifts\")]"sv, 40, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "U_OpenMailbox"sv, "public void U_OpenMailbox() { }"sv, "[ContextMenu(\"Open Mail Box\")]"sv, 43, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "U_ShowSocialRewardBanner"sv, "public void U_ShowSocialRewardBanner() { }"sv, ""sv, 45, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "丑下与丕一丈丅丁丛"sv, "internal static NewsInLobbyWindow 丑下与丕一丈丅丁丛() { }"sv, "[CompilerGenerated]"sv, 48, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "丗丕丑丞丒世丁丕三"sv, "private static void 丗丕丑丞丒世丁丕三(NewsInLobbyWindow 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 51, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "丕丄且专丂丅丈不丌"sv, "private void 丕丄且专丂丅丈不丌(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 53, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "丌丗丆丌不丑丝世下"sv, "internal static NewsInLobbyWindow 丌丗丆丌不丑丝世下() { }"sv, "[CompilerGenerated]"sv, 48, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "丌且丏丗且丞丐丟东"sv, "private static void 丌且丏丗且丞丐丟东(NewsInLobbyWindow 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 51, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.NewsInLobbyWindow"sv, "method"sv, "东丒丆丐万万丑丑丄"sv, "private void 东丒丆丐万万丑丑丄(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 53, -1},
 }};
 }

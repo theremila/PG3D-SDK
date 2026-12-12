@@ -13,6 +13,6 @@ internal sealed class GMHTournamentModeScoresEntryView : PGBehaviour
 
 	public GMHTournamentModeScoresEntryView() { }
 
-	internal void 丙一丈丞上万丑业丝(string 三三三丛丒丂丙丟丒, string 丆丂丂七与丂专丈专, Color 下三东上丆三丘丟丈) { }
+	internal void 世丅专与且万丌丗七(string 下丁专七丏东不世世, string 丄与三丟丙丄三丝丕, Color 丘东专丑七丗丌业世) { }
 
 }

@@ -6,8 +6,8 @@ internal class ExpirationDataValue
 	[SerializeField]
 	private readonly long _expirationTimestamp; //Field offset: 0x10
 
-	public ExpirationDataValue(long 丆丁上三丂万丕与下) { }
+	public ExpirationDataValue(long 丛丌七丞丁专下七丘) { }
 
-	public bool 丅且丒东丅丞丂丌一(long 丁丏丕丑上丏丄万万) { }
+	public bool 丕丘丕一丆丆上丟三(long 与丈丁丈一丒下丆七) { }
 
 }

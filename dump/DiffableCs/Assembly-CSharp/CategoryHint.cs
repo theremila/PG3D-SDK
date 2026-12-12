@@ -2,11 +2,11 @@
 
 internal sealed class CategoryHint : HintPopup
 {
-	private 业与东丞七丛万且丝 三丏且丂丈且丌丛丐; //Field offset: 0x48
-	private 上一七丟且丗丟世丗 丐三丆丟七上东七上; //Field offset: 0x50
-	private 不丕丏丞世七东丁丘 七丐丗专丘不七七丐; //Field offset: 0x58
-	private SceneInfo 丈一东与丑上丈专东; //Field offset: 0x60
-	private bool 世且丆丑丄丁丘丟东; //Field offset: 0x68
+	private 与丁东一丛丕不丄丞 丝丛丞丗丁丞丕与东; //Field offset: 0x48
+	private 下丕丈与丅且东丄丟 丑丈丘丞丅丑丂丒且; //Field offset: 0x50
+	private 丒下一世丗丕与丅万 丘东业万三一上丂丏; //Field offset: 0x58
+	private SceneInfo 丈丐东丗东业丕丒丝; //Field offset: 0x60
+	private bool 三且不七丏上下且丂; //Field offset: 0x68
 	public UILabel NameLabel; //Field offset: 0x70
 	public UILabel DescriptionLabel; //Field offset: 0x78
 	public UILabel LevelRequiredLabel; //Field offset: 0x80
@@ -50,19 +50,19 @@ internal sealed class CategoryHint : HintPopup
 	public AssetBundlesStateMonitorView monitorView; //Field offset: 0x168
 	public GameObject enableIfBundleLoaded; //Field offset: 0x170
 	public GameObject disableIfBundleLoaded; //Field offset: 0x178
-	private bool 丏丗下不丛丘丑丐丅; //Field offset: 0x180
+	private bool 丈丆东丒丄与七下丛; //Field offset: 0x180
 
-	internal SceneInfo 丅丁丆专丗七丁且上
+	internal SceneInfo 丈丕世丘不丄丛业丙
 	{
 		internal set { } //Length: 13
 	}
 
-	internal bool 且丒三与上丒丗丛丌
+	internal bool 丌丙丈丁丅与万丛丗
 	{
 		internal set { } //Length: 4
 	}
 
-	internal 业与东丞七丛万且丝 业与东丞七丛万且丝
+	internal 与丁东一丛丕不丄丞 与丁东一丛丕不丄丞
 	{
 		internal set { } //Length: 4
 	}
@@ -77,32 +77,32 @@ internal sealed class CategoryHint : HintPopup
 
 	private void Update() { }
 
-	private void 一丛与丆丕业丙丙丕() { }
+	internal void 七丞东万且不丈东丄() { }
 
-	internal void 丁万七下下丝三丟三() { }
+	internal void 丅丙丄一丕丆丄丏丄() { }
 
-	internal void 丁丛丂万且专丙丕下(业与东丞七丛万且丝 丞丟丟上七丗不下丐) { }
+	internal void 丈不一丗丈丐丙业丒(SceneInfo 丞丟丙丅下万丒丙七) { }
 
-	internal void 七丄万东专丆一下业() { }
+	internal void 丈丒三丟丁丒下丛一(下丕丈与丅且东丄丟 丗一专丁不丘下丞东, bool 丈下专不丁丏丑不下 = false) { }
 
-	internal void 丄七丗丅丗丏丐丂世(上一七丟且丗丟世丗 丛丄丏丛丟丐不丞丐, bool 丂丁丙丌丒万业七下 = false) { }
+	private void 三丒丅丕丛丑丒丝丄() { }
 
-	internal void 丅丐世丈业东且丘丟(上一七丟且丗丟世丗 丛丄丏丛丟丐不丞丐) { }
+	internal void 三丒丑丕丅与丑丌丒(下丕丈与丅且东丄丟 丗一专丁不丘下丞东) { }
 
-	private void 丅丛丛丗丝与丞丄不(bool 丄丌万一专丁丆丕丄) { }
+	internal void 三丕丅不丛丆丁万东(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 万上万七丏丑一丆丗(int 丏丗丐丒丞丁丑丆丘) { }
+	internal void 上丝丒丈丟丙丄丗与() { }
 
-	internal void 万与业丒万丒世丕与(SceneInfo 丞丟丟上七丗不下丐) { }
+	internal void 不七世丆丅上丟专东(与丁东一丛丕不丄丞 丞丟丙丅下万丒丙七) { }
 
-	private void 与业丑上丂丈与丈七(专丟丝且丅东丈一丂 丐万且丄丝丆丄丝一) { }
+	private void 不丈丆七上丙上丆丅(丝丁丐世上丟下丁丙 且丂专丟专下与丞七) { }
 
-	internal void 丝丂下丘丙丑七丞世(bool 丞丟丟上七丗不下丐) { }
+	private void 丑与下丘丂与世丄不(bool 丗三丛丄与丁丆丗丆) { }
 
-	internal void 丝丂东丂丑且丑业下() { }
+	internal void 丗丌东不下万丑丟不() { }
 
-	private void 丝丟丛业丗丛且丗且(bool 丄丌万一专丁丆丕丄) { }
+	private void 丙丁不下丁东上丌七(bool 丗三丛丄与丁丆丗丆) { }
 
-	internal void 丟丁丈丐丕世业丄丛() { }
+	private void 丝丌丑万业上丆业丌(int 丛丄丁三丟与业丘丞) { }
 
 }

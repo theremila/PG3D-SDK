@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventCellViewComonentBase.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TemplateEventCellViewComonentBase"sv, "internal class TemplateEventCellViewComonentBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventCellViewComonentBase"sv, "field"sv, "丗三丏东专丞丞丛丘"sv, "protected BaseProgressView 丗三丏东专丞丞丛丘; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"TemplateEventCellViewComonentBase"sv, "field"sv, "业三丁丘七丒专丘专"sv, "protected 七世丒丂不万上丅东 业三丁丘七丒专丘专; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"TemplateEventCellViewComonentBase"sv, "property"sv, "丁与丗丅七丟丆丟一"sv, "internal BaseProgressView 丁与丗丅七丟丆丟一"sv, ""sv, 8, -1},
-    {"TemplateEventCellViewComonentBase.丁与丗丅七丟丆丟一"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
-    {"TemplateEventCellViewComonentBase"sv, "property"sv, "丗专丕世七丞丘丙丐"sv, "internal 七世丒丂不万上丅东 丗专丕世七丞丘丙丐"sv, ""sv, 13, -1},
-    {"TemplateEventCellViewComonentBase.丗专丕世七丞丘丙丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
+    {"TemplateEventCellViewComonentBase"sv, "field"sv, "丏丘丐东上丞丏丗不"sv, "protected BaseProgressView 丏丘丐东上丞丏丗不; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TemplateEventCellViewComonentBase"sv, "field"sv, "业丙七丙丌丝丐七世"sv, "protected 与丙丐丄丟万丏专东 业丙七丙丌丝丐七世; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"TemplateEventCellViewComonentBase"sv, "property"sv, "丌专丝下与丟丆不丅"sv, "internal BaseProgressView 丌专丝下与丟丆不丅"sv, ""sv, 8, -1},
+    {"TemplateEventCellViewComonentBase.丌专丝下与丟丆不丅"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"TemplateEventCellViewComonentBase"sv, "property"sv, "丘丞丞丐万丙东丅丙"sv, "internal 与丙丐丄丟万丏专东 丘丞丞丐万丙东丅丙"sv, ""sv, 13, -1},
+    {"TemplateEventCellViewComonentBase.丘丞丞丐万丙东丅丙"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
     {"TemplateEventCellViewComonentBase"sv, "method"sv, "TemplateEventCellViewComonentBase"sv, "public TemplateEventCellViewComonentBase() { }"sv, ""sv, 18, -1},
-    {"TemplateEventCellViewComonentBase"sv, "method"sv, "万丕业三丂东七丂丑"sv, "internal 七世丒丂不万上丅东 万丕业三丂东七丂丑() { }"sv, ""sv, 20, -1},
-    {"TemplateEventCellViewComonentBase"sv, "method"sv, "不且与丅世丞下丁丟"sv, "internal BaseProgressView 不且与丅世丞下丁丟() { }"sv, ""sv, 22, -1},
-    {"TemplateEventCellViewComonentBase"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal override void 丙一丈丞上万丑业丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝) { }"sv, ""sv, 24, -1},
+    {"TemplateEventCellViewComonentBase"sv, "method"sv, "七丝东业三丒丒丘丛"sv, "internal BaseProgressView 七丝东业三丒丒丘丛() { }"sv, ""sv, 20, -1},
+    {"TemplateEventCellViewComonentBase"sv, "method"sv, "丑丐丙丙一丟丌丁专"sv, "internal 与丙丐丄丟万丏专东 丑丐丙丙一丟丌丁专() { }"sv, ""sv, 22, -1},
+    {"TemplateEventCellViewComonentBase"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal override void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }"sv, ""sv, 24, -1},
 }};
 }

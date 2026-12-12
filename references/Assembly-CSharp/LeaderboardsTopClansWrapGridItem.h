@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LeaderboardsTopClansWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {""sv, "class"sv, "LeaderboardsTopClansWrapGridItem"sv, "public class LeaderboardsTopClansWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
-    {"LeaderboardsTopClansWrapGridItem"sv, "class"sv, "专一丈下东上丛丏丘"sv, "private sealed class 专一丈下东上丛丏丘"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"LeaderboardsTopClansWrapGridItem.专一丈下东上丛丏丘"sv, "field"sv, "backHandler"sv, "public Action backHandler; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"LeaderboardsTopClansWrapGridItem.专一丈下东上丛丏丘"sv, "field"sv, "<>4__this"sv, "public LeaderboardsTopClansWrapGridItem <>4__this; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"LeaderboardsTopClansWrapGridItem.专一丈下东上丛丏丘"sv, "method"sv, "专一丈下东上丛丏丘"sv, "public 专一丈下东上丛丏丘() { }"sv, ""sv, 11, -1},
-    {"LeaderboardsTopClansWrapGridItem.专一丈下东上丛丏丘"sv, "method"sv, "丟不万丒丄丄丟三丒"sv, "internal void 丟不万丒丄丄丟三丒() { }"sv, ""sv, 13, -1},
-    {"LeaderboardsTopClansWrapGridItem"sv, "field"sv, "丂丟世与七三丐丘丑"sv, "private ButtonHandler 丂丟世与七三丐丘丑; //Field offset: 0x30"sv, ""sv, 17, 48},
+    {"LeaderboardsTopClansWrapGridItem"sv, "class"sv, "业丟丐世万丌一下丑"sv, "private sealed class 业丟丐世万丌一下丑"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"LeaderboardsTopClansWrapGridItem.业丟丐世万丌一下丑"sv, "field"sv, "backHandler"sv, "public Action backHandler; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"LeaderboardsTopClansWrapGridItem.业丟丐世万丌一下丑"sv, "field"sv, "<>4__this"sv, "public LeaderboardsTopClansWrapGridItem <>4__this; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"LeaderboardsTopClansWrapGridItem.业丟丐世万丌一下丑"sv, "method"sv, "业丟丐世万丌一下丑"sv, "public 业丟丐世万丌一下丑() { }"sv, ""sv, 11, -1},
+    {"LeaderboardsTopClansWrapGridItem.业丟丐世万丌一下丑"sv, "method"sv, "丗丛丝丅丗丝丁且世"sv, "internal void 丗丛丝丅丗丝丁且世() { }"sv, ""sv, 13, -1},
+    {"LeaderboardsTopClansWrapGridItem"sv, "field"sv, "丙丁丗万丄专丒丌上"sv, "private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x30"sv, ""sv, 17, 48},
     {"LeaderboardsTopClansWrapGridItem"sv, "field"sv, "capacityLabel"sv, "private UILabel capacityLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 19, 56},
-    {"LeaderboardsTopClansWrapGridItem"sv, "field"sv, "一丘世丑丟专七不一"sv, "private 丝丈三七丈上一上丂 一丘世丑丟专七不一; //Field offset: 0x40"sv, ""sv, 20, 64},
+    {"LeaderboardsTopClansWrapGridItem"sv, "field"sv, "丁丟丕七丌万丘业丆"sv, "private 不专丛丑上不丞上东 丁丟丕七丌万丘业丆; //Field offset: 0x40"sv, ""sv, 20, 64},
     {"LeaderboardsTopClansWrapGridItem"sv, "field"sv, "currencyLabel"sv, "private UILabel currencyLabel; //Field offset: 0x48"sv, "[SerializeField]"sv, 22, 72},
     {"LeaderboardsTopClansWrapGridItem"sv, "field"sv, "firstPlaceObj"sv, "private GameObject firstPlaceObj; //Field offset: 0x50"sv, "[SerializeField]"sv, 24, 80},
     {"LeaderboardsTopClansWrapGridItem"sv, "field"sv, "logoTexure"sv, "private UITexture logoTexure; //Field offset: 0x58"sv, "[SerializeField]"sv, 26, 88},
@@ -33,7 +33,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"LeaderboardsTopClansWrapGridItem"sv, "method"sv, "LeaderboardsTopClansWrapGridItem"sv, "public LeaderboardsTopClansWrapGridItem() { }"sv, ""sv, 48, -1},
     {"LeaderboardsTopClansWrapGridItem"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 50, -1},
     {"LeaderboardsTopClansWrapGridItem"sv, "method"sv, "U_SelfClick"sv, "public void U_SelfClick() { }"sv, ""sv, 52, -1},
-    {"LeaderboardsTopClansWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且丒丒且丛丐丈丘不) { }"sv, ""sv, 54, -1},
-    {"LeaderboardsTopClansWrapGridItem"sv, "method"sv, "且世与万丄丐一丈世"sv, "private GameObject 且世与万丄丐一丈世() { }"sv, ""sv, 56, -1},
+    {"LeaderboardsTopClansWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }"sv, ""sv, 54, -1},
+    {"LeaderboardsTopClansWrapGridItem"sv, "method"sv, "丆不丘丒且上一丗丕"sv, "private GameObject 丆不丘丒且上一丗丕() { }"sv, ""sv, 56, -1},
 }};
 }

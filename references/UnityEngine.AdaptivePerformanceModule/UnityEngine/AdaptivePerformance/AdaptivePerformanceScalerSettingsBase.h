@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 50> declarations{{
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceScalerSettingsBase.maxBound"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 38, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceScalerSettingsBase.maxBound"sv, "accessor"sv, "set"sv, "set { } //Length: 6"sv, ""sv, 39, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceScalerSettingsBase"sv, "property"sv, "maxLevel"sv, "public int maxLevel"sv, ""sv, 42, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceScalerSettingsBase.maxLevel"sv, "accessor"sv, "get"sv, "get { } //Length: 3212"sv, ""sv, 44, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceScalerSettingsBase.maxLevel"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 44, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceScalerSettingsBase.maxLevel"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 45, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceScalerSettingsBase"sv, "property"sv, "minBound"sv, "public float minBound"sv, ""sv, 48, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceScalerSettingsBase.minBound"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 50, -1},

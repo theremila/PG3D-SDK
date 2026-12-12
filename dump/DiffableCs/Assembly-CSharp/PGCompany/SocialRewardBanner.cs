@@ -3,12 +3,12 @@ namespace PGCompany;
 internal sealed class SocialRewardBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private static Action<SocialRewardBanner> 丐丄一东丄丕与下七; //Field offset: 0x0
-	private 七丐丐万丈丏下丑不 下丞世丑专专万丏七; //Field offset: 0x1A8
+	private static Action<SocialRewardBanner> 丞与丕丙上专不丗丗; //Field offset: 0x0
+	private 万丈与不丅丏业丈丌 与丌丈东丞丞丑丂丆; //Field offset: 0x1A8
 	[SerializeField]
 	private SocialRewardView socialRewardView; //Field offset: 0x1B0
 
-	internal static event Action<SocialRewardBanner> 丐丄一东丄丕与下七
+	internal static event Action<SocialRewardBanner> 丞与丕丙上专不丗丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -23,9 +23,9 @@ internal sealed class SocialRewardBanner : BannerWindowWithBack
 	public virtual void Show() { }
 
 	[CompilerGenerated]
-	internal static void 万丛丑丌丘丞丟丝丘(Action<SocialRewardBanner> 丞丟丟上七丗不下丐) { }
+	internal static void 万且三专丒丂世三三(Action<SocialRewardBanner> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 世万丛丌东丘丑七丂(Action<SocialRewardBanner> 丞丟丟上七丗不下丐) { }
+	internal static void 不专三丘上万丑东七(Action<SocialRewardBanner> 丞丟丙丅下万丒丙七) { }
 
 }

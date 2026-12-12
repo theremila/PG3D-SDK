@@ -15,6 +15,6 @@ internal sealed class BuyButtonUI : PGBehaviour
 
 	public BuyButtonUI() { }
 
-	public void Setup(丂七丙丟丛东丄丑丑 丑与世丈专不丕丛丞) { }
+	public void Setup(上丕丂业丈丐七丆上 丈丁不丟丅丙丌丄业) { }
 
 }

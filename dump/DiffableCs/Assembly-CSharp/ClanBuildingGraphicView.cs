@@ -14,21 +14,21 @@ internal sealed class ClanBuildingGraphicView : PGBehaviour
 	private List<UIWidget> secondaryColor; //Field offset: 0x70
 	[SerializeField]
 	private List<UIWidget> extraColor; //Field offset: 0x78
-	internal 丂丑丒业七丆上不专 丆东且且丘丏世世专; //Field offset: 0x80
+	internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0x80
 
 	public ClanBuildingGraphicView() { }
 
 	public void UpdateView() { }
 
 	[CompilerGenerated]
-	private void 丈丟丐丁丕东专丞世(UIBasicSprite 丈丞丗丞丞丂世丆丒) { }
+	private void 丄上专丂丟丕丟七世(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }
 
 	[CompilerGenerated]
-	private void 三丌丈三不三上丁丂(UIBasicSprite 丈丞丗丞丞丂世丆丒) { }
+	private void 丅丐不丛丌丘下世丐(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }
 
 	[CompilerGenerated]
-	private void 且业七三丂专丛丏丗(UIBasicSprite 丈丞丗丞丞丂世丆丒) { }
+	private void 上三丄丕专丟丆丏丝(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }
 
-	internal void 丙一丈丞上万丑业丝(丂丑丒业七丆上不专 丞丘不上丅丏一下三) { }
+	internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }
 
 }

@@ -6,22 +6,22 @@ public class LoadingButton : MonoBehaviour
 {
 	[SerializeField]
 	private bool autoLock; //Field offset: 0x20
-	private UIButton 丅丑不业业专三丕丘; //Field offset: 0x28
+	private UIButton 丐丘丂一丈丁丞丈三; //Field offset: 0x28
 	[SerializeField]
 	private GameObject hideObject; //Field offset: 0x30
 	[SerializeField]
 	private GameObject loadingObject; //Field offset: 0x38
-	private bool 丏不七丁丑丞东丁下; //Field offset: 0x40
+	private bool 上丝上丏丟丑万丘丂; //Field offset: 0x40
 
-	public UIButton 不丌丕三丛丘万丙丐
-	{
-		 get { } //Length: 141
-	}
-
-	public bool 业丈下不丘丌丗丞丁
+	public bool 三世丅丂丝万上丗世
 	{
 		 get { } //Length: 5
 		 set { } //Length: 307
+	}
+
+	public UIButton 丑丑东且上不丅丛丙
+	{
+		 get { } //Length: 141
 	}
 
 	public LoadingButton() { }
@@ -32,9 +32,9 @@ public class LoadingButton : MonoBehaviour
 
 	public bool get_Pressed() { }
 
-	public void set_Pressed(bool 丞丟丟上七丗不下丐) { }
+	public void set_Pressed(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丙专丄丛丛业东丞丈(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丂丕世丑丐丌丆丙七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

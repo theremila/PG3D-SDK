@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "WidthNotLessThan"sv, "internal sealed class WidthNotLessThan : PGBehaviour"sv, ""sv, 3, -1},
     {"WidthNotLessThan"sv, "field"sv, "taget"sv, "internal UIWidget taget; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"WidthNotLessThan"sv, "field"sv, "baseWidth"sv, "internal int baseWidth; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"WidthNotLessThan"sv, "field"sv, "且不丂万丕一丌丐丕"sv, "private UIWidget 且不丂万丕一丌丐丕; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"WidthNotLessThan"sv, "property"sv, "丂丛丛七丈丌丕业丐"sv, "internal UIWidget 丂丛丛七丈丌丕业丐"sv, ""sv, 11, -1},
-    {"WidthNotLessThan.丂丛丛七丈丌丕业丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 141"sv, ""sv, 13, -1},
+    {"WidthNotLessThan"sv, "field"sv, "丛且丞七丈丑七东业"sv, "private UIWidget 丛且丞七丈丑七东业; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"WidthNotLessThan"sv, "property"sv, "丟丒下业且丐上丌丂"sv, "internal UIWidget 丟丒下业且丐上丌丂"sv, ""sv, 11, -1},
+    {"WidthNotLessThan.丟丒下业且丐上丌丂"sv, "accessor"sv, "get"sv, "internal get { } //Length: 141"sv, ""sv, 13, -1},
     {"WidthNotLessThan"sv, "method"sv, "WidthNotLessThan"sv, "public WidthNotLessThan() { }"sv, ""sv, 16, -1},
     {"WidthNotLessThan"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
-    {"WidthNotLessThan"sv, "method"sv, "业丒一业丙丅丆丙一"sv, "internal UIWidget 业丒一业丙丅丆丙一() { }"sv, ""sv, 20, -1},
+    {"WidthNotLessThan"sv, "method"sv, "丌丘丞七专丌东世丅"sv, "internal UIWidget 丌丘丞七专丌东世丅() { }"sv, ""sv, 20, -1},
 }};
 }

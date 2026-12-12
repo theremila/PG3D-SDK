@@ -2,7 +2,7 @@
 
 public class FpsDragUi : UIDragDropItem
 {
-	private const string 丝七丈一丄丄丄万丅; //Field offset: 0x0
+	private const string 丄丏丌丛三丆与丏丌; //Field offset: 0x0
 	[SerializeField]
 	private Transform _uiRoot; //Field offset: 0x98
 	[SerializeField]
@@ -12,12 +12,12 @@ public class FpsDragUi : UIDragDropItem
 	[SerializeField]
 	private UISprite _sprite; //Field offset: 0xB0
 	public bool isDetectOnEnable; //Field offset: 0xB8
-	private Vector2 丛丒不丑丝丌丄上世; //Field offset: 0xBC
-	private Vector2 丌丕丘丈丞丐丄上丅; //Field offset: 0xC4
-	private bool 丑业丒丌丒与丘丌下; //Field offset: 0xCC
-	private Vector3 丘丘丆丈与丆与三业; //Field offset: 0xD0
+	private Vector2 且丗下不与东丙世万; //Field offset: 0xBC
+	private Vector2 万一业业七丛丕一丑; //Field offset: 0xC4
+	private bool 东万且七丄丝丁上丙; //Field offset: 0xCC
+	private Vector3 万东丌与丙丏下七丌; //Field offset: 0xD0
 
-	public Vector3 丗丑丑专七东丗不丕
+	public Vector3 业丅丟且与与三丝丕
 	{
 		 get { } //Length: 688
 		 set { } //Length: 141
@@ -35,16 +35,16 @@ public class FpsDragUi : UIDragDropItem
 
 	private void OnEnable() { }
 
-	public void set_SavedPosition(Vector3 丞丟丟上七丗不下丐) { }
+	public void set_SavedPosition(Vector3 丞丟丙丅下万丒丙七) { }
 
-	private void 一丛丙丆业专丅丗丕() { }
+	private string 丈一丆专东丈丝三丐(Vector3 不丌丈丗丂丌且一专) { }
 
-	private Vector3 七东丏东丏丌上丘丒(Vector3 三三丟丝丕丝上丕专) { }
+	protected virtual void 与丏世丁下丐丈丕丅(Vector2 一丏上丌丈丈丘万丁) { }
 
-	private Vector3 三丕丞万丄下丈丟丅(string 丞丟丟上七丗不下丐) { }
+	private Vector3 与丛专丏丙上一业七(Vector3 上丁丄东专丅丂丏下) { }
 
-	protected virtual void 上丞丏丟丐专万丝万(Vector2 丏丟七东上上且丑且) { }
+	private void 丐与丑丛三上丁专下() { }
 
-	private string 丒丝丕丏下业丏丝丘(Vector3 丅丗丕丏丆三丙丆丆) { }
+	private Vector3 丕丐七且一丑东不丁(string 丞丟丙丅下万丒丙七) { }
 
 }

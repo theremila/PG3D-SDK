@@ -4,7 +4,7 @@
 public class GEGuiApplyer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏业三丒七下丂一丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且一丘丝且丅且丁下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class GEGuiApplyer : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏业三丒七下丂一丗(int <>1__state) { }
+		public 且一丘丝且丅且丁下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,29 +61,29 @@ public class GEGuiApplyer : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	internal GameEventExtendedEventInfoView gameEventExtendedEventInfoView; //Field offset: 0x50
-	private 丘丌丑专七专七世丈 lastContext; //Field offset: 0x58
+	private 丝丒七不丟丄丕下丄 lastContext; //Field offset: 0x58
 	internal bool SkipCheckCanApply; //Field offset: 0x60
 
-	internal 丘丌丑专七专七世丈 Context
+	internal 丝丒七不丟丄丕下丄 Context
 	{
 		internal get { } //Length: 406
 	}
 
 	public GEGuiApplyer() { }
 
-	internal 丘丌丑专七专七世丈 get_Context() { }
+	internal 丝丒七不丟丄丕下丄 get_Context() { }
 
 	protected override void OnDisable() { }
 
 	internal override void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丏业三丒七下丂一丗))]
-	internal override IEnumerator 丄丛丛丝丟上丝专七() { }
+	internal override bool 丗丆丅且不下东丛丞() { }
 
-	internal override bool 丄丝丏下丕丅丁丝丝() { }
+	internal override bool 世且不丕丟万世丐三() { }
 
-	internal override bool 丘七丈丁一丝丛丕丐() { }
+	internal override void 丝丞丄下丝且丞丙丒() { }
 
-	internal override void 东不丞东丂不丄不丕() { }
+	[IteratorStateMachine(typeof(且一丘丝且丅且丁下))]
+	internal override IEnumerator 丟业丙七丝丆东七七() { }
 
 }

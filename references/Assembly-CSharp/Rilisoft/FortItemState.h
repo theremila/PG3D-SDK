@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FortItemSta
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft"sv, "class"sv, "FortItemState"sv, "public class FortItemState"sv, ""sv, 3, -1},
     {"Rilisoft.FortItemState"sv, "field"sv, "Crafted"sv, "public bool Crafted; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
-    {"Rilisoft.FortItemState"sv, "field"sv, "CraftSlot"sv, "public 三丆丑与世丐丞丏丆 CraftSlot; //Field offset: 0x14"sv, "[SerializeField]"sv, 8, 20},
+    {"Rilisoft.FortItemState"sv, "field"sv, "CraftSlot"sv, "public 丏一七丁丞丈丈丞业 CraftSlot; //Field offset: 0x14"sv, "[SerializeField]"sv, 8, 20},
     {"Rilisoft.FortItemState"sv, "field"sv, "CraftStarted"sv, "public int CraftStarted; //Field offset: 0x18"sv, "[SerializeField]"sv, 10, 24},
     {"Rilisoft.FortItemState"sv, "field"sv, "CraftStartedV2"sv, "public int CraftStartedV2; //Field offset: 0x1C"sv, "[SerializeField]"sv, 12, 28},
     {"Rilisoft.FortItemState"sv, "field"sv, "ItemCount"sv, "public int ItemCount; //Field offset: 0x20"sv, "[SerializeField]"sv, 14, 32},

@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EggModelEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "EggModelEventHandler"sv, "public class EggModelEventHandler : MonoBehaviour"sv, ""sv, 3, -1},
-    {"EggModelEventHandler"sv, "field"sv, "丒丗不丅丆七丆丙且"sv, "private Action 丒丗不丅丆七丆丙且; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
-    {"EggModelEventHandler"sv, "event"sv, "丒丗不丅丆七丆丙且"sv, "public event Action 丒丗不丅丆七丆丙且"sv, ""sv, 8, -1},
-    {"EggModelEventHandler.丒丗不丅丆七丆丙且"sv, "accessor"sv, "add"sv, "add { } //Length: 158"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"EggModelEventHandler.丒丗不丅丆七丆丙且"sv, "accessor"sv, "remove"sv, "remove { } //Length: 158"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"EggModelEventHandler"sv, "field"sv, "丛丁丕丑世一丌丙丟"sv, "private Action 丛丁丕丑世一丌丙丟; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {"EggModelEventHandler"sv, "event"sv, "丛丁丕丑世一丌丙丟"sv, "public event Action 丛丁丕丑世一丌丙丟"sv, ""sv, 8, -1},
+    {"EggModelEventHandler.丛丁丕丑世一丌丙丟"sv, "accessor"sv, "add"sv, "add { } //Length: 158"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"EggModelEventHandler.丛丁丕丑世一丌丙丟"sv, "accessor"sv, "remove"sv, "remove { } //Length: 158"sv, "[CompilerGenerated]"sv, 13, -1},
     {"EggModelEventHandler"sv, "method"sv, "EggModelEventHandler"sv, "public EggModelEventHandler() { }"sv, ""sv, 16, -1},
-    {"EggModelEventHandler"sv, "method"sv, "add_OnOpened"sv, "public void add_OnOpened(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"EggModelEventHandler"sv, "method"sv, "remove_OnOpened"sv, "public void remove_OnOpened(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"EggModelEventHandler"sv, "method"sv, "丐丌万丌丈丛丈丁丛"sv, "private void 丐丌万丌丈丛丈丁丛() { }"sv, ""sv, 24, -1},
+    {"EggModelEventHandler"sv, "method"sv, "add_OnOpened"sv, "public void add_OnOpened(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"EggModelEventHandler"sv, "method"sv, "remove_OnOpened"sv, "public void remove_OnOpened(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"EggModelEventHandler"sv, "method"sv, "丕丕且且丏丈丈丁丂"sv, "private void 丕丕且且丏丈丈丁丂() { }"sv, ""sv, 24, -1},
 }};
 }

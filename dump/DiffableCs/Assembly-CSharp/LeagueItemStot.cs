@@ -2,7 +2,7 @@
 
 public class LeagueItemStot : MonoBehaviour
 {
-	private Color 下丛丙专且丛丛专丟; //Field offset: 0x20
+	private Color 丄丂与不世不丈一丞; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _lockIndicator; //Field offset: 0x30
 	[SerializeField]
@@ -14,10 +14,10 @@ public class LeagueItemStot : MonoBehaviour
 
 	public void Hide() { }
 
-	public void Set(Texture 丅东不丄与丕丗一丌, bool 不世丒丁丌且丄丁丑, bool 三世丆丈丈丌丏七丌) { }
+	public void Set(Texture 丈丐丑业丘东丆不丒, bool 丅且且上丆丘七丁万, bool 丐丑七丒丙且丏丞丙) { }
 
-	private UIBasicSprite 丂丁不丂丆丕丕丞丆() { }
+	private UIBasicSprite 丄东下丙丕丒三万丆() { }
 
-	private void 丅专丗丏丏丞东丅丌(Texture 丅东不丄与丕丗一丌, Color 下三东上丆三丘丟丈) { }
+	private void 丗世世丌丂丟业且丕(Texture 丈丐丑业丘东丆不丒, Color 丘东专丑七丗丌业世) { }
 
 }

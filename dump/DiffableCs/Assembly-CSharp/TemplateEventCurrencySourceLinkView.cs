@@ -2,7 +2,7 @@
 
 internal sealed class TemplateEventCurrencySourceLinkView : TemplateEventViewComonentBase
 {
-	private const float 丑丟丑业业丅七丏七; //Field offset: 0x0
+	private const float 丁与丆不不丄丅丅丌; //Field offset: 0x0
 	[SerializeField]
 	private int currencyId; //Field offset: 0x70
 	[SerializeField]
@@ -43,12 +43,12 @@ internal sealed class TemplateEventCurrencySourceLinkView : TemplateEventViewCom
 	private Color endedInStoreColor; //Field offset: 0x110
 	[SerializeField]
 	private Color endedColor; //Field offset: 0x120
-	private 七丐丄业丞世与丒万 丑业万丛上上上丁丙; //Field offset: 0x130
-	private string 上丛丟丄丙万业业丑; //Field offset: 0x148
-	private Color 不丆丅丈专万丁七丕; //Field offset: 0x150
-	private float 丏不丕东七丛东万丟; //Field offset: 0x160
+	private 万丈三三上世丛丂丒 世丞丏丅丟丏东七丗; //Field offset: 0x130
+	private string 丒丈丐万丞与丆丙丒; //Field offset: 0x148
+	private Color 丙丞丐与丄丛一东丄; //Field offset: 0x150
+	private float 丕世丌丌一不丅一东; //Field offset: 0x160
 
-	private 丂七丙丟丛东丄丑丑 丒专丅丏业丙丆上丑
+	private 上丕丂业丈丐七丆上 丈丁丁丙丗业七不丑
 	{
 		private get { } //Length: 70
 	}
@@ -61,18 +61,18 @@ internal sealed class TemplateEventCurrencySourceLinkView : TemplateEventViewCom
 
 	private void Update() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	private 上丕丂业丈丐七丆上 一丙丙上丅丅丅丈不() { }
 
-	private void 不万丛丝丆丞丟丛不(丛万丏东丑丒丏专丘 与七万丘且上丅丘丌) { }
+	private string 不且不丑丟丂丅下丐(且丝七丅丆丝丏丘丝 丒丕三丗七且丑丄且) { }
 
-	private void 丑丁七丙丙上丏丒丐(丁上丛七不丝丆上丁 丗丁丈丒丕三丗东丅) { }
+	private Color 不业专丆世丄世七七(且丝七丅丆丝丏丘丝 丒丕三丗七且丑丄且) { }
 
-	private void 丑三丂丄且三丕丆丆() { }
+	private void 丏丆丒丘三丑丙不丑(且丝七丅丆丝丏丘丝 丒丕三丗七且丑丄且) { }
 
-	private 丂七丙丟丛东丄丑丑 丑丗下丈七丙丙东下() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	private string 丝丆三且丛业与丐下(丁上丛七不丝丆上丁 丗丁丈丒丕三丗东丅) { }
+	private void 丘专丟丈丂一丏丐万() { }
 
-	private Color 丟与丙不丄丞丛丄与(丁上丛七不丝丆上丁 丗丁丈丒丕三丗东丅) { }
+	private void 丟丛丝东世丒丐三世(三下丒丞丗丛丒下丘 丕万世丒专丄业不丝) { }
 
 }

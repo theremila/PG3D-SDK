@@ -10,6 +10,6 @@ public class QuestGSItem : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void UpdateQuestInfo(下且丄丒丐与下丞丕 丗丐专丌七丝丘且丏) { }
+	public void UpdateQuestInfo(丅丙专且世丟下万业 丒丛不上丌丟东上万) { }
 
 }

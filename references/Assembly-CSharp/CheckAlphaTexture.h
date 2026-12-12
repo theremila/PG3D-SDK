@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "CheckAlphaTexture"sv, "internal sealed class CheckAlphaTexture : PGBehaviour"sv, ""sv, 3, -1},
     {"CheckAlphaTexture"sv, "method"sv, "CheckAlphaTexture"sv, "public CheckAlphaTexture() { }"sv, ""sv, 6, -1},
     {"CheckAlphaTexture"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 8, -1},
-    {"CheckAlphaTexture"sv, "method"sv, "丁丂专丗丞丏丕丂丙"sv, "private void 丁丂专丗丞丏丕丂丙() { }"sv, ""sv, 10, -1},
-    {"CheckAlphaTexture"sv, "method"sv, "丒七丘丗丕不万丁七"sv, "private Texture2D 丒七丘丗丕不万丁七(Texture2D 与七万丘且上丅丘丌) { }"sv, ""sv, 12, -1},
-    {"CheckAlphaTexture"sv, "method"sv, "东丝一上上专丂丈丞"sv, "private bool 东丝一上上专丂丈丞(Texture2D 丗丒丁三丆与丁丂万) { }"sv, ""sv, 14, -1},
-    {"CheckAlphaTexture"sv, "method"sv, "东丝一上上专丂丈丞"sv, "private bool 东丝一上上专丂丈丞(Color[] 丄丐业业万三丟丆丁) { }"sv, ""sv, 16, -1},
+    {"CheckAlphaTexture"sv, "method"sv, "丁丝东丗世业丁丝一"sv, "private bool 丁丝东丗世业丁丝一(Texture2D 丞世丏丙业丞丒丝丒) { }"sv, ""sv, 10, -1},
+    {"CheckAlphaTexture"sv, "method"sv, "丁丝东丗世业丁丝一"sv, "private bool 丁丝东丗世业丁丝一(Color[] 丐丟万丐丌且丞丆丐) { }"sv, ""sv, 12, -1},
+    {"CheckAlphaTexture"sv, "method"sv, "万丆丏七丌丆下丏丅"sv, "private void 万丆丏七丌丆下丏丅() { }"sv, ""sv, 14, -1},
+    {"CheckAlphaTexture"sv, "method"sv, "丐丛丕世丘七丁丂丙"sv, "private Texture2D 丐丛丕世丘七丁丂丙(Texture2D 丕万世丒专丄业不丝) { }"sv, ""sv, 16, -1},
 }};
 }

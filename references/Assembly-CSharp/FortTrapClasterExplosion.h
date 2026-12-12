@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"FortTrapClasterExplosion"sv, "field"sv, "offsetMultiplier"sv, "private float offsetMultiplier; //Field offset: 0x144"sv, "[SerializeField]"sv, 15, 324},
     {"FortTrapClasterExplosion"sv, "method"sv, "FortTrapClasterExplosion"sv, "public FortTrapClasterExplosion() { }"sv, ""sv, 17, -1},
     {"FortTrapClasterExplosion"sv, "method"sv, "StartDeactivate"sv, "public virtual void StartDeactivate() { }"sv, ""sv, 19, -1},
-    {"FortTrapClasterExplosion"sv, "method"sv, "与丁业丆东丙七丐丟"sv, "private void 与丁业丆东丙七丐丟() { }"sv, ""sv, 21, -1},
-    {"FortTrapClasterExplosion"sv, "method"sv, "丑丌丛上丄丑丝一丒"sv, "private void 丑丌丛上丄丑丝一丒(Vector3 丁下三世万东业丟丏) { }"sv, ""sv, 23, -1},
+    {"FortTrapClasterExplosion"sv, "method"sv, "下且三一七一与丗且"sv, "private void 下且三一七一与丗且() { }"sv, ""sv, 21, -1},
+    {"FortTrapClasterExplosion"sv, "method"sv, "东三丌业丂丄丛万七"sv, "private void 东三丌业丂丄丛万七(Vector3 万丏丐丒七丁丙丈丕) { }"sv, ""sv, 23, -1},
 }};
 }

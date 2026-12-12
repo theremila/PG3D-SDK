@@ -9,6 +9,6 @@ internal sealed class GMHEntityTournamentBadgeUI : ViewComponentGMHEntityBase
 
 	public GMHEntityTournamentBadgeUI() { }
 
-	public virtual void Setup(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }
+	public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }
 
 }

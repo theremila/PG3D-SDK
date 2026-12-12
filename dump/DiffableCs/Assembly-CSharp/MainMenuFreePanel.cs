@@ -12,12 +12,12 @@ internal sealed class MainMenuFreePanel : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丄丘丏七丛丑丟丌丝(object sender, EventArgs e) { }
+		internal void 丏世丒丙万上丈东丅(object sender, EventArgs e) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 且业丌丘东丛丑丐三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丘万丞丘丘且丈丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class MainMenuFreePanel : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且业丌丘东丛丑丐三(int <>1__state) { }
+		public 丅丘万丞丘丘且丈丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,7 +54,7 @@ internal sealed class MainMenuFreePanel : MonoBehaviour
 
 	}
 
-	internal static bool 丕丕三东且三丟丒丙; //Field offset: 0x0
+	internal static bool 丂丞不丝万三业丝丄; //Field offset: 0x0
 	[SerializeField]
 	private UIGrid _socialButtonsGrid; //Field offset: 0x20
 	[SerializeField]
@@ -110,20 +110,20 @@ internal sealed class MainMenuFreePanel : MonoBehaviour
 	public Transform _settingsPanel; //Field offset: 0xF0
 	[SerializeField]
 	public GameObject _emailSubscribePrefab; //Field offset: 0xF8
-	private EmailInputPanel 丒丌丄丞下不丆不七; //Field offset: 0x100
+	private EmailInputPanel 丕丒丂丑业且七丒东; //Field offset: 0x100
 
-	internal EmailInputPanel 丈且万不丛不丙七东
+	internal EmailInputPanel 丑专丅业且丐丌丁且
 	{
 		internal get { } //Length: 604
 	}
 
 	public MainMenuFreePanel() { }
 
-	public void HandleAghanimClicked(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	public void HandleAghanimClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	public void HandleDiscordClicked() { }
 
-	public void HandleTikTokClicked(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	public void HandleTikTokClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	public void HandleVKClicked() { }
 
@@ -133,37 +133,37 @@ internal sealed class MainMenuFreePanel : MonoBehaviour
 
 	public void OnSocialGunButtonClicked() { }
 
-	public void SetVisible(bool 丑丏丝业丈丂一丙上) { }
+	public void SetVisible(bool 三丂丆丐丌丛东丆与) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一丕且丈丁下丆与丕(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丁丌丙业东丄丈下丏(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丁且且丗不万丑丘丆() { }
+	private void 七一丝上丘丄丛丑丈(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丂上丝与丏丌万三丆(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丆丂上下丂丐世丆下(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	[IteratorStateMachine(typeof(且业丌丘东丛丑丐三))]
-	private IEnumerator 丅一丑下下丘与丘丝() { }
+	internal void 丆与丂一上丌丏丛专() { }
 
-	private void 万丂丑且丆世丈丄丕(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 万丐丌丂丄丄下丘不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 三七丗丆丘丅东七上(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	[IteratorStateMachine(typeof(丅丘万丞丘丘且丈丆))]
+	private IEnumerator 丌万丑专丆专上丄丂() { }
 
-	private void 丌七下一丒丕下丌上(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal EmailInputPanel 与不一丂不丐丅丆丒() { }
 
-	internal EmailInputPanel 与丁丘万三与与丑丁() { }
+	private void 丐万丅丙丁与丕业丏(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 专丁丁万丁丆万丝丝() { }
+	private void 业丈丕丏丟丞业丁一(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 专丌业丄丆不丗丏丑(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 业丘世丏不丅三下万(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丗丗丌丕丒世七三且(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丛丝丙丂不万丛丆丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丙七丙世三业丙七与(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 东丅丅万丁丞且丄东() { }
 
-	private void 丝不一一丙丈丙丘世(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丝丝丛丕丅丘丁业丂(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

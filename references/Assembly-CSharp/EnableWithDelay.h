@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "EnableWithDelay"sv, "internal sealed class EnableWithDelay : PGBehaviour"sv, ""sv, 3, -1},
     {"EnableWithDelay"sv, "field"sv, "content"sv, "internal GameObject content; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"EnableWithDelay"sv, "field"sv, "enableContentDelay"sv, "internal float enableContentDelay; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"EnableWithDelay"sv, "field"sv, "丘东与与丗万东下丘"sv, "private string 丘东与与丗万东下丘; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"EnableWithDelay"sv, "property"sv, "不丗丞丄丗下三丄丅"sv, "private string 不丗丞丄丗下三丄丅"sv, ""sv, 11, -1},
-    {"EnableWithDelay.不丗丞丄丗下三丄丅"sv, "accessor"sv, "get"sv, "private get { } //Length: 165"sv, ""sv, 13, -1},
+    {"EnableWithDelay"sv, "field"sv, "与丌丕丂丝丘丆丑丁"sv, "private string 与丌丕丂丝丘丆丑丁; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"EnableWithDelay"sv, "property"sv, "丙不丈丝东丗丟丛丄"sv, "private string 丙不丈丝东丗丟丛丄"sv, ""sv, 11, -1},
+    {"EnableWithDelay.丙不丈丝东丗丟丛丄"sv, "accessor"sv, "get"sv, "private get { } //Length: 165"sv, ""sv, 13, -1},
     {"EnableWithDelay"sv, "method"sv, "EnableWithDelay"sv, "public EnableWithDelay() { }"sv, ""sv, 16, -1},
     {"EnableWithDelay"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"EnableWithDelay"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
-    {"EnableWithDelay"sv, "method"sv, "丙丙万业下三七不东"sv, "private void 丙丙万业下三七不东() { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"EnableWithDelay"sv, "method"sv, "丝下丕丒丌丄丄丄专"sv, "private string 丝下丕丒丌丄丄丄专() { }"sv, ""sv, 25, -1},
+    {"EnableWithDelay"sv, "method"sv, "丆丐一世丄与丞世万"sv, "private string 丆丐一世丄与丞世万() { }"sv, ""sv, 22, -1},
+    {"EnableWithDelay"sv, "method"sv, "丏丞且丐丞业东丙丘"sv, "private void 丏丞且丐丞业东丙丘() { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

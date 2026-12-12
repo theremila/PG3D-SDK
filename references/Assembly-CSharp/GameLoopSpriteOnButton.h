@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"GameLoopSpriteOnButton"sv, "field"sv, "LoopType"sv, "internal GameplayLoopType LoopType; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"GameLoopSpriteOnButton"sv, "field"sv, "Sprite"sv, "private UIBasicSprite Sprite; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"GameLoopSpriteOnButton"sv, "method"sv, "GameLoopSpriteOnButton"sv, "public GameLoopSpriteOnButton() { }"sv, ""sv, 10, -1},
-    {"GameLoopSpriteOnButton"sv, "method"sv, "上东丝七且丝丆三丗"sv, "internal void 上东丝七且丝丆三丗(Nullable<Int32> 万丅三且丏丗丘业与 = null) { }"sv, ""sv, 12, -1},
-    {"GameLoopSpriteOnButton"sv, "method"sv, "业专丆世与三丆丌丈"sv, "private void 业专丆世与三丆丌丈(string 一世丏丅丛丙丌丆丕, string 丝丁丗丝万丁丛丌与) { }"sv, ""sv, 14, -1},
+    {"GameLoopSpriteOnButton"sv, "method"sv, "丆东丛七一丞丟一丝"sv, "internal void 丆东丛七一丞丟一丝(Nullable<Int32> 世丂东上一三丈与不 = null) { }"sv, ""sv, 12, -1},
+    {"GameLoopSpriteOnButton"sv, "method"sv, "丕丁丛且丙不且万东"sv, "private void 丕丁丛且丙不且万东(string 东丄丙丐且丘东世丞, string 丟万丑丂东丌七世丌) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -2,12 +2,12 @@ namespace PGCompany;
 
 public class DynamicStringWrapGridItem : MonoBehaviour
 {
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	public int wrapIndex; //Field offset: 0x20
 	[CompilerGenerated]
-	private UIWidget <一下丒丑不上丛下丙>k__BackingField; //Field offset: 0x28
+	private UIWidget <丅丙丗丞一丅且丙三>k__BackingField; //Field offset: 0x28
 
-	public private UIWidget 丂丛丛七丈丌丕业丐
+	public private UIWidget 丟丒下业且丐上丌丂
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,9 +22,9 @@ public class DynamicStringWrapGridItem : MonoBehaviour
 	[CompilerGenerated]
 	public UIWidget get_Widget() { }
 
-	public override void UpdateContent(string 且丒丒且丛丐丈丘不) { }
+	public override void UpdateContent(string 丙万七丅与丄一丝丞) { }
 
 	[CompilerGenerated]
-	private void 丏世三东丈丕丐丂世(UIWidget 丞丟丟上七丗不下丐) { }
+	private void 丟丈三丐丙丅专专丈(UIWidget 丞丟丙丅下万丒丙七) { }
 
 }

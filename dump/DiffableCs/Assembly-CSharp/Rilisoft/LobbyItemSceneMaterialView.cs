@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public class LobbyItemSceneMaterialView : LobbyItemSceneViewBase, 丄七丟且丕与丅专世
+public class LobbyItemSceneMaterialView : LobbyItemSceneViewBase, 丄下下丒丗丄丝丗丘
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,13 +12,13 @@ public class LobbyItemSceneMaterialView : LobbyItemSceneViewBase, 丄七丟且�
 
 		public <>c() { }
 
-		internal Material 丅东专丛丈一丏丏丌(string m) { }
+		internal Material 丆业丝东东丐世东丆(string m) { }
 
 	}
 
-	private Material[] 世丞且丄丘上万万丆; //Field offset: 0x58
+	private Material[] 万丏丑上丑丄东丈万; //Field offset: 0x58
 
-	protected virtual GameObject 专不东丆丏丘不与丙
+	protected virtual GameObject 三东丄丛丝丕东丄与
 	{
 		 get { } //Length: 83
 	}
@@ -29,10 +29,10 @@ public class LobbyItemSceneMaterialView : LobbyItemSceneViewBase, 丄七丟且�
 
 	public virtual void Kill() { }
 
-	public virtual void Setup(Transform 世丆七丆丐丝丗七丁, 上丝与丘丅丕丄丝一 世丅丐丆丘业丂丒丂) { }
+	public virtual void Setup(Transform 下丑丆丘专丙丌与丆, 丁下丝丕丞丈不丘与 万丙且丕丑丛丕下下) { }
 
 	public virtual void UpdateView() { }
 
-	protected virtual GameObject 丈下丂丞丞丙丗丝东() { }
+	protected virtual GameObject 世丁丝丈七丟三丅丁() { }
 
 }

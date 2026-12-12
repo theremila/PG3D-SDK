@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/ConstructableOfferIn
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ConstructableOfferInfo"sv, "internal sealed class ConstructableOfferInfo : StorePromotionInfoUIAbstract"sv, ""sv, 3, -1},
     {"ConstructableOfferInfo"sv, "field"sv, "constructableOfferView"sv, "private ConstructableOfferView constructableOfferView; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
-    {"ConstructableOfferInfo"sv, "field"sv, "三丟下丑专丗上业且"sv, "private 丕丗世丘丕不丅丂世 三丟下丑专丗上业且; //Field offset: 0x90"sv, ""sv, 7, 144},
-    {"ConstructableOfferInfo"sv, "field"sv, "丂万丁与一丆七丘一"sv, "private readonly List<丟丒且下丄七丌下东> 丂万丁与一丆七丘一; //Field offset: 0x98"sv, ""sv, 8, 152},
+    {"ConstructableOfferInfo"sv, "field"sv, "一东不业一万丐万下"sv, "private 东丈丕丕一下丐丕三 一东不业一万丐万下; //Field offset: 0x90"sv, ""sv, 7, 144},
+    {"ConstructableOfferInfo"sv, "field"sv, "丒丅丆三一丞下丗丈"sv, "private readonly List<下不丌万东上一丘丐> 丒丅丆三一丞下丗丈; //Field offset: 0x98"sv, ""sv, 8, 152},
     {"ConstructableOfferInfo"sv, "method"sv, "ConstructableOfferInfo"sv, "public ConstructableOfferInfo() { }"sv, ""sv, 10, -1},
-    {"ConstructableOfferInfo"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "protected virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 12, -1},
-    {"ConstructableOfferInfo"sv, "method"sv, "丒丂丕丂丛丁丝丙丒"sv, "private void 丒丂丕丂丛丁丝丙丒() { }"sv, ""sv, 14, -1},
-    {"ConstructableOfferInfo"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈, object 丗不专下丒丗丞丝丄 = null, 与丑不丙丞丅丒丒丐 三三三丛丒丂丙丟丒 = 0) { }"sv, ""sv, 16, -1},
+    {"ConstructableOfferInfo"sv, "method"sv, "丌丛一丅丁一丛丅丐"sv, "private void 丌丛一丅丁一丛丅丐() { }"sv, ""sv, 12, -1},
+    {"ConstructableOfferInfo"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "protected virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 14, -1},
+    {"ConstructableOfferInfo"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, object 上丗丝万七丅丏万且 = null, 丐丒上丅丆丌丛丟丒 下丁专七丏东不世世 = 0) { }"sv, ""sv, 16, -1},
 }};
 }

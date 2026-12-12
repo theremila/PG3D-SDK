@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "SPViewComonentOfferWall"sv, "internal sealed class SPViewComonentOfferWall : SPViewComponentBase"sv, ""sv, 3, -1},
     {"SPViewComonentOfferWall"sv, "field"sv, "offerWallView"sv, "private OfferWallView offerWallView; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"SPViewComonentOfferWall"sv, "method"sv, "SPViewComonentOfferWall"sv, "public SPViewComonentOfferWall() { }"sv, ""sv, 8, -1},
-    {"SPViewComonentOfferWall"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 10, -1},
+    {"SPViewComonentOfferWall"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 10, -1},
 }};
 }

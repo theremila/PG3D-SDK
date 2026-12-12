@@ -17,12 +17,12 @@ internal sealed class CharacterCell : MonoBehaviour
 	[SerializeField]
 	private GameObject selectedLabel; //Field offset: 0x50
 
-	public UIBasicSprite 丆下丐丗不丑丂丆丆
+	public UIBasicSprite 丌上丆东丝世专丗万
 	{
 		 get { } //Length: 107
 	}
 
-	public UIBasicSprite 丐三七丘丈丞丘下丑
+	public UIBasicSprite 丒且丏丑七丂丒丗丐
 	{
 		 get { } //Length: 107
 	}
@@ -33,12 +33,12 @@ internal sealed class CharacterCell : MonoBehaviour
 
 	public UIBasicSprite get_Icon() { }
 
-	internal void 丌丟丐丛万丆三与丈(int 且丌丑丟丟一世不丙, int 且丝丝丂丙上丟丁万) { }
+	internal void 一丑七丕丂丅不丕丆(bool 丞丟丙丅下万丒丙七) { }
 
-	internal static string 丕丑丏丂丝丁世业丆(世三丌世丛丒丅丅丝 丝丙丟三且丈且丂丗) { }
+	internal static string 丈丐丘丟一一丘与丂(七不丒万业丟丂丐下 丏丙丝不与丐丒丒丂) { }
 
-	internal void 业丁丞上丅丕专三丄(丅丕一丙丙东三丅丞 万业东上丆丛不三丙, string 世与丟丘上专丅丅丏) { }
+	internal void 丐且世万丏世丘一丌(且世丈万业丛业丈且 上专丙世丏丙丈丟专, string 丙丑下丘丅丘三丅丟) { }
 
-	internal void 东丂丕丝丑丌丂丅七(bool 丞丟丟上七丗不下丐) { }
+	internal void 丒丛三丕丏七且上上(int 丗丟世下不不丂丄丁, int 丁丅丆丛丅丟丈世丁) { }
 
 }

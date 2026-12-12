@@ -2,7 +2,7 @@
 
 public class ClansInputEditViewController : MonoBehaviour
 {
-	internal enum 丅七世丏丞丝七一上 : int
+	internal enum 三丆丞丝且世丕丕丁 : int
 	{
 		ClanName = 0,
 		ClanSlogan = 1,
@@ -12,8 +12,8 @@ public class ClansInputEditViewController : MonoBehaviour
 	private UIButton btnCancel; //Field offset: 0x20
 	[SerializeField]
 	private UIButton btnOk; //Field offset: 0x28
-	private 丝丈三七丈上一上丂 且东丁下丞丒上丌丄; //Field offset: 0x30
-	private 丅七世丏丞丝七一上 业丁丅丑丙丑丛丙业; //Field offset: 0x38
+	private 不专丛丑上不丞上东 丙下专且世一丐丂丗; //Field offset: 0x30
+	private 三丆丞丝且世丕丕丁 丟丂丑丐丒丌丘丅丑; //Field offset: 0x38
 	[SerializeField]
 	private UILabel windowText; //Field offset: 0x40
 
@@ -21,10 +21,10 @@ public class ClansInputEditViewController : MonoBehaviour
 
 	private void Awake() { }
 
-	private void 七七与万丙丒丘丒与(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丄不丙丑丕丞丝下万(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 下一下东不一上丞与(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 上丅上丛丁丕东业东(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 世丂丟丞丘世业丄丟(丝丈三七丈上一上丂 丑下专与东与丈丈丆, 丅七世丏丞丝七一上 丒与一东丙丞丅丒七) { }
+	internal void 世不丐丌与丕三专丑(不专丛丑上不丞上东 丐上丗丞丏丙丗且东, 三丆丞丝且世丕丕丁 丑世丒丗七丞丛一东) { }
 
 }

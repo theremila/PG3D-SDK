@@ -9,79 +9,20 @@ public class UICamera : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static 丞丐丌三七丙丕丈丙<丞七丌丁丄丂与丂丆> <>9__164_0; //Field offset: 0x8
-		public static 丞丐丌三七丙丕丈丙<丞七丌丁丄丂与丂丆> <>9__164_1; //Field offset: 0x10
+		public static 丂丅上丆丘下丂世七<业丄丗丆丂万丝与专> <>9__164_0; //Field offset: 0x8
+		public static 丂丅上丆丘下丂世七<业丄丗丆丂万丝与专> <>9__164_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 七下丕丌三七丐丌丆(丞七丌丁丄丂与丂丆 r1, 丞七丌丁丄丂与丂丆 r2) { }
+		internal int 丂丂上丏丕世不上三(业丄丗丆丂万丝与专 r1, 业丄丗丆丂万丝与专 r2) { }
 
-		internal int 丌丟丏一丛丙丐丈业(丞七丌丁丄丂与丂丆 r1, 丞七丌丁丄丂与丂丆 r2) { }
-
-	}
-
-	internal sealed class 丁丗丞业丁丈丒世与 : MulticastDelegate
-	{
-
-		public 丁丗丞业丁丈丒世与(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(int 丏丛七专三丕丆世一, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override 丄丐丁丄专与丛丈与 EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override 丄丐丁丄专与丛丈与 Invoke(int 丏丛七专三丕丆世一) { }
+		internal int 丆丘七丝万丟三与丝(业丄丗丆丂万丝与专 r1, 业丄丗丆丂万丝与专 r2) { }
 
 	}
 
-	internal sealed class 丂丆丆丂七丆一与丝 : MulticastDelegate
-	{
-
-		public 丂丆丆丂七丆一与丝(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(Vector2 丏丟七东上上且丑且, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke(Vector2 丏丟七东上上且丑且) { }
-
-	}
-
-	internal sealed class 丂丞丐业业丟万丒丁 : MulticastDelegate
-	{
-
-		public 丂丞丐业业丟万丒丁(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(KeyCode 丞丝丒万丄上丒丅丑, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override bool EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override bool Invoke(KeyCode 丞丝丒万丄上丒丅丑) { }
-
-	}
-
-	internal sealed class 七万世丞专丟与下丕 : MulticastDelegate
-	{
-
-		public 七万世丞专丟与下丕(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(GameObject 上且不丌万丒丛一丆, GameObject 且丄丐丄丒丌东丙万, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke(GameObject 上且不丌万丒丛一丆, GameObject 且丄丐丄丒丌东丙万) { }
-
-	}
-
-	internal enum 七丒不丗丕丛业丂丛 : int
-	{
-		None = 0,
-		Always = 1,
-		BasedOnDelta = 2,
-	}
-
-	internal enum 七且东丈东万丑丈专 : int
+	internal enum 一丞与丁丐丝丙专七 : int
 	{
 		World_3D = 0,
 		UI_3D = 1,
@@ -89,198 +30,86 @@ public class UICamera : MonoBehaviour
 		UI_2D = 3,
 	}
 
-	internal class 丄丐丁丄专与丛丈与
-	{
-		public int 丕丙丘七丞丟丙一专; //Field offset: 0x10
-		public TouchPhase 丈东丏世丗丈丏丈丐; //Field offset: 0x14
-		public Vector2 三三丟丝丕丝上丕专; //Field offset: 0x18
-		public int 丙丛与丝丌丑丁下丁; //Field offset: 0x20
-
-		public 丄丐丁丄专与丛丈与() { }
-
-	}
-
-	internal sealed class 丆丁丛下万丞丞丕丐 : MulticastDelegate
+	internal sealed class 丅下不丂丏东丛丐丘 : MulticastDelegate
 	{
 
-		public 丆丁丛下万丞丞丕丐(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丅下不丂丏东丛丐丘(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(GameObject 上且不丌万丒丛一丆, Vector2 丏丟七东上上且丑且, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke(GameObject 上且不丌万丒丛一丆, Vector2 丏丟七东上上且丑且) { }
-
-	}
-
-	internal sealed class 丆丐东丗与丂丌七上 : MulticastDelegate
-	{
-
-		public 丆丐东丗与丂丌七上(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke() { }
-
-	}
-
-	internal sealed class 丈丁上丝七丐业丆世 : MulticastDelegate
-	{
-
-		public 丈丁上丝七丐业丆世(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override bool EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override bool EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
 		public override bool Invoke() { }
 
 	}
 
-	internal sealed class 三丈丈丁丑万丕世丕 : MulticastDelegate
+	internal sealed class 丈七与世丌下万丘丙 : MulticastDelegate
 	{
 
-		public 三丈丈丁丑万丕世丕(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丈七与世丌下万丘丙(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(GameObject 丂丄丝丂业一丝丆丟, bool 丒丕三丗七且丑丄且, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
-		public override void Invoke() { }
+		public override void Invoke(GameObject 丂丄丝丂业一丝丆丟, bool 丒丕三丗七且丑丄且) { }
 
 	}
 
-	internal sealed class 上丘丞丈丐丐上丞丛 : MulticastDelegate
+	internal sealed class 不丆与丕丐丌丂业世 : MulticastDelegate
 	{
 
-		public 上丘丞丈丐丐上丞丛(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 不丆与丕丐丌丂业世(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(Vector2 一丏上丌丈丈丘万丁, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
-		public override void Invoke() { }
+		public override void Invoke(Vector2 一丏上丌丈丈丘万丁) { }
 
 	}
 
-	internal sealed class 上丙三丈丏丂不丝丛 : MulticastDelegate
+	internal sealed class 丏丐且不万丆丟丌丛 : MulticastDelegate
 	{
 
-		public 上丙三丈丏丂不丝丛(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丏丐且不万丆丟丌丛(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(GameObject 上且不丌万丒丛一丆, bool 丗丁丈丒丕三丗东丅, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(GameObject 丂丄丝丂业一丝丆丟, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
-		public override void Invoke(GameObject 上且不丌万丒丛一丆, bool 丗丁丈丒丕三丗东丅) { }
+		public override void Invoke(GameObject 丂丄丝丂业一丝丆丟) { }
 
 	}
 
-	internal sealed class 不丒丒丞丏与丘丁下 : MulticastDelegate
+	internal sealed class 丑且丘丆丏不丅丁七 : MulticastDelegate
 	{
 
-		public 不丒丒丞丏与丘丁下(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丑且丘丆丏不丅丁七(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(GameObject 上且不丌万丒丛一丆, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(string 丞七专万丞丐一三丒, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override float EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
-		public override void Invoke(GameObject 上且不丌万丒丛一丆) { }
+		public override float Invoke(string 丞七专万丞丐一三丒) { }
 
 	}
 
-	internal sealed class 丑丟丒丝丝丏业东上 : MulticastDelegate
+	internal sealed class 丒业不丆丗丐不丄丕 : MulticastDelegate
 	{
 
-		public 丑丟丒丝丝丏业东上(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丒业不丆丗丐不丄丕(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(GameObject 丂丄丝丂业一丝丆丟, Vector2 一丏上丌丈丈丘万丁, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override int EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
-		public override int Invoke() { }
-
-	}
-
-	internal enum 丒丒与丙丂专下丝丟 : int
-	{
-		Mouse = 0,
-		Touch = 1,
-		Controller = 2,
-	}
-
-	internal class 世丌下世七丞丝不丕
-	{
-		public KeyCode 丞丝丒万丄上丒丅丑; //Field offset: 0x10
-		public Vector2 丝不丗丙丏丌万丌丂; //Field offset: 0x14
-		public Vector2 一世丝与业专七丛丈; //Field offset: 0x1C
-		public Vector2 丏丟七东上上且丑且; //Field offset: 0x24
-		public Vector2 丝丂万与丌丒东七世; //Field offset: 0x2C
-		public Camera 丘且世上下丄丏业丄; //Field offset: 0x38
-		public GameObject 丆世世丞丟丝丗丄丒; //Field offset: 0x40
-		public GameObject 万与七丕丟丝万丒世; //Field offset: 0x48
-		public GameObject 丏不七丁丑丞东丁下; //Field offset: 0x50
-		public GameObject 丅丒丈丛下丙丌三丏; //Field offset: 0x58
-		public bool 丘丂丅丆丞且下丏丄; //Field offset: 0x60
-		public float 丆丟丝丌三一丗万丞; //Field offset: 0x64
-		public float 东且万丕丙业与丈丙; //Field offset: 0x68
-		public 七丒不丗丕丛业丂丛 三不丒丛丁丟与丒三; //Field offset: 0x6C
-		public bool 丒丈一上丞丐专世丐; //Field offset: 0x70
-		public bool 丐丘且三丏丆丅丂丂; //Field offset: 0x71
-		public bool 三丗丛不丁万丘丏丙; //Field offset: 0x72
-		public bool 丝丑丈不三三一一东; //Field offset: 0x73
-		public int 专丌专丕丅丏丈丌下; //Field offset: 0x74
-		public float 东丒丗丑下丌丙丟与; //Field offset: 0x78
-		public float 业下丕丂丘业不丗丅; //Field offset: 0x7C
-
-		public float 丁三丒丏丒一上专丂
-		{
-			 get { } //Length: 27
-		}
-
-		public bool 七丁丝丞业丛专丛丝
-		{
-			 get { } //Length: 326
-		}
-
-		public 世丌下世七丞丝不丕() { }
-
-		public float 下万万东丆丙不丛业() { }
-
-		public bool 业下丒丙丒丅万东丙() { }
-
-	}
-
-	internal sealed class 世世丁丕丆与丐丈丒 : MulticastDelegate
-	{
-
-		public 世世丁丕丆与丐丈丒(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(string 丐下丄丆丏世丁一一, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override float EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override float Invoke(string 丐下丄丆丏世丁一一) { }
-
-	}
-
-	internal sealed class 丘丆上丅丂与丟丄丘 : MulticastDelegate
-	{
-
-		public 丘丆上丅丂与丟丄丘(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(GameObject 上且不丌万丒丛一丆, float 丏丟七东上上且丑且, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke(GameObject 上且不丌万丒丛一丆, float 丏丟七东上上且丑且) { }
+		public override void Invoke(GameObject 丂丄丝丂业一丝丆丟, Vector2 一丏上丌丈丈丘万丁) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛万丘与丛一丕丛丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专下一世丏丅三且丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -299,7 +128,7 @@ public class UICamera : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛万丘与丛一丕丛丒(int <>1__state) { }
+		public 专下一世丏丅三且丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -317,95 +146,266 @@ public class UICamera : MonoBehaviour
 
 	}
 
-	internal sealed class 丝与一一与且丄丕丄 : MulticastDelegate
+	internal sealed class 专丝丆丌丈业下业丕 : MulticastDelegate
 	{
 
-		public 丝与一一与且丄丕丄(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 专丝丆丌丈业下业丕(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(GameObject 上且不丌万丒丛一丆, KeyCode 丞丝丒万丄上丒丅丑, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(int 东三丑丗丟丟丑丘与, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override 丘丘丂不丑业丐与丒 EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
-		public override void Invoke(GameObject 上且不丌万丒丛一丆, KeyCode 丞丝丒万丄上丒丅丑) { }
+		public override 丘丘丂不丑业丐与丒 Invoke(int 东三丑丗丟丟丑丘与) { }
 
 	}
 
-	private struct 丞七丌丁丄丂与丂丆
+	internal enum 丗丂丁丌世丅丂丆丞 : int
 	{
-		public int 丄世一丏世与丟丝丑; //Field offset: 0x0
-		public RaycastHit 丅丞下三丝丕万丙三; //Field offset: 0x4
-		public Vector3 丟不丐三且丒且丙丕; //Field offset: 0x30
-		public GameObject 上且不丌万丒丛一丆; //Field offset: 0x40
+		Mouse = 0,
+		Touch = 1,
+		Controller = 2,
+	}
+
+	internal sealed class 且丌业业一不下丆丕 : MulticastDelegate
+	{
+
+		public 且丌业业一不下丆丕(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke() { }
 
 	}
 
-	internal static HashSet<GameObject> 一丟不上丐丄丝万丌; //Field offset: 0x0
-	public static 丞丛与丝丒丆上丘不<UICamera> list; //Field offset: 0x8
-	public static 丂丞丐业业丟万丒丁 GetKeyDown; //Field offset: 0x10
-	public static 丂丞丐业业丟万丒丁 GetKeyUp; //Field offset: 0x18
-	public static 丂丞丐业业丟万丒丁 GetKey; //Field offset: 0x20
-	public static 世世丁丕丆与丐丈丒 GetAxis; //Field offset: 0x28
-	public static 丈丁上丝七丐业丆世 GetAnyKeyDown; //Field offset: 0x30
-	public static 三丈丈丁丑万丕世丕 onScreenResize; //Field offset: 0x38
-	public static 上丘丞丈丐丐上丞丛 onCustomInput; //Field offset: 0x40
+	internal sealed class 丕不丙业世丕丏丛丝 : MulticastDelegate
+	{
+
+		public 丕不丙业世丕丏丛丝(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override int EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override int Invoke() { }
+
+	}
+
+	internal sealed class 世丘不万丕丐丏丙与 : MulticastDelegate
+	{
+
+		public 世丘不万丕丐丏丙与(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke() { }
+
+	}
+
+	internal sealed class 丘丁业丗丕一与专丌 : MulticastDelegate
+	{
+
+		public 丘丁业丗丕一与专丌(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(GameObject 丂丄丝丂业一丝丆丟, float 一丏上丌丈丈丘万丁, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke(GameObject 丂丄丝丂业一丝丆丟, float 一丏上丌丈丈丘万丁) { }
+
+	}
+
+	internal class 丘丘丂不丑业丐与丒
+	{
+		public int 三七不丐丁丒丂下且; //Field offset: 0x10
+		public TouchPhase 不丄且业丗七一丟下; //Field offset: 0x14
+		public Vector2 上丁丄东专丅丂丏下; //Field offset: 0x18
+		public int 丅上丛七业专不且丅; //Field offset: 0x20
+
+		public 丘丘丂不丑业丐与丒() { }
+
+	}
+
+	private struct 业丄丗丆丂万丝与专
+	{
+		public int 丗与东七丂丂不世万; //Field offset: 0x0
+		public RaycastHit 世丗丏丂七丂一丟世; //Field offset: 0x4
+		public Vector3 上丅丟丂丌东丛下丝; //Field offset: 0x30
+		public GameObject 丂丄丝丂业一丝丆丟; //Field offset: 0x40
+
+	}
+
+	internal sealed class 业且丞丗万丒丄且专 : MulticastDelegate
+	{
+
+		public 业且丞丗万丒丄且专(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(GameObject 丂丄丝丂业一丝丆丟, KeyCode 丁丑上丌下专丈一丆, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke(GameObject 丂丄丝丂业一丝丆丟, KeyCode 丁丑上丌下专丈一丆) { }
+
+	}
+
+	internal enum 丛上三专丗丗专丑丝 : int
+	{
+		None = 0,
+		Always = 1,
+		BasedOnDelta = 2,
+	}
+
+	internal sealed class 丛下丅丂三专丏丕丝 : MulticastDelegate
+	{
+
+		public 丛下丅丂三专丏丕丝(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke() { }
+
+	}
+
+	internal sealed class 丛东三与丒丘丒丟丘 : MulticastDelegate
+	{
+
+		public 丛东三与丒丘丒丟丘(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(KeyCode 丁丑上丌下专丈一丆, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override bool EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override bool Invoke(KeyCode 丁丑上丌下专丈一丆) { }
+
+	}
+
+	internal sealed class 东丗丛丂丘三丆丁丕 : MulticastDelegate
+	{
+
+		public 东丗丛丂丘三丆丁丕(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(GameObject 丂丄丝丂业一丝丆丟, GameObject 丕世上丌丆丌丑丆且, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke(GameObject 丂丄丝丂业一丝丆丟, GameObject 丕世上丌丆丌丑丆且) { }
+
+	}
+
+	internal class 丞丙丛东上丒一丈丐
+	{
+		public KeyCode 丁丑上丌下专丈一丆; //Field offset: 0x10
+		public Vector2 丌丅与丙丈三丟不三; //Field offset: 0x14
+		public Vector2 丑丒与丕专丏七丏丈; //Field offset: 0x1C
+		public Vector2 一丏上丌丈丈丘万丁; //Field offset: 0x24
+		public Vector2 且丈丒丆丈业下万丒; //Field offset: 0x2C
+		public Camera 丐丝丏业丘丏丕丂丂; //Field offset: 0x38
+		public GameObject 丛丒丆下丐三与业丛; //Field offset: 0x40
+		public GameObject 丑世丌丛丐丝丈且七; //Field offset: 0x48
+		public GameObject 上丝上丏丟丑万丘丂; //Field offset: 0x50
+		public GameObject 丄业丕三丒与丅且丝; //Field offset: 0x58
+		public bool 丒不丝世丝丌东下万; //Field offset: 0x60
+		public float 世丆下七丕丙丏丁丑; //Field offset: 0x64
+		public float 与丄不且丈业丕丕丐; //Field offset: 0x68
+		public 丛上三专丗丗专丑丝 东丕丌业丘丄专丆上; //Field offset: 0x6C
+		public bool 丑丙丅三丑丑丄业丈; //Field offset: 0x70
+		public bool 万丒丒丕丅东丄与丗; //Field offset: 0x71
+		public bool 万不万丗丏不七丘专; //Field offset: 0x72
+		public bool 丕下丘丆丑丏上丆丝; //Field offset: 0x73
+		public int 丁且一丙丟丆丝丌丐; //Field offset: 0x74
+		public float 东丏上丛丆丑丝丐一; //Field offset: 0x78
+		public float 丄七丁丞丑丌丄不丐; //Field offset: 0x7C
+
+		public bool 丂上丛丛丟丑三东丐
+		{
+			 get { } //Length: 326
+		}
+
+		public float 东丌丏丁丆七丐七东
+		{
+			 get { } //Length: 27
+		}
+
+		public 丞丙丛东上丒一丈丐() { }
+
+		public float 丌丌丒三且不丁下丟() { }
+
+		public bool 丟丂丟丏丐丗丟世且() { }
+
+	}
+
+	internal static HashSet<GameObject> 丁丟丟丂世业丘丆东; //Field offset: 0x0
+	public static 专丒三丂丘丞三三丂<UICamera> list; //Field offset: 0x8
+	public static 丛东三与丒丘丒丟丘 GetKeyDown; //Field offset: 0x10
+	public static 丛东三与丒丘丒丟丘 GetKeyUp; //Field offset: 0x18
+	public static 丛东三与丒丘丒丟丘 GetKey; //Field offset: 0x20
+	public static 丑且丘丆丏不丅丁七 GetAxis; //Field offset: 0x28
+	public static 丅下不丂丏东丛丐丘 GetAnyKeyDown; //Field offset: 0x30
+	public static 世丘不万丕丐丏丙与 onScreenResize; //Field offset: 0x38
+	public static 且丌业业一不下丆丕 onCustomInput; //Field offset: 0x40
 	public static bool showTooltips; //Field offset: 0x48
-	private static bool 丁丏丈丂丒专世东七; //Field offset: 0x49
-	private static Vector2 上丗丞丑万丒丐丞丈; //Field offset: 0x4C
+	private static bool 东专东丝丆丟东专丒; //Field offset: 0x49
+	private static Vector2 丑不与丛专丑丄七丞; //Field offset: 0x4C
 	public static Vector3 lastWorldPosition; //Field offset: 0x54
 	public static RaycastHit lastHit; //Field offset: 0x60
 	public static int lastHitFrame; //Field offset: 0x8C
 	public static UICamera current; //Field offset: 0x90
 	public static Camera currentCamera; //Field offset: 0x98
-	public static 丆丐东丗与丂丌七上 onSchemeChange; //Field offset: 0xA0
-	private static 丒丒与丙丂专下丝丟 丂丌丛丌丆丏丑丗丄; //Field offset: 0xA8
+	public static 丛下丅丂三专丏丕丝 onSchemeChange; //Field offset: 0xA0
+	private static 丗丂丁丌世丅丂丆丞 万丟丄且丑丐下丑世; //Field offset: 0xA8
 	public static int currentTouchID; //Field offset: 0xAC
-	private static KeyCode 丘丘丛丘与丅丆丆专; //Field offset: 0xB0
-	public static 世丌下世七丞丝不丕 currentTouch; //Field offset: 0xB8
-	private static bool 世专丁专丂万丐丁丂; //Field offset: 0xC0
-	private static GameObject 丂丞丙丂丌且专丑东; //Field offset: 0xC8
+	private static KeyCode 丛丏世丌丕一专丁且; //Field offset: 0xB0
+	public static 丞丙丛东上丒一丈丐 currentTouch; //Field offset: 0xB8
+	private static bool 专丁三丏与丌专下丙; //Field offset: 0xC0
+	private static GameObject 三不丂下不丈丆丁一; //Field offset: 0xC8
 	public static GameObject fallThrough; //Field offset: 0xD0
-	public static 不丒丒丞丏与丘丁下 onClick; //Field offset: 0xD8
-	public static 不丒丒丞丏与丘丁下 onDoubleClick; //Field offset: 0xE0
-	public static 上丙三丈丏丂不丝丛 onHover; //Field offset: 0xE8
-	public static 上丙三丈丏丂不丝丛 onPress; //Field offset: 0xF0
-	public static 上丙三丈丏丂不丝丛 onSelect; //Field offset: 0xF8
-	public static 丘丆上丅丂与丟丄丘 onScroll; //Field offset: 0x100
-	public static 丆丁丛下万丞丞丕丐 onDrag; //Field offset: 0x108
-	public static 丆丁丛下万丞丞丕丐 onMovedThumb; //Field offset: 0x110
-	public static 不丒丒丞丏与丘丁下 onDragStart; //Field offset: 0x118
-	public static 七万世丞专丟与下丕 onDragOver; //Field offset: 0x120
-	public static 七万世丞专丟与下丕 onDragOut; //Field offset: 0x128
-	public static 不丒丒丞丏与丘丁下 onDragEnd; //Field offset: 0x130
-	public static 七万世丞专丟与下丕 onDrop; //Field offset: 0x138
-	public static 丝与一一与且丄丕丄 onKey; //Field offset: 0x140
-	public static 丝与一一与且丄丕丄 onNavigate; //Field offset: 0x148
-	public static 丆丁丛下万丞丞丕丐 onPan; //Field offset: 0x150
-	public static 上丙三丈丏丂不丝丛 onTooltip; //Field offset: 0x158
-	public static 丂丆丆丂七丆一与丝 onMouseMove; //Field offset: 0x160
-	private static 世丌下世七丞丝不丕[] 丛丐丛下世丂万一业; //Field offset: 0x168
-	public static 世丌下世七丞丝不丕 controller; //Field offset: 0x170
-	public static List<世丌下世七丞丝不丕> activeTouches; //Field offset: 0x178
-	private static List<Int32> 丑东丄丌丌丐世且且; //Field offset: 0x180
-	private static int 丌丗丄丆丂不丆丅三; //Field offset: 0x188
-	private static int 丏丆丈丏东下丏上丏; //Field offset: 0x18C
-	private static GameObject 丈丑万三与丅丌专丙; //Field offset: 0x190
-	private static float 丐丐一丏专且丐世丁; //Field offset: 0x198
+	public static 丏丐且不万丆丟丌丛 onClick; //Field offset: 0xD8
+	public static 丏丐且不万丆丟丌丛 onDoubleClick; //Field offset: 0xE0
+	public static 丈七与世丌下万丘丙 onHover; //Field offset: 0xE8
+	public static 丈七与世丌下万丘丙 onPress; //Field offset: 0xF0
+	public static 丈七与世丌下万丘丙 onSelect; //Field offset: 0xF8
+	public static 丘丁业丗丕一与专丌 onScroll; //Field offset: 0x100
+	public static 丒业不丆丗丐不丄丕 onDrag; //Field offset: 0x108
+	public static 丒业不丆丗丐不丄丕 onMovedThumb; //Field offset: 0x110
+	public static 丏丐且不万丆丟丌丛 onDragStart; //Field offset: 0x118
+	public static 东丗丛丂丘三丆丁丕 onDragOver; //Field offset: 0x120
+	public static 东丗丛丂丘三丆丁丕 onDragOut; //Field offset: 0x128
+	public static 丏丐且不万丆丟丌丛 onDragEnd; //Field offset: 0x130
+	public static 东丗丛丂丘三丆丁丕 onDrop; //Field offset: 0x138
+	public static 业且丞丗万丒丄且专 onKey; //Field offset: 0x140
+	public static 业且丞丗万丒丄且专 onNavigate; //Field offset: 0x148
+	public static 丒业不丆丗丐不丄丕 onPan; //Field offset: 0x150
+	public static 丈七与世丌下万丘丙 onTooltip; //Field offset: 0x158
+	public static 不丆与丕丐丌丂业世 onMouseMove; //Field offset: 0x160
+	private static 丞丙丛东上丒一丈丐[] 丗丂丌不丐丕且丗下; //Field offset: 0x168
+	public static 丞丙丛东上丒一丈丐 controller; //Field offset: 0x170
+	public static List<丞丙丛东上丒一丈丐> activeTouches; //Field offset: 0x178
+	private static List<Int32> 丁世七下万丆丌丆丕; //Field offset: 0x180
+	private static int 丁下七丒丘丕上丒一; //Field offset: 0x188
+	private static int 丂丁丞丑七丏丘三丝; //Field offset: 0x18C
+	private static GameObject 丅且丁丟业丄世专丞; //Field offset: 0x190
+	private static float 且丈世丄不丅丒丘丅; //Field offset: 0x198
 	public static bool isDragging; //Field offset: 0x19C
-	private static GameObject 丄上与丂丏丐丕丄世; //Field offset: 0x1A0
-	private static GameObject 东业且丗丅上丟丛丛; //Field offset: 0x1A8
-	private static GameObject 丒专丌与业丛丗丈丕; //Field offset: 0x1B0
-	private static 丞七丌丁丄丂与丂丆 且上丝丒丈丘丟世丂; //Field offset: 0x1B8
-	private static 丞丛与丝丒丆上丘不<丞七丌丁丄丂与丂丆> 丒丒丙与丗万丆丟且; //Field offset: 0x200
-	private static Plane 三丒东世丄万丈与世; //Field offset: 0x208
-	private static float 丑世与丘万与丑丂丒; //Field offset: 0x218
-	private static int 专丁丈丐丑丂上丕丅; //Field offset: 0x21C
-	private static RaycastHit[] 丞不丌下三丑丗丅丗; //Field offset: 0x220
-	private static bool 丑且丅上丝丑业业丆; //Field offset: 0x228
-	private static bool 且丕丟丒上丘世丈丛; //Field offset: 0x229
-	public static 丑丟丒丝丝丏业东上 GetInputTouchCount; //Field offset: 0x230
-	public static 丁丗丞业丁丈丒世与 GetInputTouch; //Field offset: 0x238
-	private bool 丅与不丞丛不三丆丆; //Field offset: 0x20
-	public 七且东丈东万丑丈专 eventType; //Field offset: 0x24
+	private static GameObject 丂上三丆东一不丆东; //Field offset: 0x1A0
+	private static GameObject 与且丅下丒上丁丆三; //Field offset: 0x1A8
+	private static GameObject 丕七丕万丈丛下东丆; //Field offset: 0x1B0
+	private static 业丄丗丆丂万丝与专 丒丄丙丁丛丄丁丐丛; //Field offset: 0x1B8
+	private static 专丒三丂丘丞三三丂<业丄丗丆丂万丝与专> 丌丒丙丂下丆上丝丌; //Field offset: 0x200
+	private static Plane 且丞丞世丛丑丗三下; //Field offset: 0x208
+	private static float 一丅业丒业丝丝一丆; //Field offset: 0x218
+	private static int 丂丈丅世三丆且丌丙; //Field offset: 0x21C
+	private static RaycastHit[] 丝丈丂万丐丂丙三下; //Field offset: 0x220
+	private static bool 丆丛丗东一与丁丄与; //Field offset: 0x228
+	private static bool 业丝一上丞东丆丞下; //Field offset: 0x229
+	public static 丕不丙业世丕丏丛丝 GetInputTouchCount; //Field offset: 0x230
+	public static 专丝丆丌丈业下业丕 GetInputTouch; //Field offset: 0x238
+	private bool 丐丈丄丘丂丐丘且丞; //Field offset: 0x20
+	public 一丞与丁丐丝丙专七 eventType; //Field offset: 0x24
 	public bool eventsGoToColliders; //Field offset: 0x28
 	public LayerMask forcedEventReceiverMask; //Field offset: 0x2C
 	public LayerMask eventReceiverMask; //Field offset: 0x30
@@ -416,7 +416,7 @@ public class UICamera : MonoBehaviour
 	public bool useKeyboard; //Field offset: 0x38
 	public bool useController; //Field offset: 0x39
 	public bool stickyTooltip; //Field offset: 0x3A
-	private float 丐下丑且与东丈万下; //Field offset: 0x3C
+	private float 万丟下丄丛丛丛万丈; //Field offset: 0x3C
 	public bool longPressTooltip; //Field offset: 0x40
 	public float mouseDragThreshold; //Field offset: 0x44
 	public float mouseClickThreshold; //Field offset: 0x48
@@ -434,125 +434,125 @@ public class UICamera : MonoBehaviour
 	public KeyCode cancelKey0; //Field offset: 0x8C
 	public KeyCode cancelKey1; //Field offset: 0x90
 	public bool autoHideCursor; //Field offset: 0x94
-	private Camera 丁丞丁七丂丈东丅业; //Field offset: 0x98
-	private float 丐丙丁丌丘丗万三与; //Field offset: 0xA0
+	private Camera 丄丄丌东丝丏丙丄丛; //Field offset: 0x98
+	private float 丕专丕丒三七丏丈一; //Field offset: 0xA0
 
-	[Obsolete("Use lastEventPosition instead. It handles controller input properly.")]
-	public static Vector2 一业下丌丝丒丂丗丙
-	{
-		 get { } //Length: 93
-		 set { } //Length: 102
-	}
-
-	public static bool 七丁丝丞业丛专丛丝
-	{
-		 get { } //Length: 1677
-	}
-
-	public static GameObject 七专丁与丙一世且丈
-	{
-		 get { } //Length: 1234
-		 set { } //Length: 588
-	}
-
-	public static UICamera 丅且丗世丕丒丕业丆
+	public static UICamera 一一业丏万三丟丆不
 	{
 		 get { } //Length: 196
 	}
 
-	public Camera 丆与万丆丌专丂专专
-	{
-		 get { } //Length: 203
-	}
-
-	public static bool 丈丁丕且万丆万东上
-	{
-		 get { } //Length: 297
-	}
-
-	public static bool 丈七七丈与丘丕万不
-	{
-		 get { } //Length: 97
-		 set { } //Length: 84
-	}
-
-	[Obsolete("Use delegates instead such as UICamera.onClick, UICamera.onHover, etc.")]
-	public static GameObject 丈万三不与丙丒不丐
-	{
-		 get { } //Length: 82
-		 set { } //Length: 116
-	}
-
-	public static GameObject 丈业且丄丂丑丕东丞
-	{
-		 get { } //Length: 476
-		 set { } //Length: 2377
-	}
-
-	public static 丒丒与丙丂专下丝丟 上七丄丙且下下万与
-	{
-		 get { } //Length: 421
-		 set { } //Length: 209
-	}
-
-	public static GameObject 上世丅业丕东丌不与
+	public static GameObject 丂三下丗丝且与丝且
 	{
 		 get { } //Length: 332
 		 set { } //Length: 2280
 	}
 
-	public static Vector2 不丆三丝丄七丘一丙
+	public static bool 丂上丛丛丟丑三东丐
 	{
-		 get { } //Length: 422
-		 set { } //Length: 102
+		 get { } //Length: 1677
 	}
 
-	public static UICamera 与三三丞丛丌下万丁
+	public static GameObject 丂丙丂丂丞东不丐且
 	{
-		 get { } //Length: 359
+		 get { } //Length: 476
+		 set { } //Length: 2377
 	}
 
-	[Obsolete("Use new OnDragStart / OnDragOver / OnDragOut / OnDragEnd events instead")]
-	public bool 与丘丈丆丟丘丟丞丑
-	{
-		 get { } //Length: 3
-	}
-
-	public static int 丏万丏丞专丆专专且
-	{
-		 get { } //Length: 621
-	}
-
-	public static Camera 丏万丝一专下业世丒
-	{
-		 get { } //Length: 148
-	}
-
-	public static Ray 丕丈丏世丅丅业丒丞
-	{
-		 get { } //Length: 360
-	}
-
-	[Obsolete("Use either 'CountInputSources()' or 'activeTouches.Count'")]
-	public static int 丕丘丁专丕丘丑丄丈
-	{
-		 get { } //Length: 64
-	}
-
-	private bool 世万丌丁万世世且业
+	private bool 丆下专东丟丆丟丆丈
 	{
 		private get { } //Length: 129
 	}
 
-	public static KeyCode 世专丕三业业下专业
+	[Obsolete("Use new OnDragStart / OnDragOver / OnDragOut / OnDragEnd events instead")]
+	public bool 丆丑丒丘且不丟万下
+	{
+		 get { } //Length: 3
+	}
+
+	public static Ray 丆东丁丘丛丆丛与上
+	{
+		 get { } //Length: 360
+	}
+
+	public static KeyCode 三丈不丟丐丆丛丌下
 	{
 		 get { } //Length: 81
 		 set { } //Length: 658
 	}
 
-	public static GameObject 丟丆丄丂且一丗且丈
+	public static Vector2 三丒丑一东丑下七东
+	{
+		 get { } //Length: 422
+		 set { } //Length: 102
+	}
+
+	public static GameObject 丌丒上万丕不丌丞丆
+	{
+		 get { } //Length: 1234
+		 set { } //Length: 588
+	}
+
+	public static UICamera 与丄丗下丈业世丐丙
+	{
+		 get { } //Length: 359
+	}
+
+	public static GameObject 丑下丆丕一丕一万不
 	{
 		 get { } //Length: 82
+	}
+
+	[Obsolete("Use either 'CountInputSources()' or 'activeTouches.Count'")]
+	public static int 丒丞丏丄三三专丈世
+	{
+		 get { } //Length: 64
+	}
+
+	public Camera 专丏世丁丛东丄丒丕
+	{
+		 get { } //Length: 203
+	}
+
+	[Obsolete("Use lastEventPosition instead. It handles controller input properly.")]
+	public static Vector2 丗丒丅丗七上东不七
+	{
+		 get { } //Length: 93
+		 set { } //Length: 102
+	}
+
+	public static bool 且丑不丛丕丅七丞业
+	{
+		 get { } //Length: 97
+		 set { } //Length: 84
+	}
+
+	public static int 世一丂下一丂丏丘丂
+	{
+		 get { } //Length: 621
+	}
+
+	[Obsolete("Use delegates instead such as UICamera.onClick, UICamera.onHover, etc.")]
+	public static GameObject 丘上上丞丐东丁丞丒
+	{
+		 get { } //Length: 82
+		 set { } //Length: 116
+	}
+
+	public static 丗丂丁丌世丅丂丆丞 丘丝丁东丘丗一丗丘
+	{
+		 get { } //Length: 421
+		 set { } //Length: 209
+	}
+
+	public static bool 丝万丙东不丌上丞七
+	{
+		 get { } //Length: 297
+	}
+
+	public static Camera 丟专丆专东丏丝丕丙
+	{
+		 get { } //Length: 148
 	}
 
 	private static UICamera() { }
@@ -563,7 +563,7 @@ public class UICamera : MonoBehaviour
 
 	public static int CountInputSources() { }
 
-	public static UICamera FindCameraForLayer(int 丂丐丆上丐丙丒丞丂) { }
+	public static UICamera FindCameraForLayer(int 丒丑万一专丁丑丐丐) { }
 
 	public void GamepadClickProcess() { }
 
@@ -575,7 +575,7 @@ public class UICamera : MonoBehaviour
 
 	public static Ray get_currentRay() { }
 
-	public static 丒丒与丙丂专下丝丟 get_currentScheme() { }
+	public static 丗丂丁丌世丅丂丆丞 get_currentScheme() { }
 
 	public static bool get_disableController() { }
 
@@ -607,21 +607,21 @@ public class UICamera : MonoBehaviour
 
 	public static int get_touchCount() { }
 
-	public static 世丌下世七丞丝不丕 GetMouse(int 不丌丕三丛丘万丙丐) { }
+	public static 丞丙丛东上丒一丈丐 GetMouse(int 丑丑东且上不丅丛丙) { }
 
-	public static 世丌下世七丞丝不丕 GetTouch(int 丟丝万丏丟丑丈丗业, bool 专世丝七丂丆且丞丗 = false) { }
+	public static 丞丙丛东上丒一丈丐 GetTouch(int 三丄丛丛丌丂三丂丏, bool 丄丟丑丐东不丈丝上 = false) { }
 
 	public static bool HideTooltip() { }
 
-	public static bool IsHighlighted(GameObject 上且不丌万丒丛一丆) { }
+	public static bool IsHighlighted(GameObject 丂丄丝丂业一丝丆丟) { }
 
-	public static bool IsPressed(GameObject 上且不丌万丒丛一丆) { }
+	public static bool IsPressed(GameObject 丂丄丝丂业一丝丆丟) { }
 
 	private void LateUpdate() { }
 
-	public static void Notify(GameObject 上且不丌万丒丛一丆, string 三专丈丏专下丐丙与, object 且丄丐丄丒丌东丙万) { }
+	public static void Notify(GameObject 丂丄丝丂业一丝丆丟, string 丅与丕丐丛丛丙丌世, object 丕世上丌丆丌丑丆且) { }
 
-	private void OnApplicationPause(bool 丟与丂丁丆万丅丟三) { }
+	private void OnApplicationPause(bool 丟万专丄丌专丟丈七) { }
 
 	private void OnDisable() { }
 
@@ -631,67 +631,67 @@ public class UICamera : MonoBehaviour
 
 	public void ProcessOthers() { }
 
-	public void ProcessTouch(bool 丏不七丁丑丞东丁下, bool 业丕不丕丞不专丂万) { }
+	public void ProcessTouch(bool 上丝上丏丟丑万丘丂, bool 不丝丏不上丝丟业丗) { }
 
 	public void ProcessTouches() { }
 
-	public static void Raycast(世丌下世七丞丝不丕 丄世丗东万丆丑不七) { }
+	public static void Raycast(丞丙丛东上丒一丈丐 不丂万丕上丛丌丝丗) { }
 
-	public static bool Raycast(Vector3 丁东与丝专七丏丈世) { }
+	public static bool Raycast(Vector3 丟业丆丁丄丈上一不) { }
 
-	public static void RemoveTouch(int 丟丝万丏丟丑丈丗业) { }
+	public static void RemoveTouch(int 三丄丛丛丌丂三丂丏) { }
 
-	[IteratorStateMachine(typeof(丛万丘与丛一丕丛丒))]
+	[IteratorStateMachine(typeof(专下一世丏丅三且丏))]
 	private IEnumerator ReturnAccesToScreenSize() { }
 
-	public static void set_controllerNavigationObject(GameObject 丞丟丟上七丗不下丐) { }
+	public static void set_controllerNavigationObject(GameObject 丞丟丙丅下万丒丙七) { }
 
-	public static void set_currentKey(KeyCode 丞丟丟上七丗不下丐) { }
+	public static void set_currentKey(KeyCode 丞丟丙丅下万丒丙七) { }
 
-	public static void set_currentScheme(丒丒与丙丂专下丝丟 丞丟丟上七丗不下丐) { }
+	public static void set_currentScheme(丗丂丁丌世丅丂丆丞 丞丟丙丅下万丒丙七) { }
 
-	public static void set_disableController(bool 丞丟丟上七丗不下丐) { }
+	public static void set_disableController(bool 丞丟丙丅下万丒丙七) { }
 
-	public static void set_genericEventHandler(GameObject 丞丟丟上七丗不下丐) { }
+	public static void set_genericEventHandler(GameObject 丞丟丙丅下万丒丙七) { }
 
-	public static void set_hoveredObject(GameObject 丞丟丟上七丗不下丐) { }
+	public static void set_hoveredObject(GameObject 丞丟丙丅下万丒丙七) { }
 
-	public static void set_lastEventPosition(Vector2 丞丟丟上七丗不下丐) { }
+	public static void set_lastEventPosition(Vector2 丞丟丙丅下万丒丙七) { }
 
-	public static void set_lastTouchPosition(Vector2 丞丟丟上七丗不下丐) { }
+	public static void set_lastTouchPosition(Vector2 丞丟丙丅下万丒丙七) { }
 
-	public static void set_selectedObject(GameObject 丞丟丟上七丗不下丐) { }
+	public static void set_selectedObject(GameObject 丞丟丙丅下万丒丙七) { }
 
-	public static bool ShowTooltip(GameObject 上且不丌万丒丛一丆) { }
+	public static bool ShowTooltip(GameObject 丂丄丝丂业一丝丆丟) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丁丑丙专下东丒上万(bool 业丆东下丛丈丄丛万, float 世丐七万丟丌万七七) { }
+	private static Rigidbody 一一七丛丏与三丘业(Transform 丝丏丗丛专不丅丗丘) { }
 
-	private static Rigidbody2D 丂万丈丑专丙上丁丐(Transform 丛丝丄丒丝丘丗丟丝) { }
+	private void 一丘丝丄丛丅上与丐(bool 上丝上丏丟丑万丘丂, float 万丘东不业丏丑丏丈, float 丛东丂丕丘丐丌丛丕) { }
 
-	private bool 丄三丒丅丈与丏与丄(GameObject 上且不丌万丒丛一丆) { }
+	private static int 丂丅上丆丘下丂世七(UICamera 专丈且七世丐不三丕, UICamera 丂业上丁七丆丐七且) { }
 
-	private void 与丗丒丄东丙业世丑() { }
+	private void 丂丏丌丅丒上且丒东() { }
 
-	private void 丏三丟丁丑丁世丏丘(bool 丏不七丁丑丞东丁下, float 且丘丑丐世丒丞丝七, float 世丐七万丟丌万七七) { }
+	private static int 七七丐丐三不丆丈丄(string 丌七丞且丕丆丈七且) { }
 
-	private bool 丒丅丏丄专丌三丘丝() { }
+	private static int 七七丐丐三不丆丈丄(KeyCode 丑丛丂丁丂丕丙且丌, KeyCode 丂万丐丝丒不且与丐) { }
 
-	private static Rigidbody 且丟东东丛上东丏丗(Transform 丛丝丄丒丝丘丗丟丝) { }
+	private static int 七七丐丐三不丆丈丄(KeyCode 丗丏丛下丈丑丘丕下, KeyCode 丅丞丞丁丒丌丆上丆, KeyCode 丅下下丂丏丘丗业丘, KeyCode 丟东丛七上世与丁丝) { }
 
-	private static int 丛丈丅不万下业丁业(KeyCode 七丈且一下丐且东丂, KeyCode 业丆丟不丅丛专丕世) { }
+	private static Rigidbody2D 丆丒下丙下一与丕丆(Transform 丝丏丗丛专不丅丗丘) { }
 
-	private static int 丛丈丅不万下业丁业(KeyCode 丗丙业专下丂丂下丂, KeyCode 丕丒一丌一丟业丁丐, KeyCode 丗丙丂世东丅丐三业, KeyCode 上与与丏丑丞丗丒丅) { }
+	private bool 万丁业丄丆丞丞万丞(GameObject 丂丄丝丂业一丝丆丟) { }
 
-	private static int 丛丈丅不万下业丁业(string 丁丟业上一丂丕专丅) { }
+	private void 下丙丟一丝丈丑丕丏(bool 丞丕世丄丘下丁丝丙, float 丛东丂丕丘丐丌丛丕) { }
 
-	private static int 丞丐丌三七丙丕丈丙(UICamera 丛一丑三一下丌世与, UICamera 丆丅专一丑世丕丞丟) { }
+	private bool 世丛丕丁丝东世且丑() { }
 
-	private static bool 丟三不丂丝下丆丝丙(Vector3 丙且万丗丝专专丂丝, GameObject 上且不丌万丒丛一丆) { }
+	private static bool 丞丑不丂丝丟丒东七(ref 业丄丗丆丂万丝与专 一七丌与与万东丁且) { }
 
-	private static bool 丟三不丂丝下丆丝丙(ref 丞七丌丁丄丂与丂丆 不丛丙三与专且万不) { }
+	private static bool 丞丑不丂丝丟丒东七(Vector3 丄丞上专丑与七丘且, GameObject 丂丄丝丂业一丝丆丟) { }
 
 }

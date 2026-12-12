@@ -2,27 +2,27 @@
 
 public class HitParticle : MonoBehaviour
 {
-	private enum 丛丞丟丛丗万丙世上 : int
+	private enum 丛下丌七丅丏丗丛丏 : int
 	{
 		None = 0,
 		Critical = 1,
 	}
 
-	internal const float 丏上丁一丟丕丆不丙; //Field offset: 0x0
-	private static readonly Color 丁三丂丗丁一丗丟丏; //Field offset: 0x0
-	private static readonly Color 丄丞不丂丏不万丌丕; //Field offset: 0x10
-	private static readonly Color 专丙丟丂丝丐丆且丕; //Field offset: 0x20
-	private float 丐丅一丒七丐丄丛丌; //Field offset: 0x20
+	internal const float 下丁一丁丌丙丞丌东; //Field offset: 0x0
+	private static readonly Color 东一东丁丛下丛业万; //Field offset: 0x0
+	private static readonly Color 丕丙东三丅七一三丌; //Field offset: 0x10
+	private static readonly Color 丂丑丁东丕下世丛丏; //Field offset: 0x20
+	private float 丏东一丒丒丗东且世; //Field offset: 0x20
 	public float maxliveTime; //Field offset: 0x24
 	public bool isUseMine; //Field offset: 0x28
-	private Transform 上万业丄业丝万丐丈; //Field offset: 0x30
+	private Transform 丙业丝业专丂且与一; //Field offset: 0x30
 	public ParticleSystem myParticleSystem; //Field offset: 0x38
-	private float 业世东丂丁丛东丅不; //Field offset: 0x40
+	private float 丏丟丏不不丒丆万丘; //Field offset: 0x40
 	[SerializeField]
-	private 丛丞丟丛丗万丙世上 typeParticle; //Field offset: 0x44
-	private ParticleSystemRenderer 丗丒不丐且丕丐丁万; //Field offset: 0x48
-	private bool 万丕丌丌丑下丄丂七; //Field offset: 0x50
-	private Vector3 丟丛万七丙上专丒七; //Field offset: 0x54
+	private 丛下丌七丅丏丗丛丏 typeParticle; //Field offset: 0x44
+	private ParticleSystemRenderer 丒丄东七东业丘丂丂; //Field offset: 0x48
+	private bool 七丂丑丐丁丝七丟丑; //Field offset: 0x50
+	private Vector3 下丛丛丝不万丗丞上; //Field offset: 0x54
 
 	private static HitParticle() { }
 
@@ -32,14 +32,14 @@ public class HitParticle : MonoBehaviour
 
 	private void Start() { }
 
-	public void StartShowParticle(Vector3 丝不丗丙丏丌万丌丂, Quaternion 丒七丂专东丝丄丛与, bool 一东丙丙丛东上丝丗) { }
+	public void StartShowParticle(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, bool 丏万不丙丕丈不丅三) { }
 
-	public void StartShowParticle(Vector3 丝不丗丙丏丌万丌丂, Quaternion 丒七丂专东丝丄丛与, bool 一东丙丙丛东上丝丗, Vector3 丏丙专专丒丞丆三丕) { }
+	public void StartShowParticle(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, bool 丏万不丙丕丈不丅三, Vector3 丑丗下丂丙业丘丂东) { }
 
 	private void Update() { }
 
-	internal void 万丙与世专丟丛东丁(int 丏上丏不丏专丛三丄) { }
+	internal void 丗专丄东丆丗上丞丞(int 丄丛丕丆丕七上丏丂) { }
 
-	private void 且丕丌丛丄世丄丁丒(float 丅丐万下丙丂丁丆业 = 0) { }
+	private void 业丄丕业丅丟上丅丏(float 世丞丞一丒不业丁丟 = 0) { }
 
 }

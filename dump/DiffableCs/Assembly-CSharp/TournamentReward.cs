@@ -6,13 +6,13 @@ public class TournamentReward : ICloneable, ISerializationCallbackReceiver
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丂七丙丟丛东丄丑丑, String> <>9__8_0; //Field offset: 0x8
+		public static Func<上丕丂业丈丐七丆上, String> <>9__8_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 丑丂丕不东万丘东丑(丂七丙丟丛东丄丑丑 x) { }
+		internal string 丙丑丈丐丌万丂且丄(上丕丂业丈丐七丆上 x) { }
 
 	}
 
@@ -21,7 +21,7 @@ public class TournamentReward : ICloneable, ISerializationCallbackReceiver
 	public int resultPlace; //Field offset: 0x18
 	public int resultScores; //Field offset: 0x1C
 	public int seasonId; //Field offset: 0x20
-	internal List<丂七丙丟丛东丄丑丑> reward; //Field offset: 0x28
+	internal List<上丕丂业丈丐七丆上> reward; //Field offset: 0x28
 	[SerializeField]
 	private List<String> _reward; //Field offset: 0x30
 

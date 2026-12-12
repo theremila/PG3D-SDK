@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/VTableHolder.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft"sv, "class"sv, "VTableHolder"sv, "internal abstract class VTableHolder : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.VTableHolder"sv, "field"sv, "丏东丁丞东三丁丌不"sv, "private 丈丅丑丟上丘丌且丄 丏东丁丞东三丁丌不; //Field offset: 0x28"sv, ""sv, 5, 40},
-    {"Rilisoft.VTableHolder"sv, "property"sv, "丈丅丑丟上丘丌且丄"sv, "internal 丈丅丑丟上丘丌且丄 丈丅丑丟上丘丌且丄"sv, ""sv, 7, -1},
-    {"Rilisoft.VTableHolder.丈丅丑丟上丘丌且丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
+    {"Rilisoft.VTableHolder"sv, "field"sv, "七丞下上七专一丑丛"sv, "private 丒丄专专丞丁三丘丆 七丞下上七专一丑丛; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"Rilisoft.VTableHolder"sv, "property"sv, "丒丄专专丞丁三丘丆"sv, "internal 丒丄专专丞丁三丘丆 丒丄专专丞丁三丘丆"sv, ""sv, 7, -1},
+    {"Rilisoft.VTableHolder.丒丄专专丞丁三丘丆"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
     {"Rilisoft.VTableHolder"sv, "method"sv, "VTableHolder"sv, "internal VTableHolder() { }"sv, ""sv, 12, -1},
-    {"Rilisoft.VTableHolder"sv, "method"sv, "丄丅丈上世丒丝上丛"sv, "internal 丈丅丑丟上丘丌且丄 丄丅丈上世丒丝上丛() { }"sv, ""sv, 14, -1},
+    {"Rilisoft.VTableHolder"sv, "method"sv, "丛三丏丝丆丄丏丗专"sv, "internal 丒丄专专丞丁三丘丆 丛三丏丝丆丄丏丗专() { }"sv, ""sv, 14, -1},
 }};
 }

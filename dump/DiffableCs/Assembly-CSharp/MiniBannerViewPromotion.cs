@@ -5,7 +5,7 @@ internal sealed class MiniBannerViewPromotion : UniversalMiniBannerView
 	[SerializeField]
 	private StorePromotionViewBase promotionView; //Field offset: 0x78
 
-	private 丌与丁丆丞丂下一丙 丐丁丘七万丒七丌且
+	private 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不
 	{
 		private get { } //Length: 27
 	}
@@ -16,13 +16,13 @@ internal sealed class MiniBannerViewPromotion : UniversalMiniBannerView
 
 	public void U_ShowStorePromotionInfo() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	private 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }
 
-	private 丌与丁丆丞丂下一丙 丌丈丝三丅上丐丟上() { }
-
-	internal void 丙一丈丞上万丑业丝(UniversalMiniBannerData 丘丕且丝丄丐丅上丏, 丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
 	[CompilerGenerated]
-	private bool 东丙丂丄丏丗丄丗上(丘丕丟丑丏丟业丝丞 万丁三丆丛三丅且一) { }
+	private bool 专下七专丑三丈丟丐(上丈丏丁丗三丑世丑 上丕东世丁丗丌三丅) { }
+
+	internal void 世丅专与且万丌丗七(UniversalMiniBannerData 丝丗丅业专丆丑专丘, 丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 }

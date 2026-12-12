@@ -3,7 +3,7 @@
 public class Dragon : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丆丗七丘丏丁专丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丗丁丁与丁丁丙三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class Dragon : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七丆丗七丘丏丁专丅(int <>1__state) { }
+		public 丕丗丁丁与丁丁丙三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ public class Dragon : MonoBehaviour
 	}
 
 	public GameObject child; //Field offset: 0x20
-	private AudioSource 丗丌一丂丁丅丅丆丄; //Field offset: 0x28
+	private AudioSource 一丁世世丏与丄丁丛; //Field offset: 0x28
 	public GameObject wingsFirst; //Field offset: 0x30
 	public GameObject wingsSecond; //Field offset: 0x38
 
@@ -49,7 +49,7 @@ public class Dragon : MonoBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(七丆丗七丘丏丁专丅))]
-	private IEnumerator 丁丛丂丙下世丈丙丟() { }
+	[IteratorStateMachine(typeof(丕丗丁丁与丁丁丙三))]
+	private IEnumerator 万丘丛一三丆不七业() { }
 
 }

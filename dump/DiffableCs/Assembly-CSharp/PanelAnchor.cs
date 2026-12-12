@@ -3,11 +3,11 @@
 [RequireComponent(typeof(UIPanel))]
 internal sealed class PanelAnchor : PGBehaviour
 {
-	private UIPanel 世与三丛丅业丄丕下; //Field offset: 0x50
+	private UIPanel 丂丈丛丌东东万丑丈; //Field offset: 0x50
 	[SerializeField]
 	private UIPanel _anchor; //Field offset: 0x58
 
-	public UIPanel 丞丑丏丒专丄丞且丕
+	public UIPanel 上丑东丏专丐七丄丗
 	{
 		 get { } //Length: 141
 	}

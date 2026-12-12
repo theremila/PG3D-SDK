@@ -13,6 +13,6 @@ internal sealed class GoToMainStoreButton : PGBehaviour
 
 	public void U_GoToSore() { }
 
-	internal void 丙一丈丞上万丑业丝(string 业不丙上万丕三东丅) { }
+	internal void 世丅专与且万丌丗七(string 七丌丝丂丁丁丄丄丌) { }
 
 }

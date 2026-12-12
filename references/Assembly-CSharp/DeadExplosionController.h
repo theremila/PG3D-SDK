@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"DeadExplosionController"sv, "field"sv, "mySkinRenderer"sv, "public SkinnedMeshRenderer mySkinRenderer; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DeadExplosionController"sv, "field"sv, "timeAfteAnim"sv, "public float timeAfteAnim; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"DeadExplosionController"sv, "field"sv, "startTimerAnim"sv, "public float startTimerAnim; //Field offset: 0x2C"sv, ""sv, 7, 44},
-    {"DeadExplosionController"sv, "field"sv, "七丐丈东万丈丟不丏"sv, "private float 七丐丈东万丈丟不丏; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"DeadExplosionController"sv, "field"sv, "丗丕丒丘一丝丏丅不"sv, "private float 丗丕丒丘一丝丏丅不; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"DeadExplosionController"sv, "method"sv, "DeadExplosionController"sv, "public DeadExplosionController() { }"sv, ""sv, 10, -1},
     {"DeadExplosionController"sv, "method"sv, "StartAnim"sv, "public void StartAnim() { }"sv, ""sv, 12, -1},
     {"DeadExplosionController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},

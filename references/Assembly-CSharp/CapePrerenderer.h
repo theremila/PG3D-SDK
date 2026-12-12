@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/CapePrerenderer.cs"s
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "CapePrerenderer"sv, "public class CapePrerenderer : MonoBehaviour"sv, ""sv, 3, -1},
     {"CapePrerenderer"sv, "field"sv, "activeCamera"sv, "public Camera activeCamera; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"CapePrerenderer"sv, "field"sv, "一万丈下业七丒丂七"sv, "private RenderTexture 一万丈下业七丒丂七; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"CapePrerenderer"sv, "field"sv, "丅万丌丒丗丘三丌业"sv, "private RenderTexture 丅万丌丒丗丘三丌业; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"CapePrerenderer"sv, "field"sv, "FinishPrerendering"sv, "public bool FinishPrerendering; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"CapePrerenderer"sv, "field"sv, "世丈下丈与丆不业丅"sv, "private GameObject 世丈下丈与丆不业丅; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"CapePrerenderer"sv, "field"sv, "丝世专三丛丑丘丙万"sv, "private GameObject 丝世专三丛丑丘丙万; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"CapePrerenderer"sv, "method"sv, "CapePrerenderer"sv, "public CapePrerenderer() { }"sv, ""sv, 10, -1},
     {"CapePrerenderer"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"CapePrerenderer"sv, "method"sv, "Render_"sv, "public Texture Render_() { }"sv, ""sv, 14, -1},

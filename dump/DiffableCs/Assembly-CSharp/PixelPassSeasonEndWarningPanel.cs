@@ -19,6 +19,6 @@ internal sealed class PixelPassSeasonEndWarningPanel : SimpleBunner
 
 	public void U_GetPremium() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

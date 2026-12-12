@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LeaderboardsFriendsWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "LeaderboardsFriendsWrapGridItem"sv, "public class LeaderboardsFriendsWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
-    {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "上一丄且三丆丁业丑"sv, "private static readonly string 上一丄且三丆丁业丑; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "丂丟世与七三丐丘丑"sv, "private ButtonHandler 丂丟世与七三丐丘丑; //Field offset: 0x30"sv, ""sv, 6, 48},
-    {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "丙丙丕丗丅丞万丅丈"sv, "private 丂丛丕世丝专丗不一 丙丙丕丗丅丞万丅丈; //Field offset: 0x38"sv, ""sv, 7, 56},
+    {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "丙不三上丄业丛丆丄"sv, "private static readonly string 丙不三上丄业丛丆丄; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "丙丁丗万丄专丒丌上"sv, "private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x30"sv, ""sv, 6, 48},
+    {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "上丟丁丘丆万且与世"sv, "private 上七七丘丄丂东业丏 上丟丁丘丆万且与世; //Field offset: 0x38"sv, ""sv, 7, 56},
     {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "headerContainer"sv, "private GameObject headerContainer; //Field offset: 0x40"sv, "[SerializeField]"sv, 9, 64},
     {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "leagueHeaders"sv, "private GameObject[] leagueHeaders; //Field offset: 0x48"sv, "[Header(\"Header\")] [SerializeField]"sv, 12, 72},
     {"LeaderboardsFriendsWrapGridItem"sv, "field"sv, "myPlayerHightlightObj"sv, "private GameObject myPlayerHightlightObj; //Field offset: 0x50"sv, "[SerializeField]"sv, 14, 80},
@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"LeaderboardsFriendsWrapGridItem"sv, "method"sv, "LeaderboardsFriendsWrapGridItem"sv, "public LeaderboardsFriendsWrapGridItem() { }"sv, ""sv, 30, -1},
     {"LeaderboardsFriendsWrapGridItem"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 32, -1},
     {"LeaderboardsFriendsWrapGridItem"sv, "method"sv, "U_SelfClick"sv, "public void U_SelfClick() { }"sv, ""sv, 34, -1},
-    {"LeaderboardsFriendsWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且丒丒且丛丐丈丘不) { }"sv, ""sv, 36, -1},
-    {"LeaderboardsFriendsWrapGridItem"sv, "method"sv, "东丗丛一丌世丑丕上"sv, "private void 东丗丛一丌世丑丕上(bool 不丁丒三与万丆丑专) { }"sv, "[CompilerGenerated]"sv, 39, -1},
+    {"LeaderboardsFriendsWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }"sv, ""sv, 36, -1},
+    {"LeaderboardsFriendsWrapGridItem"sv, "method"sv, "世丅丛上丏丘丝丐丂"sv, "private void 世丅丛上丏丘丝丐丂(bool 一东丏不丗下丛专世) { }"sv, "[CompilerGenerated]"sv, 39, -1},
 }};
 }

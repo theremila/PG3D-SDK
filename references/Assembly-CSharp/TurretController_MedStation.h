@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "TurretController_MedStation"sv, "internal class TurretController_MedStation : TurretController"sv, ""sv, 3, -1},
     {"TurretController_MedStation"sv, "field"sv, "healRadius"sv, "public float healRadius; //Field offset: 0x1C8"sv, ""sv, 5, 456},
     {"TurretController_MedStation"sv, "field"sv, "timeHeal"sv, "public float timeHeal; //Field offset: 0x1CC"sv, ""sv, 6, 460},
-    {"TurretController_MedStation"sv, "field"sv, "丐一万丝丆丆丟丗三"sv, "protected float 丐一万丝丆丆丟丗三; //Field offset: 0x1D0"sv, ""sv, 7, 464},
-    {"TurretController_MedStation"sv, "field"sv, "丈东丛丘丂万下丄丁"sv, "protected float 丈东丛丘丂万下丄丁; //Field offset: 0x1D4"sv, ""sv, 8, 468},
+    {"TurretController_MedStation"sv, "field"sv, "上丕丏丛丆与下东业"sv, "protected float 上丕丏丛丆与下东业; //Field offset: 0x1D0"sv, ""sv, 7, 464},
+    {"TurretController_MedStation"sv, "field"sv, "丐丂丘东业丕丂世丙"sv, "protected float 丐丂丘东业丕丂世丙; //Field offset: 0x1D4"sv, ""sv, 8, 468},
     {"TurretController_MedStation"sv, "method"sv, "TurretController_MedStation"sv, "public TurretController_MedStation() { }"sv, ""sv, 10, -1},
-    {"TurretController_MedStation"sv, "method"sv, "三业丈丝丑与上七丕"sv, "protected override void 三业丈丝丑与上七丕() { }"sv, ""sv, 12, -1},
-    {"TurretController_MedStation"sv, "method"sv, "三丟丆丟不下且业且"sv, "protected virtual void 三丟丆丟不下且业且(东丏丘世丏三丐三丘 世丐丗丙丙丒丒丏丄, int 专丗丘一丏丈丌东丌, int 丕丘且一丐丞业七丘) { }"sv, ""sv, 14, -1},
-    {"TurretController_MedStation"sv, "method"sv, "丛不丈三丁东丏且丛"sv, "protected virtual void 丛不丈三丁东丏且丛() { }"sv, ""sv, 16, -1},
+    {"TurretController_MedStation"sv, "method"sv, "三一丅不七丕万世丌"sv, "protected override void 三一丅不七丕万世丌() { }"sv, ""sv, 12, -1},
+    {"TurretController_MedStation"sv, "method"sv, "与丗丕三与丏丞七丒"sv, "protected virtual void 与丗丕三与丏丞七丒() { }"sv, ""sv, 14, -1},
+    {"TurretController_MedStation"sv, "method"sv, "且丆丐东不下丆丘丞"sv, "protected virtual void 且丆丐东不下丆丘丞(下七丈丑业万一丛丟 丄丞专且世丞丗丘万, int 丝下丏丕丆丂万丑上, int 丁东东丈丈丘下丟丒) { }"sv, ""sv, 16, -1},
 }};
 }

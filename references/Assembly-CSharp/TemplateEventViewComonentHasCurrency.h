@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"TemplateEventViewComonentHasCurrency"sv, "field"sv, "enableIfHaveCurrency"sv, "private List<GameObject> enableIfHaveCurrency; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"TemplateEventViewComonentHasCurrency"sv, "field"sv, "enableIfNotHaveCurrency"sv, "private List<GameObject> enableIfNotHaveCurrency; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"TemplateEventViewComonentHasCurrency"sv, "method"sv, "TemplateEventViewComonentHasCurrency"sv, "public TemplateEventViewComonentHasCurrency() { }"sv, ""sv, 12, -1},
-    {"TemplateEventViewComonentHasCurrency"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 14, -1},
+    {"TemplateEventViewComonentHasCurrency"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 14, -1},
 }};
 }

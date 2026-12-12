@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PixelPassCurrencyBarFitter"sv, "field"sv, "plate"sv, "private UIWidget plate; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PixelPassCurrencyBarFitter"sv, "field"sv, "header"sv, "private UILabel header; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PixelPassCurrencyBarFitter"sv, "field"sv, "gap"sv, "private float gap; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"PixelPassCurrencyBarFitter"sv, "field"sv, "丄下万丗世丑丐世丟"sv, "private Transform 丄下万丗世丑丐世丟; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"PixelPassCurrencyBarFitter"sv, "field"sv, "丅丈业丐专丝三丆下"sv, "private Transform 丅丈业丐专丝三丆下; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"PixelPassCurrencyBarFitter"sv, "method"sv, "PixelPassCurrencyBarFitter"sv, "public PixelPassCurrencyBarFitter() { }"sv, ""sv, 13, -1},
     {"PixelPassCurrencyBarFitter"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"PixelPassCurrencyBarFitter"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 17, -1},

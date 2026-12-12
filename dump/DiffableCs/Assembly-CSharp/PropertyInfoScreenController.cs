@@ -4,7 +4,7 @@ public class PropertyInfoScreenController : MonoBehaviour
 {
 	public GameObject description; //Field offset: 0x20
 	public GameObject descriptionMelee; //Field offset: 0x28
-	private IDisposable 上与不一三丐上丆丟; //Field offset: 0x30
+	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x30
 
 	public PropertyInfoScreenController() { }
 
@@ -14,8 +14,8 @@ public class PropertyInfoScreenController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public override void Show(bool 世丒不丗丙三丒丐丐) { }
+	public override void Show(bool 丗丒三世丛丑丏丂三) { }
 
-	private void 丄丅东且业专丆丂下() { }
+	private void 丒丈不且东丅下丐丂() { }
 
 }

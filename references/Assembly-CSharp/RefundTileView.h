@@ -13,12 +13,12 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"RefundTileView"sv, "field"sv, "itemList_1"sv, "private ItemListUI itemList_1; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"RefundTileView"sv, "field"sv, "itemList_2"sv, "private ItemListUI itemList_2; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"RefundTileView"sv, "field"sv, "widgetListUI"sv, "private WidgetListUI widgetListUI; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"RefundTileView"sv, "field"sv, "丏丈丂下丈丂丕且丌"sv, "private 不丗丛且丒丏与一丕 丏丈丂下丈丂丕且丌; //Field offset: 0x70"sv, ""sv, 13, 112},
-    {"RefundTileView"sv, "property"sv, "不丗丛且丒丏与一丕"sv, "internal 不丗丛且丒丏与一丕 不丗丛且丒丏与一丕"sv, ""sv, 15, -1},
-    {"RefundTileView.不丗丛且丒丏与一丕"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 17, -1},
+    {"RefundTileView"sv, "field"sv, "万专与丁七丑东且丕"sv, "private 东上与丗业丝丌不东 万专与丁七丑东且丕; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"RefundTileView"sv, "property"sv, "东上与丗业丝丌不东"sv, "internal 东上与丗业丝丌不东 东上与丗业丝丌不东"sv, ""sv, 15, -1},
+    {"RefundTileView.东上与丗业丝丌不东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 17, -1},
     {"RefundTileView"sv, "method"sv, "RefundTileView"sv, "public RefundTileView() { }"sv, ""sv, 20, -1},
-    {"RefundTileView"sv, "method"sv, "丄丄一不下丌且丕丞"sv, "internal 不丗丛且丒丏与一丕 丄丄一不下丌且丕丞() { }"sv, ""sv, 22, -1},
-    {"RefundTileView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 24, -1},
-    {"RefundTileView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(不丗丛且丒丏与一丕 专丛丑丒万世丝丑且) { }"sv, ""sv, 26, -1},
+    {"RefundTileView"sv, "method"sv, "丌万世丒丌丂不丆丟"sv, "internal 东上与丗业丝丌不东 丌万世丒丌丂不丆丟() { }"sv, ""sv, 22, -1},
+    {"RefundTileView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 24, -1},
+    {"RefundTileView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(东上与丗业丝丌不东 与丗丞且丁丆不万丙) { }"sv, ""sv, 26, -1},
 }};
 }

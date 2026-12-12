@@ -2,7 +2,7 @@
 
 internal sealed class PGPlaySound : PGBehaviour
 {
-	internal enum 业世丒丑丄丄丑丁丘 : int
+	internal enum 丒七丕丛不丄三下丌 : int
 	{
 		None = 0,
 		OnEnable = 1,
@@ -13,7 +13,7 @@ internal sealed class PGPlaySound : PGBehaviour
 	}
 
 	public AudioClip clip; //Field offset: 0x50
-	public 业世丒丑丄丄丑丁丘 trigger; //Field offset: 0x58
+	public 丒七丕丛不丄三下丌 trigger; //Field offset: 0x58
 
 	public PGPlaySound() { }
 
@@ -23,8 +23,8 @@ internal sealed class PGPlaySound : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 丏不七丁丑丞东丁下) { }
+	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
 
-	internal void 七业东丝业与丐丛专(AudioClip 东丘丁丑丑丞与丟丆 = null) { }
+	internal void 东万三丄丐丘丈丂丗(AudioClip 丝上且丘丆东业丄丄 = null) { }
 
 }

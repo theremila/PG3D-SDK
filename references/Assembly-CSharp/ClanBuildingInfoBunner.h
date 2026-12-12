@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"ClanBuildingInfoBunner"sv, "field"sv, "descriptionLabel"sv, "private UILabel descriptionLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
     {"ClanBuildingInfoBunner"sv, "field"sv, "enterButton"sv, "private ClanBuildingEnterButton enterButton; //Field offset: 0x70"sv, "[SerializeField]"sv, 10, 112},
     {"ClanBuildingInfoBunner"sv, "method"sv, "ClanBuildingInfoBunner"sv, "public ClanBuildingInfoBunner() { }"sv, ""sv, 12, -1},
-    {"ClanBuildingInfoBunner"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丂丑丒业七丆上不专 丞丘不上丅丏一下三) { }"sv, ""sv, 14, -1},
+    {"ClanBuildingInfoBunner"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }"sv, ""sv, 14, -1},
 }};
 }

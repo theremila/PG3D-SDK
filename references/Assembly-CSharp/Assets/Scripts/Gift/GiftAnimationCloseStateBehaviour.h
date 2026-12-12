@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Assets.Scripts.Gift"sv, "class"sv, "GiftAnimationCloseStateBehaviour"sv, "internal class GiftAnimationCloseStateBehaviour : StateMachineBehaviour"sv, ""sv, 3, -1},
     {"Assets.Scripts.Gift.GiftAnimationCloseStateBehaviour"sv, "field"sv, "IsFromTasks"sv, "internal static bool IsFromTasks; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Assets.Scripts.Gift.GiftAnimationCloseStateBehaviour"sv, "method"sv, "GiftAnimationCloseStateBehaviour"sv, "public GiftAnimationCloseStateBehaviour() { }"sv, ""sv, 7, -1},
-    {"Assets.Scripts.Gift.GiftAnimationCloseStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 东上丏丗上丗丄丙业, AnimatorStateInfo 丝不丒万丘丅丟下三, int 三丆丒丗东丏上不且) { }"sv, ""sv, 9, -1},
+    {"Assets.Scripts.Gift.GiftAnimationCloseStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 丟一且世丆丕世丟丙, AnimatorStateInfo 丗不丅丑三七丏丅丂, int 丘丁不东丐世世上丁) { }"sv, ""sv, 9, -1},
 }};
 }

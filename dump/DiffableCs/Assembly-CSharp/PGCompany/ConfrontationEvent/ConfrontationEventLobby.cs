@@ -3,7 +3,7 @@ namespace PGCompany.ConfrontationEvent;
 internal sealed class ConfrontationEventLobby : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世七七不丙且专上丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专世丂丌世丐三丑万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class ConfrontationEventLobby : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世七七不丙且专上丄(int <>1__state) { }
+		public 专世丂丌世丐三丑万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,13 +42,13 @@ internal sealed class ConfrontationEventLobby : PGBehaviour
 
 	[SerializeField]
 	private GoblinHeader _headerTime; //Field offset: 0x50
-	private Coroutine 三丟丝丘丅丌上上丄; //Field offset: 0x58
+	private Coroutine 业丛万丌丕三丁上丆; //Field offset: 0x58
 
 	public ConfrontationEventLobby() { }
 
-	internal void 丙一丈丞上万丑业丝(bool 下丛万丄丈一丗丘丕) { }
+	[IteratorStateMachine(typeof(专世丂丌世丐三丑万))]
+	private IEnumerator 丏丏丗丙一丁一丒丞() { }
 
-	[IteratorStateMachine(typeof(世七七不丙且专上丄))]
-	private IEnumerator 丞万业丒不丙专东丙() { }
+	internal void 世丅专与且万丌丗七(bool 一丕丝且丌业丕不业) { }
 
 }

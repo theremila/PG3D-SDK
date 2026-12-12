@@ -3,7 +3,7 @@
 internal class SatelliteController : TurretControllerScene
 {
 	[CompilerGenerated]
-	private sealed class 丗丏丛世丟丐业丛丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丏丂不东丐丝丒丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class SatelliteController : TurretControllerScene
 		}
 
 		[DebuggerHidden]
-		public 丗丏丛世丟丐业丛丝(int <>1__state) { }
+		public 业丏丂不东丐丝丒丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,17 +47,17 @@ internal class SatelliteController : TurretControllerScene
 	public float delayBeetwinRayToTargetAndExplosion; //Field offset: 0x218
 	public float delayExplosion; //Field offset: 0x21C
 	public float radiusExplosion; //Field offset: 0x220
-	protected float 东世一丁一东业丑东; //Field offset: 0x224
+	protected float 丆丕丒世丙丌丈万丛; //Field offset: 0x224
 
 	public SatelliteController() { }
 
-	[IteratorStateMachine(typeof(丗丏丛世丟丐业丛丝))]
-	private IEnumerator 丐业下丅且丆丆专丅() { }
+	protected virtual void 上丟丂丏丕七七丏七() { }
 
-	protected virtual void 业丛丏丂丏丆丕上上() { }
+	protected virtual void 不丘上不丄不东丘丅() { }
 
-	protected virtual void 丝一三东丈业专且丞() { }
+	[IteratorStateMachine(typeof(业丏丂不东丐丝丒丑))]
+	private IEnumerator 丛一丑丏丁不一丏丏() { }
 
-	protected virtual void 丟丗丁丒丑一丏丟不() { }
+	protected virtual void 丝丁世丘世上七丙丑() { }
 
 }

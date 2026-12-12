@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ModuleContextCluesScreen.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "ModuleContextCluesScreen"sv, "internal class ModuleContextCluesScreen : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.ModuleContextCluesScreen"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.ModuleContextCluesScreen"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PGCompany.ModuleContextCluesScreen"sv, "method"sv, "ModuleContextCluesScreen"sv, "public ModuleContextCluesScreen() { }"sv, ""sv, 7, -1},
     {"PGCompany.ModuleContextCluesScreen"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 9, -1},
     {"PGCompany.ModuleContextCluesScreen"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},
-    {"PGCompany.ModuleContextCluesScreen"sv, "method"sv, "丑七下丄丙一丟丈丞"sv, "private void 丑七下丄丙一丟丈丞() { }"sv, ""sv, 13, -1},
+    {"PGCompany.ModuleContextCluesScreen"sv, "method"sv, "与丈丘丕丕一丕丛不"sv, "private void 与丈丘丕丕一丕丛不() { }"sv, ""sv, 13, -1},
 }};
 }

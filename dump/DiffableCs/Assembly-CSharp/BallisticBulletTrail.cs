@@ -3,22 +3,22 @@
 [RequireComponent(typeof(LineRenderer))]
 public class BallisticBulletTrail : MonoBehaviour
 {
-	private LineRenderer 丈丛丒丏丙下下丄丂; //Field offset: 0x20
-	private Vector3 七丝丕丆丄丈丂一丟; //Field offset: 0x28
+	private LineRenderer 丂丙丙丁世专与丏丆; //Field offset: 0x20
+	private Vector3 三丑丆丘丛丂丙七东; //Field offset: 0x28
 	[SerializeField]
 	private float showTime; //Field offset: 0x34
-	private float 丘丒一丈三世下丅东; //Field offset: 0x38
-	private float 丝丂丈丙丅丛业上不; //Field offset: 0x3C
-	private Transform 专丆与一丒丄丞丘丕; //Field offset: 0x40
+	private float 丂丈万丝丁丗丞丐七; //Field offset: 0x38
+	private float 专三丟丕丒丄丌丐丅; //Field offset: 0x3C
+	private Transform 一丞且下七三丄丑丒; //Field offset: 0x40
 
-	private LineRenderer 丆丙丒三丆丞七丕丄
-	{
-		private get { } //Length: 141
-	}
-
-	private Transform 丝丕专丆丁且丆丛万
+	private Transform 丅世世丐三万世三三
 	{
 		private get { } //Length: 124
+	}
+
+	private LineRenderer 与丅丒丑东丕丄丐七
+	{
+		private get { } //Length: 141
 	}
 
 	public BallisticBulletTrail() { }
@@ -27,10 +27,10 @@ public class BallisticBulletTrail : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丐与丗丆丁丐上专上(float 业下不三丐上丘丈万) { }
+	private LineRenderer 七丄上业丏下与与丌() { }
 
-	private LineRenderer 世丏丕且丁三丟丙丗() { }
+	private void 丅丆且丙丆丛丅一丁(float 七丏丈丅丝丌且丂下) { }
 
-	private Transform 丘丐且丈丈丅上丌七() { }
+	private Transform 与丕世且丞丄丝七丗() { }
 
 }

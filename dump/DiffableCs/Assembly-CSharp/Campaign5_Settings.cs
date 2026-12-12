@@ -4,13 +4,13 @@
 public class Campaign5_Settings : ScriptableObject
 {
 	[CompilerGenerated]
-	private sealed class 丗丏与丂丝与丗三东
+	private sealed class 不一丏丅丗上丐丐丏
 	{
 		public int sceneNumber; //Field offset: 0x10
 
-		public 丗丏与丂丝与丗三东() { }
+		public 不一丏丅丗上丐丐丏() { }
 
-		internal bool 丅七丄不丑东丄业东(CampaignSettingsForLevel x) { }
+		internal bool 丌丂七不丅东丕万与(CampaignSettingsForLevel x) { }
 
 	}
 
@@ -18,6 +18,6 @@ public class Campaign5_Settings : ScriptableObject
 
 	public Campaign5_Settings() { }
 
-	public CampaignSettingsForLevel 专丗万丑丗七丏丅丟(int 丘丈世万丕丛丙丄一) { }
+	public CampaignSettingsForLevel 丐丛丄万丕七丟丕一(int 丈七丂三丗丟丘一一) { }
 
 }

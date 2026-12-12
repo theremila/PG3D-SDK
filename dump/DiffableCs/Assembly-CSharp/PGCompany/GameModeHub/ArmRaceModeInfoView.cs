@@ -3,7 +3,7 @@ namespace PGCompany.GameModeHub;
 internal sealed class ArmRaceModeInfoView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丁三世丅三不上丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丝丁与专丞丄三与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class ArmRaceModeInfoView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丁三世丅三不上丕(int <>1__state) { }
+		public 丁丝丁与专丞丄三与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal sealed class ArmRaceModeInfoView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丒丄且丌丗丗东一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丙丌下专丂专丛丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -62,7 +62,7 @@ internal sealed class ArmRaceModeInfoView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丒丄且丌丗丗东一(int <>1__state) { }
+		public 丛丙丌下专丂专丛丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -80,17 +80,17 @@ internal sealed class ArmRaceModeInfoView : PGBehaviour
 
 	}
 
-	private const int 下专丙丌三丏且丙下; //Field offset: 0x0
-	private const int 丒万丂丒丛业上丝丏; //Field offset: 0x0
-	private const string 丞万丟丞丑丏上丏丆; //Field offset: 0x0
-	private const string 丗专七丂丙丝丄丝丐; //Field offset: 0x0
-	private const string 丕丈丑专东丅丞丈丂; //Field offset: 0x0
-	private const string 丞丈丐丗丆丗丟业三; //Field offset: 0x0
-	private const string 不丂丅东丌丗业丁七; //Field offset: 0x0
-	private const string 丈世丞丂丕丁三丁丙; //Field offset: 0x0
-	private const string 丄不丟一丁与丁不不; //Field offset: 0x0
-	private const string 丕丁丆丘上不丏丄七; //Field offset: 0x0
-	private const float 丙丙世丆丏丙丑专丟; //Field offset: 0x0
+	private const int 业不下业下七上丘丑; //Field offset: 0x0
+	private const int 三不七丝丁且与丈丐; //Field offset: 0x0
+	private const string 丝下万七世一丐丝七; //Field offset: 0x0
+	private const string 不丗下不丂专丄丌丏; //Field offset: 0x0
+	private const string 业丈丈丕三丁上东丙; //Field offset: 0x0
+	private const string 丗丆丂下且且东下丟; //Field offset: 0x0
+	private const string 丛丐丂不不丏七不丝; //Field offset: 0x0
+	private const string 一丄丘三上丒丅丏东; //Field offset: 0x0
+	private const string 三丅丄丛上丅丂丏上; //Field offset: 0x0
+	private const string 专丌不丗丅且七世丐; //Field offset: 0x0
+	private const float 三东上世丅专丈不丛; //Field offset: 0x0
 	[SerializeField]
 	private UITexture[] _mapTextures; //Field offset: 0x50
 	[SerializeField]
@@ -121,12 +121,12 @@ internal sealed class ArmRaceModeInfoView : PGBehaviour
 	private UILabel[] _leaderboardTitleLabels; //Field offset: 0xB8
 	[SerializeField]
 	private UILabel _roadPointsLabel; //Field offset: 0xC0
-	private 不丕丏丞世七东丁丘 丈东丙上丐丏丈丞丒; //Field offset: 0xC8
-	private GameObject 丒丂三丈丟与丑东专; //Field offset: 0xD0
-	private Action 丌丌一丒丈世丏丌丟; //Field offset: 0xD8
-	private Coroutine 专丛东丟七丅丘丅万; //Field offset: 0xE0
-	private Nullable<Boolean> 且丁丝上丕丄丙丕专; //Field offset: 0xE8
-	private UIWidget 下丕丁丘丄丅下上丝; //Field offset: 0xF0
+	private 丒下一世丗丕与丅万 丞丄丆丌且丂下丞万; //Field offset: 0xC8
+	private GameObject 丌业世东丅丕上丘丟; //Field offset: 0xD0
+	private Action 业丅丙丞丄世丝丆丈; //Field offset: 0xD8
+	private Coroutine 丘丙世丆专丂丑丆丕; //Field offset: 0xE0
+	private Nullable<Boolean> 丕三丄丅丗丘丞丄丞; //Field offset: 0xE8
+	private UIWidget 上丘丐且丆丌丗丞丙; //Field offset: 0xF0
 
 	public ArmRaceModeInfoView() { }
 
@@ -142,34 +142,34 @@ internal sealed class ArmRaceModeInfoView : PGBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(下丒丄且丌丗丗东一))]
-	private IEnumerator 丁丞七业与丗下丄世(int 丘三丘万丐与丐丂丗) { }
+	private void 七丘丐世与丏七上丐() { }
 
-	private void 七与丈不丛一丄丟丛() { }
+	internal static int 丈丐丘丗丟业丘与丂(世不上丒丈丅三丄丛 丆丗世世丟与一丁下) { }
 
-	private void 丄丞丕三一一不三丝() { }
+	private static Rect 丑丞丑世不与丅且丛(Texture 丈丐丑业丘东丆不丒, UIWidget 丐上与七不丑且下上) { }
 
-	private void 丅丄丌丟丑不下东丘() { }
+	private void 丒业丈丌丏丘万丌七() { }
 
-	internal bool 丆丘丝一与下丕与专() { }
+	private void 丒东七七下丐丞丁万() { }
 
-	private static Rect 丈东丕丞上丑上丗丄(Texture 丅东不丄与丕丗一丌, UIWidget 丅丗世下业七丅丕丒) { }
+	private void 专业丒丗丟丂上丈与() { }
 
-	private void 下丈三丆三下丟七丁() { }
+	private void 且丌丅丞丌东丈业业() { }
 
-	private void 下三丒丘万丈丟丕丘() { }
+	internal void 世丅专与且万丌丗七(丒下一世丗丕与丅万 丐且丈丑丏丌专丂不, Action 丈与丙丕不上专下丄) { }
 
-	internal static int 丑与业丆世丅上不世(丂丐丒专丗不丛不不 丞与丘丈丈丗丌丟丑) { }
+	private void 世三丏东下万丄丕丙() { }
 
-	private int 丘丌丁专丟下且丆丝() { }
+	[IteratorStateMachine(typeof(丛丙丌下专丂专丛丈))]
+	private IEnumerator 丘上上丙丛下丐下东(int 丝三丘丂丛丙专丛丏) { }
 
-	internal void 丙一丈丞上万丑业丝(不丕丏丞世七东丁丘 东丂三丑不东一丛丙, Action 丄且三丐丑丁丌且东) { }
+	private void 丙丁丏三与丟丙下丒() { }
 
-	[IteratorStateMachine(typeof(丄丁三世丅三不上丕))]
-	private IEnumerator 丙不丟业丞丑丗丆东() { }
+	internal bool 东丆与上丟一丈丕东() { }
 
-	private void 东丁丘万丅业丌万专() { }
+	[IteratorStateMachine(typeof(丁丝丁与专丞丄三与))]
+	private IEnumerator 丝一万丟且丞不丆丞() { }
 
-	private void 丟丛丆丄丛丝丂丁丘() { }
+	private int 丞丌丅三丄不丈下丂() { }
 
 }

@@ -3,7 +3,7 @@
 internal sealed class WeaponCell : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘与丑丟一丑丏且丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业东丞丅丑丑丛丕七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ internal sealed class WeaponCell : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丘与丑丟一丑丏且丗(int <>1__state) { }
+		public 业东丞丅丑丑丛丕七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,17 +43,17 @@ internal sealed class WeaponCell : PGBehaviour
 	private UIBasicSprite icon; //Field offset: 0x50
 	[SerializeField]
 	private UILabel nameLabel; //Field offset: 0x58
-	private int 万丅三且丏丗丘业与; //Field offset: 0x60
-	private ItemViewer 丄丈下丑丕丟丗且丛; //Field offset: 0x68
+	private int 世丂东上一三丈与不; //Field offset: 0x60
+	private ItemViewer 丘丁丌丟专丝业丙丒; //Field offset: 0x68
 
-	internal bool 丂七丟不丟丄丌丌世
-	{
-		internal get { } //Length: 140
-	}
-
-	public UIBasicSprite 丆下丐丗不丑丂丆丆
+	public UIBasicSprite 丒且丏丑七丂丒丗丐
 	{
 		 get { } //Length: 107
+	}
+
+	internal bool 丗世下丑专且不丐丂
+	{
+		internal get { } //Length: 140
 	}
 
 	public WeaponCell() { }
@@ -64,19 +64,19 @@ internal sealed class WeaponCell : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal bool 丂且一丐丁丂丕且丒() { }
+	private void 丌一七丆三七丈丆丏(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丂丛世东丝丅业丒丌() { }
+	[IteratorStateMachine(typeof(业东丞丅丑丑丛丕七))]
+	private IEnumerator 丌丈专丘丁专丆丌丞() { }
 
-	private void 丈世丆万丄且专丟丁(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丏丄与丗丄丏丒东丅() { }
 
-	internal void 不丝世丁丛七世丌丑(丏丈丝业七七与与丁 丌丘丆丘东丆一丂丌) { }
+	internal bool 丏丙上丐且丘丂三丅() { }
 
-	[IteratorStateMachine(typeof(丘与丑丟一丑丏且丗))]
-	private IEnumerator 专且专专丏丕丏丗丗() { }
+	internal void 丐且世万丏世丘一丌(ItemRecord 万丙且丕丑丛丕下下) { }
 
-	internal void 业丁丞上丅丕专三丄(ItemRecord 世丅丐丆丘业丂丒丂) { }
+	internal void 丐且世万丏世丘一丌(string 丂丑丐丙不丒丂丑万) { }
 
-	internal void 业丁丞上丅丕专三丄(string 业七丛丕万丑丈且丌) { }
+	internal void 丒丂世丂丅不丈与丒(丄丝丅丌且丝丑上丞 丅一东丝与丆丑一且) { }
 
 }

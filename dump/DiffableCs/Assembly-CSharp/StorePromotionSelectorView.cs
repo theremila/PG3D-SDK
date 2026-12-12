@@ -3,16 +3,16 @@
 internal class StorePromotionSelectorView : SelectableButtonController
 {
 	[CompilerGenerated]
-	private Action 丌丕丗东丛丅丒丌与; //Field offset: 0x68
-	private 丌与丁丆丞丂下一丙 丏七丐丆世世万丌丐; //Field offset: 0x70
-	private List<丌与丁丆丞丂下一丙> 丆丟丅丑丐丝丁丏丙; //Field offset: 0x78
+	private Action 不丙万丏丕丘丐丛丅; //Field offset: 0x68
+	private 丁万丟丒丒丕一丂丝 一一东丒七三丞丝七; //Field offset: 0x70
+	private List<丁万丟丒丒丕一丂丝> 下与丐一七与丟世丛; //Field offset: 0x78
 	[SerializeField]
 	private StorePromotionView selectedStorePromotionView; //Field offset: 0x80
 	[SerializeField]
 	private MiniPoolMonoBehaviour selectorButtonsPool; //Field offset: 0x88
-	private List<StorePromotionSelectorButton> 丄与东一专丕丅一七; //Field offset: 0x90
+	private List<StorePromotionSelectorButton> 一丆丄丛丕东下三七; //Field offset: 0x90
 
-	public event Action 丌丕丗东丛丅丒丌与
+	public event Action 不丙万丏丕丘丐丛丅
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -20,7 +20,7 @@ internal class StorePromotionSelectorView : SelectableButtonController
 		 remove { } //Length: 158
 	}
 
-	internal 丌与丁丆丞丂下一丙 与万丕一与且丈丂丈
+	internal 丁万丟丒丒丕一丂丝 丗丘丗丈丌上下东专
 	{
 		internal get { } //Length: 5
 	}
@@ -28,23 +28,23 @@ internal class StorePromotionSelectorView : SelectableButtonController
 	public StorePromotionSelectorView() { }
 
 	[CompilerGenerated]
-	public void add_onSelect(Action 丞丟丟上七丗不下丐) { }
+	public void add_onSelect(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onSelect(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onSelect(Action 丞丟丙丅下万丒丙七) { }
 
-	public virtual bool SelectButton(SelectableButton 丞丌丑丕业丕丑丁三) { }
+	public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 丂丝丒丙丆丞丂丗丘() { }
 
-	private void 不东丕东东丞丂丝丒() { }
+	internal 丁万丟丒丒丕一丂丝 不专丟万丛上万与丘() { }
 
-	private void 与丐一下世万丈丐且() { }
+	private void 丐万一与丑世丅且世() { }
 
-	internal 丌与丁丆丞丂下一丙 丒丙上东丈丘丏丄东() { }
+	private void 丐与丑丆世且丞丛专() { }
 
-	internal void 丙一丈丞上万丑业丝(List<丌与丁丆丞丂下一丙> 丆丟丅丑丐丝丁丏丙, 丌与丁丆丞丂下一丙 丑上七丁万丙不丈丟) { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	private void 东丂丗丘世丁不丐丘() { }
+	internal void 世丅专与且万丌丗七(List<丁万丟丒丒丕一丂丝> 下与丐一七与丟世丛, 丁万丟丒丒丕一丂丝 不业业丏不丅下丌七) { }
 
 }

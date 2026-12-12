@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "BingoHintView"sv, "internal sealed class BingoHintView : PGBehaviour"sv, ""sv, 3, -1},
     {"BingoHintView"sv, "field"sv, "textLabel"sv, "private UILabel textLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"BingoHintView"sv, "method"sv, "BingoHintView"sv, "public BingoHintView() { }"sv, ""sv, 8, -1},
-    {"BingoHintView"sv, "method"sv, "上业万丘丆业丑丝丝"sv, "internal void 上业万丘丆业丑丝丝(UIWidget 与世不丒业丘丝丟丒, string 三上上丒东丘丝一丅) { }"sv, ""sv, 10, -1},
-    {"BingoHintView"sv, "method"sv, "丑且丂丆万世世丄丅"sv, "internal void 丑且丂丆万世世丄丅() { }"sv, ""sv, 12, -1},
+    {"BingoHintView"sv, "method"sv, "丂三丁丗丘丛与下丁"sv, "internal void 丂三丁丗丘丛与下丁(UIWidget 丈丕丌丁上上世丏万, string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 10, -1},
+    {"BingoHintView"sv, "method"sv, "丅三丏丂且丘丒丁丘"sv, "internal void 丅三丏丂且丘丒丁丘() { }"sv, ""sv, 12, -1},
 }};
 }

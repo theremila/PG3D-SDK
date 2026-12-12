@@ -13,9 +13,9 @@ internal class TriggerOpenDungeonDoor : SubscribeOnTriggerObject
 
 		public <>c() { }
 
-		internal void 七世丗东丕丞丐下三(AudioSource x) { }
+		internal void 丂丏丒丑世一与丝东(AudioSource x) { }
 
-		internal void 不丘丑丁世丒丒一且(GameObject x) { }
+		internal void 丟七七业丒万丘丌丘(GameObject x) { }
 
 	}
 
@@ -25,16 +25,16 @@ internal class TriggerOpenDungeonDoor : SubscribeOnTriggerObject
 	private List<AudioSource> _source; //Field offset: 0x38
 	[SerializeField]
 	private List<GameObject> _listEffects; //Field offset: 0x40
-	private bool 一一丏丙丂万世丈丞; //Field offset: 0x48
+	private bool 丛丕一东世业丁世世; //Field offset: 0x48
 
 	public TriggerOpenDungeonDoor() { }
 
-	protected virtual void 丁上丄不丂下丘万丒(int 三世丈丐丘不七东万) { }
+	internal void 丁丞七一丄不且下与() { }
 
-	private void 万丌丙丌丒七万丅丙() { }
+	private void 丂丌丌丛丞丕丗丕丗() { }
 
-	internal void 上丐业丆丄丙丗专丏() { }
+	internal void 丈丕丙丟上一丒七不() { }
 
-	internal void 不丕丄丝上丘丕丁丗() { }
+	protected virtual void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }
 
 }

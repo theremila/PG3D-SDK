@@ -3,7 +3,7 @@
 internal class OpenCloseDoor : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且世丗丂丅丑丌下业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丞丞丗不丐丐不丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal class OpenCloseDoor : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且世丗丂丅丑丌下业(int <>1__state) { }
+		public 丁丞丞丗不丐丐不丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,7 +44,7 @@ internal class OpenCloseDoor : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丙专丙世七世七丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业一万三丑丞丆丝丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -66,7 +66,7 @@ internal class OpenCloseDoor : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丙专丙世七世七丘(int <>1__state) { }
+		public 业一万三丑丞丆丝丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -96,32 +96,32 @@ internal class OpenCloseDoor : MonoBehaviour
 	private Quaternion _closeRotationDoor; //Field offset: 0x4C
 	[SerializeField]
 	private float _deltaTime; //Field offset: 0x5C
-	private float 丁丕丘世丐专世丁三; //Field offset: 0x60
+	private float 万丌不丏丟与不丐丞; //Field offset: 0x60
 	[SerializeField]
 	private AudioSource myAudio; //Field offset: 0x68
 	[SerializeField]
 	private AudioClip openSound; //Field offset: 0x70
 	[SerializeField]
 	private AudioClip closeSound; //Field offset: 0x78
-	private Coroutine 世丐三七丐一上丅业; //Field offset: 0x80
-	private Coroutine 上且丅丆三丈且不丄; //Field offset: 0x88
+	private Coroutine 一丑丆丈专丘丗下丐; //Field offset: 0x80
+	private Coroutine 上丅业丆专丝三与丕; //Field offset: 0x88
 
 	public OpenCloseDoor() { }
 
 	private void Awake() { }
 
-	public void StartCloseDoor(bool 且与下丒丛七七丆丂 = false) { }
+	public void StartCloseDoor(bool 丈丐下丞丗丟丗一丟 = false) { }
 
 	public void StartOpenDoor() { }
 
-	private void 丄万丏专东丟丌业丙() { }
+	[IteratorStateMachine(typeof(丁丞丞丗不丐丐不丒))]
+	private IEnumerator 丁丞七一丄不且下与() { }
 
-	[IteratorStateMachine(typeof(且世丗丂丅丑丌下业))]
-	private IEnumerator 上丐业丆丄丙丗专丏() { }
+	private void 丅东七丙丗三丂丘丂() { }
 
-	[IteratorStateMachine(typeof(丕丙专丙世七世七丘))]
-	private IEnumerator 不丕丄丝上丘丕丁丗() { }
+	[IteratorStateMachine(typeof(业一万三丑丞丆丝丘))]
+	private IEnumerator 丈丕丙丟上一丒七不() { }
 
-	private void 丕东丌丙下三丒三丌() { }
+	private void 丒丂丘丂丅丄丗丑丝() { }
 
 }

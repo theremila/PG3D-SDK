@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"AnchorMover"sv, "method"sv, "AnchorMover"sv, "public AnchorMover() { }"sv, ""sv, 10, -1},
     {"AnchorMover"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
     {"AnchorMover"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 14, -1},
-    {"AnchorMover"sv, "method"sv, "丙丛丄与东不丘丌万"sv, "private void 丙丛丄与东不丘丌万() { }"sv, ""sv, 16, -1},
-    {"AnchorMover"sv, "method"sv, "丝丈丗丟丈丘丕世丟"sv, "private void 丝丈丗丟丈丘丕世丟() { }"sv, ""sv, 18, -1},
+    {"AnchorMover"sv, "method"sv, "丂丞专丑丙丄万一丞"sv, "private void 丂丞专丑丙丄万一丞() { }"sv, ""sv, 16, -1},
+    {"AnchorMover"sv, "method"sv, "丌专专下丝上丏丆丝"sv, "private void 丌专专下丝上丏丆丝() { }"sv, ""sv, 18, -1},
 }};
 }

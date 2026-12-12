@@ -11,8 +11,8 @@ public class CaptionView : MonoBehaviour
 
 	public CaptionView() { }
 
-	internal void 丙一丈丞上万丑业丝(string 不丟丅上丒丄丛丐丆, string 三上上丒东丘丝一丅) { }
+	internal void 世丅专与且万丌丗七(string 丕东丟专且丁丒丁丑, string 丘业丑丕丕丅丙与不) { }
 
-	internal void 丙一丈丞上万丑业丝(Texture 丅东不丄与丕丗一丌, string 三上上丒东丘丝一丅) { }
+	internal void 世丅专与且万丌丗七(Texture 丈丐丑业丘东丆不丒, string 丘业丑丕丕丅丙与不) { }
 
 }

@@ -3,19 +3,19 @@ namespace PGCompany.Banners;
 public class GMHTournamentNotificationBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private sealed class 一下一三世丞东丘丁
+	private sealed class 丕丞丛丙世丝丁丈丑
 	{
 		public int endingThreshold; //Field offset: 0x10
 
-		public 一下一三世丞东丘丁() { }
+		public 丕丞丛丙世丝丁丈丑() { }
 
-		internal string 丁丅丝丁丗且东七丈(int seconds) { }
+		internal string 丟丕丅丒专丅万万丗(int seconds) { }
 
 	}
 
-	private const string 专不七丞万丗丐丟丘; //Field offset: 0x0
-	private const string 万不专丘丐丁一丑丂; //Field offset: 0x0
-	private const string 下丏下丞丅丄丟丁东; //Field offset: 0x0
+	private const string 丐丘万丟专丞丏丝丘; //Field offset: 0x0
+	private const string 东一丕与丘不丄丘不; //Field offset: 0x0
+	private const string 丂丞上丕专丅上专下; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _seasonLabel; //Field offset: 0x1A8
 	[SerializeField]
@@ -33,7 +33,7 @@ public class GMHTournamentNotificationBanner : BannerWindowWithBack
 	private Transform _rewardsGrid; //Field offset: 0x1D8
 	[SerializeField]
 	private WidgetLayout _rewardsLayout; //Field offset: 0x1E0
-	private 丐丈丘世丟丑丗丞丐 丒丘丏丆丛丆丗丘丆; //Field offset: 0x1E8
+	private 丈丄丁下三丘丆业丞 丅上世东万下丌丞丁; //Field offset: 0x1E8
 
 	public GMHTournamentNotificationBanner() { }
 
@@ -45,24 +45,24 @@ public class GMHTournamentNotificationBanner : BannerWindowWithBack
 
 	public void U_GoToTournament() { }
 
-	internal static string 七七丏三丐世且丅一(int 世世丈专丘丑丞万且) { }
+	private void 一且丕丒丅丌万东丐() { }
 
-	private void 丄丑丑丛丒东丞丌丁(GameObject 上且不丌万丒丛一丆) { }
+	private void 一丝丆业与且业下丗(GameObject 丂丄丝丂业一丝丆丟) { }
 
-	internal static int 下下丏丐丏与丛丄且(int 丏丙丕丌且丑业一不, int 丁一不丆丛丒世丝丗) { }
+	internal static void 七丘丐丑丟丝三丅丟(UILabel 丂下丄丘业丈丅丘一) { }
 
-	private static string 丌丝丁丏丞业丑三万(int 丘三丘万丐与丐丂丗, int 丂丕丏丄东丟丕七丕) { }
+	private static string 万与丅丐万丌丙丗三(int 丝三丘丂丛丙专丛丏, int 丐丞丘丝且丗丕丂下) { }
 
-	internal static void 专丄丘丛丐丙丞专丙(UILabel 下丈丒世丐上且丄丙, string 丅丅丂与丐丌丆且七) { }
+	private void 丑丄丑丂丞丗丌丝业(List<丟七世丄一世一丘上> 与万丒东东丗丕下丑) { }
 
-	private void 丗丐且且一丌丁专丟() { }
+	internal static void 丒丆丈与世丁丞上丈(UILabel 丏丂与下一丏上丑丒, string 七下丐一丙丘丘丝丗) { }
 
-	internal static void 丘丕丁丐丞丆丗丕不(UILabel 与且万丁万丆东丙万) { }
+	internal static void 丒丆世与万丄丏丄丏(WidgetLayout 与丁丗丗丆丕丂丞丗, UIWidget 七下丐一丙丘丘丝丗, UIWidget 业丝三丐丝一丆专三) { }
 
-	private void 业丐丘丄丟丟丄丏丗(Nullable<丂七丙丟丛东丄丑丑> 三丆丄丑丒丑七东万) { }
+	private void 专丕丄丘丙丞丗丙丏(Nullable<上丕丂业丈丐七丆上> 丙一丞丄丑七丙丌丒) { }
 
-	internal static void 丞业丘丌世丅丁丌丆(WidgetLayout 不上七丑丄丕丂丈丕, UIWidget 丅丅丂与丐丌丆且七, UIWidget 且丝东丟丅下且丐专) { }
+	internal static int 世下丄丘丁万丑丄丙(int 丈丕不丒丑不万丅不, int 丈丐下与且丙丝业丁) { }
 
-	private void 丟业丙且一上万世丟(List<丆东丛万七一丗与七> 丌丆东丒万丝业丛丘) { }
+	internal static string 丞且丐一丅丛且上三(int 一业下丌丝丞丞丞丑) { }
 
 }

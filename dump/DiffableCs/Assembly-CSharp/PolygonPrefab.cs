@@ -13,34 +13,34 @@ internal sealed class PolygonPrefab : MonoBehaviour
 	[SerializeField]
 	private GameObject _pointForBackground; //Field offset: 0x40
 
-	internal List<Transform> 丅世丗丄万丈不丐丌
+	internal MeshRenderer 三丆七丞丄不下万丄
 	{
 		internal get { } //Length: 5
 	}
 
-	internal List<Transform> 丅丘丝丒丘丝丞丘丆
+	internal List<Transform> 丒丞丈丆丕丅丝丆下
 	{
 		internal get { } //Length: 5
 	}
 
-	internal MeshRenderer 下丄丒丈万丄丝不丈
+	internal List<Transform> 丗丗丏丌丛丟丄且丛
 	{
 		internal get { } //Length: 5
 	}
 
-	internal GameObject 下丘与与一七丟丙丛
+	internal GameObject 业丄三丗上业丟丈丞
 	{
 		internal get { } //Length: 5
 	}
 
 	public PolygonPrefab() { }
 
-	internal List<Transform> 丄丂下下七与丁丌丁() { }
+	internal List<Transform> 下丁且丌万丏丞丑下() { }
 
-	internal GameObject 万东丟丄万丛丁业东() { }
+	internal MeshRenderer 不上丑丁丁丏丆一丑() { }
 
-	internal List<Transform> 丛丕上丙丁下七丞丌() { }
+	internal List<Transform> 且丛丟专丏丝丐丒三() { }
 
-	internal MeshRenderer 东不丅丁丅丙一丟丈() { }
+	internal GameObject 丘丈丗七丒丐丛丈东() { }
 
 }

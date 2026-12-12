@@ -9,8 +9,8 @@ internal sealed class UIGotoMainStore : ViewComponent<Object>
 
 	public void U_Click() { }
 
-	protected virtual void 一专丘东且丁丕丗丛() { }
+	protected virtual void 丒世丕丞丛丂三丒丆() { }
 
-	private void 且七且丈东三丅一丛() { }
+	private void 丕丗丘三丟丌不东丄() { }
 
 }

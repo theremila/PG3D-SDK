@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/NestHighlighter.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft"sv, "class"sv, "NestHighlighter"sv, "public sealed class NestHighlighter : MonoBehaviour"sv, "[DisallowMultipleComponent]"sv, 4, -1},
-    {"Rilisoft.NestHighlighter"sv, "field"sv, "丛世丈丒丞专下专七"sv, "private const string 丛世丈丒丞专下专七; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Rilisoft.NestHighlighter"sv, "field"sv, "上丛下丐与丛丒丐丌"sv, "private Color 上丛下丐与丛丒丐丌; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Rilisoft.NestHighlighter"sv, "field"sv, "丛丂丈丅丛丌丘丈丁"sv, "private Color 丛丂丈丅丛丌丘丈丁; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"Rilisoft.NestHighlighter"sv, "field"sv, "丛丗丞丆万不丞世一"sv, "private Color 丛丗丞丆万不丞世一; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"Rilisoft.NestHighlighter"sv, "field"sv, "万丑世丞丑丝丑丟不"sv, "private float 万丑世丞丑丝丑丟不; //Field offset: 0x50"sv, ""sv, 10, 80},
-    {"Rilisoft.NestHighlighter"sv, "field"sv, "三丏丆且丒丅丛丆且"sv, "private Material 三丏丆且丒丅丛丆且; //Field offset: 0x58"sv, ""sv, 11, 88},
+    {"Rilisoft.NestHighlighter"sv, "field"sv, "丐世不丒丈丟且不丐"sv, "private const string 丐世不丒丈丟且不丐; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"Rilisoft.NestHighlighter"sv, "field"sv, "丑丐三丟丛丙不万丈"sv, "private Color 丑丐三丟丛丙不万丈; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"Rilisoft.NestHighlighter"sv, "field"sv, "一丐七丄三下丘业丄"sv, "private Color 一丐七丄三下丘业丄; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"Rilisoft.NestHighlighter"sv, "field"sv, "三不世三丕与一下丞"sv, "private Color 三不世三丕与一下丞; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"Rilisoft.NestHighlighter"sv, "field"sv, "丈丙不丝且丂一丌与"sv, "private float 丈丙不丝且丂一丌与; //Field offset: 0x50"sv, ""sv, 10, 80},
+    {"Rilisoft.NestHighlighter"sv, "field"sv, "丐丂丅三丑万世且丈"sv, "private Material 丐丂丅三丑万世且丈; //Field offset: 0x58"sv, ""sv, 11, 88},
     {"Rilisoft.NestHighlighter"sv, "method"sv, "NestHighlighter"sv, "public NestHighlighter() { }"sv, ""sv, 13, -1},
     {"Rilisoft.NestHighlighter"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"Rilisoft.NestHighlighter"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"DebugSettingsChangeColor"sv, "field"sv, "сhromaticColor"sv, "internal Color сhromaticColor; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"DebugSettingsChangeColor"sv, "field"sv, "grayColor"sv, "internal Color grayColor; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"DebugSettingsChangeColor"sv, "method"sv, "DebugSettingsChangeColor"sv, "public DebugSettingsChangeColor() { }"sv, ""sv, 12, -1},
-    {"DebugSettingsChangeColor"sv, "method"sv, "丂且丙东丗丂丝上丑"sv, "internal void 丂且丙东丗丂丝上丑() { }"sv, ""sv, 14, -1},
-    {"DebugSettingsChangeColor"sv, "method"sv, "丑业东三丛下丐丑丝"sv, "internal void 丑业东三丛下丐丑丝() { }"sv, ""sv, 16, -1},
+    {"DebugSettingsChangeColor"sv, "method"sv, "万丞丁且丐丈七一七"sv, "internal void 万丞丁且丐丈七一七() { }"sv, ""sv, 14, -1},
+    {"DebugSettingsChangeColor"sv, "method"sv, "三丅丄丈丘一丗丞丅"sv, "internal void 三丅丄丈丘一丗丞丅() { }"sv, ""sv, 16, -1},
 }};
 }

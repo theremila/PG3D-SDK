@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class AreaFog : AreaBase
 {
 	[CompilerGenerated]
-	private sealed class 业丈丞万丅丁专丛与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丘丟丂丁丟上三丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -30,7 +30,7 @@ public class AreaFog : AreaBase
 		}
 
 		[DebuggerHidden]
-		public 业丈丞万丅丁专丛与(int <>1__state) { }
+		public 丞丘丟丂丁丟上三丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,22 +49,22 @@ public class AreaFog : AreaBase
 	}
 
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private FogSettings _prevSettings; //Field offset: 0x60
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private SkySettings _prevSkySettings; //Field offset: 0x68
 	[SerializeField]
 	private FogSettings _settings; //Field offset: 0x70
 	[SerializeField]
 	private SkySettings _skySettings; //Field offset: 0x78
-	private CancellationTokenSource 丒丒丆不三一丆丌业; //Field offset: 0x80
+	private CancellationTokenSource 一一一丈丄七丙与专; //Field offset: 0x80
 	[SerializeField]
 	private float animationTime; //Field offset: 0x88
 	[SerializeField]
 	private bool changeSky; //Field offset: 0x8C
 
-	private bool 丁丌万丝丌丑丟丙丌
+	private bool 丗丕丟丌丁万不丒上
 	{
 		private get { } //Length: 67
 	}
@@ -73,13 +73,13 @@ public class AreaFog : AreaBase
 
 	protected virtual void Awake() { }
 
-	public virtual void CheckIn(GameObject 丄丗丈万丆丅丅丏不) { }
+	public virtual void CheckIn(GameObject 丌丆丆丘丞丁一丘且) { }
 
-	public virtual void CheckOut(GameObject 七丆业专丒丌丌丏丄) { }
+	public virtual void CheckOut(GameObject 且丆丑不丄且丂东与) { }
 
-	private bool 上七丕业丏丁丑且丕() { }
+	[IteratorStateMachine(typeof(丞丘丟丂丁丟上三丞))]
+	private IEnumerator 与丕与下专万丝丙丙(FogSettings 七下丒丅上三业丝不, SkySettings 三一丅万丕七丑丌丏, float 丏一丒上丛丝丏三丌, CancellationToken 世丙上丙与不三上且) { }
 
-	[IteratorStateMachine(typeof(业丈丞万丅丁专丛与))]
-	private IEnumerator 丟丌丘七下丐丐丒丆(FogSettings 丝上丄丁一丈七丂丏, SkySettings 丐上丐丕丛专丘与丌, float 与丒丘一丌不万万丘, CancellationToken 丙三丏与丞三三东丌) { }
+	private bool 世丆丛七下东七丒丅() { }
 
 }

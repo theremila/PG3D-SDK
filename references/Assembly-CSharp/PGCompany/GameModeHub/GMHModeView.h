@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeHub/GMHModeView.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GMHModeView"sv, "internal sealed class GMHModeView : GMHEntityView"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeHub.GMHModeView"sv, "property"sv, "一丄一丕丏丙且七丝"sv, "internal 且丟不丝丐业东丘不 一丄一丕丏丙且七丝"sv, ""sv, 6, -1},
-    {"PGCompany.GameModeHub.GMHModeView.一丄一丕丏丙且七丝"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 8, -1},
+    {"PGCompany.GameModeHub.GMHModeView"sv, "property"sv, "丞丕丄丟丈丞丁丕丑"sv, "internal 三丅丈业丁专丟丟丄 丞丕丄丟丈丞丁丕丑"sv, ""sv, 6, -1},
+    {"PGCompany.GameModeHub.GMHModeView.丞丕丄丟丈丞丁丕丑"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 8, -1},
     {"PGCompany.GameModeHub.GMHModeView"sv, "method"sv, "GMHModeView"sv, "public GMHModeView() { }"sv, ""sv, 11, -1},
-    {"PGCompany.GameModeHub.GMHModeView"sv, "method"sv, "丄丑丈丗一世下下丑"sv, "internal 且丟不丝丐业东丘不 丄丑丈丗一世下下丑() { }"sv, ""sv, 13, -1},
+    {"PGCompany.GameModeHub.GMHModeView"sv, "method"sv, "丄丌丂丗丄七专丅丒"sv, "internal 三丅丈业丁专丟丟丄 丄丌丂丗丄七专丅丒() { }"sv, ""sv, 13, -1},
 }};
 }

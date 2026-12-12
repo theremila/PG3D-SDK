@@ -6,9 +6,9 @@ internal sealed class FortFieldShowCategoryUtility : PGBehaviour
 	private string category; //Field offset: 0x50
 	[SerializeField]
 	private string subcategory; //Field offset: 0x58
-	private float 三丑七丕丂丒丗丞丂; //Field offset: 0x60
-	private float 丞丄七七丌丟丝丑丄; //Field offset: 0x64
-	private float 丌丅万丗与世上丟丅; //Field offset: 0x68
+	private float 丘丆丛万一丛丟丁丄; //Field offset: 0x60
+	private float 万业丟丙丒丟丈丟丞; //Field offset: 0x64
+	private float 业丁丑万丐丌丌东专; //Field offset: 0x68
 
 	public FortFieldShowCategoryUtility() { }
 
@@ -18,6 +18,6 @@ internal sealed class FortFieldShowCategoryUtility : PGBehaviour
 
 	private void Start() { }
 
-	internal void 丂下丒与世且不丅丛(string 丛丄丏丛丟丐不丞丐, string 丗丞与丅丑丒丐丂丒) { }
+	internal void 丐丑丄丕丟万丈三丞(string 丗一专丁不丘下丞东, string 丈丑丏丕业专不万下) { }
 
 }

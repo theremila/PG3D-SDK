@@ -2,39 +2,39 @@
 
 public class UIInputRilisoft : UIInput
 {
-	internal sealed class 丄丞丏下丆丞丂丙丛 : MulticastDelegate
+	internal sealed class 丁丞丄三与丑丆万丈 : MulticastDelegate
 	{
 
-		public 丄丞丏下丆丞丂丙丛(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丁丞丄三与丑丆万丈(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
 		public override void Invoke() { }
 
 	}
 
-	internal sealed class 且丒丏三丟丗上丐丟 : MulticastDelegate
+	internal sealed class 丏且丞丞三丕丅七与 : MulticastDelegate
 	{
 
-		public 且丒丏三丟丗上丐丟(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丏且丞丞三丕丅七与(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
 		public override void Invoke() { }
 
 	}
 
-	public 且丒丏三丟丗上丐丟 onFocus; //Field offset: 0x130
-	public 丄丞丏下丆丞丂丙丛 onFocusLost; //Field offset: 0x138
+	public 丏且丞丞三丕丅七与 onFocus; //Field offset: 0x130
+	public 丁丞丄三与丑丆万丈 onFocusLost; //Field offset: 0x138
 	public bool validateName; //Field offset: 0x140
 
 	public UIInputRilisoft() { }
 
-	protected virtual void OnSelect(bool 丄且丝丘丑丏丝丈丅) { }
+	protected virtual void OnSelect(bool 丅丌丌丈万业丆且七) { }
 
 	public virtual void Submit() { }
 

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/ChasingAreaModifierC
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "ChasingAreaModifierController"sv, "internal abstract class ChasingAreaModifierController : MonoBehaviour"sv, ""sv, 3, -1},
     {"ChasingAreaModifierController"sv, "method"sv, "ChasingAreaModifierController"sv, "protected ChasingAreaModifierController() { }"sv, ""sv, 6, -1},
-    {"ChasingAreaModifierController"sv, "method"sv, "世且东七丁丘丆下丏"sv, "internal abstract bool 世且东七丁丘丆下丏(Vector3 丟不丐三且丒且丙丕) { }"sv, ""sv, 8, -1},
+    {"ChasingAreaModifierController"sv, "method"sv, "丟丞上丙下丗丒七丛"sv, "internal abstract bool 丟丞上丙下丗丒七丛(Vector3 上丅丟丂丌东丛下丝) { }"sv, ""sv, 8, -1},
 }};
 }

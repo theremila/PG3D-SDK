@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ReporterMessageReceiver.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ReporterMessageReceiver"sv, "public class ReporterMessageReceiver : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ReporterMessageReceiver"sv, "field"sv, "上且三下丞与丞丐丗"sv, "private Reporter 上且三下丞与丞丐丗; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ReporterMessageReceiver"sv, "field"sv, "丐七万丅丄丈不与一"sv, "private Reporter 丐七万丅丄丈不与一; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ReporterMessageReceiver"sv, "method"sv, "ReporterMessageReceiver"sv, "public ReporterMessageReceiver() { }"sv, ""sv, 7, -1},
     {"ReporterMessageReceiver"sv, "method"sv, "OnHideReporter"sv, "private void OnHideReporter() { }"sv, ""sv, 9, -1},
-    {"ReporterMessageReceiver"sv, "method"sv, "OnLog"sv, "private void OnLog(丑丁丗丆丞丁丆东七 丆专七丂七七丐丈专) { }"sv, ""sv, 11, -1},
+    {"ReporterMessageReceiver"sv, "method"sv, "OnLog"sv, "private void OnLog(丛丅丘与丞三丙丂丕 丆丅三丞丝丟丄丘专) { }"sv, ""sv, 11, -1},
     {"ReporterMessageReceiver"sv, "method"sv, "OnPreStart"sv, "private void OnPreStart() { }"sv, ""sv, 13, -1},
     {"ReporterMessageReceiver"sv, "method"sv, "OnShowReporter"sv, "private void OnShowReporter() { }"sv, ""sv, 15, -1},
     {"ReporterMessageReceiver"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},

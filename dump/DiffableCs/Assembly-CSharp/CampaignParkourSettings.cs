@@ -13,7 +13,7 @@ public class CampaignParkourSettings : ScriptableObject
 
 		public <>c() { }
 
-		internal bool 丒丙专丗丑丗丒丐丟(ParkourSettingsForLevel x) { }
+		internal bool 下万丗丛业丞上丏丌(ParkourSettingsForLevel x) { }
 
 	}
 
@@ -21,6 +21,6 @@ public class CampaignParkourSettings : ScriptableObject
 
 	public CampaignParkourSettings() { }
 
-	public ParkourSettingsForLevel 丞不丂丄丌三不丕丞() { }
+	public ParkourSettingsForLevel 丑丆丈下世丁东三且() { }
 
 }

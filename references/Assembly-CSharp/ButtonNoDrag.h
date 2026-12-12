@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/ButtonNoDrag.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ButtonNoDrag"sv, "internal sealed class ButtonNoDrag : PGBehaviour"sv, ""sv, 3, -1},
     {"ButtonNoDrag"sv, "field"sv, "_events"sv, "private UnityEvent _events; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"ButtonNoDrag"sv, "field"sv, "不不一且丕上东丁丐"sv, "private bool 不不一且丕上东丁丐; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"ButtonNoDrag"sv, "field"sv, "丙丘且丙专丗丅上上"sv, "private bool 丙丘且丙专丗丅上上; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"ButtonNoDrag"sv, "method"sv, "ButtonNoDrag"sv, "public ButtonNoDrag() { }"sv, ""sv, 9, -1},
     {"ButtonNoDrag"sv, "method"sv, "OnDrag"sv, "private void OnDrag() { }"sv, ""sv, 11, -1},
-    {"ButtonNoDrag"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丏不七丁丑丞东丁下) { }"sv, ""sv, 13, -1},
+    {"ButtonNoDrag"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 上丝上丏丟丑万丘丂) { }"sv, ""sv, 13, -1},
 }};
 }

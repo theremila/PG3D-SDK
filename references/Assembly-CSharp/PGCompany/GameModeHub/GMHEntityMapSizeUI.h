@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "sizeNormal"sv, "private GameObject sizeNormal; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "sizeBig"sv, "private GameObject sizeBig; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "sizeVeryBig"sv, "private GameObject sizeVeryBig; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
-    {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "丈东丙上丐丏丈丞丒"sv, "private 不丕丏丞世七东丁丘 丈东丙上丐丏丈丞丒; //Field offset: 0x78"sv, ""sv, 13, 120},
+    {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "丞丄丆丌且丂下丞万"sv, "private 丒下一世丗丕与丅万 丞丄丆丌且丂下丞万; //Field offset: 0x78"sv, ""sv, 13, 120},
     {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "method"sv, "GMHEntityMapSizeUI"sv, "public GMHEntityMapSizeUI() { }"sv, ""sv, 15, -1},
-    {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "method"sv, "Setup"sv, "public virtual void Setup(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }"sv, ""sv, 17, -1},
+    {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "method"sv, "Setup"sv, "public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }"sv, ""sv, 17, -1},
 }};
 }

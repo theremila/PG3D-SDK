@@ -2,7 +2,7 @@
 
 internal sealed class BlackMarketRefreshButton : PGBehaviour
 {
-	internal enum 丛一万丒丕丏丅丐且 : int
+	internal enum 东丘丁专丄上业丐上 : int
 	{
 		None = 0,
 		Free = 1,
@@ -19,21 +19,21 @@ internal sealed class BlackMarketRefreshButton : PGBehaviour
 	private BuyButtonUI buyButtonUI; //Field offset: 0x68
 	[SerializeField]
 	private UILabel freeCount; //Field offset: 0x70
-	private 丛一万丒丕丏丅丐且 不三万不七丕丒丟丂; //Field offset: 0x78
-	private 丛一万丒丕丏丅丐且 丌丄丛丘丛一下世三; //Field offset: 0x7C
+	private 东丘丁专丄上业丐上 丌东丗丘丆东与一丂; //Field offset: 0x78
+	private 东丘丁专丄上业丐上 七丄丐丏东丐且且丆; //Field offset: 0x7C
 
 	public BlackMarketRefreshButton() { }
 
-	private 丛一万丒丕丏丅丐且 一万丄丒丙丕丟丏丞() { }
+	private 东丘丁专丄上业丐上 万七下上丐且不丆丕() { }
 
-	private void 七丆丐上丄丄丌丌上() { }
+	private void 丑丂丅丐七下丈丕丁() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒一下业下丒一丄丈() { }
 
-	private void 专一丘丙丞丘丕丝丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝() { }
+	private void 丒世丙丝丑丑下丑丈() { }
 
-	private void 丛丗丟专丆丑东丅丂() { }
+	internal void 世丅专与且万丌丗七() { }
 
 }

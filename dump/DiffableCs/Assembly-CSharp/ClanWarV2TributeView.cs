@@ -6,21 +6,21 @@ internal sealed class ClanWarV2TributeView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丂七丙丟丛东丄丑丑, Boolean> <>9__23_0; //Field offset: 0x8
-		public static Func<丂七丙丟丛东丄丑丑, Boolean> <>9__23_1; //Field offset: 0x10
+		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__23_0; //Field offset: 0x8
+		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__23_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丒丁下丗丞下丛丂丆(丂七丙丟丛东丄丑丑 it) { }
+		internal bool 丑丐丐丐丟不丒丄丌(上丕丂业丈丐七丆上 it) { }
 
-		internal bool 丒丝丄丙丞专丏丝丐(丂七丙丟丛东丄丑丑 it) { }
+		internal bool 东丛不丄下丂丒丟且(上丕丂业丈丐七丆上 it) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞丘丒七与丄一丒丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丂丈丂上七专丌业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ internal sealed class ClanWarV2TributeView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丘丒七与丄一丒丆(int <>1__state) { }
+		public 丝丂丈丂上七专丌业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -57,7 +57,7 @@ internal sealed class ClanWarV2TributeView : PGBehaviour
 
 	}
 
-	internal static bool 丘万不丄丅万丟丁不; //Field offset: 0x0
+	internal static bool 丌丁丁业丄丕一专三; //Field offset: 0x0
 	[SerializeField]
 	private BoxCollider _tributeContBoxCollider; //Field offset: 0x50
 	[SerializeField]
@@ -94,8 +94,8 @@ internal sealed class ClanWarV2TributeView : PGBehaviour
 	private ClanWarV2TributeAnimation _tributeAnimation; //Field offset: 0xD0
 	[SerializeField]
 	private GameObject _touchBlocker; //Field offset: 0xD8
-	private Coroutine 东丑丟丅丈丞丌世且; //Field offset: 0xE0
-	private IDisposable 一丏丑丛且丙丄丒丝; //Field offset: 0xE8
+	private Coroutine 丟与一丗丛三且丝七; //Field offset: 0xE0
+	private IDisposable 丕三丁丗上丁万万丕; //Field offset: 0xE8
 
 	public ClanWarV2TributeView() { }
 
@@ -105,13 +105,13 @@ internal sealed class ClanWarV2TributeView : PGBehaviour
 
 	public void U_CollectTribureButton() { }
 
-	[IteratorStateMachine(typeof(丞丘丒七与丄一丒丆))]
-	private IEnumerator 万丆下丅下世丑专丂() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 丒不丑一丑上上业丟(List<且与丄丕业七丝业丌> 与万丒东东丗丕下丑) { }
 
-	private void 专专丄与丌丕丝丏上() { }
+	[IteratorStateMachine(typeof(丝丂丈丂上七专丌业))]
+	private IEnumerator 世且丅下丌且丑丞不() { }
 
-	private void 且丘丟丈三一一七上(List<上丏丅东业丒三万丄> 丌丆东丒万丝业丛丘) { }
+	private void 东一丄且业与丝丕三() { }
 
 }

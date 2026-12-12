@@ -3,55 +3,55 @@
 [AddComponentMenu("NGUI/UI/Text List")]
 public class UITextList : MonoBehaviour
 {
-	internal class 一丂丆丂丗东丐丅丌
+	internal class 丈与下业丞丏丒一丗
 	{
-		public string 三上上丒东丘丝一丅; //Field offset: 0x10
-		public String[] 丈丒世上丒丐上丛丂; //Field offset: 0x18
+		public string 丘业丑丕丕丅丙与不; //Field offset: 0x10
+		public String[] 丞丝上丐丏与丏七丙; //Field offset: 0x18
 
-		public 一丂丆丂丗东丐丅丌() { }
+		public 丈与下业丞丏丒一丗() { }
 
 	}
 
-	internal enum 丄不下丌丁世万下丂 : int
+	internal enum 丑三丁丒东丒丞上不 : int
 	{
 		Text = 0,
 		Chat = 1,
 	}
 
-	private static Dictionary<String, 丞丛与丝丒丆上丘不<一丂丆丂丗东丐丅丌>> 丘三丆丕丑丅丒三与; //Field offset: 0x0
+	private static Dictionary<String, 专丒三丂丘丞三三丂<丈与下业丞丏丒一丗>> 丐丞专丁丅丁与丅丂; //Field offset: 0x0
 	public UILabel textLabel; //Field offset: 0x20
 	public UIProgressBar scrollBar; //Field offset: 0x28
-	public 丄不下丌丁世万下丂 style; //Field offset: 0x30
+	public 丑三丁丒东丒丞上不 style; //Field offset: 0x30
 	public int paragraphHistory; //Field offset: 0x34
-	protected Char[] 三丟丛丏丛与三世下; //Field offset: 0x38
-	protected float 丄七丄丏丟丛万丅丞; //Field offset: 0x40
-	protected int 丒丈丟一丆丙丆丏丄; //Field offset: 0x44
-	protected int 丗世丞丙丗专一丄丈; //Field offset: 0x48
-	protected int 丘万东万上丌丐丂丐; //Field offset: 0x4C
-	private 丞丛与丝丒丆上丘不<一丂丆丂丗东丐丅丌> 业万丆丆丐丒丂东世; //Field offset: 0x50
+	protected Char[] 且业一丗丏且丑丆丏; //Field offset: 0x38
+	protected float 业丅丏丆丝一丝丛丛; //Field offset: 0x40
+	protected int 丒丒上丘三上丟丂且; //Field offset: 0x44
+	protected int 万业丅丝丗世万丒丗; //Field offset: 0x48
+	protected int 七业丅丁丞东丄丁丕; //Field offset: 0x4C
+	private 专丒三丂丘丞三三丂<丈与下业丞丏丒一丗> 丞丂专丞丅与丆丌上; //Field offset: 0x50
 
-	public float 丁七且七丅丅丄一万
-	{
-		 get { } //Length: 6
-		 set { } //Length: 213
-	}
-
-	protected 丞丛与丝丒丆上丘不<一丂丆丂丗东丐丅丌> 与丟丒丌七专且丟不
-	{
-		 get { } //Length: 331
-	}
-
-	protected int 丐专丑丘丕丒丞丙丏
+	protected int 七丝业上丗专丐丞丝
 	{
 		 get { } //Length: 157
 	}
 
-	protected float 且三丁丏丗世下专丁
+	public float 万东七丌三下丏一丘
+	{
+		 get { } //Length: 6
+		 set { } //Length: 846
+	}
+
+	protected float 三丘专丟上丆下丅丅
 	{
 		 get { } //Length: 194
 	}
 
-	public bool 丝丗业丘丄丛丈万且
+	protected 专丒三丂丘丞三三丂<丈与下业丞丏丒一丗> 专丗丕且一丛不不三
+	{
+		 get { } //Length: 331
+	}
+
+	public bool 丕与丈一丘且丁丗丛
 	{
 		 get { } //Length: 171
 	}
@@ -60,7 +60,7 @@ public class UITextList : MonoBehaviour
 
 	public UITextList() { }
 
-	public void Add(string 三上上丒东丘丝一丅) { }
+	public void Add(string 丘业丑丕丕丅丙与不) { }
 
 	public void Clear() { }
 
@@ -68,28 +68,28 @@ public class UITextList : MonoBehaviour
 
 	public float get_scrollValue() { }
 
-	public void OnDrag(Vector2 丏丟七东上上且丑且) { }
+	public void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
 
-	public void OnScroll(float 世丑业丄东丁世丙丕) { }
+	public void OnScroll(float 丟不丏丐三丈丏不业) { }
 
-	public void set_scrollValue(float 丞丟丟上七丗不下丐) { }
+	public void set_scrollValue(float 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	protected 丞丛与丝丒丆上丘不<一丂丆丂丗东丐丅丌> 七丛丝且丑不上丑丐() { }
+	protected int 丁下丁七丄丙丙丛丈() { }
 
-	protected void 下丆丅不业七丌丄且() { }
+	protected void 丄丗丒万一东丑世丅() { }
 
-	protected void 丌丆东丌丈与丈丌与() { }
+	protected 专丒三丂丘丞三三丂<丈与下业丞丏丒一丗> 丅丙丄丐丌不世且丏() { }
 
-	private void 专丛丌丁丒丆丞专丆() { }
+	private void 下丆丁丑一丘世与丞() { }
 
-	protected int 丕上丆丗专业丌下世() { }
+	protected float 且专丒丆丐丒丘且丐() { }
 
-	protected void 丕东丞三丗丄丌丅专(string 三上上丒东丘丝一丅, bool 丒丛丑与丈丕万且丘) { }
+	protected void 世丈丟万丗丂丁世丒(string 丘业丑丕丕丅丙与不, bool 丑丆业一且丄丙业下) { }
 
-	protected float 丝丘丝万丄丂不世上() { }
+	protected void 世丙不丐东七丄丕丟() { }
 
 }

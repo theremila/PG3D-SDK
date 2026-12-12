@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"ClanFortnessItemMaterialsSetter.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<String, Material> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"ClanFortnessItemMaterialsSetter.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"ClanFortnessItemMaterialsSetter.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"ClanFortnessItemMaterialsSetter.<>c"sv, "method"sv, "丞丌万丗丑丐丕丛丘"sv, "internal Material 丞丌万丗丑丐丕丛丘(string m) { }"sv, ""sv, 15, -1},
-    {"ClanFortnessItemMaterialsSetter"sv, "field"sv, "上丞不下丏丟丞丒丌"sv, "private Material[] 上丞不下丏丟丞丒丌; //Field offset: 0x20"sv, ""sv, 19, 32},
+    {"ClanFortnessItemMaterialsSetter.<>c"sv, "method"sv, "丞丕上丅不丕且丈丗"sv, "internal Material 丞丕上丅不丕且丈丗(string m) { }"sv, ""sv, 15, -1},
+    {"ClanFortnessItemMaterialsSetter"sv, "field"sv, "不与丝与且下丝丄丕"sv, "private Material[] 不与丝与且下丝丄丕; //Field offset: 0x20"sv, ""sv, 19, 32},
     {"ClanFortnessItemMaterialsSetter"sv, "method"sv, "ClanFortnessItemMaterialsSetter"sv, "public ClanFortnessItemMaterialsSetter() { }"sv, ""sv, 21, -1},
     {"ClanFortnessItemMaterialsSetter"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 23, -1},
 }};

@@ -3,11 +3,11 @@ namespace PGCompany.TrophyRoad;
 internal sealed class TrophyRoadWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丞丘一丂下丆丆丐丞; //Field offset: 0x0
-	private const string 丆丌丌丅专丄万七丒; //Field offset: 0x0
-	private const string 下丕丑丐业丛丝东丝; //Field offset: 0x0
+	private static Action 丒专丗且丗丕丐丗世; //Field offset: 0x0
+	private const string 丕丕七丌丑且下三一; //Field offset: 0x0
+	private const string 七丞与丞上丂下丆业; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 专业专上万世丏丂丘; //Field offset: 0x50
+	private Action 丝世丑丝不丝且一丏; //Field offset: 0x50
 	[SerializeField]
 	private EndlessScrollDynamic _roadScroll; //Field offset: 0x58
 	[SerializeField]
@@ -32,28 +32,20 @@ internal sealed class TrophyRoadWindow : PGBehaviour
 	private UIButton _backButton; //Field offset: 0xA8
 	[SerializeField]
 	private GameObject _lockAnimationContainer; //Field offset: 0xB0
-	private Dictionary<Int32, 丒丐丄三丘丅不三七> 丘丁万丞三丕且丕一; //Field offset: 0xB8
-	private int 丈丟不丞万且丝丒丅; //Field offset: 0xC0
-	private List<TrophyRoadCell> 业丄东丈世丄丈专下; //Field offset: 0xC8
-	private TrophyRoadEndedSeasonWindow 丈丝三三丌专丟七一; //Field offset: 0xD0
-	private bool 下丂丁丈丞专东丆不; //Field offset: 0xD8
+	private Dictionary<Int32, 丑丑丛丒专丑不丗且> 丕丄丑下七丕丒丅不; //Field offset: 0xB8
+	private int 专丒下三丆丅一丒丕; //Field offset: 0xC0
+	private List<TrophyRoadCell> 丘一丐与业丌一不专; //Field offset: 0xC8
+	private TrophyRoadEndedSeasonWindow 丄且三丛一丏丞业且; //Field offset: 0xD0
+	private bool 业世丒三三丁丘业丁; //Field offset: 0xD8
 	[SerializeField]
 	private float _delayTickAnimation; //Field offset: 0xDC
-	private Coroutine 丌丟七业丛业丐东世; //Field offset: 0xE0
-	private Coroutine 东丙丌东丐三且丌丂; //Field offset: 0xE8
-	private Coroutine 丐丅丝丕业丏世与丐; //Field offset: 0xF0
+	private Coroutine 业丅万万丑丌丈丐丏; //Field offset: 0xE0
+	private Coroutine 专丕丆万丂丙丅专业; //Field offset: 0xE8
+	private Coroutine 丈不丂万丟丝丞丂东; //Field offset: 0xF0
 	[SerializeField]
 	private bool _isMoveScrollOffsetComplete; //Field offset: 0xF8
 
-	internal event Action 专业专上万世丏丂丘
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
-	internal static event Action 丞丘一丂下丆丆丐丞
+	internal static event Action 丒专丗且丗丕丐丗世
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -61,13 +53,21 @@ internal sealed class TrophyRoadWindow : PGBehaviour
 		internal remove { } //Length: 180
 	}
 
-	internal int 丅万丙且丅上丗且丆
+	internal event Action 丝世丑丝不丝且一丏
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 158
+		[CompilerGenerated]
+		internal remove { } //Length: 158
+	}
+
+	internal int 丅下丗丑万与丄丆丁
 	{
 		internal get { } //Length: 178
 		internal set { } //Length: 206
 	}
 
-	internal int 丆丆丕且丅丛丏专不
+	internal int 万丒丏不丂且丈上且
 	{
 		internal get { } //Length: 178
 		internal set { } //Length: 206
@@ -91,86 +91,86 @@ internal sealed class TrophyRoadWindow : PGBehaviour
 
 	public void U_SkipAnimation() { }
 
-	private void 一丁丁与东丗丙东丂() { }
+	private void 丁业丙丛丆三丈业丞() { }
 
-	private void 一万业丑丑丘丗丑丕(int 万业丝不丈且丒三与, int 丅与下丈丘丈丅东丙) { }
+	private void 丂万不丅丈丕丛上丈() { }
 
-	private void 一世丕丁七丈丈丂丗() { }
+	internal void 丂三丁丗丘丛与下丁(Action 丞七丆丂下丁丟下丂 = null) { }
 
-	private void 丁丈上丌丑上丟丝丘(int 专丗丘一丏丈丌东丌) { }
+	private void 丂东丈且丙丑丈丒丏() { }
 
-	private void 丂上丆三且丛丕三万() { }
+	private void 七丌丒丕一世丐丁一(int 丝下丏丕丆丂万丑上) { }
 
-	private void 丂丌业丞与一丅丙上(int 专丗丘一丏丈丌东丌) { }
+	private void 丄一丝丆丛丒不丆丒() { }
 
-	[CompilerGenerated]
-	internal void 丂丝丟七丄丅丂丐丙(Action 丞丟丟上七丗不下丐) { }
+	private int 丄丗丒丈与万丐丆七(int 东三丑丗丟丟丑丘与) { }
 
-	[CompilerGenerated]
-	internal static void 七七丏上丐且丏丈丐(Action 丞丟丟上七丗不下丐) { }
+	private void 丅三丏丂且丘丒丁丘() { }
 
-	private void 七东丄上丙一东三丙() { }
+	private void 丆万丌丛丝丑丛一丁(int 丝下丏丕丆丂万丑上) { }
 
 	[CompilerGenerated]
-	internal static void 丄七丈东丄丌东丘丞(Action 丞丟丟上七丗不下丐) { }
+	internal void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丅丞业上且丆专与丗() { }
+	internal void 丆丛丄丏丄且三丕业(int 丞丟丙丅下万丒丙七) { }
+
+	private bool 丈丟丆丆丅丏丒东丕(int 丈下下万不丌世万不) { }
 
 	[CompilerGenerated]
-	internal void 丆丂丙丌七丆丙丟丄(Action 丞丟丟上七丗不下丐) { }
+	internal static void 三下专丘丅丑丘丘七(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丆下业一与丞三丈丟() { }
+	private void 三世丘与下丏丆丄丅(丗丏丗且丝世丕丁东 与丟丒下上世丒丗上) { }
 
-	private void 万丐世下一专丕东丈() { }
+	private void 下丂丝丛专丁东丂丏() { }
 
-	private void 万丙丗丗丐业七与丏(int 丏丛七专三丕丆世一) { }
+	private void 下丒世七丛丞万丌业(int 丝下丏丕丆丂万丑上) { }
 
-	private void 三丘一丏专专丆丅丞() { }
+	private void 丌丈万丂丁丙七丆丑() { }
 
-	internal void 上业万丘丆业丑丝丝(Action 世丙不专丙业丙上丁 = null) { }
+	private 丑丑丛丒专丑不丗且 丌丗丗丙世与与世丐(int 东三丑丗丟丟丑丘与) { }
 
-	internal void 上丞丂丛丗丙丛世万(int 丞丟丟上七丗不下丐) { }
+	private void 与三丑丗丂不且丆丘(int 丕东丙丑丅业丄且不, int 丙世万丏丙丟万丛丛) { }
 
-	private void 下七专丞丅丌三下丅(int 专丗丘一丏丈丌东丌) { }
+	private void 与丌且丒与东且专七() { }
 
-	internal void 丌丙丑丟丌七丙七七(int 丞丟丟上七丗不下丐) { }
+	private void 丐与丄七业万万丄丞(int 丌与下丁丛三丒业一, bool 一上世丗世丌万三丕 = false) { }
 
-	private void 与上丁丂丏下丟一丅(string 丞东丙丄丑丈专丝丆) { }
+	private void 丐与丄七业万万丄丞(EndlessScrollCellDynamic 丗丞丏与万业丘专业) { }
 
-	internal int 丏丅丈丕且世丄七下() { }
+	private void 丒与一丒与丆丛专丌(string 丕丑丂丛业丅东丐丙) { }
 
-	internal int 丐丑丑丞与丞丛丑丙() { }
+	internal int 丗丆丈丑丈丈丅丒丄() { }
 
-	private void 丑三丂丄且三丕丆丆() { }
+	private void 丗上丁丅专丘三丏丂() { }
 
-	private void 丑且丂丆万世世丄丅() { }
+	private void 且万且丐丏业丈丗一(int 东三丑丗丟丟丑丘与) { }
 
-	private void 丒不丝世不丞丄专丐(三丏丟丏丄丗下七万 丐丄丗丑丗丁丆万丁) { }
+	internal void 丕三丐丗专且丙丌万(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	internal void 专与丙东丆丛丈一丄(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private void 丕下丙丌丐丑与丐七(int 丝下丏丕丆丂万丑上) { }
 
-	private int 丗丒丌丁丆丘丂丘丟(int 丏丛七专三丕丆世一) { }
+	private void 世丑丕丂世丌丙丗丁() { }
 
-	private void 且丄丙丑上丒丗专丐(int 专丗丘一丏丈丌东丌) { }
+	internal int 丘专丐丒丐丑丘丐一() { }
 
-	private void 且下丑业丅丆丄丂丝() { }
+	private void 丘专丟丈丂一丏丐万() { }
 
-	private bool 且丛丙万东与丆丅上(int 丅上丁丞丘丑丄上丛) { }
+	[CompilerGenerated]
+	internal static void 丘业万与丕丑丑丄丂(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 且丟上上丞一一丌专() { }
+	[CompilerGenerated]
+	internal void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
 
-	private 丒丐丄三丘丅不三七 世七且一世不丝丒丒(int 丏丛七专三丕丆世一) { }
+	private void 丙与与上丐与三丗且() { }
 
-	private void 丙丁丅丏丕与东业丛() { }
+	private void 丛丆专丘下丘业丝丙() { }
 
-	private void 业丐丗丄业且丛七丒(EndlessScrollCellDynamic 丐下丝丁丁丏丆万丁) { }
+	private void 丛下且丗丛万三丂丒() { }
 
-	private void 业丐丗丄业且丛七丒(int 专上不丞丕丝丄丄不, bool 丄丁丝丂世丅丗上下 = false) { }
+	private void 丝上丆东三不丙且丞(int 丝下丏丕丆丂万丑上) { }
 
-	private void 丛且丂丏丙丂一万丘(int 专丗丘一丏丈丌东丌) { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
-	private void 东不丞东丂不丄不丕() { }
-
-	private void 丟丁丌一丁东丆且专() { }
+	internal void 丞丆不丛三业一业丒(int 丞丟丙丅下万丒丙七) { }
 
 }

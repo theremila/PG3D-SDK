@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"ClanTankEquipInfo"sv, "field"sv, "itemSettingsId"sv, "internal string itemSettingsId; //Field offset: 0x18"sv, "[JsonProperty(\"i\")]"sv, 8, 24},
     {"ClanTankEquipInfo"sv, "field"sv, "ServerLevel"sv, "internal int ServerLevel; //Field offset: 0x20"sv, "[JsonProperty(\"sl\")]"sv, 10, 32},
     {"ClanTankEquipInfo"sv, "method"sv, "ClanTankEquipInfo"sv, "internal ClanTankEquipInfo() { }"sv, ""sv, 12, -1},
-    {"ClanTankEquipInfo"sv, "method"sv, "ClanTankEquipInfo"sv, "internal ClanTankEquipInfo(int 丛世丝三丐丗业丂丒, string 丁丏世丑丑丁业丑丘) { }"sv, ""sv, 14, -1},
+    {"ClanTankEquipInfo"sv, "method"sv, "ClanTankEquipInfo"sv, "internal ClanTankEquipInfo(int 三七丆世三世丞七七, string 不丙丈东不世世丌业) { }"sv, ""sv, 14, -1},
 }};
 }

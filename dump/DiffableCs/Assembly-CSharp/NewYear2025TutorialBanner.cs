@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class NewYear2025TutorialBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class NewYear2025TutorialBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
 
 	public NewYear2025TutorialBanner() { }
@@ -23,6 +23,6 @@ internal sealed class NewYear2025TutorialBanner : BannerWindowWithBack, 三一�
 
 	public override void TurnOn() { }
 
-	internal static void 不丅三丘一不丏丏不() { }
+	internal static void 丁丄丟丅世丂丄七丛() { }
 
 }

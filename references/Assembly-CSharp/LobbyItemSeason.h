@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"LobbyItemSeason.<>c"sv, "field"sv, "<>9__7_1"sv, "public static Action <>9__7_1; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"LobbyItemSeason.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"LobbyItemSeason.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"LobbyItemSeason.<>c"sv, "method"sv, "一丕东不丘丐丁下丏"sv, "internal void 一丕东不丘丐丁下丏() { }"sv, ""sv, 16, -1},
-    {"LobbyItemSeason.<>c"sv, "method"sv, "且万丟丒东丝丈丙专"sv, "internal void 且万丟丒东丝丈丙专() { }"sv, ""sv, 18, -1},
+    {"LobbyItemSeason.<>c"sv, "method"sv, "丒丏东东与丏一三东"sv, "internal void 丒丏东东与丏一三东() { }"sv, ""sv, 16, -1},
+    {"LobbyItemSeason.<>c"sv, "method"sv, "丛丑丝东下与丟丟丑"sv, "internal void 丛丑丝东下与丟丟丑() { }"sv, ""sv, 18, -1},
     {"LobbyItemSeason"sv, "field"sv, "itemPlacedLabel"sv, "private GameObject itemPlacedLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 23, 80},
     {"LobbyItemSeason"sv, "field"sv, "buttonPlace"sv, "private GameObject buttonPlace; //Field offset: 0x58"sv, "[SerializeField]"sv, 25, 88},
     {"LobbyItemSeason"sv, "field"sv, "seletedBorder"sv, "private GameObject seletedBorder; //Field offset: 0x60"sv, "[SerializeField]"sv, 27, 96},
@@ -24,9 +24,9 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"LobbyItemSeason"sv, "method"sv, "LobbyItemSeason"sv, "public LobbyItemSeason() { }"sv, ""sv, 31, -1},
     {"LobbyItemSeason"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 33, -1},
     {"LobbyItemSeason"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 35, -1},
-    {"LobbyItemSeason"sv, "method"sv, "SetSelectedState"sv, "public void SetSelectedState(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 37, -1},
+    {"LobbyItemSeason"sv, "method"sv, "SetSelectedState"sv, "public void SetSelectedState(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 37, -1},
     {"LobbyItemSeason"sv, "method"sv, "U_PlaceHandle"sv, "public void U_PlaceHandle() { }"sv, ""sv, 39, -1},
-    {"LobbyItemSeason"sv, "method"sv, "丄一一东丐丑世丕丗"sv, "private void 丄一一东丐丑世丕丗() { }"sv, ""sv, 41, -1},
-    {"LobbyItemSeason"sv, "method"sv, "丒业专专丂丅下丟专"sv, "internal void 丒业专专丂丅下丟专(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 43, -1},
+    {"LobbyItemSeason"sv, "method"sv, "丄丛七世三东丗万东"sv, "internal void 丄丛七世三东丗万东(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 41, -1},
+    {"LobbyItemSeason"sv, "method"sv, "丟不丙东下丟丏丒专"sv, "private void 丟不丙东下丟丏丒专() { }"sv, ""sv, 43, -1},
 }};
 }

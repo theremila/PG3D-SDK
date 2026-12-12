@@ -1,9 +1,9 @@
 namespace PGCompany.BattlePass;
 
-public class OfferItemDescriptionView : MonoBehaviour, 丞业丐不丙丙丒丏东<OfferItem>
+public class OfferItemDescriptionView : MonoBehaviour, 丕世丆丐万丆三业丒<OfferItem>
 {
 	[CompilerGenerated]
-	private OfferItem <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x20
+	private OfferItem <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x20
 	[SerializeField]
 	private PropertiesArmoryItemContainer _propertiesArmoryItemContainer; //Field offset: 0x28
 	[Header("Custom Properties")]
@@ -16,7 +16,7 @@ public class OfferItemDescriptionView : MonoBehaviour, 丞业丐不丙丙丒丏�
 	[SerializeField]
 	private UILabel _descriptionLabel; //Field offset: 0x48
 
-	public private override OfferItem 与丐七与下丞丘丘丐
+	public private override OfferItem 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -29,11 +29,11 @@ public class OfferItemDescriptionView : MonoBehaviour, 丞业丐不丙丙丒丏�
 	[CompilerGenerated]
 	public override OfferItem get_Context() { }
 
-	public override void Setup(OfferItem 丁与丆丞且丄七下与) { }
+	public override void Setup(OfferItem 丁丝七丟丅丑丁丛丌) { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(OfferItem 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(OfferItem 丞丟丙丅下万丒丙七) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

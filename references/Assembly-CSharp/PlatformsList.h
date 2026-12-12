@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlatformsList.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PlatformsList"sv, "public class PlatformsList : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"PlatformsList"sv, "field"sv, "下万丝丛业丁一丕丁"sv, "internal static PlatformsList 下万丝丛业丁一丕丁; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"PlatformsList"sv, "field"sv, "platforms"sv, "public PlatformController[] platforms; //Field offset: 0x20"sv, "[Header(\"Этот скрипт должен быть один на сцену!\")] [Space] [七世与丄专丌丁七东]"sv, 10, 32},
+    {"PlatformsList"sv, "field"sv, "上业三三专丝世业世"sv, "internal static PlatformsList 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"PlatformsList"sv, "field"sv, "platforms"sv, "public PlatformController[] platforms; //Field offset: 0x20"sv, "[Header(\"Этот скрипт должен быть один на сцену!\")] [Space] [丐丂丅东东丂丂丄丆]"sv, 10, 32},
     {"PlatformsList"sv, "field"sv, "predicted"sv, "public bool predicted; //Field offset: 0x28"sv, ""sv, 11, 40},
     {"PlatformsList"sv, "field"sv, "predictedPlatforms"sv, "public PlatformController[] predictedPlatforms; //Field offset: 0x30"sv, ""sv, 12, 48},
     {"PlatformsList"sv, "method"sv, "PlatformsList"sv, "public PlatformsList() { }"sv, ""sv, 14, -1},
     {"PlatformsList"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
     {"PlatformsList"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
-    {"PlatformsList"sv, "method"sv, "七东丐丑丆丟丝丁丒"sv, "private void 七东丐丑丆丟丝丁丒() { }"sv, ""sv, 20, -1},
-    {"PlatformsList"sv, "method"sv, "与丟丗丂三丐丟丂丁"sv, "private void 与丟丗丂三丐丟丂丁() { }"sv, ""sv, 22, -1},
+    {"PlatformsList"sv, "method"sv, "下丞丁不三一丌东业"sv, "private void 下丞丁不三一丌东业() { }"sv, ""sv, 20, -1},
+    {"PlatformsList"sv, "method"sv, "丙且丗丂丗且业业七"sv, "private void 丙且丗丂丗且业业七() { }"sv, ""sv, 22, -1},
 }};
 }

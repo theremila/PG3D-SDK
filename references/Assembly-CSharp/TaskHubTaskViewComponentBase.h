@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TaskHubTaskViewComponentBase.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TaskHubTaskViewComponentBase"sv, "internal class TaskHubTaskViewComponentBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"TaskHubTaskViewComponentBase"sv, "field"sv, "丐丁丁丞丘世丕七世"sv, "internal TaskHubTaskViewBase 丐丁丁丞丘世丕七世; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"TaskHubTaskViewComponentBase"sv, "field"sv, "丈丞丘一丂丌丘丂不"sv, "protected 丌万上丐专丅丈一丂 丈丞丘一丂丌丘丂不; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"TaskHubTaskViewComponentBase"sv, "property"sv, "丑丂丒丐上万且三一"sv, "internal 丌万上丐专丅丈一丂 丑丂丒丐上万且三一"sv, ""sv, 8, -1},
-    {"TaskHubTaskViewComponentBase.丑丂丒丐上万且三一"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"TaskHubTaskViewComponentBase"sv, "field"sv, "丒下下万丏丞业且业"sv, "internal TaskHubTaskViewBase 丒下下万丏丞业且业; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TaskHubTaskViewComponentBase"sv, "field"sv, "丁丌丂丘一丄丆丏下"sv, "protected 万下丏与与不万世丞 丁丌丂丘一丄丆丏下; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"TaskHubTaskViewComponentBase"sv, "property"sv, "丁丈丈且东不丞丂丞"sv, "internal 万下丏与与不万世丞 丁丈丈且东不丞丂丞"sv, ""sv, 8, -1},
+    {"TaskHubTaskViewComponentBase.丁丈丈且东不丞丂丞"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
     {"TaskHubTaskViewComponentBase"sv, "method"sv, "TaskHubTaskViewComponentBase"sv, "public TaskHubTaskViewComponentBase() { }"sv, ""sv, 13, -1},
-    {"TaskHubTaskViewComponentBase"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal override void 丙一丈丞上万丑业丝(丌万上丐专丅丈一丂 丒丐世丑丕丘丑丕三) { }"sv, ""sv, 15, -1},
-    {"TaskHubTaskViewComponentBase"sv, "method"sv, "东丐业一丛上万与丂"sv, "internal 丌万上丐专丅丈一丂 东丐业一丛上万与丂() { }"sv, ""sv, 17, -1},
+    {"TaskHubTaskViewComponentBase"sv, "method"sv, "丌万万上上丈丐业丐"sv, "internal 万下丏与与不万世丞 丌万万上上丈丐业丐() { }"sv, ""sv, 15, -1},
+    {"TaskHubTaskViewComponentBase"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal override void 世丅专与且万丌丗七(万下丏与与不万世丞 世上丞且丈丄业丐专) { }"sv, ""sv, 17, -1},
 }};
 }

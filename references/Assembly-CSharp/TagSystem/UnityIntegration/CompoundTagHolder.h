@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"TagSystem.UnityIntegration"sv, "class"sv, "CompoundTagHolder"sv, "public sealed class CompoundTagHolder"sv, ""sv, 3, -1},
     {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "field"sv, "Tags"sv, "public String[] Tags; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "method"sv, "CompoundTagHolder"sv, "public CompoundTagHolder() { }"sv, ""sv, 7, -1},
-    {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "method"sv, "七与一下丁丒三丛三"sv, "public 且丏丕上丗丝下三丞 七与一下丁丒三丛三() { }"sv, ""sv, 9, -1},
+    {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "method"sv, "丌丒丒丆丐东丙东丌"sv, "public 下丏丘丌丑东丞丅东 丌丒丒丆丐东丙东丌() { }"sv, ""sv, 9, -1},
 }};
 }

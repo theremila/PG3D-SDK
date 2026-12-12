@@ -8,16 +8,16 @@ public class PropertiesPopupController : MonoBehaviour
 	private List<PropertyUI> properties; //Field offset: 0x28
 	[SerializeField]
 	private UIWidget heightRegulator; //Field offset: 0x30
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x38
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x38
 
 	public PropertiesPopupController() { }
 
 	public void Hide() { }
 
-	private void 丌且业丆丕丄丕丗且() { }
+	private void 专与丆丈丁不上丝上() { }
 
-	internal void 丙一丈丞上万丑业丝(string 丕丅七丏专丏丌丗丄, int 丄世一丏世与丟丝丑) { }
+	internal void 世丅专与且万丌丗七(string 且丌丏丒世丏丞专丝, int 丗与东七丂丂不世万) { }
 
-	internal void 丙一丈丞上万丑业丝(string 丕丅七丏专丏丌丗丄) { }
+	internal void 世丅专与且万丌丗七(string 且丌丏丒世丏丞专丝) { }
 
 }

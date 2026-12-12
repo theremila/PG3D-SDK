@@ -32,25 +32,25 @@ public class FortCameraAnimator : MonoBehaviour
 	public bool isAnimated; //Field offset: 0x2C
 	[Header("Список точек обзора")]
 	public List<LookPoint> LookPoints; //Field offset: 0x30
-	private float 丘丞业丁丟业万丌丆; //Field offset: 0x38
-	private Vector3 丏业丟丘丅丟丐七丒; //Field offset: 0x3C
-	private Quaternion 下与丕下丏万丟万丒; //Field offset: 0x48
-	private Vector3 与万丕业丙丝东丅丝; //Field offset: 0x58
-	private Quaternion 丕丞丞丘世丕一专丝; //Field offset: 0x64
+	private float 丙上与丄三丏丐丆下; //Field offset: 0x38
+	private Vector3 上丑丞丛丑丘丞丈东; //Field offset: 0x3C
+	private Quaternion 且丁万丗丕专下业丞; //Field offset: 0x48
+	private Vector3 丘三丐丅专七丝丈丝; //Field offset: 0x58
+	private Quaternion 丆丕七万不丑丟丈丘; //Field offset: 0x64
 	[Header("Параметры анимации")]
 	public AnimationCurve moveSpeed; //Field offset: 0x78
 	public AnimationCurve moveY; //Field offset: 0x80
 
 	public FortCameraAnimator() { }
 
-	public void GoTo(FortItemGroupType 东上业丞丂丕一丕丌, string 专丝专万丂且丈丘一 = "") { }
+	public void GoTo(FortItemGroupType 丒丞三丘且丗丕丂七, string 上东丏世丄业七丄世 = "") { }
 
 	public void OnCenter() { }
 
 	private void Update() { }
 
-	private LookPoint 不丙丄东丅丁业丄丟(FortItemGroupType 东上业丞丂丕一丕丌, string 专丝专万丂且丈丘一 = "") { }
+	private void 一丂下专不世丁丁专() { }
 
-	private void 丏丘三丞一上且丄丈() { }
+	private LookPoint 下丏丝丈东丗一丝万(FortItemGroupType 丒丞三丘且丗丕丂七, string 上东丏世丄业七丄世 = "") { }
 
 }

@@ -3,7 +3,7 @@
 [DisallowMultipleComponent]
 public sealed class AdmobPerelivWindow : MonoBehaviour
 {
-	internal enum 丁万丏丁丆丞上丙一 : int
+	internal enum 丟丒丄丏业与丘业丛 : int
 	{
 		none = 0,
 		on = 1,
@@ -12,40 +12,40 @@ public sealed class AdmobPerelivWindow : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static string <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x0
-	internal static Texture 丛一不丝七丁七丂专; //Field offset: 0x8
-	internal static string 丈东丗丆丐丕丂丞丂; //Field offset: 0x10
-	private Nullable<Boolean> 丗丐丑丕丁三丂丛丕; //Field offset: 0x20
-	public 丁万丏丁丆丞上丙一 state; //Field offset: 0x24
-	private float 世七丅专业专丈万与; //Field offset: 0x28
+	private static string <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x0
+	internal static Texture 东丗丐丏且丁万丁丛; //Field offset: 0x8
+	internal static string 丏世丘丙丝丐丕丆下; //Field offset: 0x10
+	private Nullable<Boolean> 不丛一七丛上七丅丄; //Field offset: 0x20
+	public 丟丒丄丏业与丘业丛 state; //Field offset: 0x24
+	private float 丛丄七丟丏东不与丒; //Field offset: 0x28
 	public UITexture adTexture; //Field offset: 0x30
 	public GameObject closeAnchor; //Field offset: 0x38
 	public UISprite closeSprite; //Field offset: 0x40
 	public UITexture lightTexture; //Field offset: 0x48
 	public UISprite closeSpriteAndr; //Field offset: 0x50
-	private Transform 丄下万丗世丑丐世丟; //Field offset: 0x58
+	private Transform 丅丈业丐专丝三丆下; //Field offset: 0x58
 
-	private Transform 上万业丄业丝万丐丈
+	private static bool 丄世丒不与丆丂三一
+	{
+		private get { } //Length: 64
+	}
+
+	private Transform 丙业丝业专丂且与一
 	{
 		private get { } //Length: 124
 	}
 
-	internal static string 与丐七与下丞丘丘丐
+	private bool 业丘丛丆丛丑丛丄丒
+	{
+		private get { } //Length: 3
+	}
+
+	internal static string 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
 		[CompilerGenerated]
 		internal set { } //Length: 105
-	}
-
-	private bool 专丞丂一丑专丆东丌
-	{
-		private get { } //Length: 3
-	}
-
-	private static bool 丕丄丌丟丘丙丞上丂
-	{
-		private get { } //Length: 64
 	}
 
 	private static AdmobPerelivWindow() { }
@@ -66,16 +66,16 @@ public sealed class AdmobPerelivWindow : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 丁丐七丂丄丌与不丒(string 丞丟丟上七丗不下丐) { }
-
-	private static bool 不丌世丘丂丅丕丙专() { }
+	private Transform 一丒丁丅与一丗与丈() { }
 
 	[CompilerGenerated]
-	internal static string 丙上丞丕世丆三丟与() { }
+	internal static void 丁丘丈丝丐丗下七丕(string 丞丟丙丅下万丒丙七) { }
 
-	private Transform 东丄不下上业下三三() { }
+	private static bool 下世丝丘与丞丁丐丄() { }
 
-	private bool 丞上丑世丗丑且三丁() { }
+	[CompilerGenerated]
+	internal static string 业丝下三丝万丐丈万() { }
+
+	private bool 丞万丂一不丈万丄且() { }
 
 }

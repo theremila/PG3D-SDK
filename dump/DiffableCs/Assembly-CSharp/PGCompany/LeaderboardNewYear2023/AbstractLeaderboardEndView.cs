@@ -3,10 +3,10 @@ namespace PGCompany.LeaderboardNewYear2023;
 public abstract class AbstractLeaderboardEndView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action <丞东丅丄丏丝七三不>k__BackingField; //Field offset: 0x20
+	private Action <万业且丆上丑丘丝丈>k__BackingField; //Field offset: 0x20
 
 	[CanBeNull]
-	public Action 一丕三丞丒丒业丈上
+	public Action 丟丁下上万丛且丈世
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -20,8 +20,8 @@ public abstract class AbstractLeaderboardEndView : MonoBehaviour
 	public Action get_OnRewardItemClick() { }
 
 	[CompilerGenerated]
-	public void set_OnRewardItemClick(Action 丞丟丟上七丗不下丐) { }
+	public void set_OnRewardItemClick(Action 丞丟丙丅下万丒丙七) { }
 
-	internal abstract void 丄一下丙丆丂专丛丕(丂下丆业丟且与专丈 丗东丛丌丌丙且丞丟) { }
+	internal abstract void 七专丕丝丅下一丟丆(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
 
 }

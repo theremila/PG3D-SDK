@@ -6,20 +6,20 @@ public class DailyQuestItem : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丗东世丒丄丑丟下丞, 丕东丞七万丞不专七> <>9__27_0; //Field offset: 0x8
+		public static Func<东一丒七丁专与丑七, 东丝七丙丌丗丁丟丛> <>9__27_0; //Field offset: 0x8
 		public static Action<DailyQuestsBannerController> <>9__38_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal 丕东丞七万丞不专七 丗不丄且不丑丄丒且(丗东世丒丄丑丟下丞 qi) { }
+		internal void 专丙丆丐丗丏不且下(DailyQuestsBannerController c) { }
 
-		internal void 丘丛丆上丆一三丕七(DailyQuestsBannerController c) { }
+		internal 东丝七丙丌丗丁丟丛 丞上上丑丁丁且丑业(东一丒七丁专与丑七 qi) { }
 
 	}
 
-	private 丗东世丒丄丑丟下丞 七上丟丒丁丘丝丟丙; //Field offset: 0x20
+	private 东一丒七丁专与丑七 上丂丗丘丛三丐丈东; //Field offset: 0x20
 	public UITable awardTable; //Field offset: 0x28
 	public UILabel coinsCount; //Field offset: 0x30
 	public UILabel gemsCount; //Field offset: 0x38
@@ -47,19 +47,19 @@ public class DailyQuestItem : MonoBehaviour
 	public UIButton skipButton; //Field offset: 0xE0
 	public UILabel viewAllLabel; //Field offset: 0xE8
 
-	private 丕东丞七万丞不专七 丁上专丑业不丙上与
-	{
-		private get { } //Length: 273
-	}
-
-	public bool 丟万丒丟丏世世一丐
+	public bool 丄上不七与丘业丗丞
 	{
 		 get { } //Length: 21
 	}
 
+	private 东丝七丙丌丗丁丟丛 丕丏丌丛丛丁专丕丌
+	{
+		private get { } //Length: 273
+	}
+
 	public DailyQuestItem() { }
 
-	public void FillData(int 东上业丞丂丕一丕丌) { }
+	public void FillData(int 丒丞三丘且丗丕丂七) { }
 
 	public bool get_CanSkip() { }
 
@@ -77,14 +77,14 @@ public class DailyQuestItem : MonoBehaviour
 
 	public void Refresh() { }
 
-	private string 丄业下丄专丅丈丂丟(丕东丞七万丞不专七 丗丐专丌七丝丘且丏) { }
+	private void 三丕不且丕上下丈丘(int 丞东三丈丏不与丟丛) { }
 
-	private void 丅丅下丞三丅业世丞(int 丝丁业丂与丏丅丙丝) { }
+	private int 下丁不丑世万一与丞(东丝七丙丌丗丁丟丛 丒丛不上丌丟东上万) { }
 
-	private 丕东丞七万丞不专七 丏丟万东丙业丒丆丕() { }
+	private string 与上丌丏丅丛万不丁(东丝七丙丌丗丁丟丛 丒丛不上丌丟东上万) { }
 
-	private void 丑三丌万不万与丁专() { }
+	private 东丝七丙丌丗丁丟丛 世丆丌丞丞丟万且丑() { }
 
-	private int 丙一不丆万丌上七丕(丕东丞七万丞不专七 丗丐专丌七丝丘且丏) { }
+	private void 丛丕丄丙且丑一下上() { }
 
 }

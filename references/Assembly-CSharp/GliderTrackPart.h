@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "GliderTrackPart"sv, "public class GliderTrackPart : MonoBehaviour"sv, ""sv, 3, -1},
     {"GliderTrackPart"sv, "field"sv, "endPoint"sv, "public Transform endPoint; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"GliderTrackPart"sv, "field"sv, "checkpoints"sv, "public GliderTrackCheckpoint[] checkpoints; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"GliderTrackPart"sv, "field"sv, "业一一下丗七下丘丟"sv, "internal int 业一一下丗七下丘丟; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"GliderTrackPart"sv, "field"sv, "世三丌丅上丞与丝专"sv, "internal int 世三丌丅上丞与丝专; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"GliderTrackPart"sv, "method"sv, "GliderTrackPart"sv, "public GliderTrackPart() { }"sv, ""sv, 9, -1},
     {"GliderTrackPart"sv, "method"sv, "Reset"sv, "internal void Reset() { }"sv, ""sv, 11, -1},
 }};

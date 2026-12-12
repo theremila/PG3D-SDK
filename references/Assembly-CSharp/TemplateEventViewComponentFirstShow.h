@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventViewCom
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "TemplateEventViewComponentFirstShow"sv, "internal sealed class TemplateEventViewComponentFirstShow : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventViewComponentFirstShow"sv, "field"sv, "bannerView"sv, "private List<GameObject> bannerView; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
-    {"TemplateEventViewComponentFirstShow"sv, "field"sv, "bannerType"sv, "private 丄丂丐丒丟丆丐丈丘 bannerType; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
+    {"TemplateEventViewComponentFirstShow"sv, "field"sv, "bannerType"sv, "private 七丛三丂丆丑丛东丈 bannerType; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"TemplateEventViewComponentFirstShow"sv, "field"sv, "autoSaveOnFirstShow"sv, "private bool autoSaveOnFirstShow; //Field offset: 0x7C"sv, "[SerializeField]"sv, 10, 124},
     {"TemplateEventViewComponentFirstShow"sv, "field"sv, "saveShownOnlyIfEnabled"sv, "private bool saveShownOnlyIfEnabled; //Field offset: 0x7D"sv, "[SerializeField]"sv, 12, 125},
     {"TemplateEventViewComponentFirstShow"sv, "method"sv, "TemplateEventViewComponentFirstShow"sv, "public TemplateEventViewComponentFirstShow() { }"sv, ""sv, 14, -1},
     {"TemplateEventViewComponentFirstShow"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 16, -1},
     {"TemplateEventViewComponentFirstShow"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
     {"TemplateEventViewComponentFirstShow"sv, "method"sv, "U_SetAsShown"sv, "public void U_SetAsShown() { }"sv, ""sv, 20, -1},
-    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "丅下丐丛东丛上一丏"sv, "private void 丅下丐丛东丛上一丏() { }"sv, ""sv, 22, -1},
-    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 24, -1},
-    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "上丄一丄丄丏丈丛万"sv, "private void 上丄一丄丄丏丈丛万() { }"sv, ""sv, 26, -1},
+    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "丅丘与东丅丝业丘一"sv, "private void 丅丘与东丅丝业丘一() { }"sv, ""sv, 22, -1},
+    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 24, -1},
+    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "且丘丏丅三业七业丝"sv, "private void 且丘丏丅三业七业丝() { }"sv, ""sv, 26, -1},
 }};
 }

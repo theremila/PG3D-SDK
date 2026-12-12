@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "SetHeadLabelText"sv, "public class SetHeadLabelText : MonoBehaviour"sv, ""sv, 3, -1},
     {"SetHeadLabelText"sv, "field"sv, "labels"sv, "public UILabel[] labels; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"SetHeadLabelText"sv, "method"sv, "SetHeadLabelText"sv, "public SetHeadLabelText() { }"sv, ""sv, 7, -1},
-    {"SetHeadLabelText"sv, "method"sv, "SetText"sv, "public void SetText(string 三上上丒东丘丝一丅) { }"sv, ""sv, 9, -1},
+    {"SetHeadLabelText"sv, "method"sv, "SetText"sv, "public void SetText(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 9, -1},
 }};
 }

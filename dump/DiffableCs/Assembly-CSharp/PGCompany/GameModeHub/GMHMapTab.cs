@@ -3,14 +3,14 @@ namespace PGCompany.GameModeHub;
 internal sealed class GMHMapTab : GMHEntityTab
 {
 
-	internal GMHMapSelector 专一丅丐丞上万丞东
-	{
-		internal get { } //Length: 68
-	}
-
-	internal 不丕丏丞世七东丁丘 东丌上丁丕丗一丟七
+	internal 丒下一世丗丕与丅万 七一丑业下丞世东丄
 	{
 		internal get { } //Length: 117
+	}
+
+	internal GMHMapSelector 丏丗丌丟三丐不丅世
+	{
+		internal get { } //Length: 68
 	}
 
 	public GMHMapTab() { }
@@ -19,8 +19,8 @@ internal sealed class GMHMapTab : GMHEntityTab
 
 	public void ScrollToThis() { }
 
-	internal GMHMapSelector 与丄丘丞万丘七下一() { }
+	internal GMHMapSelector 丑下丌三丁丆丆丒丟() { }
 
-	internal 不丕丏丞世七东丁丘 丞业上丝丛业与一丐() { }
+	internal 丒下一世丗丕与丅万 丙万且丆丞丟丑丗丝() { }
 
 }

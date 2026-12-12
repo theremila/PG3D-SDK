@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/M
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "StandaloneViewActivator"sv, "public sealed class StandaloneViewActivator : StandaloneBehaviourActivatorBase"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.Misc.StandaloneViewActivator"sv, "method"sv, "StandaloneViewActivator"sv, "public StandaloneViewActivator() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Samustai.Misc.StandaloneViewActivator"sv, "method"sv, "上丟一丘万丅丗下丑"sv, "protected virtual IEnumerable<Type> 上丟一丘万丅丗下丑() { }"sv, ""sv, 8, -1},
+    {"PGCompany.Samustai.Misc.StandaloneViewActivator"sv, "method"sv, "与丝丂丒东丝丐丞丆"sv, "protected virtual IEnumerable<Type> 与丝丂丒东丝丐丞丆() { }"sv, ""sv, 8, -1},
 }};
 }

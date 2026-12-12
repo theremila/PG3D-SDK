@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "field"sv, "_validationProgressLabel"sv, "private UILabel _validationProgressLabel; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "field"sv, "_downloadContainer"sv, "private GameObject _downloadContainer; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "field"sv, "_validationContainer"sv, "private GameObject _validationContainer; //Field offset: 0x88"sv, "[SerializeField]"sv, 20, 136},
-    {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "field"sv, "与丗丙丟丈业丛丙东"sv, "private float 与丗丙丟丈业丛丙东; //Field offset: 0x90"sv, ""sv, 21, 144},
-    {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "field"sv, "丗不东专业丟丑东丄"sv, "private long 丗不东专业丟丑东丄; //Field offset: 0x98"sv, ""sv, 22, 152},
+    {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "field"sv, "上丝一丌丈丏一丏丒"sv, "private float 上丝一丌丈丏一丏丒; //Field offset: 0x90"sv, ""sv, 21, 144},
+    {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "field"sv, "与丞七丑丌丅丐三丁"sv, "private long 与丞七丑丌丅丐三丁; //Field offset: 0x98"sv, ""sv, 22, 152},
     {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "method"sv, "SceneDownloadAssetBundlesLoadingUi"sv, "public SceneDownloadAssetBundlesLoadingUi() { }"sv, ""sv, 24, -1},
     {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 26, -1},
     {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 28, -1},
-    {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "method"sv, "下七上业业业丌丌丁"sv, "private void 下七上业业业丌丌丁(float 丗丄丙丘丏丞丂上与, long 丁业丅丅丕万丛丏丆) { }"sv, ""sv, 30, -1},
-    {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "method"sv, "丘专丑万丅丙上下上"sv, "private void 丘专丑万丅丙上下上() { }"sv, ""sv, 32, -1},
+    {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "method"sv, "丂丒三一丏丁丒上丅"sv, "private void 丂丒三一丏丁丒上丅() { }"sv, ""sv, 30, -1},
+    {"PGCompany.SceneDownloadAssetBundlesLoadingUi"sv, "method"sv, "丘丈丁丂丝丏丏丟一"sv, "private void 丘丈丁丂丝丏丏丟一(float 万专三丐与丈丐丄上, long 丆丑与丅丌丁丛丂丏) { }"sv, ""sv, 32, -1},
 }};
 }

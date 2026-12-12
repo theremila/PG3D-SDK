@@ -6,12 +6,12 @@ internal sealed class InGameGUIPart_MonsterHunter : InGameGUIPartContainer
 	internal ProgressBarUI monsterBarHP; //Field offset: 0x28
 	[SerializeField]
 	private GameStageEvent monsterNameLabel; //Field offset: 0x30
-	private string 下丂一三且丘东丞丝; //Field offset: 0x38
+	private string 丏丕七一东丆丄丂丆; //Field offset: 0x38
 
 	public InGameGUIPart_MonsterHunter() { }
 
 	private void Awake() { }
 
-	internal void 丏三且丝一七丌一东(string 丐下丄丆丏世丁一一) { }
+	internal void 丂丐丘丑七丅丛丌三(string 丞七专万丞丐一三丒) { }
 
 }

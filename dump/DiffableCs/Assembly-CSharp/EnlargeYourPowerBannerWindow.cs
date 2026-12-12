@@ -2,14 +2,14 @@
 
 public class EnlargeYourPowerBannerWindow : BannerWindow
 {
-	private static 丙丗丈与东不丗下万 丒丁丌东丆丙丙丕丟; //Field offset: 0x0
-	private const int 东七专东业丒三丟东; //Field offset: 0x0
+	private static 丝世万专不且丑七丕 三下专且丟丟不一东; //Field offset: 0x0
+	private const int 一丟丙丛世上不丌丞; //Field offset: 0x0
 	[SerializeField]
 	private BankBannersHolder _subBannersHolder; //Field offset: 0x1A0
 	[SerializeField]
 	private GameObject[] _hideIsSubbanerOpened; //Field offset: 0x1A8
 
-	internal static bool 丙丑丈丛丑万丗丈专
+	internal static bool 下丕七东七丞丒丑丌
 	{
 		internal get { } //Length: 3
 	}
@@ -26,14 +26,14 @@ public class EnlargeYourPowerBannerWindow : BannerWindow
 
 	public void U_StartGameRequest() { }
 
-	private void 丆丕专且丟丌业世万(string 丒丈且丘丁丅丗且三) { }
+	private void 丏丝丛丂丕且丟下三() { }
 
-	private void 与且丁丐上业丒业丂() { }
+	internal static bool 专丁且丆丑下业丏专() { }
 
-	private void 专丄丝丕一丆丁丐丞(丘丗一三下丕丐业丑 且丄丐丄丒丌东丙万) { }
+	private void 且丈东丌世一丗丒丒() { }
 
-	private void 丝丑七一丒丕丄丟丝() { }
+	private void 且下丞丁万丙丂与丘(string 世丑丞丄一与丞业专) { }
 
-	internal static bool 丞丈不丐丐丈丄上且() { }
+	private void 丕丒上且且丛不丆专(丈丌不丟丟万丌上世 丕世上丌丆丌丑丆且) { }
 
 }

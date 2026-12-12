@@ -12,18 +12,18 @@ internal class GameEventSetItemTwoSidedView : GameEventSetItemView
 
 		public <>c() { }
 
-		internal void 下丒丟与丗丏与万一(UILabel l) { }
+		internal void 丐下丕丕丐东丞丛与(UILabel l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专一丈下东上丛丏丘
+	private sealed class 业丟丐世万丌一下丑
 	{
 		public string priceText; //Field offset: 0x10
 
-		public 专一丈下东上丛丏丘() { }
+		public 业丟丐世万丌一下丑() { }
 
-		internal void 丘丗丏东丌丁丘丄丘(UILabel l) { }
+		internal void 三丏专丑七丝丌丕上(UILabel l) { }
 
 	}
 
@@ -45,11 +45,11 @@ internal class GameEventSetItemTwoSidedView : GameEventSetItemView
 	private GameObject _backObjEventCurrency; //Field offset: 0x118
 	[SerializeField]
 	private GameObject _backHiddenContentContainer; //Field offset: 0x120
-	private bool 丕丘丑丕丗且上一三; //Field offset: 0x128
+	private bool 与丑丈上业丙丕丂丌; //Field offset: 0x128
 	[CompilerGenerated]
-	private bool <丈丟丑东丛与世与世>k__BackingField; //Field offset: 0x129
+	private bool <不丛三丂丐丛丆丁三>k__BackingField; //Field offset: 0x129
 
-	public private bool 丌丘丂上丌三丗丒丏
+	public private bool 三丑上且业下丗丄业
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -57,7 +57,7 @@ internal class GameEventSetItemTwoSidedView : GameEventSetItemView
 		private set { } //Length: 7
 	}
 
-	public bool 不丁东丟不下专七业
+	public bool 上七丁下世丝丁世万
 	{
 		 get { } //Length: 32
 	}
@@ -69,17 +69,17 @@ internal class GameEventSetItemTwoSidedView : GameEventSetItemView
 	[CompilerGenerated]
 	public bool get_FrontActive() { }
 
-	public void SetBack(七丈丂专丐丒丄专东 与丘丘丏且业丛且丅) { }
+	public void SetBack(丘丒七万丁丅下且丆 丞丒且丗丂丐丗丞丏) { }
 
-	public void SetFrontActive(bool 丗丁丈丒丕三丗东丅, bool 丟丘与丐业丘丈东丁 = false) { }
+	public void SetFrontActive(bool 丒丕三丗七且丑丄且, bool 上丕与丅丑丈下丆丘 = false) { }
 
-	public void SetHiddenBackVisible(bool 丑丏丝业丈丂一丙上, bool 丟丘与丐业丘丈东丁 = false) { }
+	public void SetHiddenBackVisible(bool 三丂丆丐丌丛东丆与, bool 上丕与丅丑丈下丆丘 = false) { }
 
-	public virtual void Setup(GameEventItem 丁与丆丞且丄七下与, int 业丕丆且丞与万上丈, 与丝世丏丂丝丈丌丗 丄丒丁丅丞专一且丛) { }
+	public virtual void Setup(GameEventItem 丁丝七丟丅丑丁丛丌, int 丁丘丙丏丙丏万丝世, 丂世丈丆丏万七下丈 世世丅丒东丕丅丟世) { }
 
 	private void Update() { }
 
 	[CompilerGenerated]
-	private void 丗丘下七不丌丆丟丗(bool 丞丟丟上七丗不下丐) { }
+	private void 上丑三丄世丕丟下世(bool 丞丟丙丅下万丒丙七) { }
 
 }

@@ -13,6 +13,6 @@ internal sealed class MapEventModificatorsText : MonoBehaviour
 
 	public MapEventModificatorsText() { }
 
-	internal void 业丁丞上丅丕专三丄(丂丐丒专丗不丛不不 丄丑上东东东丁丗丟) { }
+	internal void 丐且世万丏世丘一丌(世不上丒丈丅三丄丛 三丈三专且三丆业丙) { }
 
 }

@@ -9,10 +9,10 @@ public class SetChatLabelController : MonoBehaviour
 
 	public SetChatLabelController() { }
 
-	public void SetChatLabelText(string 不丄丙世丂下上业丄, int 不与上一与丁下且丒, string 丏丐丛丌丌业丟丒丛, string 丆与丈丕丏丒七三丕, int 东万七且丁丙丟万三, string 世与丛业东丞丝业丒, Color 下三东上丆三丘丟丈) { }
+	public void SetChatLabelText(string 丄丗万丛丙丈业丘丄, int 与丕丂且丁与七三丄, string 上一丒丌下丗丏万丘, string 且丛上不丛丐三丛世, int 丞丐世丟三一一与丈, string 丐丏丐丏丈业三丛与, Color 丘东专丑七丗丌业世) { }
 
-	internal void 丗丅丐专东丙上丏下(不业万丐上丆丝丆且 七丗不下丒七七业丐) { }
+	internal void 丑上丟业丅丏上下且(专丂丛丈七丆丅三丘 丟东东丟丗丛丝世丐) { }
 
-	private string 业丗丌业丂丁东丐不(string 与七万丘且上丅丘丌) { }
+	private string 丕与业丂与丌丌丗上(string 丕万世丒专丄业不丝) { }
 
 }

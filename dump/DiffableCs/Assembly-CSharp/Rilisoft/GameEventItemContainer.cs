@@ -14,18 +14,18 @@ public class GameEventItemContainer
 
 		public <>c() { }
 
-		internal bool 丄丝丂丆丟不世丐下(GameEventItem i) { }
+		internal bool 一世丏丙丑一丅丑丒(GameEventItem i) { }
 
-		internal bool 不丈且丒丒与东丑丐(GameEventItem i) { }
+		internal bool 三世且丝丟东一丛与(GameEventItem i) { }
 
-		internal float 丙世东丝丞丅丌万上(GameEventItem item) { }
+		internal float 且丅丑丘丁丂丟不丄(GameEventItem item) { }
 
 	}
 
 	private List<GameEventItem> _allItems; //Field offset: 0x10
 	private GameEventItem _choisedItem; //Field offset: 0x18
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private GameEventItemContainerData _data; //Field offset: 0x20
 
 	public List<GameEventItem> AllItems
@@ -48,7 +48,7 @@ public class GameEventItemContainer
 		 get { } //Length: 26
 	}
 
-	public 万东丞丆丕丙且丞丟 DropCategory
+	public 丙七丞七丈上丗世专 DropCategory
 	{
 		 get { } //Length: 26
 	}
@@ -73,7 +73,7 @@ public class GameEventItemContainer
 		 get { } //Length: 27
 	}
 
-	public GameEventItemContainer(GameEventItemContainerData 丗不专下丒丗丞丝丄) { }
+	public GameEventItemContainer(GameEventItemContainerData 上丗丝万七丅丏万且) { }
 
 	public List<GameEventItem> get_AllItems() { }
 
@@ -83,7 +83,7 @@ public class GameEventItemContainer
 
 	public GameEventItemContainerContentType get_ContentType() { }
 
-	public 万东丞丆丕丙且丞丟 get_DropCategory() { }
+	public 丙七丞七丈上丗世专 get_DropCategory() { }
 
 	public float get_DropChance() { }
 
@@ -95,10 +95,10 @@ public class GameEventItemContainer
 
 	public virtual string ToString() { }
 
-	public GameEventItem 丁专一丄世丄丈丄专() { }
+	public void 丆东丂三丝丆丄丏丒(GameEventItemContainerData 上丗丝万七丅丏万且) { }
 
-	public void 丕丁丄七东丛东三丒() { }
+	public GameEventItem 不丝不丈丁一丏七世() { }
 
-	public void 丕七世东丌上不专不(GameEventItemContainerData 丗不专下丒丗丞丝丄) { }
+	public void 丛丈丛丈丟丘东丕一() { }
 
 }

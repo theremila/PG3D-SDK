@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_341392850192e9fa5163 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/DefendTheTower/DefendTheTowerTutorialBanner.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"PGCompany.DefendTheTower"sv, "class"sv, "DefendTheTowerTutorialBanner"sv, "internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {"PGCompany.DefendTheTower"sv, "class"sv, "DefendTheTowerTutorialBanner"sv, "internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "DefendTheTowerTutorialBanner"sv, "public DefendTheTowerTutorialBanner() { }"sv, ""sv, 6, -1},
     {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
     {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 10, -1},
@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 20, -1},
     {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 22, -1},
     {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 24, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "不丅三丘一不丏丏不"sv, "internal static void 不丅三丘一不丏丏不() { }"sv, ""sv, 26, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "专世三丐三上一七丘"sv, "internal static void 专世三丐三上一七丘() { }"sv, ""sv, 28, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "丁丄丟丅世丂丄七丛"sv, "internal static void 丁丄丟丅世丂丄七丛() { }"sv, ""sv, 26, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "丟三丛三丗业业丅不"sv, "internal static void 丟三丛三丗业业丅不() { }"sv, ""sv, 28, -1},
 }};
 }

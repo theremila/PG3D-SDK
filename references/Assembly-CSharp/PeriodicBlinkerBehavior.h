@@ -17,14 +17,14 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "field"sv, "StartScaleDelay"sv, "public float StartScaleDelay; //Field offset: 0x3C"sv, "[Tooltip(\"сколько времени в секундах проходит до начала цикла\")]"sv, 13, 60},
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "field"sv, "MaxScaleDelay"sv, "public float MaxScaleDelay; //Field offset: 0x40"sv, "[Tooltip(\"сколько времени в секундах объект находится в Max color, прежде чем начнет скейлится обратно\")]"sv, 15, 64},
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "method"sv, "ColoringParams"sv, "public ColoringParams() { }"sv, ""sv, 17, -1},
-    {"PeriodicBlinkerBehavior"sv, "field"sv, "丝与丅上专丝与丒丐"sv, "private static readonly int 丝与丅上专丝与丒丐; //Field offset: 0x0"sv, ""sv, 21, 0},
+    {"PeriodicBlinkerBehavior"sv, "field"sv, "丗丕东丅上专丈丑丟"sv, "private static readonly int 丗丕东丅上专丈丑丟; //Field offset: 0x0"sv, ""sv, 21, 0},
     {"PeriodicBlinkerBehavior"sv, "field"sv, "transforms"sv, "private ColoringParams[] transforms; //Field offset: 0x50"sv, "[SerializeField]"sv, 23, 80},
-    {"PeriodicBlinkerBehavior"sv, "field"sv, "丘东下丕丐东不下世"sv, "private Single[] 丘东下丕丐东不下世; //Field offset: 0x58"sv, ""sv, 24, 88},
+    {"PeriodicBlinkerBehavior"sv, "field"sv, "丈与七业七丏丞丌业"sv, "private Single[] 丈与七业七丏丞丌业; //Field offset: 0x58"sv, ""sv, 24, 88},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "PeriodicBlinkerBehavior"sv, "private static PeriodicBlinkerBehavior() { }"sv, ""sv, 26, -1},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "PeriodicBlinkerBehavior"sv, "public PeriodicBlinkerBehavior() { }"sv, ""sv, 28, -1},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 30, -1},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 32, -1},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 34, -1},
-    {"PeriodicBlinkerBehavior"sv, "method"sv, "丌丟丒丅丛下丌丞丂"sv, "private void 丌丟丒丅丛下丌丞丂() { }"sv, ""sv, 36, -1},
+    {"PeriodicBlinkerBehavior"sv, "method"sv, "丒专丅世七丛丁丟丝"sv, "private void 丒专丅世七丛丁丟丝() { }"sv, ""sv, 36, -1},
 }};
 }

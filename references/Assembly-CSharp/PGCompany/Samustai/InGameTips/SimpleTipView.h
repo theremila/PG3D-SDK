@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.Samustai.InGameTips.SimpleTipView"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"PGCompany.Samustai.InGameTips.SimpleTipView"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 12, -1},
     {"PGCompany.Samustai.InGameTips.SimpleTipView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"PGCompany.Samustai.InGameTips.SimpleTipView"sv, "method"sv, "与一丗丐丟丙世丌三"sv, "private void 与一丗丐丟丙世丌三() { }"sv, ""sv, 16, -1},
-    {"PGCompany.Samustai.InGameTips.SimpleTipView"sv, "method"sv, "丙不丄不丏丐丐丐丈"sv, "private void 丙不丄不丏丐丐丐丈(bool 且丄丐丄丒丌东丙万) { }"sv, ""sv, 18, -1},
+    {"PGCompany.Samustai.InGameTips.SimpleTipView"sv, "method"sv, "丈且丏专丏东专丒专"sv, "private void 丈且丏专丏东专丒专(bool 丕世上丌丆丌丑丆且) { }"sv, ""sv, 16, -1},
+    {"PGCompany.Samustai.InGameTips.SimpleTipView"sv, "method"sv, "丌丘丄一丂丁丌丅与"sv, "private void 丌丘丄一丂丁丌丅与() { }"sv, ""sv, 18, -1},
 }};
 }

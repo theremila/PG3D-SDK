@@ -15,8 +15,8 @@ internal sealed class KeyMappingViewData : ScriptableObject
 
 	internal List<KeyMappingTabData> get_KeyMappingTabData() { }
 
-	internal Dictionary<KeyMappingTabData, List`1<KeyActionData>> 丈丁丘丄丟丐丌与上(List<七丐世下丑丆丁丛丕> 上丕上丒丌丘丞丏丌) { }
+	internal Dictionary<KeyMappingTabData, List`1<KeyActionData>> 七不东业上丒下丝专(List<与万世下丒丙业丝丌> 丐丐丝且丅不丐丒且) { }
 
-	internal List<KeyActionData> 丏丘三丝东丏丘七丈(List<七丐世下丑丆丁丛丕> 上丕上丒丌丘丞丏丌) { }
+	internal List<KeyActionData> 丈丏丏丟丁丒七丛三(List<与万世下丒丙业丝丌> 丐丐丝且丅不丐丒且) { }
 
 }

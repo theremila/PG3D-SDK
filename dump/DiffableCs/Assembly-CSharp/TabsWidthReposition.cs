@@ -3,7 +3,7 @@
 internal sealed class TabsWidthReposition : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丕丘丝丘万东丝丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丈丐丗三丈丘不丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class TabsWidthReposition : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丕丘丝丘万东丝丛(int <>1__state) { }
+		public 丙丈丐丗三丈丘不丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class TabsWidthReposition : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丏专丁七丕丟上丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丂七七丈一上专丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ internal sealed class TabsWidthReposition : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东丏专丁七丕丟上丕(int <>1__state) { }
+		public 丛丂七七丈一上专丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -80,33 +80,33 @@ internal sealed class TabsWidthReposition : PGBehaviour
 
 	[SerializeField]
 	private int activeGrowthInPixels; //Field offset: 0x50
-	private WidgetLayout 七丂丄丕丞丈丄丑丌; //Field offset: 0x58
-	private UIWidget 丏丄上三丘丁丑丈丒; //Field offset: 0x60
-	private int 丄丕丂丌丗世丅三下; //Field offset: 0x68
-	private int 不专世七七丄丑丙业; //Field offset: 0x6C
-	private int 丈世七业丏丂丕丆丟; //Field offset: 0x70
-	private int 业且丏丏万丑丂丘丘; //Field offset: 0x74
-	private Coroutine 七万丒丗上丆上业丝; //Field offset: 0x78
-	private bool 与丁业丈且丕丑业且; //Field offset: 0x80
-	internal Action<Int32> 丄丑上丅丌专丙万丐; //Field offset: 0x88
-	private int 且丗丂丏一业丁丒世; //Field offset: 0x90
+	private WidgetLayout 与丆丟丑与丈丘丟上; //Field offset: 0x58
+	private UIWidget 万下丐不丒丑七丟丐; //Field offset: 0x60
+	private int 东丗世与丅丒世丒三; //Field offset: 0x68
+	private int 丂丕三不下万一业丏; //Field offset: 0x6C
+	private int 丙丘七丈万丛下一上; //Field offset: 0x70
+	private int 与不一丆丌丑七不专; //Field offset: 0x74
+	private Coroutine 丄丝丈世丐丌丁丅东; //Field offset: 0x78
+	private bool 丝丈业丄丛丌丐丗丌; //Field offset: 0x80
+	internal Action<Int32> 专三丆丟丅三丘丐上; //Field offset: 0x88
+	private int 专世东丗下丐丈丞七; //Field offset: 0x90
 
 	public TabsWidthReposition() { }
 
 	private void Start() { }
 
-	private void 丆丛世业丂丆三丁丁() { }
+	internal void 丁丘丟丒丏业丘万七(int 丞丐东丙丟丞丙丆不) { }
 
-	private void 丑丒丞丁丂丑丗丒三() { }
+	[IteratorStateMachine(typeof(丛丂七七丈一上专丟))]
+	private IEnumerator 丂丑丗丄不一东丗业() { }
 
-	private void 丑丕丁丑丁业丈七丏() { }
+	private void 七丁丗不丟丟丝丕丅() { }
 
-	internal void 专丝三丏且不丕丐三(int 丝丌三七丘丄丈丐专) { }
+	private void 丏上丙丑三丐丞丑丕() { }
 
-	[IteratorStateMachine(typeof(下丕丘丝丘万东丝丛))]
-	private IEnumerator 且丏世丟丙丕三三丗() { }
+	[IteratorStateMachine(typeof(丙丈丐丗三丈丘不丑))]
+	private IEnumerator 丑丈下专下与丈丝专() { }
 
-	[IteratorStateMachine(typeof(东丏专丁七丕丟上丕))]
-	private IEnumerator 丞丗东丕且丝丆丗与() { }
+	private void 丑丙丙东丑丘上三专() { }
 
 }

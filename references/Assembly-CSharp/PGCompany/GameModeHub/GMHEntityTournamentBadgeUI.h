@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.GameModeHub.GMHEntityTournamentBadgeUI"sv, "field"sv, "showIfTournament"sv, "private List<GameObject> showIfTournament; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"PGCompany.GameModeHub.GMHEntityTournamentBadgeUI"sv, "field"sv, "hideIfTournament"sv, "private List<GameObject> hideIfTournament; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"PGCompany.GameModeHub.GMHEntityTournamentBadgeUI"sv, "method"sv, "GMHEntityTournamentBadgeUI"sv, "public GMHEntityTournamentBadgeUI() { }"sv, ""sv, 10, -1},
-    {"PGCompany.GameModeHub.GMHEntityTournamentBadgeUI"sv, "method"sv, "Setup"sv, "public virtual void Setup(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }"sv, ""sv, 12, -1},
+    {"PGCompany.GameModeHub.GMHEntityTournamentBadgeUI"sv, "method"sv, "Setup"sv, "public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }"sv, ""sv, 12, -1},
 }};
 }

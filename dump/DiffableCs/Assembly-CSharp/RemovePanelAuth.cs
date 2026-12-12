@@ -3,8 +3,8 @@
 public class RemovePanelAuth : MonoBehaviour
 {
 	public float lifetime; //Field offset: 0x20
-	private float 与三一上丆不丞丑东; //Field offset: 0x24
-	private bool 上一不一丘一东七丝; //Field offset: 0x28
+	private float 丙丝丟一七世丕三丙; //Field offset: 0x24
+	private bool 丂且且与丂丗丟丗下; //Field offset: 0x28
 
 	public RemovePanelAuth() { }
 

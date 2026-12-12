@@ -12,56 +12,12 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 专三丗业丏下三丈丒() { }
+		internal bool 丘丌万丑丟丗丟专上() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑丗丞上下丘丑丙丙 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public string clipName; //Field offset: 0x20
-		public int request; //Field offset: 0x28
-		public bool waitForSource; //Field offset: 0x2C
-		public bool isAlreadySetted; //Field offset: 0x2D
-		private int <requestedSceneHandle>5__2; //Field offset: 0x30
-		private IEnumerator<专丒丂丝业丅丐丝丟> <load>5__3; //Field offset: 0x38
-		private AudioClip <clip>5__4; //Field offset: 0x40
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丑丗丞上下丘丑丙丙(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丟丟一丐不丐东下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁东丙与丅万一专丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -82,7 +38,7 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗丟丟一丐不丐东下(int <>1__state) { }
+		public 丁东丙与丅万一专丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -101,13 +57,13 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丒丒丄丗丏业丘丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丗世丕丈丁丛不丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public MenuBackgroundMusic <>4__this; //Field offset: 0x20
 		private int <generation>5__2; //Field offset: 0x28
-		private IEnumerator<专丒丂丝业丅丐丝丟> <request>5__3; //Field offset: 0x30
+		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__3; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -122,7 +78,7 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东丒丒丄丗丏业丘丞(int <>1__state) { }
+		public 业丗世丕丈丁丛不丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -138,12 +94,12 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丛丟世丝世丕下丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丕且丄丌丆丏丁丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -163,7 +119,7 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝丛丟世丝世丕下丂(int <>1__state) { }
+		public 丛丕且丄丌丆丏丁丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -181,50 +137,94 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 
 	}
 
-	private static int 专丅丅丝丏且丕丞丗; //Field offset: 0x0
-	private static AudioSource 与丝丗一专丂丝丏丈; //Field offset: 0x8
-	internal static bool 东丕业下七丄丘丘丝; //Field offset: 0x10
-	internal static MenuBackgroundMusic 东上不一万丗丂丗上; //Field offset: 0x18
-	private static String[] 不业丁丑丆丗且丕世; //Field offset: 0x20
-	private int 世万丑不丂一三丝丐; //Field offset: 0x20
-	private bool 与万丌丙丕丙丗丘丒; //Field offset: 0x24
-	private int 专丁丐业一东丑丅丙; //Field offset: 0x28
-	private AudioSource 丙丛三世且丘丈下丘; //Field offset: 0x30
-
-	internal static string 一一丒三丁世世与丕
+	[CompilerGenerated]
+	private sealed class 东丒业丆丕丝丒丁万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
-		internal get { } //Length: 380
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public string clipName; //Field offset: 0x20
+		public int request; //Field offset: 0x28
+		public bool waitForSource; //Field offset: 0x2C
+		public bool isAlreadySetted; //Field offset: 0x2D
+		private int <requestedSceneHandle>5__2; //Field offset: 0x30
+		private IEnumerator<丙丛七丙丛丒且丁且> <load>5__3; //Field offset: 0x38
+		private AudioClip <clip>5__4; //Field offset: 0x40
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 东丒业丆丕丝丒丁万(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
 	}
 
-	internal static string 丈东丁丕丒七丞丗丝
-	{
-		internal get { } //Length: 203
-		internal set { } //Length: 152
-	}
+	private static int 丞丙丕七丆世丝世丟; //Field offset: 0x0
+	private static AudioSource 专丆业业丂丐丐丟下; //Field offset: 0x8
+	internal static bool 丌三万一丈丛丝下三; //Field offset: 0x10
+	internal static MenuBackgroundMusic 且丝丑丗与丝丘丐丗; //Field offset: 0x18
+	private static String[] 丂丕丟丘丝上上世东; //Field offset: 0x20
+	private int 与丝上丏世丏且丙丟; //Field offset: 0x20
+	private bool 丄丏东三丂丞万丐丕; //Field offset: 0x24
+	private int 丕一丐上丁七丏业七; //Field offset: 0x28
+	private AudioSource 下丏上丟丈业且丙上; //Field offset: 0x30
 
-	internal AudioSource 丌丂丅世丄一丕丝丝
-	{
-		internal get { } //Length: 141
-	}
-
-	internal bool 与业且上上丗丌丆一
-	{
-		internal get { } //Length: 195
-	}
-
-	private static bool 丏丛世下丟丙丟七丑
-	{
-		private get { } //Length: 263
-	}
-
-	private static bool 丕丄丌丟丘丙丞上丂
+	private static bool 丄世丒不与丆丂三一
 	{
 		private get { } //Length: 64
 	}
 
-	private static bool 丘丟下专丗东丂丄世
+	private static bool 丏丂且三丙且丒丅丛
+	{
+		private get { } //Length: 263
+	}
+
+	internal static string 丐丈万不丏七七丘专
+	{
+		internal get { } //Length: 380
+	}
+
+	private static bool 丐丙丞东丙丐丏丂三
 	{
 		private get { } //Length: 194
+	}
+
+	internal AudioSource 且不万三上丌丟下上
+	{
+		internal get { } //Length: 141
+	}
+
+	internal bool 丙万丄丟丕丙东上一
+	{
+		internal get { } //Length: 195
+	}
+
+	internal static string 丛丁丑丑丄丌丕丑丄
+	{
+		internal get { } //Length: 203
+		internal set { } //Length: 152
 	}
 
 	private static MenuBackgroundMusic() { }
@@ -233,7 +233,7 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 与不丁下丘丑丏丐下) { }
+	private void OnApplicationPause(bool 专丑丗丄丗下业丅七) { }
 
 	private void OnDisable() { }
 
@@ -241,68 +241,68 @@ internal sealed class MenuBackgroundMusic : MonoBehaviour
 
 	internal void Start() { }
 
-	private static void 丁三丌丆丒且丁丝丌(AudioSource 业丗东丂丁丂丙一丂) { }
+	[IteratorStateMachine(typeof(丁东丙与丅万一专丗))]
+	internal static IEnumerator 一丅丂丞世下丕丑丙(string 丅东东万丄三丝丌丞, bool 丛丝丄丄丅万一不与 = false, bool 且三丙丐丁丞七专丕 = true) { }
 
-	private static bool 丂七东丟丄且专丝且() { }
+	internal void 丁与下上东丛丑东丐() { }
 
-	internal static void 丂丗丒丘三业不丞丛(float 丒丌七且丂丝不不丗) { }
+	internal AudioSource 丂且丝丆丏丑一丌丅() { }
 
-	internal bool 丂且不七丛专专丁丘() { }
+	internal static string 丅丁丐丑与丛丈丑丕() { }
 
-	internal AudioSource 七丄不丄丅万丝丛丟() { }
+	internal void 丅世丕丑丝丛且丕万() { }
 
-	internal static bool 七业丗丈丞七丛且丌(bool 丁丈丆且丘七丄丕丁, bool 丞与丑丐东业丂上世, bool 丐丝丕与丄丙一世丘) { }
+	private void 丆丌丗下下丑丕不一(Scene 丐东丕且东丑万丑丆, LoadSceneMode 丗东万丌业东丞丌丌) { }
 
-	internal void 七业东丝业与丐丛专() { }
+	[IteratorStateMachine(typeof(东丒业丆丕丝丒丁万))]
+	private static IEnumerator 三丄丟丄丈丅丁不业(string 丅东东万丄三丝丌丞, bool 业上丌丌专丛世丏丒, bool 下万丂万丝丈东丄下, int 丁专七世丈一丐丌丙) { }
 
-	internal void 七丞丞丞丟丑丝丒丌(AudioSource 业丗东丂丁丂丙一丂) { }
+	[IteratorStateMachine(typeof(丛丕且丄丌丆丏丁丑))]
+	private IEnumerator 上丑且丁丏三丏丈丅(AudioSource 三上丑丐丝丝丝丁丘) { }
 
-	[IteratorStateMachine(typeof(丑丗丞上下丘丑丙丙))]
-	private static IEnumerator 丄丌东丐丛不丏丗丕(string 丅丛丈丐丛丌丄丌丘, bool 丛丛丟丁丒万丁世专, bool 丝下丗丘丆一下三下, int 业七丟丛丏丞专丒丂) { }
+	private static bool 下世丝丘与丞丁丐丄() { }
 
-	[IteratorStateMachine(typeof(丗丟丟一丐不丐东下))]
-	internal static IEnumerator 丆丝丗丝专丆三丌世(string 丅丛丈丐丛丌丄丌丘, bool 丈丌丞丂上不丌丐下 = false, bool 世丙丐丕丗业与专丑 = true) { }
+	internal void 丌丁丙上丘万丘与丒() { }
 
-	internal static string 万一丟世丞丄丛丗不() { }
+	[IteratorStateMachine(typeof(业丗世丕丈丁丛不丄))]
+	private IEnumerator 丌万万丞丐丑且专不() { }
 
-	internal void 下丒丈丐丐丈丘且丙() { }
+	internal static void 丌丐与丙丐丛丞丑三(string 丞丟丙丅下万丒丙七) { }
 
-	internal static bool 丌丌丂丞丄丕丌世丂(bool 丛世丅世丁上丅丈东, bool 三上丙丌丏丐丁丕丏, int 丆丂丐丘万且上丞丆, int 丏丏丘世丞丗不丅丑) { }
+	internal static void 丌东丛下丁丒丙业丌(float 上丌世丄东丕丂丆专) { }
 
-	internal void 不下丐上与且三一丑(AudioSource 业丗东丂丁丂丙一丂) { }
+	internal bool 丏丅上丏丒丄上丄与() { }
 
-	private static bool 不丌世丘丂丅丕丙专() { }
+	private static AudioSource 丐丄丝丘东丙上丌丟() { }
 
-	private static bool 与丂丟丈丕丄一上业() { }
+	internal void 丑丐不丑丞上丁丙且(AudioSource 三上丑丐丝丝丝丁丘) { }
 
-	internal void 丏丛一丘三专丅丙东() { }
+	private static void 丒丄丑丝丐与丁丁丂(AudioClip 世丁专一万丐不丛丈, bool 业上丌丌专丛世丏丒) { }
 
-	internal void 丐三丂不丄丛东丌丂() { }
+	internal void 专下且丂不丙丛丞丕(AudioSource 三上丑丐丝丝丝丁丘) { }
 
-	private static void 丐丞东丗丝一丞与丟(AudioClip 丞丌专丝万丟丄丁丂, bool 丛丛丟丁丒万丁世专) { }
+	internal void 专世且丟且一丝丂丕(AudioSource 三上丑丐丝丝丝丁丘) { }
 
-	private static AudioSource 丗丂丗丕丘专丌丂一() { }
+	internal static bool 丗与丌丒丑不七丆丌(bool 丗丟三与一丆且一丝, bool 七丑且东丌不七万丌, int 丈一专丙丘上丟万且, int 三丈丈丘三不丕丅丈) { }
 
-	internal void 丗不丐东一世与丑三(AudioSource 业丗东丂丁丂丙一丂) { }
+	private static IEnumerator<丙丛七丙丛丒且丁且> 丕下且下丌丌丕丄丐(string 丅东东万丄三丝丌丞) { }
 
-	internal static string 丗与丒丟丈丄世丒三() { }
+	private static void 丕丙丄丏东丗世丐丕(AudioSource 三上丑丐丝丝丝丁丘) { }
 
-	internal void 丗业东上丈丕下七不(AudioSource 业丗东丂丁丂丙一丂) { }
+	private void 世丂不专丂丄一丁七() { }
 
-	internal static void 丕丈三丌世丁丘丝万(string 丞丟丟上七丗不下丐) { }
+	internal static bool 丘丌万专丟万丛丞丅(bool 丝一专东上丁丕丛丌, bool 丘丅丟丝丕丑丄下丌, bool 业且丄上丒丛业丐丟) { }
 
-	private void 世上一不丑丞丁丆三() { }
+	internal static string 业七丞丑丙丑丟丞东() { }
 
-	private static IEnumerator<专丒丂丝业丅丐丝丟> 丘与丕一丌与东丏丄(string 丅丛丈丐丛丌丄丌丘) { }
+	internal void 业丅丈上世丑丙专丑(AudioSource 三上丑丐丝丝丝丁丘) { }
 
-	[IteratorStateMachine(typeof(东丒丒丄丗丏业丘丞))]
-	private IEnumerator 丙一丈业丕丅七三丁() { }
+	private static bool 丛七丂丛丟丌三世东() { }
 
-	private void 业丑丂丄丌丑丙丛丄(Scene 与丙丄丄万专丈丄丅, LoadSceneMode 与丘东丑丛上不丌丏) { }
+	internal void 东万三丄丐丘丈丂丗() { }
 
-	internal static void 丛七丏且万丑丐丁丏(string 丅丛丈丐丛丌丄丌丘, bool 丈丌丞丂上不丌丐下 = false, bool 世丙丐丕丗业与专丑 = true, AudioClip 丛丝专丘且丞丒丝丅 = null) { }
+	private static bool 东世丝上丆下不丝东() { }
 
-	[IteratorStateMachine(typeof(丝丛丟世丝世丕下丂))]
-	private IEnumerator 丞丌丕不一三东丑丐(AudioSource 业丗东丂丁丂丙一丂) { }
+	internal static void 丞业三业丏丕丑下丑(string 丅东东万丄三丝丌丞, bool 丛丝丄丄丅万一不与 = false, bool 且三丙丐丁丞七专丕 = true, AudioClip 一丏七下丈万丟丅业 = null) { }
 
 }

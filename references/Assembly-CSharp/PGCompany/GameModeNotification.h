@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "GameModeNotification"sv, "internal sealed class GameModeNotification : GuiNotification"sv, ""sv, 3, -1},
     {"PGCompany.GameModeNotification"sv, "field"sv, "_place"sv, "private string _place; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
     {"PGCompany.GameModeNotification"sv, "method"sv, "GameModeNotification"sv, "public GameModeNotification() { }"sv, ""sv, 8, -1},
-    {"PGCompany.GameModeNotification"sv, "method"sv, "不不上丌下专丗业下"sv, "protected virtual 丘丌丟丁丂丗丏且不 不不上丌下专丗业下(丘丌丟丁丂丗丏且不 丂三上丅丛丁丂且丏) { }"sv, ""sv, 10, -1},
-    {"PGCompany.GameModeNotification"sv, "method"sv, "丒东丈世丅丟不丙专"sv, "protected virtual void 丒东丈世丅丟不丙专() { }"sv, ""sv, 12, -1},
-    {"PGCompany.GameModeNotification"sv, "method"sv, "专丐丐丄丞七丌丟丌"sv, "internal void 专丐丐丄丞七丌丟丌(string 三三三丛丒丂丙丟丒) { }"sv, ""sv, 14, -1},
+    {"PGCompany.GameModeNotification"sv, "method"sv, "上丗丕与丕万丐与上"sv, "internal void 上丗丕与丕万丐与上(string 下丁专七丏东不世世) { }"sv, ""sv, 10, -1},
+    {"PGCompany.GameModeNotification"sv, "method"sv, "丑丝且丟且丄丙丙丏"sv, "protected virtual void 丑丝且丟且丄丙丙丏() { }"sv, ""sv, 12, -1},
+    {"PGCompany.GameModeNotification"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -3,7 +3,7 @@
 public class EggInfoController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈七丏丕丌丒丏上丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上世与专一丕万丒丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ public class EggInfoController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈七丏丕丌丒丏上丘(int <>1__state) { }
+		public 上世与专一丕万丒丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -59,7 +59,7 @@ public class EggInfoController : MonoBehaviour
 	private GameObject glowEffect; //Field offset: 0x60
 	[SerializeField]
 	private UIButton hatchButton; //Field offset: 0x68
-	private EggIncubator3dController 丘一丙丙丐下不丘丌; //Field offset: 0x70
+	private EggIncubator3dController 丞丗三且七丟丕丒丝; //Field offset: 0x70
 	[SerializeField]
 	private UIButton speedUpButton; //Field offset: 0x78
 	[SerializeField]
@@ -85,15 +85,15 @@ public class EggInfoController : MonoBehaviour
 
 	public void StartEgg() { }
 
-	private void 丄丐丐丗七一丝丛丌() { }
+	private void 不丈丞下万业丆专一() { }
 
-	private void 丅一丁一丒丂丕丗丒() { }
+	private void 与三三丌丏七丕丘万() { }
 
-	[IteratorStateMachine(typeof(丈七丏丕丌丒丏上丘))]
-	private IEnumerator 上专世丕丄专且丌丄() { }
+	private void 专三丘且丌丝丈上丟() { }
 
-	private void 丏丈丅业丘丝丌世万() { }
+	private void 丕万万丘丈东世三丐() { }
 
-	private void 丛且丁万丝与一丛七() { }
+	[IteratorStateMachine(typeof(上世与专一丕万丒丕))]
+	private IEnumerator 丘丈丟丒世业下丏丙() { }
 
 }

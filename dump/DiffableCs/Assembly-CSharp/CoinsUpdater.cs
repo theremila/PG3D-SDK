@@ -3,7 +3,7 @@
 internal sealed class CoinsUpdater : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈丌下不丈一且世丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丂专丅七丌七丆东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class CoinsUpdater : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈丌下不丈一且世丞(int <>1__state) { }
+		public 丈丂专丅七丌七丆东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class CoinsUpdater : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丑不三且丌丈下丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专且丆不丕丁丁世七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -61,7 +61,7 @@ internal sealed class CoinsUpdater : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟丑不三且丌丈下丄(int <>1__state) { }
+		public 专且丆不丕丁丁世七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -79,17 +79,17 @@ internal sealed class CoinsUpdater : MonoBehaviour
 
 	}
 
-	internal static readonly string 丗与七丗下丐东丕丟; //Field offset: 0x0
-	private UILabel 丟丙丟丕世丐业丘丐; //Field offset: 0x20
-	private string 丄丘三丂丅三丏丑丐; //Field offset: 0x28
-	private bool 丂丂丏万丐丟且丐业; //Field offset: 0x30
+	internal static readonly string 丐丙丅上丞与丝丈丘; //Field offset: 0x0
+	private UILabel 业丄丅下丕丄丟丈业; //Field offset: 0x20
+	private string 丐七丅不且世丒丗丆; //Field offset: 0x28
+	private bool 七丏丏丐丘丘丕丙丗; //Field offset: 0x30
 
 	private static CoinsUpdater() { }
 
 	public CoinsUpdater() { }
 
-	[IteratorStateMachine(typeof(丟丑不三且丌丈下丄))]
-	public IEnumerator MyWaitForSeconds(float 业丑丈丑专万万丛丕) { }
+	[IteratorStateMachine(typeof(专且丆不丕丁丁世七))]
+	public IEnumerator MyWaitForSeconds(float 丏一且世不丟三丒东) { }
 
 	private void OnDestroy() { }
 
@@ -99,11 +99,11 @@ internal sealed class CoinsUpdater : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丂丞丕丅丅丆丐业万(string 丞东丙丄丑丈专丝丆, int 且丌丑丟丟一世不丙) { }
+	private void 丅丐丞丕丐丂丝丏丟(string 丕丑丂丛业丅东丐丙, int 丗丟世下不不丂丄丁) { }
 
-	[IteratorStateMachine(typeof(丈丌下不丈一且世丞))]
-	private IEnumerator 不丐东丌丏与丏丟三() { }
+	private void 不丈世世丈世东三不() { }
 
-	private void 与丏丙丌三与丄丙且() { }
+	[IteratorStateMachine(typeof(丈丂专丅七丌七丆东))]
+	private IEnumerator 世丒业且三丁丕丛万() { }
 
 }

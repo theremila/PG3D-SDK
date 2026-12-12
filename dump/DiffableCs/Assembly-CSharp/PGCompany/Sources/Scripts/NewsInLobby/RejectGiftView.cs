@@ -2,9 +2,9 @@ namespace PGCompany.Sources.Scripts.NewsInLobby;
 
 internal sealed class RejectGiftView : PGBehaviour
 {
-	private 丏丘丑一三万上且专 丆丒七丗丘丁丂不专; //Field offset: 0x50
-	private 丆上丏丐一丈丆丈东 丟下业且丏一丛丒丂; //Field offset: 0x58
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x60
+	private 不丅丏万万丘一丅丑 丂丝丂丈丕丁与不丅; //Field offset: 0x50
+	private 不业丐丌一不丛丏下 不丌东丅丒丁下且丁; //Field offset: 0x58
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x60
 	[SerializeField]
 	private UITexture _itemTexture; //Field offset: 0x68
 	[SerializeField]
@@ -27,18 +27,18 @@ internal sealed class RejectGiftView : PGBehaviour
 
 	public void U_Reject() { }
 
-	internal void 丈丂丗丙丆丘万下三(丏丘丑一三万上且专 丆且丙丙七丗丝丟丝, 丆上丏丐一丈丆丈东 丒东丌丘与丟东下且) { }
+	private void 丁丐业丒丕丈万丆丏() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丄丄丏万丌东万丈丏() { }
 
-	private void 三丕丒业丁东专丝万() { }
+	private void 丄世丕丑三丄丈丈上() { }
 
-	private void 三业专丄专丙三丘世() { }
+	internal void 上上与丛专丏丒丆业(不丅丏万万丘一丅丑 东丒东丟丏一丂一下, 不业丐丌一不丛丏下 丞丘上丐丘丘丁丛专) { }
 
-	private void 与丕丗且万丅丐下丅() { }
+	private void 上丕七丕丛业不丙丗() { }
 
-	private void 丛丙下一与不丝丛世() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丞丒不业丅丛丞丛丗() { }
+	private void 丞丆丙丆丟丅丌业丗() { }
 
 }

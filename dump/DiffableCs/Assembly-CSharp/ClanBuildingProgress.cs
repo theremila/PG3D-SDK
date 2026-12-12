@@ -2,7 +2,7 @@
 
 internal sealed class ClanBuildingProgress : PGBehaviour
 {
-	internal enum 丛一万丒丕丏丅丐且 : int
+	internal enum 东丘丁专丄上业丐上 : int
 	{
 		None = 0,
 		Normal = 1,
@@ -28,9 +28,9 @@ internal sealed class ClanBuildingProgress : PGBehaviour
 	private GameObject tankIcon; //Field offset: 0x88
 	[SerializeField]
 	private GameObject devUI; //Field offset: 0x90
-	private 丛一万丒丕丏丅丐且 不三万不七丕丒丟丂; //Field offset: 0x98
-	private 丛一万丒丕丏丅丐且 丌丄丛丘丛一下世三; //Field offset: 0x9C
-	internal 丂丑丒业七丆上不专 丆东且且丘丏世世专; //Field offset: 0xA0
+	private 东丘丁专丄上业丐上 丌东丗丘丆东与一丂; //Field offset: 0x98
+	private 东丘丁专丄上业丐上 七丄丐丏东丐且且丆; //Field offset: 0x9C
+	internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0xA0
 
 	public ClanBuildingProgress() { }
 
@@ -44,20 +44,20 @@ internal sealed class ClanBuildingProgress : PGBehaviour
 
 	public void U_ShowInfo() { }
 
-	private 丛一万丒丕丏丅丐且 一万丄丒丙丕丟丏丞() { }
+	private 东丘丁专丄上业丐上 万七下上丐且不丆丕() { }
 
-	private void 丅丌一丐七不下三丘(int 丟丛丙丏丅丗丗丘丝) { }
+	private void 与丆丕丘专下丄且丒(int 丝丗一丞丛业丗丅丐) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丑丂丅丐七下丈丕丁() { }
 
-	private void 专一丘丙丞丘丕丝丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 世丆一下东且一丒一() { }
+	private void 专丏三丈下丁一七丛() { }
 
-	internal void 丙一丈丞上万丑业丝(丂丑丒业七丆上不专 专丅丗丟七丟丆丐丟) { }
+	private void 丕丈与下丑丆丂三丐() { }
 
-	private void 丛世丗丅丘丑与丒与() { }
+	internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丑丞丟丕且业与丄丁) { }
 
-	private void 丟丘丟丅丝丏丛丄丛() { }
+	private void 世下丏丈丁丏丆一三() { }
 
 }

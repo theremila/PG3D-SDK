@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"RespawnWindowEquipmentItem"sv, "field"sv, "clanBackground"sv, "private GameObject clanBackground; //Field offset: 0x38"sv, "[Header(\"Maybe null\")] [SerializeField]"sv, 11, 56},
     {"RespawnWindowEquipmentItem"sv, "field"sv, "modules"sv, "internal WeaponToggleModulesUI modules; //Field offset: 0x40"sv, "[Header(\"Maybe null\")] [SerializeField]"sv, 14, 64},
     {"RespawnWindowEquipmentItem"sv, "field"sv, "itemTag"sv, "public string itemTag; //Field offset: 0x48"sv, ""sv, 15, 72},
-    {"RespawnWindowEquipmentItem"sv, "property"sv, "丟丙丞丏丙丅丏东业"sv, "internal UIBasicSprite 丟丙丞丏丙丅丏东业"sv, ""sv, 17, -1},
-    {"RespawnWindowEquipmentItem.丟丙丞丏丙丅丏东业"sv, "accessor"sv, "get"sv, "internal get { } //Length: 107"sv, ""sv, 19, -1},
+    {"RespawnWindowEquipmentItem"sv, "property"sv, "专丐不万丞专丐上专"sv, "internal UIBasicSprite 专丐不万丞专丐上专"sv, ""sv, 17, -1},
+    {"RespawnWindowEquipmentItem.专丐不万丞专丐上专"sv, "accessor"sv, "get"sv, "internal get { } //Length: 107"sv, ""sv, 19, -1},
     {"RespawnWindowEquipmentItem"sv, "method"sv, "RespawnWindowEquipmentItem"sv, "public RespawnWindowEquipmentItem() { }"sv, ""sv, 22, -1},
     {"RespawnWindowEquipmentItem"sv, "method"sv, "ResetImage"sv, "public void ResetImage() { }"sv, ""sv, 24, -1},
-    {"RespawnWindowEquipmentItem"sv, "method"sv, "SetItemTag"sv, "public void SetItemTag(string 丕丅专丒丗丘七丑三, int 丕丈丞丐丆丙丛丁专) { }"sv, ""sv, 26, -1},
-    {"RespawnWindowEquipmentItem"sv, "method"sv, "丈上下丞丈丗丁丒丈"sv, "private static bool 丈上下丞丈丗丁丒丈(string 丕丅专丒丗丘七丑三) { }"sv, ""sv, 28, -1},
-    {"RespawnWindowEquipmentItem"sv, "method"sv, "丐且丘丟丒丂丟丐丏"sv, "internal UIBasicSprite 丐且丘丟丒丂丟丐丏() { }"sv, ""sv, 30, -1},
+    {"RespawnWindowEquipmentItem"sv, "method"sv, "SetItemTag"sv, "public void SetItemTag(string 丙不业世丁丝丒丟下, int 丌世丄上丅丐上丛丑) { }"sv, ""sv, 26, -1},
+    {"RespawnWindowEquipmentItem"sv, "method"sv, "丐丏上丝丏不丟丄丌"sv, "private static bool 丐丏上丝丏不丟丄丌(string 丙不业世丁丝丒丟下) { }"sv, ""sv, 28, -1},
+    {"RespawnWindowEquipmentItem"sv, "method"sv, "丘丅丒丌丟三丟上一"sv, "internal UIBasicSprite 丘丅丒丌丟三丟上一() { }"sv, ""sv, 30, -1},
 }};
 }

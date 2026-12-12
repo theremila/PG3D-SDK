@@ -6,10 +6,10 @@ public sealed class LikeButtonHandler : PGBehaviour
 	internal List<LikeTextureByType> likeTypesTexture; //Field offset: 0x50
 	[SerializeField]
 	internal ButtonHandler button; //Field offset: 0x58
-	private string 丞丘下三丗且七丄丏; //Field offset: 0x60
-	private 下东下东丌丆世一丄 丂万丕不丟业东丟上; //Field offset: 0x68
-	private bool 丁万下不丑丑不丈丒; //Field offset: 0x6C
-	private bool 丙丙下丑丗一下丟丙; //Field offset: 0x6D
+	private string 丙丁丆专丘丆与丌上; //Field offset: 0x60
+	private 丙下且东万下与且万 下丛三业且丈世丝丁; //Field offset: 0x68
+	private bool 业世且专丑丟丅丒丘; //Field offset: 0x6C
+	private bool 专业丂东丗丄万丟丌; //Field offset: 0x6D
 
 	public LikeButtonHandler() { }
 
@@ -17,15 +17,15 @@ public sealed class LikeButtonHandler : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 万丑万丅丝丘丅丅一(下东下东丌丆世一丄 丗下丌不下丌丞东丝) { }
-
-	private void 三丛上且丏丐与丞丕(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
 	[CompilerGenerated]
-	private void 下不丟丟且丗万与丁(LikeTextureByType 丈丞丗丞丞丂世丆丒) { }
+	private void 丂三丐丛业七一上且(LikeTextureByType 丛丟丆丅丆丞丟丗丁) { }
 
-	private void 世丆专丑丞丁丐丆与(string 丟丝万丏丟丑丈丗业, 下东下东丌丆世一丄 丗下丌不下丌丞东丝) { }
+	internal void 世丅专与且万丌丗七(string 丙丁丆专丘丆与丌上, string 上丗一丄三一丂三丐, 丙下且东万下与且万 丒与丌专丏丟丄丞丅, bool 业世且专丑丟丅丒丘) { }
 
-	internal void 丙一丈丞上万丑业丝(string 丞丘下三丗且七丄丏, string 丑丏丝丛丌东丄丛丁, 下东下东丌丆世一丄 丗下丌不下丌丞东丝, bool 丁万下不丑丑不丈丒) { }
+	private void 丘丞丙不不专一丄丕(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丙丌丕上丞万七丆下(string 三丄丛丛丌丂三丂丏, 丙下且东万下与且万 丒与丌专丏丟丄丞丅) { }
+
+	private void 东下专丙三丆丙与下(丙下且东万下与且万 丒与丌专丏丟丄丞丅) { }
 
 }

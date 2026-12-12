@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BallisticBulletsController.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "BallisticBulletsController"sv, "internal class BallisticBulletsController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BallisticBulletsController"sv, "field"sv, "下万丝丛业丁一丕丁"sv, "private static BallisticBulletsController 下万丝丛业丁一丕丁; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BallisticBulletsController"sv, "field"sv, "上业三三专丝世业世"sv, "private static BallisticBulletsController 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"BallisticBulletsController"sv, "field"sv, "bulletPrefab"sv, "private GameObject bulletPrefab; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
-    {"BallisticBulletsController"sv, "field"sv, "丌一丟一三七丕丞一"sv, "private List<BallisticBullet> 丌一丟一三七丕丞一; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"BallisticBulletsController"sv, "field"sv, "丑一丘东丞丐一丝丐"sv, "private int 丑一丘东丞丐一丝丐; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"BallisticBulletsController"sv, "field"sv, "丗不丄七丆丐丞且一"sv, "private List<BallisticBullet> 丗不丄七丆丐丞且一; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"BallisticBulletsController"sv, "field"sv, "东丁三丈丛丕丏一且"sv, "private int 东丁三丈丛丕丏一且; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"BallisticBulletsController"sv, "method"sv, "BallisticBulletsController"sv, "public BallisticBulletsController() { }"sv, ""sv, 11, -1},
     {"BallisticBulletsController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
-    {"BallisticBulletsController"sv, "method"sv, "CreateBullet"sv, "public static void CreateBullet(丈三丂专丕上丟丄三 丕一丟丞三丈丟一丘, Vector3 世丛丈丐业三丅七丐, Vector3 世丘丆七且丕与丈且, Vector3 东不丘丌丈丗一丐与, bool 不丌丒丙一丕丈专丆, RaycastHit 丈丅丟丛与一与不丝) { }"sv, ""sv, 15, -1},
+    {"BallisticBulletsController"sv, "method"sv, "CreateBullet"sv, "public static void CreateBullet(丅丝丂丑丄丈世丂丌 一世丐丟丄丝东丟丛, Vector3 三丞与丘丐丌下世上, Vector3 专丄丝丕丑专丐下丟, Vector3 丙丟丌丕丄丙丗不不, bool 丐丙丙丄下万上丟丕, RaycastHit 丗上一丁业丈上丞丛) { }"sv, ""sv, 15, -1},
     {"BallisticBulletsController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 17, -1},
-    {"BallisticBulletsController"sv, "method"sv, "且业丘丝专丌且丕下"sv, "private void 且业丘丝专丌且丕下(丈三丂专丕上丟丄三 丕一丟丞三丈丟一丘, Vector3 世丛丈丐业三丅七丐, Vector3 世丘丆七且丕与丈且, Vector3 东不丘丌丈丗一丐与, bool 不丌丒丙一丕丈专丆, RaycastHit 丈丅丟丛与一与不丝) { }"sv, ""sv, 19, -1},
+    {"BallisticBulletsController"sv, "method"sv, "万丙丛丒丛丞丈七丕"sv, "private void 万丙丛丒丛丞丈七丕(丅丝丂丑丄丈世丂丌 一世丐丟丄丝东丟丛, Vector3 三丞与丘丐丌下世上, Vector3 专丄丝丕丑专丐下丟, Vector3 丙丟丌丕丄丙丗不不, bool 丐丙丙丄下万上丟丕, RaycastHit 丗上一丁业丈上丞丛) { }"sv, ""sv, 19, -1},
 }};
 }

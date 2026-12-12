@@ -4,7 +4,7 @@ namespace Rilisoft;
 public class DirectionPointer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈业一一专且且与丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丛丏东上丟不丂丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class DirectionPointer : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈业一一专且且与丗(int <>1__state) { }
+		public 不丛丏东上丟不丂丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,21 +43,26 @@ public class DirectionPointer : MonoBehaviour
 	}
 
 	[SerializeField]
-	private 丕丆专丞丐丏丘丏丞 _forPointerType; //Field offset: 0x20
+	private 丆三丄三丌下丑世丏 _forPointerType; //Field offset: 0x20
 	[Range(0, 3)]
 	[SerializeField]
 	private float _hideTime; //Field offset: 0x24
-	private UIWidget 丛丌下世七业丁下丁; //Field offset: 0x28
+	private UIWidget 七丒一不丒丒丙丘业; //Field offset: 0x28
 	public bool OutOfRange; //Field offset: 0x30
 	[CompilerGenerated]
-	private DirectionViewerTarget <丅丌丒专万下上丁丌>k__BackingField; //Field offset: 0x38
+	private DirectionViewerTarget <丒丙丏丛丂丘丌万业>k__BackingField; //Field offset: 0x38
 
-	public bool 丂丞万不丟丂下丂丆
+	public 丆三丄三丌下丑世丏 丆丄东丞丑业丝专东
+	{
+		 get { } //Length: 4
+	}
+
+	public bool 且业丆丂丁上不七下
 	{
 		 get { } //Length: 80
 	}
 
-	public private DirectionViewerTarget 上丟丐且丛丕不丁东
+	public private DirectionViewerTarget 丙丒丒丗与万且万丌
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -65,19 +70,14 @@ public class DirectionPointer : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	private UIWidget 且不丂万丕一丌丐丕
+	private UIWidget 丛且丞七丈丑七东业
 	{
 		private get { } //Length: 141
 	}
 
-	public 丕丆专丞丐丏丘丏丞 丝丈世下丟业丝丅东
-	{
-		 get { } //Length: 4
-	}
-
 	public DirectionPointer() { }
 
-	public 丕丆专丞丐丏丘丏丞 get_ForPointerType() { }
+	public 丆三丄三丌下丑世丏 get_ForPointerType() { }
 
 	public bool get_IsInited() { }
 
@@ -88,14 +88,14 @@ public class DirectionPointer : MonoBehaviour
 
 	public void TurnOff() { }
 
-	public void TurnOn(DirectionViewerTarget 下丕一丏丘丗丂丞丕) { }
+	public void TurnOn(DirectionViewerTarget 丏丁丒下业丕丑丒丈) { }
+
+	private UIWidget 丁专丅专丌专业与丛() { }
+
+	[IteratorStateMachine(typeof(不丛丏东上丟不丂丙))]
+	private IEnumerator 丁专世丐丑丟丛丞世() { }
 
 	[CompilerGenerated]
-	private void 丅丗丌丒且下丐丂上(DirectionViewerTarget 丞丟丟上七丗不下丐) { }
-
-	[IteratorStateMachine(typeof(丈业一一专且且与丗))]
-	private IEnumerator 下丛丐丞且七丕下丆() { }
-
-	private UIWidget 丏丁专专丟丈丆丛丌() { }
+	private void 丕东丅世丏丒万丌东(DirectionViewerTarget 丞丟丙丅下万丒丙七) { }
 
 }

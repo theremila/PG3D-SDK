@@ -13,44 +13,44 @@ public class InAppBonusLobbyButtonCollectionManager : MonoBehaviour
 
 		public <>c() { }
 
-		internal object 专丐丝一丈丗东三不(Dictionary<String, Object> d) { }
+		internal object 丄丞丕东丛东丆丒丐(Dictionary<String, Object> d) { }
 
-		internal object 丗丌丝与丆一一丒丅(Dictionary<String, Object> d) { }
+		internal object 且丘丆丆丝丈丑丒七(Dictionary<String, Object> d) { }
 
 	}
 
-	private InAppBonusLobbyButtonView 丄丝丕上丁一丞丂丒; //Field offset: 0x20
-	private List<Dictionary`2<String, Object>> 丄丞丂丕三丕丅东丞; //Field offset: 0x28
-	private Dictionary<String, Object> 业丌万丛业七丌下三; //Field offset: 0x30
-	private float 丛丅三不丂七丄丕三; //Field offset: 0x38
+	private InAppBonusLobbyButtonView 丝三丏丞东与且三丏; //Field offset: 0x20
+	private List<Dictionary`2<String, Object>> 丅丅丏丆丁与丝上丕; //Field offset: 0x28
+	private Dictionary<String, Object> 一不丏丏丙丌丆丆丒; //Field offset: 0x30
+	private float 丁丟上丛丑丄丗丁不; //Field offset: 0x38
 	public float ChangeDelay; //Field offset: 0x3C
-	private float 专丙丗专一丅东世万; //Field offset: 0x40
+	private float 七丂三丆丙丁丈丐丌; //Field offset: 0x40
 
-	private InAppBonusLobbyButtonView 丄丒丏丙业丈丅丙且
+	private InAppBonusLobbyButtonView 丌且丏丈且东上丐不
 	{
 		private get { } //Length: 141
 	}
 
 	public InAppBonusLobbyButtonCollectionManager() { }
 
-	public void SetData(IEnumerable<Dictionary`2<String, Object>> 丗不专下丒丗丞丝丄) { }
+	public void SetData(IEnumerable<Dictionary`2<String, Object>> 上丗丝万七丅丏万且) { }
 
 	public void ShowNext() { }
 
 	private void Update() { }
 
-	internal OfferModule 丂东不丙丛丙丝丁万() { }
+	private InAppBonusLobbyButtonView 丂三上丙丌丆丄丄与() { }
 
-	private int 丆丛丑丌丁丅丄丏专() { }
+	internal OfferModule 丌丄丁三与七丂不丁() { }
 
-	private bool 三业丁丄业丑丕丗丏(List<Dictionary`2<String, Object>> 丅且丗世丕丒丕业丆, List<Dictionary`2<String, Object>> 一丆丐丗丈丗丂一与) { }
+	private int 丌丆丐丒丁丕丘七丆() { }
 
-	private int 下丁下丞丂丁丆丌东() { }
+	private void 丏丁业三丕丏不东业() { }
 
-	private int 与丐丞丁丑三万丅业() { }
+	private bool 丛丏丈三业业丏万三(List<Dictionary`2<String, Object>> 一一业丏万三丟丆不, List<Dictionary`2<String, Object>> 丙丒丂丆丛专丟丟专) { }
 
-	private void 丗东业下不丈丆丄业() { }
+	private int 东三丝专与专万丙丒() { }
 
-	private InAppBonusLobbyButtonView 丛丂丆丆丕丌专丕丆() { }
+	private int 东丑丕七丂丒丅丅下() { }
 
 }

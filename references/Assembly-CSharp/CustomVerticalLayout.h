@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"CustomVerticalLayout"sv, "field"sv, "_spacing"sv, "private float _spacing; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"CustomVerticalLayout"sv, "method"sv, "CustomVerticalLayout"sv, "public CustomVerticalLayout() { }"sv, ""sv, 10, -1},
     {"CustomVerticalLayout"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
-    {"CustomVerticalLayout"sv, "method"sv, "东丈丝与下下东丝丐"sv, "private void 东丈丝与下下东丝丐() { }"sv, ""sv, 14, -1},
+    {"CustomVerticalLayout"sv, "method"sv, "丁三东丝上世丘丁丝"sv, "private void 丁三东丝上世丘丁丝() { }"sv, ""sv, 14, -1},
 }};
 }

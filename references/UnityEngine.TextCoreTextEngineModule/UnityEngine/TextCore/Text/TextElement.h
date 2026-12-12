@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"UnityEngine.TextCore.Text.TextElement.glyph"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 23, -1},
     {"UnityEngine.TextCore.Text.TextElement.glyph"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 24, -1},
     {"UnityEngine.TextCore.Text.TextElement"sv, "property"sv, "glyphIndex"sv, "public uint glyphIndex"sv, ""sv, 27, -1},
-    {"UnityEngine.TextCore.Text.TextElement.glyphIndex"sv, "accessor"sv, "get"sv, "get { } //Length: 3212"sv, ""sv, 29, -1},
+    {"UnityEngine.TextCore.Text.TextElement.glyphIndex"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 29, -1},
     {"UnityEngine.TextCore.Text.TextElement.glyphIndex"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 30, -1},
     {"UnityEngine.TextCore.Text.TextElement"sv, "property"sv, "scale"sv, "public float scale"sv, ""sv, 33, -1},
     {"UnityEngine.TextCore.Text.TextElement.scale"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 35, -1},

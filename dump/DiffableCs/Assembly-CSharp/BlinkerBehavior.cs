@@ -3,7 +3,7 @@
 internal sealed class BlinkerBehavior : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业丗丌上三丈七丄丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丘丆丗丆三丑丈万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class BlinkerBehavior : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业丗丌上三丈七丄丑(int <>1__state) { }
+		public 丕丘丆丗丆三丑丈万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,21 +49,21 @@ internal sealed class BlinkerBehavior : PGBehaviour
 	private float maxFrequency; //Field offset: 0x5C
 	[SerializeField]
 	private float timeToBlinkStart; //Field offset: 0x60
-	private float 上丆丗丙丐丘丅丄丈; //Field offset: 0x64
+	private float 丆丒丂上丌万丟丗丗; //Field offset: 0x64
 	public float frequency; //Field offset: 0x68
-	private Coroutine 丞丘丌丆丞丈下一专; //Field offset: 0x70
+	private Coroutine 业专丌丕丄世丂丅丁; //Field offset: 0x70
 
 	public BlinkerBehavior() { }
 
 	private void OnDestroy() { }
 
-	public void StartBlink(float 且丅世丛丂丄丏丈丙) { }
+	public void StartBlink(float 丄东丙专与不丅丆丕) { }
 
-	private void 三丆丁丒与下上丑丌() { }
+	private void 丅丐万丕丞丅丐世丕() { }
 
-	[IteratorStateMachine(typeof(业丗丌上三丈七丄丑))]
-	private IEnumerator 且丕丝与丕丞丙专丌(float 且丅世丛丂丄丏丈丙) { }
+	[IteratorStateMachine(typeof(丕丘丆丗丆三丑丈万))]
+	private IEnumerator 丐与丘丞丄丟业三且(float 丄东丙专与不丅丆丕) { }
 
-	private void 业丆丗丒三丌七万丏(float 丛一丑三一下丌世与) { }
+	private void 业下丆丈下专丟丞丑(float 专丈且七世丐不三丕) { }
 
 }

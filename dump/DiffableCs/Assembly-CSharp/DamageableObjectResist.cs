@@ -5,6 +5,6 @@ internal abstract class DamageableObjectResist : PGBehaviour
 
 	protected DamageableObjectResist() { }
 
-	internal abstract float 东专丘上丌丝丈与丁(东与一丈丄丅丒丟丁 丞专丌东世丄万与丑) { }
+	internal abstract float 丂三丒丌丝丈世丑丟(世一世丝三丅丗东丏 业丒不七丂丄丒丝丆) { }
 
 }

@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/QuestSigns.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "QuestSigns"sv, "public class QuestSigns"sv, ""sv, 3, -1},
-    {"QuestSigns"sv, "field"sv, "SignType"sv, "public 不丟丛一丕丌世丘丒 SignType; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"QuestSigns"sv, "field"sv, "SignType"sv, "public 丒万七丂且丆下丐丐 SignType; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"QuestSigns"sv, "field"sv, "WrongVfxPrefab"sv, "public GameObject WrongVfxPrefab; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"QuestSigns"sv, "field"sv, "CurrentVfxPrefab"sv, "public GameObject CurrentVfxPrefab; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"QuestSigns"sv, "field"sv, "PassedVfxPrefab"sv, "public GameObject PassedVfxPrefab; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"QuestSigns"sv, "field"sv, "DecalHolders"sv, "public List<MeshRenderer> DecalHolders; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"QuestSigns"sv, "field"sv, "_vfxList"sv, "private List<GameObject> _vfxList; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"QuestSigns"sv, "method"sv, "QuestSigns"sv, "public QuestSigns() { }"sv, ""sv, 12, -1},
-    {"QuestSigns"sv, "method"sv, "丅且一丙下不丏丄丐"sv, "public void 丅且一丙下不丏丄丐() { }"sv, ""sv, 14, -1},
-    {"QuestSigns"sv, "method"sv, "三丝不丛丄丂上丑丑"sv, "public void 三丝不丛丄丂上丑丑(MeshRenderer 三丝世与万丗丑不不) { }"sv, ""sv, 16, -1},
-    {"QuestSigns"sv, "method"sv, "丏下丛丂丝丆专东丗"sv, "private void 丏下丛丂丝丆专东丗() { }"sv, ""sv, 18, -1},
-    {"QuestSigns"sv, "method"sv, "专上丄与与不丈丞丐"sv, "public void 专上丄与与不丈丞丐() { }"sv, ""sv, 20, -1},
-    {"QuestSigns"sv, "method"sv, "丝下东业且丂丐丟丕"sv, "public void 丝下东业且丂丐丟丕() { }"sv, ""sv, 22, -1},
-    {"QuestSigns"sv, "method"sv, "丟七且万丟丘丟丘不"sv, "private void 丟七且万丟丘丟丘不(GameObject 东下丟丛丐丆丂丕丛) { }"sv, ""sv, 24, -1},
+    {"QuestSigns"sv, "method"sv, "丁丒业丈丂丆上丂东"sv, "public void 丁丒业丈丂丆上丂东() { }"sv, ""sv, 14, -1},
+    {"QuestSigns"sv, "method"sv, "三业丐世七丗且丒丛"sv, "public void 三业丐世七丗且丒丛() { }"sv, ""sv, 16, -1},
+    {"QuestSigns"sv, "method"sv, "丛业丐丘丂业三丗丌"sv, "public void 丛业丐丘丂业三丗丌(MeshRenderer 东一七东丛丆丏丒丛) { }"sv, ""sv, 18, -1},
+    {"QuestSigns"sv, "method"sv, "东丐世丞丏专丛万丄"sv, "private void 东丐世丞丏专丛万丄() { }"sv, ""sv, 20, -1},
+    {"QuestSigns"sv, "method"sv, "丝丙世专业丛丆东不"sv, "public void 丝丙世专业丛丆东不() { }"sv, ""sv, 22, -1},
+    {"QuestSigns"sv, "method"sv, "丞业丁不不丅东东上"sv, "private void 丞业丁不不丅东东上(GameObject 与七东三上专丈丐万) { }"sv, ""sv, 24, -1},
 }};
 }

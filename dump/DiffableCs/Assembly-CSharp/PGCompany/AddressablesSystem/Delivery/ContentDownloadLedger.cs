@@ -6,137 +6,137 @@ internal static class ContentDownloadLedger
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<KeyValuePair`2<String, 丏丅丗东丕丐专丙七>> <>9__53_0; //Field offset: 0x8
+		public static Comparison<KeyValuePair`2<String, 业与与丑丝丄丟万丞>> <>9__53_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal float 丈丘与下丟丟万丌丒() { }
+		internal bool 丗丗丄东丏七丐不与(string name, string hash) { }
 
-		internal int 与丞丝丞世与丑丒三(KeyValuePair<String, 丏丅丗东丕丐专丙七> a, KeyValuePair<String, 丏丅丗东丕丐专丙七> b) { }
+		internal int 丝万丄一丝丐七不丂(KeyValuePair<String, 业与与丑丝丄丟万丞> a, KeyValuePair<String, 业与与丑丝丄丟万丞> b) { }
 
-		internal bool 丝丛业丐丁丅丄丝专(string name, string hash) { }
+		internal float 丟一丟丟丄丕丛丝丑() { }
 
 	}
 
-	private sealed class 不不丕丕丐丌丅丗丁
+	private sealed class 万丛下世丏丗丒丕世
 	{
 		[CompilerGenerated]
-		private readonly UnityWebRequest <丛三丘丒丌不丂丒业>k__BackingField; //Field offset: 0x10
+		private readonly UnityWebRequest <下一丁万业丂丈不七>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private readonly string <下丑与丙丈世上且丟>k__BackingField; //Field offset: 0x18
+		private readonly string <丙丄丅丈丙三丞丕丗>k__BackingField; //Field offset: 0x18
 		[CompilerGenerated]
-		private readonly string <一上丆丗万丛七丑丒>k__BackingField; //Field offset: 0x20
+		private readonly string <不丒丑丞丅业东丘丕>k__BackingField; //Field offset: 0x20
 		[CompilerGenerated]
-		private readonly string <丗丈世东丕丟三丆丞>k__BackingField; //Field offset: 0x28
-		internal long 丐一丟万丂三丆七业; //Field offset: 0x30
-		internal long 三丝丕丈业丈丆丘上; //Field offset: 0x38
+		private readonly string <下丆丕不丏丗与丆东>k__BackingField; //Field offset: 0x28
+		internal long 丕一丅与丛丘丂丞丞; //Field offset: 0x30
+		internal long 丐七七丙丁丐丕与且; //Field offset: 0x38
 
-		internal string 一丂上丂丅丟丌世万
+		internal string 丁七且与一丏丒丒丘
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
 		}
 
-		internal UnityWebRequest 丐丛丁丌丛业丌丕万
+		internal string 丁丒丗上专丝一丟丏
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
 		}
 
-		internal string 世丘丙万丞丟七丁丑
+		internal UnityWebRequest 万丛丐丁三丛丁三三
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
 		}
 
-		internal string 丟丂丒丒七上丌下丟
+		internal string 丗丐丄上世丐丁丕专
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
 		}
 
-		internal 不不丕丕丐丌丅丗丁(UnityWebRequest 业七丟丛丏丞专丒丂, string 丐下丄丆丏世丁一一, string 一专世丘丏丘一丒上, string 三丑丈丒上丌丂丑七) { }
+		internal 万丛下世丏丗丒丕世(UnityWebRequest 丁专七世丈一丐丌丙, string 丞七专万丞丐一三丒, string 丘上丏丆丒丝丅丗丁, string 丂丛丙七且东丝丈丂) { }
 
 		[CompilerGenerated]
-		internal UnityWebRequest 丁一丏丝丙与丅丆一() { }
+		internal string 丄丌世丂业与与一丟() { }
 
 		[CompilerGenerated]
-		internal string 丗三业丐一丝下下与() { }
+		internal string 上不丘丞七业与丏万() { }
 
 		[CompilerGenerated]
-		internal string 丗丕与丞丒世丁丕丛() { }
+		internal UnityWebRequest 与与丈不丏丏三三丐() { }
 
 		[CompilerGenerated]
-		internal string 丕专万专下丑丌丁丂() { }
+		internal string 丘丐七丞世丕丕丝丄() { }
 
 	}
 
-	private sealed class 丏丅丗东丕丐专丙七
+	private sealed class 业与与丑丝丄丟万丞
 	{
-		internal long 丐一丟万丂三丆七业; //Field offset: 0x10
-		internal int 丟不七下丆丁丕丈丟; //Field offset: 0x18
+		internal long 丕一丅与丛丘丂丞丞; //Field offset: 0x10
+		internal int 上不丁与下丛丗三丕; //Field offset: 0x18
 
-		public 丏丅丗东丕丐专丙七() { }
+		public 业与与丑丝丄丟万丞() { }
 
 	}
 
-	internal const string 丅丕丈且丑丞专与丒; //Field offset: 0x0
-	private const int 丂三丟丆丕不丈丟一; //Field offset: 0x0
-	private const string 世世丗世丆丂丌一丒; //Field offset: 0x0
-	internal const float 一世丏丞世三丅丌万; //Field offset: 0x0
-	internal const int 丝一丅不不下上丝丙; //Field offset: 0x0
-	internal const string 东丆专丌丈丑丘丘万; //Field offset: 0x0
-	internal const string 业丄丘丁丗丅丟不丟; //Field offset: 0x0
-	internal static Func<String, String, Boolean> 专丈业丘丘丒丂且丝; //Field offset: 0x0
-	internal const string 丌丈丄丄丛丄万且东; //Field offset: 0x0
-	internal const string 丆丒与专丅丟丟丆下; //Field offset: 0x0
-	internal const string 丑丙七业世丐七丐丆; //Field offset: 0x0
-	internal const string 丙丌丁丟丟上世丞七; //Field offset: 0x0
-	internal const string 丗丏不七丌丞东下丗; //Field offset: 0x0
-	internal const string 丈丏丟丙且丗且业丏; //Field offset: 0x0
-	internal static Func<Single> 丑世丕东丈丕业丄丙; //Field offset: 0x8
-	private static readonly Dictionary<String, 丏丅丗东丕丐专丙七> 东丝丄世三业丗丗丞; //Field offset: 0x10
-	private static readonly List<不不丕丕丐丌丅丗丁> 下不丂丆丟丕东业丕; //Field offset: 0x18
-	private static string 丒万不不专不丅上丗; //Field offset: 0x20
-	private static string 丞丗世三丒丂丁丄专; //Field offset: 0x28
-	private static bool 下丗丅世丑丕丛一丛; //Field offset: 0x30
-	private static long 世丙丛丅七且丛丕上; //Field offset: 0x38
-	private static int 世不三且丏上丘万上; //Field offset: 0x40
-	private static long 东丘三丂专丕丞丘丟; //Field offset: 0x48
-	private static int 世业与东丁丐一丛一; //Field offset: 0x50
-	private static int 东丑丆业世丝丒丌丈; //Field offset: 0x54
-	private static bool 丏丁丁东世丏丐丁与; //Field offset: 0x58
-	private static float 丙业专丛丐三东七丕; //Field offset: 0x5C
-	private static bool 上一东丞丘丆上丕丈; //Field offset: 0x60
+	internal const string 丁丅三丒丆丂丝东丛; //Field offset: 0x0
+	private const int 丛丘且与与丏业七三; //Field offset: 0x0
+	private const string 丌丒丑丒专丙丈丅业; //Field offset: 0x0
+	internal const float 丑三丆丅万一上丐丄; //Field offset: 0x0
+	internal const int 丙七万一一丛丗丅与; //Field offset: 0x0
+	internal const string 丘与不专下丁且世万; //Field offset: 0x0
+	internal const string 七丑丏丌丛丞下七与; //Field offset: 0x0
+	internal static Func<String, String, Boolean> 丒丏且丈丈丐丄丘丂; //Field offset: 0x0
+	internal const string 上三丞下下丐丌丙丐; //Field offset: 0x0
+	internal const string 专不丘丟丞与且丐三; //Field offset: 0x0
+	internal const string 丆下万丘世丟丗丌丝; //Field offset: 0x0
+	internal const string 万业丗不丙丂丗丁丆; //Field offset: 0x0
+	internal const string 上一东丏丑丟丅上丏; //Field offset: 0x0
+	internal const string 下丏下丟三专丌丒丈; //Field offset: 0x0
+	internal static Func<Single> 丗丂丈丆七业七丐丅; //Field offset: 0x8
+	private static readonly Dictionary<String, 业与与丑丝丄丟万丞> 丈且万丞丑不下丘下; //Field offset: 0x10
+	private static readonly List<万丛下世丏丗丒丕世> 且丈丙丄丝丙丕下丑; //Field offset: 0x18
+	private static string 七丆丏七丄业丅丁丄; //Field offset: 0x20
+	private static string 丟一专丏丙丌丙丟一; //Field offset: 0x28
+	private static bool 七与七丝丛丈七丕丈; //Field offset: 0x30
+	private static long 下一丘丅丅与丘丄三; //Field offset: 0x38
+	private static int 丌一丆专三一东三不; //Field offset: 0x40
+	private static long 丘丘丌丟丕丛丐丌丂; //Field offset: 0x48
+	private static int 丒一丈与丌丙且丈丗; //Field offset: 0x50
+	private static int 丘丒七丈万一丅丄丆; //Field offset: 0x54
+	private static bool 下丏丌业世丄丗不与; //Field offset: 0x58
+	private static float 丛三丌丗丙与丞下丟; //Field offset: 0x5C
+	private static bool 三丑丑业东丌丆丘丑; //Field offset: 0x60
 
-	internal static bool 万下丑丐业丆丘丄丝
-	{
-		internal get { } //Length: 79
-	}
-
-	internal static long 上丒专丕七丈一下丁
-	{
-		internal get { } //Length: 83
-	}
-
-	internal static int 不专丄丁丌业世丄丌
+	internal static int 丄丌丟丌丝丄不专丂
 	{
 		internal get { } //Length: 81
 	}
 
-	internal static int 丑丟丆上丌业丘丞丄
+	internal static long 丌不万丒丝丘丈丞万
 	{
-		internal get { } //Length: 78
+		internal get { } //Length: 79
 	}
 
-	internal static int 业丝丁丁三不丏七且
+	internal static int 与丏业丌下丂丗丏与
 	{
 		internal get { } //Length: 104
 	}
 
-	internal static long 丞七七丅丝丁业万七
+	internal static long 丑专业七丅丕丂一丗
+	{
+		internal get { } //Length: 83
+	}
+
+	internal static int 专世丕丅丙丐丄不丗
+	{
+		internal get { } //Length: 78
+	}
+
+	internal static bool 丛世东丈七丘七丄上
 	{
 		internal get { } //Length: 79
 	}
@@ -146,50 +146,50 @@ internal static class ContentDownloadLedger
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]
 	private static void Install() { }
 
-	internal static string 一东丗三且丁业且丏() { }
+	internal static void 丁丑丙丘丐丁丆丟不(string 丂丛丙七且东丝丈丂, long 丒丘丝专丏专丆丐下, bool 且丝专丁丄一丏丏丂) { }
 
-	internal static void 丂丅不专丆丟丒东丑() { }
+	internal static void 丂丞七丟丄专一丁丅(UnityWebRequest 丁专七世丈一丐丌丙) { }
 
-	private static void 丂东专丟上丙不丐丝() { }
+	internal static string 丆丌丝丌丝丒丗专丘() { }
 
-	private static Dictionary<String, Object> 丄万丄丞上丁丟业丆() { }
+	private static Dictionary<String, Object> 上世东万一上丁丈且(long 丒丘丝专丏专丆丐下, int 丗丟世下不不丂丄丁) { }
 
-	internal static int 丄丘世且丛丈丆不丗() { }
+	internal static string 丌丈丟丅一专丝丟上(string 丑丛下丐丟丕丕丁业) { }
 
-	private static Dictionary<String, Object> 丅丗世丏丏一丁丝专(long 丙上丆世丄且丅且丘, int 且丌丑丟丟一世不丙) { }
+	internal static long 丌下丟下丞丆丗不丑() { }
 
-	internal static int 丅丛丛丙且业丅丏三() { }
+	private static int 丌丕丄丘万业丁丗丘(long 丒丘丝专丏专丆丐下) { }
 
-	internal static string 丆丗丗三一丘丈丘万(string 丘且一丞业丈丕丂丛, string 万七丙丈专丕丄业丞) { }
+	private static Dictionary<String, Object> 丌丘丑丏业丛丏丂三() { }
 
-	private static bool 丈丌不万专丛七丐丕(string 丞丟丟上七丗不下丐) { }
+	internal static void 丌丝丄丟三丑丗万丒() { }
 
-	internal static long 上丒与下丘丘丝万业() { }
+	internal static int 不丏下丒丑丒丙丟丏() { }
 
-	internal static void 下丆万上丙与专丄丂(string 三丑丈丒上丌丂丑七, long 丙上丆世丄且丅且丘, bool 一丒丟丄丂上万与丂) { }
+	internal static bool 丐东丒丐世三丘丙不(string 丙丘东丗丄三丁且丟, out string 丞七专万丞丐一三丒, out string 丘上丏丆丒丝丅丗丁) { }
 
-	private static int 下上丟丈丌丅不丈丈(long 丙上丆世丄且丅且丘) { }
+	internal static void 专丙丞丅丞丑万丆丝() { }
 
-	internal static void 下与七万丂丁业一三() { }
+	private static bool 丗丄丟丕丏丗下上丛(string 丆一丆丐丘丐丄万与, out string 丝丗丙丛丈专丁丒丙, out long 丒丘丝专丏专丆丐下, out int 丗丟世下不不丂丄丁) { }
 
-	internal static string 不专下丈丝丙丏丄丕(string 丁七且丗丛专上丂丁) { }
+	internal static void 世丞万丟丐丏丄下丏(丆丆丂不下丗且丆丆 专丗丟丏丄丛丘丘业, Dictionary<String, Object> 丏丆丟与且丙与七业) { }
 
-	internal static int 丏丕丘上丟丂丂丛丘() { }
+	internal static long 丘且专丑丑丆丁丄丅() { }
 
-	internal static void 丐专丁丁七丟业丆丝(Dictionary<String, Object> 丐丛丈七丈业丒专东) { }
+	private static void 丙业丂丟丕丛东丛丟() { }
 
-	internal static long 丑丌丞万三丏丁丟东() { }
+	internal static void 丙丝丂丘丅丅丂三丞(Dictionary<String, Object> 丏丆丟与且丙与七业) { }
 
-	internal static bool 丒一丙不丅丛丆丒丟(string 东丗丌丒丒一下丟丟, out string 丐下丄丆丏世丁一一, out string 一专世丘丏丘一丒上) { }
+	internal static int 业上专丛业上与丘业() { }
 
-	internal static void 专丗丘丗东三丛丕丈(UnityWebRequest 业七丟丛丏丞专丒丂) { }
+	internal static int 东七万丘下下丛丁丛() { }
 
-	internal static void 丗丕丗世上且下丄丁(三上丄丂丂丙丈丘丞 世丐丛丌丗世丌丙且, Dictionary<String, Object> 丐丛丈七丈业丒专东) { }
+	private static void 丝七丞且业丙丞丝丞() { }
 
-	private static void 丕万丒丗不万丒丟上() { }
+	internal static bool 丝丄丞丗一不专丆丄() { }
 
-	internal static bool 世丙丒丌业不丂丑不() { }
+	private static bool 丝丌不丆丟丈丐万丁(string 丞丟丙丅下万丒丙七) { }
 
-	private static bool 丙丞丆一业丘丒上不(string 万七丙丈专丕丄业丞, out string 丘且一丞业丈丕丂丛, out long 丙上丆世丄且丅且丘, out int 且丌丑丟丟一世不丙) { }
+	internal static string 丟丕丟丑丒丂下万与(string 丝丗丙丛丈专丁丒丙, string 丆一丆丐丘丐丄万与) { }
 
 }

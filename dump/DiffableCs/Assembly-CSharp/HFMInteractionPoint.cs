@@ -2,11 +2,11 @@
 
 internal sealed class HFMInteractionPoint : MonoBehaviour
 {
-	private static readonly Color 丒丝世丙业丙东丞丁; //Field offset: 0x0
-	private static readonly Color 丂丆业丟三丏且七三; //Field offset: 0x10
+	private static readonly Color 丈丘且三丗三丟丟丗; //Field offset: 0x0
+	private static readonly Color 丄丏丕东丙下业下丆; //Field offset: 0x10
 	[SerializeField]
 	private ParticleSystem particle; //Field offset: 0x20
-	private bool 丈丝东东上丈东丝业; //Field offset: 0x28
+	private bool 一上且上丘丌七丂丌; //Field offset: 0x28
 
 	private static HFMInteractionPoint() { }
 
@@ -16,6 +16,6 @@ internal sealed class HFMInteractionPoint : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丑丁丟丘三下丆丌一(Color 下三东上丆三丘丟丈) { }
+	private void 丈上丌丅万且七三丞(Color 丘东专丑七丗丌业世) { }
 
 }

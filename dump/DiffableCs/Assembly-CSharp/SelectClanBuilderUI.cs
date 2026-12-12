@@ -11,7 +11,7 @@ internal sealed class SelectClanBuilderUI : PGBehaviour
 	private EnergyLevelUI tankBuildEnegrgy; //Field offset: 0x60
 	[SerializeField]
 	private EnergyLevelUI fortBuildEnegrgy; //Field offset: 0x68
-	private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x70
+	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x70
 	[SerializeField]
 	private UILabel tankBuildPower; //Field offset: 0x78
 	[SerializeField]
@@ -23,10 +23,10 @@ internal sealed class SelectClanBuilderUI : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丌万一东丁丕丂丅上() { }
+	private void 上不丈世丞三下且下() { }
 
-	private void 与且与三一丞丁上东() { }
+	private void 丙三丏丆丕万东丏丐() { }
 
-	private void 且丘丒世丗丆世丐东() { }
+	private void 丝丈丕丏丑世三业丁() { }
 
 }

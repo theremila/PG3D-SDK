@@ -4,15 +4,15 @@ internal class TurretController_MedStation : TurretController
 {
 	public float healRadius; //Field offset: 0x1C8
 	public float timeHeal; //Field offset: 0x1CC
-	protected float 丐一万丝丆丆丟丗三; //Field offset: 0x1D0
-	protected float 丈东丛丘丂万下丄丁; //Field offset: 0x1D4
+	protected float 上丕丏丛丆与下东业; //Field offset: 0x1D0
+	protected float 丐丂丘东业丕丂世丙; //Field offset: 0x1D4
 
 	public TurretController_MedStation() { }
 
-	protected override void 三业丈丝丑与上七丕() { }
+	protected override void 三一丅不七丕万世丌() { }
 
-	protected virtual void 三丟丆丟不下且业且(东丏丘世丏三丐三丘 世丐丗丙丙丒丒丏丄, int 专丗丘一丏丈丌东丌, int 丕丘且一丐丞业七丘) { }
+	protected virtual void 与丗丕三与丏丞七丒() { }
 
-	protected virtual void 丛不丈三丁东丏且丛() { }
+	protected virtual void 且丆丐东不下丆丘丞(下七丈丑业万一丛丟 丄丞专且世丞丗丘万, int 丝下丏丕丆丂万丑上, int 丁东东丈丈丘下丟丒) { }
 
 }

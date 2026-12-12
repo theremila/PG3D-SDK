@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/PromoItemForLoading.
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PromoItemForLoading"sv, "public class PromoItemForLoading : MonoBehaviour"sv, ""sv, 3, -1},
     {"PromoItemForLoading"sv, "field"sv, "texture"sv, "private UIBasicSprite[] texture; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"PromoItemForLoading"sv, "field"sv, "与丑丙丌上下丏不丗"sv, "private bool 与丑丙丌上下丏不丗; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"PromoItemForLoading"sv, "field"sv, "专且丂丆七且丒上且"sv, "private bool 专且丂丆七且丒上且; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"PromoItemForLoading"sv, "field"sv, "label"sv, "public UILabel[] label; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"PromoItemForLoading"sv, "property"sv, "丙丅与三东世万丘丌"sv, "public UIBasicSprite[] 丙丅与三东世万丘丌"sv, ""sv, 10, -1},
-    {"PromoItemForLoading.丙丅与三东世万丘丌"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
+    {"PromoItemForLoading"sv, "property"sv, "丏业与丄丟三丘丑丘"sv, "public UIBasicSprite[] 丏业与丄丟三丘丑丘"sv, ""sv, 10, -1},
+    {"PromoItemForLoading.丏业与丄丟三丘丑丘"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"PromoItemForLoading"sv, "method"sv, "PromoItemForLoading"sv, "public PromoItemForLoading() { }"sv, ""sv, 15, -1},
     {"PromoItemForLoading"sv, "method"sv, "get_Textures"sv, "public UIBasicSprite[] get_Textures() { }"sv, ""sv, 17, -1},
     {"PromoItemForLoading"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},

@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"System.Collections.ObjectModel.KeyedCollection"sv, "property"sv, "Item"sv, "public TItem Item"sv, ""sv, 18, -1},
     {"System.Collections.ObjectModel.KeyedCollection.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 181"sv, ""sv, 20, -1},
     {"System.Collections.ObjectModel.KeyedCollection"sv, "property"sv, "Items"sv, "private List<TItem> Items"sv, ""sv, 23, -1},
-    {"System.Collections.ObjectModel.KeyedCollection.Items"sv, "accessor"sv, "get"sv, "private get { } //Length: 134"sv, ""sv, 25, -1},
+    {"System.Collections.ObjectModel.KeyedCollection.Items"sv, "accessor"sv, "get"sv, "private get { } //Length: 283"sv, ""sv, 25, -1},
     {"System.Collections.ObjectModel.KeyedCollection"sv, "method"sv, "KeyedCollection`2"sv, "protected KeyedCollection`2() { }"sv, ""sv, 28, -1},
     {"System.Collections.ObjectModel.KeyedCollection"sv, "method"sv, "KeyedCollection`2"sv, "protected KeyedCollection`2(IEqualityComparer<TKey> comparer) { }"sv, ""sv, 30, -1},
     {"System.Collections.ObjectModel.KeyedCollection"sv, "method"sv, "KeyedCollection`2"sv, "protected KeyedCollection`2(IEqualityComparer<TKey> comparer, int dictionaryCreationThreshold) { }"sv, ""sv, 32, -1},

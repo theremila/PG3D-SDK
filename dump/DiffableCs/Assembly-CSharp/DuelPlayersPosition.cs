@@ -5,8 +5,8 @@ public class DuelPlayersPosition : MonoBehaviour
 	public Transform firstPlayer; //Field offset: 0x20
 	public Transform secondPlayer; //Field offset: 0x28
 	public float multipler; //Field offset: 0x30
-	private Vector3 丙丂业专丂丒丌七业; //Field offset: 0x34
-	private Vector3 丗七丄丟丝丆丝万丂; //Field offset: 0x40
+	private Vector3 丟丆上丁丈丐东七丟; //Field offset: 0x34
+	private Vector3 世丞上与不万上丌丌; //Field offset: 0x40
 
 	public DuelPlayersPosition() { }
 

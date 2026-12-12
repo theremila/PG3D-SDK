@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/EggsMigrationView.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Rilisoft"sv, "class"sv, "EggsMigrationView"sv, "public class EggsMigrationView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.EggsMigrationView"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.EggsMigrationView"sv, "field"sv, "丞丟与三万上一丆丗"sv, "private float 丞丟与三万上一丆丗; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.EggsMigrationView"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.EggsMigrationView"sv, "field"sv, "丄与且丏且丐一丛丄"sv, "private float 丄与且丏且丐一丛丄; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"Rilisoft.EggsMigrationView"sv, "field"sv, "_hatchingPanel"sv, "private UIPanel _hatchingPanel; //Field offset: 0x30"sv, "[SerializeField]"sv, 8, 48},
     {"Rilisoft.EggsMigrationView"sv, "field"sv, "_scroll"sv, "private UIScrollView _scroll; //Field offset: 0x38"sv, "[SerializeField]"sv, 10, 56},
     {"Rilisoft.EggsMigrationView"sv, "field"sv, "_wrap"sv, "private UIWrapContent _wrap; //Field offset: 0x40"sv, "[SerializeField]"sv, 12, 64},
@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Rilisoft.EggsMigrationView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"Rilisoft.EggsMigrationView"sv, "method"sv, "Setup"sv, "public void Setup() { }"sv, ""sv, 24, -1},
     {"Rilisoft.EggsMigrationView"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 26, -1},
-    {"Rilisoft.EggsMigrationView"sv, "method"sv, "业东不丅丝专丈东万"sv, "private void 业东不丅丝专丈东万(PetCardController 丐下丝丁丁丏丆万丁) { }"sv, ""sv, 28, -1},
+    {"Rilisoft.EggsMigrationView"sv, "method"sv, "丑一万专丑丙丁丆丛"sv, "private void 丑一万专丑丙丁丆丛(PetCardController 丗丞丏与万业丘专业) { }"sv, ""sv, 28, -1},
 }};
 }

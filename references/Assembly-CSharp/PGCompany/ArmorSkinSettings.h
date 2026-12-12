@@ -29,7 +29,7 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"PGCompany.ArmorSkinSettings.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 46, -1},
     {"PGCompany.ArmorSkinSettings"sv, "property"sv, "PositionShop"sv, "internal Vector3 PositionShop"sv, ""sv, 49, -1},
     {"PGCompany.ArmorSkinSettings.PositionShop"sv, "accessor"sv, "get"sv, "internal get { } //Length: 19"sv, ""sv, 51, -1},
-    {"PGCompany.ArmorSkinSettings"sv, "property"sv, "Price"sv, "internal 七丈丂专丐丒丄专东 Price"sv, ""sv, 54, -1},
+    {"PGCompany.ArmorSkinSettings"sv, "property"sv, "Price"sv, "internal 丘丒七万丁丅下且丆 Price"sv, ""sv, 54, -1},
     {"PGCompany.ArmorSkinSettings.Price"sv, "accessor"sv, "get"sv, "internal get { } //Length: 84"sv, ""sv, 56, -1},
     {"PGCompany.ArmorSkinSettings"sv, "property"sv, "RotationShop"sv, "internal Vector3 RotationShop"sv, ""sv, 59, -1},
     {"PGCompany.ArmorSkinSettings.RotationShop"sv, "accessor"sv, "get"sv, "internal get { } //Length: 19"sv, ""sv, 61, -1},
@@ -45,11 +45,11 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"PGCompany.ArmorSkinSettings"sv, "method"sv, "get_LocalizationKey"sv, "public string get_LocalizationKey() { }"sv, ""sv, 84, -1},
     {"PGCompany.ArmorSkinSettings"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, ""sv, 86, -1},
     {"PGCompany.ArmorSkinSettings"sv, "method"sv, "get_PositionShop"sv, "internal Vector3 get_PositionShop() { }"sv, ""sv, 88, -1},
-    {"PGCompany.ArmorSkinSettings"sv, "method"sv, "get_Price"sv, "internal 七丈丂专丐丒丄专东 get_Price() { }"sv, ""sv, 90, -1},
+    {"PGCompany.ArmorSkinSettings"sv, "method"sv, "get_Price"sv, "internal 丘丒七万丁丅下且丆 get_Price() { }"sv, ""sv, 90, -1},
     {"PGCompany.ArmorSkinSettings"sv, "method"sv, "get_RotationShop"sv, "internal Vector3 get_RotationShop() { }"sv, ""sv, 92, -1},
     {"PGCompany.ArmorSkinSettings"sv, "method"sv, "get_ScaleShop"sv, "internal float get_ScaleShop() { }"sv, ""sv, 94, -1},
     {"PGCompany.ArmorSkinSettings"sv, "method"sv, "get_SkinIndex"sv, "internal int get_SkinIndex() { }"sv, ""sv, 96, -1},
-    {"PGCompany.ArmorSkinSettings"sv, "method"sv, "丌丆丙丝丙与丛下丐"sv, "public List<Int32> 丌丆丙丝丙与丛下丐() { }"sv, ""sv, 98, -1},
-    {"PGCompany.ArmorSkinSettings"sv, "method"sv, "不丝专万上丐丌丟上"sv, "public int 不丝专万上丐丌丟上() { }"sv, ""sv, 100, -1},
+    {"PGCompany.ArmorSkinSettings"sv, "method"sv, "与下下下业业丈三丆"sv, "public int 与下下下业业丈三丆() { }"sv, ""sv, 98, -1},
+    {"PGCompany.ArmorSkinSettings"sv, "method"sv, "丝一丂业丏丂丞且丙"sv, "public List<Int32> 丝一丂业丏丂丞且丙() { }"sv, ""sv, 100, -1},
 }};
 }

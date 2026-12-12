@@ -2,9 +2,9 @@
 
 public class UnscaledTimeParticle : MonoBehaviour
 {
-	private ParticleSystem 且丗丄东不丏丆丒世; //Field offset: 0x20
+	private ParticleSystem 丅丛丛专丘丗丘不万; //Field offset: 0x20
 
-	private ParticleSystem 丏丁丁丑丛丟丝万专
+	private ParticleSystem 丕下上丒丕丕东丂且
 	{
 		private get { } //Length: 141
 	}
@@ -13,6 +13,6 @@ public class UnscaledTimeParticle : MonoBehaviour
 
 	private void Update() { }
 
-	private ParticleSystem 三丌万丑一与丆与丕() { }
+	private ParticleSystem 世丄业丌七丏与世丑() { }
 
 }

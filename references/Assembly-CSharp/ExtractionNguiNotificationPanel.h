@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ExtractionNguiNotificationPanel"sv, "field"sv, "messageObject_youDidNotGetOut"sv, "public GameObject messageObject_youDidNotGetOut; //Field offset: 0x70"sv, ""sv, 9, 112},
     {"ExtractionNguiNotificationPanel"sv, "field"sv, "messageObject_youDidNotGetOutButPouchSaved"sv, "public GameObject messageObject_youDidNotGetOutButPouchSaved; //Field offset: 0x78"sv, ""sv, 10, 120},
     {"ExtractionNguiNotificationPanel"sv, "method"sv, "ExtractionNguiNotificationPanel"sv, "public ExtractionNguiNotificationPanel() { }"sv, ""sv, 12, -1},
-    {"ExtractionNguiNotificationPanel"sv, "method"sv, "ShowMessageLose"sv, "public void ShowMessageLose(string 丈专不丞三丆丗丈上, string 世不丞三且专丁丅丈) { }"sv, ""sv, 14, -1},
-    {"ExtractionNguiNotificationPanel"sv, "method"sv, "ShowMessageWin"sv, "public void ShowMessageWin(string 丈专不丞三丆丗丈上, string 世不丞三且专丁丅丈) { }"sv, ""sv, 16, -1},
-    {"ExtractionNguiNotificationPanel"sv, "method"sv, "与且丛下丙丕不丁丙"sv, "private void 与且丛下丙丕不丁丙(string 丈专不丞三丆丗丈上, string 世不丞三且专丁丅丈) { }"sv, ""sv, 18, -1},
+    {"ExtractionNguiNotificationPanel"sv, "method"sv, "ShowMessageLose"sv, "public void ShowMessageLose(string 丐丛丙丏七东丆丟丂, string 且下丂专丆丙专丟丑) { }"sv, ""sv, 14, -1},
+    {"ExtractionNguiNotificationPanel"sv, "method"sv, "ShowMessageWin"sv, "public void ShowMessageWin(string 丐丛丙丏七东丆丟丂, string 且下丂专丆丙专丟丑) { }"sv, ""sv, 16, -1},
+    {"ExtractionNguiNotificationPanel"sv, "method"sv, "不丁丁专万丌丄丈丏"sv, "private void 不丁丁专万丌丄丈丏(string 丐丛丙丏七东丆丟丂, string 且下丂专丆丙专丟丑) { }"sv, ""sv, 18, -1},
 }};
 }

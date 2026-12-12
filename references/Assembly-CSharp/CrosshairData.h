@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"CrosshairData.aimSprite"sv, "field"sv, "offset"sv, "public Vector2 offset; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"CrosshairData.aimSprite"sv, "field"sv, "spriteName"sv, "public string spriteName; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"CrosshairData.aimSprite"sv, "field"sv, "spriteSize"sv, "public Vector2 spriteSize; //Field offset: 0x20"sv, ""sv, 9, 32},
-    {"CrosshairData.aimSprite"sv, "method"sv, "aimSprite"sv, "public aimSprite(string 丐下丄丆丏世丁一一, Vector2 丅丐万下丙丂丁丆业, Vector2 丝不丗丙丏丌万丌丂) { }"sv, ""sv, 11, -1},
+    {"CrosshairData.aimSprite"sv, "method"sv, "aimSprite"sv, "public aimSprite(string 丞七专万丞丐一三丒, Vector2 世丞丞一丒不业丁丟, Vector2 丌丅与丙丈三丟不三) { }"sv, ""sv, 11, -1},
     {"CrosshairData"sv, "field"sv, "center"sv, "public aimSprite center; //Field offset: 0x10"sv, ""sv, 15, 16},
     {"CrosshairData"sv, "field"sv, "down"sv, "public aimSprite down; //Field offset: 0x18"sv, ""sv, 16, 24},
     {"CrosshairData"sv, "field"sv, "ID"sv, "public int ID; //Field offset: 0x20"sv, ""sv, 17, 32},

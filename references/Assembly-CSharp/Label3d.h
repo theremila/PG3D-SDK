@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Label3d"sv, "field"sv, "offset"sv, "public float offset; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"Label3d"sv, "method"sv, "Label3d"sv, "public Label3d() { }"sv, ""sv, 10, -1},
     {"Label3d"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
-    {"Label3d"sv, "method"sv, "丆一世东丏业丞丂丏"sv, "private void 丆一世东丏业丞丂丏() { }"sv, ""sv, 14, -1},
-    {"Label3d"sv, "method"sv, "丙七丟丄东不丏世一"sv, "private void 丙七丟丄东不丏世一() { }"sv, ""sv, 16, -1},
+    {"Label3d"sv, "method"sv, "丑丛丌丘丌丙专丈丈"sv, "private void 丑丛丌丘丌丙专丈丈() { }"sv, ""sv, 14, -1},
+    {"Label3d"sv, "method"sv, "东丗下世不不丟丙丄"sv, "private void 东丗下世不不丟丙丄() { }"sv, ""sv, 16, -1},
 }};
 }

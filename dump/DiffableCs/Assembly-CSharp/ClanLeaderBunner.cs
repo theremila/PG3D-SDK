@@ -9,8 +9,8 @@ public class ClanLeaderBunner
 
 	internal ClanLeaderBunner() { }
 
-	internal ClanLeaderBunner(string 丟丝万丏丟丑丈丗业, string 丐下丄丆丏世丁一一, string 七丒丘与丄丏丆七丄) { }
+	internal ClanLeaderBunner(string 三丄丛丛丌丂三丂丏, string 丞七专万丞丐一三丒, string 丐三万不七丑丏丂丐) { }
 
-	internal void 丌万丐丝丝东与世专() { }
+	internal void 丟东丏东丅丏丕丛东() { }
 
 }

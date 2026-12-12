@@ -15,11 +15,11 @@ internal class CuttedOfferItem : ISerializationCallbackReceiver, IEquatable<Cutt
 
 	internal CuttedOfferItem() { }
 
-	internal CuttedOfferItem(OfferItemType 专万丁丌且丌万丟丘, string 丟丝万丏丟丑丈丗业, int 且丌丑丟丟一世不丙 = 1) { }
+	internal CuttedOfferItem(OfferItemType 丐丄丈业丆七丆不丕, string 三丄丛丛丌丂三丂丏, int 丗丟世下不不丂丄丁 = 1) { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
-	public override bool Equals(CuttedOfferItem 东丙丘丘万七且专丗) { }
+	public override bool Equals(CuttedOfferItem 丙丁不下下丅东丄三) { }
 
 	internal string get_UniqueId() { }
 
@@ -29,6 +29,6 @@ internal class CuttedOfferItem : ISerializationCallbackReceiver, IEquatable<Cutt
 
 	public virtual string ToString() { }
 
-	internal static CuttedOfferItem 世丄丅丄七三不丅且(string 丛丁且不丏丑七丛丁) { }
+	internal static CuttedOfferItem 丌不七丈丞丐丈丞三(string 丁丅七专东上丗丁与) { }
 
 }

@@ -2,23 +2,23 @@
 
 internal sealed class ShurikenAttackTurretRocket : BaseAttackTurretRocket
 {
-	private TurretControllerScene_BoomerangRocketLauncher 丐丂丄万丅丞世丈丐; //Field offset: 0xB0
+	private TurretControllerScene_BoomerangRocketLauncher 丆丄丒下丝丝且丄丗; //Field offset: 0xB0
 	[SerializeField]
 	private GameObject rocketModel; //Field offset: 0xB8
-	private bool 丈丄三丏丄丝丘下下; //Field offset: 0xC0
+	private bool 丒丂七丟丗七丞丝丆; //Field offset: 0xC0
 
 	public ShurikenAttackTurretRocket() { }
 
 	public void StopAttack() { }
 
-	internal void 丁业三丟丂丗丗丟与() { }
+	private void 丅丌丒七世与专丁丌(Vector3 丝丛一丂丕丏丆七丆) { }
 
-	protected virtual void 不丑丘丝丙丅不丘丕(Collider 东丙丘丘万七且专丗) { }
+	internal void 三且上丅下一下三丂() { }
 
-	private void 与丂丑三丕丟丆丆丗(Vector3 上丒丆上丂世丙丅丅) { }
+	protected virtual void 不丟且三专业业丗丝(Collider 丙丁不下下丅东丄三) { }
 
-	internal virtual void 丐一一丞丅一东丑下(FortEquipObject 东丌丕丞业丘丐七三, bool 东丄丑丕丆下不丟不, bool 丂丗丝专丏世东丙丒, bool 丛丏丙下丑丅万丝三) { }
+	private void 与丛丒丕世上丕丁丙() { }
 
-	private void 丘丁丁丏且专丅丞丄() { }
+	internal virtual void 丗丅一丕且丐丘世丕(FortEquipObject 丆丅丗不丏且丛丈专, bool 丅丑三丛丐丟七三丞, bool 丅丙三万万丏丆丞上, bool 一丘丂丅丆丅丕丑不) { }
 
 }

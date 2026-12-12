@@ -2,17 +2,17 @@ namespace Rilisoft;
 
 public class FortItemSpeedUpWindow : MonoBehaviour
 {
-	internal enum 丁丛丙丁世丐七上业 : int
+	internal enum 且三一丛三丐七万东 : int
 	{
 		Dismiss = 0,
 		SpeedUp = 1,
 		BuyNow = 2,
 	}
 
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x28
-	private 丐丏丕丕业丁专丙丞 丙丈不丐丌丁业丐且; //Field offset: 0x30
-	private Action<丁丛丙丁世丐七上业, 丐丏丕丕业丁专丙丞, 丐丏丕丕业丁专丙丞> 丞丄一上下专丒丙且; //Field offset: 0x38
-	private 丐丏丕丕业丁专丙丞 东丒业万丙丅丅专且; //Field offset: 0x40
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x28
+	private 丐与丘世一一不丁丕 一丄一业东七丝丐丑; //Field offset: 0x30
+	private Action<且三一丛三丐七万东, 丐与丘世一一不丁丕, 丐与丘世一一不丁丕> 丝七丕且丏业丘丙且; //Field offset: 0x38
+	private 丐与丘世一一不丁丕 不与丕七丁丈三七丄; //Field offset: 0x40
 	[SerializeField]
 	private UILabel _labelSpeedUpItemName; //Field offset: 0x48
 	[SerializeField]
@@ -28,17 +28,17 @@ public class FortItemSpeedUpWindow : MonoBehaviour
 	[SerializeField]
 	private PriceView _btnBuy; //Field offset: 0x78
 
-	private UIBasicSprite 丁世丕丕丕丈丙丙三
+	private UIBasicSprite 丂丞丌丏一专丒丄下
 	{
 		private get { } //Length: 107
 	}
 
-	private UIBasicSprite 丗与丅不丞丕丂东业
+	private UIBasicSprite 七世丆万丛丒丅丗东
 	{
 		private get { } //Length: 107
 	}
 
-	public bool 丟三不丂丝下丆丝丙
+	public bool 丞丑不丂丝丟丒东七
 	{
 		 get { } //Length: 35
 	}
@@ -49,29 +49,29 @@ public class FortItemSpeedUpWindow : MonoBehaviour
 
 	public void Hide() { }
 
-	private void OnApplicationPause(bool 且丞且丄丂东一且丏) { }
+	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public void Show(丐丏丕丕业丁专丙丞 不丒一七丘专丟丝丝, 丐丏丕丕业丁专丙丞 东丑丅丆专七丕丅丑, Action<丁丛丙丁世丐七上业, 丐丏丕丕业丁专丙丞, 丐丏丕丕业丁专丙丞> 万专丒丒丈丈丗丘丅) { }
+	public void Show(丐与丘世一一不丁丕 世丘丏丆丗丑一丙丙, 丐与丘世一一不丁丕 丒三丌专丌丛三丆丌, Action<且三一丛三丐七万东, 丐与丘世一一不丁丕, 丐与丘世一一不丁丕> 丛一丌丂丑与丈丗丙) { }
 
 	public void U_Dismiss() { }
 
 	private void Update() { }
 
-	private UIBasicSprite 丅上丏丒丟业丛丒丅() { }
+	private void 丂丅丐专下东东东丌() { }
 
 	[CompilerGenerated]
-	private void 丆专丁丌丛一东丟业() { }
+	private void 下万丞世丑业与丄丞() { }
 
-	private void 丆丞丏与丝丈丑不七(丁丛丙丁世丐七上业 丐丈丗丗丟丟三丅丌) { }
+	private UIBasicSprite 与丗丝丒上东丝丐丙() { }
 
-	private UIBasicSprite 丒七东三与丏业专丞() { }
+	private void 丐一丛世丛且东丞丘() { }
 
-	private void 丒专丆丕丆丝丛三丅() { }
+	private void 且丟丅丕万世万三丐(且三一丛三丐七万东 丛丁丐丈不下丑丈丈) { }
 
-	private void 丘丌丆丅万丞丅丁丛() { }
+	private UIBasicSprite 丟丙不三丏丂丅上丒() { }
 
 }

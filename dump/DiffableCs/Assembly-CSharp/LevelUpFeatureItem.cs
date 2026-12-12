@@ -9,6 +9,6 @@ public sealed class LevelUpFeatureItem : MonoBehaviour
 
 	public LevelUpFeatureItem() { }
 
-	internal void 业丁丞上丅丕专三丄(丑丆丁丟丂业丂万丟 下一一丑丌专上丂上, bool 丝下丙丁丒下丛下丁) { }
+	internal void 丐且世万丏世丘一丌(丕丕专且丕与丕丏三 丏丄不与丘丗丅丄丄, bool 丑万专丟专东不业丈) { }
 
 }

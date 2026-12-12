@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d43da1fbf67193af49fe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SupportAimSettingsContainer.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
-    {""sv, "class"sv, "SupportAimSettingsContainer"sv, "public class SupportAimSettingsContainer : ScriptableObject, 丆丂丅不世丌丝丂丗"sv, "[CreateAssetMenu(fileName = \"FortniteAutoAimSettings\", menuName = \"Presets/Settings/FortniteAutoAimSettings\")]"sv, 4, -1},
+    {""sv, "class"sv, "SupportAimSettingsContainer"sv, "public class SupportAimSettingsContainer : ScriptableObject, 丈丘丙丈丛丅万七丏"sv, "[CreateAssetMenu(fileName = \"FortniteAutoAimSettings\", menuName = \"Presets/Settings/FortniteAutoAimSettings\")]"sv, 4, -1},
     {"SupportAimSettingsContainer"sv, "class"sv, "SupportAimSharedSettingsContainer"sv, "internal class SupportAimSharedSettingsContainer"sv, ""sv, 6, -1},
     {"SupportAimSettingsContainer.SupportAimSharedSettingsContainer"sv, "field"sv, "RotateSpeed"sv, "public float RotateSpeed; //Field offset: 0x10"sv, "[Header(\"Скорость доворота\")] [SerializeField]"sv, 10, 16},
     {"SupportAimSettingsContainer.SupportAimSharedSettingsContainer"sv, "field"sv, "width"sv, "public float width; //Field offset: 0x14"sv, "[Header(\"Размер ректа игрока\")] [SerializeField]"sv, 13, 20},

@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.LeaderboardNewYear2023"sv, "class"sv, "DefendTheTowerFinishedState"sv, "public class DefendTheTowerFinishedState : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "field"sv, "_labelWhenRewardsTaken"sv, "private UILabel _labelWhenRewardsTaken; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "field"sv, "_labelWhenEventEnded"sv, "private UILabel _labelWhenEventEnded; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "field"sv, "_leaderboardType"sv, "private 丆丛丟丅丄专丙丄丞 _leaderboardType; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
+    {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "field"sv, "_leaderboardType"sv, "private 丐丗一丑丞丞下丑丏 _leaderboardType; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "method"sv, "DefendTheTowerFinishedState"sv, "public DefendTheTowerFinishedState() { }"sv, ""sv, 12, -1},
     {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
     {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "method"sv, "丝丂丁三世丆不东丑"sv, "private void 丝丂丁三世丆不东丑() { }"sv, ""sv, 18, -1},
+    {"PGCompany.LeaderboardNewYear2023.DefendTheTowerFinishedState"sv, "method"sv, "三丌丗丏与丒七丅世"sv, "private void 三丌丗丏与丒七丅世() { }"sv, ""sv, 18, -1},
 }};
 }

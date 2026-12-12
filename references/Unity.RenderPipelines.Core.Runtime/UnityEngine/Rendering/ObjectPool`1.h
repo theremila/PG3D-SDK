@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.Rendering.ObjectPool"sv, "field"sv, "m_CollectionCheck"sv, "private readonly bool m_CollectionCheck; //Field offset: 0x0"sv, ""sv, 19, 0},
     {"UnityEngine.Rendering.ObjectPool"sv, "field"sv, "<countAll>k__BackingField"sv, "private int <countAll>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 21, 0},
     {"UnityEngine.Rendering.ObjectPool"sv, "property"sv, "countActive"sv, "public int countActive"sv, ""sv, 23, -1},
-    {"UnityEngine.Rendering.ObjectPool.countActive"sv, "accessor"sv, "get"sv, "get { } //Length: 171"sv, ""sv, 25, -1},
+    {"UnityEngine.Rendering.ObjectPool.countActive"sv, "accessor"sv, "get"sv, "get { } //Length: 29"sv, ""sv, 25, -1},
     {"UnityEngine.Rendering.ObjectPool"sv, "property"sv, "countAll"sv, "public private int countAll"sv, ""sv, 28, -1},
     {"UnityEngine.Rendering.ObjectPool.countAll"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 31, -1},
     {"UnityEngine.Rendering.ObjectPool.countAll"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 33, -1},

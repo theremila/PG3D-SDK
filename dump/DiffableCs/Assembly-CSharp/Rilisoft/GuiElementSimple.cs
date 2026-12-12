@@ -5,9 +5,9 @@ public class GuiElementSimple : GuiElementBase
 	[SerializeField]
 	private PrefabHandler _prefabHandler; //Field offset: 0x30
 	[CompilerGenerated]
-	private GameObject <七丐三丏丛丏丐一丟>k__BackingField; //Field offset: 0x38
+	private GameObject <丟七上丛丁专东丆丅>k__BackingField; //Field offset: 0x38
 
-	public private GameObject 下丝丕丗万业丄七丒
+	public private GameObject 丏且丒丂与丙丌世丈
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class GuiElementSimple : GuiElementBase
 		private set { } //Length: 13
 	}
 
-	public virtual bool 丟三不丂丝下丆丝丙
+	public virtual bool 丞丑不丂丝丟丒东七
 	{
 		 get { } //Length: 140
 	}
@@ -34,11 +34,11 @@ public class GuiElementSimple : GuiElementBase
 	[ContextMenu("UpdateView")]
 	public void UpdateView() { }
 
-	protected virtual void 上丒一丐不专三上专() { }
+	protected virtual void 丁丌丌且万丅丁丏丆() { }
+
+	protected virtual void 丂丟丐业七丏丟丆不() { }
 
 	[CompilerGenerated]
-	private void 丌东专一丒世丞丑专(GameObject 丞丟丟上七丗不下丐) { }
-
-	protected virtual void 与丟丘且专丏不丟上() { }
+	private void 万丞丈丁下丈丏丝且(GameObject 丞丟丙丅下万丒丙七) { }
 
 }

@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-internal class TaskBookMainUI : BannerWindow, 三一丈七东丆丙丟丞
+internal class TaskBookMainUI : BannerWindow, 丞且世东丟世万丒东
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,19 +12,19 @@ internal class TaskBookMainUI : BannerWindow, 三一丈七东丆丙丟丞
 
 		public <>c() { }
 
-		internal void 丌丘丕东一丆专不丝(TaskBookTaskView x) { }
+		internal void 丗丄丝丂丛万万丞专(TaskBookTaskView x) { }
 
 	}
 
-	internal static TaskBookMainUI 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static TaskBookMainUI 上业三三专丝世业世; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 业丌丏七上丝专丄丗; //Field offset: 0x8
+	private static Action 丞业丘丑丑丝丕丌东; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 丐丄一东丄丕与下七; //Field offset: 0x10
+	private static Action 丞与丕丙上专不丗丗; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 专业专上万世丏丂丘; //Field offset: 0x18
-	private List<TaskBookTaskView> 一丅丂东丙丂与丝丟; //Field offset: 0x1A0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A8
+	private static Action 丝世丑丝不丝且一丏; //Field offset: 0x18
+	private List<TaskBookTaskView> 丛专丞丙丑丄丞业丑; //Field offset: 0x1A0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A8
 	[SerializeField]
 	private TaskBookTaskView _taskViewExample; //Field offset: 0x1B0
 	[SerializeField]
@@ -36,7 +36,7 @@ internal class TaskBookMainUI : BannerWindow, 三一丈七东丆丙丟丞
 	[SerializeField]
 	private UILabel _emptyConfigLabel; //Field offset: 0x1D0
 
-	internal static event Action 丐丄一东丄丕与下七
+	internal static event Action 丝世丑丝不丝且一丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -44,7 +44,7 @@ internal class TaskBookMainUI : BannerWindow, 三一丈七东丆丙丟丞
 		internal remove { } //Length: 184
 	}
 
-	internal static event Action 专业专上万世丏丂丘
+	internal static event Action 丞与丕丙上专不丗丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -52,7 +52,7 @@ internal class TaskBookMainUI : BannerWindow, 三一丈七东丆丙丟丞
 		internal remove { } //Length: 184
 	}
 
-	internal static event Action 业丌丏七上丝专丄丗
+	internal static event Action 丞业丘丑丑丝丕丌东
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -60,7 +60,7 @@ internal class TaskBookMainUI : BannerWindow, 三一丈七东丆丙丟丞
 		internal remove { } //Length: 184
 	}
 
-	internal static bool 丝丂三丄七丕丑丆丏
+	internal static bool 丒下丐丌丁且丄丑丒
 	{
 		internal get { } //Length: 161
 	}
@@ -91,28 +91,28 @@ internal class TaskBookMainUI : BannerWindow, 三一丈七东丆丙丟丞
 
 	public void U_Hide() { }
 
-	[CompilerGenerated]
-	internal static void 丂丝丟七丄丅丂丐丙(Action 丞丟丟上七丗不下丐) { }
-
-	internal static bool 七丟丕不丑专丆丑丛() { }
+	private void 丂三丈丐丁万世丘东(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐) { }
 
 	[CompilerGenerated]
-	internal static void 丅丂且丟丑丑丕丂万(Action 丞丟丟上七丗不下丐) { }
+	internal static void 七七丞丄丆与丗丁世(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丆丂丙丌七丆丙丟丄(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 万丁丙不丁丄丌七三(Action 丞丟丟上七丗不下丐) { }
+	internal static void 万且三专丒丂世三三(Action 丞丟丙丅下万丒丙七) { }
+
+	internal static bool 不七三与丅丐专与丗() { }
 
 	[CompilerGenerated]
-	internal static void 万丛丑丌丘丞丟丝丘(Action 丞丟丟上七丗不下丐) { }
+	internal static void 不专三丘上万丑东七(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 	[CompilerGenerated]
-	internal static void 世万丛丌东丘丑七丂(Action 丞丟丟上七丗不下丐) { }
+	internal static void 且丌丐丅丑丝丘丝丘(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丟丆丅且丐丗上专丂(丂丟丟一七丄丌且丘 一专丂丏丝丞与不丐) { }
+	[CompilerGenerated]
+	internal static void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
 
 }

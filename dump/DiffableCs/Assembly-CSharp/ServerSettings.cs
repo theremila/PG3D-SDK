@@ -2,7 +2,7 @@
 
 public class ServerSettings : ScriptableObject
 {
-	internal enum 三丂丙上丘上世丕七 : int
+	internal enum 七丞丁丌世丟不与与 : int
 	{
 		NotSet = 0,
 		PhotonCloud = 1,
@@ -14,7 +14,7 @@ public class ServerSettings : ScriptableObject
 	public string AppID; //Field offset: 0x18
 	public string VoiceAppID; //Field offset: 0x20
 	public string ChatAppID; //Field offset: 0x28
-	public 三丂丙上丘上世丕七 HostType; //Field offset: 0x30
+	public 七丞丁丌世丟不与与 HostType; //Field offset: 0x30
 	public CloudRegionCode PreferredRegion; //Field offset: 0x34
 	public CloudRegionFlag EnabledRegions; //Field offset: 0x38
 	public ConnectionProtocol Protocol; //Field offset: 0x3C
@@ -41,16 +41,16 @@ public class ServerSettings : ScriptableObject
 
 	public virtual string ToString() { }
 
-	public static bool 丁丌专丘丁三七东丄(string 世丑业丄东丁世丙丕) { }
+	public static bool 万不丞丐丐三丟三丂(string 丟不丏丐三丈丏不业) { }
 
-	public void 万丂世万丝丑丟丐丑(string 丂不东七丆丐丈业丁) { }
+	public void 下丛三且丂丑丄丛丈(string 丄丂丑七业丅丛丛丈) { }
 
-	public void 万丂世万丝丑丟丐丑(string 丂不东七丆丐丈业丁, CloudRegionCode 与丌丂丙丅丟丟专丛) { }
+	public void 不东下丒丂丝丈丑一(string 丂丞丂不上丂与世丈, int 丂东丛丈丅世丘丈丈, string 丄七丒丞丙丕丁不万) { }
 
-	public static void 丈丘一丈且上丘丏三() { }
+	public void 丐七不丏万与万不世(string 丄丂丑七业丅丛丛丈) { }
 
-	public void 丌丅丕丈一丘丆丌专(string 丂不东七丆丐丈业丁) { }
+	public void 丐七不丏万与万不世(string 丄丂丑七业丅丛丛丈, CloudRegionCode 三丐与丆丕丂丞丄且) { }
 
-	public void 丐丝七丐一丁丟世丁(string 丙且与东丆丝丏专丂, int 七丆丙丞专东丛丑丈, string 丝丈丏专丑丘不丛丁) { }
+	public static void 丙丑丞东上上丏与上() { }
 
 }

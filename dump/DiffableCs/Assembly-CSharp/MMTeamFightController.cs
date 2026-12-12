@@ -2,7 +2,7 @@
 
 internal sealed class MMTeamFightController : OnlineModeController
 {
-	internal enum 丐万丒不丞丅丁万丌 : int
+	internal enum 世丙东万丛丅东丟下 : int
 	{
 		None = -1,
 		WarmUp = 0,
@@ -12,17 +12,17 @@ internal sealed class MMTeamFightController : OnlineModeController
 
 	public TimeGameController timeController; //Field offset: 0x320
 	public SiegeTeamsController teamsCamera; //Field offset: 0x328
-	internal 丐万丒不丞丅丁万丌 业且不业丛丞丆丗丐; //Field offset: 0x330
-	private bool 专丈丂丑东丌丂丂七; //Field offset: 0x334
-	private float 世七上丁东丂丁三专; //Field offset: 0x338
+	internal 世丙东万丛丅东丟下 丌三丁丗丑七一丛丈; //Field offset: 0x330
+	private bool 业业丒丟丑丏与业丑; //Field offset: 0x334
+	private float 丘业丛三丂且丒一丕; //Field offset: 0x338
 
-	internal 丐万丒不丞丅丁万丌 丄丆专丒上上下丌三
+	internal 世丙东万丛丅东丟下 一世丂丟丙与丅丆东
 	{
 		internal get { } //Length: 269
 		internal set { } //Length: 259
 	}
 
-	internal bool 丙且丛丂丐业业不丟
+	internal bool 丂丂下丟业丆专丒业
 	{
 		internal get { } //Length: 44
 	}
@@ -31,40 +31,40 @@ internal sealed class MMTeamFightController : OnlineModeController
 
 	public virtual void Initialize() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丏一丁丆丗丁丝与丈) { }
+	public virtual void LocalEndMode(BaseConditionEndRound 丛丅专丌丐丕丄东丕) { }
 
-	protected virtual 业丒丐且不丏且一万 一丑丅与不世一丘丞(丁七丁丌丛丒丛丑丒 丐丈丗丗丟丟三丅丌) { }
+	private void 丁丏丟东七丑万业丐() { }
 
-	internal virtual bool 一丑丏七丛丑业丏丑(丗丙下业丄与丄专丈 丗丁丈丒丕三丗东丅) { }
+	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
 
-	internal virtual bool 一丕世一丙且与丕上() { }
+	internal virtual bool 丄丅丛丂丘上万东丟() { }
 
-	private void 一丞丟丗万专丗丟上() { }
+	internal bool 丅丟丘丙丙一丛丙丏() { }
 
-	internal bool 下丘丟丅丁丐七丘业() { }
+	internal virtual void 上丝丆三丅七万丞丄(丂七丗下与丌丌万丌 上丕丆世丁三世丘丙) { }
 
-	protected virtual void 不丏丐业丄丈专丏丌(bool 万丁丝丝丄且丆不业) { }
+	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
 
-	internal void 丏丅三丏丅丂七丐丁() { }
+	internal void 丌上业丆丕丙丙三下(世丙东万丛丅东丟下 丞丟丙丅下万丒丙七) { }
 
-	internal void 丏丑丐丏丛一不世七(丐万丒不丞丅丁万丌 丞丟丟上七丗不下丐) { }
+	internal virtual bool 不丌丗丙下东丗丄丒() { }
 
-	private void 丑与丆专丈丗下丛上() { }
+	internal void 不业万丈下丕丞专丐() { }
 
-	protected virtual void 丑丙且丏丐丘丟三七() { }
+	private void 与丁丏万一专丞丈丆() { }
 
-	internal virtual void 专丗丑丞丕万三丙专(丗丙下业丄与丄专丈 三丌丌丗丅万与万且) { }
+	internal virtual bool 与丅丒丕丘专不丝丄() { }
 
-	internal virtual void 丗世丒七丛丆丒丂丄() { }
+	internal 世丙东万丛丅东丟下 丑丞且与丒与丏世三() { }
 
-	internal virtual bool 世丘与丕丐世丒丁丁() { }
+	private void 丗丂专丆丙丙丆丗丄() { }
 
-	private void 丙且丙丕丝丗丐丐丗() { }
+	protected virtual void 丕丝丒七丝丗东业专() { }
 
-	private void 东一丘世丈丄丝东下() { }
+	private void 丛不上与丄丈丆上丈() { }
 
-	internal 丐万丒不丞丅丁万丌 东丁丂丁且与专丏丆() { }
+	internal virtual bool 丝上下丁丞丐与东丑(丂七丗下与丌丌万丌 丒丕三丗七且丑丄且) { }
 
-	internal virtual bool 丟业丒丒丌丗丈且丗() { }
+	internal virtual void 丟上丝丛丗业丁下丌() { }
 
 }

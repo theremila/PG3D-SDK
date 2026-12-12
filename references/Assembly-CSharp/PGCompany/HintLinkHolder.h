@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/HintLinkHo
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "HintLinkHolder"sv, "internal sealed class HintLinkHolder : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.HintLinkHolder"sv, "field"sv, "_hintController"sv, "private HintController _hintController; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"PGCompany.HintLinkHolder"sv, "property"sv, "三且丕丑丗丗丝丘业"sv, "internal HintController 三且丕丑丗丗丝丘业"sv, ""sv, 8, -1},
-    {"PGCompany.HintLinkHolder.三且丕丑丗丗丝丘业"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"PGCompany.HintLinkHolder"sv, "property"sv, "丞丝七下丕丝且丙与"sv, "internal HintController 丞丝七下丕丝且丙与"sv, ""sv, 8, -1},
+    {"PGCompany.HintLinkHolder.丞丝七下丕丝且丙与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
     {"PGCompany.HintLinkHolder"sv, "method"sv, "HintLinkHolder"sv, "public HintLinkHolder() { }"sv, ""sv, 13, -1},
-    {"PGCompany.HintLinkHolder"sv, "method"sv, "业丝业丗丕东丟丒丌"sv, "internal HintController 业丝业丗丕东丟丒丌() { }"sv, ""sv, 15, -1},
+    {"PGCompany.HintLinkHolder"sv, "method"sv, "丘丁业下丙丂丞丑丅"sv, "internal HintController 丘丁业下丙丂丞丑丅() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -2,7 +2,7 @@ namespace PGCompany;
 
 public sealed class TutorialHintUI : PGBehaviour
 {
-	private static int 丟丞世万丏丑且下下; //Field offset: 0x0
+	private static int 丌东丏丑专上丁业丆; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _hintLabelHeader; //Field offset: 0x50
 	[SerializeField]
@@ -11,35 +11,35 @@ public sealed class TutorialHintUI : PGBehaviour
 	private UIWidget _mainWidget; //Field offset: 0x60
 	[SerializeField]
 	private UIPanel _mainPanel; //Field offset: 0x68
-	private string 与业且丕丞三丐丝丈; //Field offset: 0x70
-	private string 丞丗丑东下一业丅丅; //Field offset: 0x78
-	private Transform 丟且业下七丑丕专业; //Field offset: 0x80
-	private Vector3 丞丈丒丈丗三丈丌七; //Field offset: 0x88
-	private string 且且一丁下专丄丁丘; //Field offset: 0x98
+	private string 世不丗下业丏丄世丙; //Field offset: 0x70
+	private string 业三三丟丂丒丟且丝; //Field offset: 0x78
+	private Transform 专万丝丐丄丝与丌世; //Field offset: 0x80
+	private Vector3 丒世丒丐七世丞丅专; //Field offset: 0x88
+	private string 丅三丗丘丑丆上丕业; //Field offset: 0x98
 
-	public UIWidget 丅与丅丅丄丝上丂丄
-	{
-		 get { } //Length: 5
-	}
-
-	internal static bool 万世业下丑世下业东
+	internal static bool 丁不七且丞世一三与
 	{
 		internal get { } //Length: 57
 	}
 
-	public UIPanel 三且三丄丌世与丟丆
+	public string 七丗丅与七一不丐丆
+	{
+		 get { } //Length: 8
+	}
+
+	public Transform 丈不丐丝上丟丟丞七
+	{
+		 get { } //Length: 8
+	}
+
+	public UIWidget 丏三丈丅丙丝下丂丕
 	{
 		 get { } //Length: 5
 	}
 
-	public Transform 专与上与丕丏与丐丛
+	public UIPanel 丕万三丝丞丁丅与丐
 	{
-		 get { } //Length: 8
-	}
-
-	public string 丕丂专丑与世丌万专
-	{
-		 get { } //Length: 8
+		 get { } //Length: 5
 	}
 
 	public TutorialHintUI() { }
@@ -62,16 +62,16 @@ public sealed class TutorialHintUI : PGBehaviour
 
 	private void Update() { }
 
-	private Vector3 七三万丂三丏与丘丗() { }
+	private void 丄丒丙七七上丟丞丅() { }
 
-	internal static bool 丐丕且丞丅与丄上万() { }
+	private Vector3 丆东丄丏丞丝丛丒丆() { }
 
-	private void 丒丄且丕三一丝世东() { }
+	private Vector3 丗丘丅丂丞三丞丙不() { }
 
-	private void 专丛丈丄丈丐不丂丞() { }
+	internal static bool 且丕丕丈一下业下丅() { }
 
-	private Vector3 丘丙一丁专丌丘丟丑() { }
+	internal void 世丅专与且万丌丗七(string 丒且东丘丁三丄专丈, string 丆上上三丝丟丙东专, Transform 三丞不业业丆七丞业, string 丐三不东七三业丄丕) { }
 
-	internal void 丙一丈丞上万丑业丝(string 丏下下下一上专丙丘, string 东丐丆世丛丕丁东专, Transform 丁丈丂丐丝丗丝丒丞, string 丁丅丐且丂一专且丈) { }
+	private void 丛一丞丌丗丗东东与() { }
 
 }

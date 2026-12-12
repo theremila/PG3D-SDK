@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/NotificationMessageH
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "NotificationMessageHandler"sv, "internal class NotificationMessageHandler : PGBehaviour"sv, ""sv, 3, -1},
     {"NotificationMessageHandler"sv, "field"sv, "notificationType"sv, "public ClanNotificationType notificationType; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"NotificationMessageHandler"sv, "field"sv, "丛丏上丕三丁丌一丑"sv, "private NotificationMessageController 丛丏上丕三丁丌一丑; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"NotificationMessageHandler"sv, "field"sv, "上且不丄丞三丂丙不"sv, "private NotificationMessageController 上且不丄丞三丂丙不; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"NotificationMessageHandler"sv, "field"sv, "newMessageSprite"sv, "public GameObject newMessageSprite; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"NotificationMessageHandler"sv, "field"sv, "countLabel"sv, "public UILabel countLabel; //Field offset: 0x68"sv, ""sv, 8, 104},
     {"NotificationMessageHandler"sv, "method"sv, "NotificationMessageHandler"sv, "public NotificationMessageHandler() { }"sv, ""sv, 10, -1},
     {"NotificationMessageHandler"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"NotificationMessageHandler"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"NotificationMessageHandler"sv, "method"sv, "丌丑丐且专丞与丑丝"sv, "private void 丌丑丐且专丞与丑丝(ClanNotificationType 且丄丐丄丒丌东丙万, NotificationResponseStruct 丛丗一七下业上丄丞) { }"sv, ""sv, 16, -1},
+    {"NotificationMessageHandler"sv, "method"sv, "丝丛丁丙丏业丂且丙"sv, "private void 丝丛丁丙丏业丂且丙(ClanNotificationType 丕世上丌丆丌丑丆且, NotificationResponseStruct 丂丂业丏丆且万丛丞) { }"sv, ""sv, 16, -1},
 }};
 }

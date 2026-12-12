@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PortalForPlayerController"sv, "field"sv, "disableDefaultSound"sv, "public bool disableDefaultSound; //Field offset: 0x29"sv, "[Header(\"Выключить стандартный звук телепорта\")]"sv, 9, 41},
     {"PortalForPlayerController"sv, "field"sv, "teleportEffectName"sv, "public string teleportEffectName; //Field offset: 0x30"sv, "[Header(\"Из Assets/Resources/TeleportEffects/\")]"sv, 11, 48},
     {"PortalForPlayerController"sv, "field"sv, "howLongEffectIsEnabled"sv, "public float howLongEffectIsEnabled; //Field offset: 0x38"sv, ""sv, 12, 56},
-    {"PortalForPlayerController"sv, "field"sv, "且下丅丙丄丐丟丁丑"sv, "private Transform 且下丅丙丄丐丟丁丑; //Field offset: 0x40"sv, ""sv, 13, 64},
+    {"PortalForPlayerController"sv, "field"sv, "丟上丌与丅不世七丁"sv, "private Transform 丟上丌与丅不世七丁; //Field offset: 0x40"sv, ""sv, 13, 64},
     {"PortalForPlayerController"sv, "method"sv, "PortalForPlayerController"sv, "public PortalForPlayerController() { }"sv, ""sv, 15, -1},
-    {"PortalForPlayerController"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }"sv, ""sv, 17, -1},
-    {"PortalForPlayerController"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 东丙丘丘万七且专丗) { }"sv, ""sv, 19, -1},
+    {"PortalForPlayerController"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 17, -1},
+    {"PortalForPlayerController"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 19, -1},
     {"PortalForPlayerController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 21, -1},
     {"PortalForPlayerController"sv, "method"sv, "Teleport"sv, "public void Teleport() { }"sv, ""sv, 23, -1},
 }};

@@ -14,40 +14,16 @@ public class SquadPanelGUI : MonoBehaviour
 
 		public <>c() { }
 
-		internal int 丁丁丅一丟下丗丆丏(Transform x, Transform y) { }
+		internal int 一丛一丒丐丈与丁下(Transform x, Transform y) { }
 
-		internal void 丏丅丂下不丁七且丄() { }
+		internal bool 丈丑三不丛业与丞下(string x) { }
 
-		internal bool 丏丙丕丈丐丑七丆丞(string x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 一丈丈丛七丅业丘业
-	{
-		public string mapName; //Field offset: 0x10
-
-		public 一丈丈丛七丅业丘业() { }
-
-		internal bool 丁丈丕丙丛丆上不不(不丕丏丞世七东丁丘 x) { }
+		internal void 不业丟丝丐丆丕业万() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄下丏与下丒丛丛七
-	{
-		public SquadPanelGUI <>4__this; //Field offset: 0x10
-		public int i; //Field offset: 0x18
-		public Func<不丕丏丞世七东丁丘, Boolean> <>9__0; //Field offset: 0x20
-
-		public 丄下丏与下丒丛丛七() { }
-
-		internal bool 丗且丝丄丂丂丐丑丆(不丕丏丞世七东丁丘 x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 专七丂丁丕三与丏丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下世丗丙丆上万丘不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -66,7 +42,7 @@ public class SquadPanelGUI : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专七丂丁丕三与丏丏(int <>1__state) { }
+		public 下世丗丙丆上万丘不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -84,7 +60,31 @@ public class SquadPanelGUI : MonoBehaviour
 
 	}
 
-	internal static SquadPanelGUI 下万丝丛业丁一丕丁; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 与与丗丟专与丒丌丗
+	{
+		public string mapName; //Field offset: 0x10
+
+		public 与与丗丟专与丒丌丗() { }
+
+		internal bool 丙上万丆世下万下七(丒下一世丗丕与丅万 x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙且丈下丐业丝丁七
+	{
+		public SquadPanelGUI <>4__this; //Field offset: 0x10
+		public int i; //Field offset: 0x18
+		public Func<丒下一世丗丕与丅万, Boolean> <>9__0; //Field offset: 0x20
+
+		public 丙且丈下丐业丝丁七() { }
+
+		internal bool 丒丝丝且丙丈丞丙丁(丒下一世丗丕与丅万 x) { }
+
+	}
+
+	internal static SquadPanelGUI 上业三三专丝世业世; //Field offset: 0x0
 	public UIButton chatSendButton; //Field offset: 0x20
 	public UITable chatTable; //Field offset: 0x28
 	public UIScrollView chatScrollView; //Field offset: 0x30
@@ -161,22 +161,22 @@ public class SquadPanelGUI : MonoBehaviour
 	public GameObject miniModesWrap; //Field offset: 0x260
 	public UITable buttonsTable; //Field offset: 0x268
 	public bool isActive; //Field offset: 0x270
-	private bool 七丂丗上东丘不丗丘; //Field offset: 0x271
-	private bool 七丑且丌丐丙丝三与; //Field offset: 0x272
-	private bool 丂丕丕丒一不丂上专; //Field offset: 0x273
-	private bool 世与丞丟丐三丝丘东; //Field offset: 0x274
-	private bool 丘万丒专七丄丆丗且; //Field offset: 0x275
-	private bool 不丝丘丕专世东丄下; //Field offset: 0x276
+	private bool 业业一上三丐与业丗; //Field offset: 0x271
+	private bool 丟七丞丞专丂丂丂丄; //Field offset: 0x272
+	private bool 丂与丟丛丐丂一丏丁; //Field offset: 0x273
+	private bool 丐三专上上丁丌丕世; //Field offset: 0x274
+	private bool 专丒不丂一丅与世丑; //Field offset: 0x275
+	private bool 东业丘一丒丟世丂丞; //Field offset: 0x276
 	public SquadPlayerPreview[] playerPreviews; //Field offset: 0x278
-	private IDisposable 与丞丗丙世丌且上丗; //Field offset: 0x280
-	private IDisposable 丞丅东丁丐东丗下丟; //Field offset: 0x288
-	private IDisposable 丄下七丕丆七一丂丑; //Field offset: 0x290
-	private Texture 丟一且丛丁丘世丛丈; //Field offset: 0x298
-	private AllScenesForMode 丘丁丛丕丏丝上万丆; //Field offset: 0x2A0
+	private IDisposable 且上丗万丌丞且东丞; //Field offset: 0x280
+	private IDisposable 丂且与三丐丒不丝一; //Field offset: 0x288
+	private IDisposable 上丄下下丗丙丝丗且; //Field offset: 0x290
+	private Texture 丂三丈丅丂万上丏丏; //Field offset: 0x298
+	private AllScenesForMode 东丕丝丁且世下上下; //Field offset: 0x2A0
 	[Header("Siege")]
 	public SquadPlayerPreview siegeLeaderPreview; //Field offset: 0x2A8
 	public SquadPlayerPreview playerPreviewItem; //Field offset: 0x2B0
-	private List<SquadPlayerPreview> 一且三世丆七万丌业; //Field offset: 0x2B8
+	private List<SquadPlayerPreview> 丅东丟专丈丄丒丟丁; //Field offset: 0x2B8
 	public UIScrollView siegePreviewsScroll; //Field offset: 0x2C0
 	public UIGrid siegePreviewsGrid; //Field offset: 0x2C8
 	public GameObject startGameBlock; //Field offset: 0x2D0
@@ -186,26 +186,26 @@ public class SquadPanelGUI : MonoBehaviour
 	private GameObject _buttonsContainer; //Field offset: 0x2E8
 	[SerializeField]
 	private GameObject _downloadContainer; //Field offset: 0x2F0
-	private GameObject 且丒丄丈丌与且丁不; //Field offset: 0x2F8
-	private Vector3 丝七丑丗三专丘七丂; //Field offset: 0x300
-	private int 丑东专丙专与丂专丞; //Field offset: 0x30C
-	private 专丟丝且丅东丈一丂 丑三丅丆丂万专与下; //Field offset: 0x310
-	private List<丂丐丒专丗不丛不不> 一丟丅丘丌不业丛丒; //Field offset: 0x318
-	private List<SceneInfo> 丕不业东东业丟丝丟; //Field offset: 0x320
-	private Comparison<Transform> 与丌丛丙丅业丄丂丒; //Field offset: 0x328
-	private float 丛丞下丗丑万丝丐一; //Field offset: 0x330
+	private GameObject 下丅丐不下业丈丄专; //Field offset: 0x2F8
+	private Vector3 丌丁一东业丁上丌丝; //Field offset: 0x300
+	private int 丅丞与丝丂丛且丑丙; //Field offset: 0x30C
+	private 丝丁丐世上丟下丁丙 业三上一世丐丙丈丒; //Field offset: 0x310
+	private List<世不上丒丈丅三丄丛> 丐东东且丛丏丙且丟; //Field offset: 0x318
+	private List<SceneInfo> 不丕丅丒七丁丘下业; //Field offset: 0x320
+	private Comparison<Transform> 丒丝上上且一专丐与; //Field offset: 0x328
+	private float 丈丂业丕一丈丅丏丛; //Field offset: 0x330
 	[HideInInspector]
 	public bool updatePlayersGrid; //Field offset: 0x334
 
 	public SquadPanelGUI() { }
 
-	public void ActivatePanel(bool 七丂丗上东丘不丗丘, bool 七丑且丌丐丙丝三与, 一丌丑丌丁丂一丘丝 丅专丛世丅丛丛丁三) { }
+	public void ActivatePanel(bool 业业一上三丐与业丗, bool 丟七丞丞专丂丂丂丄, 丗三东丈丏丄丒丒丞 业丌一下丈丗世专丅) { }
 
-	public void AddChatMessage(string 丌丗丝丝丒丁一丁丁, string 三上上丒东丘丝一丅, string 丆丙丂业与丆丞丏丑, bool 丒丕丏丐丅丐丁丆东) { }
+	public void AddChatMessage(string 万丏不丂丅一丌丄丆, string 丘业丑丕丕丅丙与不, string 与丒丛丝丗世不不万, bool 丗丄丛东业丙丘丑丕) { }
 
 	private void Awake() { }
 
-	public void CenterOnMode(GameObject 丁丈丙且七七丘丕东) { }
+	public void CenterOnMode(GameObject 下丞丄丌丁且丟丗丝) { }
 
 	public void ClearChat() { }
 
@@ -237,135 +237,135 @@ public class SquadPanelGUI : MonoBehaviour
 
 	public void ResetSelectedMapList() { }
 
-	public void SendSmile(string 丈与万上七丂世丞丕) { }
+	public void SendSmile(string 丄世东丝丁丑世三业) { }
 
-	public void SetAvaliableSlots(int 东丟丂丒且三三丛丅) { }
+	public void SetAvaliableSlots(int 丌丞专丆不丌丆丟万) { }
 
-	public void SetDungeonAvaliableByModules(bool 丁丈上丘丆专且东东) { }
+	public void SetDungeonAvaliableByModules(bool 丄丙丄专丒丄世丅下) { }
 
-	public void SetDungeonAvaliableByProgress(bool 丁丈上丘丆专且东东, int 丈丟丌丞丕丛东丛丄) { }
+	public void SetDungeonAvaliableByProgress(bool 丄丙丄专丒丄世丅下, int 丈丞上万丈丁东专丐) { }
 
 	public void SetEmptyGameMode() { }
 
-	public void SetFullStatus(bool 丛丅下丈业丂与万丙) { }
+	public void SetFullStatus(bool 一丙丘丁丂下下与丘) { }
 
-	public void SetMiniGamesPriceActive(bool 七丂丗上东丘不丗丘, int 万七业丌丕丝丗丝世, bool 丟丂丑丈丌与丛丌专) { }
+	public void SetMiniGamesPriceActive(bool 业业一上三丐与业丗, int 丕丗丝丑东丁丟丁万, bool 七丐丆与丐与不丛丆) { }
 
-	public void SetViewMiniGameGUI(bool 七丂丗上东丘不丗丘) { }
+	public void SetViewMiniGameGUI(bool 业业一上三丐与业丗) { }
 
-	public void ShowMessagePanel(string 三上上丒东丘丝一丅, bool 丘一丏与万专丛丑丘, bool 丅专世丏丗丗丐世丐) { }
+	public void ShowMessagePanel(string 丘业丑丕丕丅丙与不, bool 丕七丐下三丄丘丙丝, bool 东丒丂东丝丌丗下丆) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	public void UpdateSquadInfo(丂世东且上丝丆一不 上丘一丘丌丈丁丞丟, List<丂世东且上丝丆一不> 不丆七丛丌丅丕且一) { }
+	public void UpdateSquadInfo(业丒丕一丝丐丄丝丆 丕丘丞三丐丗丒丂七, List<业丒丕一丝丐丄丝丆> 一丅丘丛丆丛丐与丕) { }
 
-	public void UpdateSquadTicketsInfo(List<丂世东且上丝丆一不> 不丆七丛丌丅丕且一, int 专丘丄丕且丑万丗且) { }
+	public void UpdateSquadTicketsInfo(List<业丒丕一丝丐丄丝丆> 一丅丘丛丆丛丐与丕, int 三业丈丝丑不丂三丐) { }
 
-	public void UpdateStartTimer(bool 且三丆丈丙丏东丏业, float 丞丟丟上七丗不下丐 = 0) { }
+	public void UpdateStartTimer(bool 专丙丏丒不三三三与, float 丞丟丙丅下万丒丙七 = 0) { }
 
-	private void 一上丙丝专丞丞丗万(专丟丝且丅东丈一丂 且丛丅且丞七丌万丝) { }
+	private void 丁丘下丕不七丒一丌(MapPreviewGUI 丆世丈丗东下东丗丛, SceneInfo 东世丄业专丟下丘丕, List<Int32> 三丘丞丄丝丄七丙七, 世不上丒丈丅三丄丛 丝下丕丕上丌上七七 = null, 丙东三丙丁七丂专丏 万丕丘与丂丑丐丞世 = 0) { }
 
-	private void 丁丈丕丗丕丆丛世丑() { }
+	private void 丁丘丛不丈专一一与() { }
 
-	private void 丁丈丕丗丕丆丛世丑(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 七丘丈不一上丄丑下(丝丁丐世上丟下丁丙 与专丕世丂丈丌专丑) { }
 
-	private void 丁上丏丆丄丕丝七丞(MapPreviewGUI 业丗丈上丒丛三丈丗) { }
+	private void 丄丄丟与丝丞丏丗丐() { }
 
-	private void 丁丙一丄丙一丟万三() { }
+	private void 丄丄丟与丝丞丏丗丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 七丂上丈七丗丞万丅(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丄丕丁丑丁不世丑丟() { }
 
-	private void 七下丘丐丁丙丈丂东(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丆丂与丄不丑上业专(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 七丒丅三世丄世下丏() { }
+	private bool 万丝丅世与丗丈上丏(丝丁丐世上丟下丁丙 与专丕世丂丈丌专丑) { }
 
-	[IteratorStateMachine(typeof(专七丂丁丕三与丏丏))]
-	private IEnumerator 丄丆丗不丑丗丐丁丟() { }
+	internal void 丈丈丑丝上下与七东(丆丙丑上丌丛丕丅下 丒丘丙丘丏丒丕丒丐) { }
 
-	internal void 丄丛丙丄丂丈专丞专(MapPreviewGUI 东丂三丑不东一丛丙) { }
+	private void 三丒丏三丅丑三丆专() { }
 
-	private void 丅万一丄上丄丛丝丗(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 三专丁东上七丟丏丛() { }
 
-	private void 丅不丙丐业丈世丈丒() { }
+	private void 三丞丛丘业丆丆丅上(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丆丈下丌丞丄丕丟丌() { }
+	private void 三丞丛丘业丆丆丅上() { }
 
-	private void 丈七丘世丏丁下三丘(MapPreviewGUI 业丗丈上丒丛三丈丗, SceneInfo 丝丂丌丆丟七七丈三, List<Int32> 不世业丂丞丘丙上丆, 丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏 = null, 上业七东一丘丞丄丄 世下丌丅七与一丝不 = 0) { }
+	private void 三丟丅丌丐业万丂下() { }
 
-	private void 丈丅七七七丒一丏丗(IEnumerable<Int32> 与丘丅三丒一丟丆丞) { }
+	private void 丌一丄专丁丌万丈专(string 丂与丙丂丐丒七三一) { }
 
-	internal void 丈丛丑丅丟丄丒丟丛(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
+	internal void 不丈丒世上丁丒丑丄(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	private void 三丌丝与且丞与世丟(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private Transform 不丐业下专世丈万万(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	private void 三丌丝与且丞与世丟() { }
+	private void 与丁上丝丙三丑丁丞(GameObject 七丙不丕丆与丌丄丞) { }
 
-	private static List<Int32> 上丁与丅七丘东下丆(string 东一丄丕丞丘七丝与, 业与东丞七丛万且丝 与下丝专丒上丅业丙) { }
+	internal void 与世与万丘丙丄东丛(丛丞丄丕世丂丏三丑 丐七丗丕万且丒业万) { }
 
-	private void 丌丗丞世丕丌丒一丑() { }
+	internal void 丏七下一丁下丙且一() { }
 
-	private void 不丆与丏三丄丄丘丐() { }
+	private void 丏丅丂丑下且丗丙丂(MapPreviewGUI 丆世丈丗东下东丗丛) { }
 
-	private void 不丆与丏三丄丄丘丐(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 丏万丆丟一一丁丘丈(string 丘业丑丕丕丅丙与不) { }
 
-	[CompilerGenerated]
-	private List<Transform> 不丒丐万丌丞且七业(Transform 丑世万丝与上七丗丗) { }
+	private void 丐万丅下下丗丒世丝() { }
 
-	private void 不且业丟丄与上丒与() { }
+	private void 丑一且不且丟丁丘七() { }
 
-	private void 与一丈丙业丈丂丑丕() { }
+	internal void 丑七丌丄丅丒专三丈(MapPreviewGUI 丐且丈丑丏丌专丂不) { }
 
-	private void 与丈专丂与世东丝与(GameObject 不丌与下万丈丏丂丐) { }
+	internal void 丑万业上与丟下世不(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	private void 与丏万丒丐丌且丁上() { }
+	internal void 丒业丏丟丛三下一丘(丛丙丄一东上一七丙 丐且丈丑丏丌专丂不, 与丁东一丛丕不丄丞 丝世世东丏丐丑业丄) { }
 
-	private void 丏七丈与丟万上丅三(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 专丕丏丝丟丄业业丅(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	private void 丏丐丈丂七丄丕丙丁(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	internal void 丐丏丄一丌与上丒三(丂丝世业丟丘下上丙 东丂三丑不东一丛丙, 业与东丞七丛万且丝 万下丒丏丌世且不丛) { }
-
-	internal void 丑一丐专且丂下东东(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
-
-	internal void 丑丄丝三丙丐世丄丞() { }
-
-	private void 丑丗下丒丅丒丂不万(string 东一丄丕丞丘七丝与) { }
-
-	internal void 专东丝丞七七丝万丂(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
-
-	internal void 且万三丗丗与万丒东() { }
-
-	private void 丕丐丞丗东丝上万丞() { }
-
-	private Transform 丕丟一丆东下丞丂七(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
-
-	internal void 丘丑丝业丒业且丞东(丞专不不丆丏一三东 丁与七下七上丘上与) { }
-
-	internal void 业丘丐且下不下丈丏(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
-
-	internal void 丛下东丈世上丛丄丆(string 三上上丒东丘丝一丅) { }
-
-	private void 东丅与业七世世丅丟() { }
-
-	private void 东与丌丘丗丙丁丙丈() { }
-
-	internal void 东且一丑一丛丗丅七(丂丝世业丟丘下上丙 东丂三丑不东一丛丙) { }
-
-	private bool 东业丅丛丅不丒丞丏(专丟丝且丅东丈一丂 丑三丅丆丂万专与下) { }
-
-	internal void 丝万丟七七丅丕业东(上专丟下世丞丞七三 一专丂丏丝丞与不丐) { }
-
-	internal void 丝与上世不丟丙与丄() { }
-
-	private bool 丝业下丟东丙且与专(专丟丝且丅东丈一丂 且丛丅且丞七丌万丝) { }
-
-	private void 丞七东世业丄丒丅丙() { }
-
-	internal void 丞丙丈下丈丒丗丁丅(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
+	internal void 丗丁不丞上且丙专丐() { }
 
 	[CompilerGenerated]
-	private void 丟丝东丏丙丛丝丈下(Texture 丅丝一下且丄业丒丒) { }
+	private List<Transform> 丗丒丏丑丈且丌上三(Transform 丝丟丟下七丟三且丞) { }
+
+	private bool 且世丙丆丞世业丘上(丝丁丐世上丟下丁丙 业三上一世丐丙丈丒) { }
+
+	private void 丕上丄丑丐丕丅丑丏(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	[CompilerGenerated]
+	private void 丕不丗下丌业丘丂丁(Texture 丗三丕下与丌丝丈丂) { }
+
+	private void 丕且丒且丅丞丄丕上() { }
+
+	private static List<Int32> 丘丁一丅丞丄丁不东(string 丂与丙丂丐丒七三一, 与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑) { }
+
+	private void 丙丁丗专三丅丆与丏() { }
+
+	internal void 丙丂上下丕丛丝丝丟(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
+
+	[IteratorStateMachine(typeof(下世丗丙丆上万丘不))]
+	private IEnumerator 业万与丏下世丈丆丙() { }
+
+	private void 业上丘丕丞东丟不丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	internal void 业丝丗丌世丏上丐一(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
+
+	private void 丛三丁丅丟丁丘三丘() { }
+
+	private void 丛专丈丐丐丏与丌丐() { }
+
+	private void 东专丅七万丛丕丒丁(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 东专丅七万丛丕丒丁() { }
+
+	private void 东丛丒丈上丈丕专丟(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	internal void 丝丆丂且万东世三丒(丛丙丄一东上一七丙 丐且丈丑丏丌专丂不) { }
+
+	private void 丝三丗上丌丆丑丌丒() { }
+
+	private void 丝丒丙上丄不丗丕丈(IEnumerable<Int32> 世业万七一与丟上丁) { }
+
+	private void 丝丗丂专丙丞七丛专(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丟下上业丛丁下丁丑() { }
 
 }

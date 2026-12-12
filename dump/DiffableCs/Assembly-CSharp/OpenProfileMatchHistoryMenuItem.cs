@@ -2,7 +2,7 @@
 
 public class OpenProfileMatchHistoryMenuItem : ContextMenuItemBase
 {
-	private UIButton 丄不丟且丘丂丄一不; //Field offset: 0x28
+	private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28
 
 	public OpenProfileMatchHistoryMenuItem() { }
 
@@ -10,9 +10,9 @@ public class OpenProfileMatchHistoryMenuItem : ContextMenuItemBase
 
 	public virtual void Interact() { }
 
-	private void 丑丁七丙丙上丏丒丐(bool 东丌上丑东世一一专) { }
+	private void 丏丆丒丘三丑丙不丑(bool 东七七丙世不丙丑丗) { }
 
 	[CompilerGenerated]
-	internal static void 业丗丕丘业丙丘一丟(bool 丏丙下下万世丒丏七) { }
+	internal static void 且丕丄与丈丆东上丌(bool 且下世丛东丝丟丘丂) { }
 
 }

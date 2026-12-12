@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"LightMapUvSaver.MeshRenderWithName"sv, "field"sv, "uvTiling"sv, "public Vector4 uvTiling; //Field offset: 0x2C"sv, ""sv, 11, 44},
     {"LightMapUvSaver.MeshRenderWithName"sv, "method"sv, "MeshRenderWithName"sv, "public MeshRenderWithName() { }"sv, ""sv, 13, -1},
     {"LightMapUvSaver"sv, "field"sv, "meshRenderersToSave"sv, "public List<MeshRenderWithName> meshRenderersToSave; //Field offset: 0x20"sv, ""sv, 17, 32},
-    {"LightMapUvSaver"sv, "field"sv, "丏七丞丐丆东丒丝丘"sv, "private List<MeshRenderer> 丏七丞丐丆东丒丝丘; //Field offset: 0x28"sv, ""sv, 18, 40},
+    {"LightMapUvSaver"sv, "field"sv, "丄丕丙丝一与丒东一"sv, "private List<MeshRenderer> 丄丕丙丝一与丒东一; //Field offset: 0x28"sv, ""sv, 18, 40},
     {"LightMapUvSaver"sv, "field"sv, "oldLightmaps"sv, "public Texture2D[] oldLightmaps; //Field offset: 0x30"sv, ""sv, 19, 48},
     {"LightMapUvSaver"sv, "method"sv, "LightMapUvSaver"sv, "public LightMapUvSaver() { }"sv, ""sv, 21, -1},
-    {"LightMapUvSaver"sv, "method"sv, "七不丟丗丗丛业丐丅"sv, "private void 七不丟丗丗丛业丐丅() { }"sv, ""sv, 23, -1},
-    {"LightMapUvSaver"sv, "method"sv, "世丝业与三丏丘上丂"sv, "private void 世丝业与三丏丘上丂() { }"sv, ""sv, 25, -1},
-    {"LightMapUvSaver"sv, "method"sv, "东丁专三丏丐丅丂丝"sv, "private MeshRenderer 东丁专三丏丐丅丂丝(string 丐下丄丆丏世丁一一, int 不东七丝丝且丟业丘, string 七丛丝丅且丝七丅丁) { }"sv, ""sv, 27, -1},
+    {"LightMapUvSaver"sv, "method"sv, "上丛丛丞丈丞且丆一"sv, "private void 上丛丛丞丈丞且丆一() { }"sv, ""sv, 23, -1},
+    {"LightMapUvSaver"sv, "method"sv, "丏丕丈不丞不丝丙丒"sv, "private MeshRenderer 丏丕丈不丞不丝丙丒(string 丞七专万丞丐一三丒, int 丒丟下下一一丙不上, string 且业丒丐丈不丌三丄) { }"sv, ""sv, 25, -1},
+    {"LightMapUvSaver"sv, "method"sv, "且丛丌丛丁丏丆丈丗"sv, "private void 且丛丌丛丁丏丆丈丗() { }"sv, ""sv, 27, -1},
 }};
 }

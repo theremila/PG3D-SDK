@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"WeaponTargetDetectorAny"sv, "field"sv, "farScale"sv, "public float farScale; //Field offset: 0x44"sv, ""sv, 9, 68},
     {"WeaponTargetDetectorAny"sv, "field"sv, "scaleLerpSpeed"sv, "public float scaleLerpSpeed; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"WeaponTargetDetectorAny"sv, "method"sv, "WeaponTargetDetectorAny"sv, "public WeaponTargetDetectorAny() { }"sv, ""sv, 12, -1},
-    {"WeaponTargetDetectorAny"sv, "method"sv, "一丒不丆东丗下丗上"sv, "private void 一丒不丆东丗下丗上(float 丑丏丗丙丄丏丁不且) { }"sv, ""sv, 14, -1},
-    {"WeaponTargetDetectorAny"sv, "method"sv, "丄丆专东丙丗专且丙"sv, "internal virtual void 丄丆专东丙丗专且丙(Transform 下丑丞丛丛丏世丐丆, float 丅丘业丌丐丞丁世不) { }"sv, ""sv, 16, -1},
-    {"WeaponTargetDetectorAny"sv, "method"sv, "丄丆专东丙丗专且丙"sv, "internal virtual void 丄丆专东丙丗专且丙(List<Transform> 丒丞一丄丟丒上且丁) { }"sv, ""sv, 18, -1},
+    {"WeaponTargetDetectorAny"sv, "method"sv, "丏丙万丈万丈上下丗"sv, "internal virtual void 丏丙万丈万丈上下丗(Transform 上世业且丁丝且丆丘, float 且七丄东业丌丑且丄) { }"sv, ""sv, 14, -1},
+    {"WeaponTargetDetectorAny"sv, "method"sv, "丏丙万丈万丈上下丗"sv, "internal virtual void 丏丙万丈万丈上下丗(List<Transform> 七丙专上丈与丟万丝) { }"sv, ""sv, 16, -1},
+    {"WeaponTargetDetectorAny"sv, "method"sv, "丒且丝丌万下且业专"sv, "private void 丒且丝丌万下且业专(float 丅不七丛丁丒丗丄丅) { }"sv, ""sv, 18, -1},
 }};
 }

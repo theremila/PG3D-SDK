@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"ButtonPressEffect"sv, "field"sv, "enableOnPress"sv, "private List<GameObject> enableOnPress; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"ButtonPressEffect"sv, "field"sv, "enableOnRelease"sv, "private List<GameObject> enableOnRelease; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"ButtonPressEffect"sv, "method"sv, "ButtonPressEffect"sv, "public ButtonPressEffect() { }"sv, ""sv, 16, -1},
-    {"ButtonPressEffect"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丏不七丁丑丞东丁下) { }"sv, ""sv, 18, -1},
+    {"ButtonPressEffect"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 上丝上丏丟丑万丘丂) { }"sv, ""sv, 18, -1},
 }};
 }

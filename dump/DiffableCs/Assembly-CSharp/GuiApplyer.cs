@@ -21,12 +21,12 @@ public class GuiApplyer : MonoBehaviour
 
 	internal override void OnEnable() { }
 
-	internal override bool 丄丝丏下丕丅丁丝丝() { }
+	protected override void 丁一丟丁不丙丙七丗() { }
 
-	protected override void 丏三丙上且一与三丙() { }
+	internal override bool 丗丆丅且不下东丛丞() { }
 
-	internal override bool 丘七丈丁一丝丛丕丐() { }
+	internal override void 世丅专与且万丌丗七(GuiApplyersGroup 丌下三丟丁三丕丛丌) { }
 
-	internal override void 丙一丈丞上万丑业丝(GuiApplyersGroup 丞丟丒不丕七业丛七) { }
+	internal override bool 世且不丕丟万世丐三() { }
 
 }

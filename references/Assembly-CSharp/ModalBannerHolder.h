@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ModalBannerHolder.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "ModalBannerHolder"sv, "internal sealed class ModalBannerHolder : PGBehaviour"sv, ""sv, 3, -1},
-    {"ModalBannerHolder"sv, "field"sv, "丑丝丈下下下丁丗丒"sv, "private static ModalBannerHolder 丑丝丈下下下丁丗丒; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ModalBannerHolder"sv, "field"sv, "丗丘上三丛世丞丂上"sv, "private static List<三丑丐丈丂丛不丆且> 丗丘上三丛世丞丂上; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"ModalBannerHolder"sv, "field"sv, "丛丗丝丌丒专丘丏丂"sv, "private static ModalBannerHolder 丛丗丝丌丒专丘丏丂; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ModalBannerHolder"sv, "field"sv, "万丌丛与万东专三丁"sv, "private static List<丌丞丒丑丞丘下丛丘> 万丌丛与万东专三丁; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"ModalBannerHolder"sv, "field"sv, "mainStoreDisablerHolder"sv, "internal GameObject mainStoreDisablerHolder; //Field offset: 0x50"sv, "[SerializeField]"sv, 8, 80},
     {"ModalBannerHolder"sv, "field"sv, "mainStoreHolder"sv, "internal BankBannersHolder mainStoreHolder; //Field offset: 0x58"sv, "[SerializeField]"sv, 10, 88},
     {"ModalBannerHolder"sv, "field"sv, "universalRewardHolder"sv, "internal BankBannersHolder universalRewardHolder; //Field offset: 0x60"sv, "[SerializeField]"sv, 12, 96},
@@ -20,14 +20,14 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"ModalBannerHolder"sv, "field"sv, "RewardedInterstitialHolder"sv, "internal BankBannersHolder RewardedInterstitialHolder; //Field offset: 0x80"sv, "[SerializeField]"sv, 20, 128},
     {"ModalBannerHolder"sv, "field"sv, "progressRoadHolder"sv, "internal BankBannersHolder progressRoadHolder; //Field offset: 0x88"sv, "[SerializeField]"sv, 22, 136},
     {"ModalBannerHolder"sv, "field"sv, "billingUsupportedTryWebShopHolder"sv, "internal BankBannersHolder billingUsupportedTryWebShopHolder; //Field offset: 0x90"sv, "[SerializeField]"sv, 24, 144},
-    {"ModalBannerHolder"sv, "property"sv, "丒丘丆丒丟丕万东东"sv, "internal static ModalBannerHolder 丒丘丆丒丟丕万东东"sv, ""sv, 26, -1},
-    {"ModalBannerHolder.丒丘丆丒丟丕万东东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 781"sv, ""sv, 28, -1},
+    {"ModalBannerHolder"sv, "property"sv, "丑一三丏不丞上丅万"sv, "internal static ModalBannerHolder 丑一三丏不丞上丅万"sv, ""sv, 26, -1},
+    {"ModalBannerHolder.丑一三丏不丞上丅万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 781"sv, ""sv, 28, -1},
     {"ModalBannerHolder"sv, "method"sv, "ModalBannerHolder"sv, "private static ModalBannerHolder() { }"sv, ""sv, 31, -1},
     {"ModalBannerHolder"sv, "method"sv, "ModalBannerHolder"sv, "public ModalBannerHolder() { }"sv, ""sv, 33, -1},
     {"ModalBannerHolder"sv, "method"sv, "ShowBillingUsupportedTryWebShop"sv, "public void ShowBillingUsupportedTryWebShop() { }"sv, "[ContextMenu(\"Show BillingUsupportedTryWebShop\")]"sv, 36, -1},
-    {"ModalBannerHolder"sv, "method"sv, "三丂世丏不万三丈丂"sv, "internal 三丑丐丈丂丛不丆且 三丂世丏不万三丈丂(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 38, -1},
-    {"ModalBannerHolder"sv, "method"sv, "与与世业丘业与丒丈"sv, "internal void 与与世业丘业与丒丈(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 40, -1},
-    {"ModalBannerHolder"sv, "method"sv, "丏东丄业世不丄丁丄"sv, "internal bool 丏东丄业世不丄丁丄(三丑丐丈丂丛不丆且 丄丁丄丒与丛下丟丌) { }"sv, ""sv, 42, -1},
-    {"ModalBannerHolder"sv, "method"sv, "丑下与丕一丈丅丁丛"sv, "internal static ModalBannerHolder 丑下与丕一丈丅丁丛() { }"sv, ""sv, 44, -1},
+    {"ModalBannerHolder"sv, "method"sv, "七且与丁丘专上丏丏"sv, "internal void 七且与丁丘专上丏丏(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 38, -1},
+    {"ModalBannerHolder"sv, "method"sv, "丌丗丆丌不丑丝世下"sv, "internal static ModalBannerHolder 丌丗丆丌不丑丝世下() { }"sv, ""sv, 40, -1},
+    {"ModalBannerHolder"sv, "method"sv, "不万丑丐丁丕丅万且"sv, "internal bool 不万丑丐丁丕丅万且(丌丞丒丑丞丘下丛丘 丞一专与丒丙丘丑丒) { }"sv, ""sv, 42, -1},
+    {"ModalBannerHolder"sv, "method"sv, "丙且丂丐丛且且世丄"sv, "internal 丌丞丒丑丞丘下丛丘 丙且丂丐丛且且世丄(string 丞七专万丞丐一三丒) { }"sv, ""sv, 44, -1},
 }};
 }

@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"GridScrollHelper"sv, "field"sv, "layoutHelper"sv, "private WidgetLayout layoutHelper; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"GridScrollHelper"sv, "field"sv, "layoutHelperPool"sv, "private MiniPoolMonoBehaviour layoutHelperPool; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"GridScrollHelper"sv, "field"sv, "scrollHelper"sv, "public ScrollViewHelper scrollHelper; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"GridScrollHelper"sv, "field"sv, "丟下世丈丂丐丐世世"sv, "private List<UIWidget> 丟下世丈丂丐丐世世; //Field offset: 0x70"sv, ""sv, 12, 112},
+    {"GridScrollHelper"sv, "field"sv, "丅东丏丝下七丗七丐"sv, "private List<UIWidget> 丅东丏丝下七丗七丐; //Field offset: 0x70"sv, ""sv, 12, 112},
     {"GridScrollHelper"sv, "field"sv, "widthParam"sv, "public float widthParam; //Field offset: 0x78"sv, ""sv, 13, 120},
     {"GridScrollHelper"sv, "field"sv, "distance"sv, "public float distance; //Field offset: 0x7C"sv, ""sv, 14, 124},
     {"GridScrollHelper"sv, "field"sv, "startPos"sv, "public float startPos; //Field offset: 0x80"sv, ""sv, 15, 128},
     {"GridScrollHelper"sv, "method"sv, "GridScrollHelper"sv, "public GridScrollHelper() { }"sv, ""sv, 17, -1},
-    {"GridScrollHelper"sv, "method"sv, "丁丗丘丛三且丁丟丅"sv, "internal void 丁丗丘丛三且丁丟丅(Transform 下丑丞丛丛丏世丐丆) { }"sv, ""sv, 19, -1},
-    {"GridScrollHelper"sv, "method"sv, "丆不丁专丟丆丄七不"sv, "internal void 丆不丁专丟丆丄七不(Transform 下丑丞丛丛丏世丐丆, Transform 万丟一专一下与下下, float 丘丒下丛丒丂丅丄丐) { }"sv, ""sv, 21, -1},
-    {"GridScrollHelper"sv, "method"sv, "世丐丞丑丐一丛丗三"sv, "private void 世丐丞丑丐一丛丗三() { }"sv, ""sv, 23, -1},
+    {"GridScrollHelper"sv, "method"sv, "不丟丒丝三丑丞东万"sv, "internal void 不丟丒丝三丑丞东万(Transform 上世业且丁丝且丆丘, Transform 丅丄丆且丑丕七丂丞, float 丗丅不丝万丝丂丁上) { }"sv, ""sv, 19, -1},
+    {"GridScrollHelper"sv, "method"sv, "丐上丕万上丆丈丝与"sv, "internal void 丐上丕万上丆丈丝与(Transform 上世业且丁丝且丆丘) { }"sv, ""sv, 21, -1},
+    {"GridScrollHelper"sv, "method"sv, "丛万丞上东丏丂丏丕"sv, "private void 丛万丞上东丏丂丏丕() { }"sv, ""sv, 23, -1},
 }};
 }

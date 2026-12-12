@@ -2,11 +2,11 @@ namespace Rilisoft;
 
 internal class LeaderboardsMiniGameCell : MonoBehaviour
 {
-	private 业与东丞七丛万且丝 三丏且丂丈且丌丛丐; //Field offset: 0x20
-	private bool 丈一三丁丞丘丄丘世; //Field offset: 0x24
-	private Action<LeaderboardsMiniGameCell> 且丘丈丕业不丟丐丙; //Field offset: 0x28
+	private 与丁东一丛丕不丄丞 丝丛丞丗丁丞丕与东; //Field offset: 0x20
+	private bool 丐丌与与不丁三丄丘; //Field offset: 0x24
+	private Action<LeaderboardsMiniGameCell> 丘丁三丅丐丄且丟上; //Field offset: 0x28
 	[CompilerGenerated]
-	private LeaderboardsMiniGameDataRow <丟丄丌一专东万丆与>k__BackingField; //Field offset: 0x30
+	private LeaderboardsMiniGameDataRow <丄丏丂丕丛丒一不丄>k__BackingField; //Field offset: 0x30
 	[SerializeField]
 	private GameObject _firstPlaceObj; //Field offset: 0x38
 	[SerializeField]
@@ -26,7 +26,7 @@ internal class LeaderboardsMiniGameCell : MonoBehaviour
 	[SerializeField]
 	private UISprite _gameModeIcon; //Field offset: 0x78
 
-	public private LeaderboardsMiniGameDataRow 丒丑三一丗专丒丗与
+	public private LeaderboardsMiniGameDataRow 丈丄丐业一下丝一且
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -41,9 +41,9 @@ internal class LeaderboardsMiniGameCell : MonoBehaviour
 
 	private void OnClick() { }
 
-	public void SetData(LeaderboardsMiniGameDataRow 丗不专下丒丗丞丝丄, 业与东丞七丛万且丝 与下丝专丒上丅业丙, bool 丕上与丆丑丕上丆一, Action<LeaderboardsMiniGameCell> 丁丒丄丙丘丘丐上万) { }
+	public void SetData(LeaderboardsMiniGameDataRow 上丗丝万七丅丏万且, 与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, bool 丗丅下丏与丄丕丒丑, Action<LeaderboardsMiniGameCell> 丄一丘丙丛丄丏丘丗) { }
 
 	[CompilerGenerated]
-	private void 不三丌且专丅丟丐丑(LeaderboardsMiniGameDataRow 丞丟丟上七丗不下丐) { }
+	private void 丛东上丘一上丕丕丏(LeaderboardsMiniGameDataRow 丞丟丙丅下万丒丙七) { }
 
 }

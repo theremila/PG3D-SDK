@@ -4,29 +4,29 @@ internal sealed class CategorySelectorView : SelectableButtonController
 {
 	[SerializeField]
 	private MiniPoolMonoBehaviour buttonsPool; //Field offset: 0x68
-	private List<CategorySelectableButton> 丞万丂丂七丒万丏与; //Field offset: 0x70
-	private List<CategoryNames> 业丈丅丌丟丄专丐丁; //Field offset: 0x78
+	private List<CategorySelectableButton> 世丐丁专下丗丈丗丝; //Field offset: 0x70
+	private List<CategoryNames> 丘丟与丛七丒丗七东; //Field offset: 0x78
 
-	internal List<CategoryNames> 丒且丑丒东万丆丈下
+	internal List<CategoryNames> 专丘丙丛丒丙且且七
 	{
 		internal get { } //Length: 105
 	}
 
-	internal Nullable<CategoryNames> 业一不丏丁一丕丁丏
+	internal Nullable<CategoryNames> 业丐与丝三与且业专
 	{
 		internal get { } //Length: 261
 	}
 
 	public CategorySelectorView() { }
 
-	internal List<CategoryNames> 丆上业丂丑不丂东下() { }
+	private void 丂丝丒丙丆丞丂丗丘() { }
 
-	internal void 不东丕东东丞丂丝丒() { }
+	internal List<CategoryNames> 与丙丐丘三丑下丏丑() { }
 
-	internal Nullable<CategoryNames> 且丅上丛一丁万不丌() { }
+	internal void 丐万一与丑世丅且世() { }
 
-	internal void 丙一丈丞上万丑业丝(List<CategoryNames> 丌丆东丒万丝业丛丘, CategoryNames 丑上七丁万丙不丈丟) { }
+	internal Nullable<CategoryNames> 专丑专丂不丟丑且丒() { }
 
-	private void 东丂丗丘世丁不丐丘() { }
+	internal void 世丅专与且万丌丗七(List<CategoryNames> 与万丒东东丗丕下丑, CategoryNames 不业业丏不丅下丌七) { }
 
 }

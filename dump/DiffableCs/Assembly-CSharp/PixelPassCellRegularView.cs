@@ -33,10 +33,10 @@ internal sealed class PixelPassCellRegularView : PixelPassCellBaseView
 	public PixelPassCellRegularView() { }
 
 	[CompilerGenerated]
-	private void 丆丐万世丅万世丕不() { }
+	private void 七丆丐世丝与东丒上() { }
 
-	private void 丕丑丞丅丅丞业丐丅() { }
+	private void 三丌丒且丑丒丏上丒() { }
 
-	internal virtual void 丙一丈丞上万丑业丝(丞丂七丄且三专丒东 丟丌下东丌世世专丏) { }
+	internal virtual void 世丅专与且万丌丗七(丅丝丏不丙丗与丒专 专专丈丁一七丗不不) { }
 
 }

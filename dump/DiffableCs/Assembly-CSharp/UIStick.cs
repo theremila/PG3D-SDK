@@ -4,8 +4,8 @@
 public class UIStick : MonoBehaviour
 {
 	public Transform target; //Field offset: 0x20
-	private Vector3 丙丈丗万业不丂上专; //Field offset: 0x28
-	private Transform 七丘七丘丁丁专丄七; //Field offset: 0x38
+	private Vector3 丏东丟丌且丄丈不丒; //Field offset: 0x28
+	private Transform 七三业专丙丄丝上丈; //Field offset: 0x38
 
 	public UIStick() { }
 

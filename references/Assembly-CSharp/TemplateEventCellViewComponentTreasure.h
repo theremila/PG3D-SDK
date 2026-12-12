@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"TemplateEventCellViewComponentTreasure"sv, "field"sv, "state_Unavailable"sv, "private List<GameObject> state_Unavailable; //Field offset: 0x70"sv, "[SerializeField]"sv, 10, 112},
     {"TemplateEventCellViewComponentTreasure"sv, "field"sv, "state_Available"sv, "private List<GameObject> state_Available; //Field offset: 0x78"sv, "[SerializeField]"sv, 12, 120},
     {"TemplateEventCellViewComponentTreasure"sv, "field"sv, "state_Completed"sv, "private List<GameObject> state_Completed; //Field offset: 0x80"sv, "[SerializeField]"sv, 14, 128},
-    {"TemplateEventCellViewComponentTreasure"sv, "field"sv, "丒一丄丒丝丝丁丅丐"sv, "private 丞丐丘丂丏七丐丂业 丒一丄丒丝丝丁丅丐; //Field offset: 0x88"sv, ""sv, 15, 136},
+    {"TemplateEventCellViewComponentTreasure"sv, "field"sv, "丛丕丏不丘丅丕与丕"sv, "private 东丞三丛丈不丄东东 丛丕丏不丘丅丕与丕; //Field offset: 0x88"sv, ""sv, 15, 136},
     {"TemplateEventCellViewComponentTreasure"sv, "method"sv, "TemplateEventCellViewComponentTreasure"sv, "public TemplateEventCellViewComponentTreasure() { }"sv, ""sv, 17, -1},
     {"TemplateEventCellViewComponentTreasure"sv, "method"sv, "U_ShowUnavailableMessage"sv, "public void U_ShowUnavailableMessage() { }"sv, ""sv, 19, -1},
-    {"TemplateEventCellViewComponentTreasure"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝) { }"sv, ""sv, 21, -1},
+    {"TemplateEventCellViewComponentTreasure"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }"sv, ""sv, 21, -1},
 }};
 }

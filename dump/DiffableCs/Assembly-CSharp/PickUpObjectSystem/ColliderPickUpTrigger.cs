@@ -7,6 +7,6 @@ internal sealed class ColliderPickUpTrigger : BasePickUpTrigger
 
 	private void Awake() { }
 
-	private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
 
 }

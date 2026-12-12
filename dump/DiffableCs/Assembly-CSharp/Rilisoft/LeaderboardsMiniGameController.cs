@@ -16,18 +16,18 @@ internal class LeaderboardsMiniGameController : MonoBehaviour
 
 		public <>c() { }
 
-		internal int 丌丂不丄世丟丕下丛(LeaderboardsMiniGameDataRow d) { }
+		internal int 上七丑万丈上丒丙丅(LeaderboardsMiniGameDataRow d) { }
 
-		internal int 专丅丆丙丄七上万业(LeaderboardsMiniGameDataRow d) { }
+		internal void 上下丅东丐丙丘丌丆(bool b) { }
 
-		internal bool 世七丆业专丏丝一一(LeaderboardsMiniGameDataRow i) { }
+		internal bool 业专丒与丄丛丌下与(LeaderboardsMiniGameDataRow i) { }
 
-		internal void 丝与丕一丆丆丆丆丘(bool b) { }
+		internal int 丞东丕与丟万东不业(LeaderboardsMiniGameDataRow d) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁万丄且万业丅东专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丐世下丄业丄且丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -46,7 +46,7 @@ internal class LeaderboardsMiniGameController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁万丄且万业丅东专(int <>1__state) { }
+		public 丏丐世下丄业丄且丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -65,22 +65,22 @@ internal class LeaderboardsMiniGameController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒丁上丕下丘丕丅七
+	private sealed class 丟丈丐七丈丁丈丛丅
 	{
 		public int playerId; //Field offset: 0x10
 
-		public 丒丁上丕下丘丕丅七() { }
+		public 丟丈丐七丈丁丈丛丅() { }
 
-		internal bool 万丙丑丕下万与不丞(LeaderboardsMiniGameDataRow r) { }
+		internal bool 七丙丑丑丛丘丏专丆(LeaderboardsMiniGameDataRow r) { }
 
 	}
 
-	private Nullable<业与东丞七丛万且丝> 丁丄丙丟丟丒一丕丏; //Field offset: 0x20
-	private Nullable<且业专丞专丄一上丌> 不丅丌七万丁上丞丘; //Field offset: 0x28
-	private bool 丆丏世丛东丐丈上丒; //Field offset: 0x30
-	private int 七丌丄丑丐丄与下三; //Field offset: 0x34
-	private bool 丕丅七丆上丘不世七; //Field offset: 0x38
-	private List<LeaderboardsMiniGameDataRow> 上丐七七三业上与万; //Field offset: 0x40
+	private Nullable<与丁东一丛丕不丄丞> 上业专丌世东丅丝业; //Field offset: 0x20
+	private Nullable<丐丝丂丄业下丗丂丆> 丁丙丕丏丂丘丑上丕; //Field offset: 0x28
+	private bool 丑上丗上丈下丘业一; //Field offset: 0x30
+	private int 与丒丘上丝且丌丙丗; //Field offset: 0x34
+	private bool 一丆下丕一七丐丛且; //Field offset: 0x38
+	private List<LeaderboardsMiniGameDataRow> 丛丐丐业丝丑丘丌丆; //Field offset: 0x40
 	[SerializeField]
 	private UIButton _friendsButton; //Field offset: 0x48
 	[SerializeField]
@@ -92,21 +92,21 @@ internal class LeaderboardsMiniGameController : MonoBehaviour
 	[SerializeField]
 	private LeaderboardsMiniGameCell _baseCell; //Field offset: 0x68
 
-	internal Nullable<业与东丞七丛万且丝> 下与专丕东丌丞丙丟
+	internal Nullable<与丁东一丛丕不丄丞> 丕世丁丒丙丟且丆丏
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 165
 	}
 
-	internal Nullable<且业专丞专丄一上丌> 丌丙丟东一丛三丘丐
+	private UIScrollManager 世且丝丂丕丒丁丆一
+	{
+		private get { } //Length: 114
+	}
+
+	internal Nullable<丐丝丂丄业下丗丂丆> 丞丛丂业丆丄丆且专
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 322
-	}
-
-	private UIScrollManager 丟与丏下丘丑丁且丂
-	{
-		private get { } //Length: 114
 	}
 
 	public LeaderboardsMiniGameController() { }
@@ -123,28 +123,28 @@ internal class LeaderboardsMiniGameController : MonoBehaviour
 
 	public void UpdateView() { }
 
-	internal void 丁丆丂下丑丈丛世丄(Nullable<业与东丞七丛万且丝> 丞丟丟上七丗不下丐) { }
+	private void 丁丁万丕丞丁丑丅丐(GameObject 不三丗丞下万丛丕丟, int 丏下与丆七丄丛丂丏) { }
 
-	private void 三上丄丕丆专丌七丆() { }
+	[IteratorStateMachine(typeof(丏丐世下丄业丄且丙))]
+	private IEnumerator 七上丄丈丌丄丘三七() { }
+
+	private UIScrollManager 丅丆下不丒世七丐丁() { }
+
+	internal void 三业丄专丛丒丕一丈(Nullable<与丁东一丛丕不丄丞> 丞丟丙丅下万丒丙七) { }
+
+	private void 丑一万专丑丙丁丆丛(LeaderboardsMiniGameCell 丗丞丏与万业丘专业) { }
 
 	[CompilerGenerated]
-	private int 三丙丘上业一业业下() { }
+	private int 丘丏一世且不丂丁丙() { }
 
-	private void 上专丟丌不丕与丆丒(GameObject 丝世一业丐丁丂七丙, int 与下七丁丅丞万丈丗) { }
+	internal void 业一丙三下丛世下丛(Nullable<丐丝丂丄业下丗丂丆> 丞丟丙丅下万丒丙七) { }
 
-	internal Nullable<业与东丞七丛万且丝> 丏丛丒丗七丛上丝丄() { }
+	private void 丛下专三万下丟丏丄() { }
 
-	internal void 丒丅丟万世丐丆万七(Nullable<且业专丞专丄一上丌> 丞丟丟上七丗不下丐) { }
+	internal Nullable<丐丝丂丄业下丗丂丆> 东世与丅万业丟丑丁() { }
 
-	private void 丒丗且不丄下丑丟世() { }
+	internal Nullable<与丁东一丛丕不丄丞> 东丞与丝下下世丌丝() { }
 
-	internal Nullable<且业专丞专丄一上丌> 丗丐丒丁丗一丐上且() { }
-
-	private UIScrollManager 丙与丌丙丄丗丒专丈() { }
-
-	private void 业东不丅丝专丈东万(LeaderboardsMiniGameCell 丐下丝丁丁丏丆万丁) { }
-
-	[IteratorStateMachine(typeof(丁万丄且万业丅东专))]
-	private IEnumerator 丟专丙丁丏丂上丆丄() { }
+	private void 丝丙丈业丄丙丁丒丗() { }
 
 }

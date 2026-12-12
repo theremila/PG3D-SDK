@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SelfExplosionComponent.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "SelfExplosionComponent"sv, "internal sealed class SelfExplosionComponent : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SelfExplosionComponent"sv, "field"sv, "丁丄丝丅丌七不丅丕"sv, "private List<Transform> 丁丄丝丅丌七不丅丕; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"SelfExplosionComponent"sv, "field"sv, "与丈丛丕下丛丝丝丝"sv, "private List<Transform> 与丈丛丕下丛丝丝丝; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"SelfExplosionComponent"sv, "field"sv, "explosionRadiusDamage"sv, "private float explosionRadiusDamage; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"SelfExplosionComponent"sv, "field"sv, "explosionName"sv, "private string explosionName; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"SelfExplosionComponent"sv, "field"sv, "damageExplosionMultiplier"sv, "private float damageExplosionMultiplier; //Field offset: 0x38"sv, "[SerializeField]"sv, 11, 56},
     {"SelfExplosionComponent"sv, "field"sv, "explosionPoint"sv, "private Transform explosionPoint; //Field offset: 0x40"sv, "[SerializeField]"sv, 13, 64},
-    {"SelfExplosionComponent"sv, "field"sv, "丅三丆三万丞丙丒丛"sv, "private Player_move_c 丅三丆三万丞丙丒丛; //Field offset: 0x48"sv, ""sv, 14, 72},
-    {"SelfExplosionComponent"sv, "field"sv, "丙世上丂业万丅丝丛"sv, "private float 丙世上丂业万丅丝丛; //Field offset: 0x50"sv, ""sv, 15, 80},
+    {"SelfExplosionComponent"sv, "field"sv, "下专丁一且且三丌丑"sv, "private Player_move_c 下专丁一且且三丌丑; //Field offset: 0x48"sv, ""sv, 14, 72},
+    {"SelfExplosionComponent"sv, "field"sv, "丛东丁业丅一东七丐"sv, "private float 丛东丁业丅一东七丐; //Field offset: 0x50"sv, ""sv, 15, 80},
     {"SelfExplosionComponent"sv, "method"sv, "SelfExplosionComponent"sv, "public SelfExplosionComponent() { }"sv, ""sv, 17, -1},
     {"SelfExplosionComponent"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"SelfExplosionComponent"sv, "method"sv, "丁与三丐丙世丑上丌"sv, "internal void 丁与三丐丙世丑上丌(bool 丌丐上丟三丐丛丕丛, Player_move_c 丅三丆三万丞丙丒丛, float 且与下丁丏上丘一丙) { }"sv, ""sv, 21, -1},
-    {"SelfExplosionComponent"sv, "method"sv, "上丅万世丙不丝丝万"sv, "private bool 上丅万世丙不丝丝万(Vector3 世丝丛与且三上丕丝, Vector3 丘与丅丅丆万丕丒丌, float 丂丘丟丂丁丐三不丕) { }"sv, ""sv, 23, -1},
-    {"SelfExplosionComponent"sv, "method"sv, "上三丒丒丗东丌丅丁"sv, "private void 上三丒丒丗东丌丅丁() { }"sv, ""sv, 25, -1},
-    {"SelfExplosionComponent"sv, "method"sv, "下丐丝丘业丏且世丝"sv, "private void 下丐丝丘业丏且世丝() { }"sv, ""sv, 27, -1},
+    {"SelfExplosionComponent"sv, "method"sv, "丂丌不丌丑丅丌丄万"sv, "private void 丂丌不丌丑丅丌丄万() { }"sv, ""sv, 21, -1},
+    {"SelfExplosionComponent"sv, "method"sv, "丗丑丗丅丙下丑不丘"sv, "private void 丗丑丗丅丙下丑不丘() { }"sv, ""sv, 23, -1},
+    {"SelfExplosionComponent"sv, "method"sv, "且下丐丟丏丞丑上丒"sv, "private bool 且下丐丟丏丞丑上丒(Vector3 丂万丑丑不丛丄丗丟, Vector3 且一东丄丏丐丑丆丞, float 万丘三一丕万业丂不) { }"sv, ""sv, 25, -1},
+    {"SelfExplosionComponent"sv, "method"sv, "世丆丙丐丙丈业且丅"sv, "internal void 世丆丙丐丙丈业且丅(bool 丘丌三丝丆丙一专丈, Player_move_c 下专丁一且且三丌丑, float 万丅丟东丟东丙丕丛) { }"sv, ""sv, 27, -1},
 }};
 }

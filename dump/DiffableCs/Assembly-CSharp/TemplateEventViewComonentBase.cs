@@ -3,15 +3,15 @@
 internal class TemplateEventViewComonentBase : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<TemplateEventViewComonentBase> 下丈东东丘与世丕上; //Field offset: 0x0
+	private static Action<TemplateEventViewComonentBase> 丏丏丆一丌丗与丟丘; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 上世且丘丗丈丈丟丆; //Field offset: 0x50
+	private Action 与丞不丙丂不东七业; //Field offset: 0x50
 	[SerializeField]
 	protected GuiApplyersGroup applyersGroup; //Field offset: 0x58
-	protected 与丗且七丌一丐丗丅 不丄下丅下业丆丑万; //Field offset: 0x60
-	protected 丛万丏东丑丒丏专丘 丛业专与一丕丌丙与; //Field offset: 0x68
+	protected 丄丝七丙丏丐丗下丗 丌丞东丕丑万一丞下; //Field offset: 0x60
+	protected 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x68
 
-	internal event Action 上世且丘丗丈丈丟丆
+	internal event Action 与丞不丙丂不东七业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -19,7 +19,7 @@ internal class TemplateEventViewComonentBase : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal static event Action<TemplateEventViewComonentBase> 下丈东东丘与世丕上
+	internal static event Action<TemplateEventViewComonentBase> 丏丏丆一丌丗与丟丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -27,12 +27,12 @@ internal class TemplateEventViewComonentBase : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal 丛万丏东丑丒丏专丘 丌且不丄丘丌不下上
+	internal 丄丝七丙丏丐丗下丗 丄丝七丙丏丐丗下丗
 	{
 		internal get { } //Length: 5
 	}
 
-	internal 与丗且七丌一丐丗丅 与丗且七丌一丐丗丅
+	internal 三下丒丞丗丛丒下丘 丏丌下丆专世上丕业
 	{
 		internal get { } //Length: 5
 	}
@@ -46,23 +46,23 @@ internal class TemplateEventViewComonentBase : PGBehaviour
 	public override void U_Back() { }
 
 	[CompilerGenerated]
-	internal void 丈丗丕丘东一丞丒丕(Action 丞丟丟上七丗不下丐) { }
+	internal void 丁东丏丝丕一丆丐丟(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丈丕东不一七丑丑丁(Action<TemplateEventViewComonentBase> 丞丟丟上七丗不下丐) { }
+	internal static void 丂业上丗七下丝七丅(Action<TemplateEventViewComonentBase> 丞丟丙丅下万丒丙七) { }
 
-	internal override void 三丄丕丟丕三业丞丝() { }
+	internal override void 丒丁万丄与丕一专丆() { }
 
-	[CompilerGenerated]
-	internal void 丏且丝丗三与丗丑丞(Action 丞丟丟上七丗不下丐) { }
-
-	internal 丛万丏东丑丒丏专丘 丗丅丑丏七专业业丆() { }
-
-	internal override void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, 与丗且七丌一丐丗丅 上世丆一丞丘丛丏丆) { }
+	internal 三下丒丞丗丛丒下丘 丗不丐不丝与上专丙() { }
 
 	[CompilerGenerated]
-	internal static void 丙丘丕世丝一丂丟丄(Action<TemplateEventViewComonentBase> 丞丟丟上七丗不下丐) { }
+	internal static void 丗丕丄七丕不丕丌丆(Action<TemplateEventViewComonentBase> 丞丟丙丅下万丒丙七) { }
 
-	internal 与丗且七丌一丐丗丅 丟三三七东业七丈业() { }
+	[CompilerGenerated]
+	internal void 丕丐丐丅不丂与丞丁(Action 丞丟丙丅下万丒丙七) { }
+
+	internal override void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }
+
+	internal 丄丝七丙丏丐丗下丗 东一专世丟丗一不下() { }
 
 }

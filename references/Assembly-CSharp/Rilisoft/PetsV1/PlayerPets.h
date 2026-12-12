@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft.PetsV1.PlayerPets.Pets"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 11, -1},
     {"Rilisoft.PetsV1.PlayerPets"sv, "method"sv, "PlayerPets"sv, "internal PlayerPets() { }"sv, ""sv, 14, -1},
     {"Rilisoft.PetsV1.PlayerPets"sv, "method"sv, "get_Pets"sv, "public List<PlayerPet> get_Pets() { }"sv, ""sv, 16, -1},
-    {"Rilisoft.PetsV1.PlayerPets"sv, "method"sv, "set_Pets"sv, "public void set_Pets(List<PlayerPet> 丞丟丟上七丗不下丐) { }"sv, ""sv, 18, -1},
-    {"Rilisoft.PetsV1.PlayerPets"sv, "method"sv, "丆三丅丙七丂丕丌万"sv, "public static PlayerPets 丆三丅丙七丂丕丌万(Dictionary<String, Object> 丗不专下丒丗丞丝丄) { }"sv, ""sv, 20, -1},
-    {"Rilisoft.PetsV1.PlayerPets"sv, "method"sv, "业三丒丏丗专丗与丁"sv, "public static Dictionary<String, Object> 业三丒丏丗专丗与丁(PlayerPets 上丏业丞一七丄上一) { }"sv, ""sv, 22, -1},
+    {"Rilisoft.PetsV1.PlayerPets"sv, "method"sv, "set_Pets"sv, "public void set_Pets(List<PlayerPet> 丞丟丙丅下万丒丙七) { }"sv, ""sv, 18, -1},
+    {"Rilisoft.PetsV1.PlayerPets"sv, "method"sv, "丏丑不下丂丂丌不万"sv, "public static PlayerPets 丏丑不下丂丂丌不万(Dictionary<String, Object> 上丗丝万七丅丏万且) { }"sv, ""sv, 20, -1},
+    {"Rilisoft.PetsV1.PlayerPets"sv, "method"sv, "丑业七丘丁丅七丑且"sv, "public static Dictionary<String, Object> 丑业七丘丁丅七丑且(PlayerPets 专丁丗丏三丅丈丟丑) { }"sv, ""sv, 22, -1},
 }};
 }

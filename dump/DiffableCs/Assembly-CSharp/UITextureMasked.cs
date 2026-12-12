@@ -25,59 +25,59 @@ public class UITextureMasked : UIBasicSprite
 	[HideInInspector]
 	[SerializeField]
 	private bool mFixedAspect; //Field offset: 0x208
-	private int 丞万万丅丕与下与丁; //Field offset: 0x20C
+	private int 丗丙不世东世万丈一; //Field offset: 0x20C
 	public bool isOfferTexture; //Field offset: 0x210
 
-	public virtual Texture 与丙上丁丁下丕丞丈
-	{
-		 get { } //Length: 196
-		 set { } //Length: 356
-	}
-
-	public bool 与丞丘丟丛一下丒丁
+	public bool 一丈丂丕丑与丑丐丝
 	{
 		 get { } //Length: 8
 		 set { } //Length: 50
 	}
 
-	public virtual Material 丒丐丘丞七丅丁丙丛
-	{
-		 get { } //Length: 8
-		 set { } //Length: 200
-	}
-
-	public virtual Vector4 丒且万下且丏三丆丅
-	{
-		 get { } //Length: 896
-	}
-
-	public virtual Vector4 丕丒不七丛丆丛丆三
-	{
-		 get { } //Length: 14
-		 set { } //Length: 144
-	}
-
-	public virtual bool 业丈与丅专不与下丝
+	public virtual bool 一丏丞下丛丒丐一丅
 	{
 		 get { } //Length: 297
 	}
 
-	public virtual Shader 丛三丂一丄丕丙三丙
+	public virtual Vector4 丄业丕万上丙专丗丘
 	{
-		 get { } //Length: 231
-		 set { } //Length: 389
+		 get { } //Length: 896
 	}
 
-	public virtual Texture 丛丐丝丁丏丆且丌不
+	public virtual Texture 丆东专丁丅丈丛丐专
 	{
 		 get { } //Length: 196
 		 set { } //Length: 376
 	}
 
-	public Rect 东丐一丈丏丆一丄不
+	public virtual Shader 万专丝丌丙东丅专丌
+	{
+		 get { } //Length: 231
+		 set { } //Length: 389
+	}
+
+	public virtual Material 丑业三丛丞丝丑丈三
+	{
+		 get { } //Length: 8
+		 set { } //Length: 200
+	}
+
+	public virtual Vector4 业万丗三三万丒不一
+	{
+		 get { } //Length: 14
+		 set { } //Length: 144
+	}
+
+	public Rect 丝丄丌丞与丄且丅丆
 	{
 		 get { } //Length: 14
 		 set { } //Length: 251
+	}
+
+	public virtual Texture 丝丝丒且丈丙丛东丑
+	{
+		 get { } //Length: 196
+		 set { } //Length: 356
 	}
 
 	public UITextureMasked() { }
@@ -102,24 +102,24 @@ public class UITextureMasked : UIBasicSprite
 
 	public virtual void MakePixelPerfect() { }
 
-	public virtual void OnFill(丞丛与丝丒丆上丘不<Vector3> 三丒东专上丌上丌丌, 丞丛与丝丒丆上丘不<Vector2> 业丛与丛丕世丗上丑, 丞丛与丝丒丆上丘不<Color32> 丏丌丞上丆且丂下丁) { }
+	public virtual void OnFill(专丒三丂丘丞三三丂<Vector3> 丌丝不丞丌一丛且世, 专丒三丂丘丞三三丂<Vector2> 丒丕丐丗丞丗东丙丛, 专丒三丂丘丞三三丂<Color32> 丂东丕七七且丅业丐) { }
 
-	public virtual void set_border(Vector4 丞丟丟上七丗不下丐) { }
+	public virtual void set_border(Vector4 丞丟丙丅下万丒丙七) { }
 
-	public void set_fixedAspect(bool 丞丟丟上七丗不下丐) { }
+	public void set_fixedAspect(bool 丞丟丙丅下万丒丙七) { }
 
-	public virtual void set_mainTexture(Texture 丞丟丟上七丗不下丐) { }
+	public virtual void set_mainTexture(Texture 丞丟丙丅下万丒丙七) { }
 
-	public virtual void set_material(Material 丞丟丟上七丗不下丐) { }
+	public virtual void set_material(Material 丞丟丙丅下万丒丙七) { }
 
-	public virtual void set_shader(Shader 丞丟丟上七丗不下丐) { }
+	public virtual void set_shader(Shader 丞丟丙丅下万丒丙七) { }
 
-	public virtual void set_textureAlpha(Texture 丞丟丟上七丗不下丐) { }
+	public virtual void set_textureAlpha(Texture 丞丟丙丅下万丒丙七) { }
 
-	public void set_uvRect(Rect 丞丟丟上七丗不下丐) { }
+	public void set_uvRect(Rect 丞丟丙丅下万丒丙七) { }
 
-	protected virtual void 丌丅丆丘万丈七丞三() { }
+	protected virtual void 丌丑丒丑丗丗万丘丏() { }
 
-	protected virtual void 丝丂一世丛三丘丏万() { }
+	protected virtual void 世丆丑丛丗丒丅丁三() { }
 
 }

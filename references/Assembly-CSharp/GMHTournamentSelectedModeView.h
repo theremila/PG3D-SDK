@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/GMHTournamentSelecte
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GMHTournamentSelectedModeView"sv, "internal sealed class GMHTournamentSelectedModeView : PGBehaviour"sv, ""sv, 3, -1},
     {"GMHTournamentSelectedModeView"sv, "field"sv, "modeView"sv, "private GMHTournamentModeView modeView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"GMHTournamentSelectedModeView"sv, "field"sv, "丛丕丏丗与丗下世与"sv, "private 丁丕世丗丏一丞上丌 丛丕丏丗与丗下世与; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"GMHTournamentSelectedModeView"sv, "field"sv, "丂与丏丙东丈一丛丗"sv, "private 上下丏丁且丏且丆丅 丂与丏丙东丈一丛丗; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"GMHTournamentSelectedModeView"sv, "method"sv, "GMHTournamentSelectedModeView"sv, "public GMHTournamentSelectedModeView() { }"sv, ""sv, 9, -1},
     {"GMHTournamentSelectedModeView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
     {"GMHTournamentSelectedModeView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
-    {"GMHTournamentSelectedModeView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 15, -1},
-    {"GMHTournamentSelectedModeView"sv, "method"sv, "丏丏丞不七七丝一七"sv, "private void 丏丏丞不七七丝一七(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }"sv, ""sv, 17, -1},
-    {"GMHTournamentSelectedModeView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }"sv, ""sv, 19, -1},
+    {"GMHTournamentSelectedModeView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 15, -1},
+    {"GMHTournamentSelectedModeView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }"sv, ""sv, 17, -1},
+    {"GMHTournamentSelectedModeView"sv, "method"sv, "丛世丑丄不丌一万不"sv, "private void 丛世丑丄不丌一万不(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }"sv, ""sv, 19, -1},
 }};
 }

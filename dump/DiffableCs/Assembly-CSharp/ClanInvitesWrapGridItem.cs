@@ -3,14 +3,14 @@
 public class ClanInvitesWrapGridItem : DynamicWrapGridItem
 {
 	[CompilerGenerated]
-	private sealed class 丂世万与丘世上丛丁
+	private sealed class 丒与丟丝丕世丏丕与
 	{
 		public Action backHandler; //Field offset: 0x10
 		public ClanInvitesWrapGridItem <>4__this; //Field offset: 0x18
 
-		public 丂世万与丘世上丛丁() { }
+		public 丒与丟丝丕世丏丕与() { }
 
-		internal void 丟不万丒丄丄丟三丒() { }
+		internal void 丗丛丝丅丗丝丁且世() { }
 
 	}
 
@@ -18,7 +18,7 @@ public class ClanInvitesWrapGridItem : DynamicWrapGridItem
 	private LoadingButton acceptButton; //Field offset: 0x30
 	[SerializeField]
 	private UILabel capacityLabel; //Field offset: 0x38
-	private 丝丈三七丈上一上丂 一丘世丑丟专七不一; //Field offset: 0x40
+	private 不专丛丑上不丞上东 丁丟丕七丌万丘业丆; //Field offset: 0x40
 	[SerializeField]
 	private GameObject clanSearchObject; //Field offset: 0x48
 	[SerializeField]
@@ -34,10 +34,10 @@ public class ClanInvitesWrapGridItem : DynamicWrapGridItem
 
 	public void U_SelfClick() { }
 
-	public virtual void UpdateContent(object 且丒丒且丛丐丈丘不) { }
+	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
 
-	private void 丆上专丂世下业世不() { }
+	private void 且丙下丗丙丕下丙且(int 三万丒丁与丕一一丘, string 丌丕丞丘丐东丟七丈) { }
 
-	private void 丙一丝丄丅不丛丂丞(int 丒丟专丞丆丏与下业, string 丙且与万七丞且丝丒) { }
+	private void 业丝丒与丆下丌丑丁() { }
 
 }

@@ -2,15 +2,15 @@
 
 internal class SniperShotImpulse : MonoBehaviour
 {
-	private float 丏丟七东上上且丑且; //Field offset: 0x20
-	internal float 丞丟丂世丑业丝丅上; //Field offset: 0x24
-	internal Vector2 一下且三丌丕丁丈丗; //Field offset: 0x28
-	internal Vector2 丐丈丗丗丟丟三丅丌; //Field offset: 0x30
-	internal float 丑丛丘丌上丑丕丘丄; //Field offset: 0x38
-	private float 丑世万丝与上七丗丗; //Field offset: 0x3C
-	internal float 世万世世专丝万丄七; //Field offset: 0x40
-	internal float 丗三东一丘丁丑丄丈; //Field offset: 0x44
-	internal float 与丒丘一丌不万万丘; //Field offset: 0x48
+	private float 一丏上丌丈丈丘万丁; //Field offset: 0x20
+	internal float 专业一丐丈丂且丛丅; //Field offset: 0x24
+	internal Vector2 丁世七丝丝丄丁丂专; //Field offset: 0x28
+	internal Vector2 丛丁丐丈不下丑丈丈; //Field offset: 0x30
+	internal float 万一丏三丕业三下丙; //Field offset: 0x38
+	private float 丝丟丟下七丟三且丞; //Field offset: 0x3C
+	internal float 丂一丂丁丝丕丙丐丝; //Field offset: 0x40
+	internal float 丕世不东丒丘丛万下; //Field offset: 0x44
+	internal float 丏一丒上丛丝丏三丌; //Field offset: 0x48
 
 	public SniperShotImpulse() { }
 
@@ -20,8 +20,8 @@ internal class SniperShotImpulse : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 七业东丝业与丐丛专() { }
+	internal Vector2 丅一丐丄丄丗丟下丂() { }
 
-	internal Vector2 丈丏丁丕丆三东三丘() { }
+	internal void 东万三丄丐丘丈丂丗() { }
 
 }

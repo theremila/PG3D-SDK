@@ -13,13 +13,13 @@ public class NurseryClickHandler : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丗东丂丕丐丘一丘丌(Collider c) { }
+		internal bool 七丆丆三不丏丌三下(Collider c) { }
 
-		internal void 丟丛丆世丅丘业丐丅() { }
+		internal void 下丗专丈丙丟世与丕() { }
 
 	}
 
-	internal const string 上业丏丂丘下业下丅; //Field offset: 0x0
+	internal const string 丗丒丘三丝丟丄丒丞; //Field offset: 0x0
 
 	public NurseryClickHandler() { }
 
@@ -29,9 +29,9 @@ public class NurseryClickHandler : MonoBehaviour
 
 	private void Start() { }
 
-	private void 一不丏丏丅丟世三丕() { }
-
 	[CompilerGenerated]
-	private Transform 且丆丁丞丘丒丛丞七() { }
+	private Transform 丐丈丏东万与上丅丁() { }
+
+	private void 丙丈世丞不丝一东丛() { }
 
 }

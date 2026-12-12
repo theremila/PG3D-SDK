@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ItemButton
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "ItemButtonUpgrade"sv, "internal sealed class ItemButtonUpgrade : ItemButtonAbstract"sv, ""sv, 3, -1},
     {"PGCompany.ItemButtonUpgrade"sv, "method"sv, "ItemButtonUpgrade"sv, "public ItemButtonUpgrade() { }"sv, ""sv, 6, -1},
-    {"PGCompany.ItemButtonUpgrade"sv, "method"sv, "丆丒万三专不丞丟万"sv, "protected virtual void 丆丒万三专不丞丟万() { }"sv, ""sv, 8, -1},
+    {"PGCompany.ItemButtonUpgrade"sv, "method"sv, "丈不丁丘丕丐丈世下"sv, "protected virtual void 丈不丁丘丕丐丈世下() { }"sv, ""sv, 8, -1},
 }};
 }

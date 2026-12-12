@@ -4,7 +4,7 @@
 internal sealed class WeaponUltimateAbilityProgressUpdaterWorldSpace : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丄丏三万丄丈丒三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丑丆丑业万丏丌三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class WeaponUltimateAbilityProgressUpdaterWorldSpace : PGBehavio
 		}
 
 		[DebuggerHidden]
-		public 七丄丏三万丄丈丒三(int <>1__state) { }
+		public 丆丑丆丑业万丏丌三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal sealed class WeaponUltimateAbilityProgressUpdaterWorldSpace : PGBehavio
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丟丞丈丙丂一丁丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丘上上丑不丂世丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -62,7 +62,7 @@ internal sealed class WeaponUltimateAbilityProgressUpdaterWorldSpace : PGBehavio
 		}
 
 		[DebuggerHidden]
-		public 丌丟丞丈丙丂一丁丈(int <>1__state) { }
+		public 与丘上上丑不丂世丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -110,14 +110,14 @@ internal sealed class WeaponUltimateAbilityProgressUpdaterWorldSpace : PGBehavio
 	private float fillUpSpeed; //Field offset: 0x88
 	[SerializeField]
 	private float fillDownSpeed; //Field offset: 0x8C
-	private int 丆丙业七丑专丛且丞; //Field offset: 0x90
-	private Material 一丌万丟七七丛丑东; //Field offset: 0x98
-	private bool 丈丝丏三丐七丆专且; //Field offset: 0xA0
-	private float 丞丘一丒丞丑丗东丈; //Field offset: 0xA4
-	private WeaponSounds 丆一丞丈东丘丙丑丙; //Field offset: 0xA8
-	private bool 丅丝丛丝丌丈丈丄丅; //Field offset: 0xB0
-	private WeaponUltimateAbility 丄万世丟丒丏东丐丌; //Field offset: 0xB8
-	private Coroutine 丟且丕丗丁丆丑丑上; //Field offset: 0xC0
+	private int 丒且上丂不专与丒丏; //Field offset: 0x90
+	private Material 一丒丄丝丂丅丌上丆; //Field offset: 0x98
+	private bool 丁且且丂丆丏丐丛下; //Field offset: 0xA0
+	private float 丕万丂且七丑下丑业; //Field offset: 0xA4
+	private WeaponSounds 丑一万丐且三万一下; //Field offset: 0xA8
+	private bool 世丆一丗丈丅丑不与; //Field offset: 0xB0
+	private WeaponUltimateAbility 丑且专下上下丄七丞; //Field offset: 0xB8
+	private Coroutine 丂丏世丐丏丒业丒丞; //Field offset: 0xC0
 
 	public WeaponUltimateAbilityProgressUpdaterWorldSpace() { }
 
@@ -125,18 +125,18 @@ internal sealed class WeaponUltimateAbilityProgressUpdaterWorldSpace : PGBehavio
 
 	private void Update() { }
 
-	internal void 上一丐不业三三专与() { }
+	internal void 丁丙且丙世丙且与上() { }
 
-	internal void 丐七世不丏专丆丌三() { }
+	[IteratorStateMachine(typeof(丆丑丆丑业万丏丌三))]
+	private IEnumerator 上丄丈东丄下丒专一() { }
 
-	[IteratorStateMachine(typeof(丌丟丞丈丙丂一丁丈))]
-	private IEnumerator 丑丅丕三丕丞丌且丅() { }
+	private void 上丄三七丛丘丐丄丌(float 丏上丑不丘且下一丟) { }
 
-	private void 丑专丙丕丅丐七丅丝(float 丘业丞丕丗三三且三) { }
+	private void 下与丞下丗丂丙丏丌(float 丏上丑不丘且下一丟) { }
 
-	private void 专上业万丁丌丝与丝(float 丘业丞丕丗三三且三) { }
+	internal void 丐上万下业丂三丟丈() { }
 
-	[IteratorStateMachine(typeof(七丄丏三万丄丈丒三))]
-	private IEnumerator 丞丌丈丟与东丆丕丏() { }
+	[IteratorStateMachine(typeof(与丘上上丑不丂世丅))]
+	private IEnumerator 丟业七且丅丞丈丈丛() { }
 
 }

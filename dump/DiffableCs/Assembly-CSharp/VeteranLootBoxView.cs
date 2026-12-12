@@ -9,14 +9,14 @@ internal sealed class VeteranLootBoxView : ItemLootBoxView
 
 	public VeteranLootBoxView() { }
 
-	protected virtual void 丁丙一丄丙一丟万三() { }
+	protected virtual void 丄丕丁丑丁不世丑丟() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	private void 上丂丘丘七七丞丄东() { }
 
-	private void 丐丅世丙丌丞一一与() { }
+	protected virtual void 丐万丅下下丗丒世丝() { }
 
-	private void 丕东东丆且丛业丆万(丞上丁丐丟丛上丄万 且丄丐丄丒丌东丙万) { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	protected virtual void 东与丌丘丗丙丁丙丈() { }
+	private void 丕丟一丟七不丗丑一(一东丌丆丆一上万丄 丕世上丌丆丌丑丆且) { }
 
 }

@@ -3,13 +3,13 @@
 internal sealed class USPViewComponentAuction : SPViewComponentBase
 {
 	[CompilerGenerated]
-	private sealed class 丂世万与丘世上丛丁
+	private sealed class 丒与丟丝丕世丏丕与
 	{
 		public int promotionIndex; //Field offset: 0x10
 
-		public 丂世万与丘世上丛丁() { }
+		public 丒与丟丝丕世丏丕与() { }
 
-		internal bool 一丂丐丝业丛业丄丁(丘丕丟丑丏丟业丝丞 pr) { }
+		internal bool 与丗且丆东丈丏下三(上丈丏丁丗三丑世丑 pr) { }
 
 	}
 
@@ -25,12 +25,12 @@ internal sealed class USPViewComponentAuction : SPViewComponentBase
 	private GameObject blitzPrice; //Field offset: 0x78
 	[SerializeField]
 	private List<AuctionBarUI> auctionBarUIs; //Field offset: 0x80
-	private 丗丄丅丅丛丂上一一 与丂不丂业三下丕上; //Field offset: 0x88
+	private 丗下丟丛与与三丙丏 丟上世丒丅七专丏丙; //Field offset: 0x88
 
 	public USPViewComponentAuction() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

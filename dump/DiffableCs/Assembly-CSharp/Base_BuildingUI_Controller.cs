@@ -4,14 +4,14 @@ public class Base_BuildingUI_Controller : PGBehaviour
 {
 	public static Base_BuildingUI_Controller instance; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 不丞下丆丁丅丘丞丒; //Field offset: 0x50
+	private Action 丅丏丕丄丗丏丏上丈; //Field offset: 0x50
 	public Base_BuildingUI buildingUI; //Field offset: 0x58
-	internal bool 东丗丌丐丂丟丂丘上; //Field offset: 0x60
-	internal bool 丛不不不丟世与上丄; //Field offset: 0x61
-	private GameObject 业丗丌下丛一丝丑丝; //Field offset: 0x68
-	private ConnectionControl 丂丆丘不丙丙丟丈世; //Field offset: 0x70
+	internal bool 丁丗丄丑丑丅上丌上; //Field offset: 0x60
+	internal bool 丅东一丕三丛丙业万; //Field offset: 0x61
+	private GameObject 丒丈东一一丟丒一丈; //Field offset: 0x68
+	private ConnectionControl 专丒丗丟丟业丑且丕; //Field offset: 0x70
 
-	internal event Action 不丞下丆丁丅丘丞丒
+	internal event Action 丅丏丕丄丗丏丏上丈
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -19,7 +19,7 @@ public class Base_BuildingUI_Controller : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	protected ConnectionControl 丑三丄三丘与丗世业
+	protected ConnectionControl 世东丒丟万丅丑丆丆
 	{
 		 get { } //Length: 613
 	}
@@ -34,21 +34,21 @@ public class Base_BuildingUI_Controller : PGBehaviour
 
 	public override int GetCurrentEnergy() { }
 
-	public override float GetCurrentEnergyMagnifier(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override float GetCurrentEnergyMagnifier(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	public override int GetCurrentItemEnergy(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override int GetCurrentItemEnergy(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	public override int GetInstalledItemsCount(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override int GetInstalledItemsCount(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
 	public override int GetMaxEnegrgy() { }
 
-	public override int GetPreviousItemEnergy(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override int GetPreviousItemEnergy(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
 	public override bool IsItemInfoUIShown() { }
 
 	public override void OnBackButton() { }
 
-	public override void OnClick(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override void OnClick(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
 	protected override void OnDestroy() { }
 
@@ -56,42 +56,42 @@ public class Base_BuildingUI_Controller : PGBehaviour
 
 	public override void OnUpdateBuild() { }
 
-	public override void PlaceButtonPressed(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override void PlaceButtonPressed(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	public override bool PlacedOnSelected(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override bool PlacedOnSelected(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	public override void RemoveButtonPressed(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override void RemoveButtonPressed(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
 	protected override void Start() { }
 
 	public override void TestConnect() { }
 
-	public override void ToggleItemInfoUI(PlaceableItemSettings 丏丆业业丘东下三丁, bool 下丛万丄丈一丗丘丕) { }
+	public override void ToggleItemInfoUI(PlaceableItemSettings 丏丂丈丂三丑丁丛丆, bool 一丕丝且丌业丕不业) { }
 
-	public override bool UpgradeItem(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	public override bool UpgradeItem(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	protected void 丂丌丕丑丕丘丏专丅(string 丛丄丏丛丟丐不丞丐, string 万上丕丞丒万丑丘业) { }
+	protected ConnectionControl 一且丌丕丆丝丐丑且() { }
 
-	protected override void 丄丑丂专下丅丈丄丐() { }
+	internal override bool 丁丅丝上世丗丈丞丘(string 上东丏世丄业七丄世) { }
 
-	protected ConnectionControl 万丗上七丆与丌专丒() { }
-
-	[CompilerGenerated]
-	internal void 丈下东下丑且丏丒丗(Action 丞丟丟上七丗不下丐) { }
+	protected override void 七丌下一丞丟一丆丒() { }
 
 	[CompilerGenerated]
-	internal void 丌丈丂丄三丈下不万(Action 丞丟丟上七丗不下丐) { }
+	internal void 七不与业丂业丘丂下(Action 丞丟丙丅下万丒丙七) { }
 
-	internal override 丞丆丝与丆丑下与业 丌且丑万丁且上丘丐() { }
+	[CompilerGenerated]
+	internal void 丄上丛且丒丄下丘丘(Action 丞丟丙丅下万丒丙七) { }
 
-	internal override void 不丄丕丙与丟丒专丒() { }
+	private void 丄丒三不不丏万丒与(上丞丆上且丏下丙丈 丕世上丌丆丌丑丆且) { }
 
-	protected override void 丏丁万与丁三丆丘丒() { }
+	protected override void 万丏丝丐丕丐丈丅丁() { }
 
-	private void 东上丁丕丗世不世丙(世丙上三丌且世下丒 且丄丐丄丒丌东丙万) { }
+	internal override 丁丗七丛丑万三丙三 丌丄丁不丕丄丏丙丙() { }
 
-	protected override void 东下丘丑丘丄丈丐丄() { }
+	internal override void 且丒丈万丁七丂一丞() { }
 
-	internal override bool 丞丐七万丘丁丏丟世(string 专丝专万丂且丈丘一) { }
+	protected override void 丛不业丑丒丛丈丛丟() { }
+
+	protected void 东丐丑东万丁丞且丟(string 丗一专丁不丘下丞东, string 丝丞丌上丟丏丁一丂) { }
 
 }

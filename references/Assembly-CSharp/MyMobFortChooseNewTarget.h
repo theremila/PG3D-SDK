@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MyMobFortChooseNewTarget.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "MyMobFortChooseNewTarget"sv, "internal sealed class MyMobFortChooseNewTarget : MobChooseNewTarget"sv, ""sv, 3, -1},
-    {"MyMobFortChooseNewTarget"sv, "field"sv, "与万丙丕丕丆丞上丆"sv, "internal MyMobsCurrentAiState 与万丙丕丕丆丞上丆; //Field offset: 0x68"sv, ""sv, 5, 104},
-    {"MyMobFortChooseNewTarget"sv, "field"sv, "丟丄丞下丄业业丝东"sv, "internal 世丄丂三下且丁丑丞 丟丄丞下丄业业丝东; //Field offset: 0x70"sv, ""sv, 6, 112},
-    {"MyMobFortChooseNewTarget"sv, "field"sv, "东丘丏且丙丙丟丞丏"sv, "internal List<丌三丗世丞三丆丒丘> 东丘丏且丙丙丟丞丏; //Field offset: 0x78"sv, ""sv, 7, 120},
-    {"MyMobFortChooseNewTarget"sv, "field"sv, "专专丅丞一万专丁丁"sv, "private PatrolModifierMoveInRadius 专专丅丞一万专丁丁; //Field offset: 0x80"sv, ""sv, 8, 128},
+    {"MyMobFortChooseNewTarget"sv, "field"sv, "不不丅丟丅不东丒不"sv, "internal MyMobsCurrentAiState 不不丅丟丅不东丒不; //Field offset: 0x68"sv, ""sv, 5, 104},
+    {"MyMobFortChooseNewTarget"sv, "field"sv, "丑丟丂丈丕丛丕丙世"sv, "internal 丝丐不丈下丂且专丑 丑丟丂丈丕丛丕丙世; //Field offset: 0x70"sv, ""sv, 6, 112},
+    {"MyMobFortChooseNewTarget"sv, "field"sv, "与三丒七丄不丑丞七"sv, "internal List<万丙丑丞不丞与丗丝> 与三丒七丄不丑丞七; //Field offset: 0x78"sv, ""sv, 7, 120},
+    {"MyMobFortChooseNewTarget"sv, "field"sv, "丛丑丟上世丄丒丟上"sv, "private PatrolModifierMoveInRadius 丛丑丟上世丄丒丟上; //Field offset: 0x80"sv, ""sv, 8, 128},
     {"MyMobFortChooseNewTarget"sv, "method"sv, "MyMobFortChooseNewTarget"sv, "public MyMobFortChooseNewTarget() { }"sv, ""sv, 10, -1},
     {"MyMobFortChooseNewTarget"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
-    {"MyMobFortChooseNewTarget"sv, "method"sv, "丌三丐丞东丕丁丛丂"sv, "internal void 丌三丐丞东丕丁丛丂(PatrolModifierMoveInRadius 丁丌丘丟与丈丛与专) { }"sv, ""sv, 14, -1},
-    {"MyMobFortChooseNewTarget"sv, "method"sv, "东丂东丗丟丝丈与专"sv, "protected virtual void 东丂东丗丟丝丈与专(BaseBot 丈丝七三业丄丑丁丙, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, float 丙世上丂业万丅丝丛) { }"sv, ""sv, 16, -1},
+    {"MyMobFortChooseNewTarget"sv, "method"sv, "与丁丈丟上下丑丁七"sv, "internal void 与丁丈丟上下丑丁七(PatrolModifierMoveInRadius 丟丅丙专丄丂专丕七) { }"sv, ""sv, 14, -1},
+    {"MyMobFortChooseNewTarget"sv, "method"sv, "丕丝万丙丈丘丞丏丈"sv, "protected virtual void 丕丝万丙丈丘丞丏丈(BaseBot 丗三丌世一丑丒七三, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, float 丛东丁业丅一东七丐) { }"sv, ""sv, 16, -1},
 }};
 }

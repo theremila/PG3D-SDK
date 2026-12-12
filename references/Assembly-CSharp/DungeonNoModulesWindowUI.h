@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DungeonNoModulesWindowUI.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "DungeonNoModulesWindowUI"sv, "public class DungeonNoModulesWindowUI : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DungeonNoModulesWindowUI"sv, "field"sv, "丑丏世万丆丘下丒丂"sv, "internal Action 丑丏世万丆丘下丒丂; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"DungeonNoModulesWindowUI"sv, "field"sv, "专丏东与与丛丆丙一"sv, "internal Action 专丏东与与丛丆丙一; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"DungeonNoModulesWindowUI"sv, "field"sv, "丝丁丘丙世丐东丅下"sv, "internal Action 丝丁丘丙世丐东丅下; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"DungeonNoModulesWindowUI"sv, "field"sv, "下丒丐丙丆东丑丂丝"sv, "internal Action 下丒丐丙丆东丑丂丝; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"DungeonNoModulesWindowUI"sv, "field"sv, "battleBtn"sv, "public ButtonHandler battleBtn; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"DungeonNoModulesWindowUI"sv, "field"sv, "backBtn"sv, "public ButtonHandler backBtn; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"DungeonNoModulesWindowUI"sv, "field"sv, "craftBtn"sv, "public ButtonHandler craftBtn; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"DungeonNoModulesWindowUI"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"DungeonNoModulesWindowUI"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"DungeonNoModulesWindowUI"sv, "method"sv, "DungeonNoModulesWindowUI"sv, "public DungeonNoModulesWindowUI() { }"sv, ""sv, 12, -1},
     {"DungeonNoModulesWindowUI"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"DungeonNoModulesWindowUI"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"DungeonNoModulesWindowUI"sv, "method"sv, "丆世万丑丕丟丁七丈"sv, "private void 丆世万丑丕丟丁七丈(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 18, -1},
-    {"DungeonNoModulesWindowUI"sv, "method"sv, "丆丞丏与丝丈丑不七"sv, "private void 丆丞丏与丝丈丑不七() { }"sv, ""sv, 20, -1},
-    {"DungeonNoModulesWindowUI"sv, "method"sv, "丗且一与丟丐丕东专"sv, "private void 丗且一与丟丐丕东专(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 22, -1},
-    {"DungeonNoModulesWindowUI"sv, "method"sv, "丗丝丅与丑三丞丅丏"sv, "internal void 丗丝丅与丑三丞丅丏() { }"sv, ""sv, 24, -1},
-    {"DungeonNoModulesWindowUI"sv, "method"sv, "东丆丆丞下一七万丑"sv, "private void 东丆丆丞下一七万丑(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 26, -1},
+    {"DungeonNoModulesWindowUI"sv, "method"sv, "七上丙丁丝丂丅万下"sv, "private void 七上丙丁丝丂丅万下(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 18, -1},
+    {"DungeonNoModulesWindowUI"sv, "method"sv, "丌与丒专丙丏丁丕与"sv, "private void 丌与丒专丙丏丁丕与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 20, -1},
+    {"DungeonNoModulesWindowUI"sv, "method"sv, "且丟丅丕万世万三丐"sv, "private void 且丟丅丕万世万三丐() { }"sv, ""sv, 22, -1},
+    {"DungeonNoModulesWindowUI"sv, "method"sv, "丕丑东丝东万与丅下"sv, "internal void 丕丑东丝东万与丅下() { }"sv, ""sv, 24, -1},
+    {"DungeonNoModulesWindowUI"sv, "method"sv, "丘下丕东业三丑丁与"sv, "private void 丘下丕东业三丑丁与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 26, -1},
 }};
 }

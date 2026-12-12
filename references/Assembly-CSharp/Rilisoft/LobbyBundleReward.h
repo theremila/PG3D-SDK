@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyBundle
 inline constexpr std::array<Declaration, 16> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyBundleReward"sv, "public class LobbyBundleReward"sv, ""sv, 3, -1},
     {"Rilisoft.LobbyBundleReward"sv, "field"sv, "_coinsCount"sv, "private int _coinsCount; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
-    {"Rilisoft.LobbyBundleReward"sv, "field"sv, "_coinsRewardBase"sv, "private Nullable<丁丕三丟业丟七专不> _coinsRewardBase; //Field offset: 0x14"sv, ""sv, 7, 20},
+    {"Rilisoft.LobbyBundleReward"sv, "field"sv, "_coinsRewardBase"sv, "private Nullable<丑丑丗丂丝丗丕三专> _coinsRewardBase; //Field offset: 0x14"sv, ""sv, 7, 20},
     {"Rilisoft.LobbyBundleReward"sv, "field"sv, "_gemsCount"sv, "private int _gemsCount; //Field offset: 0x20"sv, "[SerializeField]"sv, 9, 32},
-    {"Rilisoft.LobbyBundleReward"sv, "field"sv, "_gemsRewardBase"sv, "private Nullable<丁丕三丟业丟七专不> _gemsRewardBase; //Field offset: 0x24"sv, ""sv, 10, 36},
+    {"Rilisoft.LobbyBundleReward"sv, "field"sv, "_gemsRewardBase"sv, "private Nullable<丑丑丗丂丝丗丕三专> _gemsRewardBase; //Field offset: 0x24"sv, ""sv, 10, 36},
     {"Rilisoft.LobbyBundleReward"sv, "field"sv, "_weaponPrefabNames"sv, "private List<String> _weaponPrefabNames; //Field offset: 0x30"sv, "[SerializeField]"sv, 12, 48},
     {"Rilisoft.LobbyBundleReward"sv, "property"sv, "CoinsRewardBase"sv, "public int CoinsRewardBase"sv, ""sv, 14, -1},
     {"Rilisoft.LobbyBundleReward.CoinsRewardBase"sv, "accessor"sv, "get"sv, "get { } //Length: 201"sv, ""sv, 16, -1},

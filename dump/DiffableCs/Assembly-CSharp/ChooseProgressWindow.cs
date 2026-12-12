@@ -2,13 +2,13 @@
 
 internal class ChooseProgressWindow : MonoBehaviour
 {
-	internal static ChooseProgressWindow 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static ChooseProgressWindow 丑一三丏不丞上丅万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static bool <丕丑丆与丒一丛丐丏>k__BackingField; //Field offset: 0x8
+	private static bool <且且不丝且三丂丑丙>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private TaskCompletionSource<下丐丗不丗不专且丂> <丑专下丁不丈丘丒丌>k__BackingField; //Field offset: 0x20
+	private TaskCompletionSource<且丐不万丝业丝丅丆> <业丄丟丂丗丛丝不下>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private bool <丟丄丛与世丁上丟专>k__BackingField; //Field offset: 0x28
+	private bool <丒丏三三丐世丆丒专>k__BackingField; //Field offset: 0x28
 	public ProgressViewBase LocalProgressView; //Field offset: 0x30
 	public ProgressViewBase ServerProgressView; //Field offset: 0x38
 	public ProgressViewBase ChoosenProgressView; //Field offset: 0x40
@@ -16,29 +16,13 @@ internal class ChooseProgressWindow : MonoBehaviour
 	private GameObject _chooseContainer; //Field offset: 0x48
 	[SerializeField]
 	private GameObject _confirmContainer; //Field offset: 0x50
-	private 专丕丌与丙万丆东不 丗丑七丏业万丒丏丟; //Field offset: 0x58
-	private ProgressChoise 丞丐万丁与丅且与丒; //Field offset: 0x60
-	private Transform 丕三三东不专丕丝丁; //Field offset: 0x68
-	private IDisposable 丗丙七丁丆下丄万丅; //Field offset: 0x70
-	private bool 世丅丞丐丒七丐丞上; //Field offset: 0x78
+	private 丆丌丂丈丗丌丙三不 业一丐东丆上丒丈丆; //Field offset: 0x58
+	private ProgressChoise 丈丗七丛上丄丙丞丛; //Field offset: 0x60
+	private Transform 丟一业丁丐丈下丞丂; //Field offset: 0x68
+	private IDisposable 丅丑业万丈业丆下丏; //Field offset: 0x70
+	private bool 三万不丌丂与丗丝丟; //Field offset: 0x78
 
-	internal static bool 丂专丘丐一丑且丛丂
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 55
-		[CompilerGenerated]
-		private set { } //Length: 60
-	}
-
-	private TaskCompletionSource<下丐丗不丗不专且丂> 丏丞丂业丟三丈与丑
-	{
-		[CompilerGenerated]
-		private get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	internal bool 丐丄丄丗三丆丐丗丆
+	internal bool 丄丞丅下丘下东丗且
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -46,9 +30,25 @@ internal class ChooseProgressWindow : MonoBehaviour
 		internal set { } //Length: 4
 	}
 
-	internal Task<下丐丗不丗不专且丂> 丗丅丆丅东世丅与一
+	internal static bool 上丂业丂且世丘上七
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 55
+		[CompilerGenerated]
+		private set { } //Length: 60
+	}
+
+	internal Task<且丐不万丝业丝丅丆> 与丞丐丘且万丒丈丞
 	{
 		internal get { } //Length: 155
+	}
+
+	private TaskCompletionSource<且丐不万丝业丝丅丆> 丏丘三下丝丂丄丅上
+	{
+		[CompilerGenerated]
+		private get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
 	}
 
 	public ChooseProgressWindow() { }
@@ -68,31 +68,31 @@ internal class ChooseProgressWindow : MonoBehaviour
 	public void U_ConfirmClick() { }
 
 	[CompilerGenerated]
-	internal void 丁丞丆一东丁东丗丞(bool 丞丟丟上七丗不下丐) { }
+	internal static bool 丁一上七世丑丒下丌() { }
+
+	internal static ChooseProgressWindow 丂三丁丗丘丛与下丁(Transform 万下专丙且丙丌不丁, ProgressChoise 丗丐丟与世丛丞丄丄) { }
+
+	private static string 丄丅丆且丆丞丒丄丘(ProgressChoise 丐丄丈业丆七丆不丕) { }
+
+	internal static void 丅三丏丂且丘丒丁丘() { }
 
 	[CompilerGenerated]
-	private TaskCompletionSource<下丐丗不丗不专且丂> 七丂丌丙丐丕丕万丛() { }
+	internal void 丆下丟丏业丈丏专丅(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 丄丂与丏丐不与丁丁() { }
-
-	internal Task<下丐丗不丗不专且丂> 丅丑丙东丁丁丛丁丄() { }
-
-	internal static ChooseProgressWindow 上业万丘丆业丑丝丝(Transform 三丁丝丒丗丙且专丞, ProgressChoise 丂东丛世与丑丙丝万) { }
-
-	internal static void 丑且丂丆万世世丄丅() { }
-
-	private static string 丒丐且丌丐且不三丏(ProgressChoise 专万丁丌且丌万丟丘) { }
+	private void 丈丐丁丘丝丙业与丙() { }
 
 	[CompilerGenerated]
-	private static void 专上丂丝丌丆丑丑专(bool 丞丟丟上七丗不下丐) { }
+	private TaskCompletionSource<且丐不万丝业丝丅丆> 丈世丅七丂丗世丂丛() { }
 
 	[CompilerGenerated]
-	internal static bool 丗丌丛丒丆丑丙丗下() { }
+	private static void 不丒丕丑业丂丝七一(bool 丞丟丙丅下万丒丙七) { }
+
+	internal Task<且丐不万丝业丝丅丆> 与丕丏专丄丏与丒丝() { }
 
 	[CompilerGenerated]
-	private void 丘丆万七丟丕丙业丛(TaskCompletionSource<下丐丗不丗不专且丂> 丞丟丟上七丗不下丐) { }
+	private void 丒丈丑不丐丕丏三丁(TaskCompletionSource<且丐不万丝业丝丅丆> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal bool 丟万丘且丐与上不三() { }
+	internal bool 世丛丈丑丝三业万丁() { }
 
 }

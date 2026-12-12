@@ -3,12 +3,12 @@
 internal sealed class ShareButtonController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丐丝丂业业与丐丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丞丏三丙丝丝七且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ShareButtonController <>4__this; //Field offset: 0x20
-		public 丟与丐一世丕不七业 screenshotType; //Field offset: 0x28
+		public 丟丞且丅丐丌一丘丝 screenshotType; //Field offset: 0x28
 		private NativeShare <nativeShare>5__2; //Field offset: 0x30
 		private Texture2D <screenImage>5__3; //Field offset: 0x38
 
@@ -25,7 +25,7 @@ internal sealed class ShareButtonController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丐丝丂业业与丐丘(int <>1__state) { }
+		public 丛丞丏三丙丝丝七且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,7 +43,7 @@ internal sealed class ShareButtonController : PGBehaviour
 
 	}
 
-	public enum 丟与丐一世丕不七业 : int
+	public enum 丟丞且丅丐丌一丘丝 : int
 	{
 		None = 0,
 		Full = 1,
@@ -59,22 +59,22 @@ internal sealed class ShareButtonController : PGBehaviour
 	[SerializeField]
 	internal string _linkURL; //Field offset: 0x60
 	[SerializeField]
-	internal 丟与丐一世丕不七业 _screenshotType; //Field offset: 0x68
+	internal 丟丞且丅丐丌一丘丝 _screenshotType; //Field offset: 0x68
 	[SerializeField]
 	internal List<GameObject> disableOnScreen; //Field offset: 0x70
 	[SerializeField]
 	internal List<GameObject> enableOnScreen; //Field offset: 0x78
-	private Coroutine 丁丌专业上东一丌丌; //Field offset: 0x80
+	private Coroutine 专万与下专丞丗丟上; //Field offset: 0x80
 
 	public ShareButtonController() { }
 
 	public void U_Share() { }
 
-	private Texture2D 丆丗一丞丛七且丗丏(丟与丐一世丕不七业 世丆丘与与上丛丘且) { }
+	[IteratorStateMachine(typeof(丛丞丏三丙丝丝七且))]
+	private IEnumerator 下丛七丆上丙丘丌三(丟丞且丅丐丌一丘丝 业东丕丐丂七丙三东) { }
 
-	[IteratorStateMachine(typeof(丕丐丝丂业业与丐丘))]
-	private IEnumerator 丏且业与丐七且丘丏(丟与丐一世丕不七业 世丆丘与与上丛丘且) { }
+	private Texture2D 丗一丝丂丐丄丙世丌(丟丞且丅丐丌一丘丝 业东丕丐丂七丙三东) { }
 
-	internal void 丙一丈丞上万丑业丝(string 与下丝丌七丑七世丙, string 丌且丐丁不丛丆丐丞, string 万丆上丗丙七东丞上, 丟与丐一世丕不七业 世丆丘与与上丛丘且) { }
+	internal void 世丅专与且万丌丗七(string 丘丗七丈丐一丅丗专, string 且丙丞丌丄丌一与业, string 不丙丁丌丝一东丑丌, 丟丞且丅丐丌一丘丝 业东丕丐丂七丙三东) { }
 
 }

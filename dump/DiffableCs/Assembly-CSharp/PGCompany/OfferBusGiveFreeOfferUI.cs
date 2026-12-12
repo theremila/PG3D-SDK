@@ -2,11 +2,11 @@ namespace PGCompany;
 
 internal sealed class OfferBusGiveFreeOfferUI : BannerWindowWithBack
 {
-	internal static OfferBusGiveFreeOfferUI 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static OfferBusGiveFreeOfferUI 上业三三专丝世业世; //Field offset: 0x0
 	[SerializeField]
 	private InventoryItemView _itemView; //Field offset: 0x1A8
 
-	internal static bool 万世业下丑世下业东
+	internal static bool 丁不七且丞世一三与
 	{
 		internal get { } //Length: 163
 	}
@@ -19,6 +19,6 @@ internal sealed class OfferBusGiveFreeOfferUI : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	internal static bool 丐丕且丞丅与丄上万() { }
+	internal static bool 且丕丕丈一下业下丅() { }
 
 }

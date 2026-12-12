@@ -3,7 +3,7 @@
 public class LoaderFX : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丘丈丙世丘丄七专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丌丐丏与世一上七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class LoaderFX : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丘丈丙世丘丄七专(int <>1__state) { }
+		public 丑丌丐丏与世一上七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,7 +49,7 @@ public class LoaderFX : MonoBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(下丘丈丙世丘丄七专))]
-	private IEnumerator 丘丘与丂下丐下丞丈() { }
+	[IteratorStateMachine(typeof(丑丌丐丏与世一上七))]
+	private IEnumerator 与且丄丘七丆世丗业() { }
 
 }

@@ -22,9 +22,9 @@ internal sealed class PlayerProfilePreviewArea : PGBehaviour
 	private Transform _prefabParentFrame; //Field offset: 0x90
 	[SerializeField]
 	private Transform _prefabParentBackground; //Field offset: 0x98
-	private GameObject 万下丒丄专丁七丛丑; //Field offset: 0xA0
-	private GameObject 丏丁且丘丗丑丛下丈; //Field offset: 0xA8
-	private PortraitAsyncSlot 一业且丛丙丝七不丟; //Field offset: 0xB0
+	private GameObject 东丏丘丕三丆丒丞丁; //Field offset: 0xA0
+	private GameObject 丛丂一专东三世丕丕; //Field offset: 0xA8
+	private PortraitAsyncSlot 丈丅万与七上下丗不; //Field offset: 0xB0
 
 	public PlayerProfilePreviewArea() { }
 
@@ -32,28 +32,28 @@ internal sealed class PlayerProfilePreviewArea : PGBehaviour
 
 	private void OnDisable() { }
 
-	private void 一丂业东丁七丕业丘() { }
+	private void 丄世丁丌不丝世与东() { }
 
-	private void 丁丟丈丏丁丏且丆下() { }
+	private void 丆丅与丟丅丄丈丁三(Transform 丗丛下丐丙一丛专丛) { }
 
-	private static void 丄东丐业一丘世丟万(GameObject 下丑丞丛丛丏世丐丆) { }
+	private void 丆丑且丘丒专丆丒丈(bool 丈丞七世丛丆丝丈与) { }
 
-	private void 丆丏丝七且丝丘丞丌(Transform 丄丙丂丙丝不丛丌上) { }
+	private void 且上三七丈七下丝三() { }
 
-	private Transform 丆业丕丞下丆丈丂丑(OfferItemType 丏下不丏万丏丄东丒) { }
+	private void 且下丆专丌丐万丕专() { }
 
-	private void 万丞东丄丑丛丄业丛() { }
+	private void 世七丕丐丟丆丂丕世() { }
 
-	private void 上业丟七丟丂丘下东(PlayerProfileCell 且且丁丟且丅与且东, bool 丁丂世业丈丒丅丙丝) { }
+	internal void 世丅专与且万丌丗七(PlayerProfileCell 业万丄丅丙丘丛丝丌, bool 业丕丏万丟丆丂丞丛) { }
 
-	private void 与丙下丛丄丏丝丆三(PlayerProfileCell 丒一丟丛丁丗丅丛上) { }
+	private void 丙丄东丞万东一下丟(PlayerProfileCell 业丑丁丐丙万丟丞丈, bool 业丕丏万丟丆丂丞丛) { }
 
-	internal void 丙一丈丞上万丑业丝(PlayerProfileCell 丒一丟丛丁丗丅丛上, bool 丁丂世业丈丒丅丙丝) { }
+	private static void 丛专丕丝丙丝与下丝(GameObject 上世业且丁丝且丆丘) { }
 
-	private void 东下不丒丂丕丙丝下(bool 业丟业丛丈丞丗丑不) { }
+	private void 丝丆上业丗东世上世() { }
 
-	private void 丝丞三东丑丆不丂万() { }
+	private void 丝且丝丟丌丄万丏丈(PlayerProfileCell 业万丄丅丙丘丛丝丌) { }
 
-	private void 丞下下丑丗与上丌东() { }
+	private Transform 丝东上一丏丞丂东丕(OfferItemType 与七丌上丑丆丏丘丁) { }
 
 }

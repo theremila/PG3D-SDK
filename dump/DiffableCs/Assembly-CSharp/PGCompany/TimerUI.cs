@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class TimerUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丒不下丐世不下丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丐丄丕三七丑世且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class TimerUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丒不下丐世不下丗(int <>1__state) { }
+		public 丈丐丄丕三七丑世且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,7 +43,7 @@ internal sealed class TimerUI : PGBehaviour
 	}
 
 	[SerializeField]
-	private 上七丌世丄丆丁丏世 _format; //Field offset: 0x50
+	private 业丌丘三七不业丌一 _format; //Field offset: 0x50
 	[SerializeField]
 	private UILabel _timerLabel; //Field offset: 0x58
 	[SerializeField]
@@ -56,16 +56,16 @@ internal sealed class TimerUI : PGBehaviour
 	private bool _showZero; //Field offset: 0x78
 	[SerializeField]
 	private Color alternativeColor; //Field offset: 0x7C
-	private Coroutine 与万丟丏丏一世丞丅; //Field offset: 0x90
-	private 丁丕三丟业丟七专不 一丈三世上丙丄丝丙; //Field offset: 0x98
-	private Action 万丙七丕丒丘业丛三; //Field offset: 0xA0
-	private Action 丆一丄三丁丛丗东且; //Field offset: 0xA8
-	private float 丙丝丝丟三丅丁丂丗; //Field offset: 0xB0
-	private Func<Int32, String> 上一下业与丛专丁丗; //Field offset: 0xB8
-	internal Nullable<Int32> 一丂业东丛丒丗东一; //Field offset: 0xC0
-	private Nullable<Color> 丕一丏丄与丈丝丈丁; //Field offset: 0xC8
+	private Coroutine 下丒丞丆丒丕丝丏丄; //Field offset: 0x90
+	private 丑丑丗丂丝丗丕三专 世丆世且丆世丌下万; //Field offset: 0x98
+	private Action 丙丁三丒与丐世丝世; //Field offset: 0xA0
+	private Action 丕专不丙三丁丝丏丂; //Field offset: 0xA8
+	private float 业丗丘丈丞丞丕丛一; //Field offset: 0xB0
+	private Func<Int32, String> 一丐丈丄丅丈丞丏丅; //Field offset: 0xB8
+	internal Nullable<Int32> 丆丝丝丒丏丛丂世专; //Field offset: 0xC0
+	private Nullable<Color> 丈东丞业不丘丄七丂; //Field offset: 0xC8
 
-	private Color 丂丅丂丐上丄世且丕
+	private Color 丌丞丝丙丌与丌丐七
 	{
 		private get { } //Length: 208
 	}
@@ -74,41 +74,41 @@ internal sealed class TimerUI : PGBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationFocus(bool 丐丆丅丕丛世丏丆上) { }
+	private void OnApplicationFocus(bool 万世丏专丆丟三不丌) { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	private void OnEnable() { }
 
-	private void 一丈专丂上丛且下丁() { }
+	[CompilerGenerated]
+	private string 丁丆且丅丞上丐丅丏(int 丝三丘丂丛丙专丛丏) { }
 
-	internal void 丁业丘不万丘丁东与() { }
+	internal void 万丒丑丕丘丗世丅万() { }
 
-	[IteratorStateMachine(typeof(丌丒不下丐世不下丗))]
-	private IEnumerator 丆丒不丕丞丁丒七丞() { }
+	internal void 丈丟万丝丑丗上业丗() { }
 
-	private void 万不丝东丈丘七丙丐(Func<Int32, String> 丝下丝上丌丅丕世丒) { }
+	private void 下上丈丌丛东丙业且() { }
 
-	private Color 上与七丕丛专与丗万() { }
+	internal void 不丌丒与丐不下丘丅(string 丁丑上丌下专丈一丆) { }
 
-	private void 下七专丕丝下丝丌世() { }
+	private void 与一丟世不丘且丅丗(Func<Int32, String> 业且东且丟不丗且下) { }
 
-	internal void 不丈业丌专上上世丅() { }
+	internal void 与下上丐丁上七不三(string 丘业丑丕丕丅丙与不) { }
+
+	private Color 专丐上丑丈丐上丐东() { }
+
+	internal void 丕丗丄丕丑不丑一三() { }
+
+	internal void 世丅专与且万丌丗七(int 丝三丘丂丛丙专丛丏, Action 丒东丑丘不不丗丐丑 = null, float 业下七丆丙丌丁一丛 = 0, Func<Int32, String> 业且东且丟不丗且下 = null, Action 丑丌丛丅三丏东下专 = null) { }
+
+	private void 丘专丟丈丂一丏丐万(int 丝三丘丂丛丙专丛丏) { }
+
+	private void 丙丅万丞与丂七丐丒() { }
+
+	[IteratorStateMachine(typeof(丈丐丄丕三七丑世且))]
+	private IEnumerator 丞不丅七万丙丛专丑() { }
 
 	[CompilerGenerated]
-	private string 丑丈万丆丑丘上专丙(int 丘三丘万丐与丐丂丗) { }
-
-	private void 丑三丂丄且三丕丆丆(int 丘三丘万丐与丐丂丗) { }
-
-	internal void 丘丒丑专万不与丞世(string 丞丝丒万丄上丒丅丑) { }
-
-	internal void 丙一丈丞上万丑业丝(int 丘三丘万丐与丐丂丗, Action 丒丝丛下上世世丞丛 = null, float 与丟东丛三丆丑丗丆 = 0, Func<Int32, String> 丝下丝上丌丅丕世丒 = null, Action 丟与丝丏且与丗丘丐 = null) { }
-
-	[CompilerGenerated]
-	private string 丛丒世且下七世东万(int 丘三丘万丐与丐丂丗) { }
-
-	internal void 东丆业万丅与专不丕(string 三上上丒东丘丝一丅) { }
-
-	internal void 丟专不上一丈且丙三() { }
+	private string 丞丒丁丑万七不丐丛(int 丝三丘丂丛丙专丛丏) { }
 
 }

@@ -16,9 +16,9 @@ internal sealed class PixelPassProgressView : PGBehaviour
 	private TimerUI _timerUI; //Field offset: 0x78
 	[SerializeField]
 	private bool showZeroLevel; //Field offset: 0x80
-	private 丒丏专下一丅丆上丐 丗丄丅丛与下丑丛丆; //Field offset: 0x88
+	private 丕丞丙丆专七且丁丝 丈丂丞业丑上丞丑丒; //Field offset: 0x88
 
-	internal 丒丏专下一丅丆上丐 丝业一丁丗丆丘丌下
+	internal 丕丞丙丆专七且丁丝 丕丌丗丑丅万丗丗且
 	{
 		internal get { } //Length: 8
 	}
@@ -29,12 +29,12 @@ internal sealed class PixelPassProgressView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丈丗丝世业丝丂上上(丈丆丒丑丅下丁丝丛 丅丙与丈专丑丅丝业) { }
 
-	private void 专上业丗丏丌丒丏不(丝万丗丆丂丐丂丏丟 上东丄世丂丁七丈丝) { }
+	internal 丕丞丙丆专七且丁丝 下丝丈丂专丗丈丈世() { }
 
-	internal 丒丏专下一丅丆上丐 丕丒专丄且七丁丞丛() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(丒丏专下一丅丆上丐 丞东万业且业丙丂丒) { }
+	internal void 世丅专与且万丌丗七(丕丞丙丆专七且丁丝 丄与丞七丐丗丆丘丂) { }
 
 }

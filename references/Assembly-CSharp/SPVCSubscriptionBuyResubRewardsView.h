@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"SPVCSubscriptionBuyResubRewardsView"sv, "field"sv, "itemRewardListView"sv, "private ItemRewardListView itemRewardListView; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"SPVCSubscriptionBuyResubRewardsView"sv, "field"sv, "scrollViewHelper"sv, "private ScrollViewHelper scrollViewHelper; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"SPVCSubscriptionBuyResubRewardsView"sv, "field"sv, "rectsToUpdate"sv, "private List<UIRect> rectsToUpdate; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
-    {"SPVCSubscriptionBuyResubRewardsView"sv, "field"sv, "丒丁万丂丒丏丁与丈"sv, "private 丙世丈丂三丂丕与一 丒丁万丂丒丏丁与丈; //Field offset: 0x70"sv, ""sv, 11, 112},
+    {"SPVCSubscriptionBuyResubRewardsView"sv, "field"sv, "丈丙丐丞丏丟丁丝丟"sv, "private 丞不丈万丞丗丏丐专 丈丙丐丞丏丟丁丝丟; //Field offset: 0x70"sv, ""sv, 11, 112},
     {"SPVCSubscriptionBuyResubRewardsView"sv, "method"sv, "SPVCSubscriptionBuyResubRewardsView"sv, "public SPVCSubscriptionBuyResubRewardsView() { }"sv, ""sv, 13, -1},
-    {"SPVCSubscriptionBuyResubRewardsView"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 15, -1},
-    {"SPVCSubscriptionBuyResubRewardsView"sv, "method"sv, "丈丞丂丈丟丛丛丁丂"sv, "private void 丈丞丂丈丟丛丛丁丂() { }"sv, ""sv, 17, -1},
-    {"SPVCSubscriptionBuyResubRewardsView"sv, "method"sv, "下丆上丗丛丆业丅丑"sv, "private List<丁丁专丙丐东与丛丅> 下丆上丗丛丆业丅丑() { }"sv, ""sv, 19, -1},
+    {"SPVCSubscriptionBuyResubRewardsView"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 15, -1},
+    {"SPVCSubscriptionBuyResubRewardsView"sv, "method"sv, "丂丈丙丘世丄一丞丈"sv, "private List<不丟丄三丞丑丛丏丘> 丂丈丙丘世丄一丞丈() { }"sv, ""sv, 17, -1},
+    {"SPVCSubscriptionBuyResubRewardsView"sv, "method"sv, "下丛丙丑丌丏业业三"sv, "private void 下丛丙丑丌丏业业三() { }"sv, ""sv, 19, -1},
 }};
 }

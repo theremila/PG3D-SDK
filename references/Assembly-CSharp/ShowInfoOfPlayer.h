@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ShowInfoOfPlayer.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ShowInfoOfPlayer"sv, "public class ShowInfoOfPlayer : MonoBehaviour"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
-    {"ShowInfoOfPlayer"sv, "field"sv, "丈丑上丑下上丈七下"sv, "private GameObject 丈丑上丑下上丈七下; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ShowInfoOfPlayer"sv, "field"sv, "业丑丈丑专万万丛丕"sv, "private TextMesh 业丑丈丑专万万丛丕; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"ShowInfoOfPlayer"sv, "field"sv, "七一一不东丌丕世丄"sv, "private GameObject 七一一不东丌丕世丄; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"ShowInfoOfPlayer"sv, "field"sv, "丏一且世不丟三丒东"sv, "private TextMesh 丏一且世不丟三丒东; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ShowInfoOfPlayer"sv, "field"sv, "CharacterSize"sv, "public float CharacterSize; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"ShowInfoOfPlayer"sv, "field"sv, "font"sv, "public Font font; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"ShowInfoOfPlayer"sv, "field"sv, "DisableOnOwnObjects"sv, "public bool DisableOnOwnObjects; //Field offset: 0x48"sv, ""sv, 10, 72},

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WearSkinItemSelectableButton.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "WearSkinItemSelectableButton"sv, "internal sealed class WearSkinItemSelectableButton : ItemSelectableButton"sv, ""sv, 3, -1},
-    {"WearSkinItemSelectableButton"sv, "field"sv, "上七丆丅丕丅业丂下"sv, "private WearSkinItemSelectorView 上七丆丅丕丅业丂下; //Field offset: 0xE0"sv, ""sv, 5, 224},
+    {"WearSkinItemSelectableButton"sv, "field"sv, "丕丙万丗丈且与丆丙"sv, "private WearSkinItemSelectorView 丕丙万丗丈且与丆丙; //Field offset: 0xE0"sv, ""sv, 5, 224},
     {"WearSkinItemSelectableButton"sv, "field"sv, "assetBundlesCellView"sv, "private AssetBundlesCellView assetBundlesCellView; //Field offset: 0xE8"sv, "[SerializeField]"sv, 7, 232},
     {"WearSkinItemSelectableButton"sv, "field"sv, "widgetNew"sv, "private UIWidget widgetNew; //Field offset: 0xF0"sv, "[SerializeField]"sv, 9, 240},
     {"WearSkinItemSelectableButton"sv, "field"sv, "state_default"sv, "private GameObject state_default; //Field offset: 0xF8"sv, "[SerializeField]"sv, 11, 248},
@@ -18,13 +18,13 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"WearSkinItemSelectableButton"sv, "field"sv, "price"sv, "private InventoryItemView price; //Field offset: 0x110"sv, "[SerializeField]"sv, 17, 272},
     {"WearSkinItemSelectableButton"sv, "field"sv, "availableInTrader"sv, "private GameObject availableInTrader; //Field offset: 0x118"sv, "[SerializeField]"sv, 19, 280},
     {"WearSkinItemSelectableButton"sv, "field"sv, "newLabel"sv, "private GameObject newLabel; //Field offset: 0x120"sv, "[SerializeField]"sv, 21, 288},
-    {"WearSkinItemSelectableButton"sv, "field"sv, "丑丏丝业丈丂一丙上"sv, "private bool 丑丏丝业丈丂一丙上; //Field offset: 0x128"sv, ""sv, 22, 296},
-    {"WearSkinItemSelectableButton"sv, "property"sv, "丂丆上丘丁丘七上丈"sv, "internal WearSkinItemSelectorView 丂丆上丘丁丘七上丈"sv, ""sv, 24, -1},
-    {"WearSkinItemSelectableButton.丂丆上丘丁丘七上丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 186"sv, ""sv, 26, -1},
+    {"WearSkinItemSelectableButton"sv, "field"sv, "三丂丆丐丌丛东丆与"sv, "private bool 三丂丆丐丌丛东丆与; //Field offset: 0x128"sv, ""sv, 22, 296},
+    {"WearSkinItemSelectableButton"sv, "property"sv, "丏丙丄丂丄三丏不三"sv, "internal WearSkinItemSelectorView 丏丙丄丂丄三丏不三"sv, ""sv, 24, -1},
+    {"WearSkinItemSelectableButton.丏丙丄丂丄三丏不三"sv, "accessor"sv, "get"sv, "internal get { } //Length: 186"sv, ""sv, 26, -1},
     {"WearSkinItemSelectableButton"sv, "method"sv, "WearSkinItemSelectableButton"sv, "public WearSkinItemSelectableButton() { }"sv, ""sv, 29, -1},
     {"WearSkinItemSelectableButton"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 31, -1},
-    {"WearSkinItemSelectableButton"sv, "method"sv, "与三且丞世丛三丂丄"sv, "private void 与三且丞世丛三丂丄() { }"sv, "[CompilerGenerated]"sv, 34, -1},
-    {"WearSkinItemSelectableButton"sv, "method"sv, "丕业丗下丘丒万丝丌"sv, "internal WearSkinItemSelectorView 丕业丗下丘丒万丝丌() { }"sv, ""sv, 36, -1},
-    {"WearSkinItemSelectableButton"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }"sv, ""sv, 38, -1},
+    {"WearSkinItemSelectableButton"sv, "method"sv, "下丞丑丙七丐下丝不"sv, "internal WearSkinItemSelectorView 下丞丑丙七丐下丝不() { }"sv, ""sv, 33, -1},
+    {"WearSkinItemSelectableButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }"sv, ""sv, 35, -1},
+    {"WearSkinItemSelectableButton"sv, "method"sv, "东一丛丑上丆万专丟"sv, "private void 东一丛丑上丆万专丟() { }"sv, "[CompilerGenerated]"sv, 38, -1},
 }};
 }

@@ -9,13 +9,13 @@ internal sealed class PlayerProfileCell : SelectableButton
 	[SerializeField]
 	private List<GameObject> _whenLocked; //Field offset: 0x90
 	[CompilerGenerated]
-	private 丆东丛万七一丗与七 <丁丆丛丒丛万丈万万>k__BackingField; //Field offset: 0x98
+	private 丟七世丄一世一丘上 <丅且丘丅上丘丏万且>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
-	private bool <丟丑一丂丅丙下丁丂>k__BackingField; //Field offset: 0xA0
+	private bool <三丑丂丏丁东三上业>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
-	private OfferItemType <丈上丁上丘东丂专七>k__BackingField; //Field offset: 0xA4
+	private OfferItemType <丙七丑丟丝丗东一丝>k__BackingField; //Field offset: 0xA4
 
-	internal bool 与丈下丌丏丁不丅丟
+	internal bool 丒专丄丈丐丝东下且
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -23,7 +23,7 @@ internal sealed class PlayerProfileCell : SelectableButton
 		private set { } //Length: 7
 	}
 
-	internal 丆东丛万七一丗与七 丗丕一且丕丂一专丟
+	internal 丟七世丄一世一丘上 世丄丞万上丞丞丄丆
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -31,7 +31,7 @@ internal sealed class PlayerProfileCell : SelectableButton
 		private set { } //Length: 19
 	}
 
-	internal OfferItemType 世丂专七丄一丆不丕
+	internal OfferItemType 丝丐业东不丑专下丕
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -45,32 +45,32 @@ internal sealed class PlayerProfileCell : SelectableButton
 
 	internal void Reset() { }
 
-	[CompilerGenerated]
-	private void 丂下丟上上下丘丑丏(bool 丞丟丟上七丗不下丐) { }
-
-	private void 丄丐丙丒丛丕业世丒(丆东丛万七一丗与七 世丅丐丆丘业丂丒丂) { }
+	private void 一丄且一丝丆丞丞丐(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
 
 	[CompilerGenerated]
-	private void 丄世丗丐且丒丛万上(丆东丛万七一丗与七 丞丟丟上七丗不下丐) { }
+	internal OfferItemType 丅丟丈业万一丐丆丄() { }
+
+	private void 万不世丈三一三丈丝(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
 
 	[CompilerGenerated]
-	private void 丈不丅三丂丌丁丕丙(OfferItemType 丞丟丟上七丗不下丐) { }
+	internal 丟七世丄一世一丘上 丌丁丌丒丈三丐三丒() { }
 
 	[CompilerGenerated]
-	internal 丆东丛万七一丗与七 与丅丗丗一丕万丕丝() { }
+	internal bool 丐一世丁丟丏丌且丝() { }
+
+	internal void 丐丂丙与丛丆丏七丅(bool 丆七世三丝上丂丘丒) { }
 
 	[CompilerGenerated]
-	internal bool 丏丝业丆丐丙丕世专() { }
+	private void 丐丞三丙丕丟丄世丟(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal OfferItemType 丒丁上丁且丙下丒与() { }
+	private void 丑丌丝万丝上且且丁(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }
 
-	internal void 丗丁万丛丗丞七丌与() { }
+	internal void 世丅专与且万丌丗七(丟七世丄一世一丘上 万丙且丕丑丛丕下下, bool 丆七世三丝上丂丘丒, OfferItemType 与七丌上丑丆丏丘丁) { }
 
-	internal void 丙一丈丞上万丑业丝(丆东丛万七一丗与七 世丅丐丆丘业丂丒丂, bool 丟丛丅业且万丂不上, OfferItemType 丏下不丏万丏丄东丒) { }
+	internal void 世丛且丄丌丈且三丈() { }
 
-	internal void 丝丟丂不丛东与三丘(bool 丟丛丅业且万丂不上) { }
-
-	private void 丟丘上丝丟与丘丏丂(丆东丛万七一丗与七 世丅丐丆丘业丂丒丂) { }
+	[CompilerGenerated]
+	private void 东上丕丆丝丞万丑丄(OfferItemType 丞丟丙丅下万丒丙七) { }
 
 }

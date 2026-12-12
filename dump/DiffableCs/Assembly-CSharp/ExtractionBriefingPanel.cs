@@ -4,16 +4,16 @@ internal sealed class ExtractionBriefingPanel : PGBehaviour
 {
 	public static ExtractionBriefingPanel Instance; //Field offset: 0x0
 	public GameObject playerMark; //Field offset: 0x50
-	private float 丗丛丕一世万一丁丄; //Field offset: 0x58
+	private float 丗下丐丄丏丕三丛丕; //Field offset: 0x58
 
 	public ExtractionBriefingPanel() { }
 
 	private void Awake() { }
 
-	public void SetPlayerMarkPosition(Vector3 丑丌且丆丛丞与丌丒) { }
+	public void SetPlayerMarkPosition(Vector3 丅丞丗丄不丙丞上一) { }
 
-	public void SetPlayerMarkRotation(float 东且丁丝丑三丟丌与) { }
+	public void SetPlayerMarkRotation(float 丁三丈丘上丞且丙丅) { }
 
-	public Vector2 WorldPositionToLocalMapPosition(Vector3 丘丒一东与世不丌与) { }
+	public Vector2 WorldPositionToLocalMapPosition(Vector3 东丁不丄丆业丟丌丂) { }
 
 }

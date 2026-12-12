@@ -6,19 +6,19 @@ public class FreePlayTasksViewWindow : MonoBehaviour, IDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丂丟丟一七丄丌且丘, Int32> <>9__37_0; //Field offset: 0x8
-		public static Func<丂丟丟一七丄丌且丘, String> <>9__37_1; //Field offset: 0x10
-		public static Func<丂丟丟一七丄丌且丘, Boolean> <>9__38_1; //Field offset: 0x18
+		public static Func<丄丌丈丄丘与业丕丄, Int32> <>9__37_0; //Field offset: 0x8
+		public static Func<丄丌丈丄丘与业丕丄, String> <>9__37_1; //Field offset: 0x10
+		public static Func<丄丌丈丄丘与业丕丄, Boolean> <>9__38_1; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 专丝丌丐万丙丒丞业(丂丟丟一七丄丌且丘 x) { }
+		internal bool 一丒丘丂上万七丒丗(丄丌丈丄丘与业丕丄 x) { }
 
-		internal bool 丘丈业丑丅丐三丑丙(丂丟丟一七丄丌且丘 x) { }
+		internal int 丐东丏丛东丝不七丈(丄丌丈丄丘与业丕丄 x) { }
 
-		internal string 丟丛丐且丅上丌丛七(丂丟丟一七丄丌且丘 x) { }
+		internal string 专万丅业丘丏丝丄丘(丄丌丈丄丘与业丕丄 x) { }
 
 	}
 
@@ -26,50 +26,51 @@ public class FreePlayTasksViewWindow : MonoBehaviour, IDisposable
 	{
 		[SerializeField]
 		internal FreePlayTaskInstanceView taskView; //Field offset: 0x10
-		internal 丂丟丟一七丄丌且丘 gameTask; //Field offset: 0x18
+		internal 丄丌丈丄丘与业丕丄 gameTask; //Field offset: 0x18
 
 		public VisualGameTask() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 一专丅不不七丑丌万
+	private sealed class 万丏与丑下东丑丁丈
+	{
+		public List<String> gameTaskByUiOrder; //Field offset: 0x10
+		public List<丄丌丈丄丘与业丕丄> newOrder; //Field offset: 0x18
+
+		public 万丏与丑下东丑丁丈() { }
+
+		internal bool 丑丄丘丄丗丞丞且丌(丄丌丈丄丘与业丕丄 x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丈万丒丅与一不专业
+	{
+		public 丄丌丈丄丘与业丕丄 completedTask; //Field offset: 0x10
+
+		public 丈万丒丅与一不专业() { }
+
+		internal bool 丆丗与丗丙上下东一(VisualGameTask x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 上丒丅丆业丛丘下一
 	{
 		public int i; //Field offset: 0x10
-		public 东专丐丗万丗丂上丛 CS$<>8__locals1; //Field offset: 0x18
+		public 万丏与丑下东丑丁丈 CS$<>8__locals1; //Field offset: 0x18
 
-		public 一专丅不不七丑丌万() { }
+		public 上丒丅丆业丛丘下一() { }
 
-		internal bool 丙世丁丆丛丈丞不丏(丂丟丟一七丄丌且丘 x) { }
+		internal bool 丄丗丄丕丟丝丌丕不(丄丌丈丄丘与业丕丄 x) { }
 
-		internal bool 业专丘万丒丑万万丞(丂丟丟一七丄丌且丘 x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下丈业与不丙丒丟七
-	{
-		public 丂丟丟一七丄丌且丘 completedTask; //Field offset: 0x10
-
-		public 下丈业与不丙丒丟七() { }
-
-		internal bool 上世专不丂三三丌丄(VisualGameTask x) { }
+		internal bool 与丝丗世丗丁丟万丒(丄丌丈丄丘与业丕丄 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 且与丟丅丘万丆丛丁
-	{
-		public 丂丟丟一七丄丌且丘 x; //Field offset: 0x10
-
-		public 且与丟丅丘万丆丛丁() { }
-
-		internal bool 丒丆丙丄丟丒东专业(丂丟丟一七丄丌且丘 y) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 且业七丅丌业与丑东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与一不不丂且丐丆丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -89,7 +90,7 @@ public class FreePlayTasksViewWindow : MonoBehaviour, IDisposable
 		}
 
 		[DebuggerHidden]
-		public 且业七丅丌业与丑东(int <>1__state) { }
+		public 与一不不丂且丐丆丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -108,14 +109,13 @@ public class FreePlayTasksViewWindow : MonoBehaviour, IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class 东专丐丗万丗丂上丛
+	private sealed class 世丌丛丌丄丘丈且上
 	{
-		public List<String> gameTaskByUiOrder; //Field offset: 0x10
-		public List<丂丟丟一七丄丌且丘> newOrder; //Field offset: 0x18
+		public 丄丌丈丄丘与业丕丄 x; //Field offset: 0x10
 
-		public 东专丐丗万丗丂上丛() { }
+		public 世丌丛丌丄丘丈且上() { }
 
-		internal bool 丝丘丗专下丙下丆专(丂丟丟一七丄丌且丘 x) { }
+		internal bool 丅专丗丅丐不丑不丑(丄丌丈丄丘与业丕丄 y) { }
 
 	}
 
@@ -148,25 +148,25 @@ public class FreePlayTasksViewWindow : MonoBehaviour, IDisposable
 	private DialogWindowController _refreshDialog; //Field offset: 0x90
 	[SerializeField]
 	private SimpleTweenePlayer _refreshTasksTweenPlayer; //Field offset: 0x98
-	internal bool 世不丙东丕丂丕丑业; //Field offset: 0xA0
-	private bool 丆东丁丆丝下业丆丑; //Field offset: 0xA1
-	private List<String> 丅丒丁下丞丞丙丝万; //Field offset: 0xA8
-	private bool 且三与丝丑丑丙丞丁; //Field offset: 0xB0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0xB8
+	internal bool 世丝且与一三三上丗; //Field offset: 0xA0
+	private bool 世上下丞东丐丕三丏; //Field offset: 0xA1
+	private List<String> 丝下下丄丏万丆业丒; //Field offset: 0xA8
+	private bool 丟上丂三业丅丝丅丝; //Field offset: 0xB0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0xB8
 
-	public bool 与一丌专丌一且丕丗
+	public bool 下东丆丑丞丗丑丄丄
 	{
 		 get { } //Length: 125
 	}
 
-	public bool 业业丑一丆业专丄丅
+	public bool 丕丒丞丘丅丆七万丗
 	{
 		 get { } //Length: 8
 	}
 
 	public FreePlayTasksViewWindow() { }
 
-	public bool CheckTapOnWidgets(Vector3 丛丌丕不丟丛丙万七) { }
+	public bool CheckTapOnWidgets(Vector3 丁丂丆丗且丂丘东丁) { }
 
 	public override void Dispose() { }
 
@@ -186,34 +186,34 @@ public class FreePlayTasksViewWindow : MonoBehaviour, IDisposable
 
 	private void Update() { }
 
-	private List<丂丟丟一七丄丌且丘> 万丟一丌且丅丆七丈(List<丂丟丟一七丄丌且丘> 丁世丒丐丙且丅丏丑, List<String> 丙业丕丑七不丗丗丂) { }
+	private List<丄丌丈丄丘与业丕丄> 一丂丝丕且专丂丞丙(List<丄丌丈丄丘与业丕丄> 丛丕丄丝世与与丄丙, List<String> 丛丆丗丈三丙丑丒三) { }
 
 	[CompilerGenerated]
-	private void 三丛丐丙七三丆丆丌() { }
+	private void 丁丞丐丛东丝丕丝不() { }
 
-	private bool 三东东丙专丑丂三专() { }
+	private bool 丂七丆丗不丝丏七丘() { }
 
-	private void 丌丈七丁七不丟上上() { }
+	internal void 丆世丘丛丘三丐专丞() { }
 
-	internal void 丑丄不丏东丈丛丝丁() { }
+	private void 丈丏丑且丈一丏上丁() { }
 
-	internal void 丗不且丞丅七下丝丐(丂丟丟一七丄丌且丘 丅东丆丟丄丞丕丆丗, FreePlayTaskInstanceView 丙丌丞七与丛专丑业) { }
+	private void 丑丛丙丏丄丘下丒丞(丄丌丈丄丘与业丕丄 丕世上丌丆丌丑丆且) { }
 
-	private void 丗与上丞与丘丄丅业(丂丟丟一七丄丌且丘 且丄丐丄丒丌东丙万) { }
+	private void 丒万下上丕丒三丙专() { }
 
-	private void 世丈丐上丞丙丞上不() { }
+	private bool 丒三丈丏丗丐业专三(丄丌丈丄丘与业丕丄 三一丄三丏丌与且丞) { }
 
-	private bool 丘丙与丞专丏丈丟丗(丂丟丟一七丄丌且丘 东七丕下下且丟东一) { }
+	private bool 丒三丈丏丗丐业专三(丄丌丈丄丘与业丕丄 三一丄三丏丌与且丞, int 丏丄不业丟专丒下下) { }
 
-	private bool 丘丙与丞专丏丈丟丗(丂丟丟一七丄丌且丘 东七丕下下且丟东一, int 丟业丙丞丒且丈与丙) { }
+	private void 专世丟七丙丗业一丝(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐) { }
 
-	private void 丘丟丗丑世丛丝与丘(丂丟丟一七丄丌且丘 东丛上丅业丅世丝一) { }
+	[IteratorStateMachine(typeof(与一不不丂且丐丆丝))]
+	private IEnumerator 且专丙上东丑丟一世(bool 丌丐丝丗丘不丗丂丛) { }
 
-	private void 丙一下丅七下三世丄() { }
+	internal void 丘与业丛丞丘万丆七(丄丌丈丄丘与业丕丄 丅丂丅丌丈丁丄丞丟, FreePlayTaskInstanceView 丟丌与东世丟丛东丝) { }
 
-	[IteratorStateMachine(typeof(且业七丅丌业与丑东))]
-	private IEnumerator 业丂丗不一不不专丒(bool 三下丌丈丅专七专丘) { }
+	private void 东丌业业丕业一丕业(丄丌丈丄丘与业丕丄 丘丆三七丂业世万丙) { }
 
-	private void 丟丂上下万七且且且(丂丟丟一七丄丌且丘 一专丂丏丝丞与不丐) { }
+	private void 东业丗业七丛丗丕不() { }
 
 }

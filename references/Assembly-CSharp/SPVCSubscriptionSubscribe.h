@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/SPVCSubscriptionSubs
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "SPVCSubscriptionSubscribe"sv, "internal sealed class SPVCSubscriptionSubscribe : SPViewComponentBase"sv, ""sv, 3, -1},
     {"SPVCSubscriptionSubscribe"sv, "method"sv, "SPVCSubscriptionSubscribe"sv, "public SPVCSubscriptionSubscribe() { }"sv, ""sv, 6, -1},
-    {"SPVCSubscriptionSubscribe"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 8, -1},
+    {"SPVCSubscriptionSubscribe"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 8, -1},
 }};
 }

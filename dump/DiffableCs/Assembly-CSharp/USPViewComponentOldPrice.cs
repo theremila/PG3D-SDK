@@ -26,8 +26,8 @@ internal sealed class USPViewComponentOldPrice : SPViewComponentBase
 
 	public USPViewComponentOldPrice() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private void 丟丅七与专丟丒丏东() { }
+	private void 东专丂世丗不丑三丐() { }
 
 }

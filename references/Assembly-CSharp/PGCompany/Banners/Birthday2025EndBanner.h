@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_82930babe9b8096bb30a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Banners/Birthday2025EndBanner.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
-    {"PGCompany.Banners"sv, "class"sv, "Birthday2025EndBanner"sv, "public class Birthday2025EndBanner : BannerWindow, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {"PGCompany.Banners"sv, "class"sv, "Birthday2025EndBanner"sv, "public class Birthday2025EndBanner : BannerWindow, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"PGCompany.Banners.Birthday2025EndBanner"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PGCompany.Banners.Birthday2025EndBanner.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"PGCompany.Banners.Birthday2025EndBanner.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Action<丂下丆业丟且与专丈> <>9__4_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"PGCompany.Banners.Birthday2025EndBanner.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Action<丗丗丒丕丕丑七丁丙> <>9__4_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.Banners.Birthday2025EndBanner.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.Banners.Birthday2025EndBanner.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.Banners.Birthday2025EndBanner.<>c"sv, "method"sv, "且下丒丁丅丑丛专业"sv, "internal void 且下丒丁丅丑丛专业(丂下丆业丟且与专丈 fetched) { }"sv, ""sv, 15, -1},
-    {"PGCompany.Banners.Birthday2025EndBanner"sv, "field"sv, "丐丞丁丅丝不下丂世"sv, "private const float 丐丞丁丅丝不下丂世; //Field offset: 0x0"sv, ""sv, 19, 0},
-    {"PGCompany.Banners.Birthday2025EndBanner"sv, "field"sv, "丐丟丕上上东丛三丄"sv, "private static 丂下丆业丟且与专丈 丐丟丕上上东丛三丄; //Field offset: 0x0"sv, "[CanBeNull]"sv, 21, 0},
-    {"PGCompany.Banners.Birthday2025EndBanner"sv, "field"sv, "下丏三东丂七丏不上"sv, "private static float 下丏三东丂七丏不上; //Field offset: 0x8"sv, ""sv, 22, 8},
+    {"PGCompany.Banners.Birthday2025EndBanner.<>c"sv, "method"sv, "丛丄丛业丝与万一丐"sv, "internal void 丛丄丛业丝与万一丐(丗丗丒丕丕丑七丁丙 fetched) { }"sv, ""sv, 15, -1},
+    {"PGCompany.Banners.Birthday2025EndBanner"sv, "field"sv, "丘丈丕与丛丕且丏不"sv, "private const float 丘丈丕与丛丕且丏不; //Field offset: 0x0"sv, ""sv, 19, 0},
+    {"PGCompany.Banners.Birthday2025EndBanner"sv, "field"sv, "丒东丆且不丆不丟丞"sv, "private static 丗丗丒丕丕丑七丁丙 丒东丆且不丆不丟丞; //Field offset: 0x0"sv, "[CanBeNull]"sv, 21, 0},
+    {"PGCompany.Banners.Birthday2025EndBanner"sv, "field"sv, "下万丏丌丙上下丒上"sv, "private static float 下万丏丌丙上下丒上; //Field offset: 0x8"sv, ""sv, 22, 8},
     {"PGCompany.Banners.Birthday2025EndBanner"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 24, 416},
     {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "Birthday2025EndBanner"sv, "public Birthday2025EndBanner() { }"sv, ""sv, 26, -1},
     {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "GetCanShow"sv, "public static bool GetCanShow() { }"sv, ""sv, 28, -1},
@@ -28,8 +28,8 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 38, -1},
     {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 40, -1},
     {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "U_CollectRewards"sv, "public void U_CollectRewards() { }"sv, ""sv, 42, -1},
-    {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "七丌丘丘丟三且下丘"sv, "private static bool 七丌丘丘丟三且下丘() { }"sv, ""sv, 44, -1},
-    {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "三丞丏丆丘丂丝不业"sv, "private static bool 三丞丏丆丘丂丝不业() { }"sv, ""sv, 46, -1},
-    {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "上丞丑三丑业丛丌下"sv, "private static bool 上丞丑三丑业丛丌下() { }"sv, ""sv, 48, -1},
+    {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "万丂专丌业丅丝七丂"sv, "private static bool 万丂专丌业丅丝七丂() { }"sv, ""sv, 44, -1},
+    {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "丌且业丅丐专下丐丕"sv, "private static bool 丌且业丅丐专下丐丕() { }"sv, ""sv, 46, -1},
+    {"PGCompany.Banners.Birthday2025EndBanner"sv, "method"sv, "丝丝丈一业丆专丐丑"sv, "private static bool 丝丝丈一业丆专丐丑() { }"sv, ""sv, 48, -1},
 }};
 }

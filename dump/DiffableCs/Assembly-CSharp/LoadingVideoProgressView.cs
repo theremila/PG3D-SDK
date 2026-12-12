@@ -2,7 +2,7 @@
 
 internal sealed class LoadingVideoProgressView : MonoBehaviour
 {
-	private static Nullable<Single> 不丆丐业丂上且丄丂; //Field offset: 0x0
+	private static Nullable<Single> 与丅与丈专丘三丛不; //Field offset: 0x0
 	[SerializeField]
 	private Slider _slider; //Field offset: 0x20
 	[SerializeField]
@@ -14,6 +14,6 @@ internal sealed class LoadingVideoProgressView : MonoBehaviour
 
 	private void Update() { }
 
-	internal static void 丞丐上上丛业且丅不(Nullable<Single> 丈丟丌丞丕丛东丛丄) { }
+	internal static void 丗丌且丟丒丝丝丐丒(Nullable<Single> 丈丞上万丈丁东专丐) { }
 
 }

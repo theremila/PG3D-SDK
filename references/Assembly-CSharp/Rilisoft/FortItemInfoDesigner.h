@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Rilisoft.FortItemInfoDesigner"sv, "field"sv, "NameKey"sv, "public string NameKey; //Field offset: 0x58"sv, "[SerializeField]"sv, 20, 88},
     {"Rilisoft.FortItemInfoDesigner"sv, "field"sv, "NoDropParts"sv, "public bool NoDropParts; //Field offset: 0x60"sv, "[SerializeField]"sv, 22, 96},
     {"Rilisoft.FortItemInfoDesigner"sv, "field"sv, "Rarity"sv, "public ItemRarity Rarity; //Field offset: 0x64"sv, "[SerializeField]"sv, 24, 100},
-    {"Rilisoft.FortItemInfoDesigner"sv, "field"sv, "slot"sv, "public List<三丆丑与世丐丞丏丆> slot; //Field offset: 0x68"sv, "[SerializeField]"sv, 26, 104},
+    {"Rilisoft.FortItemInfoDesigner"sv, "field"sv, "slot"sv, "public List<丏一七丁丞丈丈丞业> slot; //Field offset: 0x68"sv, "[SerializeField]"sv, 26, 104},
     {"Rilisoft.FortItemInfoDesigner"sv, "field"sv, "SortOrder"sv, "public int SortOrder; //Field offset: 0x70"sv, "[SerializeField]"sv, 28, 112},
     {"Rilisoft.FortItemInfoDesigner"sv, "method"sv, "FortItemInfoDesigner"sv, "public FortItemInfoDesigner() { }"sv, ""sv, 30, -1},
 }};

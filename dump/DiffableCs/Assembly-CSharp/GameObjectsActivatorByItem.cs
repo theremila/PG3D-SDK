@@ -5,7 +5,7 @@ internal sealed class GameObjectsActivatorByItem : PGBehaviour
 	[SerializeField]
 	private List<GameObject> enableIfAnyItem; //Field offset: 0x50
 	[SerializeField]
-	private List<三七丙丟丆丒丐丛丄> targetItems; //Field offset: 0x58
+	private List<东业丞丝一丝丑丈丞> targetItems; //Field offset: 0x58
 
 	public GameObjectsActivatorByItem() { }
 
@@ -13,10 +13,10 @@ internal sealed class GameObjectsActivatorByItem : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 万七丝东丅七专世丌(专三业七丟下丟丗丐 丌业三丙东世丕丕丝) { }
+	private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 丙一专不丂丁丂丙丘) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丗专世丟万丞丅一丆(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private void 丕业丌且丛且丆与丟(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 }

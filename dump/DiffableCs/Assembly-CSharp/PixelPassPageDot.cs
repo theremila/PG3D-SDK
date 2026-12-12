@@ -6,36 +6,36 @@ internal sealed class PixelPassPageDot : PGBehaviour
 	private List<GameObject> enableIfSelected; //Field offset: 0x50
 	[SerializeField]
 	private List<GameObject> enableIfNotSelected; //Field offset: 0x58
-	private PixelPassPageDotsList 丏丏丘万一丛一专且; //Field offset: 0x60
-	private int 专丌三丒丆丅业丙万; //Field offset: 0x68
+	private PixelPassPageDotsList 丅万丟与丕世丅丗丏; //Field offset: 0x60
+	private int 丐丕丕丏下七一丛三; //Field offset: 0x68
 
-	internal int 丐丛丌丒专七且丂一
+	internal bool 一丑七丕丂丅不丕丆
 	{
-		internal get { } //Length: 4
+		internal get { } //Length: 44
 	}
 
-	internal PixelPassPageDotsList 丗丞丐三丟下不丆上
+	internal PixelPassPageDotsList 丁东且丏丗丌万丌丂
 	{
 		internal get { } //Length: 5
 	}
 
-	internal bool 东丂丕丝丑丌丂丅七
+	internal int 丂丆与上一且丛下专
 	{
-		internal get { } //Length: 44
+		internal get { } //Length: 4
 	}
 
 	public PixelPassPageDot() { }
 
 	public void Select() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal PixelPassPageDotsList 丏丂丗丛与与且且不() { }
+	internal int 专丟丏丘丐上丑世三() { }
 
-	internal int 丗丙世丑丒不丘丐丅() { }
+	internal PixelPassPageDotsList 且丝丑丁丈丕上一丗() { }
 
-	internal void 丙一丈丞上万丑业丝(PixelPassPageDotsList 丑丗丗丟丅东丐丑世, int 丐丘丕丒专不三丒东) { }
+	internal void 世丅专与且万丌丗七(PixelPassPageDotsList 东世东丅且下专且专, int 丆丑一丏东丌丛专丝) { }
 
-	internal bool 丟丂丁丗丆专万下丑() { }
+	internal bool 丙丏丅专丘上丌一丗() { }
 
 }

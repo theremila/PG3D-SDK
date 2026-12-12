@@ -5,7 +5,7 @@ internal sealed class ExtractionMultiplicatorUpgradeFillBar : PGBehaviour
 	public UITexture texFill; //Field offset: 0x50
 	public GameObject onFill; //Field offset: 0x58
 
-	public float 业丁丞上丅丕专三丄
+	public float 丐且世万丏世丘一丌
 	{
 		 get { } //Length: 31
 		 set { } //Length: 98
@@ -15,6 +15,6 @@ internal sealed class ExtractionMultiplicatorUpgradeFillBar : PGBehaviour
 
 	public float get_Fill() { }
 
-	public void set_Fill(float 丞丟丟上七丗不下丐) { }
+	public void set_Fill(float 丞丟丙丅下万丒丙七) { }
 
 }

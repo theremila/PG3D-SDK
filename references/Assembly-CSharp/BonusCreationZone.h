@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/BonusCreationZone.cs
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "BonusCreationZone"sv, "internal class BonusCreationZone : MonoBehaviour"sv, ""sv, 3, -1},
     {"BonusCreationZone"sv, "field"sv, "boxCollider"sv, "public BoxCollider boxCollider; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"BonusCreationZone"sv, "field"sv, "上万业丄业丝万丐丈"sv, "internal Transform 上万业丄业丝万丐丈; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"BonusCreationZone"sv, "field"sv, "丙业丝业专丂且与一"sv, "internal Transform 丙业丝业专丂且与一; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"BonusCreationZone"sv, "method"sv, "BonusCreationZone"sv, "public BonusCreationZone() { }"sv, ""sv, 8, -1},
     {"BonusCreationZone"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"BonusCreationZone"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 12, -1},

@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class ReelController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁且丄丗且上丗且万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丆业丞三一丁业且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ public class ReelController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁且丄丗且上丗且万(int <>1__state) { }
+		public 丂丆业丞三一丁业且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,7 +55,7 @@ public class ReelController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞丆且丂专不丌丈丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丆丈丄丐丐万丁丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -74,7 +74,7 @@ public class ReelController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丆且丂专不丌丈丛(int <>1__state) { }
+		public 七丆丈丄丐丐万丁丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -92,35 +92,35 @@ public class ReelController : MonoBehaviour
 
 	}
 
-	private Vector4 丟下丗丙丐丄丛丆丆; //Field offset: 0x20
-	private Action<Transform, Int32> 丝丙丛丆与丂万丟且; //Field offset: 0x30
-	private int 丑丙丁丒丗丅七丛丁; //Field offset: 0x38
-	private int 丏丌下万丙专丄一丂; //Field offset: 0x3C
+	private Vector4 丆丂丆丘丈与丅专且; //Field offset: 0x20
+	private Action<Transform, Int32> 丑且丕丗丄丙三丂三; //Field offset: 0x30
+	private int 丏丙丄丙且业专丛丄; //Field offset: 0x38
+	private int 丄不七与丈与下与专; //Field offset: 0x3C
 	[SerializeField]
 	protected UIScrollView _scroll; //Field offset: 0x40
-	private Coroutine 丕丙丏丈丐丙丆专丕; //Field offset: 0x48
+	private Coroutine 丞一专丄丑丄丏业丄; //Field offset: 0x48
 	[SerializeField]
 	protected AudioClip _spinClip; //Field offset: 0x50
-	private Coroutine 丄业专丘丗丌万丟丝; //Field offset: 0x58
-	private Func<Transform, Boolean> 丘丒丘丑丄丐丏丁一; //Field offset: 0x60
+	private Coroutine 丟丁丄丑世丈不且丏; //Field offset: 0x58
+	private Func<Transform, Boolean> 七丐丁丙且丂丆上不; //Field offset: 0x60
 	[SerializeField]
 	private AnimationCurve _stopCurve; //Field offset: 0x68
 	[SerializeField]
 	private float _time; //Field offset: 0x70
-	protected bool 一七丑丌丁丘丙与不; //Field offset: 0x74
+	protected bool 丞丏丒丑丄一丘万丗; //Field offset: 0x74
 	[SerializeField]
 	protected UIWrapContent _wrap; //Field offset: 0x78
-	private bool 丁丑丙丑丄丌丌丝丏; //Field offset: 0x80
+	private bool 专世丙丒业丟丕丄专; //Field offset: 0x80
 	[SerializeField]
 	private float spinClipPlayDelay; //Field offset: 0x84
 	[CompilerGenerated]
-	private bool <丏丌丟上东不丝东丐>k__BackingField; //Field offset: 0x88
+	private bool <丘丄不丄丝丝丘东且>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
-	private float <万丞丌丑丗丅丆丝下>k__BackingField; //Field offset: 0x8C
+	private float <世丌丄世丌与且一下>k__BackingField; //Field offset: 0x8C
 	[CompilerGenerated]
-	private Action<Int32> 丒丑丄丟丟丁丘下丕; //Field offset: 0x90
+	private Action<Int32> 丁业丄丅丆东丑丐丛; //Field offset: 0x90
 
-	public event Action<Int32> 丒丑丄丟丟丁丘下丕
+	public event Action<Int32> 丁业丄丅丆东丑丐丛
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -128,7 +128,7 @@ public class ReelController : MonoBehaviour
 		 remove { } //Length: 186
 	}
 
-	public private float 丅不丆东丑丂丛与下
+	public private float 丄丐丁丈丟丁丟东丙
 	{
 		[CompilerGenerated]
 		 get { } //Length: 9
@@ -136,7 +136,7 @@ public class ReelController : MonoBehaviour
 		private set { } //Length: 9
 	}
 
-	public private bool 丑丝丒万丐专一丌丕
+	public private bool 丑不万与丁且丝世万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -147,7 +147,7 @@ public class ReelController : MonoBehaviour
 	public ReelController() { }
 
 	[CompilerGenerated]
-	public void add_OnFakeSpin(Action<Int32> 丞丟丟上七丗不下丐) { }
+	public void add_OnFakeSpin(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
 	public float get_ScrollMoveTime() { }
@@ -156,24 +156,24 @@ public class ReelController : MonoBehaviour
 	public bool get_ToCenterMoving() { }
 
 	[CompilerGenerated]
-	public void remove_OnFakeSpin(Action<Int32> 丞丟丟上七丗不下丐) { }
+	public void remove_OnFakeSpin(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
-	public void Spin(int 丐丅丄三下东且丏不, int 专丕丗专上世丝一且, Action<Transform, Int32> 下七万丅业丘下丏上, Func<Transform, Boolean> 丁丁丒丝丂丂丅丄七) { }
-
-	private void 丁丆业丑丏三丌丈丙(int 丐丅丄三下东且丏不) { }
-
-	[IteratorStateMachine(typeof(丞丆且丂专不丌丈丛))]
-	private IEnumerator 丁三丒丕世且丕丗丞() { }
-
-	[IteratorStateMachine(typeof(丁且丄丗且上丗且万))]
-	private IEnumerator 丄丁三万丄与丐丙丝(GameObject 且丄丐丄丒丌东丙万, Vector3 丁丆下世下一丐丟丒, float 丘丒下丛丒丂丅丄丐) { }
+	public void Spin(int 三业专丐丈东丙专三, int 上三且丏世丞丛万业, Action<Transform, Int32> 丞专三丕专万不世丏, Func<Transform, Boolean> 丕与丞且丝不丛丘业) { }
 
 	[CompilerGenerated]
-	private void 丕丅丛丐丆专丙专丑(float 丞丟丟上七丗不下丐) { }
+	private void 七不丏世丑丐丄丗专(bool 丞丟丙丅下万丒丙七) { }
+
+	private void 丄业丅一一丙丝丘丗(Transform 上世业且丁丝且丆丘, bool 专丂丁丞丙世丘丈三) { }
 
 	[CompilerGenerated]
-	private void 丘丝丒丑三丅丌上丝(bool 丞丟丟上七丗不下丐) { }
+	private void 丈丑丂丑一丞上业丕(float 丞丟丙丅下万丒丙七) { }
 
-	private void 丟七丆丘东丝东丘与(Transform 下丑丞丛丛丏世丐丆, bool 丒三下万丌丈不丈丆) { }
+	private void 下丛丐丞丝丞丈丌业(int 三业专丐丈东丙专三) { }
+
+	[IteratorStateMachine(typeof(七丆丈丄丐丐万丁丕))]
+	private IEnumerator 丒丒东世丟丒不丞且() { }
+
+	[IteratorStateMachine(typeof(丂丆业丞三一丁业且))]
+	private IEnumerator 业丘七丈上丌三世专(GameObject 丕世上丌丆丌丑丆且, Vector3 上丑丘世专丗业东东, float 丗丅不丝万丝丂丁上) { }
 
 }

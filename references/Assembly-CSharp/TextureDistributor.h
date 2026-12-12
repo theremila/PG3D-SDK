@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "TextureDistributor"sv, "public class TextureDistributor : MonoBehaviour"sv, "[RequireComponent(typeof(UITexture))]"sv, 4, -1},
     {"TextureDistributor"sv, "field"sv, "targets"sv, "private List<UITexture> targets; //Field offset: 0x20"sv, "[SerializeField] [Tooltip(\"The list of UI Textures that should receive the source texture.\")]"sv, 8, 32},
     {"TextureDistributor"sv, "field"sv, "updateOnStart"sv, "private bool updateOnStart; //Field offset: 0x28"sv, "[SerializeField] [Tooltip(\"If true, it will update the targets immediately on Start.\")]"sv, 11, 40},
-    {"TextureDistributor"sv, "field"sv, "七世丛七丞下丏丙丝"sv, "private UITexture 七世丛七丞下丏丙丝; //Field offset: 0x30"sv, ""sv, 12, 48},
+    {"TextureDistributor"sv, "field"sv, "丕丁与丘丅丙且丙丘"sv, "private UITexture 丕丁与丘丅丙且丙丘; //Field offset: 0x30"sv, ""sv, 12, 48},
     {"TextureDistributor"sv, "method"sv, "TextureDistributor"sv, "public TextureDistributor() { }"sv, ""sv, 14, -1},
     {"TextureDistributor"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"TextureDistributor"sv, "method"sv, "Distribute"sv, "public void Distribute() { }"sv, ""sv, 18, -1},
     {"TextureDistributor"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 20, -1},
-    {"TextureDistributor"sv, "method"sv, "UpdateTexture"sv, "public void UpdateTexture(Texture 万丕且业不丙与丅丑) { }"sv, ""sv, 22, -1},
+    {"TextureDistributor"sv, "method"sv, "UpdateTexture"sv, "public void UpdateTexture(Texture 丅丕且丑且万丅丟丈) { }"sv, ""sv, 22, -1},
 }};
 }

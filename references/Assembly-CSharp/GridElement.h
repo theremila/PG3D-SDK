@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/GridElement.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "GridElement"sv, "public class GridElement : MonoBehaviour"sv, ""sv, 3, -1},
     {"GridElement"sv, "field"sv, "grid"sv, "public UIGrid grid; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GridElement"sv, "property"sv, "七不丝丂丐丅世丙万"sv, "private UIGrid 七不丝丂丐丅世丙万"sv, ""sv, 7, -1},
-    {"GridElement.七不丝丂丐丅世丙万"sv, "accessor"sv, "get"sv, "private get { } //Length: 161"sv, ""sv, 9, -1},
+    {"GridElement"sv, "property"sv, "丝丕丗一丈万丞丛丂"sv, "private UIGrid 丝丕丗一丈万丞丛丂"sv, ""sv, 7, -1},
+    {"GridElement.丝丕丗一丈万丞丛丂"sv, "accessor"sv, "get"sv, "private get { } //Length: 161"sv, ""sv, 9, -1},
     {"GridElement"sv, "method"sv, "GridElement"sv, "public GridElement() { }"sv, ""sv, 12, -1},
     {"GridElement"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"GridElement"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"GridElement"sv, "method"sv, "下七丄七丂三丟丗丅"sv, "private UIGrid 下七丄七丂三丟丗丅() { }"sv, ""sv, 18, -1},
+    {"GridElement"sv, "method"sv, "丑万丕丘丒丅业东丝"sv, "private UIGrid 丑万丕丘丒丅业东丝() { }"sv, ""sv, 18, -1},
 }};
 }

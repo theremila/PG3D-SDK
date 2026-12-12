@@ -11,6 +11,6 @@ internal sealed class TaskHubInfoView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Constructa
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "ConstructableAdsOfferRewardedVideoView"sv, "internal sealed class ConstructableAdsOfferRewardedVideoView : RewardedVideoView"sv, ""sv, 3, -1},
     {"PGCompany.ConstructableAdsOfferRewardedVideoView"sv, "method"sv, "ConstructableAdsOfferRewardedVideoView"sv, "public ConstructableAdsOfferRewardedVideoView() { }"sv, ""sv, 6, -1},
-    {"PGCompany.ConstructableAdsOfferRewardedVideoView"sv, "method"sv, "下不丙专丙丝上丁丂"sv, "internal virtual string 下不丙专丙丝上丁丂() { }"sv, ""sv, 8, -1},
+    {"PGCompany.ConstructableAdsOfferRewardedVideoView"sv, "method"sv, "丟丕丟万丑丑丐三丌"sv, "internal virtual string 丟丕丟万丑丑丐三丌() { }"sv, ""sv, 8, -1},
 }};
 }

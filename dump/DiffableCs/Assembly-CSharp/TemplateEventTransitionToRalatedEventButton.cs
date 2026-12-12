@@ -3,14 +3,14 @@
 internal sealed class TemplateEventTransitionToRalatedEventButton : TemplateEventViewComonentBase
 {
 	[CompilerGenerated]
-	private sealed class 七丛专业丗丝一三且
+	private sealed class 丆世丂丒东丙丙上丄
 	{
-		public 三七丙丟丆丒丐丛丄 currentEventCurrency; //Field offset: 0x10
-		public Func<丂七丙丟丛东丄丑丑, Boolean> <>9__0; //Field offset: 0x18
+		public 东业丞丝一丝丑丈丞 currentEventCurrency; //Field offset: 0x10
+		public Func<上丕丂业丈丐七丆上, Boolean> <>9__0; //Field offset: 0x18
 
-		public 七丛专业丗丝一三且() { }
+		public 丆世丂丒东丙丙上丄() { }
 
-		internal bool 丑与丛丏下一万丑丟(丂七丙丟丛东丄丑丑 x) { }
+		internal bool 丙七丒下专业丕丕丝(上丕丂业丈丐七丆上 x) { }
 
 	}
 
@@ -18,7 +18,7 @@ internal sealed class TemplateEventTransitionToRalatedEventButton : TemplateEven
 	private List<GameObject> _activeState; //Field offset: 0x70
 	[SerializeField]
 	private List<GameObject> _inactiveState; //Field offset: 0x78
-	private int 业丟世丗丑专一丙丗; //Field offset: 0x80
+	private int 与丒七丂丛三丏丑丗; //Field offset: 0x80
 
 	public TemplateEventTransitionToRalatedEventButton() { }
 
@@ -28,6 +28,6 @@ internal sealed class TemplateEventTransitionToRalatedEventButton : TemplateEven
 
 	public void U_ToRelatedEventByCurrency() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
 }

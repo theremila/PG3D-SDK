@@ -2,11 +2,11 @@
 
 public class DamageFromMegabullet : MonoBehaviour
 {
-	private Rocket 不一丑丝丙丞丈三丏; //Field offset: 0x20
+	private Rocket 专丄不且丆上三东下; //Field offset: 0x20
 
 	public DamageFromMegabullet() { }
 
-	private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
 
 	private void Start() { }
 

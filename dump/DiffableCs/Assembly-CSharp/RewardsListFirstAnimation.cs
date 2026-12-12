@@ -9,10 +9,10 @@ internal sealed class RewardsListFirstAnimation : PGBehaviour
 
 	private void OnDisable() { }
 
-	private void 丄丕丐丙一丞万且东() { }
+	private void 三业业专且丟万丐丂() { }
 
-	private void 丆世丌七丟与万业专() { }
+	internal void 与业丟丁世业下丁丁() { }
 
-	internal void 丛丁万一一丛丒专丗() { }
+	private void 丕丕上一丟丐下丘丕() { }
 
 }

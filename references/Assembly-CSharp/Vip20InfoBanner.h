@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d7d7dcb722f6c660eeea {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Vip20InfoBanner.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {""sv, "class"sv, "Vip20InfoBanner"sv, "internal sealed class Vip20InfoBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "Vip20InfoBanner"sv, "internal sealed class Vip20InfoBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"Vip20InfoBanner"sv, "field"sv, "fightsCountLabel"sv, "private UILabel fightsCountLabel; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"Vip20InfoBanner"sv, "field"sv, "rewardsPerOneListUI"sv, "private ItemListUI rewardsPerOneListUI; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 8, 432},
     {"Vip20InfoBanner"sv, "method"sv, "Vip20InfoBanner"sv, "public Vip20InfoBanner() { }"sv, ""sv, 10, -1},

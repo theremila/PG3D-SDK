@@ -3,7 +3,7 @@
 public class BlitAfterEndOfFrame : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘七丟丂与与丒丟下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丒丐三丅丝丕上万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class BlitAfterEndOfFrame : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丘七丟丂与与丒丟下(int <>1__state) { }
+		public 丅丒丐三丅丝丕上万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,11 +44,11 @@ public class BlitAfterEndOfFrame : PGBehaviour
 	public static RenderTexture dest; //Field offset: 0x8
 	[SerializeField]
 	private Material material; //Field offset: 0x50
-	private CommandBuffer 丁七丕丝丄丝丝下三; //Field offset: 0x58
+	private CommandBuffer 丕专且丅丄万一丗专; //Field offset: 0x58
 
 	public BlitAfterEndOfFrame() { }
 
-	[IteratorStateMachine(typeof(丘七丟丂与与丒丟下))]
+	[IteratorStateMachine(typeof(丅丒丐三丅丝丕上万))]
 	public IEnumerator DrawFullScreenQuad() { }
 
 	private void Start() { }

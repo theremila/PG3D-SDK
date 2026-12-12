@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_567d0667458cae56fdd8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeHub/ViewComponentGMHEntityBase.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"PGCompany.GameModeHub"sv, "class"sv, "ViewComponentGMHEntityBase"sv, "internal class ViewComponentGMHEntityBase : PGBehaviour, 一丑丅丒世丟七丙丑<丝丈丑丑丈三丗上三>"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "field"sv, "<世丗丝丝丈东丁丅业>k__BackingField"sv, "private 丝丈丑丑丈三丗上三 <世丗丝丝丈东丁丅业>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "property"sv, "丗丗丟且丙万与丕丄"sv, "protected private 丝丈丑丑丈三丗上三 丗丗丟且丙万与丕丄"sv, ""sv, 8, -1},
-    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase.丗丗丟且丙万与丕丄"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase.丗丗丟且丙万与丕丄"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.GameModeHub"sv, "class"sv, "ViewComponentGMHEntityBase"sv, "internal class ViewComponentGMHEntityBase : PGBehaviour, 不丑丞专不丛丘丘丏<万丌丘丂三与丒不丂>"sv, ""sv, 3, -1},
+    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "field"sv, "<与丑丄丏丄万且丈不>k__BackingField"sv, "private 万丌丘丂三与丒不丂 <与丑丄丏丄万且丈不>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
+    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "property"sv, "丒业丌东丒上丑丑三"sv, "protected private 万丌丘丂三与丒不丂 丒业丌东丒上丑丑三"sv, ""sv, 8, -1},
+    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase.丒业丌东丒上丑丑三"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase.丒业丌东丒上丑丑三"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "method"sv, "ViewComponentGMHEntityBase"sv, "public ViewComponentGMHEntityBase() { }"sv, ""sv, 16, -1},
-    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "method"sv, "Setup"sv, "public override void Setup(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }"sv, ""sv, 18, -1},
-    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "method"sv, "一丈丂丆上业业且万"sv, "protected 丝丈丑丑丈三丗上三 一丈丂丆上业业且万() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "method"sv, "丂专丂万上万丐专丟"sv, "private void 丂专丂万上万丐专丟(丝丈丑丑丈三丗上三 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "method"sv, "Setup"sv, "public override void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }"sv, ""sv, 18, -1},
+    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "method"sv, "专丘丏且丈丞丁下世"sv, "private void 专丘丏且丈丞丁下世(万丌丘丂三与丒不丂 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"PGCompany.GameModeHub.ViewComponentGMHEntityBase"sv, "method"sv, "且丕丙丈丈丈丗丞下"sv, "protected 万丌丘丂三与丒不丂 且丕丙丈丈丈丗丞下() { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

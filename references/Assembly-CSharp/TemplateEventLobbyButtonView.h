@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventLobbyButtonView.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TemplateEventLobbyButtonView"sv, "internal class TemplateEventLobbyButtonView : TemplateEventView"sv, ""sv, 3, -1},
-    {"TemplateEventLobbyButtonView"sv, "field"sv, "丑丟丏东专七丈丝一"sv, "private 下不丌不丄丞且丈且 丑丟丏东专七丈丝一; //Field offset: 0xC0"sv, ""sv, 5, 192},
+    {"TemplateEventLobbyButtonView"sv, "field"sv, "三万丐丞丅上丆下与"sv, "private 不东丄一丑丈丕与世 三万丐丞丅上丆下与; //Field offset: 0xC0"sv, ""sv, 5, 192},
     {"TemplateEventLobbyButtonView"sv, "field"sv, "_tagSpecificObject"sv, "private TagSpecificObject _tagSpecificObject; //Field offset: 0xC8"sv, "[SerializeField]"sv, 7, 200},
     {"TemplateEventLobbyButtonView"sv, "method"sv, "TemplateEventLobbyButtonView"sv, "public TemplateEventLobbyButtonView() { }"sv, ""sv, 9, -1},
     {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenEventBanner"sv, "public void U_OpenEventBanner() { }"sv, ""sv, 11, -1},
     {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenEventCenter"sv, "public void U_OpenEventCenter() { }"sv, ""sv, 13, -1},
     {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenInfoBanner"sv, "public void U_OpenInfoBanner() { }"sv, ""sv, 15, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "七丘丟且丞业丂世业"sv, "private void 七丘丟且丞业丂世业() { }"sv, ""sv, 17, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "protected virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 19, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "下且丗丝世丛丌丏七"sv, "private void 下且丗丝世丛丌丏七() { }"sv, ""sv, 21, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "万业丟业丌丄一不丌"sv, "private void 万业丟业丌丄一不丌() { }"sv, ""sv, 17, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "protected virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 19, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "丛丑下丙世丆丈丙万"sv, "private void 丛丑下丙世丆丈丙万() { }"sv, ""sv, 21, -1},
 }};
 }

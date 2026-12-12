@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"CellSelectableButton"sv, "field"sv, "cellView"sv, "private PromotionCellView cellView; //Field offset: 0x80"sv, "[SerializeField]"sv, 6, 128},
     {"CellSelectableButton"sv, "field"sv, "itemViewerHolder"sv, "private Transform itemViewerHolder; //Field offset: 0x88"sv, "[SerializeField]"sv, 8, 136},
     {"CellSelectableButton"sv, "field"sv, "cellInfoView"sv, "private CellInfoView cellInfoView; //Field offset: 0x90"sv, "[SerializeField]"sv, 10, 144},
-    {"CellSelectableButton"sv, "field"sv, "业三丁丘七丒专丘专"sv, "private 丟丛丐丂与业丈丘下 业三丁丘七丒专丘专; //Field offset: 0x98"sv, ""sv, 11, 152},
-    {"CellSelectableButton"sv, "property"sv, "丗专丕世七丞丘丙丐"sv, "internal 丟丛丐丂与业丈丘下 丗专丕世七丞丘丙丐"sv, ""sv, 13, -1},
-    {"CellSelectableButton.丗专丕世七丞丘丙丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 15, -1},
+    {"CellSelectableButton"sv, "field"sv, "业丙七丙丌丝丐七世"sv, "private 丆丞丟上丌丞七丂丘 业丙七丙丌丝丐七世; //Field offset: 0x98"sv, ""sv, 11, 152},
+    {"CellSelectableButton"sv, "property"sv, "丘丞丞丐万丙东丅丙"sv, "internal 丆丞丟上丌丞七丂丘 丘丞丞丐万丙东丅丙"sv, ""sv, 13, -1},
+    {"CellSelectableButton.丘丞丞丐万丙东丅丙"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 15, -1},
     {"CellSelectableButton"sv, "method"sv, "CellSelectableButton"sv, "public CellSelectableButton() { }"sv, ""sv, 18, -1},
     {"CellSelectableButton"sv, "method"sv, "OnClick"sv, "public virtual void OnClick() { }"sv, ""sv, 20, -1},
-    {"CellSelectableButton"sv, "method"sv, "万丕业三丂东七丂丑"sv, "internal 丟丛丐丂与业丈丘下 万丕业三丂东七丂丑() { }"sv, ""sv, 22, -1},
-    {"CellSelectableButton"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal override void 丙一丈丞上万丑业丝(丟丛丐丂与业丈丘下 丐下丝丁丁丏丆万丁) { }"sv, ""sv, 24, -1},
+    {"CellSelectableButton"sv, "method"sv, "丑丐丙丙一丟丌丁专"sv, "internal 丆丞丟上丌丞七丂丘 丑丐丙丙一丟丌丁专() { }"sv, ""sv, 22, -1},
+    {"CellSelectableButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal override void 世丅专与且万丌丗七(丆丞丟上丌丞七丂丘 丗丞丏与万业丘专业) { }"sv, ""sv, 24, -1},
 }};
 }

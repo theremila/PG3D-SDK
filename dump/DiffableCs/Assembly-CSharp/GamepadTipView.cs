@@ -4,7 +4,7 @@
 public class GamepadTipView : MonoBehaviour
 {
 	[SerializeField]
-	private 七丐世下丑丆丁丛丕 outAction; //Field offset: 0x20
+	private 与万世下丒丙业丝丌 outAction; //Field offset: 0x20
 	[SerializeField]
 	private UITexture spriteRenderer; //Field offset: 0x28
 	[SerializeField]
@@ -22,14 +22,14 @@ public class GamepadTipView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal void 丌丟下丘丒世下与丐(与万世下丒丙业丝丌 七丁丛丕万丗丞丐丟) { }
 
-	private void 丌丈丘丈丅东丅丁三(一丞丘丘不丟丟丈下 万业七丝丅丘且东丒) { }
+	private void 丐丙丝业丏丄下三丁(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
-	private void 丐三丘丙丕丅丛丑丒(三一丝丟丞丌丝七丑 上丕丙丏且丏东丟丌) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丑丌丟与丆丘专七丆(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	private void 专业东丈丆丌上丈丕(丂丗三且丈丛丁丅丆 丁丈不丝上丌丑上丘) { }
 
-	internal void 且世一丁且三万万丛(七丐世下丑丆丁丛丕 上与三上丐丏丄专下) { }
+	private void 丘一一世一丗丘丕丅(不丞丆丒一且七丟东 丘丘丞世丐丈丆七与) { }
 
 }

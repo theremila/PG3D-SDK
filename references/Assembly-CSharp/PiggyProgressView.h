@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PiggyProgressView"sv, "field"sv, "_progressLabel"sv, "private UILabel _progressLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"PiggyProgressView"sv, "field"sv, "_levelLabel"sv, "private UILabel _levelLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"PiggyProgressView"sv, "method"sv, "PiggyProgressView"sv, "public PiggyProgressView() { }"sv, ""sv, 16, -1},
-    {"PiggyProgressView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(int 丛丞万七丐丘且与丕) { }"sv, ""sv, 18, -1},
+    {"PiggyProgressView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 丑丆丌上丆丈丐三东) { }"sv, ""sv, 18, -1},
 }};
 }

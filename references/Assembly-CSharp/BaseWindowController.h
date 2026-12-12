@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BaseWindowController.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "BaseWindowController"sv, "public class BaseWindowController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BaseWindowController"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"BaseWindowController"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"BaseWindowController"sv, "method"sv, "BaseWindowController"sv, "public BaseWindowController() { }"sv, ""sv, 7, -1},
     {"BaseWindowController"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 9, -1},
     {"BaseWindowController"sv, "method"sv, "Hide"sv, "public override void Hide() { }"sv, ""sv, 11, -1},
     {"BaseWindowController"sv, "method"sv, "OnDestroy"sv, "protected override void OnDestroy() { }"sv, ""sv, 13, -1},
-    {"BaseWindowController"sv, "method"sv, "上东丞丆下丏丛丞丝"sv, "private void 上东丞丆下丏丛丞丝() { }"sv, ""sv, 15, -1},
+    {"BaseWindowController"sv, "method"sv, "丄丂与丅一丁万丈丞"sv, "private void 丄丂与丅一丁万丈丞() { }"sv, ""sv, 15, -1},
 }};
 }

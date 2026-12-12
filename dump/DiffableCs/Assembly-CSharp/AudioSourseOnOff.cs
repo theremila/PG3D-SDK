@@ -2,11 +2,11 @@
 
 public class AudioSourseOnOff : MonoBehaviour
 {
-	private AudioSource[] 上丙丈三丕丛下丗下; //Field offset: 0x20
+	private AudioSource[] 丂三丑丛丛不丕上丒; //Field offset: 0x20
 	[SerializeField]
 	private bool registered; //Field offset: 0x28
 
-	internal AudioSource[] 下丘专丙丗七丈丗三
+	internal AudioSource[] 一一丌下东下七丒不
 	{
 		internal get { } //Length: 5
 	}
@@ -21,8 +21,8 @@ public class AudioSourseOnOff : MonoBehaviour
 
 	private void Update() { }
 
-	internal bool 不丆丞丌丅与与丂丗() { }
+	internal AudioSource[] 丁与丙丈丛丌丒丈三() { }
 
-	internal AudioSource[] 专丂下丁丂丞丞丞丟() { }
+	internal bool 且万专丅业丑七七丗() { }
 
 }

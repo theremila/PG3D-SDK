@@ -2,18 +2,18 @@
 
 public class ClanBuildingsGraphics : PGBehaviour
 {
-	internal class 丈专丝万丒丆上不丏
+	internal class 丙一丒一丞一上上丙
 	{
-		public Transform 丐丑丝丁三丕不上丕; //Field offset: 0x10
-		public GameObject 丁东下万不东丌丟丁; //Field offset: 0x18
+		public Transform 丁下丄丄世七丁丅丐; //Field offset: 0x10
+		public GameObject 万丘且丗丐丂一三业; //Field offset: 0x18
 
-		public 丈专丝万丒丆上不丏() { }
+		public 丙一丒一丞一上上丙() { }
 
 	}
 
 	public List<Transform> buildingHoldersList; //Field offset: 0x50
-	internal List<丂丑丒业七丆上不专> 丑丌业且丛上丝上三; //Field offset: 0x58
-	internal Dictionary<丂丑丒业七丆上不专, 丈专丝万丒丆上不丏> 丐七且一不一世丌丂; //Field offset: 0x60
+	internal List<丗丝丁丙丈丗与三丒> 上世丏丝丞丐丄万七; //Field offset: 0x58
+	internal Dictionary<丗丝丁丙丈丗与三丒, 丙一丒一丞一上上丙> 专七上丁业万七丕丗; //Field offset: 0x60
 
 	public ClanBuildingsGraphics() { }
 
@@ -23,10 +23,10 @@ public class ClanBuildingsGraphics : PGBehaviour
 
 	public void UpdateView() { }
 
-	private void 业丄万丘且丑丁丆与(int 丟丛丙丏丅丗丗丘丝) { }
+	private void 丗丄世不丝丘一世下(int 丝丗一丞丛业丗丅丐) { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private string 业业七丛世七万且且(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }
 
-	private string 东且丏三下专专丒丁(丂丑丒业七丆上不专 丞丘不上丅丏一下三) { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
 }

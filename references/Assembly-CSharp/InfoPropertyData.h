@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/InfoPropertyData.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "InfoPropertyData"sv, "public class InfoPropertyData"sv, ""sv, 3, -1},
-    {"InfoPropertyData"sv, "field"sv, "propertyId"sv, "public 丈东万丌与与一丞业 propertyId; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"InfoPropertyData"sv, "field"sv, "propertyId"sv, "public 世一且专丒丑丌丒与 propertyId; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"InfoPropertyData"sv, "field"sv, "nameKey"sv, "public string nameKey; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"InfoPropertyData"sv, "field"sv, "iconName"sv, "public string iconName; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"InfoPropertyData"sv, "field"sv, "value"sv, "public float value; //Field offset: 0x28"sv, "[HideInInspector]"sv, 9, 40},

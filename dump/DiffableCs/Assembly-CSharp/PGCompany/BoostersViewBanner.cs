@@ -13,6 +13,6 @@ internal sealed class BoostersViewBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	private void 七七丟丄丐丆丁丄丞(int 丏丛七专三丕丆世一) { }
+	private void 丂丙丌世丕丂丞七万(int 东三丑丗丟丟丑丘与) { }
 
 }

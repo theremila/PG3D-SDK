@@ -2,7 +2,7 @@ namespace PGCompany.Campaign._5Chapter;
 
 public class CampaignBuildingData
 {
-	public 丗丂丝丛丕七丐不上 BuildType; //Field offset: 0x10
+	public 上下丘业且丙丛丟丂 BuildType; //Field offset: 0x10
 	public int Level; //Field offset: 0x14
 	public int Price; //Field offset: 0x18
 	public int Health; //Field offset: 0x1C

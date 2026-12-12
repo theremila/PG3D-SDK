@@ -11,6 +11,6 @@ internal sealed class ReportPlayerData
 
 	public ReportPlayerData() { }
 
-	public ReportPlayerData(int 且丝丝丂丙上丟丁万, ReportCountExpiration 丑下下丆丗上东专丙, List<ReportedPlayerExpiration> 世上东万七丌丏万丈) { }
+	public ReportPlayerData(int 丁丅丆丛丅丟丈世丁, ReportCountExpiration 丘且世七丞丒不且不, List<ReportedPlayerExpiration> 丑业业与世丑下且丈) { }
 
 }

@@ -3,12 +3,12 @@
 [RequireComponent(typeof(FpcShoppingAreaStateController))]
 internal class ShoppingAreaBase : PhotonEventBehaviour
 {
-	protected bool 丝丗丐丑丙且丒丕与; //Field offset: 0x30
-	protected FpcShoppingAreaStateController 且丈丑丐东丄上上丆; //Field offset: 0x38
-	protected FirstPersonControlSharp 丗与东万丝丅丑丕丝; //Field offset: 0x40
-	private bool 丄三上东七丂丄丒丙; //Field offset: 0x48
+	protected bool 丘丞丘丒上丙一丒业; //Field offset: 0x30
+	protected FpcShoppingAreaStateController 下丛业丌丐丗丑与七; //Field offset: 0x38
+	protected FirstPersonControlSharp 且丌丂一丏丛上丅一; //Field offset: 0x40
+	private bool 丆万丟上丞丙丈丁一; //Field offset: 0x48
 
-	internal 东丘丞丁丘上丞丅丛 上丄下业丕丙丕丙丝
+	internal 与丁丙一丂不丂丗丈 东丑丁丝丗丐且丐丙
 	{
 		internal get { } //Length: 124
 	}
@@ -19,20 +19,20 @@ internal class ShoppingAreaBase : PhotonEventBehaviour
 
 	protected override void LateUpdate() { }
 
-	private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
 
-	private void OnTriggerExit(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
 
 	protected override void Start() { }
 
-	internal 东丘丞丁丘上丞丅丛 下丒丛丘丙丟丑丁丏() { }
+	internal override void 丂世丁丟丒丛世丌且() { }
 
-	internal override void 与丅七与丛丐丄不不() { }
+	private void 丈世丙丂丂丈丆不东() { }
 
-	internal override void 丘丂丛业专东下不不() { }
+	internal override void 上与丝一丛业丗专东() { }
 
-	private bool 丝与业丗丏丅业丌七(Collider 东丙丘丘万七且专丗) { }
+	internal 与丁丙一丂不丂丗丈 丐专七丛丅丌丒丑丛() { }
 
-	private void 丞丘七丑丘丅世万丟() { }
+	private bool 丛丏丗与与丗丛一丒(Collider 丙丁不下下丅东丄三) { }
 
 }

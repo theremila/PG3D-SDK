@@ -1,8 +1,8 @@
 namespace Rilisoft;
 
-internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈<GameEventItem, Int32, 与丝世丏丂丝丈丌丗>, 东业与丒丕丌万专一<GameEventSetItemView>
+internal class GameEventSetItemView : MonoBehaviour, 丄丁丟丛丈丞丒丕且<GameEventItem, Int32, 丂世丈丆丏万七下丈>, 丙丁丟东丛丝丗丗丒<GameEventSetItemView>
 {
-	internal enum 与丝世丏丂丝丈丌丗 : int
+	internal enum 丂世丈丆丏万七下丈 : int
 	{
 		Normal = 0,
 		Excluded = 1,
@@ -12,7 +12,7 @@ internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟三业七世且不丟丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丅丈万丏且上七丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -31,7 +31,7 @@ internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈
 		}
 
 		[DebuggerHidden]
-		public 丟三业七世且不丟丁(int <>1__state) { }
+		public 与丅丈万丏且上七丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,18 +50,18 @@ internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈
 	}
 
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private int _containerId; //Field offset: 0x20
-	private Nullable<Boolean> 上东七丗世与丟上丘; //Field offset: 0x24
+	private Nullable<Boolean> 丅丅丗丏丏七与丈一; //Field offset: 0x24
 	[SerializeField]
-	[七世与丄专丌丁七东]
-	private 与丝世丏丂丝丈丌丗 _state; //Field offset: 0x28
-	private Coroutine 东且丟不专与丁丁且; //Field offset: 0x30
+	[丐丂丅东东丂丂丄丆]
+	private 丂世丈丆丏万七下丈 _state; //Field offset: 0x28
+	private Coroutine 万丐丛丕丏万三丑丞; //Field offset: 0x30
 	[CompilerGenerated]
-	private GameEventItem <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x38
-	private Vector3 上丝丈丁丘丝与万丙; //Field offset: 0x40
+	private GameEventItem <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x38
+	private Vector3 丂丙丗丅丏丏丄丘且; //Field offset: 0x40
 	[CompilerGenerated]
-	private Action<GameEventSetItemView> 丁丝丟下丐丅丐上丕; //Field offset: 0x50
+	private Action<GameEventSetItemView> 丑丌七丅丝上万下东; //Field offset: 0x50
 	[SerializeField]
 	private UIBasicSprite _texture; //Field offset: 0x58
 	[SerializeField]
@@ -70,7 +70,7 @@ internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈
 	protected UILabel _countLabel; //Field offset: 0x68
 	[SerializeField]
 	protected UISprite _bgSprite; //Field offset: 0x70
-	private Color 丏七丈丙一丟下丕丐; //Field offset: 0x78
+	private Color 丏一丘丅丈丁万上丘; //Field offset: 0x78
 	[SerializeField]
 	protected UISprite _raritySprite; //Field offset: 0x88
 	[SerializeField]
@@ -94,7 +94,7 @@ internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈
 	[SerializeField]
 	protected float _changeAnimationPlayingTime; //Field offset: 0xD8
 
-	public override event Action<GameEventSetItemView> 丁丝丟下丐丅丐上丕
+	public override event Action<GameEventSetItemView> 丑丌七丅丝上万下东
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -102,13 +102,30 @@ internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈
 		 remove { } //Length: 172
 	}
 
-	public private override int 丁业三丅丕丆丁丑世
+	protected UIBasicSprite 丌丕丅丄且丙下且一
+	{
+		 get { } //Length: 107
+	}
+
+	public override 丂世丈丆丏万七下丈 丏丈世丟丑丑丟丅上
+	{
+		 get { } //Length: 4
+		 set { } //Length: 583
+	}
+
+	public override bool 丏丕丞丕与丛丙丈丘
+	{
+		 get { } //Length: 84
+		 set { } //Length: 277
+	}
+
+	public private override int 丗丁丞丛丑丗丛丙丂
 	{
 		 get { } //Length: 4
 		private set { } //Length: 4
 	}
 
-	public private override GameEventItem 与丐七与下丞丘丘丐
+	public private override GameEventItem 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -116,32 +133,15 @@ internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈
 		private set { } //Length: 13
 	}
 
-	protected UIBasicSprite 世丟东丗三丐丄三丛
-	{
-		 get { } //Length: 107
-	}
-
-	public override bool 丘丘且世一三专且一
-	{
-		 get { } //Length: 84
-		 set { } //Length: 277
-	}
-
-	public override 与丝世丏丂丝丈丌丗 丛丅丏万丁丌世丒世
-	{
-		 get { } //Length: 4
-		 set { } //Length: 583
-	}
-
 	public GameEventSetItemView() { }
 
 	[CompilerGenerated]
-	public override void add_Clicked(Action<GameEventSetItemView> 丞丟丟上七丗不下丐) { }
+	public override void add_Clicked(Action<GameEventSetItemView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
 	public override GameEventItem get_Context() { }
 
-	public override 与丝世丏丂丝丈丌丗 get_CurrentState() { }
+	public override 丂世丈丆丏万七下丈 get_CurrentState() { }
 
 	public override bool get_LastDropped() { }
 
@@ -154,24 +154,24 @@ internal class GameEventSetItemView : MonoBehaviour, 业七三丘上七上丞丈
 	public void PlayItemChangeAnimation() { }
 
 	[CompilerGenerated]
-	public override void remove_Clicked(Action<GameEventSetItemView> 丞丟丟上七丗不下丐) { }
+	public override void remove_Clicked(Action<GameEventSetItemView> 丞丟丙丅下万丒丙七) { }
 
-	public override void set_CurrentState(与丝世丏丂丝丈丌丗 丞丟丟上七丗不下丐) { }
+	public override void set_CurrentState(丂世丈丆丏万七下丈 丞丟丙丅下万丒丙七) { }
 
-	public override void set_LastDropped(bool 丞丟丟上七丗不下丐) { }
+	public override void set_LastDropped(bool 丞丟丙丅下万丒丙七) { }
 
-	public override void Setup(GameEventItem 丁与丆丞且丄七下与, int 业丕丆且丞与万上丈, 与丝世丏丂丝丈丌丗 丄丒丁丅丞专一且丛) { }
+	public override void Setup(GameEventItem 丁丝七丟丅丑丁丛丌, int 丁丘丙丏丙丏万丝世, 丂世丈丆丏万七下丈 世世丅丒东丕丅丟世) { }
 
 	private void Update() { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(GameEventItem 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(GameEventItem 丞丟丙丅下万丒丙七) { }
 
-	protected UIBasicSprite 上丁丝三丗且三下上() { }
+	[IteratorStateMachine(typeof(与丅丈万丏且上七丗))]
+	private IEnumerator 丆一丒东丌丗丞丘东() { }
 
-	[IteratorStateMachine(typeof(丟三业七世且不丟丁))]
-	private IEnumerator 专三丌专丌下丁丝丒() { }
+	protected UIBasicSprite 丑丁丒专且丐丐三专() { }
 
-	private void 丙业业东世七万上专(int 丞丟丟上七丗不下丐) { }
+	private void 丒万世专丈上丛丄丄(int 丞丟丙丅下万丒丙七) { }
 
 }

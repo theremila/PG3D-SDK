@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MoveMobToTarget.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "MoveMobToTarget"sv, "internal abstract class MoveMobToTarget : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MoveMobToTarget"sv, "field"sv, "东丕与丏丆东万下丌"sv, "protected Transform 东丕与丏丆东万下丌; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"MoveMobToTarget"sv, "field"sv, "丒丂丌七丞丄丂七丐"sv, "protected BotAiController 丒丂丌七丞丄丂七丐; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"MoveMobToTarget"sv, "field"sv, "与下丐丆丒与丁丆丙"sv, "protected float 与下丐丆丒与丁丆丙; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"MoveMobToTarget"sv, "field"sv, "上丅丌丘丟不一东丈"sv, "protected Transform 上丅丌丘丟不一东丈; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"MoveMobToTarget"sv, "field"sv, "丕丕七丝上专丕丐丆"sv, "protected BotAiController 丕丕七丝上专丕丐丆; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"MoveMobToTarget"sv, "field"sv, "丞不丞丞七丒专世丙"sv, "protected float 丞不丞丞七丒专世丙; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"MoveMobToTarget"sv, "method"sv, "MoveMobToTarget"sv, "protected MoveMobToTarget() { }"sv, ""sv, 9, -1},
     {"MoveMobToTarget"sv, "method"sv, "MoveToTarget"sv, "public abstract void MoveToTarget() { }"sv, ""sv, 11, -1},
-    {"MoveMobToTarget"sv, "method"sv, "SetBot"sv, "public override void SetBot(BotAiController 丙万丆专丟丟丒上丒) { }"sv, ""sv, 13, -1},
-    {"MoveMobToTarget"sv, "method"sv, "SetTarget"sv, "public override void SetTarget(Transform 下丑丞丛丛丏世丐丆, Object[] 一万丒下丑丕丗丙丙) { }"sv, ""sv, 15, -1},
+    {"MoveMobToTarget"sv, "method"sv, "SetBot"sv, "public override void SetBot(BotAiController 与丐一丏丌丄业丄一) { }"sv, ""sv, 13, -1},
+    {"MoveMobToTarget"sv, "method"sv, "SetTarget"sv, "public override void SetTarget(Transform 上世业且丁丝且丆丘, Object[] 丏丏丄世丂东专丘世) { }"sv, ""sv, 15, -1},
 }};
 }

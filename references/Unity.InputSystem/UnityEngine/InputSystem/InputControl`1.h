@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 42> declarations{{
     {"UnityEngine.InputSystem.InputControl"sv, "field"sv, "m_UnprocessedCachedValue"sv, "private TValue m_UnprocessedCachedValue; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.InputSystem.InputControl"sv, "field"sv, "evaluateProcessorsEveryRead"sv, "internal bool evaluateProcessorsEveryRead; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.InputSystem.InputControl"sv, "property"sv, "processors"sv, "internal InputProcessor<TValue>[] processors"sv, ""sv, 10, -1},
-    {"UnityEngine.InputSystem.InputControl.processors"sv, "accessor"sv, "get"sv, "internal get { } //Length: 95"sv, ""sv, 12, -1},
+    {"UnityEngine.InputSystem.InputControl.processors"sv, "accessor"sv, "get"sv, "internal get { } //Length: 30"sv, ""sv, 12, -1},
     {"UnityEngine.InputSystem.InputControl"sv, "property"sv, "unprocessedValue"sv, "internal TValue unprocessedValue"sv, "[IsReadOnly]"sv, 16, -1},
     {"UnityEngine.InputSystem.InputControl.unprocessedValue"sv, "accessor"sv, "get"sv, "internal get { } //Length: 217"sv, ""sv, 18, -1},
     {"UnityEngine.InputSystem.InputControl"sv, "property"sv, "value"sv, "public TValue value"sv, "[IsReadOnly]"sv, 22, -1},

@@ -1,16 +1,16 @@
 //Type is in global namespace
 
-internal class TriggerObject : MonoBehaviour, 三上丏丆东丙下丂丐
+internal class TriggerObject : MonoBehaviour, 丌三业丗丞与丕下丅
 {
-	internal PhotonView 丅丄丑东丏丝丛业丘; //Field offset: 0x20
+	internal PhotonView 丕丐丒业下丏丗丌且; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<Int32> 丅上上下丒三丞丒丟; //Field offset: 0x28
-	private bool 丄业丝丅万万且丙一; //Field offset: 0x30
+	private Action<Int32> 上丐丌东丑不丝不万; //Field offset: 0x28
+	private bool 丕丌丞丐丘丞丒上丝; //Field offset: 0x30
 	[SerializeField]
 	private BoxCollider _boxCollider; //Field offset: 0x38
 	public float indicationOffset; //Field offset: 0x40
 
-	internal event Action<Int32> 丅上上下丒三丞丒丟
+	internal event Action<Int32> 上丐丌东丑不丝不万
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -20,20 +20,20 @@ internal class TriggerObject : MonoBehaviour, 三上丏丆东丙下丂丐
 
 	public TriggerObject() { }
 
-	public void ActivateTrigger(bool 丘丄丌丂丒与丟万下) { }
+	public void ActivateTrigger(bool 丄三与丕丄且丑丐专) { }
 
 	private void Awake() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }
-
-	private void 丁上丄不丂下丘万丒(int 三世丈丐丘不七东万) { }
+	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
 
 	[CompilerGenerated]
-	internal void 上丅丝三丙丘丝东丐(Action<Int32> 丞丟丟上七丗不下丐) { }
+	internal void 一丙丗丗丟丂丅世一(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丐丅上专丒上万七下(Action<Int32> 丞丟丟上七丗不下丐) { }
+	internal void 丌且万丝东丂丈丘丝(Action<Int32> 丞丟丙丅下万丒丙七) { }
+
+	private void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }
 
 }

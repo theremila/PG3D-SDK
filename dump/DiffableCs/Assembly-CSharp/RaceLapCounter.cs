@@ -4,8 +4,8 @@ internal class RaceLapCounter : MonoBehaviour
 {
 	public UILabel lapLabel; //Field offset: 0x20
 	public GameObject container; //Field offset: 0x28
-	private StringBuilder 上丒一丂丏丂丕业七; //Field offset: 0x30
-	private int 上丛丌丅丐丗丈丐丐; //Field offset: 0x38
+	private StringBuilder 业丛下下丌丅丑丛且; //Field offset: 0x30
+	private int 且东丆丅丙丞丝丘世; //Field offset: 0x38
 
 	public RaceLapCounter() { }
 

@@ -13,12 +13,12 @@ internal class FortItemSlotClickHandler : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丗东丂丕丐丘一丘丌(Collider c) { }
+		internal bool 七丆丆三不丏丌三下(Collider c) { }
 
 	}
 
 	[SerializeField]
-	private 三丆丑与世丐丞丏丆 itemSlot; //Field offset: 0x20
+	private 丏一七丁丞丈丈丞业 itemSlot; //Field offset: 0x20
 
 	public FortItemSlotClickHandler() { }
 
@@ -26,6 +26,6 @@ internal class FortItemSlotClickHandler : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 一不丏丏丅丟世三丕() { }
+	private void 丙丈世丞不丝一东丛() { }
 
 }

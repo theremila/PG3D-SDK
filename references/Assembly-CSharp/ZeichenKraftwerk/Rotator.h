@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/ZeichenKraftwerk/Rot
 inline constexpr std::array<Declaration, 6> declarations{{
     {"ZeichenKraftwerk"sv, "class"sv, "Rotator"sv, "public sealed class Rotator : MonoBehaviour"sv, ""sv, 3, -1},
     {"ZeichenKraftwerk.Rotator"sv, "field"sv, "eulersPerSecond"sv, "public Vector3 eulersPerSecond; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ZeichenKraftwerk.Rotator"sv, "field"sv, "上万业丄业丝万丐丈"sv, "private Transform 上万业丄业丝万丐丈; //Field offset: 0x30"sv, ""sv, 6, 48},
+    {"ZeichenKraftwerk.Rotator"sv, "field"sv, "丙业丝业专丂且与一"sv, "private Transform 丙业丝业专丂且与一; //Field offset: 0x30"sv, ""sv, 6, 48},
     {"ZeichenKraftwerk.Rotator"sv, "method"sv, "Rotator"sv, "public Rotator() { }"sv, ""sv, 8, -1},
     {"ZeichenKraftwerk.Rotator"sv, "method"sv, "Start"sv, "public void Start() { }"sv, ""sv, 10, -1},
     {"ZeichenKraftwerk.Rotator"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},

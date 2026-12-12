@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.TaskBookLobbyButton"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"PGCompany.TaskBookLobbyButton"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 18, -1},
     {"PGCompany.TaskBookLobbyButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
-    {"PGCompany.TaskBookLobbyButton"sv, "method"sv, "丘丄丗不且丘丙三丈"sv, "private void 丘丄丗不且丘丙三丈() { }"sv, ""sv, 22, -1},
-    {"PGCompany.TaskBookLobbyButton"sv, "method"sv, "丘丗丞丑业丒上丄丒"sv, "private void 丘丗丞丑业丒上丄丒() { }"sv, ""sv, 24, -1},
+    {"PGCompany.TaskBookLobbyButton"sv, "method"sv, "丌东丏世下丄七丛三"sv, "private void 丌东丏世下丄七丛三() { }"sv, ""sv, 22, -1},
+    {"PGCompany.TaskBookLobbyButton"sv, "method"sv, "丏丘世丁丞七丙丌丅"sv, "private void 丏丘世丁丞七丙丌丅() { }"sv, ""sv, 24, -1},
 }};
 }

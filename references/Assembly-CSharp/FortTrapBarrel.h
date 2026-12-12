@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortTrapBarrel.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "FortTrapBarrel"sv, "internal sealed class FortTrapBarrel : FortTrap"sv, ""sv, 3, -1},
-    {"FortTrapBarrel"sv, "field"sv, "_poisenType"sv, "private 丒世丐丟丄且丝丙丛 _poisenType; //Field offset: 0xF8"sv, "[SerializeField]"sv, 6, 248},
+    {"FortTrapBarrel"sv, "field"sv, "_poisenType"sv, "private 丁不丕三丈下上丏丒 _poisenType; //Field offset: 0xF8"sv, "[SerializeField]"sv, 6, 248},
     {"FortTrapBarrel"sv, "field"sv, "_percentDamage"sv, "private float _percentDamage; //Field offset: 0xFC"sv, "[SerializeField]"sv, 8, 252},
     {"FortTrapBarrel"sv, "field"sv, "_ticks"sv, "private int _ticks; //Field offset: 0x100"sv, "[SerializeField]"sv, 10, 256},
     {"FortTrapBarrel"sv, "field"sv, "_nameExplosion"sv, "private string _nameExplosion; //Field offset: 0x108"sv, "[SerializeField]"sv, 12, 264},
     {"FortTrapBarrel"sv, "method"sv, "FortTrapBarrel"sv, "public FortTrapBarrel() { }"sv, ""sv, 14, -1},
     {"FortTrapBarrel"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 16, -1},
-    {"FortTrapBarrel"sv, "method"sv, "IsEnemyTo"sv, "public virtual bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }"sv, ""sv, 18, -1},
+    {"FortTrapBarrel"sv, "method"sv, "IsEnemyTo"sv, "public virtual bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }"sv, ""sv, 18, -1},
     {"FortTrapBarrel"sv, "method"sv, "StartDeactivate"sv, "public virtual void StartDeactivate() { }"sv, ""sv, 20, -1},
-    {"FortTrapBarrel"sv, "method"sv, "一丕专丑丘丞与三丏"sv, "private void 一丕专丑丘丞与三丏() { }"sv, ""sv, 22, -1},
-    {"FortTrapBarrel"sv, "method"sv, "丂丁丒丝万专丕上业"sv, "private void 丂丁丒丝万专丕上业() { }"sv, ""sv, 24, -1},
-    {"FortTrapBarrel"sv, "method"sv, "丈丂丗丙丆丘万下三"sv, "internal virtual void 丈丂丗丙丆丘万下三(byte 丟丝万丏丟丑丈丗业, BaseEquipmentController 丌丏与丂不丘专不丛) { }"sv, ""sv, 26, -1},
-    {"FortTrapBarrel"sv, "method"sv, "丌且丁丈世丕世上丁"sv, "private void 丌且丁丈世丕世上丁() { }"sv, ""sv, 28, -1},
+    {"FortTrapBarrel"sv, "method"sv, "七丅丞业丑业丝不业"sv, "private void 七丅丞业丑业丝不业() { }"sv, ""sv, 22, -1},
+    {"FortTrapBarrel"sv, "method"sv, "上上与丛专丏丒丆业"sv, "internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }"sv, ""sv, 24, -1},
+    {"FortTrapBarrel"sv, "method"sv, "丒丏不丁一不上东一"sv, "private void 丒丏不丁一不上东一() { }"sv, ""sv, 26, -1},
+    {"FortTrapBarrel"sv, "method"sv, "世丈丙丗丁丟丒下丕"sv, "private void 世丈丙丗丁丟丒下丕() { }"sv, ""sv, 28, -1},
 }};
 }

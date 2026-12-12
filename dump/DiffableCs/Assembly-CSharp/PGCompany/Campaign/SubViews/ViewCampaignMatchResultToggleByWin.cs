@@ -1,12 +1,12 @@
 namespace PGCompany.Campaign.SubViews;
 
-internal class ViewCampaignMatchResultToggleByWin : ViewComponent<丝三丛丑丘丛丌不七>
+internal class ViewCampaignMatchResultToggleByWin : ViewComponent<且上丌丄世业专东丈>
 {
 	[SerializeField]
 	private bool _enabledIsWin; //Field offset: 0x30
 
 	public ViewCampaignMatchResultToggleByWin() { }
 
-	protected virtual void 一专丘东且丁丕丗丛() { }
+	protected virtual void 丒世丕丞丛丂三丒丆() { }
 
 }

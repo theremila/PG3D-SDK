@@ -3,7 +3,7 @@
 public class NewLobbyLevelAnimator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世丟丛丕丕丗丒丂下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上世东与一三三万一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ public class NewLobbyLevelAnimator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世丟丛丕丕丗丒丂下(int <>1__state) { }
+		public 上世东与一三三万一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,22 +43,22 @@ public class NewLobbyLevelAnimator : MonoBehaviour
 
 	}
 
-	internal enum 业丑丏东万三丁上丆 : int
+	internal enum 丕丌丏业丟业丘丗丄 : int
 	{
 		None = 0,
 		PromoOffers = 1,
 		Premium = 2,
 	}
 
-	private const int 业与且且专三丝且丅; //Field offset: 0x0
+	private const int 东丘下丛丆丟与下一; //Field offset: 0x0
 	public float buttonAlphaTime; //Field offset: 0x20
 	public float timeBetweenShineAndTip; //Field offset: 0x24
 	public float timeTipShown; //Field offset: 0x28
 	public List<GameObject> buttons; //Field offset: 0x30
 	public List<GameObject> tips; //Field offset: 0x38
 	public List<GameObject> shines; //Field offset: 0x40
-	public List<业丑丏东万三丁上丆> conditions; //Field offset: 0x48
-	private bool 不丘丘丅丛丛丌世专; //Field offset: 0x50
+	public List<丕丌丏业丟业丘丗丄> conditions; //Field offset: 0x48
+	private bool 丐丝三专且不丛且三; //Field offset: 0x50
 
 	public NewLobbyLevelAnimator() { }
 
@@ -66,7 +66,7 @@ public class NewLobbyLevelAnimator : MonoBehaviour
 
 	public void OnMouseDown() { }
 
-	[IteratorStateMachine(typeof(世丟丛丕丕丗丒丂下))]
+	[IteratorStateMachine(typeof(上世东与一三三万一))]
 	private IEnumerator Start() { }
 
 }

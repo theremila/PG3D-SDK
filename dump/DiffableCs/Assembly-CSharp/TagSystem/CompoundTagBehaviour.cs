@@ -3,24 +3,24 @@ namespace TagSystem;
 internal sealed class CompoundTagBehaviour : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<CompoundTagBehaviour> 丌七丆上丅丏世下丞; //Field offset: 0x0
+	private static Action<CompoundTagBehaviour> 丞丒世丐不七与丅一; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<CompoundTagBehaviour> 丟且丞丞丞一下业丏; //Field offset: 0x8
+	private static Action<CompoundTagBehaviour> 七专丅丂与东丒丟三; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action<CompoundTagBehaviour> 丄业专丛上世下丛丏; //Field offset: 0x10
+	private static Action<CompoundTagBehaviour> 丞丗业一丈丑丏丟下; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action<且丏丕上丗丝下三丞, CompoundTagBehaviour> 七业丝世东下丗一丄; //Field offset: 0x18
+	private static Action<下丏丘丌丑东丞丅东, CompoundTagBehaviour> 上丁上丌丒与丕丝丏; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<CompoundTagBehaviour> 与上丈三丗世丕丒专; //Field offset: 0x20
+	private static Action<CompoundTagBehaviour> 一万丂一丘丘不三东; //Field offset: 0x20
 	[SerializeField]
 	private List<String> _tags; //Field offset: 0x50
-	private UIScrollView 丘丞世丌丄丂丐丞丗; //Field offset: 0x58
+	private UIScrollView 丑丗三业丄丄丂丑上; //Field offset: 0x58
 	[SerializeField]
 	internal GameObject Holder; //Field offset: 0x60
 	[CompilerGenerated]
-	private 且丏丕上丗丝下三丞 <丙丒丘丆丅丟世丝丒>k__BackingField; //Field offset: 0x68
+	private 下丏丘丌丑东丞丅东 <丞丆丙七七丞与丘万>k__BackingField; //Field offset: 0x68
 
-	internal static event Action<且丏丕上丗丝下三丞, CompoundTagBehaviour> 七业丝世东下丗一丄
+	internal static event Action<CompoundTagBehaviour> 一万丂一丘丘不三东
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -28,7 +28,7 @@ internal sealed class CompoundTagBehaviour : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<CompoundTagBehaviour> 丄业专丛上世下丛丏
+	internal static event Action<CompoundTagBehaviour> 七专丅丂与东丒丟三
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -36,7 +36,15 @@ internal sealed class CompoundTagBehaviour : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<CompoundTagBehaviour> 丌七丆上丅丏世下丞
+	internal static event Action<下丏丘丌丑东丞丅东, CompoundTagBehaviour> 上丁上丌丒与丕丝丏
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 223
+		[CompilerGenerated]
+		internal remove { } //Length: 223
+	}
+
+	internal static event Action<CompoundTagBehaviour> 丞丒世丐不七与丅一
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -44,7 +52,7 @@ internal sealed class CompoundTagBehaviour : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal static event Action<CompoundTagBehaviour> 与上丈三丗世丕丒专
+	internal static event Action<CompoundTagBehaviour> 丞丗业一丈丑丏丟下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -52,15 +60,7 @@ internal sealed class CompoundTagBehaviour : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<CompoundTagBehaviour> 丟且丞丞丞一下业丏
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 223
-		[CompilerGenerated]
-		internal remove { } //Length: 223
-	}
-
-	internal 且丏丕上丗丝下三丞 且丏丕上丗丝下三丞
+	internal 下丏丘丌丑东丞丅东 下丏丘丌丑东丞丅东
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -84,55 +84,55 @@ internal sealed class CompoundTagBehaviour : PGBehaviour
 
 	public void U_OnClick() { }
 
-	public void U_OnToggle(UIToggle 丛上一世丂丄不丛丐) { }
+	public void U_OnToggle(UIToggle 丒丐丕三丌丛丂一七) { }
 
-	private void 丁丑不下丒一且丞世() { }
-
-	internal void 丂丂丄三丁业与丘丌() { }
+	internal void 丁业业丗不丅专三丟(string 世丑丞丄一与丞业专) { }
 
 	[CompilerGenerated]
-	internal static void 丄丑丆丘且丅丙丏丂(Action<且丏丕上丗丝下三丞, CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
+	internal static void 丂丟丛丒丕七丆丝丌(Action<CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丄东丙丙丏丏业丑丝(Action<CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
+	internal static void 七丏丟丛且丂万下丐(Action<CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丄东丛且东丗东下丙(且丏丕上丗丝下三丞 丞丟丟上七丗不下丐) { }
+	internal static void 丈七丂丒丏丁七丝丄(Action<CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丄丞世丒丆丒丗万丈(Action<CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
+	internal static void 丈东丝丒丈丏丂丏万(Action<CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丈万丄丞东丛丟丞丘(Action<CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
-
-	internal void 丈丐丐不丙丛丙丌且(string 丒丈且丘丁丅丗且三) { }
+	internal static void 丈丞三丝丟丞与丞七(Action<CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 三丁且丗与丄万丈丌(Action<CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
-
-	internal void 下东丟丕丂丏丅丑丞(string 丒丈且丘丁丅丗且三) { }
+	internal 下丏丘丌丑东丞丅东 三丐丐东丒丒丞丄丟() { }
 
 	[CompilerGenerated]
-	internal 且丏丕上丗丝下三丞 丌专丄丂且丛丒丁丑() { }
+	internal static void 下丂丟一丟七丟丄东(Action<CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 不丘三不万不丈丏专(Action<CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
+	internal static void 下万七丂丅丛丁丛万(Action<下丏丘丌丑东丞丅东, CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 不丙丒丙丂丈世业丂(Action<CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
+	private void 丐专且丒丞专丑丄丘(下丏丘丌丑东丞丅东 丞丟丙丅下万丒丙七) { }
+
+	internal void 丐丞三丙丞且丕业丛() { }
 
 	[CompilerGenerated]
-	internal static void 丏丝丂丏万丘丟丁丆(Action<且丏丕上丗丝下三丞, CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
+	internal static void 世三丟七丐一丂上一(Action<下丏丘丌丑东丞丅东, CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 专丄丏业丆七与丘丛(string 丒丈且丘丁丅丗且三) { }
+	internal static void 丙丆丄三丄业丐丅丁(Action<CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丛三万下丂丂七丆丆(Action<CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
+	internal static void 业丙丘丏东东三丙业(Action<CompoundTagBehaviour> 丞丟丙丅下万丒丙七) { }
 
-	internal void 东不丞东丂不丄不丕() { }
+	internal void 业丛万丗专且丞七丏(string 世丑丞丄一与丞业专) { }
 
 	[CompilerGenerated]
-	internal static void 东世万丞不东丑万东(Action<CompoundTagBehaviour> 丞丟丟上七丗不下丐) { }
+	private void 丛丛且丏丆业丂业世(string 世丑丞丄一与丞业专) { }
+
+	private void 东丏万丁七丂丟丅丛() { }
+
+	internal void 丝丞丄下丝且丞丙丒() { }
 
 }

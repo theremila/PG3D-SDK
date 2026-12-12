@@ -21,8 +21,8 @@ internal sealed class EventCenterEntryViewComponentTemplateEventView : EventCent
 	[FormerlySerializedAs("enableIfAllCollected")]
 	[SerializeField]
 	private List<GameObject> enableIsCompleted; //Field offset: 0xA0
-	private 丛万且一丌七丒丅下 丗丄且丝世下丐东上; //Field offset: 0xA8
-	private 丛万丏东丑丒丏专丘 丛业专与一丕丌丙与; //Field offset: 0xB0
+	private 丝三专东丘丆业丟丆 丁一万上业丗丈世下; //Field offset: 0xA8
+	private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0xB0
 
 	public EventCenterEntryViewComponentTemplateEventView() { }
 
@@ -30,8 +30,8 @@ internal sealed class EventCenterEntryViewComponentTemplateEventView : EventCent
 
 	private void OnEnable() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	private void 丆丁丙下万丛且丟一() { }
 
-	private void 业丕丗世与世专与丞() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
 }

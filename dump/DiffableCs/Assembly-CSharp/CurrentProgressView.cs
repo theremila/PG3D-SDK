@@ -11,8 +11,8 @@ internal sealed class CurrentProgressView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丕东东丆且丛业丆万(丞上丁丐丟丛上丄万 且丄丐丄丒丌东丙万) { }
+	private void 丕丟一丟七不丗丑一(一东丌丆丆一上万丄 丕世上丌丆丌丑丆且) { }
 
-	private void 丙一丈丞上万丑业丝() { }
+	private void 世丅专与且万丌丗七() { }
 
 }

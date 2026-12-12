@@ -9,6 +9,6 @@ internal sealed class PixelPassEliteTaskGiveRewardView : PGBehaviour
 
 	public void U_Hide() { }
 
-	internal void 丙一丈丞上万丑业丝(丒丏专下一丅丆上丐 丞东万业且业丙丂丒) { }
+	internal void 世丅专与且万丌丗七(丕丞丙丆专七且丁丝 丄与丞七丐丗丆丘丂) { }
 
 }

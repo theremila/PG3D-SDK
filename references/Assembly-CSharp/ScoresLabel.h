@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ScoresLabel.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "ScoresLabel"sv, "public class ScoresLabel : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ScoresLabel"sv, "field"sv, "丁丈上下下三丕丅丝"sv, "private UILabel 丁丈上下下三丕丅丝; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ScoresLabel"sv, "field"sv, "世丁不一与业丑丑丁"sv, "private bool 世丁不一与业丑丑丁; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ScoresLabel"sv, "field"sv, "专丌万丘丄专业丄丕"sv, "private string 专丌万丘丄专业丄丕; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"ScoresLabel"sv, "field"sv, "丒丛上丌下丏业业丞"sv, "private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ScoresLabel"sv, "field"sv, "与下下丏业丐不丆丈"sv, "private bool 与下下丏业丐不丆丈; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"ScoresLabel"sv, "field"sv, "不丁丂丐丈丒丕三七"sv, "private string 不丁丂丐丈丒丕三七; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ScoresLabel"sv, "method"sv, "ScoresLabel"sv, "public ScoresLabel() { }"sv, ""sv, 9, -1},
     {"ScoresLabel"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
     {"ScoresLabel"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},

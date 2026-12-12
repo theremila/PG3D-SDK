@@ -18,22 +18,22 @@ public sealed class SlowdownWeaponComponent : WeaponComponent
 	[Tooltip("Maximum number of stacked slowdown applications when IsSlowdownStack is ON.")]
 	private int maxStack; //Field offset: 0x64
 
-	public bool 丄下丏且一丁万丞世
-	{
-		 get { } //Length: 5
-	}
-
-	public float 丏不丁七上下且丈丛
+	public float 丂丘丕丕丆上万丘丆
 	{
 		 get { } //Length: 6
 	}
 
-	public int 丛专丐丈三丐丏丛丕
+	public int 丛与丁与丂丁丈丄业
 	{
 		 get { } //Length: 4
 	}
 
-	public float 丟丛一丛丁上丑丟万
+	public bool 东丅不丞丝丑丞丏业
+	{
+		 get { } //Length: 5
+	}
+
+	public float 丝与业丏丁与丗丐一
 	{
 		 get { } //Length: 6
 	}
@@ -48,6 +48,6 @@ public sealed class SlowdownWeaponComponent : WeaponComponent
 
 	public float get_SlowdownTime() { }
 
-	internal void 丄丝丏下丕丅丁丝丝(Player_move_c 丏丈东丄丁七丐丘丘, 东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑, float 东丂丕丑丕下丏三丌) { }
+	internal void 世且不丕丟万世丐三(Player_move_c 丕东丒东三丆专三丐, 世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏, float 丈丅三丗丘丅上东与) { }
 
 }

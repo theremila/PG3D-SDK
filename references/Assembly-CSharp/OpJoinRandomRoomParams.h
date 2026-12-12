@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"OpJoinRandomRoomParams"sv, "field"sv, "ExpectedCustomRoomProperties"sv, "public Hashtable ExpectedCustomRoomProperties; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"OpJoinRandomRoomParams"sv, "field"sv, "ExpectedMaxPlayers"sv, "public byte ExpectedMaxPlayers; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"OpJoinRandomRoomParams"sv, "field"sv, "MatchingType"sv, "public MatchmakingMode MatchingType; //Field offset: 0x19"sv, ""sv, 7, 25},
-    {"OpJoinRandomRoomParams"sv, "field"sv, "TypedLobby"sv, "public 业东三丕丝与丝丁与 TypedLobby; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"OpJoinRandomRoomParams"sv, "field"sv, "TypedLobby"sv, "public 一世专业且丒丕丑丂 TypedLobby; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"OpJoinRandomRoomParams"sv, "field"sv, "SqlLobbyFilter"sv, "public string SqlLobbyFilter; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"OpJoinRandomRoomParams"sv, "field"sv, "ExpectedUsers"sv, "public String[] ExpectedUsers; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"OpJoinRandomRoomParams"sv, "method"sv, "OpJoinRandomRoomParams"sv, "public OpJoinRandomRoomParams() { }"sv, ""sv, 12, -1},

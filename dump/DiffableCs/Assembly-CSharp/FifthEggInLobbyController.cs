@@ -2,7 +2,7 @@
 
 public class FifthEggInLobbyController : MonoBehaviour
 {
-	private enum 丏不业业世丝世丏万 : int
+	private enum 三东丂丑丑与丄丕下 : int
 	{
 		invisible = 0,
 		locked = 1,
@@ -13,7 +13,7 @@ public class FifthEggInLobbyController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐丅丌且丞丒丘七东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且下三丅丕丙丐丘上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -32,7 +32,7 @@ public class FifthEggInLobbyController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丐丅丌且丞丒丘七东(int <>1__state) { }
+		public 且下三丅丕丙丐丘上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,7 +51,7 @@ public class FifthEggInLobbyController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static FifthEggInLobbyController <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
+	private static FifthEggInLobbyController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private Renderer _eggRenderer; //Field offset: 0x20
 	[SerializeField]
@@ -71,7 +71,7 @@ public class FifthEggInLobbyController : MonoBehaviour
 	[SerializeField]
 	private GameObject readyParticles; //Field offset: 0x60
 
-	internal static FifthEggInLobbyController 丒丘丆丒丟丕万东东
+	internal static FifthEggInLobbyController 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -89,23 +89,23 @@ public class FifthEggInLobbyController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 一丗丕不三丁丌丑业(bool 且丄丐丄丒丌东丙万) { }
+	private void 丆丁丙下万丛且丟一(三东丂丑丑与丄丕下 丒丕三丗七且丑丄且) { }
 
-	private void 丄一且上东丝丂业一(bool 上丐东世丒世万且丘) { }
+	private void 丈丁丗丄丞丝丂丝丈(bool 丕世上丌丆丌丑丆且) { }
+
+	[IteratorStateMachine(typeof(且下三丅丕丙丐丘上))]
+	private IEnumerator 丈丞丐丟且丕丆丌丘() { }
 
 	[CompilerGenerated]
-	internal static FifthEggInLobbyController 丑下与丕一丈丅丁丛() { }
+	internal static FifthEggInLobbyController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(FifthEggInLobbyController 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(FifthEggInLobbyController 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(丐丅丌且丞丒丘七东))]
-	private IEnumerator 丗丘且丛一丗不下七() { }
+	private void 丐世七一七万丟且且() { }
 
-	private void 业丈东丙业丗上丗丂() { }
+	private void 丕丝丆世丘丂丝且业(bool 丆且丙且丘下世丙丌) { }
 
-	private void 业丕丗世与世专与丞(丏不业业世丝世丏万 丗丁丈丒丕三丗东丅) { }
-
-	private void 东七丏丗三且丈业一() { }
+	private void 丝丆丏丕七丟一七且() { }
 
 }

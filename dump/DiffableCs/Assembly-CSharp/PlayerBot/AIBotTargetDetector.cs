@@ -3,7 +3,7 @@ namespace PlayerBot;
 internal class AIBotTargetDetector : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万上业丞下丙不丟丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丌丒丘丅丞丄丘丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class AIBotTargetDetector : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万上业丞下丙不丟丟(int <>1__state) { }
+		public 丑丌丒丘丅丞丄丘丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal class AIBotTargetDetector : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 不东与丁专丌丞业丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丞丐丟丘专七丕三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -61,7 +61,7 @@ internal class AIBotTargetDetector : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不东与丁专丌丞业丟(int <>1__state) { }
+		public 业丞丐丟丘专七丕三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -83,11 +83,11 @@ internal class AIBotTargetDetector : MonoBehaviour
 	private Transform eyeTransform; //Field offset: 0x20
 	[SerializeField]
 	private AIBotController controller; //Field offset: 0x28
-	private 与七丗丐丛丅万丛丌 业且丐上不丛丗万世; //Field offset: 0x30
-	internal bool 丆上丒丒丂丏丘业东; //Field offset: 0x38
-	private List<Vector3> 丈丈丒专三东丝丈一; //Field offset: 0x40
-	private Vector3 业丝丘一丁七丄丗丄; //Field offset: 0x48
-	private float 丐丝专丞丗丏丒世专; //Field offset: 0x54
+	private 丄丈上丞丑丅丘与东 且七丙一丗一丑丛丂; //Field offset: 0x30
+	internal bool 丈业丞丝丘与丟与丑; //Field offset: 0x38
+	private List<Vector3> 丞上丅丁丄上丘丟下; //Field offset: 0x40
+	private Vector3 东与东丂丟与专万万; //Field offset: 0x48
+	private float 万且世三丁丈不丟丛; //Field offset: 0x54
 	public float timeBetweenTargetChecksIfEngaging; //Field offset: 0x58
 	public float timeBetweenTargetChecksIfNotEngaging; //Field offset: 0x5C
 	public float timeBetweenLOSChecks; //Field offset: 0x60
@@ -101,21 +101,21 @@ internal class AIBotTargetDetector : MonoBehaviour
 	public float aroundFov; //Field offset: 0x80
 	public float distanceToLoseAwarness; //Field offset: 0x84
 
-	internal 与七丗丐丛丅万丛丌 与不丟丛专丘丙丂丒
-	{
-		internal get { } //Length: 45
-	}
-
-	private Vector3 世东一丟上世万丏丁
+	private Vector3 一丑丘丒丌东七丘丒
 	{
 		private get { } //Length: 608
 		private set { } //Length: 16
 	}
 
-	internal 与七丗丐丛丅万丛丌 丘专丕上七丘丄一一
+	internal 丄丈上丞丑丅丘与东 丈丏丄丂丐丙丏不业
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 305
+	}
+
+	internal 丄丈上丞丑丅丘与东 上且七丆丌丂丆专万
+	{
+		internal get { } //Length: 45
 	}
 
 	public AIBotTargetDetector() { }
@@ -126,38 +126,38 @@ internal class AIBotTargetDetector : MonoBehaviour
 
 	private void Update() { }
 
-	internal 与七丗丐丛丅万丛丌 丂丆丘丁丑一东丗且() { }
+	private Vector3 丂丗丙世丒丒丛丈丘() { }
 
-	private bool 丅世丗世且丅与丘丕(与七丗丐丛丅万丛丌 下丑丞丛丛丏世丐丆) { }
+	private void 丄丙丛丄丆丕丟下丒(Vector3 丞丟丙丅下万丒丙七) { }
 
-	private void 丆世万一丞丏丑业下(List<ValueTuple`2<与七丗丐丛丅万丛丌, Single>> 三七丗丄世七与丈丅) { }
+	private bool 丄丞与下丙丘与不丗(丄丈上丞丑丅丘与东 上世业且丁丝且丆丘) { }
 
-	internal void 万丁丗专业丅专业下() { }
+	internal void 丅丞丛丈且七丐丈专(丄丈上丞丑丅丘与东 丞丟丙丅下万丒丙七) { }
 
-	internal void 万万丄丘三丟丒下丙(与七丗丐丛丅万丛丌 丞丟丟上七丗不下丐) { }
+	internal 丄丈上丞丑丅丘与东 万丁与丁世东丄世丂() { }
 
-	private void 上与丒丄且丟丛丐与(List<与七丗丐丛丅万丛丌> 三七丗丄世七与丈丅) { }
+	[IteratorStateMachine(typeof(业丞丐丟丘专七丕三))]
+	private IEnumerator 丈与丑丙丕且下丘一() { }
 
-	private Vector3 丏业丛丏且丘且丅丙() { }
+	internal Vector3 上七丛丏丐丐丈丅丟() { }
 
-	[IteratorStateMachine(typeof(不东与丁专丌丞业丟))]
-	private IEnumerator 且丌丘丛上丝上丘业() { }
+	[IteratorStateMachine(typeof(丑丌丒丘丅丞丄丘丟))]
+	private IEnumerator 下一丒与丈丅丌丁丙() { }
 
-	internal void 世丁丏丘一且丕丂丅(bool 丂东丁丝丝丞世丕一) { }
+	internal void 不下丏丌万丛丒且丟(丄丈上丞丑丅丘与东 上世业且丁丝且丆丘) { }
 
-	internal void 世丁丏丘一且丕丂丅(与七丗丐丛丅万丛丌 下丑丞丛丛丏世丐丆) { }
+	internal void 不下丏丌万丛丒且丟(bool 万丛丟丅与丏与丆丞) { }
 
-	internal bool 业丏丏七业且丞丗丝() { }
+	internal void 丐丆丄丏丂丄丌丞七() { }
 
-	private Ray 丛且且世丑丈丗丕不(Vector3 世丝丛与且三上丕丝) { }
+	private void 且丆丄丂丛丂丘丁丅(List<丄丈上丞丑丅丘与东> 世丑万丕业丘七丒世) { }
 
-	private void 丛丙万一东丈丘与专(Vector3 丞丟丟上七丗不下丐) { }
+	private void 且丑与下丕丝丟丘丆(List<ValueTuple`2<丄丈上丞丑丅丘与东, Single>> 世丑万丕业丘七丒世) { }
 
-	internal 与七丗丐丛丅万丛丌 东丆丏东丕七七丈且() { }
+	internal 丄丈上丞丑丅丘与东 丕业一丛下丝专专丂() { }
 
-	internal Vector3 丟专三丁不丛不丂专() { }
+	internal bool 丙三丅且丕丗万丑丐() { }
 
-	[IteratorStateMachine(typeof(万上业丞下丙不丟丟))]
-	private IEnumerator 丟世专丙七丁丆且丐() { }
+	private Ray 丛不且丑丅不专东丛(Vector3 丂万丑丑不丛丄丗丟) { }
 
 }

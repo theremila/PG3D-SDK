@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "_toggleCommon"sv, "private UIToggle _toggleCommon; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "_toggleHight"sv, "private UIToggle _toggleHight; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "_toggleLow"sv, "private UIToggle _toggleLow; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "丕丙丄丙业丏丆丗丝"sv, "private 三丂三丈丛东丛七丑 丕丙丄丙业丏丆丗丝; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "丘下丙丁业丁丅且下"sv, "private 丁丏丂下丗丞上丛三 丘下丙丁业丁丅且下; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "FortCraftCameraSettings"sv, "public FortCraftCameraSettings() { }"sv, ""sv, 13, -1},
     {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "七上丅丛丌丄丁上丈"sv, "private void 七上丅丛丌丄丁上丈() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丕世七丆丘丞万丟丛"sv, "private void 丕世七丆丘丞万丟丛() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丛丏三一丑丘一丆丐"sv, "private void 丛丏三一丑丘一丆丐(三丂三丈丛东丛七丑 丏丘丒丕丌丅与丒丙) { }"sv, ""sv, 23, -1},
-    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丛丑万业丑东一东丏"sv, "private void 丛丑万业丑东一东丏() { }"sv, ""sv, 25, -1},
+    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丂丞万七业三一三丒"sv, "private void 丂丞万七业三一三丒() { }"sv, ""sv, 19, -1},
+    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丌丒丝万与丂丐丅丆"sv, "private void 丌丒丝万与丂丐丅丆() { }"sv, ""sv, 21, -1},
+    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "东业丝丐丑不三且丅"sv, "private void 东业丝丐丑不三且丅(丁丏丂下丗丞上丛三 丘丈三丑丆不业丅丒) { }"sv, ""sv, 23, -1},
+    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丞丆丗丝丑万丒丂世"sv, "private void 丞丆丗丝丑万丒丂世() { }"sv, ""sv, 25, -1},
 }};
 }

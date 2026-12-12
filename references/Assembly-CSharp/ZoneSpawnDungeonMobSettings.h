@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/ZoneSpawnDungeonMobS
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ZoneSpawnDungeonMobSettings"sv, "internal class ZoneSpawnDungeonMobSettings : MonoBehaviour"sv, ""sv, 3, -1},
     {"ZoneSpawnDungeonMobSettings"sv, "field"sv, "nameZone"sv, "public string nameZone; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ZoneSpawnDungeonMobSettings"sv, "field"sv, "typeSpawn"sv, "public 上七丞丘业不丙世不 typeSpawn; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"ZoneSpawnDungeonMobSettings"sv, "field"sv, "typeSpawn"sv, "public 丅下下丛丂世丗丄丈 typeSpawn; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ZoneSpawnDungeonMobSettings"sv, "field"sv, "maxSpawnFlask"sv, "public int maxSpawnFlask; //Field offset: 0x2C"sv, ""sv, 7, 44},
     {"ZoneSpawnDungeonMobSettings"sv, "field"sv, "listPointSpawn"sv, "public List<DungeonSpawnSettings> listPointSpawn; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"ZoneSpawnDungeonMobSettings"sv, "method"sv, "ZoneSpawnDungeonMobSettings"sv, "public ZoneSpawnDungeonMobSettings() { }"sv, ""sv, 10, -1},

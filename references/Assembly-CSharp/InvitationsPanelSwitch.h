@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"InvitationsPanelSwitch"sv, "field"sv, "anotherToggles"sv, "public GameObject[] anotherToggles; //Field offset: 0x60"sv, ""sv, 14, 96},
     {"InvitationsPanelSwitch"sv, "method"sv, "InvitationsPanelSwitch"sv, "public InvitationsPanelSwitch() { }"sv, ""sv, 16, -1},
     {"InvitationsPanelSwitch"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 18, -1},
-    {"InvitationsPanelSwitch"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 专丄丟丂丂丐丟七丞) { }"sv, ""sv, 20, -1},
+    {"InvitationsPanelSwitch"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 七丄丗专丄三三丐丈) { }"sv, ""sv, 20, -1},
 }};
 }

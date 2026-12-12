@@ -1,8 +1,8 @@
 //Type is in global namespace
 
-internal sealed class CardRouletteBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class CardRouletteBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
-	internal static CardRouletteBanner 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static CardRouletteBanner 丑一三丏不丞上丅万; //Field offset: 0x0
 	[SerializeField]
 	private CardRouletteMainView rouletteView; //Field offset: 0x1A8
 	[SerializeField]
@@ -30,6 +30,6 @@ internal sealed class CardRouletteBanner : BannerWindowWithBack, 三一丈七东
 
 	public override void TurnOn() { }
 
-	private void 七上丆丂丏丈不与丕() { }
+	private void 丟丅三丘丁与丘不丘() { }
 
 }

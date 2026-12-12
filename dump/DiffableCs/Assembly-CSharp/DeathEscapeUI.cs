@@ -2,8 +2,8 @@
 
 public class DeathEscapeUI : MonoBehaviour
 {
-	private static readonly StringBuilder 丝丛七世下丞丏丅与; //Field offset: 0x0
-	private static KeyValuePair<Int32, String> 丂丆东与丒与丛三与; //Field offset: 0x8
+	private static readonly StringBuilder 七世丄七丄业丞丟丘; //Field offset: 0x0
+	private static KeyValuePair<Int32, String> 丘丘与七丒且丛丂与; //Field offset: 0x8
 	public GameObject container; //Field offset: 0x20
 	public UILabel timeLabel; //Field offset: 0x28
 	public UILabel bestTimeLabel; //Field offset: 0x30
@@ -13,7 +13,7 @@ public class DeathEscapeUI : MonoBehaviour
 	public UIButton saveCheckpointButton; //Field offset: 0x50
 	public UILabel labelFreeSave; //Field offset: 0x58
 	public UILabel labelSavePrice; //Field offset: 0x60
-	private bool 丂与丄一丑且七丐丙; //Field offset: 0x68
+	private bool 上丅丟丝东专丛与业; //Field offset: 0x68
 
 	private static DeathEscapeUI() { }
 
@@ -27,12 +27,12 @@ public class DeathEscapeUI : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丆丄丛丅下丌不丁下() { }
+	private void 丛万丌且万丛丕丟与() { }
 
-	internal static string 丛且丄丅丁丝丗丅丟(float 丕专丅丆不丑丆三丑) { }
+	private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
-	internal static string 丛且丄丅丁丝丗丅丟(int 上万上丏丁丝丆丏丏) { }
+	internal static string 丝丙丛丂丐万丐丐丑(float 丌万世上不丏与丄丟) { }
 
-	private void 丟丕丆丑与专七丌丝(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	internal static string 丝丙丛丂丐万丐丐丑(int 丐与丕一丄丙上丈丒) { }
 
 }

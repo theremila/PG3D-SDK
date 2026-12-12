@@ -3,8 +3,8 @@
 public class PetWheelRotator : MonoBehaviour
 {
 	public float coef; //Field offset: 0x20
-	private Vector3 一丁丅丐丁万七丗七; //Field offset: 0x24
-	private Transform 丄下万丗世丑丐世丟; //Field offset: 0x30
+	private Vector3 丏下丘丏丆丙丒专丄; //Field offset: 0x24
+	private Transform 丅丈业丐专丝三丆下; //Field offset: 0x30
 
 	public PetWheelRotator() { }
 

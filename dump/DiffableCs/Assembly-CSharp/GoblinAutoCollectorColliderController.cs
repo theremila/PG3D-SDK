@@ -15,6 +15,6 @@ internal sealed class GoblinAutoCollectorColliderController : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丂丌丈丄一丏丐丌丝() { }
+	private void 丏丄与丁丒丕丆丐丑() { }
 
 }

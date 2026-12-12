@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"TemplateEventViewComonentComicsBanners"sv, "method"sv, "TemplateEventViewComonentComicsBanners"sv, "public TemplateEventViewComonentComicsBanners() { }"sv, ""sv, 10, -1},
     {"TemplateEventViewComonentComicsBanners"sv, "method"sv, "U_HideComics"sv, "public void U_HideComics() { }"sv, ""sv, 12, -1},
     {"TemplateEventViewComonentComicsBanners"sv, "method"sv, "U_ShowComics"sv, "public void U_ShowComics() { }"sv, ""sv, 14, -1},
-    {"TemplateEventViewComonentComicsBanners"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, 与丗且七丌一丐丗丅 上世丆一丞丘丛丏丆) { }"sv, ""sv, 16, -1},
+    {"TemplateEventViewComonentComicsBanners"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }"sv, ""sv, 16, -1},
 }};
 }

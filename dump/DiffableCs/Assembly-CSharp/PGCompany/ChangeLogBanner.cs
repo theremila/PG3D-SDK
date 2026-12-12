@@ -6,8 +6,8 @@ internal sealed class ChangeLogBanner : BannerWindowWithBack
 	private ChangeLogView _view; //Field offset: 0x1A8
 	[SerializeField]
 	private UIScrollView _scrollViewHelper; //Field offset: 0x1B0
-	private long 丕丒丄东一丈丒专丞; //Field offset: 0x1B8
-	private 丟丑业上下丟下丗丘 丑丝丈下下下丁丗丒; //Field offset: 0x1C0
+	private long 丞丐丁且三丞丐一业; //Field offset: 0x1B8
+	private 丟专丂丌专丄丕七丁 丛丗丝丌丒专丘丏丂; //Field offset: 0x1C0
 
 	public ChangeLogBanner() { }
 

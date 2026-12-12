@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"NetworkInterpolatedTransform"sv, "field"sv, "isStartAngel"sv, "public bool isStartAngel; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"NetworkInterpolatedTransform"sv, "field"sv, "correctPlayerPos"sv, "public Vector3 correctPlayerPos; //Field offset: 0x2C"sv, ""sv, 8, 44},
     {"NetworkInterpolatedTransform"sv, "field"sv, "correctPlayerRot"sv, "public Quaternion correctPlayerRot; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"NetworkInterpolatedTransform"sv, "field"sv, "上万业丄业丝万丐丈"sv, "private Transform 上万业丄业丝万丐丈; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"NetworkInterpolatedTransform"sv, "field"sv, "丙业丝业专丂且与一"sv, "private Transform 丙业丝业专丂且与一; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"NetworkInterpolatedTransform"sv, "method"sv, "NetworkInterpolatedTransform"sv, "public NetworkInterpolatedTransform() { }"sv, ""sv, 12, -1},
     {"NetworkInterpolatedTransform"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"NetworkInterpolatedTransform"sv, "method"sv, "StartAngel"sv, "public void StartAngel() { }"sv, ""sv, 16, -1},

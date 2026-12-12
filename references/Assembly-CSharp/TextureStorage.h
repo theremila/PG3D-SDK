@@ -24,8 +24,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"TextureStorage.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 240"sv, ""sv, 30, -1},
     {"TextureStorage"sv, "method"sv, "TextureStorage"sv, "public TextureStorage() { }"sv, ""sv, 33, -1},
     {"TextureStorage"sv, "method"sv, "get_Instance"sv, "internal static TextureStorage get_Instance() { }"sv, ""sv, 35, -1},
-    {"TextureStorage"sv, "method"sv, "一丗且丟丗且丁丌丕"sv, "internal static bool 一丗且丟丗且丁丌丕(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 37, -1},
-    {"TextureStorage"sv, "method"sv, "与与万不丏丗丘丏东"sv, "internal static Texture 与与万不丏丗丘丏东(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 39, -1},
-    {"TextureStorage"sv, "method"sv, "丑上丈丟专丏丑且且"sv, "public void 丑上丈丟专丏丑且且() { }"sv, ""sv, 41, -1},
+    {"TextureStorage"sv, "method"sv, "一丘丁丝丗不丅丟丙"sv, "internal static Texture 一丘丁丝丗不丅丟丙(string 丞七专万丞丐一三丒) { }"sv, ""sv, 37, -1},
+    {"TextureStorage"sv, "method"sv, "丂丝业丁丝丞丌上丗"sv, "internal static bool 丂丝业丁丝丞丌上丗(string 丞七专万丞丐一三丒) { }"sv, ""sv, 39, -1},
+    {"TextureStorage"sv, "method"sv, "丞丞与下与东世下下"sv, "public void 丞丞与下与东世下下() { }"sv, ""sv, 41, -1},
 }};
 }

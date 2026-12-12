@@ -10,8 +10,8 @@ internal sealed class GMHTournamentSelectMapView : PGBehaviour
 	private WidgetLayout layout; //Field offset: 0x60
 	[SerializeField]
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x68
-	private 丁丕世丗丏一丞上丌 丛丕丏丗与丗下世与; //Field offset: 0x70
-	private readonly List<GMHTournamentMapView> 丝东丗专丄专三丄丏; //Field offset: 0x78
+	private 上下丏丁且丏且丆丅 丂与丏丙东丈一丛丗; //Field offset: 0x70
+	private readonly List<GMHTournamentMapView> 丙丕不丅丆丏上丌丏; //Field offset: 0x78
 
 	public GMHTournamentSelectMapView() { }
 
@@ -23,15 +23,15 @@ internal sealed class GMHTournamentSelectMapView : PGBehaviour
 
 	private void OnSelect() { }
 
-	internal void 上业万丘丆业丑丝丝(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }
+	internal void 丂三丁丗丘丛与下丁(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }
 
-	private void 下丒与丘丄丄丟丅丘(SceneInfo 与丙丄丄万专丈丄丅) { }
+	private void 丐且世万丏世丘一丌() { }
 
-	private void 专丛与丝七东丛不一() { }
+	private void 专丞丁东与专不丄丏() { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	private void 丕专丝丏丒丝一丁丌(SceneInfo 丐东丕且东丑万丑丆) { }
 
 	[CompilerGenerated]
-	private bool 业丝专丌丈丂丏不不(GMHTournamentMapView 丈丞丗丞丞丂世丆丒) { }
+	private bool 丟丑不丕丙丌业丐东(GMHTournamentMapView 丛丟丆丅丆丞丟丗丁) { }
 
 }

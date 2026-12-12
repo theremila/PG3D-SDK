@@ -3,7 +3,7 @@
 internal class DamageableObjectHealthUI : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丑丌丑万世丈三七丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄上万不丘专丆且丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class DamageableObjectHealthUI : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑丌丑万世丈三七丞(int <>1__state) { }
+		public 丄上万不丘专丆且丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +40,45 @@ internal class DamageableObjectHealthUI : MonoBehaviour
 
 	}
 
-	public class 丗世世专丑丏与与不
+	[CompilerGenerated]
+	private sealed class 丑东丙万三丗丟丙丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public DamageableObjectHealthUI <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丑东丙万三丗丟丙丕(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	public class 丛一世丟丑丐丏丙专
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -53,90 +91,52 @@ internal class DamageableObjectHealthUI : MonoBehaviour
 
 			public <>c() { }
 
-			internal float 丗一上专丟丒丆丞万() { }
+			internal float 与丐一一丆与丁丟下() { }
 
-			internal float 业丟丄丕丏丈上下世() { }
+			internal float 丝丘东丘丛东与丗东() { }
 
 		}
 
-		private readonly Func<Single> 七业东丛一与业丝不; //Field offset: 0x10
-		private readonly Func<Single> 上丅丘丂不丆丁业一; //Field offset: 0x18
+		private readonly Func<Single> 专丏丑专与世不世世; //Field offset: 0x10
+		private readonly Func<Single> 丏丁丌世丑一丒丆丈; //Field offset: 0x18
 
-		public float 丂不上不丛丛丂上丏
+		public float 下丛丐万三丏丑丏丝
 		{
 			 get { } //Length: 37
 		}
 
-		public float 丄丙丗丅丟三丛丏丄
+		public float 东七丑下一且三专丒
 		{
 			 get { } //Length: 37
 		}
 
-		public 丗世世专丑丏与与不(Func<Single> 丅不丆丘丒丌丘丆丙, Func<Single> 丐丟丂上东下上丐业) { }
+		public 丛一世丟丑丐丏丙专(Func<Single> 丘丏七丞世丕且丄丂, Func<Single> 一七丛丗世丙东丘上) { }
 
-		public float 丑上丝专不丑丑七丙() { }
+		public float 上专与丏丏七与丄上() { }
 
-		public float 丑丝丟三丛丗业丏丟() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丙不一丈下丅万丙 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public DamageableObjectHealthUI <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丙丙不一丈下丅万丙(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		public float 丟丒丕世不丏业丘丗() { }
 
 	}
 
-	private DamageableObject 丌下与七丑且世上丛; //Field offset: 0x20
+	private DamageableObject 丌且一丙七丞三业世; //Field offset: 0x20
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private float _currentScale; //Field offset: 0x28
-	private float 业丟专东丝世丏丏丒; //Field offset: 0x2C
+	private float 丒且下不丙丄丝丟丈; //Field offset: 0x2C
 	[SerializeField]
 	private GameObject _frame; //Field offset: 0x30
 	[SerializeField]
 	private Transform _healthBar; //Field offset: 0x38
-	private float 一丐丌业丗万丅下丅; //Field offset: 0x40
+	private float 上一丁世丘丕丆丑丝; //Field offset: 0x40
 
 	public DamageableObjectHealthUI() { }
 
-	[IteratorStateMachine(typeof(丙丙不一丈下丅万丙))]
+	[IteratorStateMachine(typeof(丄上万不丘专丆且丆))]
 	private IEnumerator Start() { }
 
-	internal void 一丁丐丞不丄丆丅东(DamageableObject 丗丕丐且丝丅丘丗世) { }
+	internal void 丌世丐丏丌丌且丆不(DamageableObject 丙丛世三万丅且不上) { }
 
-	[IteratorStateMachine(typeof(丑丌丑万世丈三七丞))]
-	private IEnumerator 丁东三丄丙丑且丈丏() { }
+	[IteratorStateMachine(typeof(丑东丙万三丗丟丙丕))]
+	private IEnumerator 世丞丈丞丞丈丕丘丟() { }
 
 }

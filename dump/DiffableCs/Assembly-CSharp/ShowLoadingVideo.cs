@@ -3,7 +3,48 @@
 internal class ShowLoadingVideo : ShowTeaser
 {
 	[CompilerGenerated]
-	private sealed class 万丟万丁万丛丛丌丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万三丟丏丞三东丂下 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public ShowLoadingVideo <>4__this; //Field offset: 0x20
+		private long <lastFrame>5__2; //Field offset: 0x28
+		private float <lastProgressTime>5__3; //Field offset: 0x30
+		private float <lastCheckTime>5__4; //Field offset: 0x34
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 万三丟丏丞三东丂下(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 且丏一上丒业丏一专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +64,7 @@ internal class ShowLoadingVideo : ShowTeaser
 		}
 
 		[DebuggerHidden]
-		public 万丟万丁万丛丛丌丘(int <>1__state) { }
+		public 且丏一上丒业丏一专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +83,7 @@ internal class ShowLoadingVideo : ShowTeaser
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丁丆一丕丒下与丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丂与一丐丙业七丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -65,7 +106,7 @@ internal class ShowLoadingVideo : ShowTeaser
 		}
 
 		[DebuggerHidden]
-		public 上丁丆一丕丒下与丑(int <>1__state) { }
+		public 丟丂与一丐丙业七丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -83,75 +124,34 @@ internal class ShowLoadingVideo : ShowTeaser
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 与丙丞丒丞丏专业丙 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public ShowLoadingVideo <>4__this; //Field offset: 0x20
-		private long <lastFrame>5__2; //Field offset: 0x28
-		private float <lastProgressTime>5__3; //Field offset: 0x30
-		private float <lastCheckTime>5__4; //Field offset: 0x34
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 与丙丞丒丞丏专业丙(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal const string 丌丒丂丞丏丒丁三三; //Field offset: 0x0
-	private const float 丂丝丌丆丙万丄七丝; //Field offset: 0x0
-	private const float 丆丂东三丛七丁一丂; //Field offset: 0x0
-	private const float 丅丙丝一丞东万七万; //Field offset: 0x0
-	private const float 一丏不与不世丆且丝; //Field offset: 0x0
-	private const int 丄东不且与下丐下且; //Field offset: 0x0
-	private static ShowLoadingVideo 丟与丏业与三丒丏丐; //Field offset: 0x0
-	internal static bool 丕业一东丘丆一一丘; //Field offset: 0x8
+	internal const string 丅业下丂与与丞世丐; //Field offset: 0x0
+	private const float 丏丟丝且业丑万丅丟; //Field offset: 0x0
+	private const float 万东丈丄七丞丒东丂; //Field offset: 0x0
+	private const float 丅丌丌丄不丌丅丂三; //Field offset: 0x0
+	private const float 三丁丕丝丈丒丛丂丛; //Field offset: 0x0
+	private const int 丘东丄丅且上与丆丈; //Field offset: 0x0
+	private static ShowLoadingVideo 与丛丐丂丏与丒丈丙; //Field offset: 0x0
+	internal static bool 丄与丂丞丆丛丞丕且; //Field offset: 0x8
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0x88
-	private bool 丝丆不东上丆丘不丘; //Field offset: 0x90
-	private bool 丆丒三不且且丂丏三; //Field offset: 0x91
-	private bool 丛丞下丝丒丟世上丞; //Field offset: 0x92
-	private int 丁万丛上丈三丏三丆; //Field offset: 0x94
+	private bool 丑东不丄丅丏与业丂; //Field offset: 0x90
+	private bool 世丞丅万丂与丐上丌; //Field offset: 0x91
+	private bool 丄丙丄专丕且东丌三; //Field offset: 0x92
+	private int 下丘丕一丑七丆丅七; //Field offset: 0x94
 	[SerializeField]
 	private LoadingVideoProgressView _progressView; //Field offset: 0x98
 
-	protected virtual string 丌丝丘丝丏丒且丞丑
-	{
-		 get { } //Length: 44
-	}
-
-	internal static bool 专丘丐丁不丘不丟丄
+	internal static bool 丑丐一丗丅一丅丛丄
 	{
 		internal get { } //Length: 102
 	}
 
-	protected virtual string 丕上丞丌丐丐丝丝丐
+	protected virtual string 丝七丝世与丟丒丟丁
+	{
+		 get { } //Length: 44
+	}
+
+	protected virtual string 丟丒业上丄丄丗丒丂
 	{
 		 get { } //Length: 44
 	}
@@ -160,31 +160,31 @@ internal class ShowLoadingVideo : ShowTeaser
 
 	protected virtual void OnDestroy() { }
 
-	protected virtual string 丁且丏三丙丝丂丂专() { }
+	internal static bool 丁不丏丅丄丙丄丆下() { }
 
-	private void 丄业丑世一不丛且专() { }
+	[IteratorStateMachine(typeof(丟丂与一丐丙业七丏))]
+	protected virtual IEnumerator 丂三丁丗丘丛与下丁() { }
 
-	private void 丆与七丄丂世与七七(VideoPlayer 与七万丘且上丅丘丌, string 七丗不下丒七七业丐) { }
+	private void 丄丈专下不丅丙业七(bool 三丂丆丐丌丛东丆与) { }
 
-	protected virtual bool 万丝七且丕下丗丞丘() { }
+	private void 丆丅不世不丑丈丗上() { }
 
-	[IteratorStateMachine(typeof(上丁丆一丕丒下与丑))]
-	protected virtual IEnumerator 上业万丘丆业丑丝丝() { }
+	protected virtual string 万下丂专丟丞不不下() { }
 
-	[IteratorStateMachine(typeof(与丙丞丒丞丏专业丙))]
-	private IEnumerator 不丒丒丂万丆丝业且() { }
+	private void 万丕业丐丟不丘丝东() { }
 
-	protected virtual void 丏丞丌丕丘丌丕丁丝(GameObject 下万丝丛业丁一丕丁) { }
+	[IteratorStateMachine(typeof(万三丟丏丞三东丂下))]
+	private IEnumerator 丏世丐丌丁丞丘丘世() { }
 
-	internal static bool 且七丛丆丆丕丑且丘() { }
+	protected virtual void 丐专三三丏且东万丟(GameObject 上业三三专丝世业世) { }
 
-	[IteratorStateMachine(typeof(万丟万丁万丛丛丌丘))]
-	private IEnumerator 丕专不且与丙上丐丄() { }
+	protected virtual string 丐且万且丟丗一丁一() { }
 
-	private void 世七丟且一且业丑丝() { }
+	private void 丗一丄上专万丗丞世(VideoPlayer 丕万世丒专丄业不丝, string 丟东东丟丗丛丝世丐) { }
 
-	private void 东不东丒丅丕业东丒(bool 丑丏丝业丈丂一丙上) { }
+	[IteratorStateMachine(typeof(且丏一上丒业丏一专))]
+	private IEnumerator 丗七丘丏丝不东丒不() { }
 
-	protected virtual string 丝丆丛丌丅丁专丙丂() { }
+	protected virtual bool 丟丛丗丟丛业专七与() { }
 
 }

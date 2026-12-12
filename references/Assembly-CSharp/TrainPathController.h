@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"TrainPathController"sv, "field"sv, "startPath"sv, "public TramPath startPath; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"TrainPathController"sv, "field"sv, "allPath"sv, "public List<TramPath> allPath; //Field offset: 0x28"sv, "[HideInInspector]"sv, 7, 40},
     {"TrainPathController"sv, "field"sv, "checkpoints"sv, "public List<TramPath> checkpoints; //Field offset: 0x30"sv, "[HideInInspector]"sv, 9, 48},
-    {"TrainPathController"sv, "field"sv, "丏丕丕万且丕一丟丛"sv, "private float 丏丕丕万且丕一丟丛; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"TrainPathController"sv, "field"sv, "丌丘丁且上丐丈三丁"sv, "private float 丌丘丁且上丐丈三丁; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"TrainPathController"sv, "method"sv, "TrainPathController"sv, "public TrainPathController() { }"sv, ""sv, 12, -1},
     {"TrainPathController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"TrainPathController"sv, "method"sv, "GetCheckpointsProgressFor"sv, "public 万丗丐业丝丞丕且且 GetCheckpointsProgressFor(float 业丟丛一与七东丈丆) { }"sv, ""sv, 16, -1},
-    {"TrainPathController"sv, "method"sv, "GetDistanceProgressFor"sv, "public float GetDistanceProgressFor(float 丈丟丌丞丕丛东丛丄) { }"sv, ""sv, 18, -1},
-    {"TrainPathController"sv, "method"sv, "GetPathByIndex"sv, "public TramPath GetPathByIndex(int 丏丛七专三丕丆世一) { }"sv, ""sv, 20, -1},
+    {"TrainPathController"sv, "method"sv, "GetCheckpointsProgressFor"sv, "public 丏丏丒丘丙丞下万下 GetCheckpointsProgressFor(float 世丄万丂业丒丆丝专) { }"sv, ""sv, 16, -1},
+    {"TrainPathController"sv, "method"sv, "GetDistanceProgressFor"sv, "public float GetDistanceProgressFor(float 丈丞上万丈丁东专丐) { }"sv, ""sv, 18, -1},
+    {"TrainPathController"sv, "method"sv, "GetPathByIndex"sv, "public TramPath GetPathByIndex(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 20, -1},
     {"TrainPathController"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 22, -1},
-    {"TrainPathController"sv, "method"sv, "丌业万丁丅不丑业世"sv, "private void 丌业万丁丅不丑业世(int 丏丛七专三丕丆世一) { }"sv, ""sv, 24, -1},
+    {"TrainPathController"sv, "method"sv, "万且丐丂丙业丅丈下"sv, "private void 万且丐丂丙业丅丈下(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 24, -1},
 }};
 }

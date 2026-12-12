@@ -6,29 +6,29 @@ internal sealed class ItemExpiryController : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丏丅东业丒三万丄, Int64> <>9__22_0; //Field offset: 0x8
+		public static Func<且与丄丕业七丝业丌, Int64> <>9__22_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal long 丌万丁世丘丘不业丕(上丏丅东业丒三万丄 x) { }
+		internal long 丂与下丟丟一丅丝丄(且与丄丕业七丝业丌 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丗丏丙业丅万丁丛
+	private sealed class 丌丙丌丌丄业丛丞丕
 	{
 		public long minExpireTime; //Field offset: 0x10
 
-		public 丅丗丏丙业丅万丁丛() { }
+		public 丌丙丌丌丄业丛丞丕() { }
 
-		internal bool 一丐世丌与丅丒丝丕(上丏丅东业丒三万丄 x) { }
+		internal bool 丒丈万丟丛且三丂丄(且与丄丕业七丝业丌 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘一丘下丝三丆且万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丁丏不丈丅上七丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -48,7 +48,7 @@ internal sealed class ItemExpiryController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丘一丘下丝三丆且万(int <>1__state) { }
+		public 丝丁丏不丈丅上七丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -67,7 +67,7 @@ internal sealed class ItemExpiryController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝不专丘三丑上世丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丘与丐业世丑丏丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -86,7 +86,7 @@ internal sealed class ItemExpiryController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝不专丘三丑上世丂(int <>1__state) { }
+		public 丟丘与丐业世丑丏丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -105,25 +105,17 @@ internal sealed class ItemExpiryController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 七丅丈不丐丆东丆丄; //Field offset: 0x0
+	private static Action 丕上丟业丕丄丆丅三; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<List`1<上丏丅东业丒三万丄>> 业万专与丐丅三丆丑; //Field offset: 0x8
-	private static ItemExpiryController 丑丝丈下下下丁丗丒; //Field offset: 0x10
-	private List<上丏丅东业丒三万丄> 丌业丗且丈丅上东丅; //Field offset: 0x50
+	private static Action<List`1<且与丄丕业七丝业丌>> 丌丅上东与丏不丒丘; //Field offset: 0x8
+	private static ItemExpiryController 丛丗丝丌丒专丘丏丂; //Field offset: 0x10
+	private List<且与丄丕业七丝业丌> 业一东东丙上丌上上; //Field offset: 0x50
 	[CompilerGenerated]
-	private GoblinAutoCollectorController <丏不三七专七下丆一>k__BackingField; //Field offset: 0x58
-	private Coroutine 丞丌七丙且丁丕丞丈; //Field offset: 0x60
-	private Coroutine 丒丏丗丒丘丑丝丂丛; //Field offset: 0x68
+	private GoblinAutoCollectorController <丏与一且丛丞丟业丂>k__BackingField; //Field offset: 0x58
+	private Coroutine 一丝丅丝与丕丞丏丘; //Field offset: 0x60
+	private Coroutine 丂下丅丟丛丝丂丘丄; //Field offset: 0x68
 
-	internal static event Action 七丅丈不丐丆东丆丄
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 238
-		[CompilerGenerated]
-		internal remove { } //Length: 238
-	}
-
-	internal static event Action<List`1<上丏丅东业丒三万丄>> 业万专与丐丅三丆丑
+	internal static event Action<List`1<且与丄丕业七丝业丌>> 丌丅上东与丏不丒丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -131,17 +123,25 @@ internal sealed class ItemExpiryController : PGBehaviour
 		internal remove { } //Length: 261
 	}
 
-	internal GoblinAutoCollectorController 丄丐丂丙万东丏丄丂
+	internal static event Action 丕上丟业丕丄丆丅三
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 238
+		[CompilerGenerated]
+		internal remove { } //Length: 238
+	}
+
+	internal static ItemExpiryController 丑一三丏不丞上丅万
+	{
+		internal get { } //Length: 340
+	}
+
+	internal GoblinAutoCollectorController 丕东丅丞丞万丆东世
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
-	}
-
-	internal static ItemExpiryController 丒丘丆丒丟丕万东东
-	{
-		internal get { } //Length: 340
 	}
 
 	private static ItemExpiryController() { }
@@ -153,37 +153,37 @@ internal sealed class ItemExpiryController : PGBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	internal static void 一丘七丏丗不丙上与(Action<List`1<上丏丅东业丒三万丄>> 丞丟丟上七丗不下丐) { }
+	private void 丂丝丌丆三东丗七与(GoblinAutoCollectorController 丞丟丙丅下万丒丙七) { }
 
-	private void 丂七业万丛丁丆丝丅() { }
+	private void 七与丅丟丂丗东丝业() { }
 
-	[CompilerGenerated]
-	private void 丄东不万丕丟丟且丌(GoblinAutoCollectorController 丞丟丟上七丗不下丐) { }
-
-	private void 与丅丟丞丝丄丆世丙(List<上丏丅东业丒三万丄> 丄丂与丏且不丗丂丙) { }
-
-	private void 丏丈丙丐丑丆与丒与() { }
-
-	internal static ItemExpiryController 丑下与丕一丈丅丁丛() { }
+	private void 丄丂七世丝丈业丄且() { }
 
 	[CompilerGenerated]
-	internal static void 丑与丅不专一丕丅一(Action<List`1<上丏丅东业丒三万丄>> 丞丟丟上七丗不下丐) { }
+	internal static void 丆丁一丝丘丁丂丒丌(Action<List`1<且与丄丕业七丝业丌>> 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(丘一丘下丝三丆且万))]
-	private IEnumerator 丗丒丆丅丒七一万丙(float 丘三丘万丐与丐丂丗) { }
+	private void 丌丂一业上丌丌丛丞(List<且与丄丕业七丝业丌> 世下世丄专丈与丑世) { }
 
-	[IteratorStateMachine(typeof(丝不专丘三丑上世丂))]
-	private IEnumerator 丗丒丆丅丒七一万丙() { }
+	internal static ItemExpiryController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	internal GoblinAutoCollectorController 丘一丂丟丒丗丅丙与() { }
+	internal static void 丐三专丒丌一与与世(Action 丞丟丙丅下万丒丙七) { }
+
+	[IteratorStateMachine(typeof(丝丁丏不丈丅上七丆))]
+	private IEnumerator 丑丂丞上三且丞丟丕(float 丝三丘丂丛丙专丛丏) { }
+
+	[IteratorStateMachine(typeof(丟丘与丐业世丑丏丙))]
+	private IEnumerator 丑丂丞上三且丞丟丕() { }
 
 	[CompilerGenerated]
-	internal static void 丘丄下丞专丁七世丝(Action 丞丟丟上七丗不下丐) { }
+	internal GoblinAutoCollectorController 丗丙专专一丏丄丅丞() { }
 
 	[CompilerGenerated]
-	internal static void 丘与丐丛丁丅丘丏丑(Action 丞丟丟上七丗不下丐) { }
+	internal static void 世丆丝上万丏不丞丒(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丞丏丄丆一丁万丗丌(专三业七丟下丟丗丐 三丘世丂七丞业丐丆) { }
+	private void 丘丙丏万丛丗丘丒下(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
+
+	[CompilerGenerated]
+	internal static void 东业丌丐丕丑丗业七(Action<List`1<且与丄丕业七丝业丌>> 丞丟丙丅下万丒丙七) { }
 
 }

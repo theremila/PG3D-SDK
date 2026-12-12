@@ -2,11 +2,11 @@
 
 internal class VeteranLootBoxUI : LootBoxUI
 {
-	private static VeteranLootBoxUI 世丁丗七丘且丂丟七; //Field offset: 0x0
+	private static VeteranLootBoxUI 丅丑丂下丐丞且丞丒; //Field offset: 0x0
 	[SerializeField]
 	private List<Camera> _3dCameras; //Field offset: 0xE8
 
-	internal static bool 丈丛丟丗七丑丏丐丘
+	internal static bool 下丌丅东丑丁东世与
 	{
 		internal get { } //Length: 102
 	}
@@ -17,8 +17,8 @@ internal class VeteranLootBoxUI : LootBoxUI
 
 	protected virtual void OnEnable() { }
 
-	internal void 上丘丁万丑丒丐丁业() { }
+	internal void 下丟丌世丑业七丘丂() { }
 
-	internal static bool 丒三丌丌丈一丏丂不() { }
+	internal static bool 丘丏丗与业丂丞丈丟() { }
 
 }

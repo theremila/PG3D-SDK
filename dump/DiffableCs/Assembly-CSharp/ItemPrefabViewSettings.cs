@@ -11,6 +11,6 @@ internal sealed class ItemPrefabViewSettings : PGBehaviour
 
 	public ItemPrefabViewSettings() { }
 
-	internal void 丛丌丅东下丛且丟丅() { }
+	internal void 丞丞丝且丌七丟丌丄() { }
 
 }

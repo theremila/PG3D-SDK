@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/HelicopterRotorDeadC
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "HelicopterRotorDeadCollider"sv, "internal class HelicopterRotorDeadCollider : DeadCollider"sv, ""sv, 3, -1},
     {"HelicopterRotorDeadCollider"sv, "field"sv, "engine"sv, "public HelicopterEngine engine; //Field offset: 0x28"sv, ""sv, 5, 40},
-    {"HelicopterRotorDeadCollider"sv, "property"sv, "丁上万丕丘七丄丝丕"sv, "internal bool 丁上万丕丘七丄丝丕"sv, ""sv, 7, -1},
-    {"HelicopterRotorDeadCollider.丁上万丕丘七丄丝丕"sv, "accessor"sv, "get"sv, "internal get { } //Length: 98"sv, ""sv, 9, -1},
+    {"HelicopterRotorDeadCollider"sv, "property"sv, "三丑丞丟万东丛丝丞"sv, "internal bool 三丑丞丟万东丛丝丞"sv, ""sv, 7, -1},
+    {"HelicopterRotorDeadCollider.三丑丞丟万东丛丝丞"sv, "accessor"sv, "get"sv, "internal get { } //Length: 98"sv, ""sv, 9, -1},
     {"HelicopterRotorDeadCollider"sv, "method"sv, "HelicopterRotorDeadCollider"sv, "public HelicopterRotorDeadCollider() { }"sv, ""sv, 12, -1},
     {"HelicopterRotorDeadCollider"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 14, -1},
-    {"HelicopterRotorDeadCollider"sv, "method"sv, "与丐世三丗丘丙丙丈"sv, "internal bool 与丐世三丗丘丙丙丈() { }"sv, ""sv, 16, -1},
+    {"HelicopterRotorDeadCollider"sv, "method"sv, "丂丞且丞专丅丄丁丛"sv, "internal bool 丂丞且丞专丅丄丁丛() { }"sv, ""sv, 16, -1},
 }};
 }

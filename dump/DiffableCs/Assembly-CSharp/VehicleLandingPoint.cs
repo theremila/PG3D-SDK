@@ -6,6 +6,6 @@ public class VehicleLandingPoint : MonoBehaviour
 
 	public VehicleLandingPoint() { }
 
-	public bool IsFree(BoxCollider 丞不丁丞丛东丐丛丙) { }
+	public bool IsFree(BoxCollider 丙丌丒丕丂丂丁丑东) { }
 
 }

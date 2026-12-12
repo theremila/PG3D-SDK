@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 丁丄丆不丘世与丑丌
+internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 丙七东上下世一万丐
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -14,101 +14,15 @@ internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 
 
 		public <>c() { }
 
-		internal Vector3 万东丌丆七且丄丞东(GameEventSetItemView v) { }
+		internal Vector3 丕与丒且丗丅三世不(GameEventSetItemView v) { }
 
-		internal void 丌丕丝不丞且专专丛() { }
+		internal void 丘丒丐丙丞丅东丁丗() { }
 
-		internal void 专一东丅三东丐专丞() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 七与丕丑丗七丑不一
-	{
-		public int containerId; //Field offset: 0x10
-
-		public 七与丕丑丗七丑不一() { }
-
-		internal bool 丟丒下专丌世万丌丘(GameEventItemContainer c) { }
+		internal void 业丛丂丝丏丐七上丄() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丄且丒且丗业丁东丘
-	{
-		public GameEventSetsViewChestContentTap <>4__this; //Field offset: 0x10
-		public int toContainer; //Field offset: 0x18
-		public Action onViewRewards; //Field offset: 0x20
-		public GameEventSetItemView spinToView; //Field offset: 0x28
-		public Action onComplete; //Field offset: 0x30
-
-		public 丄且丒且丗业丁东丘() { }
-
-		internal bool 丄与丗下丟三丛丁业(GameEventSetItemView v) { }
-
-		internal bool 上丙丂丝七丕丒丂丈(GameEventSetItemView v) { }
-
-		internal void 丏上丂业丝丞丈丁一() { }
-
-		internal bool 专且丆丅丁丐丒世丙(GameEventItemContainer c) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 不丅丁丒丁丘不下与
-	{
-		public GameEventSetsViewChestContentTap <>4__this; //Field offset: 0x10
-		public 七丈丂专丐丒丄专东 resetPrice; //Field offset: 0x18
-		public int paidCurrencyValue; //Field offset: 0x20
-		public bool free; //Field offset: 0x24
-
-		public 不丅丁丒丁丘不下与() { }
-
-		internal void 丈东下丘丟与专丈世() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 与丄丘丏与业丂丕七 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public GameEventSetsViewChestContentTap <>4__this; //Field offset: 0x20
-		public GameEventSetItemView view; //Field offset: 0x28
-		public Action onComplete; //Field offset: 0x30
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 与丄丘丏与业丂丕七(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private enum 与丝世丏丂丝丈丌丗 : int
+	private enum 丂世丈丆丏万七下丈 : int
 	{
 		None = 0,
 		ExcludeChests = 1,
@@ -118,18 +32,18 @@ internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑世业且世丘东万三
+	private sealed class 万丏与丑下东丑丁丈
 	{
-		public GameEventSetItemView view; //Field offset: 0x10
+		public string chestName; //Field offset: 0x10
 
-		public 丑世业且世丘东万三() { }
+		public 万丏与丑下东丑丁丈() { }
 
-		internal bool 丅丐且丆丞上丟万一(GameEventItemContainer c) { }
+		internal void 丁专七上丛不上丌万(UILabel l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世下丏丌一丌丌丌丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丐丑上丐与丑丅丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -156,7 +70,7 @@ internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 
 		}
 
 		[DebuggerHidden]
-		public 世下丏丌一丌丌丌丝(int <>1__state) { }
+		public 丌丐丑上丐与丑丅丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -175,13 +89,99 @@ internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东专丐丗万丗丂上丛
+	private sealed class 丒万丁丐三万七丒丌
 	{
-		public string chestName; //Field offset: 0x10
+		public GameEventSetsViewChestContentTap <>4__this; //Field offset: 0x10
+		public 丘丒七万丁丅下且丆 resetPrice; //Field offset: 0x18
+		public int paidCurrencyValue; //Field offset: 0x20
+		public bool free; //Field offset: 0x24
 
-		public 东专丐丗万丗丂上丛() { }
+		public 丒万丁丐三万七丒丌() { }
 
-		internal void 世丐丘一七一丌丛丟(UILabel l) { }
+		internal void 丛上丝专丛丌上丒丈() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 世丅业丐丟与丒丑丅
+	{
+		public int containerId; //Field offset: 0x10
+
+		public 世丅业丐丟与丒丑丅() { }
+
+		internal bool 世上丗丛丕世丆上上(GameEventItemContainer c) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丛丟且丁万丟上丒丞
+	{
+		public GameEventSetsViewChestContentTap <>4__this; //Field offset: 0x10
+		public int toContainer; //Field offset: 0x18
+		public Action onViewRewards; //Field offset: 0x20
+		public GameEventSetItemView spinToView; //Field offset: 0x28
+		public Action onComplete; //Field offset: 0x30
+
+		public 丛丟且丁万丟上丒丞() { }
+
+		internal void 丁下下丕专丞不丄与() { }
+
+		internal bool 丆业东丗丘丐丂丙万(GameEventItemContainer c) { }
+
+		internal bool 丒一丐东丌七丈一且(GameEventSetItemView v) { }
+
+		internal bool 丕万丛与丛三丛丝丛(GameEventSetItemView v) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丗东丐丝丐丑丘丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public GameEventSetsViewChestContentTap <>4__this; //Field offset: 0x20
+		public GameEventSetItemView view; //Field offset: 0x28
+		public Action onComplete; //Field offset: 0x30
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 东丗东丐丝丐丑丘丆(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞一丙丁丟丐丁一七
+	{
+		public GameEventSetItemView view; //Field offset: 0x10
+
+		public 丞一丙丁丟丐丁一七() { }
+
+		internal bool 且丐东下丂东丙丘世(GameEventItemContainer c) { }
 
 	}
 
@@ -218,43 +218,43 @@ internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 
 	private AudioClip _shuffleFromClip; //Field offset: 0xE0
 	[SerializeField]
 	private GameObject _spinButtonNotif; //Field offset: 0xE8
-	private 与丝世丏丂丝丈丌丗 丈不专丝专丈丕丅三; //Field offset: 0xF0
-	private Coroutine 丅东丛与丁丌一下丅; //Field offset: 0xF8
-	private int 丂丗丏一丘丆专丈丛; //Field offset: 0x100
-	private List<GameEventSetItemView> 丞丆丝丁丙丆丏丙丂; //Field offset: 0x108
-	private List<Int32> 不七上丕丈丅三三丆; //Field offset: 0x110
-	private Coroutine 东丕丅七上丆丄专丑; //Field offset: 0x118
-	private List<Vector3> 东上丅丆丙丄丟丟三; //Field offset: 0x120
+	private 丂世丈丆丏万七下丈 业丑专丛三世丈丞丟; //Field offset: 0xF0
+	private Coroutine 不且丂丐丒丞三专丂; //Field offset: 0xF8
+	private int 丘丌七丝丕丕丄七丝; //Field offset: 0x100
+	private List<GameEventSetItemView> 丅丟丅三丛业上丈丄; //Field offset: 0x108
+	private List<Int32> 丝丕专不东与丏丄丛; //Field offset: 0x110
+	private Coroutine 丆丏丆丁丌丝专与丆; //Field offset: 0x118
+	private List<Vector3> 不丙七上且与丐七丅; //Field offset: 0x120
 
-	internal virtual string 丁七丙丆丙三丟丘丞
+	public GameObject 一三丈丄且丗丈上且
+	{
+		 get { } //Length: 8
+	}
+
+	public GameObject 上丆丆下丑丑丙丛丆
+	{
+		 get { } //Length: 8
+	}
+
+	private 丂世丈丆丏万七下丈 丏丈世丟丑丑丟丅上
+	{
+		private get { } //Length: 7
+		private set { } //Length: 35
+	}
+
+	internal virtual string 丒丆丟下丆丟丅丏不
 	{
 		internal get { } //Length: 44
 	}
 
-	public GameObject 丒三丆上丑专下上丌
+	public GameEventSetsChestCompleteView 丘丝万丐万丙丛上丝
 	{
 		 get { } //Length: 8
 	}
 
-	public List<GameEventSetItemView> 且下丐三不丗世东丝
+	public List<GameEventSetItemView> 丙丝丗下丝丒丟三三
 	{
 		 get { } //Length: 8
-	}
-
-	public GameEventSetsChestCompleteView 丘七丟丞丟世丁世丆
-	{
-		 get { } //Length: 8
-	}
-
-	public GameObject 丘上丂丙七不丒丁专
-	{
-		 get { } //Length: 8
-	}
-
-	private 与丝世丏丂丝丈丌丗 丛丅丏万丁丌世丒世
-	{
-		private get { } //Length: 7
-		private set { } //Length: 35
 	}
 
 	public GameEventSetsViewChestContentTap() { }
@@ -271,13 +271,13 @@ internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 
 
 	protected virtual void OnDisable() { }
 
-	public void PrepareForSpin(Action 丙下丝丒丌下丛七丌) { }
+	public void PrepareForSpin(Action 一丝丙一丅三不丒丞) { }
 
-	public virtual void Setup(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丕丗东丑丒专丒丆丛 业丕丆且丞与万上丈) { }
+	public virtual void Setup(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 业东业且丅丆三世丛 丁丘丙丏丙丏万丝世) { }
 
 	public virtual void ShowWindow() { }
 
-	public override void Spin(int 东丘业丐一世丏丞丒, Action 三东不丁丄丄丄丂下, Action 丙下丝丒丌下丛七丌) { }
+	public override void Spin(int 且不丛丘丂丟丅专世, Action 丅七丌丐丕丁与丝丈, Action 一丝丙一丅三不丒丞) { }
 
 	public void U_ResetChestState() { }
 
@@ -287,42 +287,42 @@ internal sealed class GameEventSetsViewChestContentTap : GameEventSetsViewBase, 
 
 	public void U_SaveExcludedItems() { }
 
-	private void 一业丟东丒丑丈丒东(GameEventItemData 丒业丙丙丁丑丁不丝) { }
+	private void 丁不丒丏丕丐且丕万(GameEventSetsChestCompleteView 丕世上丌丆丌丑丆且) { }
 
-	protected virtual void 丁业专丗丐且丌丆丙() { }
+	private void 丆丁丙下万丛且丟一() { }
 
-	internal virtual string 丂丒下丘丛丐丝丄丅() { }
+	private void 丆七丒且丗不上丞万(丂世丈丆丏万七下丈 丞丟丙丅下万丒丙七) { }
 
-	private void 七一丞丕丁丛世丞丐(GameEventSetsChestCompleteView 且丄丐丄丒丌东丙万) { }
+	[IteratorStateMachine(typeof(丌丐丑上丐与丑丅丁))]
+	private IEnumerator 丆丐万丝不丏丕业丝(Action 一丝丙一丅三不丒丞) { }
 
-	private void 丅丒且丟丙上丛不不() { }
+	private 丂世丈丆丏万七下丈 万不丆丌丛丙且下专() { }
 
-	[IteratorStateMachine(typeof(与丄丘丏与业丂丕七))]
-	private IEnumerator 上与专丄且七丟上丒(GameEventSetItemView 丄丈下丑丕丟丗且丛, Action 丙下丝丒丌下丛七丌) { }
+	private void 丌七不与丐丅丅丒丈(GameEventSetItemView 丘丁丌丟专丝业丙丒) { }
 
-	[IteratorStateMachine(typeof(世下丏丌一丌丌丌丝))]
-	private IEnumerator 下丙一丑且丙上丞丈(Action 丙下丝丒丌下丛七丌) { }
+	protected virtual string 丏七丙专丕与丆世东() { }
 
-	protected virtual void 丌丈七丁七不丟上上() { }
+	private void 丏丝丞东丝三三下丑(GameEventItemData 下三一丞丐且下丁丝) { }
 
-	private void 丌丞丒丅丂上业三丅() { }
+	protected virtual void 丒万下上丕丒三丙专() { }
 
-	private void 与业业丟丐七与丂丑() { }
+	internal virtual string 专丌七丌丈丈万丝丐() { }
 
-	private void 丏丒丁丈万丅丙丑丄(与丝世丏丂丝丈丌丗 丞丟丟上七丗不下丐) { }
+	private void 丗上丛丗丕丆丝丗东(bool 与丞东专丑丁丗专丝) { }
 
-	private void 丗与丟丆丐丕业七丘(bool 丑丁七三东七丙丝东) { }
+	private void 且世丛丗丘丝丂丙丈() { }
 
-	private void 且世七丛一丅丟丁丟() { }
+	private void 丕丝且丙丛丅丅丙东() { }
 
-	private void 世丌一丂丏丂丟丞丞(GameEventSetItemView 丄丈下丑丕丟丗且丛) { }
+	private void 世业丒丂丒丅丙丁业() { }
 
-	private void 业丕丗世与世专与丞() { }
+	protected virtual void 世业丗丅丙丒与专丕() { }
 
-	protected virtual string 丛丕专丝丙且丑万不() { }
+	private void 丘七丕丟丙专三丐不() { }
 
-	private 与丝世丏丂丝丈丌丗 丞丂业丛丕丒丐丙且() { }
+	[IteratorStateMachine(typeof(东丗东丐丝丐丑丘丆))]
+	private IEnumerator 东世丒丑且与下丁丁(GameEventSetItemView 丘丁丌丟专丝业丙丒, Action 一丝丙一丅三不丒丞) { }
 
-	private void 丞上下丟丗与丒丘丞() { }
+	private void 东丟上万不七且丗世() { }
 
 }

@@ -2,64 +2,64 @@
 
 public sealed class LANBroadcastService : MonoBehaviour
 {
-	private enum 丁世三七丞上丒不丁 : int
+	internal sealed class 丈丏丝一丆丂丝丙丌 : MulticastDelegate
+	{
+
+		public 丈丏丝一丆丂丝丙丌(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke() { }
+
+	}
+
+	internal sealed class 丕丗一下丛下丗专上 : MulticastDelegate
+	{
+
+		public 丕丗一下丛下丗专上(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(string 丐万丗七一丐丆丙东, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke(string 丐万丗七一丐丆丙东) { }
+
+	}
+
+	internal struct 业与丙丑丅上丐丛丆
+	{
+		public string 丆下且丞丂丞东丛上; //Field offset: 0x0
+		public string 丞七专万丞丐一三丒; //Field offset: 0x8
+		public string 丐且丈丑丏丌专丂不; //Field offset: 0x10
+		public int 三丕业上丐丕且丙丒; //Field offset: 0x18
+		public int 且丅丆世丘且丘与丂; //Field offset: 0x1C
+		public string 七丛且下东丞丒不丐; //Field offset: 0x20
+		public float 万丁丟不七丟丞丞丞; //Field offset: 0x28
+		public int 丟丅丅业丘丛丟丐东; //Field offset: 0x2C
+		public string 上专一三下七专东丙; //Field offset: 0x30
+
+	}
+
+	private enum 业专丐丕丅丂丏丌丕 : int
 	{
 		NotActive = 0,
 		Searching = 1,
 		Announcing = 2,
 	}
 
-	internal sealed class 丂丌丟丟专丁丂丝丁 : MulticastDelegate
-	{
+	public 业与丙丑丅上丐丛丆 serverMessage; //Field offset: 0x20
+	private string 且丟丕丈丗丁丏丆丏; //Field offset: 0x58
+	private 业专丐丕丅丂丏丌丕 丟丛丁丄一丗东七丁; //Field offset: 0x60
+	public List<业与丙丑丅上丐丛丆> lstReceivedMessages; //Field offset: 0x68
+	private 丕丗一下丛下丗专上 三七丐丅丁上且丅不; //Field offset: 0x70
+	private 丈丏丝一丆丂丝丙丌 丒七丂下丈万世丆丑; //Field offset: 0x78
+	private float 业丟丅业丄丒丕一万; //Field offset: 0x80
+	private float 丛万丑丙丙且丁丅三; //Field offset: 0x84
+	private string 丆丁万东丘专丒三且; //Field offset: 0x88
 
-		public 丂丌丟丟专丁丂丝丁(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke() { }
-
-	}
-
-	internal struct 与世专七丏东七三专
-	{
-		public string 三丑业丒丄丅丕丒一; //Field offset: 0x0
-		public string 丐下丄丆丏世丁一一; //Field offset: 0x8
-		public string 东丂三丑不东一丛丙; //Field offset: 0x10
-		public int 下丝丙不且丈丕万丞; //Field offset: 0x18
-		public int 丄丂丕丘东东丟丛丕; //Field offset: 0x1C
-		public string 下且丐丕丌且丅丏丑; //Field offset: 0x20
-		public float 丘不丛丄丈丟上丙丐; //Field offset: 0x28
-		public int 丏与丈七且丏丌丂丗; //Field offset: 0x2C
-		public string 丙丛与丑丂七丑丙丌; //Field offset: 0x30
-
-	}
-
-	internal sealed class 丗七丑上丈丈丞专丟 : MulticastDelegate
-	{
-
-		public 丗七丑上丈丈丞专丟(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(string 丗丏与丛世七世丕丐, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke(string 丗丏与丛世七世丕丐) { }
-
-	}
-
-	public 与世专七丏东七三专 serverMessage; //Field offset: 0x20
-	private string 与丄丑专丌丄万一丁; //Field offset: 0x58
-	private 丁世三七丞上丒不丁 丑上万东业丐丅三丏; //Field offset: 0x60
-	public List<与世专七丏东七三专> lstReceivedMessages; //Field offset: 0x68
-	private 丗七丑上丈丈丞专丟 丑丝且丛万东丄丕丞; //Field offset: 0x70
-	private 丂丌丟丟专丁丂丝丁 丏丐且丙不三丐丟丁; //Field offset: 0x78
-	private float 一丛丑丞丁七丑丆一; //Field offset: 0x80
-	private float 丞一下丞丈且七且丟; //Field offset: 0x84
-	private string 丟丅丈上丐丒丅丅丌; //Field offset: 0x88
-
-	public string 业专丙万丂世丌丄专
+	public string 丅丑三丈世丟三专东
 	{
 		 get { } //Length: 5
 	}
@@ -72,24 +72,24 @@ public sealed class LANBroadcastService : MonoBehaviour
 
 	public void StartAnnounceBroadCasting() { }
 
-	public void StartSearchBroadCasting(丗七丑上丈丈丞专丟 与下丗东专七丑七丛) { }
+	public void StartSearchBroadCasting(丕丗一下丛下丗专上 上丒丅且丙丈专丙丕) { }
 
 	public void StopBroadCasting() { }
 
 	private void Update() { }
 
-	private void 一丝七万丁丐三三一() { }
+	private void 丌与丕上世丙不万丂() { }
 
-	private void 丌世三东丌丞丗万丂() { }
+	private void 不丟与世丛丕丄丈丛() { }
 
-	private void 丏丈业下七且丘丞丆() { }
+	private void 丏丁丛东七与丈下丐() { }
 
-	private void 专丈丘丘七专丏世丌() { }
+	private void 丐丟丏业丂丟一下且() { }
 
-	private void 且业东一丑丆丏下丞() { }
+	private void 专丈丏上丅丅丞业丁() { }
 
-	private void 丙丝下上七丈下东丆() { }
+	private void 丛丙丙丒世丐万下丐(IAsyncResult 丕丈丐丝业丕丞丏丏) { }
 
-	private void 业丏世丐七丌世三丂(IAsyncResult 丁业丌且与三丁丘丄) { }
+	private void 丝专七丈丒七丈丁丅() { }
 
 }

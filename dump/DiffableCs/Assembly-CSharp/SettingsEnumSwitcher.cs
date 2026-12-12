@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class SettingsEnumSwitcher : PGBehaviour, 与丒丝三丕下丕丏与
+internal sealed class SettingsEnumSwitcher : PGBehaviour, 丅丘万万丂丗丟丞且
 {
 	[SerializeField]
 	private UILabel myLabel; //Field offset: 0x50
@@ -24,22 +24,22 @@ internal sealed class SettingsEnumSwitcher : PGBehaviour, 与丒丝三丕下丕�
 
 	public void PreviousParam() { }
 
-	public override void Set(object 丌东丐丄丄世下世万) { }
+	public override void Set(object 丈业丑丏丟丝丞世丕) { }
 
 	public override void SetDefault() { }
 
-	public void SetParamIndex(int 一丞下三丏丅下丑丘) { }
+	public void SetParamIndex(int 丁丌不上丏丆东万东) { }
 
-	public void SetParamsList(SwitcherParameter[] 万上与丗丏丒且丁丐) { }
+	public void SetParamsList(SwitcherParameter[] 丘一丅丑丏丗丐万丞) { }
 
-	public override void SetReadonly(bool 丈丞丗丞丞丂世丆丒) { }
+	public override void SetReadonly(bool 丛丟丆丅丆丞丟丗丁) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丁业丘不万丘丁东与() { }
+	private void 丈丟万丝丑丗上业丗() { }
 
-	private void 下丑不丑丁丕东丅三(int 一丞下三丏丅下丑丘) { }
+	private void 且丐业丒上丗丕三下(int 丁丌不上丏丆东万东) { }
 
 }

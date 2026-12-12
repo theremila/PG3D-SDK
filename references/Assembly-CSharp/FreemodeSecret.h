@@ -9,21 +9,21 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FreemodeSecret.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {""sv, "class"sv, "FreemodeSecret"sv, "internal sealed class FreemodeSecret : PGBehaviour"sv, ""sv, 3, -1},
-    {"FreemodeSecret"sv, "field"sv, "丂丗丂丄丘丅丂丕丙"sv, "internal static float 丂丗丂丄丘丅丂丕丙; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"FreemodeSecret"sv, "field"sv, "丑丂且世一丒丆一丁"sv, "internal static float 丑丂且世一丒丆一丁; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"FreemodeSecret"sv, "field"sv, "meshObject"sv, "public GameObject meshObject; //Field offset: 0x50"sv, ""sv, 6, 80},
-    {"FreemodeSecret"sv, "field"sv, "丆丑丂丛专且专丘与"sv, "private Transform 丆丑丂丛专且专丘与; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"FreemodeSecret"sv, "field"sv, "丙三且业丙丌丝丌丘"sv, "private Vector3 丙三且业丙丌丝丌丘; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"FreemodeSecret"sv, "field"sv, "不丝丏三丕万下丘一"sv, "private Transform 不丝丏三丕万下丘一; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"FreemodeSecret"sv, "field"sv, "上丘丅丞丈丈丑东世"sv, "private Vector3 上丘丅丞丈丈丑东世; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"FreemodeSecret"sv, "field"sv, "pickUpSound"sv, "private AudioClip pickUpSound; //Field offset: 0x70"sv, "[SerializeField]"sv, 10, 112},
     {"FreemodeSecret"sv, "field"sv, "brMeshObject"sv, "public GameObject brMeshObject; //Field offset: 0x78"sv, ""sv, 11, 120},
-    {"FreemodeSecret"sv, "field"sv, "丌万丗不丄丐东专丑"sv, "private bool 丌万丗不丄丐东专丑; //Field offset: 0x80"sv, ""sv, 12, 128},
+    {"FreemodeSecret"sv, "field"sv, "丅不万丁丗万丑丟丟"sv, "private bool 丅不万丁丗万丑丟丟; //Field offset: 0x80"sv, ""sv, 12, 128},
     {"FreemodeSecret"sv, "method"sv, "FreemodeSecret"sv, "private static FreemodeSecret() { }"sv, ""sv, 14, -1},
     {"FreemodeSecret"sv, "method"sv, "FreemodeSecret"sv, "public FreemodeSecret() { }"sv, ""sv, 16, -1},
     {"FreemodeSecret"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 18, -1},
-    {"FreemodeSecret"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }"sv, ""sv, 20, -1},
+    {"FreemodeSecret"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 20, -1},
     {"FreemodeSecret"sv, "method"sv, "SetInactive"sv, "public void SetInactive() { }"sv, ""sv, 22, -1},
     {"FreemodeSecret"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 24, -1},
     {"FreemodeSecret"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 26, -1},
-    {"FreemodeSecret"sv, "method"sv, "丒且专丕丝上丞丑丙"sv, "internal void 丒且专丕丝上丞丑丙(Vector3 三三丟丝丕丝上丕专) { }"sv, ""sv, 28, -1},
-    {"FreemodeSecret"sv, "method"sv, "东丂丛专丐丂丏一且"sv, "private void 东丂丛专丐丂丏一且() { }"sv, ""sv, 30, -1},
+    {"FreemodeSecret"sv, "method"sv, "丕下丘一丑丘丟丈七"sv, "internal void 丕下丘一丑丘丟丈七(Vector3 上丁丄东专丅丂丏下) { }"sv, ""sv, 28, -1},
+    {"FreemodeSecret"sv, "method"sv, "丟丕丂三丅专世七世"sv, "private void 丟丕丂三丅专世七世() { }"sv, ""sv, 30, -1},
 }};
 }

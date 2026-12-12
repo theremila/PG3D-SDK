@@ -2,21 +2,21 @@
 
 internal class TournamentEndCondition : BaseConditionEndRound
 {
-	private bool 丁丌下下专丒丗丙丆; //Field offset: 0x30
-	private Nullable<Single> 万与丗丛丈东一业丙; //Field offset: 0x34
+	private bool 下丄一与与丈丁丅与; //Field offset: 0x30
+	private Nullable<Single> 东三且丄业丂丞不与; //Field offset: 0x34
 
 	public TournamentEndCondition() { }
 
-	private void 一一丂东丄业丁专丈() { }
+	private void 丁一丟丛七三丛丒丙(Hashtable 上专丙世丏丙丈丟专) { }
 
-	internal virtual void 且不丆丒丑一丑下丞() { }
+	internal virtual void 三丛丑丈丘世专丈下() { }
 
-	internal virtual void 丘且专与丑丐丗业丏() { }
+	private void 丐丛丑丛丐下丒丟东() { }
 
-	private void 东丕丏丙丕丈不三丒() { }
+	private void 丕丈丈七丁丑一丛丝() { }
 
-	private void 东丘世丏三一七下下() { }
+	internal virtual void 丝丝丙万一丏丛丁世() { }
 
-	private void 丟丗丞上下丁丛上丐(Hashtable 万业东上丆丛不三丙) { }
+	private void 丟世丘丏上且丄丈丘() { }
 
 }

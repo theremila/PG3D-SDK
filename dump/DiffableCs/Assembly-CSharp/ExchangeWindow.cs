@@ -2,12 +2,12 @@
 
 internal sealed class ExchangeWindow : MonoBehaviour
 {
-	private static ExchangeWindow 丞丞丗专丐丁七丝丏; //Field offset: 0x0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
+	private static ExchangeWindow 丈丕专不丙业东万丈; //Field offset: 0x0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _countLabel; //Field offset: 0x28
-	private Action<丘丑丝丄上丌三七丂> 丆丏丗下丏丄丅三东; //Field offset: 0x30
-	private bool 不上下丈七丕丆丏专; //Field offset: 0x38
+	private Action<丅丑丄专与东丅丟不> 不丒丕万丌丟丘丞与; //Field offset: 0x30
+	private bool 万丕东丏丈万七丄丛; //Field offset: 0x38
 	[SerializeField]
 	private TextGroup _priceLabel; //Field offset: 0x40
 	[SerializeField]
@@ -17,12 +17,12 @@ internal sealed class ExchangeWindow : MonoBehaviour
 	[SerializeField]
 	private AudioClip _soundOpen; //Field offset: 0x58
 
-	internal static bool 不丄专丅七业丙丕丐
+	internal static bool 三上丘丐业且万丕丝
 	{
 		internal get { } //Length: 135
 	}
 
-	private static ExchangeWindow 丒丘丆丒丟丕万东东
+	private static ExchangeWindow 丑一三丏不丞上丅万
 	{
 		private get { } //Length: 217
 	}
@@ -33,7 +33,7 @@ internal sealed class ExchangeWindow : MonoBehaviour
 
 	public void Dismiss() { }
 
-	private void OnApplicationPause(bool 且丞且丄丂东一且丏) { }
+	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
 
 	private void OnDisable() { }
 
@@ -41,14 +41,14 @@ internal sealed class ExchangeWindow : MonoBehaviour
 
 	private void Update() { }
 
-	internal static bool 一东下七专丙丏下上() { }
+	internal static void 丂三丁丗丘丛与下丁(int 丞一专业丟东丕七东, int 丈不万与丑万七万丕, Action<丅丑丄专与东丅丟不> 丗且东丘上丙丘丕丟) { }
 
-	internal static void 上业万丘丆业丑丝丝(int 丈丘上万一与三世丟, int 丗丝丅丗丑丐丛丛丘, Action<丘丑丝丄上丌三七丂> 不丕业丑专丗丌丆且) { }
+	internal static void 丅三丏丂且丘丒丁丘() { }
 
-	private static ExchangeWindow 丑下与丕一丈丅丁丛() { }
+	private void 丅三丏丂且丘丒丁丘(丅丑丄专与东丅丟不 丛丁丐丈不下丑丈丈) { }
 
-	internal static void 丑且丂丆万世世丄丅() { }
+	private static ExchangeWindow 丌丗丆丌不丑丝世下() { }
 
-	private void 丑且丂丆万世世丄丅(丘丑丝丄上丌三七丂 丐丈丗丗丟丟三丅丌) { }
+	internal static bool 丝丟丘丈丈业东丟业() { }
 
 }

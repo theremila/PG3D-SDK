@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_94f86da5962fbd410138 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SmoothSyncMovement.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {""sv, "class"sv, "SmoothSyncMovement"sv, "public class SmoothSyncMovement : MonoBehaviour, 业丞专与丗丁不丏上"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
+    {""sv, "class"sv, "SmoothSyncMovement"sv, "public class SmoothSyncMovement : MonoBehaviour, 业丅丌万下丞丁丅丅"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
     {"SmoothSyncMovement"sv, "field"sv, "SmoothingDelay"sv, "public float SmoothingDelay; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"SmoothSyncMovement"sv, "field"sv, "东丂与不丕丏丒丛丞"sv, "private Vector3 东丂与不丕丏丒丛丞; //Field offset: 0x2C"sv, ""sv, 7, 44},
-    {"SmoothSyncMovement"sv, "field"sv, "与丄一丌万且不三万"sv, "private Quaternion 与丄一丌万且不三万; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"SmoothSyncMovement"sv, "field"sv, "专丆与一丒丄丞丘丕"sv, "private Transform 专丆与一丒丄丞丘丕; //Field offset: 0x48"sv, ""sv, 9, 72},
-    {"SmoothSyncMovement"sv, "property"sv, "丝丕专丆丁且丆丛万"sv, "private Transform 丝丕专丆丁且丆丛万"sv, ""sv, 11, -1},
-    {"SmoothSyncMovement.丝丕专丆丁且丆丛万"sv, "accessor"sv, "get"sv, "private get { } //Length: 124"sv, ""sv, 13, -1},
+    {"SmoothSyncMovement"sv, "field"sv, "一且丆丐丐丟下七丄"sv, "private Vector3 一且丆丐丐丟下七丄; //Field offset: 0x2C"sv, ""sv, 7, 44},
+    {"SmoothSyncMovement"sv, "field"sv, "丆丒万丂下丑且丆丟"sv, "private Quaternion 丆丒万丂下丑且丆丟; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"SmoothSyncMovement"sv, "field"sv, "一丞且下七三丄丑丒"sv, "private Transform 一丞且下七三丄丑丒; //Field offset: 0x48"sv, ""sv, 9, 72},
+    {"SmoothSyncMovement"sv, "property"sv, "丅世世丐三万世三三"sv, "private Transform 丅世世丐三万世三三"sv, ""sv, 11, -1},
+    {"SmoothSyncMovement.丅世世丐三万世三三"sv, "accessor"sv, "get"sv, "private get { } //Length: 124"sv, ""sv, 13, -1},
     {"SmoothSyncMovement"sv, "method"sv, "SmoothSyncMovement"sv, "public SmoothSyncMovement() { }"sv, ""sv, 16, -1},
     {"SmoothSyncMovement"sv, "method"sv, "Awake"sv, "public void Awake() { }"sv, ""sv, 18, -1},
-    {"SmoothSyncMovement"sv, "method"sv, "OnPhotonSerializeView"sv, "public override void OnPhotonSerializeView(万万丐专世丟七丝丏 丁万丟丐与丌丒丒丅, 丙专三丏丌丒业一且 世丐丗丙丙丒丒丏丄) { }"sv, ""sv, 20, -1},
+    {"SmoothSyncMovement"sv, "method"sv, "OnPhotonSerializeView"sv, "public override void OnPhotonSerializeView(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗, 业且东丕三丁丟与世 丄丞专且世丞丗丘万) { }"sv, ""sv, 20, -1},
     {"SmoothSyncMovement"sv, "method"sv, "Update"sv, "public void Update() { }"sv, ""sv, 22, -1},
-    {"SmoothSyncMovement"sv, "method"sv, "丘丐且丈丈丅上丌七"sv, "private Transform 丘丐且丈丈丅上丌七() { }"sv, ""sv, 24, -1},
+    {"SmoothSyncMovement"sv, "method"sv, "与丕世且丞丄丝七丗"sv, "private Transform 与丕世且丞丄丝七丗() { }"sv, ""sv, 24, -1},
 }};
 }

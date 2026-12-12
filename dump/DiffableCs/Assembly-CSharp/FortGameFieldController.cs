@@ -3,64 +3,64 @@
 internal class FortGameFieldController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丙丆东丏专丐不不
+	private sealed class 七一万不丁丐与丕三
 	{
 		public FortGameFieldController <>4__this; //Field offset: 0x10
 		public int generation; //Field offset: 0x18
 		public List<SquareFieldCellData> data; //Field offset: 0x20
 
-		public 丏丙丆东丏专丐不不() { }
+		public 七一万不丁丐与丕三() { }
 
-		internal void 专专且七丟与专与丏() { }
+		internal void 丗东丗丛万丕与三下() { }
 
 	}
 
-	public struct 专丆专七丄一三七丙
+	public struct 东专丑一且丈丛丁丝
 	{
-		internal string 丟丝万丏丟丑丈丗业; //Field offset: 0x0
-		internal int 丑不七丟七丝且丕东; //Field offset: 0x8
+		internal string 三丄丛丛丌丂三丂丏; //Field offset: 0x0
+		internal int 丞万丅丕丛丆丏万丘; //Field offset: 0x8
 
-		public 专丆专七丄一三七丙(string 丟丝万丏丟丑丈丗业, int 丑不七丟七丝且丕东) { }
+		public 东专丑一且丈丛丁丝(string 三丄丛丛丌丂三丂丏, int 丞万丅丕丛丆丏万丘) { }
 
 	}
 
-	internal static FortGameFieldController 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static FortGameFieldController 上业三三专丝世业世; //Field offset: 0x0
 	[SerializeField]
 	private Transform _fieldPivot; //Field offset: 0x50
-	private List<GameObject> 七丈丐丙丗丗丙业丏; //Field offset: 0x58
-	private List<专丆专七丄一三七丙> 一丈与丅丈丝丐丝丈; //Field offset: 0x60
-	private int 丕专丞丑专丝下丒上; //Field offset: 0x68
+	private List<GameObject> 万与下且丄丅丆专七; //Field offset: 0x58
+	private List<东专丑一且丈丛丁丝> 丟丟一丏丘丝丙且丌; //Field offset: 0x60
+	private int 丂丌三业不不七丘丒; //Field offset: 0x68
 
-	internal List<专丆专七丄一三七丙> 一丂业丘丑下丂上丞
-	{
-		internal get { } //Length: 5
-	}
-
-	internal int 丌与业丐丞丘丁丛丌
+	internal int 丅丕与丌丏世丗丁不
 	{
 		internal get { } //Length: 386
+	}
+
+	internal List<东专丑一且丈丛丁丝> 且七丙丗且且丁专丅
+	{
+		internal get { } //Length: 5
 	}
 
 	public FortGameFieldController() { }
 
 	private void Awake() { }
 
-	internal int 丄丙丈专丁丑丆专丞(string 丟丝万丏丟丑丈丗业) { }
+	private static List<SquareFieldCellData> 万上丟丄丐万丟专丈() { }
 
-	private static GameObject 上丏东丝业七丂丏丞(string 丝东丄丗丒不丘业丘, bool 丏下专丏丅丗三丌丂) { }
+	internal void 万下东丛丝且下业世() { }
 
-	internal void 上丘且丑下万丂不下() { }
+	private static GameObject 三丗丕丌丙丏七丘丈(string 三丑丕专丅专上丅世, bool 丞丕与丏三丈专丆七) { }
 
-	private void 下丛丛丘丆且且丏丕(List<SquareFieldCellData> 丗不专下丒丗丞丝丄) { }
+	internal int 丑丘且丒万专丄丒丕(string 三丄丛丛丌丂三丂丏) { }
 
-	private void 丌丈且与丏丘专丟三() { }
+	internal List<东专丑一且丈丛丁丝> 东丄丄一丕丞万丟丈() { }
 
-	private void 丑万一丑东丅丆丝丐(List<SquareFieldCellData> 丗不专下丒丗丞丝丄) { }
+	private void 东丑丁与丂专东丁丌() { }
 
-	private static List<SquareFieldCellData> 专丟丄丂下丂丝丘丛() { }
+	private void 丝丅丈丂丆一丆丄丗(List<SquareFieldCellData> 上丗丝万七丅丏万且) { }
 
-	internal int 丛丌且丂下七丁不下() { }
+	private void 丟丈丛万丆七东丏业(List<SquareFieldCellData> 上丗丝万七丅丏万且) { }
 
-	internal List<专丆专七丄一三七丙> 丛东丕东与万东下且() { }
+	internal int 丟下丆丝丏丗三丌丆() { }
 
 }

@@ -2,13 +2,13 @@ namespace Rilisoft;
 
 public class LikeCell : MonoBehaviour
 {
-	private Action<LikeCell> 丛丛丗世丐万丐且三; //Field offset: 0x20
+	private Action<LikeCell> 丙与不丕丒丈丛丁丝; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _playerNameLabel; //Field offset: 0x28
 	[CompilerGenerated]
-	private 七丟丝丝丅七丕且丈 <丟丄丌一专东万丆与>k__BackingField; //Field offset: 0x30
+	private 七专丆三丈丕一东丏 <丄丏丂丕丛丒一不丄>k__BackingField; //Field offset: 0x30
 
-	public private 七丟丝丝丅七丕且丈 丒丑三一丗专丒丗与
+	public private 七专丆三丈丕一东丏 丈丄丐业一下丝一且
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,13 +19,13 @@ public class LikeCell : MonoBehaviour
 	public LikeCell() { }
 
 	[CompilerGenerated]
-	public 七丟丝丝丅七丕且丈 get_Data() { }
+	public 七专丆三丈丕一东丏 get_Data() { }
 
-	public void Setup(七丟丝丝丅七丕且丈 丗不专下丒丗丞丝丄, Action<LikeCell> 丈与且下下东丒丗万) { }
+	public void Setup(七专丆三丈丕一东丏 上丗丝万七丅丏万且, Action<LikeCell> 业丅丞丗丁三丑三丗) { }
 
 	public void U_Click() { }
 
 	[CompilerGenerated]
-	private void 不三丌且专丅丟丐丑(七丟丝丝丅七丕且丈 丞丟丟上七丗不下丐) { }
+	private void 丛东上丘一上丕丕丏(七专丆三丈丕一东丏 丞丟丙丅下万丒丙七) { }
 
 }

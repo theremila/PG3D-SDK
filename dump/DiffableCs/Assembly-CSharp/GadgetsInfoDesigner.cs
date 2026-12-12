@@ -2,9 +2,9 @@
 
 public class GadgetsInfoDesigner : MonoBehaviour
 {
-	public 万专世七丙丅与丙丂 killStreakType; //Field offset: 0x20
-	public List<丛上一丛世丅与业一> parameters; //Field offset: 0x28
-	public List<不上丗丞七丟丛万丄> effects; //Field offset: 0x30
+	public 丄丒丙不丞丁丆丅丗 killStreakType; //Field offset: 0x20
+	public List<丝丆丂丌丅专上丗世> parameters; //Field offset: 0x28
+	public List<丑不七丐万三业七丟> effects; //Field offset: 0x30
 	public string Lkey; //Field offset: 0x38
 	public GadgetCategory category; //Field offset: 0x40
 	public int tier_FROM_1; //Field offset: 0x44

@@ -11,8 +11,8 @@ internal sealed class ToggleOnShowItemViewer : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丈业丅丑丏业丛上丐() { }
+	private void 专丝丕丂一世不丄丈() { }
 
-	private void 上三与丌丅七下且丝() { }
+	private void 丘东丕下丑丈万不且() { }
 
 }

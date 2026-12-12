@@ -36,25 +36,25 @@ public class PlayerMechBody : MonoBehaviour
 	public Animation bodyAnimation; //Field offset: 0xE0
 	public Animation gunAnimation; //Field offset: 0xE8
 	public WeaponSounds weapon; //Field offset: 0xF0
-	internal 丁不上丒丝丏东丈丅 丙丞与丐丟丐三不三; //Field offset: 0xF8
+	internal 三东不丁丟丛专一丝 丗丒丄一万丐与丁丗; //Field offset: 0xF8
 	public string killChatIcon; //Field offset: 0x100
-	public 万专世七丙丅与丙丂 scoreEventOnKill; //Field offset: 0x108
-	internal float 丛不丙世专世丄丒三; //Field offset: 0x10C
-	internal float 且丗七丏七丞丅丌万; //Field offset: 0x110
-	internal float 且丘且丘且丟丘丐丕; //Field offset: 0x114
+	public 丄丒丙不丞丁丆丅丗 scoreEventOnKill; //Field offset: 0x108
+	internal float 丑丐丏七丗丗丝丈一; //Field offset: 0x10C
+	internal float 丒与丕丟丙丞丞丟丟; //Field offset: 0x110
+	internal float 与下东丝万七丕上丘; //Field offset: 0x114
 	public String[] healthSpriteName; //Field offset: 0x118
-	internal bool 丟丑丘且丒丟七丕且; //Field offset: 0x120
-	private float 专丞丂下一丕丞丂丗; //Field offset: 0x124
-	private float 一且东三七丂丞上且; //Field offset: 0x128
-	private Texture 三丈丁丑丗丂丆丁丙; //Field offset: 0x130
-	private Texture 丟丕丝丝丆丕丌与丅; //Field offset: 0x138
-	internal Material 丘世丝七丆丞丞丗不; //Field offset: 0x140
-	internal Material 丟丅丛丌不丙七丈与; //Field offset: 0x148
-	internal Material 一丙七丗丐丄丌丏一; //Field offset: 0x150
-	internal Shader 丐七专丙与丗东万丙; //Field offset: 0x158
-	private int 丛丘七与东丐丂丂不; //Field offset: 0x160
-	private int 丝丟业且三业丂丝丝; //Field offset: 0x164
-	private int 丘丁丑丂丄丑万丈一; //Field offset: 0x168
+	internal bool 东东丅丗丝丆丗三丆; //Field offset: 0x120
+	private float 丅丕丆丗丛丒丙丒上; //Field offset: 0x124
+	private float 丅丌世丂专丞丏丞丙; //Field offset: 0x128
+	private Texture 丕上丝万不东丂丟三; //Field offset: 0x130
+	private Texture 万丄丐丏丈丆与专丅; //Field offset: 0x138
+	internal Material 丗丟与丝丟丞丛丒上; //Field offset: 0x140
+	internal Material 丛专丘丝业丒与丁丐; //Field offset: 0x148
+	internal Material 三丕下丅专丒丅一丈; //Field offset: 0x150
+	internal Shader 丘一丆三丛东且专丙; //Field offset: 0x158
+	private int 丐丌上丒丏七下丙丒; //Field offset: 0x160
+	private int 上丅丁下丄丄不东丗; //Field offset: 0x164
+	private int 业丛三与丕丁丁三丗; //Field offset: 0x168
 	[SerializeField]
 	private BotHpIndicator _mechHpIndicator; //Field offset: 0x170
 	public GadgetArmsRotator armsRotator; //Field offset: 0x178
@@ -65,10 +65,10 @@ public class PlayerMechBody : MonoBehaviour
 	internal float slowdownWhenShootModifier; //Field offset: 0x184
 	[SerializeField]
 	internal float slowdownTimeWhenShoot; //Field offset: 0x188
-	private bool 丂丘丌丛丌丅与丛丕; //Field offset: 0x18C
-	private Player_move_c 万丑与上七丌丟丗丄; //Field offset: 0x190
+	private bool 且业世丑丂丄且东丕; //Field offset: 0x18C
+	private Player_move_c 丆丁丅丕业丄丝丆丛; //Field offset: 0x190
 
-	internal Player_move_c 丝丆丈丌丟丄丑下丌
+	internal Player_move_c 一丐丈世丐世丙丙一
 	{
 		internal get { } //Length: 8
 		internal set { } //Length: 268
@@ -80,30 +80,30 @@ public class PlayerMechBody : MonoBehaviour
 
 	private void Update() { }
 
-	private void 七丞丛业且一丄丗丗() { }
+	internal void 丁一万丑丑丛丅一丁(Shader 万专丝丌丙东丅专丌, Color 与丅丝丒一三丕世丙) { }
 
-	internal void 丄东一丒不七丂丟丈() { }
+	internal void 丄丂与七上业丁业与(Player_move_c 丞丟丙丅下万丒丙七) { }
 
-	internal void 上世专世丗七世万丄(Shader 丛三丂一丄丕丙三丙, Color 与不丌七业丞下与丁) { }
+	internal Player_move_c 丆丟丄丟丂丄万不专() { }
 
-	internal void 与七丟三七世世丟一() { }
+	internal void 万专丙业丁丆七丕丌() { }
 
-	internal void 丏丙丆丘丞业一三丁() { }
+	internal void 上业丈东七丆丕丙不() { }
 
-	internal void 专丂七丈丞一丟丌万(Player_move_c 丞丟丟上七丗不下丐) { }
+	private void 与三业与七业与丑丅() { }
 
-	internal void 丗上世丌三不丘丗丒(bool 丅丞下三丝丕万丙三, bool 丒丑专丂业丏下丏丂 = false) { }
+	private void 丗上丝丁七东丈丗丕(Renderer 业丞丂东专三七丘丒, bool 丛万丂丅七万丞丄上) { }
 
-	internal void 丕丏丑丈且丏丐且业() { }
+	internal void 且一丆丌世不丝丌东() { }
 
-	internal Player_move_c 世丂丛三不丞下七丁() { }
+	internal void 丕专丅丈下丏丌丞丛() { }
 
-	private void 丙三业专不丘丅丁丕(Renderer 东丅上东丂业丝三丅, bool 上丟丅丅且丛丏东且) { }
+	internal void 世丁丏世不不与丙下(Vector3 丄丂丂丅丅丁上世业) { }
 
-	internal void 业七丐丑丘业丆丑丌() { }
+	internal void 丘三丂丟丟业丄不丒() { }
 
-	internal void 业丑三丄丐业丁丐一(Vector3 丐七丂且七丘丗丂七) { }
+	internal void 业丆丗丐丕丏七丞丏(bool 世丗丏丂七丂一丟世, bool 丄丆一丗且丕丟丟下 = false) { }
 
-	private void 丝丏世丕丘丁且世丆() { }
+	private void 丛丝丁丄丁丗东丂丙() { }
 
 }

@@ -2,41 +2,41 @@
 
 internal sealed class VoodooSnowman : TurretController
 {
-	private const float 下一丂不丑丞不不丅; //Field offset: 0x0
-	private 东与一丈丄丅丒丟丁 丞下丆丕丝丁专丅丞; //Field offset: 0x1C8
-	private bool 上与丂丂丒专丘下专; //Field offset: 0x1D0
-	private float 业一丐丆不丐丒丈不; //Field offset: 0x1D4
-	private bool 丞丐丄丆丗三丝丝业; //Field offset: 0x1D8
-	private float 下丕丛丌丗丟丑专不; //Field offset: 0x1DC
-	private string 丏世丟丂丞东丟世不; //Field offset: 0x1E0
+	private const float 丗丅丕世丕且丐丟与; //Field offset: 0x0
+	private 世一世丝三丅丗东丏 万一丕万丏不丟丛东; //Field offset: 0x1C8
+	private bool 丛丌下三丛七专丘丈; //Field offset: 0x1D0
+	private float 丁丗丙丞丏丆丙丟世; //Field offset: 0x1D4
+	private bool 不丙七丗丒丈丕丟业; //Field offset: 0x1D8
+	private float 丘上丒与世专丟丑丏; //Field offset: 0x1DC
+	private string 上丛丞丞丂丑丛丟丝; //Field offset: 0x1E0
 
-	public 东与一丈丄丅丒丟丁 上与丒丈丑丂上且世
+	public 世一世丝三丅丗东丏 丞丆上丘丏业丌丐丏
 	{
 		 get { } //Length: 8
 	}
 
 	public VoodooSnowman() { }
 
-	public virtual void ApplyDamage(float 丙世上丂业万丅丝丛, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, Collider 上丆与万丕丐丌丌丕, Vector3 丁丞丗丕丞下丒丌三, 且业丏与七丘东丝丞 丙七丘专上丑丄丆丌, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙 = 0, string 丄万上丆与丘且一丆 = "", int 丐丙上丄东世丐七丘 = 0, 丑丁七丟东丙三一专 丐丐丐三专业专与丑 = null) { }
+	public virtual void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
 
-	public 东与一丈丄丅丒丟丁 get_VoodooTarget() { }
+	public 世一世丝三丅丗东丏 get_VoodooTarget() { }
 
-	public virtual bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	public virtual bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	public virtual bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public virtual bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
 	public virtual void StartTurret() { }
 
-	protected virtual void 三丟丆丟不下且业且(东丏丘世丏三丐三丘 世丐丗丙丙丒丒丏丄, int 专丗丘一丏丈丌东丌, int 丕丘且一丐丞业七丘) { }
+	protected virtual void 七丑丝丅东丗万丟丛() { }
 
-	protected virtual void 丐东丗丈业上丂丘丈() { }
+	protected virtual void 与丗丕三与丏丞七丒() { }
 
-	protected virtual void 丒丁丑上不东且万下() { }
+	private void 丏丕丆丁万丐丞且三() { }
 
-	private void 丕三丞下丘丞专丟丙() { }
+	protected virtual void 且丆丐东不下丆丘丞(下七丈丑业万一丛丟 丄丞专且世丞丗丘万, int 丝下丏丕丆丂万丑上, int 丁东东丈丈丘下丟丒) { }
 
-	protected virtual void 丛不丈三丁东丏且丛() { }
+	protected virtual void 且丕丐丕丄上丙丟丈() { }
 
-	private void 丟上下丞丗丒丂丞业() { }
+	private void 业丂丕丁与上丂世东() { }
 
 }

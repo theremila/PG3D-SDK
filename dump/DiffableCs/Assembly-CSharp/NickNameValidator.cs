@@ -3,19 +3,19 @@
 public class NickNameValidator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丗东与丅与丗三业
+	private sealed class 丁上丁丆不世丌且丄
 	{
 		public string input; //Field offset: 0x10
 
-		public 丏丗东与丅与丗三业() { }
+		public 丁上丁丆不世丌且丄() { }
 
-		internal bool 业丐丗与东丆世不万(char c) { }
+		internal bool 三丞丕丙与丁一世丗(char c) { }
 
 	}
 
 	public static NickNameValidator instance; //Field offset: 0x0
 	public UILabel label; //Field offset: 0x20
-	private bool 且丝七丟丛丟丏丅七; //Field offset: 0x28
+	private bool 丈东下下上丂丛丘业; //Field offset: 0x28
 
 	public NickNameValidator() { }
 
@@ -25,14 +25,14 @@ public class NickNameValidator : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public bool ValidateNickName(string 三上上丒东丘丝一丅) { }
+	public bool ValidateNickName(string 丘业丑丕丕丅丙与不) { }
 
-	public bool ValidateNickNameNoAnalytics(string 三上上丒东丘丝一丅) { }
+	public bool ValidateNickNameNoAnalytics(string 丘业丑丕丕丅丙与不) { }
 
-	private int 一丅丙丝丐专丕不与(string 丒丛上丈丅丞丈丘丗) { }
+	private bool 上丘下丂丅一丑丟万(string 万丐丑丛丘业不上丑) { }
 
-	private bool 丑三丄专丞东东七丕(string 丁丌万丑丁且三丁丒) { }
+	private int 与丘业业丟丒东丆丙(string 丛一不三丅丞丐与丒) { }
 
-	private bool 专下丘万丈丒丝丄丌(string 丁丌万丑丁且三丁丒) { }
+	private bool 丝世丏丕丅一世东丘(string 万丐丑丛丘业不上丑) { }
 
 }

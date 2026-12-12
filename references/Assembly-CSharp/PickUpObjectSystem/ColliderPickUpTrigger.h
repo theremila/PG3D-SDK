@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PickUpObjectSystem"sv, "class"sv, "ColliderPickUpTrigger"sv, "internal sealed class ColliderPickUpTrigger : BasePickUpTrigger"sv, ""sv, 3, -1},
     {"PickUpObjectSystem.ColliderPickUpTrigger"sv, "method"sv, "ColliderPickUpTrigger"sv, "public ColliderPickUpTrigger() { }"sv, ""sv, 6, -1},
     {"PickUpObjectSystem.ColliderPickUpTrigger"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 8, -1},
-    {"PickUpObjectSystem.ColliderPickUpTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }"sv, ""sv, 10, -1},
+    {"PickUpObjectSystem.ColliderPickUpTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 10, -1},
 }};
 }

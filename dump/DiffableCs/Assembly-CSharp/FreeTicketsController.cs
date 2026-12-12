@@ -5,6 +5,6 @@ public class FreeTicketsController : MonoBehaviour
 
 	public FreeTicketsController() { }
 
-	private void 下丈丆丂与丗丆丒丞() { }
+	private void 丛三世一下且丘且丏() { }
 
 }

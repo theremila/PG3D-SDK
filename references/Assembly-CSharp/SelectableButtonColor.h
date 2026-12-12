@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SelectableButtonColor.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "SelectableButtonColor"sv, "internal sealed class SelectableButtonColor : PGBehaviour"sv, ""sv, 3, -1},
-    {"SelectableButtonColor"sv, "class"sv, "万上丑丄且一且三丘"sv, "private sealed class 万上丑丄且一且三丘"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"SelectableButtonColor.万上丑丄且一且三丘"sv, "field"sv, "colorToSet"sv, "public Color colorToSet; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"SelectableButtonColor.万上丑丄且一且三丘"sv, "method"sv, "万上丑丄且一且三丘"sv, "public 万上丑丄且一且三丘() { }"sv, ""sv, 10, -1},
-    {"SelectableButtonColor.万上丑丄且一且三丘"sv, "method"sv, "丞七上丁不下丕丗丕"sv, "internal void 丞七上丁不下丕丗丕(UIWidget ressiver) { }"sv, ""sv, 12, -1},
+    {"SelectableButtonColor"sv, "class"sv, "丄上世丙一丝丟丗东"sv, "private sealed class 丄上世丙一丝丟丗东"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"SelectableButtonColor.丄上世丙一丝丟丗东"sv, "field"sv, "colorToSet"sv, "public Color colorToSet; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"SelectableButtonColor.丄上世丙一丝丟丗东"sv, "method"sv, "丄上世丙一丝丟丗东"sv, "public 丄上世丙一丝丟丗东() { }"sv, ""sv, 10, -1},
+    {"SelectableButtonColor.丄上世丙一丝丟丗东"sv, "method"sv, "丛丈万下业丟业七与"sv, "internal void 丛丈万下业丟业七与(UIWidget ressiver) { }"sv, ""sv, 12, -1},
     {"SelectableButtonColor"sv, "field"sv, "selectableButton"sv, "private SelectableButton selectableButton; //Field offset: 0x50"sv, "[SerializeField]"sv, 17, 80},
     {"SelectableButtonColor"sv, "field"sv, "selectedColor"sv, "public Color selectedColor; //Field offset: 0x58"sv, ""sv, 18, 88},
     {"SelectableButtonColor"sv, "field"sv, "notSelectedColor"sv, "public Color notSelectedColor; //Field offset: 0x68"sv, ""sv, 19, 104},

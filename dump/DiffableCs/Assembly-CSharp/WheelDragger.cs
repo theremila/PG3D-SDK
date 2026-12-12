@@ -12,23 +12,23 @@ internal sealed class WheelDragger : PGBehaviour
 	private float inertiaFade; //Field offset: 0x60
 	[SerializeField]
 	private Transform point; //Field offset: 0x68
-	private bool 丅丗丑丗丞丐丕丟下; //Field offset: 0x70
-	private Vector3 一世丝与业专七丛丈; //Field offset: 0x74
-	private Vector3 丕且不与丅丄丒丙万; //Field offset: 0x80
-	private float 不丛丈上万七七丙丞; //Field offset: 0x8C
+	private bool 且丛不专下不丄丗丏; //Field offset: 0x70
+	private Vector3 丑丒与丕专丏七丏丈; //Field offset: 0x74
+	private Vector3 丐丑丆丏丛丞与丅东; //Field offset: 0x80
+	private float 丘丂丒丞不丙下丏丏; //Field offset: 0x8C
 
 	public WheelDragger() { }
 
-	private void OnPress(bool 丅丅丏丟七丐下丘丘) { }
+	private void OnPress(bool 丁丟丗丏丑丙七丑不) { }
 
 	internal void Reset() { }
 
 	private void Update() { }
 
-	private bool 丅丑上专丘丞丏丁丗() { }
+	private bool 丄丕业丒丕且与丄且() { }
 
-	private Vector3 且下专丄丌丘一丗上() { }
+	internal void 丐丈不丞丙丐丁丛上(bool 丁丟丗丏丑丙七丑不) { }
 
-	internal void 且丙丙东丌东丒丘业(bool 丅丅丏丟七丐下丘丘) { }
+	private Vector3 专丅世丟丛且丄且世() { }
 
 }

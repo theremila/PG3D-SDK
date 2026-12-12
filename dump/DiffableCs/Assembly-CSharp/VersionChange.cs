@@ -12,18 +12,18 @@ public class VersionChange
 
 		public <>c() { }
 
-		internal bool 业丂丗且丟丙丑万世(VersionChangeText t) { }
+		internal bool 丘专丁丑丑丑丗且专(VersionChangeText t) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丗东与丅与丗三业
+	private sealed class 丁上丁丆不世丌且丄
 	{
 		public string settedLang; //Field offset: 0x10
 
-		public 丏丗东与丅与丗三业() { }
+		public 丁上丁丆不世丌且丄() { }
 
-		internal bool 且丐且丛业丒丟丗东(VersionChangeText t) { }
+		internal bool 下丛丌上丈丐丙专与(VersionChangeText t) { }
 
 	}
 
@@ -58,6 +58,6 @@ public class VersionChange
 
 	public Texture2D get_ImageTexture() { }
 
-	private string 一上不七丗丗与一丆(List<VersionChangeText> 丝三七丙丘丗万上丟) { }
+	private string 丈且丕丑专三丐与丆(List<VersionChangeText> 丌下业丐三丛丟业下) { }
 
 }

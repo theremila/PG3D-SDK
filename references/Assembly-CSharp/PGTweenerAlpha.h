@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGTweenerAlpha"sv, "field"sv, "toAlpha"sv, "private float toAlpha; //Field offset: 0x54"sv, "[SerializeField]"sv, 8, 84},
     {"PGTweenerAlpha"sv, "field"sv, "_widget"sv, "private UIWidget _widget; //Field offset: 0x58"sv, "[SerializeField]"sv, 10, 88},
     {"PGTweenerAlpha"sv, "method"sv, "PGTweenerAlpha"sv, "public PGTweenerAlpha() { }"sv, ""sv, 12, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丆丗丗三一丘丈丘万"sv, "internal void 丆丗丗三一丘丈丘万(float 七丆业专丒丌丌丏丄, float 丄丗丈万丆丅丅丏不) { }"sv, ""sv, 14, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丆丗丗三一丘丈丘万"sv, "internal void 丆丗丗三一丘丈丘万(float 七丆业专丒丌丌丏丄, float 丄丗丈万丆丅丅丏不, float 上丆丗丙丐丘丅丄丈, AnimationCurve 丈业专与丐丙专丑三 = null) { }"sv, ""sv, 16, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丌丅丆丘万丈七丞三"sv, "protected virtual void 丌丅丆丘万丈七丞三(float 丞丟丟上七丗不下丐) { }"sv, ""sv, 18, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丒业与一东丞与丁丒"sv, "internal void 丒业与一东丞与丁丒(UIWidget 东丟丏业丅且丞一一) { }"sv, ""sv, 20, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丞丘丙下下丐东一丕"sv, "protected virtual void 丞丘丙下下丐东一丕() { }"sv, ""sv, 22, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丂且丑与东七丒东不"sv, "protected virtual void 丂且丑与东七丒东不() { }"sv, ""sv, 14, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "世丆丑丛丗丒丅丁三"sv, "protected virtual void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 16, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "世丈且丛专丘丂丁七"sv, "internal void 世丈且丛专丘丂丁七(UIWidget 一丟业丝七丕与三东) { }"sv, ""sv, 18, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且) { }"sv, ""sv, 20, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗, AnimationCurve 丈三丗万不丙丙一丝 = null) { }"sv, ""sv, 22, -1},
 }};
 }

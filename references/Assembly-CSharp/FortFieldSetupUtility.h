@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortFieldSetupUtility.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "FortFieldSetupUtility"sv, "internal sealed class FortFieldSetupUtility : PGBehaviour"sv, ""sv, 3, -1},
-    {"FortFieldSetupUtility"sv, "field"sv, "下万丝丛业丁一丕丁"sv, "internal static FortFieldSetupUtility 下万丝丛业丁一丕丁; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"FortFieldSetupUtility"sv, "field"sv, "上业三三专丝世业世"sv, "internal static FortFieldSetupUtility 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"FortFieldSetupUtility"sv, "field"sv, "fieldCameraTransform"sv, "private Transform fieldCameraTransform; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"FortFieldSetupUtility"sv, "field"sv, "buttonUtility"sv, "private GameObject buttonUtility; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
     {"FortFieldSetupUtility"sv, "field"sv, "placeForTurretInfo"sv, "internal Transform placeForTurretInfo; //Field offset: 0x60"sv, "[SerializeField]"sv, 11, 96},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"FortFieldSetupUtility"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 17, -1},
     {"FortFieldSetupUtility"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
     {"FortFieldSetupUtility"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 21, -1},
-    {"FortFieldSetupUtility"sv, "method"sv, "不三丄上上一与丝丝"sv, "internal void 不三丄上上一与丝丝(Transform 上世丅业丕东丌不与) { }"sv, ""sv, 23, -1},
-    {"FortFieldSetupUtility"sv, "method"sv, "业丏丈丄丑且业丂丟"sv, "internal void 业丏丈丄丑且业丂丟() { }"sv, ""sv, 25, -1},
+    {"FortFieldSetupUtility"sv, "method"sv, "业丄丅丛东与世上且"sv, "internal void 业丄丅丛东与世上且(Transform 丂三下丗丝且与丝且) { }"sv, ""sv, 23, -1},
+    {"FortFieldSetupUtility"sv, "method"sv, "业世丂与下丘丂上不"sv, "internal void 业世丂与下丘丂上不() { }"sv, ""sv, 25, -1},
 }};
 }

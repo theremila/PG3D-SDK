@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/JoystickController.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "JoystickController"sv, "internal sealed class JoystickController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"JoystickController"sv, "field"sv, "丈下丞丗丒七专丐一"sv, "internal static UIJoystick 丈下丞丗丒七专丐一; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"JoystickController"sv, "field"sv, "七业丄丂丟丂一丈丐"sv, "internal static TouchPadController 七业丄丂丟丂一丈丐; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"JoystickController"sv, "field"sv, "三下丑丝业丄丈世丄"sv, "internal static TouchPadInJoystick 三下丑丝业丄丈世丄; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"JoystickController"sv, "field"sv, "上丈丟丑丕七丝上丒"sv, "internal static Camera 上丈丟丑丕七丝上丒; //Field offset: 0x18"sv, ""sv, 8, 24},
+    {"JoystickController"sv, "field"sv, "上丆丆且丛丑丏丁东"sv, "internal static UIJoystick 上丆丆且丛丑丏丁东; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"JoystickController"sv, "field"sv, "丈与七丄丕丕丛丂丌"sv, "internal static TouchPadController 丈与七丄丕丕丛丂丌; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"JoystickController"sv, "field"sv, "不丟万丏东丗专与与"sv, "internal static TouchPadInJoystick 不丟万丏东丗专与与; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"JoystickController"sv, "field"sv, "与且万东不丆丈丟丛"sv, "internal static Camera 与且万东不丆丈丟丛; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"JoystickController"sv, "field"sv, "_leftJoystick"sv, "public UIJoystick _leftJoystick; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"JoystickController"sv, "field"sv, "_rightJoystick"sv, "public TouchPadController _rightJoystick; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"JoystickController"sv, "field"sv, "_leftTouchPad"sv, "public TouchPadInJoystick _leftTouchPad; //Field offset: 0x30"sv, ""sv, 11, 48},
     {"JoystickController"sv, "method"sv, "JoystickController"sv, "public JoystickController() { }"sv, ""sv, 13, -1},
     {"JoystickController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
-    {"JoystickController"sv, "method"sv, "丗丙丟丗业专丙丑丘"sv, "internal static bool 丗丙丟丗业专丙丑丘() { }"sv, ""sv, 17, -1},
+    {"JoystickController"sv, "method"sv, "不丙丕业一丂东专丌"sv, "internal static bool 不丙丕业一丂东专丌() { }"sv, ""sv, 17, -1},
 }};
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/LevelReset.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "LevelReset"sv, "public class LevelReset : MonoBehaviour, IPointerClickHandler, IEventSystemHandler"sv, ""sv, 3, -1},
     {"LevelReset"sv, "method"sv, "LevelReset"sv, "public LevelReset() { }"sv, ""sv, 6, -1},
-    {"LevelReset"sv, "method"sv, "OnPointerClick"sv, "public override void OnPointerClick(PointerEventData 丗不专下丒丗丞丝丄) { }"sv, ""sv, 8, -1},
+    {"LevelReset"sv, "method"sv, "OnPointerClick"sv, "public override void OnPointerClick(PointerEventData 上丗丝万七丅丏万且) { }"sv, ""sv, 8, -1},
     {"LevelReset"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 10, -1},
 }};
 }

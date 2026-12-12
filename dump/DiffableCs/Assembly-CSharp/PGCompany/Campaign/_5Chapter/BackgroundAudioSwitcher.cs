@@ -3,7 +3,7 @@ namespace PGCompany.Campaign._5Chapter;
 public sealed class BackgroundAudioSwitcher : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七一丐丆丘且丟丏东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆东丛丐三东专三丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public sealed class BackgroundAudioSwitcher : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七一丐丆丘且丟丏东(int <>1__state) { }
+		public 丆东丛丐三东专三丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ public sealed class BackgroundAudioSwitcher : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 下三丞下丟与七丝丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丌丞丄丐丞丈三丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -65,7 +65,7 @@ public sealed class BackgroundAudioSwitcher : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下三丞下丟与七丝丏(int <>1__state) { }
+		public 丘丌丞丄丐丞丈三丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -84,7 +84,7 @@ public sealed class BackgroundAudioSwitcher : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 专东万与三丙丞丄丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丝丞丒万下三下丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -105,7 +105,7 @@ public sealed class BackgroundAudioSwitcher : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专东万与三丙丞丄丘(int <>1__state) { }
+		public 业丝丞丒万下三下丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -124,7 +124,7 @@ public sealed class BackgroundAudioSwitcher : PGBehaviour
 	}
 
 	public static AudioSource AudioSource; //Field offset: 0x0
-	private static float 万下丝丂不万丝丄与; //Field offset: 0x8
+	private static float 三丝不丈丅丌丄万丛; //Field offset: 0x8
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0x50
 	[Min(0)]
@@ -136,7 +136,7 @@ public sealed class BackgroundAudioSwitcher : PGBehaviour
 	private AudioClip battleClip; //Field offset: 0x60
 	[SerializeField]
 	private AudioClip bossClip; //Field offset: 0x68
-	private Coroutine 丒丈丂丗万上业一且; //Field offset: 0x70
+	private Coroutine 丕丛丒丗丙一丆丂丂; //Field offset: 0x70
 
 	private static BackgroundAudioSwitcher() { }
 
@@ -148,27 +148,27 @@ public sealed class BackgroundAudioSwitcher : PGBehaviour
 
 	public void EnterBoss() { }
 
-	public void PlayTrack(AudioClip 丞丌专丝万丟丄丁丂, Nullable<Single> 丝且丟丒一七丞丕丞 = null, bool 丏下不东世一七丏丈 = false) { }
+	public void PlayTrack(AudioClip 世丁专一万丐不丛丈, Nullable<Single> 上三丐丂丐丟丞丆丘 = null, bool 丘丟丈不丂丈丏一上 = false) { }
 
-	public static void SetBackgroundMusicEnabled(bool 丄丌万一专丁丆丕丄) { }
+	public static void SetBackgroundMusicEnabled(bool 丗三丛丄与丁丆丗丆) { }
 
-	public static void SetBackgroundMusicVolume(float 丒丌七且丂丝不不丗) { }
+	public static void SetBackgroundMusicVolume(float 上丌世丄东丕丂丆专) { }
 
 	private void Start() { }
 
-	public void StopTrack(Nullable<Single> 丝且丟丒一七丞丕丞 = null) { }
+	public void StopTrack(Nullable<Single> 上三丐丂丐丟丞丆丘 = null) { }
 
-	private void 丈丕丗世业专业丟丑() { }
+	[IteratorStateMachine(typeof(丘丌丞丄丐丞丈三丅))]
+	private IEnumerator 一丛丑上专一丙丒丏(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗) { }
 
-	[IteratorStateMachine(typeof(下三丞下丟与七丝丏))]
-	private IEnumerator 丈丟丒下上丘七丘东(float 七丆业专丒丌丌丏丄, float 丄丗丈万丆丅丅丏不, float 上丆丗丙丐丘丅丄丈) { }
+	[IteratorStateMachine(typeof(丆东丛丐三东专三丒))]
+	private IEnumerator 丐东一丟且东丞丝世(float 上三丐丂丐丟丞丆丘) { }
 
-	private void 不丕丐丂东下上与一() { }
+	[IteratorStateMachine(typeof(业丝丞丒万下三下丏))]
+	private IEnumerator 东丒丒丑丞业丁丟丛(AudioClip 世业丁三丕东业与丙, float 上三丐丂丐丟丞丆丘) { }
 
-	[IteratorStateMachine(typeof(专东万与三丙丞丄丘))]
-	private IEnumerator 世东丌一且丕丟丟丆(AudioClip 丅丄丝丂丕丕丟丄丁, float 丝且丟丒一七丞丕丞) { }
+	private void 丝业丛丗丛且专丟专() { }
 
-	[IteratorStateMachine(typeof(七一丐丆丘且丟丏东))]
-	private IEnumerator 丛七三丆东丐丄上与(float 丝且丟丒一七丞丕丞) { }
+	private void 丟一东业丐丏专丛一() { }
 
 }

@@ -4,7 +4,7 @@
 [ExecuteInEditMode]
 public class UIScrollBar : UISlider
 {
-	private enum 且上丕东丟万东丁业 : int
+	private enum 上七七丑丂丌下丛丌 : int
 	{
 		Horizontal = 0,
 		Vertical = 1,
@@ -19,19 +19,19 @@ public class UIScrollBar : UISlider
 	private float mScroll; //Field offset: 0x8C
 	[HideInInspector]
 	[SerializeField]
-	private 且上丕东丟万东丁业 mDir; //Field offset: 0x90
+	private 上七七丑丂丌下丛丌 mDir; //Field offset: 0x90
 
-	[Obsolete("Use 'value' instead")]
-	public float 丁七且七丅丅丄一万
-	{
-		 get { } //Length: 70
-		 set { } //Length: 8
-	}
-
-	public float 丄丌不丄丞与丗丛且
+	public float 丅丟世丗丝丁丕万丗
 	{
 		 get { } //Length: 9
 		 set { } //Length: 401
+	}
+
+	[Obsolete("Use 'value' instead")]
+	public float 万东七丌三下丏一丘
+	{
+		 get { } //Length: 70
+		 set { } //Length: 8
 	}
 
 	public UIScrollBar() { }
@@ -42,14 +42,14 @@ public class UIScrollBar : UISlider
 
 	public float get_scrollValue() { }
 
-	public void set_barSize(float 丞丟丟上七丗不下丐) { }
+	public void set_barSize(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_scrollValue(float 丞丟丟上七丗不下丐) { }
+	public void set_scrollValue(float 丞丟丙丅下万丒丙七) { }
 
-	protected virtual void 与七丆不上上丄丗万() { }
+	protected virtual void 丌丑丒丑丗丗万丘丏() { }
 
-	protected virtual void 丝丂一世丛三丘丏万() { }
+	protected virtual void 丙东丗丂上上且丅丆() { }
 
-	protected virtual float 丞一丕与七丒丑且丛(Vector2 不上万丏丆万丙下一) { }
+	protected virtual float 丙丞丟丑三丅且丅丙(Vector2 丑丏东丏丐丂与丁丆) { }
 
 }

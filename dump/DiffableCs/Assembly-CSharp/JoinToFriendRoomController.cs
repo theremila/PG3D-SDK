@@ -13,54 +13,30 @@ internal sealed class JoinToFriendRoomController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丄上丂上丂丆丄丕下() { }
+		internal void 丄与上丟万丝丝一丏() { }
 
-		internal void 丗下丞七七丙丑与专() { }
+		internal void 三丆丂丟丝东丄三丆() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丐丅业上丛上丅丝
+	private sealed class 一上一丏丒丗丏丈丘
 	{
 		public JoinToFriendRoomController <>4__this; //Field offset: 0x10
 		public UnlockPremiumMapView unlockPremiumMapView; //Field offset: 0x18
 		public Action successfulUnlockCallback; //Field offset: 0x20
 		public string levelName; //Field offset: 0x28
 
-		public 丏丐丅业上丛上丅丝() { }
+		public 一上一丏丒丗丏丈丘() { }
 
-		internal void 丁七丞不东丈丕丟丂(object sender, EventArgs e) { }
+		internal void 一世丈丞不丙三丏丝(object sender, EventArgs e) { }
 
-		internal void 下丏丅丌业丛上丏下(object sender, EventArgs e) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丐丆下且七丞丗丆七
-	{
-		public LoadingNGUIController loading; //Field offset: 0x10
-
-		public 丐丆下且七丞丗丆七() { }
-
-		internal void 业丙丐丑丘且上丝一(Texture full) { }
+		internal void 东丗丟丝世且丏丅世(object sender, EventArgs e) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐世东专东丛丌丒不
-	{
-		public string levelName; //Field offset: 0x10
-		public Action successfulUnlockCallback; //Field offset: 0x18
-		public UnlockPremiumMapView unlockPremiumMapView; //Field offset: 0x20
-
-		public 丐世东专东丛丌丒不() { }
-
-		internal void 一丌丆世丌丘下丏上() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丐丞三世丞丗且丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七世丘万丘丁下丏丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -79,7 +55,7 @@ internal sealed class JoinToFriendRoomController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丐丞三世丞丗且丂(int <>1__state) { }
+		public 七世丘万丘丁下丏丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -97,25 +73,49 @@ internal sealed class JoinToFriendRoomController : MonoBehaviour
 
 	}
 
-	internal static JoinToFriendRoomController 丒丘丆丒丟丕万东东; //Field offset: 0x0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
-	private bool 丛一业丁丞丐且丕丄; //Field offset: 0x28
-	private bool 丞不专丄丄万丌丗丟; //Field offset: 0x29
-	private LoadingNGUIController 且丄丅丄丛丄且且下; //Field offset: 0x30
-	private string 丙下丌七丆七丈丑七; //Field offset: 0x38
-	private float 丅丞丐丌丟丟不专丝; //Field offset: 0x40
+	[CompilerGenerated]
+	private sealed class 上丝丞上万东丛丒业
+	{
+		public string levelName; //Field offset: 0x10
+		public Action successfulUnlockCallback; //Field offset: 0x18
+		public UnlockPremiumMapView unlockPremiumMapView; //Field offset: 0x20
+
+		public 上丝丞上万东丛丒业() { }
+
+		internal void 丄业上丈丘下专世专() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙上七丏丞丛下丙丌
+	{
+		public LoadingNGUIController loading; //Field offset: 0x10
+
+		public 丙上七丏丞丛下丙丌() { }
+
+		internal void 丒七业专丗丅丂丛与(Texture full) { }
+
+	}
+
+	internal static JoinToFriendRoomController 丑一三丏不丞上丅万; //Field offset: 0x0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private bool 丛丒丘丁丝七丂丛万; //Field offset: 0x28
+	private bool 丕丕丁万丑丟丞不丕; //Field offset: 0x29
+	private LoadingNGUIController 丏丛万与丈丈丗专丄; //Field offset: 0x30
+	private string 丒丗下万丘丟世丁丆; //Field offset: 0x38
+	private float 丛丞丏丌丒丙丁与丄; //Field offset: 0x40
 	public UITexture backgroundConnectTexture; //Field offset: 0x48
 	public GameObject connectPanel; //Field offset: 0x50
 	public int gameMode; //Field offset: 0x58
 	public GameObject infoBoxContainer; //Field offset: 0x60
 	public UILabel infoBoxLabel; //Field offset: 0x68
 	public UIInput inputPasswordLabel; //Field offset: 0x70
-	private bool 丂七业一丛七丘世万; //Field offset: 0x78
+	private bool 与世丗丂丘丅一与丈; //Field offset: 0x78
 	public GameObject passwordPanel; //Field offset: 0x80
 	public string roomName; //Field offset: 0x88
 	public GameObject wrongPasswordLabel; //Field offset: 0x90
-	private string 七世丙丁东丌丈丘一; //Field offset: 0x98
-	private bool 一万丈丙丙丅丅丅丈; //Field offset: 0xA0
+	private string 丐丕丗丛丒下与丛丑; //Field offset: 0x98
+	private bool 一丌丘丄丂丈丕丟丐; //Field offset: 0xA0
 
 	private static JoinToFriendRoomController() { }
 
@@ -141,55 +141,55 @@ internal sealed class JoinToFriendRoomController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnFailedToConnectToPhoton(int 丑丆专丗丝丙一丝业) { }
+	private void OnFailedToConnectToPhoton(int 万丈且不世业不丌丕) { }
 
 	public void OnJoinedLobby() { }
 
 	private void OnJoinedRoom() { }
 
-	private void OnPhotonJoinRoomFailed(bool 万丞且丛下专丘下丆) { }
+	private void OnPhotonJoinRoomFailed(bool 丅丝三不丘丂世且丆) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一丂丏丏丗万丐下丛(UnlockPremiumMapView 不业丗丑丈丏丛不东) { }
+	private void 丂丅七三丛丁丄世与(Action 丑不丟不丁上丞丞世, string 丏与七丞上丌丂丝专) { }
 
-	private void 一丒丌万丙丂丏世且(string 三上上丒东丘丝一丅) { }
+	private void 丂丏丆万万万丛七且(string 专丄丂丁丐不世丛丏) { }
 
-	private void 丆三不丞丏万七且丘(UnlockPremiumMapView 不业丗丑丈丏丛不东, Action 上且丒丒专三丒万丗, string 上上丕丈丁七丒不丄) { }
+	private void 丄上丈丂丌丛三不丌() { }
 
-	private void 三丒丑丕丝世与与世(string 万丂丌丗丄丁下万一 = "", bool 丕下万丈丞且丈万下 = false, 丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏 = null) { }
+	private void 丄丌业丘丒且不丟丛(UnlockPremiumMapView 丅丆丆丆不丟丒上下) { }
 
-	private void 下三丕丁丕且丛与丂(string 丂丞丆丘丐万业丗业) { }
+	private void 下丛丗丅专上丕丆丘(string 丞上业万丝丙下丁丄 = "", bool 丕丒不丁丕世专丟丘 = false, 世不上丒丈丅三丄丛 丝下丕丕上丌上七七 = null) { }
 
-	[CompilerGenerated]
-	private void 丌丆丐丈一三丘丂业() { }
+	private void 与与东东丆业丁万专() { }
 
-	private void 丌丌丝丏丟丑丌丑世() { }
+	internal void 丏下丄丅上东专丗丅(int 一丙丐专东丙丞丒丅, string 丛世丑三丒东七丗东, string 丐且丈丑丏丌专丂不, string 上三丝丟万丟上万丌, string 世丕丒三不一丈丌丕 = null) { }
 
-	private bool 不丛丈万丌丌丙丟丑() { }
-
-	private void 与丟丙万丒丈与丞七(bool 东丌上丑东世一一专) { }
+	private void 丒丛丂丁且上业丌丅(string 丘业丑丕丕丅丙与不) { }
 
 	[CompilerGenerated]
-	private bool 与丟东丘丝丂世丌上() { }
+	private void 专七东丙不丂业丛丙() { }
 
-	private void 丒丟下丗丑东丅下丄() { }
+	private void 专丛丐七丐专丗丂上() { }
 
-	private void 专丁丌丒丌丏丝丆丄() { }
+	private void 丕丒丈丆丐丁丞世上() { }
 
-	private void 专丝丗丘丈七丝七丞() { }
+	private bool 世丆丆丈丅丞与不一() { }
 
-	[IteratorStateMachine(typeof(丙丐丞三世丞丗且丂))]
-	private IEnumerator 丙丐丝丟丙丈丌丛丟() { }
+	private void 世丝下专丑与丐不丄(string 丞上业万丝丙下丁丄, 世不上丒丈丅三丄丛 丝下丕丕上丌上七七 = null) { }
 
-	private void 丙专丒业专万与丛上() { }
+	[IteratorStateMachine(typeof(七世丘万丘丁下丏丝))]
+	private IEnumerator 丘丙丂上丈专一专丑() { }
 
-	private void 丛且且丁丂七丂万丂(string 万丂丌丗丄丁下万一, 丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏 = null) { }
+	private void 丙丙七丐业丁七不丛(bool 东七七丙世不丙丑丗) { }
 
-	private void 东下上万业丆业丒且(Action 上且丒丒专三丒万丗, string 上上丕丈丁七丒不丄) { }
+	private void 丞下三三丁丐丈丌专(UnlockPremiumMapView 丅丆丆丆不丟丒上下, Action 丑不丟不丁上丞丞世, string 丏与七丞上丌丂丝专) { }
 
-	internal void 丝世丅丆且丆丆丞东(int 丁上丈丑万三不专不, string 丛万丆丝丕上一与丞, string 东丂三丑不东一丛丙, string 丝专丒丑丝万一丌东, string 丒与专下丆且且上丆 = null) { }
+	[CompilerGenerated]
+	private bool 丞且丅丅东且丄上丞() { }
+
+	private void 丟一丌七丕丌业丘丗() { }
 
 }

@@ -26,32 +26,32 @@ internal sealed class RouletteAdsCommonCellUI : PGBehaviour
 	internal float dropAnimationDuration; //Field offset: 0xA0
 	[SerializeField]
 	private ParticleSystem dropParticles; //Field offset: 0xA8
-	private 丙世东丘丈丗三丛下 业三丁丘七丒专丘专; //Field offset: 0xB0
-	internal int 专上丙上且东丝丛丘; //Field offset: 0xB8
+	private 丗丞丌丞三丂丕专不 业丙七丙丌丝丐七世; //Field offset: 0xB0
+	internal int 丘且丘丟万丂丐业上; //Field offset: 0xB8
 
-	internal 丙世东丘丈丗三丛下 丗专丕世七丞丘丙丐
+	internal 丗丞丌丞三丂丕专不 丘丞丞丐万丙东丅丙
 	{
 		internal get { } //Length: 8
 	}
 
 	public RouletteAdsCommonCellUI() { }
 
-	internal void 丁丕丙丐丈丒丅丒三() { }
+	internal bool 一三丘丗丐丗七丝三() { }
 
-	internal void 丁丞丏业丛丐上业一() { }
+	internal void 丅丄与丁丈丏丗七丒() { }
 
-	internal 丙世东丘丈丗三丛下 万丕业三丂东七丂丑() { }
+	internal void 万丄七丁世世丙丌丗() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丈丌且丈丝下上上三() { }
 
-	internal void 三丅丛上丄三丂且丕() { }
+	internal 丗丞丌丞三丂丕专不 丑丐丙丙一丟丌丁专() { }
 
-	internal void 丗丐丘丘丆不东专丆() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(丙世东丘丈丗三丛下 丐下丝丁丁丏丆万丁) { }
+	internal void 丕专丐丅丅丘丞丅丈() { }
 
-	internal void 东丗丁三上上丅一与() { }
+	internal void 世丅专与且万丌丗七(丗丞丌丞三丂丕专不 丗丞丏与万业丘专业) { }
 
-	internal bool 丟丈丕丘与丁一东且() { }
+	internal void 丝不东且丘丄与丞东() { }
 
 }

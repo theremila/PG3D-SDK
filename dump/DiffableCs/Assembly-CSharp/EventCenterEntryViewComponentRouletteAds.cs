@@ -10,8 +10,8 @@ internal sealed class EventCenterEntryViewComponentRouletteAds : EventCenterEntr
 	private List<GameObject> enableIfNoAds; //Field offset: 0x70
 	[SerializeField]
 	private List<GameObject> disableIfNoAds; //Field offset: 0x78
-	private 丛万且一丌七丒丅下 丗丄且丝世下丐东上; //Field offset: 0x80
-	private 与东丕丆丅业丛丂丁 丛业专与一丕丌丙与; //Field offset: 0x88
+	private 丝三专东丘丆业丟丆 丁一万上业丗丈世下; //Field offset: 0x80
+	private 丙丟丛丂三上丂丕丐 专七丂丅一丏丗七东; //Field offset: 0x88
 
 	public EventCenterEntryViewComponentRouletteAds() { }
 
@@ -19,6 +19,6 @@ internal sealed class EventCenterEntryViewComponentRouletteAds : EventCenterEntr
 
 	private void OnEnable() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
 }

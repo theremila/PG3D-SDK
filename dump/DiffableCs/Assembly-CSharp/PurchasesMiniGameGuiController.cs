@@ -3,26 +3,26 @@
 public sealed class PurchasesMiniGameGuiController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万上丑丄且一且三丘
+	private sealed class 丄上世丙一丝丟丗东
 	{
 		public bool canBuy; //Field offset: 0x10
 
-		public 万上丑丄且一且三丘() { }
+		public 丄上世丙一丝丟丗东() { }
 
-		internal void 丁丄丞丈世且且专业(UILabel label) { }
+		internal void 丂专丛东丂丙一且不(UIButton b) { }
 
-		internal void 丐丌万万上且丝上万(UIButton b) { }
+		internal void 万丛丐丌丟下东万丏(UILabel label) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丟丂丛世上丒丈丗
+	private sealed class 下丌丒三丗万万丈丅
 	{
 		public PurchaseMiniGameView view; //Field offset: 0x10
 
-		public 专丟丂丛世上丒丈丗() { }
+		public 下丌丒三丗万万丈丅() { }
 
-		internal void 丙下丒丞不丁丙丌万() { }
+		internal void 丆万丘万世万丝上丆() { }
 
 	}
 
@@ -35,10 +35,10 @@ public sealed class PurchasesMiniGameGuiController : MonoBehaviour
 
 	private void Awake() { }
 
-	public void HandleItemClicked(PurchaseMiniGameView 丄丈下丑丕丟丗且丛) { }
+	public void HandleItemClicked(PurchaseMiniGameView 丘丁丌丟专丝业丙丒) { }
 
 	private void Update() { }
 
-	private void 上丛丌丌且与世丑丟() { }
+	private void 丁丈丆丁且丅专丛丑() { }
 
 }

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FortItemSkyboxComponent.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Rilisoft"sv, "class"sv, "FortItemSkyboxComponent"sv, "internal class FortItemSkyboxComponent : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"Rilisoft.FortItemSkyboxComponent"sv, "field"sv, "丝丑丁丐三丝丒丅专"sv, "private Color 丝丑丁丐三丝丒丅专; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"Rilisoft.FortItemSkyboxComponent"sv, "field"sv, "丆世丁丛丝不下七丅"sv, "private FogSettings 丆世丁丛丝不下七丅; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"Rilisoft.FortItemSkyboxComponent"sv, "field"sv, "丕丁丈专一业丈与丏"sv, "private Color 丕丁丈专一业丈与丏; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"Rilisoft.FortItemSkyboxComponent"sv, "field"sv, "且丝万丘丛丈下丌丒"sv, "private FogSettings 且丝万丘丛丈下丌丒; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"Rilisoft.FortItemSkyboxComponent"sv, "field"sv, "_ambientColor"sv, "private Color _ambientColor; //Field offset: 0x38"sv, "[SerializeField]"sv, 9, 56},
     {"Rilisoft.FortItemSkyboxComponent"sv, "field"sv, "_fog"sv, "private FogSettings _fog; //Field offset: 0x48"sv, "[SerializeField]"sv, 11, 72},
     {"Rilisoft.FortItemSkyboxComponent"sv, "method"sv, "FortItemSkyboxComponent"sv, "public FortItemSkyboxComponent() { }"sv, ""sv, 13, -1},

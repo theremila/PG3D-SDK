@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"SmartUiGrid"sv, "field"sv, "changeXAxis"sv, "internal bool changeXAxis; //Field offset: 0x74"sv, "[SerializeField]"sv, 12, 116},
     {"SmartUiGrid"sv, "method"sv, "SmartUiGrid"sv, "public SmartUiGrid() { }"sv, ""sv, 14, -1},
     {"SmartUiGrid"sv, "method"sv, "RepositionObjectAfterGrid"sv, "public void RepositionObjectAfterGrid() { }"sv, "[ContextMenu(\"Reposition Object After Grid\")]"sv, 17, -1},
-    {"SmartUiGrid"sv, "method"sv, "七世上丒丂丈与且专"sv, "internal int 七世上丒丂丈与且专() { }"sv, ""sv, 19, -1},
-    {"SmartUiGrid"sv, "method"sv, "丌丟与不丐丙下下不"sv, "internal int 丌丟与不丐丙下下不() { }"sv, ""sv, 21, -1},
-    {"SmartUiGrid"sv, "method"sv, "丒丟丑丒下且专丄丗"sv, "internal GameObject 丒丟丑丒下且专丄丗(GameObject 丞丙世丄七丟且东丄) { }"sv, ""sv, 23, -1},
-    {"SmartUiGrid"sv, "method"sv, "丕三七世丘丛丌三丂"sv, "internal void 丕三七世丘丛丌三丂(GameObject 丘丁丅丘一丌丕丕与) { }"sv, ""sv, 25, -1},
+    {"SmartUiGrid"sv, "method"sv, "丄丁与一一万丞丅丁"sv, "internal void 丄丁与一一万丞丅丁(GameObject 世丁丛丛万丗丌丒三) { }"sv, ""sv, 19, -1},
+    {"SmartUiGrid"sv, "method"sv, "丏丝不丙与丐丘丈不"sv, "internal GameObject 丏丝不丙与丐丘丈不(GameObject 丅丗东丛丞与丛一丏) { }"sv, ""sv, 21, -1},
+    {"SmartUiGrid"sv, "method"sv, "且丘丐一世丂丈丛丅"sv, "internal int 且丘丐一世丂丈丛丅() { }"sv, ""sv, 23, -1},
+    {"SmartUiGrid"sv, "method"sv, "世七丄丐一且下丐东"sv, "internal int 世七丄丐一且下丐东() { }"sv, ""sv, 25, -1},
 }};
 }

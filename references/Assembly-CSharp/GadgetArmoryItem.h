@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"GadgetArmoryItem"sv, "field"sv, "renderArms"sv, "public SkinnedMeshRenderer renderArms; //Field offset: 0x50"sv, ""sv, 13, 80},
     {"GadgetArmoryItem"sv, "method"sv, "GadgetArmoryItem"sv, "public GadgetArmoryItem() { }"sv, ""sv, 15, -1},
     {"GadgetArmoryItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
-    {"GadgetArmoryItem"sv, "method"sv, "丞丏上世丛且丄丄丆"sv, "internal void 丞丏上世丛且丄丄丆() { }"sv, ""sv, 19, -1},
+    {"GadgetArmoryItem"sv, "method"sv, "丐万丙丁丕与下丞三"sv, "internal void 丐万丙丁丕与下丞三() { }"sv, ""sv, 19, -1},
 }};
 }

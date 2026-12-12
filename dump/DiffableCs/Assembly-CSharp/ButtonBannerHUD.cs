@@ -12,25 +12,25 @@ public class ButtonBannerHUD : MonoBehaviour
 
 		public <>c() { }
 
-		internal int 丛丆丘下丁与丟丂丂(ButtonBannerBase left, ButtonBannerBase right) { }
+		internal int 与丞丙世丅丅一万且(ButtonBannerBase left, ButtonBannerBase right) { }
 
 	}
 
-	private const string 与三丙丐上丌丈东上; //Field offset: 0x0
-	private const string 万东东丝丏丙三丛丛; //Field offset: 0x0
-	private const float 丂东世万丗丞丂丙且; //Field offset: 0x0
-	internal static ButtonBannerHUD 下万丝丛业丁一丕丁; //Field offset: 0x0
+	private const string 丕专丟一与丈专丕七; //Field offset: 0x0
+	private const string 丛且丈丐丒丅丆丞丌; //Field offset: 0x0
+	private const float 三丛丂不丟丝丅丝丆; //Field offset: 0x0
+	internal static ButtonBannerHUD 上业三三专丝世业世; //Field offset: 0x0
 	[HideInInspector]
 	public MyCenterOnChild centerScript; //Field offset: 0x20
 	public ButtonBannerBase curShowBanner; //Field offset: 0x28
 	public List<ButtonBannerBase> listActiveBanners; //Field offset: 0x30
 	public List<ButtonBannerBase> listAllBanners; //Field offset: 0x38
 	public Transform objAnchorNoActiveBanners; //Field offset: 0x40
-	private ButtonBannerBase 专东丏丅三三丈世丈; //Field offset: 0x48
+	private ButtonBannerBase 丌丑丕丑下不丄丝丆; //Field offset: 0x48
 	public UIScrollView scrollBanners; //Field offset: 0x50
 	public UIWrapContent wrapBanners; //Field offset: 0x58
 
-	public int 且丂丁丑东丞丑丆丌
+	public int 丕丟与下丅与丘丆丈
 	{
 		 get { } //Length: 50
 		 set { } //Length: 109
@@ -52,9 +52,9 @@ public class ButtonBannerHUD : MonoBehaviour
 
 	public void ResetTimerNextBanner() { }
 
-	public void set_IndexShowBanner(int 丞丟丟上七丗不下丐) { }
+	public void set_IndexShowBanner(int 丞丟丙丅下万丒丙七) { }
 
-	public void ShowBanner(ButtonBannerBase 上丒丆丗丈丒丆丁丄) { }
+	public void ShowBanner(ButtonBannerBase 上丛一丛丙丁业丞业) { }
 
 	public void ShowNextBanner() { }
 
@@ -62,22 +62,22 @@ public class ButtonBannerHUD : MonoBehaviour
 
 	public void StopTimerNextBanner() { }
 
-	private void 丁丘丑下丁丘业丒丘() { }
+	private void 三丄与丒丏丁丟世丏() { }
 
-	private void 七丞丞丟东丟丈丆丂() { }
+	private void 下丟七丐下丑丛下丌() { }
 
-	private void 丌一七且三世丝丛且() { }
+	private void 与丈丞世专丑丛丟丄() { }
 
-	private bool 与下丝丏丟丛专专世(ButtonBannerBase 丗专丂一丌世丆不丏) { }
+	private void 丒丄不七丒丆丘丌七() { }
 
-	private void 专丆丛七丆不丂丙丁() { }
+	private void 丒且丌丆三丘七丅下() { }
 
-	internal static void 丗丑丆业丕七且丟丝() { }
+	private bool 丗丕丒丌与专东丛丛(ButtonBannerBase 三业丄专丑丑业与丙) { }
 
-	private void 业与丙世不丄东下丕(ButtonBannerBase 上丒丆丗丈丒丆丁丄, bool 丛丈万下万且丞三丑 = false) { }
+	private ButtonBannerBase 且下丑三专丛业与丁() { }
 
-	private ButtonBannerBase 丛丐丏丘万东业丘丏() { }
+	internal static void 丕七万丄下万丞丝东() { }
 
-	private void 丞且业一三丏万丕丂() { }
+	private void 丙丂丂丟丁丘三业丁(ButtonBannerBase 上丛一丛丙丁业丞业, bool 业与丒丙丞丘丌世且 = false) { }
 
 }

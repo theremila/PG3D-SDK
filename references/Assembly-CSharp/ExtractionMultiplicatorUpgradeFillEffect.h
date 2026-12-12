@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExtractionMultiplicatorUpgradeFillEffect.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "ExtractionMultiplicatorUpgradeFillEffect"sv, "internal sealed class ExtractionMultiplicatorUpgradeFillEffect : PGBehaviour"sv, ""sv, 3, -1},
-    {"ExtractionMultiplicatorUpgradeFillEffect"sv, "enum"sv, "丄下丅丕丌丅不三丟"sv, "internal enum 丄下丅丕丌丅不三丟 : int"sv, ""sv, 5, -1},
-    {"ExtractionMultiplicatorUpgradeFillEffect.丄下丅丕丌丅不三丟"sv, "enum_value"sv, "Damage"sv, "Damage = 0,"sv, ""sv, 7, -1},
-    {"ExtractionMultiplicatorUpgradeFillEffect.丄下丅丕丌丅不三丟"sv, "enum_value"sv, "Health"sv, "Health = 1,"sv, ""sv, 8, -1},
-    {"ExtractionMultiplicatorUpgradeFillEffect.丄下丅丕丌丅不三丟"sv, "enum_value"sv, "Wanted"sv, "Wanted = 2,"sv, ""sv, 9, -1},
+    {"ExtractionMultiplicatorUpgradeFillEffect"sv, "enum"sv, "万丐丈上丏与丐世丄"sv, "internal enum 万丐丈上丏与丐世丄 : int"sv, ""sv, 5, -1},
+    {"ExtractionMultiplicatorUpgradeFillEffect.万丐丈上丏与丐世丄"sv, "enum_value"sv, "Damage"sv, "Damage = 0,"sv, ""sv, 7, -1},
+    {"ExtractionMultiplicatorUpgradeFillEffect.万丐丈上丏与丐世丄"sv, "enum_value"sv, "Health"sv, "Health = 1,"sv, ""sv, 8, -1},
+    {"ExtractionMultiplicatorUpgradeFillEffect.万丐丈上丏与丐世丄"sv, "enum_value"sv, "Wanted"sv, "Wanted = 2,"sv, ""sv, 9, -1},
     {"ExtractionMultiplicatorUpgradeFillEffect"sv, "field"sv, "stateActive"sv, "public GameObject stateActive; //Field offset: 0x50"sv, ""sv, 12, 80},
     {"ExtractionMultiplicatorUpgradeFillEffect"sv, "field"sv, "stateInactive"sv, "public GameObject stateInactive; //Field offset: 0x58"sv, ""sv, 13, 88},
     {"ExtractionMultiplicatorUpgradeFillEffect"sv, "field"sv, "effectIcon"sv, "public UITexture[] effectIcon; //Field offset: 0x60"sv, ""sv, 14, 96},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"ExtractionMultiplicatorUpgradeFillEffect"sv, "field"sv, "iconExtractionEffectHealth"sv, "public Texture iconExtractionEffectHealth; //Field offset: 0x70"sv, ""sv, 16, 112},
     {"ExtractionMultiplicatorUpgradeFillEffect"sv, "field"sv, "iconExtractionEffectWanted"sv, "public Texture iconExtractionEffectWanted; //Field offset: 0x78"sv, ""sv, 17, 120},
     {"ExtractionMultiplicatorUpgradeFillEffect"sv, "method"sv, "ExtractionMultiplicatorUpgradeFillEffect"sv, "public ExtractionMultiplicatorUpgradeFillEffect() { }"sv, ""sv, 19, -1},
-    {"ExtractionMultiplicatorUpgradeFillEffect"sv, "method"sv, "SetEffectIcon"sv, "public void SetEffectIcon(丄下丅丕丌丅不三丟 丑世万丝与上七丗丗) { }"sv, ""sv, 21, -1},
-    {"ExtractionMultiplicatorUpgradeFillEffect"sv, "method"sv, "SetState"sv, "public void SetState(bool 万丈下丐丄且丈丒三) { }"sv, ""sv, 23, -1},
+    {"ExtractionMultiplicatorUpgradeFillEffect"sv, "method"sv, "SetEffectIcon"sv, "public void SetEffectIcon(万丐丈上丏与丐世丄 丝丟丟下七丟三且丞) { }"sv, ""sv, 21, -1},
+    {"ExtractionMultiplicatorUpgradeFillEffect"sv, "method"sv, "SetState"sv, "public void SetState(bool 丄丗且丘一一与世丑) { }"sv, ""sv, 23, -1},
 }};
 }

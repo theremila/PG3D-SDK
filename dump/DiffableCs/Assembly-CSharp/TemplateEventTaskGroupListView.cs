@@ -6,27 +6,27 @@ internal sealed class TemplateEventTaskGroupListView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丝丄与丙下东下东丐, Boolean> <>9__18_0; //Field offset: 0x8
+		public static Func<丈丙丐丕丙三一业七, Boolean> <>9__18_0; //Field offset: 0x8
 		public static Func<TemplateEventTaskView, Boolean> <>9__18_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅一一丘东丈丏一三(TemplateEventTaskView view) { }
+		internal bool 丛世丛不一丗业专世(丈丙丐丕丙三一业七 ta) { }
 
-		internal bool 丆丟与且七丞且丂丝(丝丄与丙下东下东丐 ta) { }
+		internal bool 丟三业丗一业业业东(TemplateEventTaskView view) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专一丈下东上丛丏丘
+	private sealed class 业丟丐世万丌一下丑
 	{
 		public int group; //Field offset: 0x10
 
-		public 专一丈下东上丛丏丘() { }
+		public 业丟丐世万丌一下丑() { }
 
-		internal bool 丑丗东丗东丅丆丈丘(一七丘丄与丆三七一 x) { }
+		internal bool 丈丁丝一丝万丘丁丈(丐丂丅丝东丙丘丒万 x) { }
 
 	}
 
@@ -50,11 +50,11 @@ internal sealed class TemplateEventTaskGroupListView : PGBehaviour
 	private Transform premiumDescriptionAfterBuyPremium; //Field offset: 0x90
 	[SerializeField]
 	private TimerUI premiumRefreshTimer; //Field offset: 0x98
-	private 丛万丏东丑丒丏专丘 丛业专与一丕丌丙与; //Field offset: 0xA0
-	protected Dictionary<Int32, 一七丘丄与丆三七一> 丌一丅丆一丁丑丝一; //Field offset: 0xA8
-	internal List<TemplateEventTaskView> 丐专且丑丗七丐丌与; //Field offset: 0xB0
+	private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0xA0
+	protected Dictionary<Int32, 丐丂丅丝东丙丘丒万> 一丁且丘丄下丐丟三; //Field offset: 0xA8
+	internal List<TemplateEventTaskView> 丅丞业丕与下且东丐; //Field offset: 0xB0
 
-	internal 丛万丏东丑丒丏专丘 丌且不丄丘丌不下上
+	internal 三下丒丞丗丛丒下丘 丏丌下丆专世上丕业
 	{
 		internal get { } //Length: 8
 	}
@@ -63,16 +63,16 @@ internal sealed class TemplateEventTaskGroupListView : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 万丕七丑丝丄丗丁丐() { }
 
-	private void 专专丂丟丕万丙丕丑() { }
+	private void 丐且世万丏世丘一丌() { }
 
-	protected void 专丛与丝七东丛不一() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal 丛万丏东丑丒丏专丘 丗丅丑丏七专业业丆() { }
+	protected void 专丞丁东与专不丄丏() { }
 
-	internal void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三) { }
+	internal 三下丒丞丗丛丒下丘 丗不丐不丝与上专丙() { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	internal void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
 
 }

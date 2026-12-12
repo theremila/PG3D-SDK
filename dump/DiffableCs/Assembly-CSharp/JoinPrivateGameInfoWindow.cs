@@ -3,12 +3,12 @@
 internal sealed class JoinPrivateGameInfoWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂丙业丘丙丝丒丏丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丌一上与上丌丆丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public JoinPrivateGameInfoWindow <>4__this; //Field offset: 0x20
-		public 丏丑世丄东丘丌丙丙 r; //Field offset: 0x28
+		public 丙东丐不丘丝丂丞上 r; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -23,7 +23,7 @@ internal sealed class JoinPrivateGameInfoWindow : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丙业丘丙丝丒丏丞(int <>1__state) { }
+		public 七丌一上与上丌丆丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,8 +41,8 @@ internal sealed class JoinPrivateGameInfoWindow : PGBehaviour
 
 	}
 
-	private bool 丆丅丘东三三丏上丕; //Field offset: 0x50
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x58
+	private bool 业业丞丄与丁丌丝万; //Field offset: 0x50
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x58
 
 	public JoinPrivateGameInfoWindow() { }
 
@@ -52,15 +52,15 @@ internal sealed class JoinPrivateGameInfoWindow : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void ReadRoom(丏丑世丄东丘丌丙丙 丂丞丈丁业丐下三丕) { }
+	public void ReadRoom(丙东丐不丘丝丂丞上 丌不丈丑七丁丘三丅) { }
 
-	public void ReadRoomNextFrame(丏丑世丄东丘丌丙丙 丂丞丈丁业丐下三丕) { }
+	public void ReadRoomNextFrame(丙东丐不丘丝丂丞上 丌不丈丑七丁丘三丅) { }
 
-	private void 丈丛丕三丒不且丞丛() { }
+	private void 丁丅一丟丘丙业丙上() { }
 
-	private void 丏丈万丗且丝东丁丅() { }
+	private void 丄七专丏世丗丅丌丐() { }
 
-	[IteratorStateMachine(typeof(丂丙业丘丙丝丒丏丞))]
-	private IEnumerator 丑丏丄丟丏上丙丗专(丏丑世丄东丘丌丙丙 丂丞丈丁业丐下三丕) { }
+	[IteratorStateMachine(typeof(七丌一上与上丌丆丞))]
+	private IEnumerator 专丒丕丝丏丅上且世(丙东丐不丘丝丂丞上 丌不丈丑七丁丘三丅) { }
 
 }

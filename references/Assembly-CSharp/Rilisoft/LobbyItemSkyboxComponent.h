@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyItemSkyboxComponent.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyItemSkyboxComponent"sv, "internal class LobbyItemSkyboxComponent : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"Rilisoft.LobbyItemSkyboxComponent"sv, "field"sv, "丝丑丁丐三丝丒丅专"sv, "private Color 丝丑丁丐三丝丒丅专; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"Rilisoft.LobbyItemSkyboxComponent"sv, "field"sv, "丆世丁丛丝不下七丅"sv, "private FogSettings 丆世丁丛丝不下七丅; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"Rilisoft.LobbyItemSkyboxComponent"sv, "field"sv, "丕丁丈专一业丈与丏"sv, "private Color 丕丁丈专一业丈与丏; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"Rilisoft.LobbyItemSkyboxComponent"sv, "field"sv, "且丝万丘丛丈下丌丒"sv, "private FogSettings 且丝万丘丛丈下丌丒; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"Rilisoft.LobbyItemSkyboxComponent"sv, "field"sv, "_listObjectsInLobby"sv, "private List<GameObject> _listObjectsInLobby; //Field offset: 0x38"sv, "[SerializeField]"sv, 9, 56},
     {"Rilisoft.LobbyItemSkyboxComponent"sv, "field"sv, "_listObjectsInPolygon"sv, "private List<GameObject> _listObjectsInPolygon; //Field offset: 0x40"sv, "[SerializeField]"sv, 11, 64},
     {"Rilisoft.LobbyItemSkyboxComponent"sv, "field"sv, "_ambientColor"sv, "private Color _ambientColor; //Field offset: 0x48"sv, "[SerializeField]"sv, 13, 72},
@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft.LobbyItemSkyboxComponent"sv, "method"sv, "LobbyItemSkyboxComponent"sv, "public LobbyItemSkyboxComponent() { }"sv, ""sv, 17, -1},
     {"Rilisoft.LobbyItemSkyboxComponent"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 19, -1},
     {"Rilisoft.LobbyItemSkyboxComponent"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.LobbyItemSkyboxComponent"sv, "method"sv, "丞业丙丆与丗丌下丝"sv, "internal void 丞业丙丆与丗丌下丝(bool 丞与丑丐东业丂上世) { }"sv, ""sv, 23, -1},
+    {"Rilisoft.LobbyItemSkyboxComponent"sv, "method"sv, "东东丏丘万丒丛丟不"sv, "internal void 东东丏丘万丒丛丟不(bool 丘丅丟丝丕丑丄下丌) { }"sv, ""sv, 23, -1},
 }};
 }

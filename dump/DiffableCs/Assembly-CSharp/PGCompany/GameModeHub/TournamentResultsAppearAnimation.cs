@@ -30,12 +30,12 @@ internal sealed class TournamentResultsAppearAnimation : MonoBehaviour
 	private float _readHold; //Field offset: 0x24
 	[SerializeField]
 	private RevealStep[] _steps; //Field offset: 0x28
-	private float 丏丒与专一万丌与丕; //Field offset: 0x30
-	private float 丂丕丈丝七丌丟业丟; //Field offset: 0x34
-	private bool 丈丌丄丟下七丙丆业; //Field offset: 0x38
-	private bool 丁丕丞一丕与不丒丌; //Field offset: 0x39
+	private float 丞丄丌丌与丝七丟丁; //Field offset: 0x30
+	private float 东丁丕丅丏丕且丑丁; //Field offset: 0x34
+	private bool 不万丏丞丞丙丞世且; //Field offset: 0x38
+	private bool 东不三丞专丐丙丙业; //Field offset: 0x39
 
-	internal bool 丗丑丁丑丏万丙丝上
+	internal bool 丞丐下丟不丐丕一丄
 	{
 		internal get { } //Length: 5
 	}
@@ -48,14 +48,14 @@ internal sealed class TournamentResultsAppearAnimation : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 七业东丝业与丐丛专() { }
+	private void 丄丄丘丗丆业上专丐(float 丏一丒上丛丝丏三丌) { }
 
-	private void 丑丝不丒丁下不下一(float 与丒丘一丌不万万丘) { }
+	private void 丄丐丏丗丞丘上丙三(float 丏一丒上丛丝丏三丌) { }
 
-	internal bool 且丘丞丈丑丛丘丘七() { }
+	private void 丄丞丌丅丆丘丂上丕() { }
 
-	private void 丕上丆丘丐世一丝业() { }
+	internal bool 业丝世丈丑世一三丂() { }
 
-	private void 世下上丕七七与东丌(float 与丒丘一丌不万万丘) { }
+	internal void 东万三丄丐丘丈丂丗() { }
 
 }

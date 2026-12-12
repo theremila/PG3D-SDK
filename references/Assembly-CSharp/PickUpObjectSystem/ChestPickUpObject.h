@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PickUpObjectSystem/ChestPickUpObject.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PickUpObjectSystem"sv, "class"sv, "ChestPickUpObject"sv, "internal sealed class ChestPickUpObject : PickUpObject"sv, ""sv, 3, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "property"sv, "三丙丒且不丛丄丄与"sv, "internal short 三丙丒且不丛丄丄与"sv, ""sv, 6, -1},
-    {"PickUpObjectSystem.ChestPickUpObject.三丙丒且不丛丄丄与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 91"sv, ""sv, 8, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "property"sv, "丏专下上且一上且丝"sv, "internal short 丏专下上且一上且丝"sv, ""sv, 6, -1},
+    {"PickUpObjectSystem.ChestPickUpObject.丏专下上且一上且丝"sv, "accessor"sv, "get"sv, "internal get { } //Length: 91"sv, ""sv, 8, -1},
     {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "ChestPickUpObject"sv, "public ChestPickUpObject() { }"sv, ""sv, 11, -1},
     {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "AddToPlayer"sv, "public virtual void AddToPlayer() { }"sv, ""sv, 13, -1},
     {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "GetCurrentAmmoInBackpack"sv, "public virtual int GetCurrentAmmoInBackpack() { }"sv, ""sv, 15, -1},
     {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "GetCurrentAmmoInClip"sv, "public virtual int GetCurrentAmmoInClip() { }"sv, ""sv, 17, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "业丑丁丐丙丒丙东业"sv, "internal short 业丑丁丐丙丒丙东业() { }"sv, ""sv, 19, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "东不丞东丂不丄不丕"sv, "internal void 东不丞东丂不丄不丕(丘丘丑业丐三丅丒丁 东且丅丞丌东七丄丁) { }"sv, ""sv, 21, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "且一丈丂与万丁丟且"sv, "internal short 且一丈丂与万丁丟且() { }"sv, ""sv, 19, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "internal void 丝丞丄下丝且丞丙丒(世与丟东三与丙丝丄 上丁丆丑七丐丕丕三) { }"sv, ""sv, 21, -1},
 }};
 }

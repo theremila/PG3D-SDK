@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_06853b98b36920d91910 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventLapView.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"Rilisoft"sv, "class"sv, "GameEventLapView"sv, "public class GameEventLapView : MonoBehaviour, 丞业丐不丙丙丒丏东<丕丗东丑丒专丒丆丛>"sv, ""sv, 3, -1},
-    {"Rilisoft.GameEventLapView"sv, "field"sv, "<与丌丄专东业上丐丑>k__BackingField"sv, "private 丕丗东丑丒专丒丆丛 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {"Rilisoft"sv, "class"sv, "GameEventLapView"sv, "public class GameEventLapView : MonoBehaviour, 丕世丆丐万丆三业丒<业东业且丅丆三世丛>"sv, ""sv, 3, -1},
+    {"Rilisoft.GameEventLapView"sv, "field"sv, "<三丛上万丗丆专与七>k__BackingField"sv, "private 业东业且丅丆三世丛 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
     {"Rilisoft.GameEventLapView"sv, "field"sv, "_lapViewsContainer"sv, "private Transform _lapViewsContainer; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"Rilisoft.GameEventLapView"sv, "field"sv, "_fillAmount"sv, "private UIWidget _fillAmount; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"Rilisoft.GameEventLapView"sv, "property"sv, "与丐七与下丞丘丘丐"sv, "public private override 丕丗东丑丒专丒丆丛 与丐七与下丞丘丘丐"sv, ""sv, 12, -1},
-    {"Rilisoft.GameEventLapView.与丐七与下丞丘丘丐"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"Rilisoft.GameEventLapView.与丐七与下丞丘丘丐"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"Rilisoft.GameEventLapView"sv, "property"sv, "东三丕东丟万世专丆"sv, "public private override 业东业且丅丆三世丛 东三丕东丟万世专丆"sv, ""sv, 12, -1},
+    {"Rilisoft.GameEventLapView.东三丕东丟万世专丆"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"Rilisoft.GameEventLapView.东三丕东丟万世专丆"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 17, -1},
     {"Rilisoft.GameEventLapView"sv, "method"sv, "GameEventLapView"sv, "public GameEventLapView() { }"sv, ""sv, 20, -1},
-    {"Rilisoft.GameEventLapView"sv, "method"sv, "get_Context"sv, "public override 丕丗东丑丒专丒丆丛 get_Context() { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"Rilisoft.GameEventLapView"sv, "method"sv, "Setup"sv, "public override void Setup(丕丗东丑丒专丒丆丛 丁与丆丞且丄七下与) { }"sv, ""sv, 25, -1},
-    {"Rilisoft.GameEventLapView"sv, "method"sv, "丁丐七丂丄丌与不丒"sv, "private void 丁丐七丂丄丌与不丒(丕丗东丑丒专丒丆丛 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"Rilisoft.GameEventLapView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 30, -1},
+    {"Rilisoft.GameEventLapView"sv, "method"sv, "get_Context"sv, "public override 业东业且丅丆三世丛 get_Context() { }"sv, "[CompilerGenerated]"sv, 23, -1},
+    {"Rilisoft.GameEventLapView"sv, "method"sv, "Setup"sv, "public override void Setup(业东业且丅丆三世丛 丁丝七丟丅丑丁丛丌) { }"sv, ""sv, 25, -1},
+    {"Rilisoft.GameEventLapView"sv, "method"sv, "丁丘丈丝丐丗下七丕"sv, "private void 丁丘丈丝丐丗下七丕(业东业且丅丆三世丛 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"Rilisoft.GameEventLapView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 30, -1},
 }};
 }

@@ -9,14 +9,14 @@ public class InputPopupController : MonoBehaviour
 
 	}
 
-	internal enum 丈丅丟丏丆世不丒丈 : int
+	internal enum 丑三丏丗丄丆一万丄 : int
 	{
 		Default = 0,
 		Filled = 1,
 	}
 
-	private static readonly Color 丂七不上业丑专业不; //Field offset: 0x0
-	private static readonly Color 专丟丑上与丁一丕丘; //Field offset: 0x10
+	private static readonly Color 丕专丐丑丂丏世东丑; //Field offset: 0x0
+	private static readonly Color 丕专不丑丛丞丕业丌; //Field offset: 0x10
 	[Header("Localized Fields")]
 	[SerializeField]
 	private LocalizedField headerTitle; //Field offset: 0x20
@@ -37,9 +37,9 @@ public class InputPopupController : MonoBehaviour
 	private GameObject closeIcon; //Field offset: 0x78
 	[Header("State")]
 	[SerializeField]
-	private 丈丅丟丏丆世不丒丈 currentState; //Field offset: 0x80
+	private 丑三丏丗丄丆一万丄 currentState; //Field offset: 0x80
 
-	public 丈丅丟丏丆世不丒丈 丛丅丏万丁丌世丒世
+	public 丑三丏丗丄丆一万丄 丏丈世丟丑丑丟丅上
 	{
 		 get { } //Length: 7
 		 set { } //Length: 8
@@ -53,18 +53,18 @@ public class InputPopupController : MonoBehaviour
 
 	public void CheckFilledState() { }
 
-	public 丈丅丟丏丆世不丒丈 get_CurrentState() { }
+	public 丑三丏丗丄丆一万丄 get_CurrentState() { }
 
 	public void OnCloseClick() { }
 
 	private void OnEnable() { }
 
-	public void set_CurrentState(丈丅丟丏丆世不丒丈 丞丟丟上七丗不下丐) { }
+	public void set_CurrentState(丑三丏丗丄丆一万丄 丞丟丙丅下万丒丙七) { }
 
-	public void SetState(丈丅丟丏丆世不丒丈 丗丁丈丒丕三丗东丅) { }
+	public void SetState(丑三丏丗丄丆一万丄 丒丕三丗七且丑丄且) { }
 
-	private static Color 不丗丁下丗丌丑世且(string 东丒丐与七一上业世) { }
+	private void 丁丌丛丌上丄丘且丁(LocalizedField 丞丁丑丁万丆业丏丆) { }
 
-	private void 且且与丝东丏丆丞丏(LocalizedField 上专丕不丅丈丈东丑) { }
+	private static Color 不不万丄丟下东丛丁(string 七丑丏丟丒东丙东不) { }
 
 }

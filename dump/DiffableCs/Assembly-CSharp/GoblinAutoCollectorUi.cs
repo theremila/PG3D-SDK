@@ -12,11 +12,11 @@ internal sealed class GoblinAutoCollectorUi : StorePromotionExtendUIAbstract
 
 		public <>c() { }
 
-		internal string 专丗丈专东万丗下丌(int x) { }
+		internal string 丟丏丏丈丗丗业三丁(int x) { }
 
 	}
 
-	public enum 丗丈专丆一业业丟不 : int
+	public enum 丞丛业下与不丝万专 : int
 	{
 		None = 0,
 		EmptyCoffers = 1,
@@ -25,9 +25,9 @@ internal sealed class GoblinAutoCollectorUi : StorePromotionExtendUIAbstract
 	}
 
 	[CompilerGenerated]
-	private static Action<丗丈专丆一业业丟不> 专业专上万世丏丂丘; //Field offset: 0x0
+	private static Action<丞丛业下与不丝万专> 丝世丑丝不丝且一丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 上与丌三丝丞丕丐丝; //Field offset: 0x8
+	private static Action 丟且丒丁丟三丈丄丁; //Field offset: 0x8
 	[SerializeField]
 	private UIPanel _holderPanel; //Field offset: 0x80
 	[SerializeField]
@@ -54,18 +54,10 @@ internal sealed class GoblinAutoCollectorUi : StorePromotionExtendUIAbstract
 	private UILabel _rankLabel; //Field offset: 0xD8
 	[SerializeField]
 	private UILabel _totalAmountLabel; //Field offset: 0xE0
-	private 丗丈专丆一业业丟不 丄丟不丘万下丞不丟; //Field offset: 0xE8
-	private Func<Int32, String> 上一下业与丛专丁丗; //Field offset: 0xF0
+	private 丞丛业下与不丝万专 业七下七下丆丁丑丅; //Field offset: 0xE8
+	private Func<Int32, String> 一丐丈丄丅丈丞丏丅; //Field offset: 0xF0
 
-	internal static event Action 上与丌三丝丞丕丐丝
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	internal static event Action<丗丈专丆一业业丟不> 专业专上万世丏丂丘
+	internal static event Action<丞丛业下与不丝万专> 丝世丑丝不丝且一丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -73,7 +65,15 @@ internal sealed class GoblinAutoCollectorUi : StorePromotionExtendUIAbstract
 		internal remove { } //Length: 215
 	}
 
-	public Func<Int32, String> 丐丄且上丏丟万且七
+	internal static event Action 丟且丒丁丟三丈丄丁
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	public Func<Int32, String> 丞丌丈丗一丏一丂且
 	{
 		 get { } //Length: 284
 	}
@@ -91,21 +91,21 @@ internal sealed class GoblinAutoCollectorUi : StorePromotionExtendUIAbstract
 	protected virtual void OnDisable() { }
 
 	[CompilerGenerated]
-	internal static void 丂丝丟七丄丅丂丐丙(Action<丗丈专丆一业业丟不> 丞丟丟上七丗不下丐) { }
+	internal static void 丆下世丐不丅丒丘丗(Action<丞丛业下与不丝万专> 丞丟丙丅下万丒丙七) { }
+
+	internal void 下丕丏丝七丝且丄丟() { }
 
 	[CompilerGenerated]
-	internal static void 丆丂丙丌七丆丙丟丄(Action<丗丈专丆一业业丟不> 丞丟丟上七丗不下丐) { }
+	internal static void 丗专下丆丏丒不东丞(Action 丞丟丙丅下万丒丙七) { }
 
-	private string 丈丈与不不丂丟丗丕() { }
+	private string 且不万丄三业丛丕丛() { }
+
+	internal void 世丅专与且万丌丗七(丞丛业下与不丝万专 丐丗东丏丝丝丂丐丙) { }
 
 	[CompilerGenerated]
-	internal static void 不东与丈一丁丁丁丁(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丘业丈丆丐丐与丂上(Action<丞丛业下与不丝万专> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 专丙丟世丄丛一丄七(Action 丞丟丟上七丗不下丐) { }
-
-	internal void 丙一丈丞上万丑业丝(丗丈专丆一业业丟不 丝丂世东丏丙三丟丁) { }
-
-	internal void 丟三丝丒世丕丏丞世() { }
+	internal static void 丟丆世上丝与且业丆(Action 丞丟丙丅下万丒丙七) { }
 
 }

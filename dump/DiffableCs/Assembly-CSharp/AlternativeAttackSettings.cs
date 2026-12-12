@@ -2,7 +2,7 @@
 
 public class AlternativeAttackSettings
 {
-	public 世下丞丏万业丆东丟 typeAlternativeAttack; //Field offset: 0x10
+	public 丙丌丞丁专且丐丆丗 typeAlternativeAttack; //Field offset: 0x10
 	public float damage; //Field offset: 0x14
 	public float radiusDamageable; //Field offset: 0x18
 	public List<Transform> pointForShoot; //Field offset: 0x20

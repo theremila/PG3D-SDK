@@ -14,9 +14,9 @@ internal sealed class FreeStuffOfferMultySlideView : FreeStuffOfferView
 	private List<UIRect> rectsToUpdate; //Field offset: 0xD0
 	[SerializeField]
 	private ScrollViewHelper scrollViewHelper; //Field offset: 0xD8
-	private List<Transform> 一七丝业三丂丟一且; //Field offset: 0xE0
+	private List<Transform> 丕专丅丘丅丕专丝一; //Field offset: 0xE0
 
-	internal List<Transform> 丞东丆万丆一丟丒丝
+	internal List<Transform> 东丙专丆丞丝一万一
 	{
 		internal get { } //Length: 156
 	}
@@ -25,13 +25,13 @@ internal sealed class FreeStuffOfferMultySlideView : FreeStuffOfferView
 
 	public void U_NextBurronPressed() { }
 
-	private void 万丞丐丑丄丙丁丘七(GameObject 丝丛丒不丂万七丄丌) { }
-
-	internal List<Transform> 专丛丅世业丈且丌万() { }
-
 	[CompilerGenerated]
-	private bool 且丟丛业与丝丘丙丏(Transform 丈丞丗丞丞丂世丆丒) { }
+	private bool 三丐丟丁丕丗与丏万(Transform 丛丟丆丅丆丞丟丗丁) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(丑专上丐丈专下下七 丛丅且业丛丂下丑丝) { }
+	private void 丏三丁丒三万丅丄丕(GameObject 丐不一丂丒丐万丈七) { }
+
+	internal virtual void 世丅专与且万丌丗七(丄丗且丘三丄上丏丗 丝业丏丁丘丟丏丄丕) { }
+
+	internal List<Transform> 丞丑丑丁丕丙业丞三() { }
 
 }

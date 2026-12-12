@@ -4,15 +4,15 @@ public class DamageInRadiusEffect : MonoBehaviour
 {
 	public class WeaponInfoForPoison
 	{
-		public 丒世丐丟丄且丝丙丛 poisonType; //Field offset: 0x10
+		public 丁不丕三丈下上丏丒 poisonType; //Field offset: 0x10
 		public float poisonTime; //Field offset: 0x14
 		public int poisonCount; //Field offset: 0x18
 		internal string weaponName; //Field offset: 0x20
-		public 丞丗丄丛七丘世世丕 typeDead; //Field offset: 0x28
+		public 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x28
 		public float poisonDamageMultiplier; //Field offset: 0x2C
 		public bool isIgnoreIgnoreDamage; //Field offset: 0x30
 
-		internal WeaponInfoForPoison(丒世丐丟丄且丝丙丛 七上下上丞东不三丛, float 丒丝丐世万丛下东丝, float 丙东丌东与丏丄丐丆, int 丟下丁且丅七不世上, string 丄万上丆与丘且一丆, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙, bool 丞丒下不且七东丂东) { }
+		internal WeaponInfoForPoison(丁不丕三丈下上丏丒 丝上丑丝专丕丁丕丅, float 丕丌世丏业丗丄丑丁, float 七与丌丟丏丌下专丛, int 丒一东丈丏丆下丏且, string 一丐丅世丑丑丙丞且, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, bool 丏不丕丗丕世丗丗与) { }
 
 	}
 
@@ -28,34 +28,34 @@ public class DamageInRadiusEffect : MonoBehaviour
 	[SerializeField]
 	[Tooltip("Должен ли эффект от surfacedEffectObj поворачиваться когда попали в противника, относительно точки попадания (YES - Default)")]
 	private bool isSurfacingEffectShouldHaveRotation; //Field offset: 0x39
-	private Player_move_c 丘不不上丝丘丛世不; //Field offset: 0x40
-	private 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙; //Field offset: 0x48
-	private 且业丏与七丘东丝丞 丗一丘丛丏丅上丝丟; //Field offset: 0x4C
-	private float 丅不东丏万东世万业; //Field offset: 0x50
-	private float 七上丕丒丕业东丐丐; //Field offset: 0x54
-	private float 丏丁丌业丒丅业丒丅; //Field offset: 0x58
-	private float 丝丁下丗丑一丛下七; //Field offset: 0x5C
-	private bool 上丘专业与与世丟且; //Field offset: 0x60
-	private float 丁丙七万专丗专一专; //Field offset: 0x64
-	private float 丄业丌丂丐世一丏丙; //Field offset: 0x68
-	private bool 万东世东东业上丑丈; //Field offset: 0x6C
-	private Dictionary<Transform, Single> 丞丑专东丗丂丙业东; //Field offset: 0x70
-	private string 丄万上丆与丘且一丆; //Field offset: 0x78
-	private int 丈丐丐丕业丗万丘丆; //Field offset: 0x80
-	private float 丘丈丌世业丆下丗业; //Field offset: 0x84
-	private bool 下丛万丄丈一丗丘丕; //Field offset: 0x88
-	private bool 丌丆上丏丕丑不丕专; //Field offset: 0x89
-	private bool 丁丈丏丘丂丕丆三七; //Field offset: 0x8A
-	private bool 万世丅业丈丞与上与; //Field offset: 0x8B
-	private bool 世专丂下不上三万丟; //Field offset: 0x8C
-	private WeaponInfoForPoison 一丒丒丅三丑丕丝丑; //Field offset: 0x90
-	private bool 不上丝丈七丞丅不丈; //Field offset: 0x98
-	private float 业万丁丈丈丌与一丟; //Field offset: 0x9C
-	private Player_move_c 丘丕七丘业丕丄丁丆; //Field offset: 0xA0
-	private 东与一丈丄丅丒丟丁 丆丄丑丝丙丝不与与; //Field offset: 0xA8
-	private List<Transform> 上东与丌丆世下丕丝; //Field offset: 0xB0
-	private bool 丂丑上一丆七丕且万; //Field offset: 0xB8
-	private bool 丏丌丙丑业丞世丑丞; //Field offset: 0xB9
+	private Player_move_c 丞丛不且且一丄丞丗; //Field offset: 0x40
+	private 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐; //Field offset: 0x48
+	private 丆七丂不万万丆与下 丂丛上丁丑丐七丞丝; //Field offset: 0x4C
+	private float 丘专专丟不下不业七; //Field offset: 0x50
+	private float 下丌业丐丟丈丙万丒; //Field offset: 0x54
+	private float 不丞丈丌东丁丁丂丞; //Field offset: 0x58
+	private float 丞丕丈丙下万丏丂丁; //Field offset: 0x5C
+	private bool 且丅丆东丛丕丑丙丏; //Field offset: 0x60
+	private float 且不丐丝丒丙丞丌丒; //Field offset: 0x64
+	private float 丐丏业丄丒丗丐丞不; //Field offset: 0x68
+	private bool 丗丈业与丝丏丏丁且; //Field offset: 0x6C
+	private Dictionary<Transform, Single> 丟一丆三与世与丆丘; //Field offset: 0x70
+	private string 一丐丅世丑丑丙丞且; //Field offset: 0x78
+	private int 一丈丟丝且丏一丅专; //Field offset: 0x80
+	private float 丑一七丕且与七且丂; //Field offset: 0x84
+	private bool 一丕丝且丌业丕不业; //Field offset: 0x88
+	private bool 丛丆且七丄丆万一东; //Field offset: 0x89
+	private bool 丐下一且丁丙专下丗; //Field offset: 0x8A
+	private bool 七丟丂七丙丕业不上; //Field offset: 0x8B
+	private bool 丐丆丄丝丏丗丝与丑; //Field offset: 0x8C
+	private WeaponInfoForPoison 丙业丏丆丞丆丈丘丂; //Field offset: 0x90
+	private bool 丁三下丛丝业丈不东; //Field offset: 0x98
+	private float 丝丕下丆丝丘下丝三; //Field offset: 0x9C
+	private Player_move_c 丄丘丒万丑上七不东; //Field offset: 0xA0
+	private 世一世丝三丅丗东丏 丛丂丒丑丘丄丛丘专; //Field offset: 0xA8
+	private List<Transform> 丄世与上丙东与丙丈; //Field offset: 0xB0
+	private bool 丂丂丅丄丙丂一专丟; //Field offset: 0xB8
+	private bool 万丆丅丗业丆丈丗丒; //Field offset: 0xB9
 
 	public DamageInRadiusEffect() { }
 
@@ -65,32 +65,32 @@ public class DamageInRadiusEffect : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丅丛丝且东丘丞且业(float 丕丝丗七东且不丝下) { }
+	internal void 丁丐业万丑东丌且下(float 不丆上东丆东丘丆丒, Player_move_c 三万东丏丏丟丏丈丂) { }
 
-	internal void 丆丛丑业丞七丈丑三(bool 丑丑丄一丏丈丌丐七, bool 三一丒东丌丞不下丁) { }
+	internal void 丁丝东丏万丌七丑万(bool 丟三丘一丂下丑丏世, bool 丌丁丈丘丐丌丞丆业) { }
 
-	internal void 万东三丗一丑丌丟丛(丒世丐丟丄且丝丙丛 七上下上丞东不三丛, float 丙东丌东与丏丄丐丆, float 丒丝丐世万丛下东丝, int 丟下丁且丅七不世上, float 丏丁丌业丒丅业丒丅, float 丆丝三丈万不丗万丝, float 与丒丘一丌不万万丘, string 丄万上丆与丘且一丆, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙, 且业丏与七丘东丝丞 世丙与丙丅东丝下丈, Player_move_c 丂丒丁丂丕丈丑丞丝, bool 丞丒下不且七东丂东) { }
+	private void 丂与一丄下丆丅一业() { }
 
-	internal void 万东三丗一丑丌丟丛(丒世丐丟丄且丝丙丛 七上下上丞东不三丛, float 丙东丌东与丏丄丐丆, float 丒丝丐世万丛下东丝, int 丟下丁且丅七不世上, float 丏丁丌业丒丅业丒丅, float 丆丝三丈万不丗万丝, float 与丒丘一丌不万万丘, string 丄万上丆与丘且一丆, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙, 且业丏与七丘东丝丞 世丙与丙丅东丝下丈, bool 丞丒下不且七东丂东) { }
+	internal void 丅一丒丌丐丘丐专丁(bool 丞丟丙丅下万丒丙七) { }
 
-	internal void 三下丒丛丄且丅上丝() { }
+	internal void 万三丙丞丂世丕与丞(float 丞丕丈丙下万丏丂丁, float 丒丑丐丅七丒丛丘上, float 丏一丒上丛丝丏三丌, string 一丐丅世丑丑丙丞且, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, 丆七丂不万万丆与下 丁下丗丏丛丄万不下, Player_move_c 上下业三下丂丝丕不) { }
 
-	internal void 与与丘一七专七万丅(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑) { }
+	internal void 丈丏丏丌七丙丟丞丘(float 丅丌丟丞上丕下东且, float 丌丗与丝丈上东世上, Player_move_c 上下业三下丂丝丕不) { }
 
-	internal void 丏丞且丄丈丕丂丞丄(bool 丞丟丟上七丗不下丐) { }
+	internal void 下丛丛七专丏丌丏不(float 不丞丈丌东丁丁丂丞, float 丒丑丐丅七丒丛丘上, float 丏一丒上丛丝丏三丌, string 一丐丅世丑丑丙丞且, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, 丆七丂不万万丆与下 丁下丗丏丛丄万不下) { }
 
-	internal void 丐业专东丆丙丆丗丒(float 且丗丌东丕东丏三丙, Player_move_c 丘专丑业丏丏丅丁七) { }
+	internal void 下丛丛七专丏丌丏不(float 不丞丈丌东丁丁丂丞, float 丒丑丐丅七丒丛丘上, float 丏一丒上丛丝丏三丌, string 一丐丅世丑丑丙丞且, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, 丆七丂不万万丆与下 丁下丗丏丛丄万不下, Player_move_c 上下业三下丂丝丕不) { }
 
-	private void 丐丟丐丏丌丑下丂丘() { }
+	internal void 丒下丙丟丁三丄丁丅(float 丏丆丟一丅东丕东上) { }
 
-	internal void 丑业丅丗丆且丅丂丗(float 与丆不丁丆丆丄下东, float 三丗三三丆丙丗且不, Player_move_c 丂丒丁丂丕丈丑丞丝) { }
+	internal void 专丄丐丌丘上一丄丈() { }
 
-	internal void 丗与一丏万丟三丘丅(int 丟丑东不丟万丒三下) { }
+	internal void 丕丝且丝东丞上丌三(int 丐丅丙丗与业丌上丅) { }
 
-	internal void 世丞万丘丞三丌与七(float 丏丁丌业丒丅业丒丅, float 丆丝三丈万不丗万丝, float 与丒丘一丌不万万丘, string 丄万上丆与丘且一丆, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙, 且业丏与七丘东丝丞 世丙与丙丅东丝下丈) { }
+	internal void 业丗丈丞一丆丛丗一(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
 
-	internal void 世丞万丘丞三丌与七(float 丏丁丌业丒丅业丒丅, float 丆丝三丈万不丗万丝, float 与丒丘一丌不万万丘, string 丄万上丆与丘且一丆, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙, 且业丏与七丘东丝丞 世丙与丙丅东丝下丈, Player_move_c 丂丒丁丂丕丈丑丞丝) { }
+	internal void 业丛专不丘丒上七丁(丁不丕三丈下上丏丒 丝上丑丝专丕丁丕丅, float 七与丌丟丏丌下专丛, float 丕丌世丏业丗丄丑丁, int 丒一东丈丏丆下丏且, float 不丞丈丌东丁丁丂丞, float 丒丑丐丅七丒丛丘上, float 丏一丒上丛丝丏三丌, string 一丐丅世丑丑丙丞且, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, 丆七丂不万万丆与下 丁下丗丏丛丄万不下, Player_move_c 上下业三下丂丝丕不, bool 丏不丕丗丕世丗丗与) { }
 
-	internal void 丝上上丞世东丛丂下(float 丝丁下丗丑一丛下七, float 丆丝三丈万不丗万丝, float 与丒丘一丌不万万丘, string 丄万上丆与丘且一丆, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙, 且业丏与七丘东丝丞 世丙与丙丅东丝下丈, Player_move_c 丂丒丁丂丕丈丑丞丝) { }
+	internal void 业丛专不丘丒上七丁(丁不丕三丈下上丏丒 丝上丑丝专丕丁丕丅, float 七与丌丟丏丌下专丛, float 丕丌世丏业丗丄丑丁, int 丒一东丈丏丆下丏且, float 不丞丈丌东丁丁丂丞, float 丒丑丐丅七丒丛丘上, float 丏一丒上丛丝丏三丌, string 一丐丅世丑丑丙丞且, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, 丆七丂不万万丆与下 丁下丗丏丛丄万不下, bool 丏不丕丗丕世丗丗与) { }
 
 }

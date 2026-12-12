@@ -2,9 +2,9 @@
 
 public class HoverCarEngine : TransportEngineBase
 {
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	public float vertical; //Field offset: 0x70
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	public float horizontal; //Field offset: 0x74
 	[SerializeField]
 	private Transform centerOfMass; //Field offset: 0x78
@@ -36,27 +36,32 @@ public class HoverCarEngine : TransportEngineBase
 	private float maxHorizontalSpeedTime; //Field offset: 0xBC
 	[SerializeField]
 	private float horizontalSpeedLossTime; //Field offset: 0xC0
-	private float 丙丈上丙三丒丏丏丙; //Field offset: 0xC4
-	private float 丏上丄东丑东专东丏; //Field offset: 0xC8
-	private float 专一丘丌丅丌业丑世; //Field offset: 0xCC
-	private float 丌丄丁丗丂丑丐丆业; //Field offset: 0xD0
-	private float 业丛七丑下七丅丏业; //Field offset: 0xD4
-	private float 七丑东丘万丙丐丆万; //Field offset: 0xD8
-	private float 丆丑丙丝上丗丂万与; //Field offset: 0xDC
-	private bool 丄业丒专丞丛丗一下; //Field offset: 0xE0
-	private HoverCarController 丌丏与丂不丘专不丛; //Field offset: 0xE8
+	private float 丟丞不丈专丞丆万七; //Field offset: 0xC4
+	private float 专丕丘且丞丞业东东; //Field offset: 0xC8
+	private float 不丏不上丅丘丝丆丈; //Field offset: 0xCC
+	private float 丁丈且丗丈丅万且下; //Field offset: 0xD0
+	private float 丈丅七丞丁上且丌且; //Field offset: 0xD4
+	private float 与丂丁七世业与丐三; //Field offset: 0xD8
+	private float 不世丆一丈万丒一世; //Field offset: 0xDC
+	private bool 丈丛丕丂丙丐丅丞丗; //Field offset: 0xE0
+	private HoverCarController 丘丘丂世丄万丛丏世; //Field offset: 0xE8
 	[CompilerGenerated]
-	private bool <丟丌业世丌丗世且世>k__BackingField; //Field offset: 0xF0
-	private float 业下丘丂不丒丂且一; //Field offset: 0xF4
+	private bool <丒且与世丄丝丕世丞>k__BackingField; //Field offset: 0xF0
+	private float 专丘丟丞丅丆丆世一; //Field offset: 0xF4
 	[CompilerGenerated]
-	private bool <丝丆业丅东万丒上业>k__BackingField; //Field offset: 0xF8
+	private bool <丏丁丙丈上不业丁丅>k__BackingField; //Field offset: 0xF8
 
-	internal bool 丁丅业世丂万上七丒
+	internal virtual float 丆丑不丝业东丈丄丏
+	{
+		internal get { } //Length: 17
+	}
+
+	internal bool 丗丐丅丁丙与丅丐丐
 	{
 		internal get { } //Length: 8
 	}
 
-	internal bool 丄与七丅一七一丞丆
+	internal bool 世丄七丕丁丂与丟专
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -64,12 +69,7 @@ public class HoverCarEngine : TransportEngineBase
 		private set { } //Length: 7
 	}
 
-	internal virtual float 丑丂万丆丁丛丑丅丘
-	{
-		internal get { } //Length: 17
-	}
-
-	internal bool 丛丂丆下丗一丑丝不
+	internal bool 东丙上与一世丈专丈
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -85,46 +85,46 @@ public class HoverCarEngine : TransportEngineBase
 
 	private void OnDrawGizmos() { }
 
-	private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
 
-	private void OnTriggerExit(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
 
-	private void OnTriggerStay(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerStay(Collider 丙丁不下下丅东丄三) { }
 
 	private void Update() { }
 
-	private bool 一丟东丙不三丏丆不(Collider 一东上上丐与丘丐东) { }
+	[CompilerGenerated]
+	internal bool 丁丞丒世业万丐东丘() { }
+
+	private void 丆世丞丘丘丂丟丆丝(float 万丌丑丘丂丙丈七丛) { }
+
+	private void 万下七与丛业丑丟丟() { }
 
 	[CompilerGenerated]
-	private void 丁且不丁丗丒丅丐七(bool 丞丟丟上七丗不下丐) { }
+	private void 万且丈七丕不丘丌七(bool 丞丟丙丅下万丒丙七) { }
+
+	private void 丈丞七业一万上丕丂() { }
 
 	[CompilerGenerated]
-	internal bool 七丞丅丘丏丙世丆丙() { }
+	internal bool 上丑丏万丅丈东丘下() { }
+
+	private bool 下丞丑东丟丙东丟三(Collider 丌丝丅丈丛丑下丕丐) { }
+
+	private void 丌七丗丐丑丒丘丅丏() { }
+
+	private void 丏一不下丄丒丑下东() { }
+
+	internal bool 丏丅丞丌丐丈专与上() { }
 
 	[CompilerGenerated]
-	private void 丈专不丗丟下丘业丞(bool 丞丟丟上七丗不下丐) { }
+	private void 丏丐万丌丌丐丄东丘(bool 丞丟丙丅下万丒丙七) { }
 
-	internal void 三丌世上丂丕丌上下(丌丁丞下丐丅丝丛丄 七三丝丌且丈丆丑丒) { }
+	internal virtual float 丏丘东不丞丙丙丅七() { }
 
-	internal virtual float 下与七丄丈七下丄丅() { }
+	private void 丒丁丛专丞丏专丆丆() { }
 
-	internal bool 丏丏丟丅丝不业丙丒() { }
+	private void 丗不一世业丄丞丆丐() { }
 
-	private void 丐丙丌丄丛一丈丘不(float 与丂丁丑一丏丈丂七) { }
-
-	private void 且业丐下丈丕丐丝丅() { }
-
-	private void 世丝丕一东丛万万丗() { }
-
-	[CompilerGenerated]
-	internal bool 丘世世丒丝三且丂且() { }
-
-	private void 丘丞丟与上丑丗一专() { }
-
-	private void 业东丄丅上上业丘丆() { }
-
-	private void 丞下一世丂丗丘丘丕() { }
-
-	private void 丟东丈上丅上丞下丞() { }
+	internal void 丘丛丟丈不专不丌丆(七与下上丐一丄丕三 丆丁世一一三与上丄) { }
 
 }

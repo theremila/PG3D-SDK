@@ -13,8 +13,8 @@ public class WrongChoiceOverlay : MonoBehaviour
 
 	public WrongChoiceOverlay() { }
 
-	public void UpdateSigns(List<不丟丛一丕丌世丘丒> 丙丝丑丕丒七丅丟世) { }
+	public void UpdateSigns(List<丒万七丂且丆下丐丐> 丒丄丑下丏上丘万丙) { }
 
-	private Material 七丅丞丐丌东丘丞丅(不丟丛一丕丌世丘丒 丒丞万业上一万不丌) { }
+	private Material 丒东与丂丛一丕业丒(丒万七丂且丆下丐丐 丙丙丗丆丅丛专丁丙) { }
 
 }

@@ -11,6 +11,6 @@ internal sealed class ClanTankEquipInfo
 
 	internal ClanTankEquipInfo() { }
 
-	internal ClanTankEquipInfo(int 丛世丝三丐丗业丂丒, string 丁丏世丑丑丁业丑丘) { }
+	internal ClanTankEquipInfo(int 三七丆世三世丞七七, string 不丙丈东不世世丌业) { }
 
 }

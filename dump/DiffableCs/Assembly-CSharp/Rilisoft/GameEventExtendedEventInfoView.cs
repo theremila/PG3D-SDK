@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class GameEventExtendedEventInfoView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一业丘丕丝且东丌一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏七七丗一丝丌丏丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一业丘丕丝且东丌一(int <>1__state) { }
+		public 丏七七丗一丝丌丏丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,18 +61,18 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 	[SerializeField]
 	private LootBoxDropInfoView lootBoxDropInfoView; //Field offset: 0x68
 	[CompilerGenerated]
-	private 东业丟丈东丒一丛上 <不丟世与丘三丘丁丙>k__BackingField; //Field offset: 0x70
-	private 东业丟丈东丒一丛上 三三万不丘三丙丒丑; //Field offset: 0x78
-	private ArmoryInfoScreenController 丕丞丒七丏东丙业丆; //Field offset: 0x80
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x88
-	private Vector4 丟下丗丙丐丄丛丆丆; //Field offset: 0x90
-	private 上上世丏丟丁丝一三 丙丆丛东三丏丗丐三; //Field offset: 0xA0
-	private bool 丌丐丅东世不下一专; //Field offset: 0xA8
-	private bool 专上丞东丑世一东丑; //Field offset: 0xA9
+	private 七丌与丂丄丕与丝丟 <丗东丞丂丝丙与丑与>k__BackingField; //Field offset: 0x70
+	private 七丌与丂丄丕与丝丟 丁丄下丅丛三丐三丂; //Field offset: 0x78
+	private ArmoryInfoScreenController 丏丄丕丛丙一丐与丕; //Field offset: 0x80
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x88
+	private Vector4 丆丂丆丘丈与丅专且; //Field offset: 0x90
+	private 丙丁丁丗丌丗丁丘丝 世丛上丛丙丝丛上丙; //Field offset: 0xA0
+	private bool 丆业东丘丁下丄丛丏; //Field offset: 0xA8
+	private bool 丙丏一东专丞与上丞; //Field offset: 0xA9
 	[CompilerGenerated]
-	private Action 丕丝丂丐不丏丐丐丙; //Field offset: 0xB0
+	private Action 下丟万丄丗丂丐东丙; //Field offset: 0xB0
 
-	public event Action 丕丝丂丐不丏丐丐丙
+	public event Action 下丟万丄丗丂丐东丙
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -80,12 +80,7 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	internal 上上世丏丟丁丝一三 三丁万不丞丄丆上丛
-	{
-		internal get { } //Length: 8
-	}
-
-	internal 东业丟丈东丒一丛上 世丂专专丈丞不丌丕
+	internal 七丌与丂丄丕与丝丟 七丈丞丈丝专丝世丒
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -93,17 +88,22 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	public 丘丌丑专七专七世丈 丞丌业下与丏七丆丆
+	public 丝丒七不丟丄丕下丄 不且丑下丛七世丆丛
 	{
 		 get { } //Length: 157
+	}
+
+	internal 丙丁丁丗丌丗丁丘丝 丏且丏丟丝丟万一丆
+	{
+		internal get { } //Length: 8
 	}
 
 	public GameEventExtendedEventInfoView() { }
 
 	[CompilerGenerated]
-	public void add_OnCloseRequest(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnCloseRequest(Action 丞丟丙丅下万丒丙七) { }
 
-	public 丘丌丑专七专七世丈 get_ContextEvent() { }
+	public 丝丒七不丟丄丕下丄 get_ContextEvent() { }
 
 	public void Hide() { }
 
@@ -112,27 +112,27 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnCloseRequest(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnCloseRequest(Action 丞丟丙丅下万丒丙七) { }
 
-	public void Show(上上世丏丟丁丝一三 丏丆一丌专丁丙东丞, bool 业丑上丟一三上丞丐 = false) { }
+	public void Show(丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝, bool 丆丈业丙七丌万丐丆 = false) { }
 
-	[CompilerGenerated]
-	private void 丆且丆丌丒七丗丑丆(东业丟丈东丒一丛上 丞丟丟上七丗不下丐) { }
+	[IteratorStateMachine(typeof(丏七七丗一丝丌丏丝))]
+	private IEnumerator 丂丆丙不且丆万丅丌() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
-
-	private void 上丞且丌三丏世丁东(int 丐丅丄三下东且丏不) { }
-
-	internal 上上世丏丟丁丝一三 丌一与丕丈七丂丝东() { }
-
-	[IteratorStateMachine(typeof(一业丘丕丝且东丌一))]
-	private IEnumerator 不万丕丙下丑与丆丐() { }
-
-	private void 丗专丂下丁丝丙业丒(GameEventItemGui 丁丛丈丗丑丌丟丝下) { }
-
-	private void 丕丒一丏世丏丕下丘(GameEventItemData 专三丕与且丄丈丒丗) { }
+	private void 丂东丐丑丘丁与丘丂(GameEventItemGui 丆世丁万丏丅专丕不) { }
 
 	[CompilerGenerated]
-	internal 东业丟丈东丒一丛上 丘与丑东丑丂丕丆丒() { }
+	internal 七丌与丂丄丕与丝丟 三七丑丑业丟七丑万() { }
+
+	internal 丙丁丁丗丌丗丁丘丝 丐业不丙上丒丕丙丕() { }
+
+	private void 丑且丄丂丗丅丐丂与(int 三业专丐丈东丙专三) { }
+
+	private void 丒丁万丄与丕一专丆() { }
+
+	[CompilerGenerated]
+	private void 业丂上丟丕丒业丞三(七丌与丂丄丕与丝丟 丞丟丙丅下万丒丙七) { }
+
+	private void 业下世丆下丌丂丄丑(GameEventItemData 丌丛丈丞丕世丛丌与) { }
 
 }

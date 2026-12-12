@@ -17,7 +17,7 @@ public class CrateLootWindowController : MonoBehaviour
 	public UICenterOnChild itemsCenterOnChild; //Field offset: 0x80
 	public CrateLootItemView detailViewPrototype; //Field offset: 0x88
 	public CrateLootItemView itemViewPrototype; //Field offset: 0x90
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x98
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x98
 
 	public CrateLootWindowController() { }
 
@@ -27,10 +27,10 @@ public class CrateLootWindowController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void Setup(string 且丂丒丄丑世丄丏丞) { }
+	public void Setup(string 业上丐丁业丅三丞一) { }
 
-	private void 上东丞丆下丏丛丞丝() { }
+	private void 丄丂与丅一丁万丈丞() { }
 
-	private void 丑且丂丆万世世丄丅() { }
+	private void 丅三丏丂且丘丒丁丘() { }
 
 }

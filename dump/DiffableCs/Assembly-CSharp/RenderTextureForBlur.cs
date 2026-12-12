@@ -3,7 +3,7 @@
 public class RenderTextureForBlur : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一下三丛丈业丑万三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈三丅丟丗丝一丌万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class RenderTextureForBlur : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一下三丛丈业丑万三(int <>1__state) { }
+		public 丈三丅丟丗丝一丌万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,13 +41,13 @@ public class RenderTextureForBlur : MonoBehaviour
 	}
 
 	public Material mat; //Field offset: 0x20
-	private Texture2D 丁东丆丐万丌丅丝且; //Field offset: 0x28
+	private Texture2D 业丕且万丘丁七丟丟; //Field offset: 0x28
 
 	public RenderTextureForBlur() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(一下三丛丈业丑万三))]
-	private IEnumerator 丐丝丒一东下且专丛() { }
+	[IteratorStateMachine(typeof(丈三丅丟丗丝一丌万))]
+	private IEnumerator 丟丂三东丄业丘且丙() { }
 
 }

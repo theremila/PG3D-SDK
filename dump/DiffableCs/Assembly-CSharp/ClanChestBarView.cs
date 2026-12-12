@@ -20,11 +20,11 @@ public class ClanChestBarView : MonoBehaviour
 	private UIBasicSprite _texture; //Field offset: 0x58
 	public UIWidget selector; //Field offset: 0x60
 	[CompilerGenerated]
-	private 丅丘东丑丒一丛七丏 <丟丄丁丕丛东丂丘丈>k__BackingField; //Field offset: 0x68
+	private 上丈七丟与丛丘丛专 <丝不丕下丄世七业丈>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private Action<ClanChestBarView> 丄一一东丐丑世丕丗; //Field offset: 0x70
+	private Action<ClanChestBarView> 丟不丙东下丟丏丒专; //Field offset: 0x70
 
-	public event Action<ClanChestBarView> 丄一一东丐丑世丕丗
+	public event Action<ClanChestBarView> 丟不丙东下丟丏丒专
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -32,7 +32,7 @@ public class ClanChestBarView : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public private 丅丘东丑丒一丛七丏 三丁万不丞丄丆上丛
+	public private 上丈七丟与丛丘丛专 丏且丏丟丝丟万一丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -43,19 +43,19 @@ public class ClanChestBarView : MonoBehaviour
 	public ClanChestBarView() { }
 
 	[CompilerGenerated]
-	public void add_OnClicked(Action<ClanChestBarView> 丞丟丟上七丗不下丐) { }
+	public void add_OnClicked(Action<ClanChestBarView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public 丅丘东丑丒一丛七丏 get_Chest() { }
+	public 上丈七丟与丛丘丛专 get_Chest() { }
 
 	public void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_OnClicked(Action<ClanChestBarView> 丞丟丟上七丗不下丐) { }
+	public void remove_OnClicked(Action<ClanChestBarView> 丞丟丙丅下万丒丙七) { }
 
-	public void Set(丅丘东丑丒一丛七丏 丏丆一丌专丁丙东丞) { }
+	public void Set(上丈七丟与丛丘丛专 丑且丁世丙下七丏丝) { }
 
 	[CompilerGenerated]
-	private void 一丛丞不东丗丅丄业(丅丘东丑丒一丛七丏 丞丟丟上七丗不下丐) { }
+	private void 与丈专丈万丂丑一丘(上丈七丟与丛丘丛专 丞丟丙丅下万丒丙七) { }
 
 }

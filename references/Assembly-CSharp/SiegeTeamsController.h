@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"SiegeTeamsController"sv, "method"sv, "SiegeTeamsController"sv, "public SiegeTeamsController() { }"sv, ""sv, 8, -1},
     {"SiegeTeamsController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"SiegeTeamsController"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 12, -1},
-    {"SiegeTeamsController"sv, "method"sv, "业业世万不丑丘世丒"sv, "internal void 业业世万不丑丘世丒() { }"sv, ""sv, 14, -1},
-    {"SiegeTeamsController"sv, "method"sv, "丝丐下丆万三丌七丅"sv, "internal void 丝丐下丆万三丌七丅(List<NetworkStartTable> 丒丘丞下下丁丒一三, List<NetworkStartTable> 与丟丅丗丌东丄丕丕, List<丆与丘万丌丒丒丌丁> 丐丐专丅三一丘不丘, List<丆与丘万丌丒丒丌丁> 丘东不万丙万丏丒下) { }"sv, ""sv, 16, -1},
+    {"SiegeTeamsController"sv, "method"sv, "不一丂丛丘丝丙七丆"sv, "internal void 不一丂丛丘丝丙七丆(List<NetworkStartTable> 丘丏且丘三丅丝世丄, List<NetworkStartTable> 万且丌三丌丐丂丕丛, List<丐下丏丘三丙上三三> 丝与万业丞不丂业丄, List<丐下丏丘三丙上三三> 三丂丑七与世世与丏) { }"sv, ""sv, 14, -1},
+    {"SiegeTeamsController"sv, "method"sv, "丛不丆丕丕丒丗丅丁"sv, "internal void 丛不丆丕丕丒丗丅丁() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class GameEventItem
 {
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private GameEventItemData _data; //Field offset: 0x10
 	private Texture _texture; //Field offset: 0x18
 
@@ -17,7 +17,7 @@ public class GameEventItem
 		 get { } //Length: 5
 	}
 
-	public GameEventItem(GameEventItemData 丗不专下丒丗丞丝丄) { }
+	public GameEventItem(GameEventItemData 上丗丝万七丅丏万且) { }
 
 	public bool get_AvailableToDrop() { }
 
@@ -25,28 +25,28 @@ public class GameEventItem
 
 	public virtual string ToString() { }
 
-	private bool 丁丞丒丕上丕丑丈不() { }
-
-	public Texture 丄丕丑丏东丞丘东丞() { }
-
-	private bool 丈丂丟丆东丒一丁一() { }
+	private bool 丅东世与丙丟三业丒() { }
 
 	[CompilerGenerated]
-	private bool 三丈东丞丐东丌丄丒(上丝与丘丅丕丄丝一 丟丑东不丟万丒三下) { }
+	private bool 丈且不专下下万丅丞(丁下丝丕丞丈不丘与 丐丅丙丗与业丌上丅) { }
 
-	private bool 下丑丛丝丂业丌丈丒() { }
-
-	private bool 丌丕丈不上丑上下丏() { }
-
-	private bool 不丁丄东丝东不丈专() { }
+	private bool 丈丞东丒业丂丏丐丂() { }
 
 	[CompilerGenerated]
-	private bool 丒一且丁丗专专丄上(东丏丘世丏三丐三丘 丟丑东不丟万丒三下) { }
+	private bool 上东不丐丁专丟且且(下七丈丑业万一丛丟 丐丅丙丗与业丌上丅) { }
 
-	public void 丕丁丄七东丛东三丒() { }
+	private bool 下不丞世丛与丂丌丂() { }
 
-	public void 丕丌三世丘世丗丘丁(bool 丑丛与与丌丏与世东) { }
+	public Texture 丌丆丐丟丐世专专丅() { }
 
-	private bool 丝丕丛丑丗丟丑丅丆() { }
+	private bool 不丞丒丙丙与丙丗丄() { }
+
+	public void 丗丌丗上丕丐丄丏三(bool 丙丝丈业不丆丝万世) { }
+
+	private bool 且业丟一丟丒丄丝丒() { }
+
+	public void 丛丈丛丈丟丘东丕一() { }
+
+	private bool 丞丙丗东丒丛一下丙() { }
 
 }

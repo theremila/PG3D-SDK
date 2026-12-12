@@ -7,25 +7,25 @@ internal sealed class TurretControllerScene_TeslaZap : TurretControllerScene_Tow
 	[SerializeField]
 	private float _percentDeclinePerRebound; //Field offset: 0x2A4
 	[SerializeField]
-	private List<一丆丝丞与丟丞七丙> _listIdTargetsBuffer; //Field offset: 0x2A8
+	private List<丒丟且丕业七丌丆丂> _listIdTargetsBuffer; //Field offset: 0x2A8
 	[SerializeField]
 	private MiniPoolMonoBehaviour _miniPool; //Field offset: 0x2B0
 	[SerializeField]
 	private Transform pointFromShoot; //Field offset: 0x2B8
-	private List<东与一丈丄丅丒丟丁> 丙丒丕万丆丌丏丅专; //Field offset: 0x2C0
+	private List<世一世丝三丅丗东丏> 且业丆业丂丆丂丐丂; //Field offset: 0x2C0
 
 	public TurretControllerScene_TeslaZap() { }
 
-	public virtual void AttackTargetsRPC(Int32[] 专丏丄万丂七丈万丝, Byte[] 丞丏丛丈丕业丏丒丈) { }
+	public virtual void AttackTargetsRPC(Int32[] 丐与丙丒丑业丏且丝, Byte[] 丂丗丅不万世丏丄且) { }
 
-	private float 下不丟丂丛下丑且丈(Int32[] 专丏丄万丂七丈万丝, Byte[] 丞丏丛丈丕业丏丒丈, 东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑) { }
+	private Transform 三东丆业专且丆丅丅(业与丌且丗上万丗万 三且丅丂世七丅不七, Transform 丘世丅丝丒丕下丙丆, Vector3 上丁丄东专丅丂丏下, float 丄东丙专丁丒下业丘) { }
 
-	internal float 丗丑丟丄丒世丄丞丅(int 且丌丑丟丟一世不丙, float 丌七丕且丟丑丟三丕) { }
+	internal float 不丆丞七丘丝丝丛丑(int 丗丟世下不不丂丄丁, float 与下三丂东一丐一丅) { }
 
-	private void 丘丁东丏丄三不上不(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑, float 丒东东丙丈且不专丐) { }
+	protected virtual void 不丘上不丄不东丘丅() { }
 
-	protected virtual void 业丛丏丂丏丆丕上上() { }
+	private float 丗丒丒丆丝万下业上(Int32[] 丐与丙丒丑业丏且丝, Byte[] 丂丗丅不万世丏丄且, 世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
 
-	private Transform 丞与一丘东不七七丌(丆丈丁一丝丄一业丛 丕丁丘丆丕专且丆丗, Transform 业丐不世丆丏丆丒一, Vector3 三三丟丝丕丝上丕专, float 下专专丞丞三业万与) { }
+	private void 丛不丅丑且专专丐丛(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏, float 七丆丞专东丙丁丁东) { }
 
 }

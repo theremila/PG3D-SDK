@@ -11,15 +11,15 @@ public class TestShader : MonoBehaviour
 	public Color[] Colors; //Field offset: 0x40
 	public Color colorNow; //Field offset: 0x48
 	public bool add; //Field offset: 0x58
-	private int 下丙一东丑世丅世上; //Field offset: 0x5C
-	private int 丅丂丌丂上丐丏丞丘; //Field offset: 0x60
+	private int 丏丌丙丈丝业丗专丁; //Field offset: 0x5C
+	private int 丝下与丑丛不丛丞七; //Field offset: 0x60
 
 	public TestShader() { }
 
 	private void Update() { }
 
-	private void 丛与丝不丕丗一不丆() { }
+	private void 丁专丐三万丁丞丐丛() { }
 
-	private void 丟丅丟下丌丘丟丛丏() { }
+	private void 下丗丞丌丘丏丌不与() { }
 
 }

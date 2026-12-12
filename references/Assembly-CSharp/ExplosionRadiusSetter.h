@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"ExplosionRadiusSetter"sv, "field"sv, "transformToScale"sv, "private Transform transformToScale; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"ExplosionRadiusSetter"sv, "method"sv, "ExplosionRadiusSetter"sv, "public ExplosionRadiusSetter() { }"sv, ""sv, 8, -1},
     {"ExplosionRadiusSetter"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
-    {"ExplosionRadiusSetter"sv, "method"sv, "丞丛丅丞与三丝丈上"sv, "internal void 丞丛丅丞与三丝丈上(float 丂丘丟丂丁丐三不丕) { }"sv, ""sv, 12, -1},
+    {"ExplosionRadiusSetter"sv, "method"sv, "东丂丁丏丒丒不丂丗"sv, "internal void 东丂丁丏丒丒不丂丗(float 万丘三一丕万业丂不) { }"sv, ""sv, 12, -1},
 }};
 }

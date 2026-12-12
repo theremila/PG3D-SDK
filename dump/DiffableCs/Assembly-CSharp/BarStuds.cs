@@ -6,15 +6,15 @@ internal sealed class BarStuds : PGBehaviour
 	public MiniPoolMonoBehaviour pool; //Field offset: 0x58
 	[FormerlySerializedAs("buildingView")]
 	public TemplateEventAccumulativeProgressBuildingView accumulativeProgressBuildingView; //Field offset: 0x60
-	private int 丄万且丗丆丂三业丟; //Field offset: 0x68
-	private List<UIWidget> 且七东丘与丕与丛丟; //Field offset: 0x70
+	private int 丘丟丙丒丏三万丈丘; //Field offset: 0x68
+	private List<UIWidget> 丕与东丙且丒不丆下; //Field offset: 0x70
 
-	private Vector3 不丄丘丐七丈丞丙世
+	private Vector3 丌丛万丈丒丘丅一下
 	{
 		private get { } //Length: 83
 	}
 
-	private Vector3 丟业丗丒万丏丂丛丝
+	private Vector3 丑丈七与业世丟不丌
 	{
 		private get { } //Length: 83
 	}
@@ -23,14 +23,14 @@ internal sealed class BarStuds : PGBehaviour
 
 	private void Start() { }
 
-	private void 专丛与丝七东丛不一() { }
+	private void 丐且世万丏世丘一丌() { }
 
-	internal void 丙一丈丞上万丑业丝(int 万专世丁丄且上且专) { }
+	private void 专丞丁东与专不丄丏() { }
 
-	private Vector3 丙上丈丝丐丕与丝丑() { }
+	internal void 世丅专与且万丌丗七(int 丆丛一且丕下丄专专) { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	private Vector3 丛万上业且丅丕不丕() { }
 
-	private Vector3 丝丟丞一不丞丕丐丅() { }
+	private Vector3 丛丐东七上专丏丏上() { }
 
 }

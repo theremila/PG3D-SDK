@@ -3,7 +3,7 @@
 internal sealed class FortTrapBarrel : FortTrap
 {
 	[SerializeField]
-	private 丒世丐丟丄且丝丙丛 _poisenType; //Field offset: 0xF8
+	private 丁不丕三丈下上丏丒 _poisenType; //Field offset: 0xF8
 	[SerializeField]
 	private float _percentDamage; //Field offset: 0xFC
 	[SerializeField]
@@ -15,16 +15,16 @@ internal sealed class FortTrapBarrel : FortTrap
 
 	public virtual void DetectedTarget() { }
 
-	public virtual bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	public virtual bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
 
 	public virtual void StartDeactivate() { }
 
-	private void 一丕专丑丘丞与三丏() { }
+	private void 七丅丞业丑业丝不业() { }
 
-	private void 丂丁丒丝万专丕上业() { }
+	internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }
 
-	internal virtual void 丈丂丗丙丆丘万下三(byte 丟丝万丏丟丑丈丗业, BaseEquipmentController 丌丏与丂不丘专不丛) { }
+	private void 丒丏不丁一不上东一() { }
 
-	private void 丌且丁丈世丕世上丁() { }
+	private void 世丈丙丗丁丟丒下丕() { }
 
 }

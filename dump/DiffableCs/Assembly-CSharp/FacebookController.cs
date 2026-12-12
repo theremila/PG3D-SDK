@@ -12,16 +12,70 @@ public sealed class FacebookController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丂业七丄丌专丄丏丝(bool _) { }
+		internal void 与丂丛下丙万丝上丄(bool _) { }
+
+	}
+
+	public sealed class 万丆业丝世业业丈丑 : IEqualityComparer<与丒东专上与上丗下>
+	{
+
+		public 万丆业丝世业业丈丑() { }
+
+		public override bool Equals(与丒东专上与上丗下 丛丟丆丅丆丞丟丗丁, 与丒东专上与上丗下 世下业丈东丟万丝丂) { }
+
+		public override int GetHashCode(与丒东专上与上丗下 丕世上丌丆丌丑丆且) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丝丐丌丏丁丛丟丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈万丒丅与一不专业
+	{
+		public bool success; //Field offset: 0x10
+
+		public 丈万丒丅与一不专业() { }
+
+		internal void 丁下与丐丏下上丟丗(IDictionary<String, Object> dict) { }
+
+	}
+
+	internal enum 与丒东专上与上丗下 : int
+	{
+		Green = 0,
+		Red = 1,
+		MultyWinLimit = 2,
+		ArenaLimit = 3,
+	}
+
+	[CompilerGenerated]
+	private sealed class 且丞丞丁丕一丕下丟
+	{
+		public Action onSuccess; //Field offset: 0x10
+		public Action onFailure; //Field offset: 0x18
+
+		public 且丞丞丁丕一丕下丟() { }
+
+		internal void 东丙业丟丏丙丄丛万(ILoginResult result) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 业丆丝三世与丛与丁
+	{
+		public Action<IDictionary`2<String, Object>> act; //Field offset: 0x10
+		public Action<IResult> onError; //Field offset: 0x18
+
+		public 业丆丝三世与丛与丁() { }
+
+		internal void 丏丑丛丒世业丙丄业(IGraphResult result) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 业上丞丒丄不丈七丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		private 下丈业与不丙丒丟七 <>8__1; //Field offset: 0x20
+		private 丈万丒丅与一不专业 <>8__1; //Field offset: 0x20
 		private float <startTime>5__2; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -37,7 +91,7 @@ public sealed class FacebookController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丝丐丌丏丁丛丟丝(int <>1__state) { }
+		public 业上丞丒丄不丈七丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,73 +109,19 @@ public sealed class FacebookController : MonoBehaviour
 
 	}
 
+	internal static FacebookController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	private const string 下丅丕丂丄丈东丘丒; //Field offset: 0x0
+	private const string 丙上七丟丆且丏专上; //Field offset: 0x0
+	internal const int 东且丝丄与丒丟万业; //Field offset: 0x0
+	internal const int 丕丐世丒丂丆丆专三; //Field offset: 0x0
 	[CompilerGenerated]
-	private sealed class 万丞且丙东丏丕丛丛
-	{
-		public Action onSuccess; //Field offset: 0x10
-		public Action onFailure; //Field offset: 0x18
-
-		public 万丞且丙东丏丕丛丛() { }
-
-		internal void 丕丂不且丕丞丒丙丄(ILoginResult result) { }
-
-	}
-
+	private static Action<String> 丌丕丁丈且三丂丗丞; //Field offset: 0x8
+	internal static readonly Dictionary<与丒东专上与上丗下, Int32> 丝丘丟一与丝不与丄; //Field offset: 0x10
 	[CompilerGenerated]
-	private sealed class 下丈业与不丙丒丟七
-	{
-		public bool success; //Field offset: 0x10
+	private static bool <万丒业三丒丘七丘丘>k__BackingField; //Field offset: 0x18
+	internal string 丐万丏不丕丁丟丛丌; //Field offset: 0x20
 
-		public 下丈业与不丙丒丟七() { }
-
-		internal void 世丝丌上丒专丞三丌(IDictionary<String, Object> dict) { }
-
-	}
-
-	internal enum 丒丄丄一丁七丘丕丟 : int
-	{
-		Green = 0,
-		Red = 1,
-		MultyWinLimit = 2,
-		ArenaLimit = 3,
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丆不丘东丞不丒丅
-	{
-		public Action<IDictionary`2<String, Object>> act; //Field offset: 0x10
-		public Action<IResult> onError; //Field offset: 0x18
-
-		public 丙丆不丘东丞不丒丅() { }
-
-		internal void 丄丞丅丌专丛专东丝(IGraphResult result) { }
-
-	}
-
-	public sealed class 业丘丕世丏下万丙与 : IEqualityComparer<丒丄丄一丁七丘丕丟>
-	{
-
-		public 业丘丕世丏下万丙与() { }
-
-		public override bool Equals(丒丄丄一丁七丘丕丟 丈丞丗丞丞丂世丆丒, 丒丄丄一丁七丘丕丟 丅三丟丌不丙丙丆世) { }
-
-		public override int GetHashCode(丒丄丄一丁七丘丕丟 且丄丐丄丒丌东丙万) { }
-
-	}
-
-	internal static FacebookController 业丅业万世丐万三上; //Field offset: 0x0
-	private const string 丄丅上世丘丒三世丑; //Field offset: 0x0
-	private const string 丐与丄丝丁丙七业万; //Field offset: 0x0
-	internal const int 业丞丁丗丁下丆丟丟; //Field offset: 0x0
-	internal const int 世丏丌下丟丈丁丒丏; //Field offset: 0x0
-	[CompilerGenerated]
-	private static Action<String> 三万丁业不丄丌丈丗; //Field offset: 0x8
-	internal static readonly Dictionary<丒丄丄一丁七丘丕丟, Int32> 丄丙七丐丛丟与丝丗; //Field offset: 0x10
-	[CompilerGenerated]
-	private static bool <丒上世丘丌丐七丙东>k__BackingField; //Field offset: 0x18
-	internal string 丑世东丛丝丏与丛丙; //Field offset: 0x20
-
-	internal static event Action<String> 三万丁业不丄丌丈丗
+	internal static event Action<String> 丌丕丁丈且三丂丗丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -129,23 +129,18 @@ public sealed class FacebookController : MonoBehaviour
 		internal remove { } //Length: 261
 	}
 
-	internal static bool 丈丏万不丁丘丈不丏
+	internal static bool 丁丌丛专丗丆三与专
 	{
 		internal get { } //Length: 90
 		internal set { } //Length: 147
 	}
 
-	internal static bool 三丈丆业丝丕丌丑丗
+	private static bool 丄世丒不与丆丂三一
 	{
-		internal get { } //Length: 3
+		private get { } //Length: 64
 	}
 
-	internal static bool 丑丝且丗丝业丌世且
-	{
-		internal get { } //Length: 60
-	}
-
-	internal static bool 丒丆丂丛丘与一世丟
+	internal static bool 丌丐三丂且丟丛专丈
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -153,61 +148,66 @@ public sealed class FacebookController : MonoBehaviour
 		private set { } //Length: 84
 	}
 
-	private static bool 丕丄丌丟丘丙丞上丂
+	internal static bool 丗丆丕丈丛丟三且与
 	{
-		private get { } //Length: 64
+		internal get { } //Length: 60
+	}
+
+	internal static bool 且世七且丗三不三丏
+	{
+		internal get { } //Length: 3
 	}
 
 	private static FacebookController() { }
 
 	public FacebookController() { }
 
-	private void OnApplicationPause(bool 且丞且丄丂东一且丏) { }
+	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一丛丁七万丈东丟业() { }
-
-	private static void 丁东丝丕丁丌丗丂万(IResult 丐丈丗丗丟丟三丅丌) { }
+	private void 一下丞丁与丐丟丛丁() { }
 
 	[CompilerGenerated]
-	internal static void 七一且七丗下东丟下(Action<String> 丞丟丟上七丗不下丐) { }
+	internal static void 一且丂丘且不丈丞世(Action<String> 丞丟丙丅下万丒丙七) { }
 
-	internal static bool 七万不三丂丆世丆丘() { }
+	private static void 丁丏丅丛丛且与下万(string 丗不世三丈与与丑丕, Action<IDictionary`2<String, Object>> 不且下专且丙丑丘丏, Action<IResult> 丙业三丅丅东丕丛丕 = null) { }
 
-	internal static void 丄丞丘丏丂三丌丝三(string 七不丕丏丈丟丑丅丘, Dictionary<String, Object> 丑丆专丗丝丙一丝业 = null) { }
+	internal static bool 丁业东专下上不丟上() { }
 
-	[CompilerGenerated]
-	internal static void 丆丞七丝专一一专丆(Action<String> 丞丟丟上七丗不下丐) { }
-
-	internal static void 丈上三丒三业一丈世(Action 丝下与与下三丗三三 = null, Action 丒一丘下丅不上三三 = null, string 丁与丆丞且丄七下与 = "Unknown") { }
-
-	[IteratorStateMachine(typeof(丂丝丐丌丏丁丛丟丝))]
-	private IEnumerator 三三三丟不丄与万丅() { }
+	[IteratorStateMachine(typeof(业上丞丒丄不丈七丑))]
+	private IEnumerator 七丒丑丙业丄丙业三() { }
 
 	[CompilerGenerated]
-	private void 上丘丆丄与丅且丒丄() { }
+	private void 丄丕三丈丌丑专丟丛() { }
+
+	internal static bool 丈丕七丅丒丒丌业丐() { }
+
+	internal void 下三丂世万丙丛丁下(Action 三一丒一丑下丌专且 = null, bool 上下万世三丒且丈丂 = false) { }
+
+	private static bool 下世丝丘与丞丁丐丄() { }
+
+	internal static bool 与一丗丄丟丞丝丈不() { }
+
+	internal static void 世万世丐三丏丐丟丞(Action 三一丒一丑下丌专且 = null, Action 丁一丐丑丘与七一丒 = null, string 丁丝七丟丅丑丁丛丌 = "Unknown") { }
+
+	internal static void 世不丑丅丌业丂丈丕() { }
+
+	private static void 世丑丏丐世上丝丐丑(IResult 丛丁丐丈不下丑丈丈) { }
 
 	[CompilerGenerated]
-	private static void 不丄与丌丕丕丈与丏(bool 丞丟丟上七丗不下丐) { }
+	private static void 丘丏三丌丏不丐一丗(bool 丞丟丙丅下万丒丙七) { }
 
-	private static bool 不丌世丘丂丅丕丙专() { }
+	internal static void 业丒东上丑丛丕丕丝(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static bool 丐业丞上丄专丙丟丞() { }
+	internal static void 业丝不丁丛丝丛专七(Action<String> 丞丟丙丅下万丒丙七) { }
 
-	internal static bool 丒七东丅丒业丕丞丄() { }
+	internal static void 东丐丟不上且丕丑丙(string 丙丂丝上丅且丈丒丙, Dictionary<String, Object> 万丈且不世业不丌丕 = null) { }
 
-	internal void 丗丈丕万丂与丘丈丙(Action 丝下与与下三丗三三 = null, bool 丒七丒与丌丈世丑世 = false) { }
-
-	internal static void 丕业且丗上丁不上丞(bool 丞丟丟上七丗不下丐) { }
-
-	internal static bool 丘丐一丐丂丆丝业下() { }
-
-	internal static void 业业丟丞与丅丞丏丏() { }
-
-	private static void 丟业三丙丈丏不丛三(string 丛七丁丘丂丅专一且, Action<IDictionary`2<String, Object>> 丂三七与下不丗业丐, Action<IResult> 丌丑丑丝与丗丝丗与 = null) { }
+	[CompilerGenerated]
+	internal static bool 丞丅丛丌丙万丝丛且() { }
 
 }

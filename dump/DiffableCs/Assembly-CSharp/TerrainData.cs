@@ -31,8 +31,8 @@ public class TerrainData : ScriptableObject
 
 	private void OnEnable() { }
 
-	private Texture2D 丏且丒丝丏丄三丛万(Texture2D 丘丙丟丌丟且丑丕一) { }
+	private void 七丒丝丌丂丄且丝专() { }
 
-	private void 专丞丑丌丒丒丙一一() { }
+	private Texture2D 丆三丞丟丆丈丝三丁(Texture2D 不丄上丐丑专丂丙丁) { }
 
 }

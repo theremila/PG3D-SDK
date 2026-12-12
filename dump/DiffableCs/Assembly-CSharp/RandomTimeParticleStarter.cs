@@ -3,7 +3,7 @@
 public class RandomTimeParticleStarter : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一世上上世丝丕丈丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛三丒丐丗一与丝丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class RandomTimeParticleStarter : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一世上上世丝丕丈丑(int <>1__state) { }
+		public 丛三丒丐丗一与丝丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +40,7 @@ public class RandomTimeParticleStarter : MonoBehaviour
 
 	}
 
-	internal enum 七丝万丅与丗业丆三 : int
+	internal enum 丞丙丗下且丅丐丒且 : int
 	{
 		PauseCurrentState = 0,
 		ResetToFirstFrame = 1,
@@ -55,7 +55,7 @@ public class RandomTimeParticleStarter : MonoBehaviour
 	public float stopDelayMin; //Field offset: 0x30
 	public float stopDelayMax; //Field offset: 0x34
 	[Header("Stop options")]
-	public 七丝万丅与丗业丆三 stopMode; //Field offset: 0x38
+	public 丞丙丗下且丅丐丒且 stopMode; //Field offset: 0x38
 	[Header("Stop at Specific Frame (used if StopMode is StopAtSpecificFrame)")]
 	[Tooltip("Frame number (starts from 1) to stop the animation")]
 	public int targetFrame; //Field offset: 0x3C
@@ -70,7 +70,7 @@ public class RandomTimeParticleStarter : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(一世上上世丝丕丈丑))]
-	private IEnumerator 世丐丑上下丙丑业三() { }
+	[IteratorStateMachine(typeof(丛三丒丐丗一与丝丈))]
+	private IEnumerator 东丕三丗丐万世丆七() { }
 
 }

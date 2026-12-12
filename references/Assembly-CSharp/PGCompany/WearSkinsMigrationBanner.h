@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "WearSkinsMigrationBanner"sv, "public WearSkinsMigrationBanner() { }"sv, ""sv, 14, -1},
     {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 16, -1},
     {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "U_Back"sv, "public void U_Back() { }"sv, ""sv, 18, -1},
-    {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "丑业丝丆七不丁丁丄"sv, "private void 丑业丝丆七不丁丁丄() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "丅丕世丙万丅丅一业"sv, "private void 丅丕世丙万丅丅一业() { }"sv, "[CompilerGenerated]"sv, 21, -1},
 }};
 }

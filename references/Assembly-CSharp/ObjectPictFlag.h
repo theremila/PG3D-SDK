@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"ObjectPictFlag"sv, "field"sv, "cam"sv, "public Camera cam; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"ObjectPictFlag"sv, "field"sv, "target"sv, "public Transform target; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"ObjectPictFlag"sv, "field"sv, "posLabel"sv, "public Vector3 posLabel; //Field offset: 0x68"sv, ""sv, 8, 104},
-    {"ObjectPictFlag"sv, "field"sv, "丒丕丐丌与丂丁丄下"sv, "private Transform 丒丕丐丌与丂丁丄下; //Field offset: 0x78"sv, ""sv, 9, 120},
+    {"ObjectPictFlag"sv, "field"sv, "丈专三不上且三且丏"sv, "private Transform 丈专三不上且三且丏; //Field offset: 0x78"sv, ""sv, 9, 120},
     {"ObjectPictFlag"sv, "field"sv, "isBaza"sv, "public bool isBaza; //Field offset: 0x80"sv, ""sv, 10, 128},
     {"ObjectPictFlag"sv, "field"sv, "myFlagController"sv, "public FlagController myFlagController; //Field offset: 0x88"sv, ""sv, 11, 136},
     {"ObjectPictFlag"sv, "method"sv, "ObjectPictFlag"sv, "public ObjectPictFlag() { }"sv, ""sv, 13, -1},

@@ -23,10 +23,10 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 27, -1},
     {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 29, -1},
     {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 31, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "七万丝一一东丝与丈"sv, "private void 七万丝一一东丝与丈() { }"sv, ""sv, 33, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "万与丙丘丛丘世丈丏"sv, "private void 万与丙丘丛丘世丈丏(bool 丐七业与丒丏且三不) { }"sv, ""sv, 35, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "下丈世丕一丘丑丗专"sv, "private void 下丈世丕一丘丑丗专(object 丂且一丙丅丄丆丕下, 丝丝专世丑与丘万且 三丆专丒丆丙丗丕上) { }"sv, ""sv, 37, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丑丟上丂一且丆丄东"sv, "private void 丑丟上丂一且丆丄东(bool 一丕业丏丟丙丌一世) { }"sv, "[CompilerGenerated]"sv, 40, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丝丗丑丆丘下丂丝丝"sv, "private void 丝丗丑丆丘下丂丝丝(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 42, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "一上世丙下下丝不丌"sv, "private void 一上世丙下下丝不丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 33, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丂丕七丞世三上万丂"sv, "private void 丂丕七丞世三上万丂(bool 且丙丆一丑不丙三丈) { }"sv, ""sv, 35, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丌丟丈丗丟上丝丝一"sv, "private void 丌丟丈丗丟上丝丝一() { }"sv, ""sv, 37, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "不丏东丙与世与丗与"sv, "private void 不丏东丙与世与丗与(object 丑丝东不且丂七且丞, 丙丐不丅丗丏一一一 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 39, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "业一丟一丘丐丄丅丑"sv, "private void 业一丟一丘丐丄丅丑(bool 丆与且专专丆丟丑丅) { }"sv, "[CompilerGenerated]"sv, 42, -1},
 }};
 }

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.Item.ItemGerations"sv, "struct"sv, "IdIndexSerializableStruct"sv, "public struct IdIndexSerializableStruct : IEquatable<IdIndexSerializableStruct>"sv, ""sv, 3, -1},
     {"PGCompany.Item.ItemGerations.IdIndexSerializableStruct"sv, "field"sv, "id"sv, "public string id; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.Item.ItemGerations.IdIndexSerializableStruct"sv, "field"sv, "index"sv, "public int index; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"PGCompany.Item.ItemGerations.IdIndexSerializableStruct"sv, "method"sv, "Equals"sv, "public override bool Equals(IdIndexSerializableStruct 东丙丘丘万七且专丗) { }"sv, ""sv, 8, -1},
-    {"PGCompany.Item.ItemGerations.IdIndexSerializableStruct"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }"sv, ""sv, 10, -1},
+    {"PGCompany.Item.ItemGerations.IdIndexSerializableStruct"sv, "method"sv, "Equals"sv, "public override bool Equals(IdIndexSerializableStruct 丙丁不下下丅东丄三) { }"sv, ""sv, 8, -1},
+    {"PGCompany.Item.ItemGerations.IdIndexSerializableStruct"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }"sv, ""sv, 10, -1},
     {"PGCompany.Item.ItemGerations.IdIndexSerializableStruct"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -2,7 +2,7 @@
 
 public class CameraSwitch : MonoBehaviour
 {
-	private int 丙丐丌丁万三万丈丒; //Field offset: 0x20
+	private int 丂丑丘丄丕丞丅丟一; //Field offset: 0x20
 	public GameObject[] objects; //Field offset: 0x28
 	public Text text; //Field offset: 0x30
 

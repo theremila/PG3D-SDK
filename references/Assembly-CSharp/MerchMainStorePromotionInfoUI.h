@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MerchMainStorePromotionInfoUI.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "MerchMainStorePromotionInfoUI"sv, "internal sealed class MerchMainStorePromotionInfoUI : StorePromotionInfoUIAbstract"sv, ""sv, 3, -1},
-    {"MerchMainStorePromotionInfoUI"sv, "field"sv, "丗丟丐七下不丆丅丕"sv, "private IDisposable 丗丟丐七下不丆丅丕; //Field offset: 0x88"sv, ""sv, 5, 136},
+    {"MerchMainStorePromotionInfoUI"sv, "field"sv, "下丞专一业丙世丝丂"sv, "private IDisposable 下丞专一业丙世丝丂; //Field offset: 0x88"sv, ""sv, 5, 136},
     {"MerchMainStorePromotionInfoUI"sv, "method"sv, "MerchMainStorePromotionInfoUI"sv, "public MerchMainStorePromotionInfoUI() { }"sv, ""sv, 7, -1},
     {"MerchMainStorePromotionInfoUI"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 9, -1},
     {"MerchMainStorePromotionInfoUI"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 11, -1},
     {"MerchMainStorePromotionInfoUI"sv, "method"sv, "U_GoToInstagram"sv, "public void U_GoToInstagram() { }"sv, ""sv, 13, -1},
     {"MerchMainStorePromotionInfoUI"sv, "method"sv, "U_GoToWebStore"sv, "public void U_GoToWebStore() { }"sv, ""sv, 15, -1},
-    {"MerchMainStorePromotionInfoUI"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "protected virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 17, -1},
+    {"MerchMainStorePromotionInfoUI"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "protected virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 17, -1},
 }};
 }

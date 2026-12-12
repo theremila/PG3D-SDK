@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_c6e88b8741a59395659f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/SubViews/ViewCampaignMatchResultUpgrades.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultUpgrades"sv, "internal class ViewCampaignMatchResultUpgrades : ViewComponent<丝三丛丑丘丛丌不七>"sv, ""sv, 3, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "field"sv, "业丏丐丆丆丄丘丝丌"sv, "private 丄丐丈丄三业与丁上<丆业丄业丆丘丟丈专> 业丏丐丆丆丄丘丝丌; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultUpgrades"sv, "internal class ViewCampaignMatchResultUpgrades : ViewComponent<且上丌丄世业专东丈>"sv, ""sv, 3, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "field"sv, "丅丐丅丕丒丈丟下业"sv, "private 丕七丄不世丛丁丁丁<丟丆丞丕丝上丅业丈> 丅丐丅丕丒丈丟下业; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "ViewCampaignMatchResultUpgrades"sv, "public ViewCampaignMatchResultUpgrades() { }"sv, ""sv, 7, -1},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 11, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "一专丘东且丁丕丗丛"sv, "protected virtual void 一专丘东且丁丕丗丛() { }"sv, ""sv, 13, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "丅丛丗不专与东世丈"sv, "private void 丅丛丗不专与东世丈() { }"sv, ""sv, 15, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 17, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "与七东丞丐不且丕与"sv, "private void 与七东丞丐不且丕与(丆业丄业丆丘丟丈专 且丄丐丄丒丌东丙万) { }"sv, ""sv, 19, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "丁三丁丘丈一业万与"sv, "private void 丁三丁丘丈一业万与() { }"sv, ""sv, 13, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "与丂丏丝一不丑七世"sv, "private void 与丂丏丝一不丑七世(丟丆丞丕丝上丅业丈 丕世上丌丆丌丑丆且) { }"sv, ""sv, 15, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 17, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "丒世丕丞丛丂三丒丆"sv, "protected virtual void 丒世丕丞丛丂三丒丆() { }"sv, ""sv, 19, -1},
 }};
 }

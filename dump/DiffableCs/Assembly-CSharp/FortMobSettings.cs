@@ -10,10 +10,10 @@ internal sealed class FortMobSettings : IMobeSettings
 
 	public FortMobSettings() { }
 
-	internal virtual bool 三丟丗丈丝上东丆丅() { }
+	internal virtual bool 丅世与丈丛且丆丙丛() { }
 
-	internal virtual float 东丂东丗丟丝丈与专(Object[] 一万丒下丑丕丗丙丙) { }
+	internal virtual float 丕丝万丙丈丘丞丏丈(Object[] 丏丏丄世丂东专丘世) { }
 
-	internal virtual void 东不丞东丂不丄不丕(string 丐下丄丆丏世丁一一) { }
+	internal virtual void 丝丞丄下丝且丞丙丒(string 丞七专万丞丐一三丒) { }
 
 }

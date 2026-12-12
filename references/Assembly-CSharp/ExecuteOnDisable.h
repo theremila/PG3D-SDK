@@ -14,13 +14,13 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"ExecuteOnDisable"sv, "field"sv, "lateUpdate"sv, "public bool lateUpdate; //Field offset: 0x29"sv, ""sv, 7, 41},
     {"ExecuteOnDisable"sv, "field"sv, "forIphoneX"sv, "public bool forIphoneX; //Field offset: 0x2A"sv, ""sv, 8, 42},
     {"ExecuteOnDisable"sv, "field"sv, "forWideScreen"sv, "public bool forWideScreen; //Field offset: 0x2B"sv, ""sv, 9, 43},
-    {"ExecuteOnDisable"sv, "field"sv, "丆东丛万丌丒丗丙一"sv, "private bool 丆东丛万丌丒丗丙一; //Field offset: 0x2C"sv, ""sv, 10, 44},
-    {"ExecuteOnDisable"sv, "field"sv, "下丘丝丄且丞一丏丆"sv, "private bool 下丘丝丄且丞一丏丆; //Field offset: 0x2D"sv, ""sv, 11, 45},
-    {"ExecuteOnDisable"sv, "field"sv, "丞丂丞丌丅一世东丛"sv, "private bool 丞丂丞丌丅一世东丛; //Field offset: 0x2E"sv, ""sv, 12, 46},
+    {"ExecuteOnDisable"sv, "field"sv, "丕丄下业万丗丅不不"sv, "private bool 丕丄下业万丗丅不不; //Field offset: 0x2C"sv, ""sv, 10, 44},
+    {"ExecuteOnDisable"sv, "field"sv, "上东丂丈丅一丆丅不"sv, "private bool 上东丂丈丅一丆丅不; //Field offset: 0x2D"sv, ""sv, 11, 45},
+    {"ExecuteOnDisable"sv, "field"sv, "世丌三世不丁丅且三"sv, "private bool 世丌三世不丁丅且三; //Field offset: 0x2E"sv, ""sv, 12, 46},
     {"ExecuteOnDisable"sv, "method"sv, "ExecuteOnDisable"sv, "public ExecuteOnDisable() { }"sv, ""sv, 14, -1},
     {"ExecuteOnDisable"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"ExecuteOnDisable"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 18, -1},
     {"ExecuteOnDisable"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 20, -1},
-    {"ExecuteOnDisable"sv, "method"sv, "丆丒万三专不丞丟万"sv, "private void 丆丒万三专不丞丟万() { }"sv, ""sv, 22, -1},
+    {"ExecuteOnDisable"sv, "method"sv, "丈不丁丘丕丐丈世下"sv, "private void 丈不丁丘丕丐丈世下() { }"sv, ""sv, 22, -1},
 }};
 }

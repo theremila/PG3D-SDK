@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "TemplateEventViewComonentFirstMechanicDescription"sv, "internal sealed class TemplateEventViewComonentFirstMechanicDescription : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventViewComonentFirstMechanicDescription"sv, "field"sv, "labelDescription"sv, "private UILabel labelDescription; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
     {"TemplateEventViewComonentFirstMechanicDescription"sv, "method"sv, "TemplateEventViewComonentFirstMechanicDescription"sv, "public TemplateEventViewComonentFirstMechanicDescription() { }"sv, ""sv, 8, -1},
-    {"TemplateEventViewComonentFirstMechanicDescription"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 10, -1},
+    {"TemplateEventViewComonentFirstMechanicDescription"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 10, -1},
 }};
 }

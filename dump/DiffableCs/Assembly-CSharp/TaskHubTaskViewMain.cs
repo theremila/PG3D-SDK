@@ -6,19 +6,19 @@ internal class TaskHubTaskViewMain : TaskHubTaskViewBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丌万上丐专丅丈一丂, Boolean> <>9__9_0; //Field offset: 0x8
-		public static Func<丌万上丐专丅丈一丂, Boolean> <>9__9_1; //Field offset: 0x10
-		public static Func<丌万上丐专丅丈一丂, Boolean> <>9__9_2; //Field offset: 0x18
+		public static Func<万下丏与与不万世丞, Boolean> <>9__9_0; //Field offset: 0x8
+		public static Func<万下丏与与不万世丞, Boolean> <>9__9_1; //Field offset: 0x10
+		public static Func<万下丏与与不万世丞, Boolean> <>9__9_2; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅丙丆世丂丟丂丄专(丌万上丐专丅丈一丂 x) { }
+		internal bool 三丌一丒丕三丄丈丘(万下丏与与不万世丞 x) { }
 
-		internal bool 上丏丅丟丗丙丐丑上(丌万上丐专丅丈一丂 x) { }
+		internal bool 丘专丂专世丑一不丄(万下丏与与不万世丞 x) { }
 
-		internal bool 丞丛与与丈且丝丁丅(丌万上丐专丅丈一丂 x) { }
+		internal bool 丘丛不丟丟丙专丅三(万下丏与与不万世丞 x) { }
 
 	}
 
@@ -26,7 +26,7 @@ internal class TaskHubTaskViewMain : TaskHubTaskViewBase
 	internal MiniPoolGroup poolGroup; //Field offset: 0x58
 	[SerializeField]
 	internal GameObject toTaskButton; //Field offset: 0x60
-	private 丌万上丐专丅丈一丂 丒丅丏与丂丙丞丆丗; //Field offset: 0x68
+	private 万下丏与与不万世丞 丞丅丙丅东世丈丝丐; //Field offset: 0x68
 
 	public TaskHubTaskViewMain() { }
 
@@ -36,21 +36,21 @@ internal class TaskHubTaskViewMain : TaskHubTaskViewBase
 
 	public virtual void U_TryShowDoubleRewardView() { }
 
-	private void 丁一丕丅丐专七丙丒() { }
+	private void 七专丒丂丛丈丝丏丝() { }
+
+	private void 丐万丛丆丐丁丗丄丐() { }
+
+	internal virtual void 丒丁万丄与丕一专丆() { }
+
+	internal override void 专丞丁东与专不丄丏() { }
 
 	[CompilerGenerated]
-	private bool 丁丙丛丁丟一上丏丆(丌万上丐专丅丈一丂 丈丞丗丞丞丂世丆丒) { }
-
-	internal virtual void 三丄丕丟丕三业丞丝() { }
-
-	private void 不丘一一丐丐丅丄丞() { }
+	private bool 丕不丘丗丐丆东一丌(万下丏与与不万世丞 丛丟丆丅丆丞丟丗丁) { }
 
 	[CompilerGenerated]
-	private bool 丑万且丅丒一上世丐(丌万上丐专丅丈一丂 丈丞丗丞丞丂世丆丒) { }
-
-	internal override void 专丛与丝七东丛不一() { }
+	private bool 世丗丒丌万下丁东世(万下丏与与不万世丞 丛丟丆丅丆丞丟丗丁) { }
 
 	[CompilerGenerated]
-	private bool 丙且丕丑丞丘丁丕一(丌万上丐专丅丈一丂 丈丞丗丞丞丂世丆丒) { }
+	private bool 丙丗丄东三丆丂下三(万下丏与与不万世丞 丛丟丆丅丆丞丟丗丁) { }
 
 }

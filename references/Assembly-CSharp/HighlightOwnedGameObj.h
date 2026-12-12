@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "HighlightOwnedGameObj"sv, "public class HighlightOwnedGameObj : MonoBehaviour"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
     {"HighlightOwnedGameObj"sv, "field"sv, "PointerPrefab"sv, "public GameObject PointerPrefab; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"HighlightOwnedGameObj"sv, "field"sv, "Offset"sv, "public float Offset; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"HighlightOwnedGameObj"sv, "field"sv, "七丂丛丝丁不丞丁万"sv, "private Transform 七丂丛丝丁不丞丁万; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"HighlightOwnedGameObj"sv, "field"sv, "丝不丘丅丟丌丁丁专"sv, "private Transform 丝不丘丅丟丌丁丁专; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"HighlightOwnedGameObj"sv, "method"sv, "HighlightOwnedGameObj"sv, "public HighlightOwnedGameObj() { }"sv, ""sv, 10, -1},
     {"HighlightOwnedGameObj"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
 }};

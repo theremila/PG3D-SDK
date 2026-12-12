@@ -6,8 +6,8 @@ internal sealed class EventCenterEntryViewComponentCardRoulette : EventCenterEnt
 	private GameObject holder; //Field offset: 0x60
 	[SerializeField]
 	private CardRouletteMainView cardRouletteView; //Field offset: 0x68
-	private 丛万且一丌七丒丅下 丗丄且丝世下丐东上; //Field offset: 0x70
-	private 丏丗丅丑丏丂丗丙与 丛业专与一丕丌丙与; //Field offset: 0x78
+	private 丝三专东丘丆业丟丆 丁一万上业丗丈世下; //Field offset: 0x70
+	private 丙世丂丏丈丒业丘丌 专七丂丅一丏丗七东; //Field offset: 0x78
 
 	public EventCenterEntryViewComponentCardRoulette() { }
 
@@ -15,6 +15,6 @@ internal sealed class EventCenterEntryViewComponentCardRoulette : EventCenterEnt
 
 	private void OnEnable() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
 }

@@ -2,8 +2,8 @@ namespace Rilisoft;
 
 internal class CraftBuildingReadyWindow : MonoBehaviour
 {
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
-	private 上丝与丘丅丕丄丝一 丁丕丁丐与丄与下丈; //Field offset: 0x28
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private 丁下丝丕丞丈不丘与 丛业下丁不丂丂丁三; //Field offset: 0x28
 	[SerializeField]
 	private TextGroup _itemName; //Field offset: 0x30
 	[SerializeField]
@@ -13,7 +13,7 @@ internal class CraftBuildingReadyWindow : MonoBehaviour
 
 	public void Hide() { }
 
-	public void Show(上丝与丘丅丕丄丝一 丆万丗丛丁丟丑丌丁) { }
+	public void Show(丁下丝丕丞丈不丘与 七丆丏东三三丒丛一) { }
 
 	public void U_ClickOnGetReward() { }
 

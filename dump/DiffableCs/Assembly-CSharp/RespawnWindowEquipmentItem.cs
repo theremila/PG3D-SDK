@@ -14,7 +14,7 @@ public class RespawnWindowEquipmentItem : MonoBehaviour
 	internal WeaponToggleModulesUI modules; //Field offset: 0x40
 	public string itemTag; //Field offset: 0x48
 
-	internal UIBasicSprite 丟丙丞丏丙丅丏东业
+	internal UIBasicSprite 专丐不万丞专丐上专
 	{
 		internal get { } //Length: 107
 	}
@@ -23,10 +23,10 @@ public class RespawnWindowEquipmentItem : MonoBehaviour
 
 	public void ResetImage() { }
 
-	public void SetItemTag(string 丕丅专丒丗丘七丑三, int 丕丈丞丐丆丙丛丁专) { }
+	public void SetItemTag(string 丙不业世丁丝丒丟下, int 丌世丄上丅丐上丛丑) { }
 
-	private static bool 丈上下丞丈丗丁丒丈(string 丕丅专丒丗丘七丑三) { }
+	private static bool 丐丏上丝丏不丟丄丌(string 丙不业世丁丝丒丟下) { }
 
-	internal UIBasicSprite 丐且丘丟丒丂丟丐丏() { }
+	internal UIBasicSprite 丘丅丒丌丟三丟上一() { }
 
 }

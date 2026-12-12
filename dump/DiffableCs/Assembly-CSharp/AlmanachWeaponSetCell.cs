@@ -2,7 +2,7 @@
 
 public class AlmanachWeaponSetCell : EndlessScrollCellDynamic
 {
-	internal AlmanachWeaponSet 丕丈七丈丌与丙不丈; //Field offset: 0x48
+	internal AlmanachWeaponSet 丑业业丗七丅一丌上; //Field offset: 0x48
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x50
 	[SerializeField]
@@ -31,11 +31,11 @@ public class AlmanachWeaponSetCell : EndlessScrollCellDynamic
 	private List<GameObject> enableIfSetNotComplete; //Field offset: 0xB0
 	[SerializeField]
 	private AlmanachMainUI almanachMainUI; //Field offset: 0xB8
-	private List<AlmanachWeaponSetCellMini> 丕丝丈丌一且丏丗丑; //Field offset: 0xC0
+	private List<AlmanachWeaponSetCellMini> 丙丆丂下丄丂丒丞下; //Field offset: 0xC0
 	[SerializeField]
 	private GameObject devCollectSetButton; //Field offset: 0xC8
 
-	internal OfferItemView 七丏三丈上业不三丕
+	internal OfferItemView 丈丞世丘丅下丞三丌
 	{
 		internal get { } //Length: 8
 	}
@@ -48,18 +48,18 @@ public class AlmanachWeaponSetCell : EndlessScrollCellDynamic
 
 	public void RewardButtonPressed() { }
 
-	private void 不丒丄且下且不与丆(丑万丌丟七丙丈丕万 丌丝丘一丛世丘丌业) { }
+	private void 七业上丆一丈丌丕世(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }
 
-	private void 丗丗丟上上丑与与丅(List<丑万丌丟七丙丈丕万> 丕丘万丏且丕七丘丛) { }
+	private AlmanachWeaponSetCellMini 三丒丁丌万丑丆丑世() { }
 
-	private void 世且丌丞丐丂丌丝世() { }
+	private void 丌丑丌丝三下丆丛丕() { }
 
-	internal void 丙一丈丞上万丑业丝(AlmanachWeaponSet 丕丈七丈丌与丙不丈) { }
+	private void 丐与丄七业万万丄丞() { }
 
-	private void 业丐丗丄业且丛七丒() { }
+	internal OfferItemView 丒丑丟世一丁丆七东() { }
 
-	private AlmanachWeaponSetCellMini 丝业下不与世万万丐() { }
+	internal void 世丅专与且万丌丗七(AlmanachWeaponSet 丑业业丗七丅一丌上) { }
 
-	internal OfferItemView 丝丛丟三丘丄丑丞丈() { }
+	private void 丘丐东丟上万丒世上(List<且七丗丑丒万业丒业> 丕丁丐世丙丈且专丟) { }
 
 }

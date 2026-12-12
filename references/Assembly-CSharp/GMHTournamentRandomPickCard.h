@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"GMHTournamentRandomPickCard"sv, "field"sv, "scoreGainColor"sv, "private Color scoreGainColor; //Field offset: 0xA0"sv, "[SerializeField]"sv, 12, 160},
     {"GMHTournamentRandomPickCard"sv, "field"sv, "fadeRect"sv, "private UIRect fadeRect; //Field offset: 0xB0"sv, "[SerializeField]"sv, 14, 176},
     {"GMHTournamentRandomPickCard"sv, "field"sv, "fadedAlpha"sv, "private float fadedAlpha; //Field offset: 0xB8"sv, "[SerializeField]"sv, 16, 184},
-    {"GMHTournamentRandomPickCard"sv, "property"sv, "丒下东业下与丘丅专"sv, "internal float 丒下东业下与丘丅专"sv, ""sv, 18, -1},
-    {"GMHTournamentRandomPickCard.丒下东业下与丘丅专"sv, "accessor"sv, "get"sv, "internal get { } //Length: 45"sv, ""sv, 20, -1},
+    {"GMHTournamentRandomPickCard"sv, "property"sv, "丝丏丙不专下丈丝丑"sv, "internal float 丝丏丙不专下丈丝丑"sv, ""sv, 18, -1},
+    {"GMHTournamentRandomPickCard.丝丏丙不专下丈丝丑"sv, "accessor"sv, "get"sv, "internal get { } //Length: 45"sv, ""sv, 20, -1},
     {"GMHTournamentRandomPickCard"sv, "method"sv, "GMHTournamentRandomPickCard"sv, "public GMHTournamentRandomPickCard() { }"sv, ""sv, 23, -1},
-    {"GMHTournamentRandomPickCard"sv, "method"sv, "丂丘丗万丌丏万丕专"sv, "internal float 丂丘丗万丌丏万丕专() { }"sv, ""sv, 25, -1},
-    {"GMHTournamentRandomPickCard"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }"sv, ""sv, 27, -1},
-    {"GMHTournamentRandomPickCard"sv, "method"sv, "丛丄丑一上丟且丙一"sv, "internal void 丛丄丑一上丟且丙一(bool 专丘万七上丑上丐万) { }"sv, ""sv, 29, -1},
+    {"GMHTournamentRandomPickCard"sv, "method"sv, "丂丐丁且且丙不丞丏"sv, "internal void 丂丐丁且且丙不丞丏(bool 丛丅三丑丄丏丏不丐) { }"sv, ""sv, 25, -1},
+    {"GMHTournamentRandomPickCard"sv, "method"sv, "丏不三业丒丗丕丞丙"sv, "internal float 丏不三业丒丗丕丞丙() { }"sv, ""sv, 27, -1},
+    {"GMHTournamentRandomPickCard"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }"sv, ""sv, 29, -1},
 }};
 }

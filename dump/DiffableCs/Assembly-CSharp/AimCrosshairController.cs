@@ -16,9 +16,9 @@ public class AimCrosshairController : MonoBehaviour
 	public List<UITexture> headshotHitmarkerSprites; //Field offset: 0x70
 	[SerializeField]
 	private float headshotHitmarkerLifeTime; //Field offset: 0x78
-	private float 丕丝一丈七不专丒丈; //Field offset: 0x7C
-	private bool 丏与一下丘上丅丙丅; //Field offset: 0x80
-	private Color 丕下丛丑丄丁丄丞丕; //Field offset: 0x84
+	private float 丌三丟丌东丅丛丌丂; //Field offset: 0x7C
+	private bool 丘专丒东丅丆丆丙东; //Field offset: 0x80
+	private Color 丁丗丆丂丂丘丙业丛; //Field offset: 0x84
 	public TweenAlpha aimHitTweenAlpha; //Field offset: 0x98
 	public List<UITexture> aimHitSprites; //Field offset: 0xA0
 	public List<UITexture> aimHitPlusSprites; //Field offset: 0xA8
@@ -28,8 +28,8 @@ public class AimCrosshairController : MonoBehaviour
 	[SerializeField]
 	private Color _aimHeadShotColor; //Field offset: 0xD8
 	public UISprite aimRect; //Field offset: 0xE8
-	private List<PositionConsider> 丛丞专且丞三丄世三; //Field offset: 0xF0
-	private float 不丅丝丙丏丌与丈三; //Field offset: 0xF8
+	private List<PositionConsider> 丄丌七业丌业丝丈与; //Field offset: 0xF0
+	private float 丞世丆丅世丂与丂三; //Field offset: 0xF8
 	[Header("Charge")]
 	[SerializeField]
 	private GameObject chargeCompleteVfx; //Field offset: 0x100
@@ -37,29 +37,29 @@ public class AimCrosshairController : MonoBehaviour
 	private float chargeCompleteVfxLifeTime; //Field offset: 0x108
 	[SerializeField]
 	private GameObject chargedVfx; //Field offset: 0x110
-	private bool 上丘丑且丕丑丄丙丆; //Field offset: 0x118
-	private float 丈丛丁与丙丑万不一; //Field offset: 0x11C
-	private bool 与业与丟丅丁丘丂丂; //Field offset: 0x120
-	private bool 丆专丅丐丐丟专专一; //Field offset: 0x121
-	internal GameObject 丏东丆与且业丞七专; //Field offset: 0x128
-	internal GameObject 与万专丟三东与丑丛; //Field offset: 0x130
-	internal GameObject 丐丕丝丑丛东且丁不; //Field offset: 0x138
-	internal GameObject 与丒丁与丈专丙丘丒; //Field offset: 0x140
-	internal GameObject 七三与丑一业丗丈丆; //Field offset: 0x148
-	internal GameObject 丅下丅丞丞丐丕丂丂; //Field offset: 0x150
-	internal GameObject 不丌三七万东东下专; //Field offset: 0x158
-	internal GameObject 与一东丑丗上丙丘丂; //Field offset: 0x160
-	internal GameObject 一丗一丌丟世丞丙东; //Field offset: 0x168
-	private readonly Vector2[] 世世丆丁丁丞丙三上; //Field offset: 0x170
-	private readonly CrosshairData 三且业丞一丂丈丟下; //Field offset: 0x178
-	private readonly CrosshairData 丛一一丞七丂丂丁业; //Field offset: 0x180
-	private bool 丑世丄与丁丝丐丝丞; //Field offset: 0x188
-	private bool 且业上一丄丘丙丈丘; //Field offset: 0x189
-	private Color 丕丟下世七丝丆丛丑; //Field offset: 0x18C
-	private bool 一丘一七丟一丕万丈; //Field offset: 0x19C
-	private bool 丅丌不丟丄丘丟与一; //Field offset: 0x19D
-	private bool 丞万七万丆丁丑丒上; //Field offset: 0x19E
-	private Coroutine 七丏丏丟丁不丆丒不; //Field offset: 0x1A0
+	private bool 且丝丑东丟丙丞上丈; //Field offset: 0x118
+	private float 且上丏丞丛丆上丟上; //Field offset: 0x11C
+	private bool 七丁丛丟丛丅专三三; //Field offset: 0x120
+	private bool 丑丘下丂七上不丐东; //Field offset: 0x121
+	internal GameObject 丂丈世上丆丕丐一东; //Field offset: 0x128
+	internal GameObject 丌专万丘丅七丕丅丌; //Field offset: 0x130
+	internal GameObject 丗丂丟丏丝业丛丙丙; //Field offset: 0x138
+	internal GameObject 东世丝三丝丐一专丗; //Field offset: 0x140
+	internal GameObject 丁且专七与丟丌一丙; //Field offset: 0x148
+	internal GameObject 且万丅丞丞七丟丐丑; //Field offset: 0x150
+	internal GameObject 丒丅丏丝丝丕丌丄与; //Field offset: 0x158
+	internal GameObject 丂丅丗一且上丕且丘; //Field offset: 0x160
+	internal GameObject 下丝丆丅丞上丟丗丌; //Field offset: 0x168
+	private readonly Vector2[] 一丛丈丛丕丗业丕丟; //Field offset: 0x170
+	private readonly CrosshairData 不丙丛丗下丒丈丛丁; //Field offset: 0x178
+	private readonly CrosshairData 丛万万丑不且七专下; //Field offset: 0x180
+	private bool 七丄丒丈业丒丁丝三; //Field offset: 0x188
+	private bool 丘丝万丁丂丟丞丏一; //Field offset: 0x189
+	private Color 丝丝丏丛丐丅丙三上; //Field offset: 0x18C
+	private bool 丛丆丐丏丟丐丙丂不; //Field offset: 0x19C
+	private bool 丏丄丈丆丆七世丐丒; //Field offset: 0x19D
+	private bool 三丗七丐丏丗丈丘业; //Field offset: 0x19E
+	private Coroutine 不丝且与丞一上丛七; //Field offset: 0x1A0
 
 	public AimCrosshairController() { }
 
@@ -71,61 +71,61 @@ public class AimCrosshairController : MonoBehaviour
 
 	private void OnDisable() { }
 
-	public void SetCrosshair(WeaponSounds 丞丙丕丁丄丄丛丅丐) { }
+	public void SetCrosshair(WeaponSounds 丙丗丛丟丁万丕东世) { }
 
-	public void SetCrosshairColor(Color 下三东上丆三丘丟丈) { }
+	public void SetCrosshairColor(Color 丘东专丑七丗丌业世) { }
 
-	private void 丁丝世丘东丁丙一丂(bool 丑丏丝业丈丂一丙上) { }
+	private void 丂丙上丙丆下丏丞丐() { }
 
-	private void 丂七下业七世丐下丄() { }
+	private static float 七上丗东业丅万七丄() { }
 
-	private void 丂与专丒丝丂丙丏丛(bool 丑丏丝业丈丂一丙上) { }
+	private void 七下且东丗专丗世丙() { }
 
-	private static float 七七丙丆丌丌丙专丑(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	private void 丄不下丙下丞东丆丌() { }
 
-	private void 丄丈丐丏丂丌丗七丙(Color 丁丁丌且丑丁丒丈丏) { }
+	private void 丄丛丞丝丘丙丁丄丛() { }
 
-	private void 丄三七万丕一一丌世(CrosshairData 丗不专下丒丗丞丝丄) { }
+	internal void 丅丄一业三丙丅丛下(bool 丗东丑丕且世世一世, bool 丌万专不丄丅不一专) { }
 
-	private void 丅丈丒上丈丘丝丑丗() { }
+	private void 丆丛东业七丟丛丏专() { }
 
-	internal void 丅三业东丘丕业业丅(bool 上与丙丞世万且丁且, bool 丁一且业丆丑丝丝丂) { }
+	private void 丆丞东丈丈丟丕丝专() { }
 
-	private void 丅丏与丟丞丐万丑东() { }
+	private void 下丌丑丂丆三丙丏万(UISprite 专下丌与丆丞丛世丗, aimSprite 七丒不世万三与丙丌, bool 世丞丅七丑东丝丝丐 = false) { }
 
-	private void 万七丄丏丞且丞且丒() { }
+	private void 丌一业且丁丗丄七上(bool 三丂丆丐丌丛东丆与) { }
 
-	private void 万专丂丆东丞七丗丁(bool 丑丏丝业丈丂一丙上) { }
+	private void 丏丂世丏东三不丕七(float 万丟丟世东专丑丐丘) { }
 
-	private void 万丞业万丁丙世丆丈(UISprite 丁丛丅下七三丑丂丞, aimSprite 丝丛业丅丄且丏丑丏, bool 丁上丏东东业一下且 = false) { }
+	private bool 丏专丂丑下丂丗丅丂(Player_move_c 一丐丈世丐世丙丙一) { }
+
+	private void 丏丘丝丅丙七丙专与(CrosshairData 上丗丝万七丅丏万且) { }
+
+	private void 丐丐丗业丝丟且丘不() { }
+
+	private void 丑一丘丛不三丞丌丅(Color 丅丞丝丘且三上丆丝) { }
+
+	private void 且丂与丕丑丝丏丑丄(bool 三丂丆丐丌丛东丆与) { }
+
+	private CrosshairData 且三丙丄丒丒业专上(WeaponCustomCrosshair 下丌丄丙丆丌七丆七) { }
+
+	private void 且三丛丞丏丒与丄世(bool 三丂丆丐丌丛东丆与) { }
+
+	private void 且丐丏东丌世丂丞丛() { }
+
+	private void 丕七丝丙与丌丌丘丞(bool 三丂丆丐丌丛东丆与) { }
+
+	private static float 丕上下不不丌丗万东(Player_move_c 一丐丈世丐世丙丙一) { }
+
+	private void 丕丌丌七东丗且东丁(WeaponCustomCrosshair 下丌丄丙丆丌七丆七) { }
 
 	[CompilerGenerated]
-	internal static void 丈七丕世一且丂丁不(bool 七丗丏业丟丁三丄丞, bool 丟丏且丘丄丝七专丄) { }
+	internal static void 业丙丈丑丏下丘世丐(bool 丑不丌一且丄丙丂丛, bool 丕丛丁与丙丑丌丘且) { }
 
-	private CrosshairData 丌七丞七下不丞丈丕(WeaponCustomCrosshair 丞世丂且且三与七且) { }
+	internal void 东丆丆万丄下丂东不(bool 丗不丈丂丝丏世万丒, bool 丑业丑丆丘世丈且丁, bool 丌万专不丄丅不一专 = false) { }
 
-	private void 丏且东丌且丗丞丛七(WeaponCustomCrosshair 丞世丂且且三与七且) { }
+	private bool 东专丞丅丅丏丌东下() { }
 
-	private static float 丑丄与不丄丑丑丄世() { }
-
-	private void 丑丈业业丂七丗丁丌(float 三丏丒三七下丈丕专) { }
-
-	private bool 丗丁丙丕丅世丛丟丝() { }
-
-	private void 丗丈丕丝丞丕世丑业() { }
-
-	private void 且丑万丈与业丂丞世(bool 丑丏丝业丈丂一丙上) { }
-
-	private void 丕上不丆丐丙丞丝业() { }
-
-	private void 丕丏丏丗丌丏丈丈丏() { }
-
-	private void 世东丄丈丁丐丆丒丐() { }
-
-	private static float 丙丈丐东丟不东丆丝() { }
-
-	private bool 丙丙一专丞丁丛丆不(Player_move_c 丝丆丈丌丟丄丑下丌) { }
-
-	internal void 业丙丝丛丂三丅上万(bool 丄丛东不不世不一丘, bool 丗世丏下三丌下业三, bool 丁一且业丆丑丝丝丂 = false) { }
+	private static float 丞丝丝丗丂三东下丒() { }
 
 }

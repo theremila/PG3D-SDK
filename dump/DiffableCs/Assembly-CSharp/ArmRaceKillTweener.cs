@@ -6,7 +6,7 @@ internal sealed class ArmRaceKillTweener : PGBehaviour
 	private SimpleTweenePlayer tweenAnimationOnKill; //Field offset: 0x50
 	[SerializeField]
 	private AudioSource killAudio; //Field offset: 0x58
-	private bool 一一业一一丐东丝一; //Field offset: 0x60
+	private bool 丕丄丝不丒丞不丕世; //Field offset: 0x60
 
 	public ArmRaceKillTweener() { }
 

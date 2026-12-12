@@ -2,22 +2,22 @@
 
 public sealed class PurchaseProgressBanner : BannerWindowWithBack
 {
-	[CompilerGenerated]
-	private sealed class 上一下丏不丝丑且丒
-	{
-		public Action handler; //Field offset: 0x10
-
-		public 上一下丏不丝丑且丒() { }
-
-		internal void 丅丅与一万丕丁丏丄(object _, EventArgs _) { }
-
-	}
-
-	public enum 丌三丞世丂丈不丌专 : int
+	public enum 丏丏丁不下专且丆东 : int
 	{
 		None = 0,
 		Confirming = 1,
 		Failed = 2,
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐丞万上丏丐丈不丌
+	{
+		public Action handler; //Field offset: 0x10
+
+		public 丐丞万上丏丐丈不丌() { }
+
+		internal void 丒丆丌与业丑世丈丙(object _, EventArgs _) { }
+
 	}
 
 	[SerializeField]
@@ -44,13 +44,13 @@ public sealed class PurchaseProgressBanner : BannerWindowWithBack
 	private ButtonHandler _closeButton; //Field offset: 0x1F8
 	[SerializeField]
 	private ButtonHandler _keepPlayingButton; //Field offset: 0x200
-	private Action 且业世丏丄世丄丟丛; //Field offset: 0x208
-	private Action 丛七丆丒东下丐丟丆; //Field offset: 0x210
-	private bool 与丒丗世一丁丗丐不; //Field offset: 0x218
+	private Action 丈丆丈丝丘丟万丝丞; //Field offset: 0x208
+	private Action 丗丅专下业丏丏丗七; //Field offset: 0x210
+	private bool 东万丐一丒丌丑三七; //Field offset: 0x218
 	[CompilerGenerated]
-	private 丌三丞世丂丈不丌专 <丒丝丞丄上丛丏一丅>k__BackingField; //Field offset: 0x21C
+	private 丏丏丁不下专且丆东 <丄专东丗与业专丛丙>k__BackingField; //Field offset: 0x21C
 
-	internal 丌三丞世丂丈不丌专 丛丅丏万丁丌世丒世
+	internal 丏丏丁不下专且丆东 丏丈世丟丑丑丟丅上
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -64,28 +64,28 @@ public sealed class PurchaseProgressBanner : BannerWindowWithBack
 
 	public virtual void Back() { }
 
-	internal void 万丑世丟丂丙丒下丏() { }
-
-	private void 下丂丐丐丟丄一专丐() { }
-
-	private void 与三世东专丄丐丒丟() { }
+	private void 丅丝丛丏一丌下下世(Action 东七下丆且丗东丏丞) { }
 
 	[CompilerGenerated]
-	private void 丏丒丁丈万丅丙丑丄(丌三丞世丂丈不丌专 丞丟丟上七丗不下丐) { }
-
-	internal void 丘丌不万与且丄且下() { }
-
-	internal void 丙一丈丞上万丑业丝(Action 丕与丅丄丁且专丁与, Action 且丅不业丝东丒丙专) { }
-
-	private void 丙与下且丄业丑丛丈(ButtonHandler 不丌丕三丛丘万丙丐, Action 丅丒万丁专丁丑世丂) { }
-
-	private void 业一丗且与下丙丐业() { }
-
-	private static void 业丈专一丟上业丁七(UILabel[] 丕丈丐一丏不七万丅, string 不下丗丝丐丘丗丏丆) { }
-
-	private void 丝丅丗下下世三丛丞(Action 丑一丁丒丈丂丕丛丘) { }
+	private void 丆七丒且丗不上丞万(丏丏丁不下专且丆东 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal 丌三丞世丂丈不丌专 丞丂业丛丕丒丐丙且() { }
+	internal 丏丏丁不下专且丆东 万不丆丌丛丙且下专() { }
+
+	private void 专丗丘丟东丛业丗世(ButtonHandler 丑丑东且上不丅丛丙, Action 万丒下丒且丌业万七) { }
+
+	private void 丗丂丈上东丞丂丗丞() { }
+
+	private static void 且丏与下丁丆丏丅七(UILabel[] 上上业丟丌丒专与丁, string 丒下丏丅丝世丗丟丂) { }
+
+	private void 丕一丞丗丈专丅专业() { }
+
+	internal void 丕丟万三丅丏丅丙丙() { }
+
+	internal void 世丅专与且万丌丗七(Action 丂丆上丄业丟三且万, Action 丄丟上丘丗下丟丁一) { }
+
+	internal void 丙丝丈丈丏与丟且七() { }
+
+	private void 丛丙丅业东万业万三() { }
 
 }

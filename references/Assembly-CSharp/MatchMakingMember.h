@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"MatchMakingMember"sv, "field"sv, "activeIcon"sv, "private GameObject activeIcon; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"MatchMakingMember"sv, "field"sv, "inactiveIcon"sv, "private GameObject inactiveIcon; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"MatchMakingMember"sv, "method"sv, "MatchMakingMember"sv, "public MatchMakingMember() { }"sv, ""sv, 10, -1},
-    {"MatchMakingMember"sv, "method"sv, "丟七三世与丂丅丄世"sv, "internal void 丟七三世与丂丅丄世(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 12, -1},
+    {"MatchMakingMember"sv, "method"sv, "且丐丐七丘丟丒上且"sv, "internal void 且丐丐七丘丟丒上且(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 12, -1},
 }};
 }

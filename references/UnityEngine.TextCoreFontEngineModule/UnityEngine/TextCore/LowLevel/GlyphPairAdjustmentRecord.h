@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "field"sv, "m_SecondAdjustmentRecord"sv, "private GlyphAdjustmentRecord m_SecondAdjustmentRecord; //Field offset: 0x14"sv, "[NativeName(\"secondAdjustmentRecord\")] [SerializeField]"sv, 12, 20},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "field"sv, "m_FeatureLookupFlags"sv, "private FontFeatureLookupFlags m_FeatureLookupFlags; //Field offset: 0x28"sv, "[SerializeField]"sv, 14, 40},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "property"sv, "featureLookupFlags"sv, "public FontFeatureLookupFlags featureLookupFlags"sv, ""sv, 16, -1},
-    {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord.featureLookupFlags"sv, "accessor"sv, "get"sv, "get { } //Length: 3212"sv, ""sv, 18, -1},
+    {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord.featureLookupFlags"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 18, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "property"sv, "firstAdjustmentRecord"sv, "public GlyphAdjustmentRecord firstAdjustmentRecord"sv, ""sv, 21, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord.firstAdjustmentRecord"sv, "accessor"sv, "get"sv, "get { } //Length: 16"sv, ""sv, 23, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord.firstAdjustmentRecord"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 24, -1},

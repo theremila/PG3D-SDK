@@ -10,7 +10,7 @@ internal sealed class SPViewComponentPiggyPromotion : SPViewComponentBase
 	private GameObject state_notPurchased; //Field offset: 0x68
 	[SerializeField]
 	private List<SPViewComponentBase> viewCompnentsToUpdate; //Field offset: 0x70
-	private 丁丝丙与且业丏上且 不丒世丛丝万丈丏丝; //Field offset: 0x78
+	private 且丘丘且丄丝与下专 丛三丟丑东一丅丕丌; //Field offset: 0x78
 
 	public SPViewComponentPiggyPromotion() { }
 
@@ -18,12 +18,12 @@ internal sealed class SPViewComponentPiggyPromotion : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丂东万世丅丅万丝丘(int 丕丂丄丐丙三万丕丙) { }
 
-	private void 下丐下不丟丛丆七丞(int 丕丘丑三丄上一丑东) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丌丅丆丘万丈七丞三() { }
+	private void 世丆丑丛丗丒丅丁三() { }
 
 }

@@ -1,21 +1,21 @@
 //Type is in global namespace
 
-public class ClanChestDropView : MonoBehaviour, 丂下丌万丆下七下且, 丙且丐不丙丐专世丐
+public class ClanChestDropView : MonoBehaviour, 丝丆专丄丂七一丆丟, 丛丘不丐丑丆丒专下
 {
 	[SerializeField]
 	private Camera _3dCamera; //Field offset: 0x20
-	private Coroutine 丌丟七业丛业丐东世; //Field offset: 0x28
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x30
-	private 丅丘东丑丒一丛七丏 丙丆丛东三丏丗丐三; //Field offset: 0x38
-	private Animator 丙丕丞丌专与丟丝丆; //Field offset: 0x40
+	private Coroutine 业丅万万丑丌丈丐丏; //Field offset: 0x28
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x30
+	private 上丈七丟与丛丘丛专 世丛上丛丙丝丛上丙; //Field offset: 0x38
+	private Animator 丂下万丏丅且丐丞东; //Field offset: 0x40
 	[SerializeField]
 	private GameObject _chestsHolder; //Field offset: 0x48
 	[SerializeField]
 	private UIBasicSprite _chestTexture; //Field offset: 0x50
 	[SerializeField]
 	private GameEventMultyDrop _fakeDropView; //Field offset: 0x58
-	private Coroutine 丒丝丑丐丟丕不与丒; //Field offset: 0x60
-	private List<ClanItem> 丕丑丐世丁丏东丅下; //Field offset: 0x68
+	private Coroutine 丈且丅丞丁丙丏不丟; //Field offset: 0x60
+	private List<ClanItem> 丂丟丛与万丌丛丑东; //Field offset: 0x68
 	[SerializeField]
 	private UIGrid _grid; //Field offset: 0x70
 	[SerializeField]
@@ -24,14 +24,14 @@ public class ClanChestDropView : MonoBehaviour, 丂下丌万丆下七下且, 丙
 	private List<ClanItemView> _gridViews; //Field offset: 0x80
 	[SerializeField]
 	private AudioClip _itemShowClip; //Field offset: 0x88
-	private float 丅与丙丙万七丅万不; //Field offset: 0x90
+	private float 丙丆业丞丑不丆丙丐; //Field offset: 0x90
 	[SerializeField]
 	private AudioClip _openChestClip; //Field offset: 0x98
 	[SerializeField]
 	private PositionHolder _posHolder; //Field offset: 0xA0
 	[SerializeField]
 	private ReelController _reelController; //Field offset: 0xA8
-	private List<ClanItem> 世丆丌丝丝丂万丆与; //Field offset: 0xB0
+	private List<ClanItem> 上丝丙且七丙丘丅丑; //Field offset: 0xB0
 	[SerializeField]
 	private UIScrollView _scroll; //Field offset: 0xB8
 	[Header(">>> Scroll bindings <<<")]
@@ -41,11 +41,11 @@ public class ClanChestDropView : MonoBehaviour, 丂下丌万丆下七下且, 丙
 	private ClanItemView _scrollViewPrototype; //Field offset: 0xC8
 	[SerializeField]
 	private UILabel[] _windowHeader; //Field offset: 0xD0
-	private bool 世丝丞东七三丒丑且; //Field offset: 0xD8
+	private bool 丌丞丏丕业丏丂上上; //Field offset: 0xD8
 	[CompilerGenerated]
-	private Action 专丙丌业万丑丐丑七; //Field offset: 0xE0
+	private Action 丕与下丏丛丛丆一丁; //Field offset: 0xE0
 
-	public event Action 专丙丌业万丑丐丑七
+	public event Action 丕与下丏丛丛丆一丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -53,20 +53,20 @@ public class ClanChestDropView : MonoBehaviour, 丂下丌万丆下七下且, 丙
 		 remove { } //Length: 162
 	}
 
-	public override bool 七丆丐丂一业丁与上
-	{
-		 get { } //Length: 35
-	}
-
-	private UIBasicSprite 万万丑世丘丒丐丗世
+	private UIBasicSprite 三丗丘丟三丅丝且丕
 	{
 		private get { } //Length: 107
+	}
+
+	public override bool 丝丈丌丞一丆下丄丑
+	{
+		 get { } //Length: 35
 	}
 
 	public ClanChestDropView() { }
 
 	[CompilerGenerated]
-	public void add_OnClose(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnClose(Action 丞丟丙丅下万丒丙七) { }
 
 	private void Awake() { }
 
@@ -81,16 +81,16 @@ public class ClanChestDropView : MonoBehaviour, 丂下丌万丆下七下且, 丙
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnClose(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnClose(Action 丞丟丙丅下万丒丙七) { }
 
-	public void Show(丅丘东丑丒一丛七丏 丏丆一丌专丁丙东丞, List<ClanItem> 下专万丞丌丘不不丂) { }
+	public void Show(上丈七丟与丛丘丛专 丑且丁世丙下七丏丝, List<ClanItem> 丗丂下丐东下一三丅) { }
 
 	public override void ShowWindow() { }
 
 	public void U_HideRequest() { }
 
-	private UIBasicSprite 丌丘丅三丂丐丄丐丄() { }
+	private string 一不丗与上不丒七丗(ClanItem 万丙且丕丑丛丕下下) { }
 
-	private string 不不丕业上丂丆万丗(ClanItem 世丅丐丆丘业丂丒丂) { }
+	private UIBasicSprite 一与丈丒丈专丅丐专() { }
 
 }

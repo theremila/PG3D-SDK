@@ -2,7 +2,7 @@
 
 public class AlmanachCollectWeaponsStepUI : MonoBehaviour
 {
-	private AlmanachCollectWeaponsStep 丅丑下丅三丁丛丗丈; //Field offset: 0x20
+	private AlmanachCollectWeaponsStep 丗丆不丐一三丆一丘; //Field offset: 0x20
 	[SerializeField]
 	private UILabel countLabel; //Field offset: 0x28
 	[SerializeField]
@@ -16,6 +16,6 @@ public class AlmanachCollectWeaponsStepUI : MonoBehaviour
 
 	public void CollectButtonPressed() { }
 
-	internal void 丙一丈丞上万丑业丝(AlmanachCollectWeaponsStep 丅丑下丅三丁丛丗丈) { }
+	internal void 世丅专与且万丌丗七(AlmanachCollectWeaponsStep 丗丆不丐一三丆一丘) { }
 
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.TemplateEventGuiNotification"sv, "field"sv, "intParam2"sv, "private int intParam2; //Field offset: 0x90"sv, "[SerializeField]"sv, 8, 144},
     {"PGCompany.TemplateEventGuiNotification"sv, "method"sv, "TemplateEventGuiNotification"sv, "public TemplateEventGuiNotification() { }"sv, ""sv, 10, -1},
     {"PGCompany.TemplateEventGuiNotification"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 12, -1},
-    {"PGCompany.TemplateEventGuiNotification"sv, "method"sv, "上世且丘丗丈丈丟丆"sv, "private void 上世且丘丗丈丈丟丆() { }"sv, ""sv, 14, -1},
-    {"PGCompany.TemplateEventGuiNotification"sv, "method"sv, "不不上丌下专丗业下"sv, "protected virtual 丘丌丟丁丂丗丏且不 不不上丌下专丗业下(丘丌丟丁丂丗丏且不 丂三上丅丛丁丂且丏) { }"sv, ""sv, 16, -1},
+    {"PGCompany.TemplateEventGuiNotification"sv, "method"sv, "与丞不丙丂不东七业"sv, "private void 与丞不丙丂不东七业() { }"sv, ""sv, 14, -1},
+    {"PGCompany.TemplateEventGuiNotification"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -3,7 +3,7 @@
 internal sealed class CalendarProgressView : BaseProgressView
 {
 	[CompilerGenerated]
-	private sealed class 丝丒丘丆丑不丂丈丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛三丂丆上上丙世丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class CalendarProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 丝丒丘丆丑不丂丈丛(int <>1__state) { }
+		public 丛三丂丆上上丙世丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -62,29 +62,29 @@ internal sealed class CalendarProgressView : BaseProgressView
 	private CalendarProgressCellOpenerView cellOpenerView; //Field offset: 0x178
 	[SerializeField]
 	private List<InventoryItemView> notEnoughItem; //Field offset: 0x180
-	private ReusableRewardedVideo 世上丆万丕丝且万丌; //Field offset: 0x188
-	private DialogBannerViewData 丐下不与丘上丄业丐; //Field offset: 0x190
-	protected CalendarProgressCellView 七三一业丘东丕丅且; //Field offset: 0x198
-	private 三丈丅万丝丐下且不 七丌丕丄丄丝丌且丄; //Field offset: 0x1A0
+	private ReusableRewardedVideo 一丛专不丐丘专上丄; //Field offset: 0x188
+	private DialogBannerViewData 丟丕丞七且且丟七丕; //Field offset: 0x190
+	protected CalendarProgressCellView 丑丑丄丒丏丈丗不丌; //Field offset: 0x198
+	private 下七丁丄一丛丗丐丑 且丛不丅丁丏丂丄业; //Field offset: 0x1A0
 	[SerializeField]
 	private float fistEnterAnimation_StartDelay; //Field offset: 0x1A8
 	[SerializeField]
 	private float fistEnterAnimation_EndDelay; //Field offset: 0x1AC
-	private Coroutine 万丂且上业丈与七丟; //Field offset: 0x1B0
+	private Coroutine 丁与世丐丗丒丂不丒; //Field offset: 0x1B0
 
-	internal 三丈丅万丝丐下且不 丐丟世世丟世丒东丕
+	internal 下七丁丄一丛丗丐丑 三丆丂丌丂丗下上丑
 	{
 		internal get { } //Length: 8
 	}
 
-	internal ReusableRewardedVideo 丑不上丅丑丆一不三
-	{
-		internal get { } //Length: 454
-	}
-
-	private DialogBannerViewData 丟丛下且东七专东丏
+	private DialogBannerViewData 丗丐专丌丏丛丐丙丅
 	{
 		private get { } //Length: 425
+	}
+
+	internal ReusableRewardedVideo 丙丆上丝东丙丕丆东
+	{
+		internal get { } //Length: 454
 	}
 
 	public CalendarProgressView() { }
@@ -97,30 +97,30 @@ internal sealed class CalendarProgressView : BaseProgressView
 
 	public void U_ToBattle() { }
 
-	private void 丆且东万丅下七丕世(CalendarProgressCellView 丁万丙丕丘丛且丑丐) { }
+	[IteratorStateMachine(typeof(丛三丂丆上上丙世丞))]
+	private IEnumerator 丁丅世且丑且业东业() { }
 
-	protected virtual void 丈丛丗业丗丗丁丙丑() { }
+	private DialogBannerViewData 丁不丂且丌专上三万() { }
+
+	internal 下七丁丄一丛丗丐丑 丂与丝丑下业丏丂丅() { }
+
+	protected virtual void 丐且世万丏世丘一丌() { }
+
+	private void 专丙丝世丌专业上上() { }
+
+	protected virtual void 专丞丁东与专不丄丏() { }
+
+	protected virtual void 且与丂世丟丝丅专丝() { }
+
+	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+
+	private void 业丗丆东上丑东丛世(CalendarProgressCellView 丝丅上且丂七丝丅上) { }
+
+	private void 业丗丙且且七丅丘丑(CalendarProgressCellView 丝丅上且丂七丝丅上) { }
 
 	[CompilerGenerated]
-	private void 丌丈丅丐丗丁七万且() { }
+	private void 丛专丕三丞丒丁丘丁() { }
 
-	private void 丏丂丆丗专丒丝万不(CalendarProgressCellView 丁万丙丕丘丛且丑丐) { }
-
-	[IteratorStateMachine(typeof(丝丒丘丆丑不丂丈丛))]
-	private IEnumerator 专丕一且丘七世且丘() { }
-
-	protected virtual void 专丛与丝七东丛不一() { }
-
-	internal virtual void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
-
-	protected virtual void 业丁丞上丅丕专三丄() { }
-
-	internal 三丈丅万丝丐下且不 业三世丙丌世不丑丛() { }
-
-	internal ReusableRewardedVideo 业世七下丄三丑专丒() { }
-
-	private void 东且三丝丄与下丄世() { }
-
-	private DialogBannerViewData 东丛下丟东上丟丝丈() { }
+	internal ReusableRewardedVideo 丛且七丄丛丞丝丌丐() { }
 
 }

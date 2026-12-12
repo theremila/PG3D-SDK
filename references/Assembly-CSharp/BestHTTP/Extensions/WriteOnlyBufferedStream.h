@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"BestHTTP.Extensions.WriteOnlyBufferedStream.Length"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 26, -1},
     {"BestHTTP.Extensions.WriteOnlyBufferedStream"sv, "property"sv, "Position"sv, "public virtual long Position"sv, ""sv, 29, -1},
     {"BestHTTP.Extensions.WriteOnlyBufferedStream.Position"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 31, -1},
-    {"BestHTTP.Extensions.WriteOnlyBufferedStream.Position"sv, "accessor"sv, "set"sv, "set { } //Length: 1540"sv, ""sv, 32, -1},
+    {"BestHTTP.Extensions.WriteOnlyBufferedStream.Position"sv, "accessor"sv, "set"sv, "set { } //Length: 1700"sv, ""sv, 32, -1},
     {"BestHTTP.Extensions.WriteOnlyBufferedStream"sv, "method"sv, "WriteOnlyBufferedStream"sv, "public WriteOnlyBufferedStream(Stream stream, int bufferSize) { }"sv, ""sv, 35, -1},
     {"BestHTTP.Extensions.WriteOnlyBufferedStream"sv, "method"sv, "Flush"sv, "public virtual void Flush() { }"sv, ""sv, 37, -1},
     {"BestHTTP.Extensions.WriteOnlyBufferedStream"sv, "method"sv, "get_CanRead"sv, "public virtual bool get_CanRead() { }"sv, ""sv, 39, -1},

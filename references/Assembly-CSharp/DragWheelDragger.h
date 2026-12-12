@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"DragWheelDragger"sv, "field"sv, "wheelDragger"sv, "internal WheelDragger wheelDragger; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"DragWheelDragger"sv, "method"sv, "DragWheelDragger"sv, "public DragWheelDragger() { }"sv, ""sv, 8, -1},
     {"DragWheelDragger"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 10, -1},
-    {"DragWheelDragger"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丅丅丏丟七丐下丘丘) { }"sv, ""sv, 12, -1},
+    {"DragWheelDragger"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丁丟丗丏丑丙七丑不) { }"sv, ""sv, 12, -1},
 }};
 }

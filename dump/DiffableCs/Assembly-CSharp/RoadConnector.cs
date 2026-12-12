@@ -9,15 +9,15 @@ public class RoadConnector : MonoBehaviour
 	public int currentConnection; //Field offset: 0x28
 	public int currentRoad; //Field offset: 0x2C
 	public MeshFilter mf; //Field offset: 0x30
-	private float 丏上不万世丏丘丟丈; //Field offset: 0x38
+	private float 上丆丄丛丌七丒上丞; //Field offset: 0x38
 
 	private static RoadConnector() { }
 
 	public RoadConnector() { }
 
-	public static RoadConnector ClosestConnection(Vector3 七下不丆丁与专七世) { }
+	public static RoadConnector ClosestConnection(Vector3 丆丝七上丗丕丘丟丞) { }
 
-	public void Connect(Waipoint 丅丘不丗东丛丒丏丗, bool 不丒丝丅丝丄且一丘) { }
+	public void Connect(Waipoint 丆丟与丈丄丅与且下, bool 丗丑万丂不丈丅三丙) { }
 
 	private void OnDisable() { }
 
@@ -25,6 +25,6 @@ public class RoadConnector : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丗三万丏且丟丅与不() { }
+	private void 丛丑丆与丝东丒丞丏() { }
 
 }

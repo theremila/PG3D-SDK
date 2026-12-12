@@ -5,6 +5,6 @@ internal sealed class RouletteAdsRewardedVideoView : RewardedVideoView
 
 	public RouletteAdsRewardedVideoView() { }
 
-	internal virtual string 下不丙专丙丝上丁丂() { }
+	internal virtual string 丟丕丟万丑丑丐三丌() { }
 
 }

@@ -6,13 +6,13 @@ internal sealed class TemplateEventInfoHolder : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<七一东丅丛丞东不丙, Boolean> <>9__16_0; //Field offset: 0x8
+		public static Func<与万丒丆丟丏丂丘万, Boolean> <>9__16_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丂丛丄丕丂且丁世丒(七一东丅丛丞东不丙 p) { }
+		internal bool 且丒丞丙丌丕东丏丌(与万丒丆丟丏丂丘万 p) { }
 
 	}
 
@@ -21,7 +21,7 @@ internal sealed class TemplateEventInfoHolder : PGBehaviour
 	[SerializeField]
 	private List<UIRect> rectsToUpdate; //Field offset: 0x58
 	[SerializeField]
-	private 丅一丟丐且丌丒丛丏 place; //Field offset: 0x60
+	private 业上一与丝丒丗专一 place; //Field offset: 0x60
 	[SerializeField]
 	private TemplateEventViewLoader infoViewLoader; //Field offset: 0x68
 	[SerializeField]
@@ -32,11 +32,11 @@ internal sealed class TemplateEventInfoHolder : PGBehaviour
 	private bool InConnectScene; //Field offset: 0x80
 	[SerializeField]
 	private MainStoreView mainStoreView; //Field offset: 0x88
-	private List<丛万丏东丑丒丏专丘> 七丕丈业丄丛一一东; //Field offset: 0x90
-	private List<TemplateEventInfoButton> 丞万丂丂七丒万丏与; //Field offset: 0x98
-	private 专丟丝且丅东丈一丂 丑三丅丆丂万专与下; //Field offset: 0xA0
+	private List<三下丒丞丗丛丒下丘> 业一业丝丙丘不且一; //Field offset: 0x90
+	private List<TemplateEventInfoButton> 世丐丁专下丗丈丗丝; //Field offset: 0x98
+	private 丝丁丐世上丟下丁丙 业三上一世丐丙丈丒; //Field offset: 0xA0
 
-	internal 专丟丝且丅东丈一丂 丑万丗下专丞丑丌丑
+	internal 丝丁丐世上丟下丁丙 丛丄七丝下一专上丞
 	{
 		internal get { } //Length: 290
 	}
@@ -47,14 +47,14 @@ internal sealed class TemplateEventInfoHolder : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 丐且世万丏世丘一丌() { }
 
-	internal 专丟丝且丅东丈一丂 不世丗丛业丈丘丛上() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 专丛与丝七东丛不一() { }
+	internal void 专丞丁东与专不丄丏() { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	private void 丛丘上丐丟上丏丞丞(TemplateEventInfoButton 丘丂专丐丈万丕丏丙) { }
 
-	private void 丛且三丅丂与丌丈丞(TemplateEventInfoButton 丂丌丟世万专丈东东) { }
+	internal 丝丁丐世上丟下丁丙 丞丌业万一东且丄丘() { }
 
 }

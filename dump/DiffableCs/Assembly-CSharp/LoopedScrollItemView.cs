@@ -6,14 +6,14 @@ public class LoopedScrollItemView : SelectableButton
 	private ScrollViewHelper scrollHelper; //Field offset: 0x80
 	[SerializeField]
 	private bool scrollOnSelect; //Field offset: 0x88
-	private InventoryItemView 丏上丂丘丅丆万丝与; //Field offset: 0x90
+	private InventoryItemView 与与世东与业万且丘; //Field offset: 0x90
 
-	internal 丂七丙丟丛东丄丑丑 丂七丙丟丛东丄丑丑
+	internal 上丕丂业丈丐七丆上 上丕丂业丈丐七丆上
 	{
 		internal get { } //Length: 219
 	}
 
-	internal InventoryItemView 三一丑丟丒丕丕丏且
+	internal InventoryItemView 丞世丐丑丘世丈丘丝
 	{
 		internal get { } //Length: 153
 	}
@@ -22,8 +22,8 @@ public class LoopedScrollItemView : SelectableButton
 
 	public virtual void OnClick() { }
 
-	internal InventoryItemView 丐丏丘丐丝丗丗丏丝() { }
+	internal InventoryItemView 与丄专万丈丛丏丟丝() { }
 
-	internal 丂七丙丟丛东丄丑丑 业丌丕丑七七专丕丌() { }
+	internal 上丕丂业丈丐七丆上 丕下且丄三万丂丅丒() { }
 
 }

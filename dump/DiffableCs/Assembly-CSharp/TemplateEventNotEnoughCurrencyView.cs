@@ -2,8 +2,8 @@
 
 internal sealed class TemplateEventNotEnoughCurrencyView : PGBehaviour
 {
-	private const string 七一丌丐丛丘丘丟专; //Field offset: 0x0
-	private const string 丂丗业三丂丒一丛业; //Field offset: 0x0
+	private const string 不丆东丂上丏丄三一; //Field offset: 0x0
+	private const string 丗三丏丌丘丗业且一; //Field offset: 0x0
 	[SerializeField]
 	private SimpleBunner simpleBunner; //Field offset: 0x50
 	[SerializeField]
@@ -14,18 +14,18 @@ internal sealed class TemplateEventNotEnoughCurrencyView : PGBehaviour
 	private TemplateEventStoreOfferView storeOfferView; //Field offset: 0x68
 	[SerializeField]
 	private UILabel[] getButtonLabels; //Field offset: 0x70
-	private 丛万丏东丑丒丏专丘 丛业专与一丕丌丙与; //Field offset: 0x78
-	private 丂七丙丟丛东丄丑丑 下且丞不丘丟丒与丂; //Field offset: 0x80
-	private BranchedProgressView 丗三丏东专丞丞丛丘; //Field offset: 0xC0
-	private bool 丑丑丟三丆丌一下丕; //Field offset: 0xC8
-	private String[] 丂丐丏丘丒丁下丄丟; //Field offset: 0xD0
+	private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x78
+	private 上丕丂业丈丐七丆上 三与丂丁下丂丅丁丅; //Field offset: 0x80
+	private BranchedProgressView 丏丘丐东上丞丏丗不; //Field offset: 0xC0
+	private bool 丄丟且万丞丐丒丑不; //Field offset: 0xC8
+	private String[] 丐三七万丑专丈丈丂; //Field offset: 0xD0
 
-	private bool 七丝丂专丅丒丙丙丘
+	private bool 三丟不世东业丏丟与
 	{
 		private get { } //Length: 22
 	}
 
-	private SimpleBunner 丗不且七丘专丗七上
+	private SimpleBunner 丛三丘丆丗丈丁丆丙
 	{
 		private get { } //Length: 158
 	}
@@ -36,12 +36,12 @@ internal sealed class TemplateEventNotEnoughCurrencyView : PGBehaviour
 
 	public void U_Get() { }
 
-	private bool 丂丟丏丛东丛丁丟万() { }
+	private SimpleBunner 丁世丗丅丙丅丟与丈() { }
 
-	private SimpleBunner 丈世丂丏丟业业东一() { }
+	internal void 丂三丁丗丘丛与下丁(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }
 
-	internal void 上业万丘丆业丑丝丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝) { }
+	private void 丒丘与丆七丒丏丏不(bool 丂丂丝丅丐丟万丘丙) { }
 
-	private void 专丟业丑与丛丏丐东(bool 丛丑丆丈丑东丝丁下) { }
+	private bool 丘万三丒下丄七丄丞() { }
 
 }

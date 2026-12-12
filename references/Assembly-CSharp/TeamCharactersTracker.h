@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TeamCharactersTracker.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "TeamCharactersTracker"sv, "internal sealed class TeamCharactersTracker : CharactersTracker"sv, ""sv, 3, -1},
-    {"TeamCharactersTracker"sv, "field"sv, "丅丙东丌与专丏东丈"sv, "private 丞丗丆丟丛丄七丟丛 丅丙东丌与专丏东丈; //Field offset: 0x58"sv, ""sv, 5, 88},
-    {"TeamCharactersTracker"sv, "property"sv, "丘业丁丘丒东丟业丒"sv, "public bool 丘业丁丘丒东丟业丒"sv, ""sv, 7, -1},
-    {"TeamCharactersTracker.丘业丁丘丒东丟业丒"sv, "accessor"sv, "get"sv, "get { } //Length: 22"sv, ""sv, 9, -1},
+    {"TeamCharactersTracker"sv, "field"sv, "东下万丗丆丘不且业"sv, "private 丌丄丕专丏丘丛丞丐 东下万丗丆丘不且业; //Field offset: 0x58"sv, ""sv, 5, 88},
+    {"TeamCharactersTracker"sv, "property"sv, "丆丂不丁且丙丙丙丛"sv, "public bool 丆丂不丁且丙丙丙丛"sv, ""sv, 7, -1},
+    {"TeamCharactersTracker.丆丂不丁且丙丙丙丛"sv, "accessor"sv, "get"sv, "get { } //Length: 22"sv, ""sv, 9, -1},
     {"TeamCharactersTracker"sv, "method"sv, "TeamCharactersTracker"sv, "public TeamCharactersTracker() { }"sv, ""sv, 12, -1},
     {"TeamCharactersTracker"sv, "method"sv, "get_HasTeamIndex"sv, "public bool get_HasTeamIndex() { }"sv, ""sv, 14, -1},
-    {"TeamCharactersTracker"sv, "method"sv, "一丈丟丘不丂专上专"sv, "protected virtual bool 一丈丟丘不丂专上专(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }"sv, ""sv, 16, -1},
-    {"TeamCharactersTracker"sv, "method"sv, "丄丏丂丞一丐丆丒丏"sv, "private static int 丄丏丂丞一丐丆丒丏(丆与丘万丌丒丒丌丁 丑与丆丟丂不丕丝丕) { }"sv, ""sv, 18, -1},
-    {"TeamCharactersTracker"sv, "method"sv, "丄业丝丞万丁丈丂丟"sv, "internal virtual Dictionary<String, Int32> 丄业丝丞万丁丈丂丟(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }"sv, ""sv, 20, -1},
-    {"TeamCharactersTracker"sv, "method"sv, "下丅七丗世丁下丏丝"sv, "protected virtual void 下丅七丗世丁下丏丝(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }"sv, ""sv, 22, -1},
-    {"TeamCharactersTracker"sv, "method"sv, "丏丙万丛丂丒丆七丒"sv, "internal void 丏丙万丛丂丒丆七丒(int 丞丟丟上七丗不下丐) { }"sv, ""sv, 24, -1},
-    {"TeamCharactersTracker"sv, "method"sv, "丏丛东丈下丝丑丒丘"sv, "internal virtual string 丏丛东丈下丝丑丒丘() { }"sv, ""sv, 26, -1},
-    {"TeamCharactersTracker"sv, "method"sv, "丕丄丒丝专一丛丌丆"sv, "internal void 丕丄丒丝专一丛丌丆(丑丌丞丆丝专七丒丌 业三三丁丌丆丒世上, 丑丌丞丆丝专七丒丌 且丙万丒丟丄丂东丙) { }"sv, ""sv, 28, -1},
+    {"TeamCharactersTracker"sv, "method"sv, "一丟上丌与丄丛丂万"sv, "internal virtual string 一丟上丌与丄丛丂万() { }"sv, ""sv, 16, -1},
+    {"TeamCharactersTracker"sv, "method"sv, "三丁不且丏丞丏丏丟"sv, "internal void 三丁不且丏丞丏丏丟(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 18, -1},
+    {"TeamCharactersTracker"sv, "method"sv, "下一世世上业且且丌"sv, "protected virtual bool 下一世世上业且且丌(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }"sv, ""sv, 20, -1},
+    {"TeamCharactersTracker"sv, "method"sv, "丌丕丘丁丂丟丐丌下"sv, "internal void 丌丕丘丁丂丟丐丌下(丟万丈丁丁丛丛丕东 专丂一与丁丈专不业, 丟万丈丁丁丛丛丕东 业丕丙且专丛丈丟丄) { }"sv, ""sv, 22, -1},
+    {"TeamCharactersTracker"sv, "method"sv, "丒万丈且不丟丏丕丐"sv, "internal virtual Dictionary<String, Int32> 丒万丈且不丟丏丕丐(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }"sv, ""sv, 24, -1},
+    {"TeamCharactersTracker"sv, "method"sv, "业且一丗丅且丞丛丟"sv, "private static int 业且一丗丅且丞丛丟(丐下丏丘三丙上三三 丁万丏丌东丒丝三且) { }"sv, ""sv, 26, -1},
+    {"TeamCharactersTracker"sv, "method"sv, "东且丟一丈一东丒丐"sv, "protected virtual void 东且丟一丈一东丒丐(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }"sv, ""sv, 28, -1},
 }};
 }

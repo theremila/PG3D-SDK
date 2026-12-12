@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LocContextScope.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "LocContextScope"sv, "internal sealed class LocContextScope : MonoBehaviour"sv, ""sv, 3, -1},
-    {"LocContextScope"sv, "field"sv, "丒且且丏东业万丁万"sv, "private 不丒丐上且丟丏世丑 丒且且丏东业万丁万; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"LocContextScope"sv, "property"sv, "与丐七与下丞丘丘丐"sv, "internal 不丒丐上且丟丏世丑 与丐七与下丞丘丘丐"sv, ""sv, 7, -1},
-    {"LocContextScope.与丐七与下丞丘丘丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
-    {"LocContextScope.与丐七与下丞丘丘丐"sv, "accessor"sv, "set"sv, "internal set { } //Length: 114"sv, ""sv, 10, -1},
+    {"LocContextScope"sv, "field"sv, "丒丕与丞上世与且丕"sv, "private 丙丐丐丈七丟丄丑丒 丒丕与丞上世与且丕; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"LocContextScope"sv, "property"sv, "东三丕东丟万世专丆"sv, "internal 丙丐丐丈七丟丄丑丒 东三丕东丟万世专丆"sv, ""sv, 7, -1},
+    {"LocContextScope.东三丕东丟万世专丆"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
+    {"LocContextScope.东三丕东丟万世专丆"sv, "accessor"sv, "set"sv, "internal set { } //Length: 114"sv, ""sv, 10, -1},
     {"LocContextScope"sv, "method"sv, "LocContextScope"sv, "public LocContextScope() { }"sv, ""sv, 13, -1},
-    {"LocContextScope"sv, "method"sv, "丁丐七丂丄丌与不丒"sv, "internal void 丁丐七丂丄丌与不丒(不丒丐上且丟丏世丑 丞丟丟上七丗不下丐) { }"sv, ""sv, 15, -1},
-    {"LocContextScope"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal static void 不丆与丅丟丑七下丝(GameObject 下丑丞丛丛丏世丐丆, 不丒丐上且丟丏世丑 丁与丆丞且丄七下与) { }"sv, ""sv, 17, -1},
-    {"LocContextScope"sv, "method"sv, "丙上丞丕世丆三丟与"sv, "internal 不丒丐上且丟丏世丑 丙上丞丕世丆三丟与() { }"sv, ""sv, 19, -1},
+    {"LocContextScope"sv, "method"sv, "丁丘丈丝丐丗下七丕"sv, "internal void 丁丘丈丝丐丗下七丕(丙丐丐丈七丟丄丑丒 丞丟丙丅下万丒丙七) { }"sv, ""sv, 15, -1},
+    {"LocContextScope"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal static void 丈不万丟东专丟业丒(GameObject 上世业且丁丝且丆丘, 丙丐丐丈七丟丄丑丒 丁丝七丟丅丑丁丛丌) { }"sv, ""sv, 17, -1},
+    {"LocContextScope"sv, "method"sv, "业丝下三丝万丐丈万"sv, "internal 丙丐丐丈七丟丄丑丒 业丝下三丝万丐丈万() { }"sv, ""sv, 19, -1},
 }};
 }

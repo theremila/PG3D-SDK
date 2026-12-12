@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"TemplateEventViewComonentNotifications"sv, "field"sv, "disable_if_state_Active"sv, "private List<GameObject> disable_if_state_Active; //Field offset: 0xB0"sv, "[SerializeField]"sv, 22, 176},
     {"TemplateEventViewComonentNotifications"sv, "method"sv, "TemplateEventViewComonentNotifications"sv, "public TemplateEventViewComonentNotifications() { }"sv, ""sv, 24, -1},
     {"TemplateEventViewComonentNotifications"sv, "method"sv, "U_GetNotified"sv, "public void U_GetNotified() { }"sv, ""sv, 26, -1},
-    {"TemplateEventViewComonentNotifications"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 28, -1},
+    {"TemplateEventViewComonentNotifications"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 28, -1},
 }};
 }

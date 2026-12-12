@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/OpenModuleChestUIController.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "OpenModuleChestUIController"sv, "public class OpenModuleChestUIController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"OpenModuleChestUIController"sv, "field"sv, "丒丄丅上且丌与丘丐"sv, "private OnOpenModuleChestUI 丒丄丅上且丌与丘丐; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"OpenModuleChestUIController"sv, "property"sv, "丈一丂丕丗丗丟不丟"sv, "private OnOpenModuleChestUI 丈一丂丕丗丗丟不丟"sv, ""sv, 7, -1},
-    {"OpenModuleChestUIController.丈一丂丕丗丗丟不丟"sv, "accessor"sv, "get"sv, "private get { } //Length: 288"sv, ""sv, 9, -1},
+    {"OpenModuleChestUIController"sv, "field"sv, "与丐丘丄丒丒丈丌丁"sv, "private OnOpenModuleChestUI 与丐丘丄丒丒丈丌丁; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"OpenModuleChestUIController"sv, "property"sv, "下与丄丟丛丈七丗上"sv, "private OnOpenModuleChestUI 下与丄丟丛丈七丗上"sv, ""sv, 7, -1},
+    {"OpenModuleChestUIController.下与丄丟丛丈七丗上"sv, "accessor"sv, "get"sv, "private get { } //Length: 288"sv, ""sv, 9, -1},
     {"OpenModuleChestUIController"sv, "method"sv, "OpenModuleChestUIController"sv, "public OpenModuleChestUIController() { }"sv, ""sv, 12, -1},
     {"OpenModuleChestUIController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"OpenModuleChestUIController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
-    {"OpenModuleChestUIController"sv, "method"sv, "业不丒丒三三一万丆"sv, "private OnOpenModuleChestUI 业不丒丒三三一万丆() { }"sv, ""sv, 18, -1},
-    {"OpenModuleChestUIController"sv, "method"sv, "丞丘丆万丒一专丘世"sv, "private void 丞丘丆万丒一专丘世(七不丒东一丐万丞东 丏丆一丌专丁丙东丞, List<OfferItem> 下专万丞丌丘不不丂) { }"sv, ""sv, 20, -1},
+    {"OpenModuleChestUIController"sv, "method"sv, "丑丗且上丁丟下不万"sv, "private OnOpenModuleChestUI 丑丗且上丁丟下不万() { }"sv, ""sv, 18, -1},
+    {"OpenModuleChestUIController"sv, "method"sv, "丘丏业丏丛不一丘丌"sv, "private void 丘丏业丏丛不一丘丌(丈丑丏世一丆丒丝丁 丑且丁世丙下七丏丝, List<OfferItem> 丗丂下丐东下一三丅) { }"sv, ""sv, 20, -1},
 }};
 }

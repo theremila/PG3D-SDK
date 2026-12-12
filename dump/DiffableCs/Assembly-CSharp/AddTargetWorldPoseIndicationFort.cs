@@ -3,7 +3,7 @@
 internal sealed class AddTargetWorldPoseIndicationFort : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业万丅丕世丈业下专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁万丞丁丝世上东世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class AddTargetWorldPoseIndicationFort : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业万丅丕世丈业下专(int <>1__state) { }
+		public 丁万丞丁丝世上东世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,18 +43,18 @@ internal sealed class AddTargetWorldPoseIndicationFort : PGBehaviour
 	[SerializeField]
 	private float _offset; //Field offset: 0x50
 	[SerializeField]
-	private 七世丏丐丑丐七丌与 _iconType; //Field offset: 0x54
+	private 专丑丄一且不丝丆丁 _iconType; //Field offset: 0x54
 	[SerializeField]
 	private int _iconMapType; //Field offset: 0x58
-	internal WorldPosIndicationItem_Distanced 丈丗丞一丐丆下丅世; //Field offset: 0x60
+	internal WorldPosIndicationItem_Distanced 丐丘与上七丐丄且丑; //Field offset: 0x60
 
 	public AddTargetWorldPoseIndicationFort() { }
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(业万丅丕世丈业下专))]
+	[IteratorStateMachine(typeof(丁万丞丁丝世上东世))]
 	private IEnumerator Start() { }
 
-	private Texture 丆丆丈与丛丞丆东业(七世丏丐丑丐七丌与 与丟与且业业业丕东) { }
+	private Texture 丛一不且丞七丛丌丛(专丑丄一且不丝丆丁 且三丛丘一丄业丟丒) { }
 
 }

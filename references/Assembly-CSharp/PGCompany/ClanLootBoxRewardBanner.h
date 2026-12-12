@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "ClanLootBoxRewardBanner"sv, "public ClanLootBoxRewardBanner() { }"sv, ""sv, 8, -1},
     {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 10, -1},
     {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 12, -1},
-    {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "万七丕上丈且与丅业"sv, "private void 万七丕上丈且与丅业(StorePromotionRewardUIAbstract 且丄丐丄丒丌东丙万) { }"sv, ""sv, 14, -1},
+    {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "丄上丐世丗丙不一下"sv, "private void 丄上丐世丗丙不一下(StorePromotionRewardUIAbstract 丕世上丌丆丌丑丆且) { }"sv, ""sv, 14, -1},
 }};
 }

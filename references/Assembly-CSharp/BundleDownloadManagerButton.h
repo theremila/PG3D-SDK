@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BundleDownloadManagerButton.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "BundleDownloadManagerButton"sv, "internal sealed class BundleDownloadManagerButton : PGBehaviour"sv, ""sv, 3, -1},
-    {"BundleDownloadManagerButton"sv, "field"sv, "万不丁不丟丈丏丙下"sv, "private const float 万不丁不丟丈丏丙下; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BundleDownloadManagerButton"sv, "field"sv, "丞丗不丞丑丄丒上丅"sv, "private const float 丞丗不丞丑丄丒上丅; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"BundleDownloadManagerButton"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"BundleDownloadManagerButton"sv, "field"sv, "state_paused"sv, "private GameObject state_paused; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
     {"BundleDownloadManagerButton"sv, "field"sv, "state_downloading"sv, "private GameObject state_downloading; //Field offset: 0x60"sv, "[SerializeField]"sv, 11, 96},
     {"BundleDownloadManagerButton"sv, "field"sv, "progressBar"sv, "private List<UISprite> progressBar; //Field offset: 0x68"sv, "[SerializeField]"sv, 13, 104},
     {"BundleDownloadManagerButton"sv, "field"sv, "bannersHolder"sv, "private BankBannersHolder bannersHolder; //Field offset: 0x70"sv, "[SerializeField]"sv, 15, 112},
-    {"BundleDownloadManagerButton"sv, "field"sv, "与丝丟丝下丗丞七专"sv, "private float 与丝丟丝下丗丞七专; //Field offset: 0x78"sv, ""sv, 16, 120},
+    {"BundleDownloadManagerButton"sv, "field"sv, "且丒丕丆七且丐下丘"sv, "private float 且丒丕丆七且丐下丘; //Field offset: 0x78"sv, ""sv, 16, 120},
     {"BundleDownloadManagerButton"sv, "method"sv, "BundleDownloadManagerButton"sv, "public BundleDownloadManagerButton() { }"sv, ""sv, 18, -1},
     {"BundleDownloadManagerButton"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 20, -1},
     {"BundleDownloadManagerButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"BundleDownloadManagerButton"sv, "method"sv, "U_ShowDownlodManager"sv, "public void U_ShowDownlodManager() { }"sv, ""sv, 24, -1},
     {"BundleDownloadManagerButton"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 26, -1},
-    {"BundleDownloadManagerButton"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 28, -1},
+    {"BundleDownloadManagerButton"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 28, -1},
 }};
 }

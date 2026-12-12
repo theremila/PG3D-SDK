@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PanelWithLeagueButtons"sv, "method"sv, "GetSelectedLeague"sv, "public RatingLeague GetSelectedLeague() { }"sv, ""sv, 17, -1},
     {"PanelWithLeagueButtons"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 19, -1},
     {"PanelWithLeagueButtons"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 21, -1},
-    {"PanelWithLeagueButtons"sv, "method"sv, "不丌丒且一上丏丒世"sv, "private void 不丌丒且一上丏丒世() { }"sv, ""sv, 23, -1},
-    {"PanelWithLeagueButtons"sv, "method"sv, "丗丛丘七且丛专七东"sv, "private void 丗丛丘七且丛专七东() { }"sv, ""sv, 25, -1},
+    {"PanelWithLeagueButtons"sv, "method"sv, "三丌丙丗万下丂丒东"sv, "private void 三丌丙丗万下丂丒东() { }"sv, ""sv, 23, -1},
+    {"PanelWithLeagueButtons"sv, "method"sv, "丌业丒丌丄丂上七丂"sv, "private void 丌业丒丌丄丂上七丂() { }"sv, ""sv, 25, -1},
 }};
 }

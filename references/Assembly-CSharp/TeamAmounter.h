@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "TeamAmounter"sv, "internal sealed class TeamAmounter : PGBehaviour"sv, ""sv, 3, -1},
     {"TeamAmounter"sv, "field"sv, "playerObjects"sv, "public GameObject[] playerObjects; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"TeamAmounter"sv, "method"sv, "TeamAmounter"sv, "public TeamAmounter() { }"sv, ""sv, 7, -1},
-    {"TeamAmounter"sv, "method"sv, "SetAmount"sv, "public void SetAmount(int 且丌丑丟丟一世不丙) { }"sv, ""sv, 9, -1},
+    {"TeamAmounter"sv, "method"sv, "SetAmount"sv, "public void SetAmount(int 丗丟世下不不丂丄丁) { }"sv, ""sv, 9, -1},
 }};
 }

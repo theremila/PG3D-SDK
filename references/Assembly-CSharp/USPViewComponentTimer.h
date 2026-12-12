@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"USPViewComponentTimer"sv, "field"sv, "timerUI"sv, "private TimerUI timerUI; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"USPViewComponentTimer"sv, "field"sv, "timerHolder"sv, "private GameObject timerHolder; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"USPViewComponentTimer"sv, "method"sv, "USPViewComponentTimer"sv, "public USPViewComponentTimer() { }"sv, ""sv, 10, -1},
-    {"USPViewComponentTimer"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 12, -1},
-    {"USPViewComponentTimer"sv, "method"sv, "丈万丅丅与丐丟东丐"sv, "private void 丈万丅丅与丐丟东丐() { }"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"USPViewComponentTimer"sv, "method"sv, "上专世丕丄专且丌丄"sv, "private void 上专世丕丄专且丌丄() { }"sv, ""sv, 17, -1},
+    {"USPViewComponentTimer"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 12, -1},
+    {"USPViewComponentTimer"sv, "method"sv, "丘丈丟丒世业下丏丙"sv, "private void 丘丈丟丒世业下丏丙() { }"sv, ""sv, 14, -1},
+    {"USPViewComponentTimer"sv, "method"sv, "丟丏与丞丙三专丈东"sv, "private void 丟丏与丞丙三专丈东() { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};
 }

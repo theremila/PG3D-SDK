@@ -3,13 +3,13 @@
 internal sealed class USPViewComponentRewardCells : SPViewComponentBase
 {
 	[CompilerGenerated]
-	private sealed class 且世丗丟东不丗七丒
+	private sealed class 下下丆丙丒万丑丝丕
 	{
 		public int promotionIndex; //Field offset: 0x10
 
-		public 且世丗丟东不丗七丒() { }
+		public 下下丆丙丒万丑丝丕() { }
 
-		internal bool 一丂丐丝业丛业丄丁(丘丕丟丑丏丟业丝丞 x) { }
+		internal bool 与丗且丆东丈丏下三(上丈丏丁丗三丑世丑 x) { }
 
 	}
 
@@ -17,10 +17,10 @@ internal sealed class USPViewComponentRewardCells : SPViewComponentBase
 	private List<GameObject> enableIfCells; //Field offset: 0x58
 	[SerializeField]
 	private List<GameObject> disableIfCells; //Field offset: 0x60
-	private 丘丕丟丑丏丟业丝丞 与丂不丂业三下丕上; //Field offset: 0x68
+	private 上丈丏丁丗三丑世丑 丟上世丒丅七专丏丙; //Field offset: 0x68
 
 	public USPViewComponentRewardCells() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 }

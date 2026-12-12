@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_54a047e35d642ed4945d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ManualPhotonViewAllocator.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {""sv, "class"sv, "ManualPhotonViewAllocator"sv, "public class ManualPhotonViewAllocator : MonoBehaviour, 三上丏丆东丙下丂丐"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
+    {""sv, "class"sv, "ManualPhotonViewAllocator"sv, "public class ManualPhotonViewAllocator : MonoBehaviour, 丌三业丗丞与丕下丅"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
     {"ManualPhotonViewAllocator"sv, "field"sv, "Prefab"sv, "public GameObject Prefab; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"ManualPhotonViewAllocator"sv, "method"sv, "ManualPhotonViewAllocator"sv, "public ManualPhotonViewAllocator() { }"sv, ""sv, 8, -1},
     {"ManualPhotonViewAllocator"sv, "method"sv, "AllocateManualPhotonView"sv, "public void AllocateManualPhotonView() { }"sv, ""sv, 10, -1},
-    {"ManualPhotonViewAllocator"sv, "method"sv, "InstantiateRpc"sv, "internal void InstantiateRpc(int 丈万丞世丏丝东丅业) { }"sv, "[丗不丐丟一丏一专万]"sv, 13, -1},
-    {"ManualPhotonViewAllocator"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }"sv, ""sv, 15, -1},
+    {"ManualPhotonViewAllocator"sv, "method"sv, "InstantiateRpc"sv, "internal void InstantiateRpc(int 七丛丆且丙丟丈丁东) { }"sv, "[业丟世丏丈丆东丐丒]"sv, 13, -1},
+    {"ManualPhotonViewAllocator"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 15, -1},
 }};
 }

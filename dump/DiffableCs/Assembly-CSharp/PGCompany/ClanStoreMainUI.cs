@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟丞
+internal sealed class ClanStoreMainUI : BannerWindow, 丞且世东丟世万丒东
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -13,14 +13,14 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 
 		public <>c() { }
 
-		internal void 丅丞丟上业且丛丆丈(MonoBehaviour x) { }
+		internal void 丆且三丑丞丝丁丟丛(MonoBehaviour x) { }
 
-		internal void 万丈万专丆丒丁上丁() { }
+		internal void 丈丅丂且业丙万丛上() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丑丐丆上丝与丑丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丙丝万三丄世丙丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -40,7 +40,7 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 		}
 
 		[DebuggerHidden]
-		public 业丑丐丆上丝与丑丏(int <>1__state) { }
+		public 业丙丝万三丄世丙丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -59,21 +59,21 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 	}
 
 	[CompilerGenerated]
-	private static ClanStoreMainUI <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
-	internal static readonly List<世丟与丁七世丙世不> 专世世丈丌下丘专丝; //Field offset: 0x8
+	private static ClanStoreMainUI <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
+	internal static readonly List<丌丗丈下丟丈丙世丙> 且丄专上丘丕一丙丐; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 丐丄一东丄丕与下七; //Field offset: 0x10
+	private static Action 丞与丕丙上专不丗丗; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 专业专上万世丏丂丘; //Field offset: 0x18
+	private static Action 丝世丑丝不丝且一丏; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action 丛万丙与丂专与七与; //Field offset: 0x20
-	private static ClanStoreTab 丂东东一万丄世丞丌; //Field offset: 0x28
-	private static 丌与丁丆丞丂下一丙 丆且丂丑业不上不上; //Field offset: 0x30
-	private static 三丞丐下丅业丂业丛 上世三丛七丑丗丝万; //Field offset: 0x38
-	private static 丆东丛万七一丗与七 东丘下丂丈与丈不丏; //Field offset: 0x40
-	private static float 丝丅且丛下丛丏丏丌; //Field offset: 0x48
-	private static float 丛丐丒丘一世丛下丗; //Field offset: 0x4C
-	private static Rect 下丆七丄丅丙丅世不; //Field offset: 0x50
+	private static Action 丗下丈丄一丆丄丕丏; //Field offset: 0x20
+	private static ClanStoreTab 丅下丞丝丕丕上万业; //Field offset: 0x28
+	private static 丁万丟丒丒丕一丂丝 世丛上三丅丑七专丝; //Field offset: 0x30
+	private static 上与丗且丂万丈世且 丛丗丕丞丑丈丗东丒; //Field offset: 0x38
+	private static 丟七世丄一世一丘上 丁丒丘丝丝丘丗丌万; //Field offset: 0x40
+	private static float 丞丌丂万丟丌丕世丆; //Field offset: 0x48
+	private static float 丏且丟丅丙丒丕丘丅; //Field offset: 0x4C
+	private static Rect 丄丗三丄东东丛专不; //Field offset: 0x50
 	[SerializeField]
 	internal Transform MainContainer; //Field offset: 0x1A0
 	[SerializeField]
@@ -121,21 +121,21 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 	private GameObject _rewardHistoryButtonGo; //Field offset: 0x248
 	[SerializeField]
 	private GameObject _purchaseSuccessfullBox; //Field offset: 0x250
-	private Coroutine 不丄专东丘且丏丘丐; //Field offset: 0x258
-	private SelectableButton 下东丆丈不东三七与; //Field offset: 0x260
-	private Dictionary<ClanStoreTab, MonoBehaviour> 七丆丆丐世丑丒不且; //Field offset: 0x268
-	private Dictionary<ClanStoreTab, SelectableButton> 丗丌丑丘丆丏上上世; //Field offset: 0x270
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x278
-	private List<丅三业与专万丌丒专> 丙丏丆丗丙丘专丝三; //Field offset: 0x280
-	private List<丅三业与专万丌丒专> 上三七丑丝丛丆丛丟; //Field offset: 0x288
-	private int 丒丘丂东丛丁丐丑丂; //Field offset: 0x290
-	private GameObject 丙东丑丏三丟丝世丐; //Field offset: 0x298
-	private ClanStoreTab 丈丞万丈丁丌丞下业; //Field offset: 0x2A0
-	private bool 且与丐丗丈不丒丛东; //Field offset: 0x2A4
-	private Coroutine 且丄丐三丐丁万丂丈; //Field offset: 0x2A8
-	private GameObject 与七丅丗丌七丅世丏; //Field offset: 0x2B0
+	private Coroutine 下丆丝丁丏上丈万七; //Field offset: 0x258
+	private SelectableButton 丆丁万三丙丗丟丝一; //Field offset: 0x260
+	private Dictionary<ClanStoreTab, MonoBehaviour> 丆上丌丛专东与丙丟; //Field offset: 0x268
+	private Dictionary<ClanStoreTab, SelectableButton> 丘丘丈东与与一丞丕; //Field offset: 0x270
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x278
+	private List<三不丌丅且丅丁且七> 丟丝丟上丒世七不七; //Field offset: 0x280
+	private List<三不丌丅且丅丁且七> 下不且丑丆丕丌丗丏; //Field offset: 0x288
+	private int 丄丞丌与丗丄丑不丂; //Field offset: 0x290
+	private GameObject 东丕丟三丑一丂下丈; //Field offset: 0x298
+	private ClanStoreTab 下七丕丒上丕上丙丞; //Field offset: 0x2A0
+	private bool 丘丞丛七丝丗丑业世; //Field offset: 0x2A4
+	private Coroutine 丙丙一丕一七丗下丌; //Field offset: 0x2A8
+	private GameObject 丈上世丐业丘丝丟上; //Field offset: 0x2B0
 
-	internal static event Action 丐丄一东丄丕与下七
+	internal static event Action 丗下丈丄一丆丄丕丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -143,7 +143,7 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 		internal remove { } //Length: 242
 	}
 
-	internal static event Action 专业专上万世丏丂丘
+	internal static event Action 丝世丑丝不丝且一丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -151,7 +151,7 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 		internal remove { } //Length: 242
 	}
 
-	internal static event Action 丛万丙与丂专与七与
+	internal static event Action 丞与丕丙上专不丗丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -159,17 +159,22 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 		internal remove { } //Length: 242
 	}
 
-	internal StoreListItemView 丁丙丘丌丞丗丞三丕
-	{
-		internal get { } //Length: 8
-	}
-
-	internal ClanStoreTab 上丞丅丂上丑丌丗丑
+	internal ClanStoreTab 丁丝丌与丑丆丆一丗
 	{
 		internal get { } //Length: 7
 	}
 
-	internal static ClanStoreMainUI 丒丘丆丒丟丕万东东
+	internal StoreListItemView 丈下三与七丈丌东丁
+	{
+		internal get { } //Length: 8
+	}
+
+	private GameObject 与丂且丙且丐丗丈丟
+	{
+		private get { } //Length: 598
+	}
+
+	internal static ClanStoreMainUI 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
@@ -177,12 +182,7 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 		private set { } //Length: 105
 	}
 
-	private GameObject 专东下丐业丁丁丘上
-	{
-		private get { } //Length: 598
-	}
-
-	internal static bool 丝丂三丄七丕丑丆丏
+	internal static bool 丒下丐丌丁且丄丑丒
 	{
 		internal get { } //Length: 301
 	}
@@ -234,94 +234,94 @@ internal sealed class ClanStoreMainUI : BannerWindow, 三一丈七东丆丙丟�
 
 	private void Update() { }
 
-	private void 丁丏与与七三三丘丕() { }
+	private void 丂丅丁下丒且业丂丈() { }
 
 	[CompilerGenerated]
-	internal static void 丂丝丟七丄丅丂丐丙(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丂丙丗七七万专且丁(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static bool 七丟丕不丑专丆丑丛() { }
+	private void 七三丞丁丒丙丒丗丕(ClanStoreTab 万万丁丝丄丕不且一) { }
 
-	private void 丄下下业七丐不与丙() { }
+	private void 丄丒三不不丏万丒与(上丞丆上且丏下丙丈 丕世上丌丆丌丑丆且) { }
 
-	[CompilerGenerated]
-	internal static void 丄丘专丑业丘丄丈丛(Action 丞丟丟上七丗不下丐) { }
+	internal ClanStoreTab 丄丘丄与丁丑专万上() { }
 
-	private void 丅丘东与东七丄丕丏(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private void 丅专业且业下上丟丞(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆, List<上丕丂业丈丐七丆上> 丛丕丘丅丙丛专丅丑, 丆上一丕万丙业丒且 丙且丆丌丂丘七丐丞) { }
 
-	[CompilerGenerated]
-	internal static void 丆丂丙丌七丆丙丟丄(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丆丙上丏上一丗下万() { }
+	internal StoreListItemView 丆丈丕丈丞丙丒下丂() { }
 
 	[CompilerGenerated]
-	internal static void 万丛丑丌丘丞丟丝丘(Action 丞丟丟上七丗不下丐) { }
-
-	private void 三丆丅专东丅丄专丌(丐上万世丆丕丌上且 丝丈丝丝丄丐丛上丒, 丆丝丅丕丕东丁专丘 三丕丕丗业丐丅业业, 丗下丞上丞丕丒丗丒 一与专万丒丛业丑丌) { }
-
-	private void 上一万丆七丏丈丕丆() { }
-
-	private void 与上丁丂丏下丟一丅(string 丞东丙丄丑丈专丝丆) { }
-
-	private void 丏不丗丏丟丟丁东丅(丌与丁丆丞丂下一丙 丟丈丝丞与丏丕丞丕, List<丂七丙丟丛东丄丑丑> 七丘丙丑上丝下七不, 丅三丝丂丑东丘丈业 丗一且一专丆丄一丁) { }
-
-	private GameObject 丏丙丙一丟丝丌丛丟() { }
-
-	private void 丐三丈丏丆丂丈丂丏() { }
+	internal static void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丑丆丟丞丞丞丑丈专(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丆丒丁丏上丌丐丂丌(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static ClanStoreMainUI 丑下与丕一丈丅丁丛() { }
+	private void 万丗丏丙丕三丛丞业() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(ClanStoreMainUI 丞丟丟上七丗不下丐) { }
+	internal static void 万且三专丒丂世三三(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丗丝丅与丑三丞丅丏(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	internal void 上七丂丞丒丆上丒一(GameObject 七丄三专丙丘七且与) { }
 
-	internal static void 丗丝丅与丑三丞丅丏(丆东丛万七一丗与七 上丒丝丌丐与丌三丂) { }
-
-	internal static void 丗丝丅与丑三丞丅丏(ClanStoreTab 丌丏不丛丗丕丆丁丁 = 0, 丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈 = null, 三丞丐下丅业丂业丛 世丝业且丐丅丂丐世 = null, 丆东丛万七一丗与七 上丒丝丌丐与丌三丂 = null) { }
-
-	private void 且丅三万世世丐丁丂() { }
-
-	private void 且丅丌丒与丘东丛东(List<上丏丅东业丒三万丄> 且丄丐丄丒丌东丙万) { }
-
-	private void 世一丌专丅上丌丂丞() { }
+	private void 上丐丒不与丞且丈丐() { }
 
 	[CompilerGenerated]
-	internal static void 世万丛丌东丘丑七丂(Action 丞丟丟上七丗不下丐) { }
-
-	internal void 世丏一丐丑丟丙不丈(GameObject 丌丅万万与专丌丝丗) { }
-
-	internal StoreListItemView 世东丁下丞丑丕万与() { }
-
-	private void 世东万且一下东丐丁() { }
-
-	internal ClanStoreTab 丘一与七且与丛丕丙() { }
-
-	private void 丘丆丅与与丅业下丆() { }
-
-	[IteratorStateMachine(typeof(业丑丐丆上丝与丑丏))]
-	private IEnumerator 丙丞丏丘丁丙业丝业(int 丗丅万丆万丒丑不丗) { }
+	internal static ClanStoreMainUI 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private void 业上丗丗不丄下下丙() { }
+	private static void 丌且丏丗且丞丐丟东(ClanStoreMainUI 丞丟丙丅下万丒丙七) { }
 
-	internal void 业丒下丈与不丘七丐(ClanStoreTab 丌丏不丛丗丕丆丁丁, 丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈 = null, 三丞丐下丅业丂业丛 世丝业且丐丅丂丐世 = null, 丆东丛万七一丗与七 上丒丝丌丐与丌三丂 = null, bool 世专专丌丘三丝丄丅 = false) { }
+	internal static bool 不七三与丅丐专与丗() { }
 
-	private void 丛丆丟丑下万丗丗世() { }
+	[CompilerGenerated]
+	internal static void 不专三丘上万丑东七(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丛丈业丅丈丐丂且丕(ClanStoreTab 丌丏不丛丗丕丆丁丁) { }
+	private void 与丒丄一丂一一世丅() { }
 
-	private void 东上丁丕丗世不世丙(世丙上三丌且世下丒 且丄丐丄丒丌东丙万) { }
+	private void 丏专七丌一专一丆一(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	private void 丝丟不一与东丝上东() { }
+	private void 丏丝丗丞与业与东七() { }
 
-	private void 丞丏丄丆一丁万丗丌(专三业七丟下丟丗丐 三丘世丂七丞业丐丆) { }
+	private void 丐专与不丗且下丑丟(List<且与丄丕业七丝业丌> 丕世上丌丆丌丑丆且) { }
 
-	private void 丞丏丄丆一丁万丗丌(丂七丙丟丛东丄丑丑 丛丆丈丙丞丁丏业不, 丂七丙丟丛东丄丑丑 不七一一与丗丈丕丗) { }
+	internal void 丑丂丌专丞丂丙丑丕(ClanStoreTab 万万丁丝丄丕不且一, 丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不 = null, 上与丗且丂万丈世且 丂丐与世丌专丙丑丅 = null, 丟七世丄一世一丘上 一丒不万丕丟丞丆丆 = null, bool 丆丆一丌七专丐丆丐 = false) { }
 
-	private void 丟丑丑丒丑三不丈丐() { }
+	private void 丑专东不丏不与上且() { }
+
+	private void 丒与一丒与丆丛专丌(string 丕丑丂丛业丅东丐丙) { }
+
+	[IteratorStateMachine(typeof(业丙丝万三丄世丙丁))]
+	private IEnumerator 丗专万一丐丅丞专丙(int 丂七万丑丄七下丝七) { }
+
+	private void 且丒丈上七与不丕丌() { }
+
+	private void 且且丑丁丛世丁丒世() { }
+
+	internal static void 丕丑东丝东万与丅下(ClanStoreTab 万万丁丝丄丕不且一 = 0, 丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不 = null, 上与丗且丂万丈世且 丂丐与世丌专丙丑丅 = null, 丟七世丄一世一丘上 一丒不万丕丟丞丆丆 = null) { }
+
+	internal static void 丕丑东丝东万与丅下(丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
+
+	internal static void 丕丑东丝东万与丅下(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+
+	private void 世丏丘丐业丄丏七丏() { }
+
+	private GameObject 丘丘丗丈不且丝一与() { }
+
+	private void 丘丙丏万丛丗丘丒下(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
+
+	private void 丘丙丏万丛丗丘丒下(上丕丂业丈丐七丆上 且与上丘丈丛丌丅一, 上丕丂业丈丐七丆上 东东丒丟丄丗丁丁丑) { }
+
+	[CompilerGenerated]
+	internal static void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 业丆世丘丈丁丑世丟() { }
+
+	private void 丛一丅与不丐上丝上() { }
+
+	private void 东一丕东丑丌丒三丌(与与丂丝丝下丌丅上 丏丐丄丟丝丏专丌丟, 丅丗一丁丘丒业丈丛 七丆与丝丝丘世丕丏, 专七丆丈上三丘东丒 不三丕丌丂丄丘丄丙) { }
+
+	private void 丞丈丗丏丅七与三丏() { }
+
+	private void 丟一丝丅七丆不丏丘() { }
 
 }

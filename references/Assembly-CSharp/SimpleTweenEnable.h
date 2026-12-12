@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "SimpleTweenEnable"sv, "internal sealed class SimpleTweenEnable : SimpleTween"sv, ""sv, 3, -1},
     {"SimpleTweenEnable"sv, "field"sv, "_target"sv, "public Transform _target; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"SimpleTweenEnable"sv, "field"sv, "FinishState"sv, "public bool FinishState; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"SimpleTweenEnable"sv, "property"sv, "上丟丐且丛丕不丁东"sv, "public Transform 上丟丐且丛丕不丁东"sv, ""sv, 8, -1},
-    {"SimpleTweenEnable.上丟丐且丛丕不丁东"sv, "accessor"sv, "get"sv, "get { } //Length: 124"sv, ""sv, 10, -1},
+    {"SimpleTweenEnable"sv, "property"sv, "丙丒丒丗与万且万丌"sv, "public Transform 丙丒丒丗与万且万丌"sv, ""sv, 8, -1},
+    {"SimpleTweenEnable.丙丒丒丗与万且万丌"sv, "accessor"sv, "get"sv, "get { } //Length: 124"sv, ""sv, 10, -1},
     {"SimpleTweenEnable"sv, "method"sv, "SimpleTweenEnable"sv, "public SimpleTweenEnable() { }"sv, ""sv, 13, -1},
     {"SimpleTweenEnable"sv, "method"sv, "get_Target"sv, "public Transform get_Target() { }"sv, ""sv, 15, -1},
-    {"SimpleTweenEnable"sv, "method"sv, "丌丅丆丘万丈七丞三"sv, "protected virtual void 丌丅丆丘万丈七丞三(float 丞丟丟上七丗不下丐) { }"sv, ""sv, 17, -1},
+    {"SimpleTweenEnable"sv, "method"sv, "世丆丑丛丗丒丅丁三"sv, "protected virtual void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 17, -1},
 }};
 }

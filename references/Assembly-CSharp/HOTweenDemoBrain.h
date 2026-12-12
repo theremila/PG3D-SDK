@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"HOTweenDemoBrain"sv, "method"sv, "HOTweenDemoBrain"sv, "public HOTweenDemoBrain() { }"sv, ""sv, 11, -1},
     {"HOTweenDemoBrain"sv, "method"sv, "OnGUI"sv, "private void OnGUI() { }"sv, ""sv, 13, -1},
     {"HOTweenDemoBrain"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
-    {"HOTweenDemoBrain"sv, "method"sv, "不丏丒东三丑上七丑"sv, "private void 不丏丒东三丑上七丑() { }"sv, ""sv, 17, -1},
+    {"HOTweenDemoBrain"sv, "method"sv, "丗世丕丘丈与丄且不"sv, "private void 丗世丕丘丈与丄且不() { }"sv, ""sv, 17, -1},
 }};
 }

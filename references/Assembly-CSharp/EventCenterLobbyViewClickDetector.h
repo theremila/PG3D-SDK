@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"EventCenterLobbyViewClickDetector"sv, "field"sv, "gameobjectOver3d"sv, "private Transform gameobjectOver3d; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"EventCenterLobbyViewClickDetector"sv, "field"sv, "entryView"sv, "private EventCenterEntryBaseView entryView; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"EventCenterLobbyViewClickDetector"sv, "field"sv, "lobbyViewLoader"sv, "private EventCenterLobbyViewLoader lobbyViewLoader; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"EventCenterLobbyViewClickDetector"sv, "field"sv, "丕丈丆丗且与一专世"sv, "private TransformPoint 丕丈丆丗且与一专世; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"EventCenterLobbyViewClickDetector"sv, "field"sv, "丞丅丆专丛东丁专东"sv, "private TransformPoint 丞丅丆专丛东丁专东; //Field offset: 0x70"sv, ""sv, 13, 112},
     {"EventCenterLobbyViewClickDetector"sv, "method"sv, "EventCenterLobbyViewClickDetector"sv, "public EventCenterLobbyViewClickDetector() { }"sv, ""sv, 15, -1},
     {"EventCenterLobbyViewClickDetector"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 17, -1},
     {"EventCenterLobbyViewClickDetector"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 19, -1},

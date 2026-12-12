@@ -1,42 +1,42 @@
 //Type is in global namespace
 
-public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
+public class AlmanachMainUI : BannerWindow, 丞且世东丟世万丒东
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Predicate<AlmanachWeaponSet> <>9__70_0; //Field offset: 0x8
-		public static Comparison<丑万丌丟七丙丈丕万> <>9__74_0; //Field offset: 0x10
-		public static Func<丑万丌丟七丙丈丕万, CategoryNames> <>9__74_1; //Field offset: 0x18
-		public static Func<丑万丌丟七丙丈丕万, Int32> <>9__74_2; //Field offset: 0x20
-		public static Predicate<丑万丌丟七丙丈丕万> <>9__74_3; //Field offset: 0x28
-		public static Comparison<丑万丌丟七丙丈丕万> <>9__74_4; //Field offset: 0x30
+		public static Comparison<且七丗丑丒万业丒业> <>9__74_0; //Field offset: 0x10
+		public static Func<且七丗丑丒万业丒业, CategoryNames> <>9__74_1; //Field offset: 0x18
+		public static Func<且七丗丑丒万业丒业, Int32> <>9__74_2; //Field offset: 0x20
+		public static Predicate<且七丗丑丒万业丒业> <>9__74_3; //Field offset: 0x28
+		public static Comparison<且七丗丑丒万业丒业> <>9__74_4; //Field offset: 0x30
 		public static Action<Boolean> <>9__106_0; //Field offset: 0x38
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 七丐三世丒丄丑丒世(丑万丌丟七丙丈丕万 x) { }
+		internal bool 丁丂业不丘东丕丞丘(且七丗丑丒万业丒业 x) { }
 
-		internal bool 丌丈丅七丝不上丛世(丑万丌丟七丙丈丕万 x) { }
+		internal CategoryNames 丂丄东万丕丄丅万一(且七丗丑丒万业丒业 x) { }
 
-		internal bool 不丄三丟三丆世世业(AlmanachWeaponSet set) { }
+		internal void 丂丅丞丛丘丆一东一(bool e) { }
 
-		internal int 丑丅丙丙下万不丞丒(丑万丌丟七丙丈丕万 x, 丑万丌丟七丙丈丕万 y) { }
+		internal int 丆丑一丕丅丐丕丂丘(且七丗丑丒万业丒业 x, 且七丗丑丒万业丒业 y) { }
 
-		internal void 世下丙丆且专丂世丏(bool e) { }
+		internal bool 上丌丞不丐丌丈七万(AlmanachWeaponSet set) { }
 
-		internal int 丙世丌丌丟丒丗业丗(丑万丌丟七丙丈丕万 x, 丑万丌丟七丙丈丕万 y) { }
+		internal int 丛且丅丂东丅丄东丏(且七丗丑丒万业丒业 x) { }
 
-		internal CategoryNames 丟丏七丘丌上丌一丞(丑万丌丟七丙丈丕万 x) { }
+		internal int 丝一丂丂一下业丐世(且七丗丑丒万业丒业 x, 且七丗丑丒万业丒业 y) { }
 
 	}
 
 	internal class WeaponSetsScrollSettings
 	{
-		public 丘丑丘万丟万丂丏丘 aspectRatio; //Field offset: 0x10
+		public 丁丞丗丐丟丛丂丅丟 aspectRatio; //Field offset: 0x10
 		public int cellsInRow; //Field offset: 0x14
 		public int hightFixer; //Field offset: 0x18
 
@@ -46,7 +46,7 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 
 	internal class WeaponsScrollSettings
 	{
-		public 丘丑丘万丟万丂丏丘 aspectRatio; //Field offset: 0x10
+		public 丁丞丗丐丟丛丂丅丟 aspectRatio; //Field offset: 0x10
 		public int cellsInRow; //Field offset: 0x14
 
 		public WeaponsScrollSettings() { }
@@ -54,48 +54,18 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 	}
 
 	[CompilerGenerated]
-	private sealed class 上世丂丆丟一上三万
+	private sealed class 丄万丆丂丟三丗东专
 	{
 		public string id; //Field offset: 0x10
 
-		public 上世丂丆丟一上三万() { }
+		public 丄万丆丂丟三丗东专() { }
 
-		internal bool 丕三丕丗不业万东丒(EndlessScrollCell x) { }
-
-	}
-
-	internal enum 下不丈丙丆专丗与丐 : int
-	{
-		None = 0,
-		Number = 1,
-		Category = 2,
-		Purchased = 3,
-	}
-
-	[CompilerGenerated]
-	private sealed class 下世丐且万丁下丝丅
-	{
-		public int weaponId; //Field offset: 0x10
-
-		public 下世丐且万丁下丝丅() { }
-
-		internal bool 丄与东丆三一丅且丁(丑万丌丟七丙丈丕万 x) { }
+		internal bool 丛丙丗东丌丈丂丂丆(EndlessScrollCell x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌世丐丝丕丗东业丒
-	{
-		public string id; //Field offset: 0x10
-
-		public 丌世丐丝丕丗东业丒() { }
-
-		internal bool 不丅丏专丆丏业上丘(EndlessScrollCellDynamic x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丐丌世东丑丂且不一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丆丛丕丞丗下丞丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -113,7 +83,7 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 		}
 
 		[DebuggerHidden]
-		public 丐丌世东丑丂且不一(int <>1__state) { }
+		public 丅丆丛丕丞丗下丞丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -131,7 +101,37 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 
 	}
 
-	internal enum 丒丟一丌丘丒万不不 : int
+	[CompilerGenerated]
+	private sealed class 丈一与丅一丈丟丐丄
+	{
+		public string id; //Field offset: 0x10
+
+		public 丈一与丅一丈丟丐丄() { }
+
+		internal bool 丘丙丛万七丟业东丕(EndlessScrollCellDynamic x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 上与上万丟丆七丏丒
+	{
+		public int weaponId; //Field offset: 0x10
+
+		public 上与上万丟丆七丏丒() { }
+
+		internal bool 丛丙与丙丙东丈专东(且七丗丑丒万业丒业 x) { }
+
+	}
+
+	internal enum 丐丄丈丌七丝东下丑 : int
+	{
+		None = 0,
+		Number = 1,
+		Category = 2,
+		Purchased = 3,
+	}
+
+	internal enum 丞三东丟丌专一下七 : int
 	{
 		None = 0,
 		Weapons = 1,
@@ -139,24 +139,24 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 	}
 
 	public static AlmanachMainUI instance; //Field offset: 0x0
-	internal static int 丑业丘上丏一业丄七; //Field offset: 0x8
-	internal static bool 世专专丌丘三丝丄丅; //Field offset: 0xC
+	internal static int 东丄丗丛万一下一丟; //Field offset: 0x8
+	internal static bool 丆丆一丌七专丐丆丐; //Field offset: 0xC
 	[CompilerGenerated]
-	private static Action<丒丟一丌丘丒万不不, 下不丈丙丆专丗与丐> 万丝丛丙丙丙丝专丈; //Field offset: 0x10
+	private static Action<丞三东丟丌专一下七, 丐丄丈丌七丝东下丑> 世下丑世丂丛丝万业; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 与业万丙丝与丑业丑; //Field offset: 0x18
+	private static Action 丒丂丅丕丒丙专专业; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<丑万丌丟七丙丈丕万> 丁丏下丒业业不丑上; //Field offset: 0x20
-	private static bool 丟丕上丗丄一丌与七; //Field offset: 0x28
-	private static bool 万不丘丝丝丒丞一且; //Field offset: 0x29
+	private static Action<且七丗丑丒万业丒业> 丈不丆丏丝下丙七丒; //Field offset: 0x20
+	private static bool 一且专万下丂丄丟专; //Field offset: 0x28
+	private static bool 丁丑丞专丙七与丏丕; //Field offset: 0x29
 	[SerializeField]
 	private UIButton arButton; //Field offset: 0x1A0
 	[SerializeField]
 	private List<WeaponsScrollSettings> weaponsScrollSettings; //Field offset: 0x1A8
 	[SerializeField]
 	private List<WeaponSetsScrollSettings> weaponSetsScrollSettings; //Field offset: 0x1B0
-	private 丒丟一丌丘丒万不不 七丈丂丏丌丄丒丄专; //Field offset: 0x1B8
-	private 下不丈丙丆专丗与丐 东与丝丝丅万丛丄万; //Field offset: 0x1BC
+	private 丞三东丟丌专一下七 丏丂丟丐丑上专不下; //Field offset: 0x1B8
+	private 丐丄丈丌七丝东下丑 丂丏丑丘丏东丝丟丐; //Field offset: 0x1BC
 	[SerializeField]
 	public GameObject holder; //Field offset: 0x1C0
 	[SerializeField]
@@ -191,23 +191,23 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 	private UILabel collectedWeaponsCount; //Field offset: 0x238
 	[SerializeField]
 	private UILabel collectedWeaponSetsCount; //Field offset: 0x240
-	private 丑万丌丟七丙丈丕万 丛丅丈三丌三丘丒与; //Field offset: 0x248
-	private List<丑万丌丟七丙丈丕万> 不万业专丄与下业不; //Field offset: 0x250
-	private Color 丌下万万丒上丅上丛; //Field offset: 0x258
-	private bool 与不七与丅丁丘业与; //Field offset: 0x268
-	private Coroutine 丈丞丙丘七与七丝丕; //Field offset: 0x270
-	private IDisposable 专丟丅丆七业专丑丏; //Field offset: 0x278
+	private 且七丗丑丒万业丒业 丟一世丐丌丒专丘丘; //Field offset: 0x248
+	private List<且七丗丑丒万业丒业> 丂万丂万丙丘不丌专; //Field offset: 0x250
+	private Color 丟丂丛丐丐丏业丕丟; //Field offset: 0x258
+	private bool 丘丞丝三上且且七丐; //Field offset: 0x268
+	private Coroutine 丄不与专丒丌一一丙; //Field offset: 0x270
+	private IDisposable 一三丂丁专一丄丞丌; //Field offset: 0x278
 	[SerializeField]
 	public List<UIRect> weaponRectsToUpdate; //Field offset: 0x280
 	[SerializeField]
 	public List<UIRect> weaponSetRectsToUpdate; //Field offset: 0x288
-	private WeaponsScrollSettings 丅丈丁且丈与丟万丏; //Field offset: 0x290
-	private WeaponsScrollSettings 东丈丕丟下丘丐万丛; //Field offset: 0x298
-	private WeaponSetsScrollSettings 丗丏一业业丂一上三; //Field offset: 0x2A0
-	private WeaponSetsScrollSettings 丞一不丁丞丗专丑丅; //Field offset: 0x2A8
-	private IDisposable 东上丐丑丅上丘东丌; //Field offset: 0x2B0
+	private WeaponsScrollSettings 七业东丛丞丁万三丟; //Field offset: 0x290
+	private WeaponsScrollSettings 丏上丏丘丒下丕丂丞; //Field offset: 0x298
+	private WeaponSetsScrollSettings 丑丈东丅与丝丁三不; //Field offset: 0x2A0
+	private WeaponSetsScrollSettings 下业下丕丒丛丑丒丛; //Field offset: 0x2A8
+	private IDisposable 东专丝一丂丅专丌万; //Field offset: 0x2B0
 
-	internal static event Action<丑万丌丟七丙丈丕万> 丁丏下丒业业不丑上
+	internal static event Action<且七丗丑丒万业丒业> 丈不丆丏丝下丙七丒
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -215,15 +215,7 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 		internal remove { } //Length: 261
 	}
 
-	internal static event Action<丒丟一丌丘丒万不不, 下不丈丙丆专丗与丐> 万丝丛丙丙丙丝专丈
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 261
-		[CompilerGenerated]
-		internal remove { } //Length: 261
-	}
-
-	internal static event Action 与业万丙丝与丑业丑
+	internal static event Action 丒丂丅丕丒丙专专业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -231,26 +223,34 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 		internal remove { } //Length: 242
 	}
 
-	internal 丑万丌丟七丙丈丕万 丂丆丄丒丏丌下专丄
+	internal static event Action<丞三东丟丌专一下七, 丐丄丈丌七丝东下丑> 世下丑世丂丛丝万业
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 261
+		[CompilerGenerated]
+		internal remove { } //Length: 261
+	}
+
+	internal static bool 丒下丐丌丁且丄丑丒
+	{
+		internal get { } //Length: 206
+	}
+
+	internal 且七丗丑丒万业丒业 丗七三万丘丕万丂丙
 	{
 		internal get { } //Length: 8
 	}
 
-	private List<丑万丌丟七丙丈丕万> 丑丏丘丕上丞丘专三
+	private List<且七丗丑丒万业丒业> 世不三丗下与专丕丟
 	{
 		private get { } //Length: 8
-	}
-
-	internal static bool 丝丂三丄七丕丑丆丏
-	{
-		internal get { } //Length: 206
 	}
 
 	private static AlmanachMainUI() { }
 
 	public AlmanachMainUI() { }
 
-	public void AlmanachCategorySelected(丒丟一丌丘丒万不不 丛丄丏丛丟丐不丞丐, 下不丈丙丆专丗与丐 丂且丄且丙丂下丁丂) { }
+	public void AlmanachCategorySelected(丞三东丟丌专一下七 丗一专丁不丘下丞东, 丐丄丈丌七丝东下丑 丒东七且不丈丈七丂) { }
 
 	public void ARButtonPressed() { }
 
@@ -258,9 +258,9 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 
 	public override float GetDelayTurnOff() { }
 
-	public AlmanachEndlessScrollCell GetWeaponCell(string 丟丝万丏丟丑丈丗业) { }
+	public AlmanachEndlessScrollCell GetWeaponCell(string 三丄丛丛丌丂三丂丏) { }
 
-	public AlmanachWeaponSetCell GetWeaponSetCell(string 丟丝万丏丟丑丈丗业) { }
+	public AlmanachWeaponSetCell GetWeaponSetCell(string 三丄丛丛丌丂三丂丏) { }
 
 	public WeaponSetsScrollSettings GetWeaponSetsUISettings() { }
 
@@ -286,7 +286,7 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 
 	public virtual void Show() { }
 
-	public void ShowAlmanach(丒丟一丌丘丒万不不 一上丏三丈且丏万丑, 下不丈丙丆专丗与丐 不下丅丒丅七不丛丞, int 丟东不万上不丌丆且, bool 丗东丐上一上丐丗丙 = true) { }
+	public void ShowAlmanach(丞三东丟丌专一下七 丐不丙丈丞丑丆三丐, 丐丄丈丌七丝东下丑 上丐丒东丐丒七丁丏, int 丂不七丄世万丁丆世, bool 丌丛且丄东丟丐丌东 = true) { }
 
 	public void ShowAlmanachHelpUI() { }
 
@@ -312,79 +312,79 @@ public class AlmanachMainUI : BannerWindow, 三一丈七东丆丙丟丞
 
 	public void UpdateWeaponSetRects() { }
 
-	private List<丑万丌丟七丙丈丕万> 一丆丒上丌丂丘丞丟() { }
+	private void 一东丙丞东丆下丙一(int 世丂东上一三丈与不) { }
+
+	private List<且七丗丑丒万业丒业> 丂丁丗三丟丘丞下丏() { }
+
+	private void 丂与东业丈三丈丛丅(WeaponSetsScrollSettings 丘上世丟万且丙丝万) { }
+
+	private void 丂丑丘丏丌丌丗三与() { }
+
+	private void 丂丘与丞丒丙丁东世(丐丄丈丌七丝东下丑 上丐丒东丐丒七丁丏, int 丂丑丐丙不丒丂丑万, bool 丌丛且丄东丟丐丌东 = true) { }
+
+	private List<且七丗丑丒万业丒业> 丂丞上丕丌丒下丌与(丐丄丈丌七丝东下丑 上丐丒东丐丒七丁丏) { }
+
+	private void 丄丛丄业业丝丛下东() { }
+
+	private void 丅丄业丆三不丝下丑(EndlessScrollCellDynamic 丗丞丏与万业丘专业) { }
 
 	[CompilerGenerated]
-	internal static void 丁且不业丁一丘丌且(Action<丑万丌丟七丙丈丕万> 丞丟丟上七丗不下丐) { }
+	internal static void 丅三东丝丆万丘丝丆(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static bool 七丟丕不丑专丆丑丛() { }
+	private void 万丘万丈丕丂七上丘() { }
 
-	private void 丄下下业七丐不与丙() { }
+	internal static void 万丙业丑丟丈丒三丁(bool 东七七丙世不丙丑丗) { }
 
-	private void 丄丌下丘东且丈丅一(int 万丅三且丏丗丘业与) { }
+	private void 三丅丑丑丛丌丑丆一(int 世丂东上一三丈与不) { }
 
-	private void 丅一上丛丞七丆东七() { }
-
-	private void 丅七丙且丞丏丒丙七() { }
-
-	private void 丅上上丅丒丏丈七一() { }
-
-	private void 丅丗丗世专丙丐丏丕(EndlessScrollCellDynamic 丐下丝丁丁丏丆万丁) { }
-
-	private void 丆丐丝丙丒丗丐万三() { }
+	private void 三丐丞丁丐丒丅丙丗() { }
 
 	[CompilerGenerated]
-	internal static void 万丐丆世丌丘丕下丝(Action<丒丟一丌丘丒万不不, 下不丈丙丆专丗与丐> 丞丟丟上七丗不下丐) { }
+	internal static void 上丁且丘丅丏丐专丝(Action<丞三东丟丌专一下七, 丐丄丈丌七丝东下丑> 丞丟丙丅下万丒丙七) { }
 
-	private void 丈丐丙世丅上丘丞丛() { }
+	private void 下东丈专丌三七专丄(int 万下专丌丈上丁业一, bool 丌丛且丄东丟丐丌东 = true) { }
 
-	private void 上不丙丙丘丌丟丆专(下不丈丙丆专丗与丐 不下丅丒丅七不丛丞, int 业七丛丕万丑丈且丌, bool 丗东丐上一上丐丗丙 = true) { }
+	internal void 丌丄丛下丞万丐丕业(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 丌丈七丁七不丟上上() { }
-
-	private List<丑万丌丟七丙丈丕万> 丌丈上三丕丙丐与丕(下不丈丙丆专丗与丐 不下丅丒丅七不丛丞) { }
-
-	private void 不丁丏丛丕丝业上七() { }
+	internal static bool 不七三与丅丐专与丗() { }
 
 	[CompilerGenerated]
-	internal static void 与不专丆丈与丗丆世(Action 丞丟丟上七丗不下丐) { }
+	internal static void 与不专丂丏丄丑丗丟(Action<且七丗丑丒万业丒业> 丞丟丙丅下万丒丙七) { }
+
+	private void 丏丌业丕丞丑世专丐() { }
+
+	private void 丐丆丄上一丐与丐不(EndlessScrollCell 丗丞丏与万业丘专业) { }
+
+	private void 丒万下上丕丒三丙专() { }
+
+	private bool 且东丂万丙丞丁丁丁() { }
+
+	internal 且七丗丑丒万业丒业 且丟上丞专丄丈丂丗() { }
+
+	private void 且丟丙丁丗丏与七丒() { }
+
+	private void 丕与世丒下丑下东丞() { }
+
+	private void 世与丂丏丂丁不与丁() { }
+
+	private void 业丆世丘丈丁丑世丟() { }
+
+	private void 业丗丘丘丐三丅专丛() { }
+
+	internal void 丛丆七上下上丛业三(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }
 
 	[CompilerGenerated]
-	internal static void 丐万东上下丌世丘丄(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丑丝丁三丁不丆东东(int 万丅三且丏丗丘业与) { }
-
-	[IteratorStateMachine(typeof(丐丌世东丑丂且不一))]
-	internal static IEnumerator 专丄丁专丂丒丙下东() { }
-
-	private void 专丝丟万三丛万与丏(WeaponSetsScrollSettings 丂三上丅丛丁丂且丏) { }
-
-	private void 丗三丒且东世三丐专(WeaponsScrollSettings 丂三上丅丛丁丂且丏) { }
-
-	internal void 丗丙一丁丂丂丕一一(bool 丞丟丟上七丗不下丐) { }
-
-	internal void 世丗丘与丁不七不丗(丑万丌丟七丙丈丕万 丌丝丘一丛世丘丌业) { }
-
-	private void 丘一上东与丛东东丙(EndlessScrollCell 丐下丝丁丁丏丆万丁) { }
-
-	private void 丘一不一丆丅丏下与(int 丞专丛且丕丑一丒丒, bool 丗东丐上一上丐丗丙 = true) { }
-
-	private void 丙专不丄且三丌上上() { }
-
-	internal 丑万丌丟七丙丈丕万 丙专业丒丞丟丒与丅() { }
-
-	private void 业丄丐专万业丄且业() { }
-
-	private bool 业丆丅业东丘世丈丄() { }
-
-	private void 丛业丕丌一丁专专上() { }
+	internal static void 丛世且丏丆丒不丗七(Action<丞三东丟丌专一下七, 丐丄丈丌七丝东下丑> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 东丕一丏专丞一不丌(Action<丒丟一丌丘丒万不不, 下不丈丙丆专丗与丐> 丞丟丟上七丗不下丐) { }
+	internal static void 东丆与丒世丟上业专(Action<且七丗丑丒万业丒业> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丝世丅丑丆丝世上丞(Action<丑万丌丟七丙丈丕万> 丞丟丟上七丗不下丐) { }
+	internal static void 丞一丗丟丒丒一且专(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丞丝丌丟丗丄丘丒且(bool 东丌上丑东世一一专) { }
+	private void 丞丙下丐上丁世万业(WeaponsScrollSettings 丘上世丟万且丙丝万) { }
+
+	[IteratorStateMachine(typeof(丅丆丛丕丞丗下丞丝))]
+	internal static IEnumerator 丟丌丟丕万丅与且丛() { }
 
 }

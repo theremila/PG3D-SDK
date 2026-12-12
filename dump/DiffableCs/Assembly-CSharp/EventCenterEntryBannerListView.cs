@@ -6,29 +6,40 @@ internal sealed class EventCenterEntryBannerListView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<三丆丅世丟丗丁丕丁, 丅丘业万丄丆丟丘专> <>9__14_0; //Field offset: 0x8
+		public static Func<丁丂丌世丆丆丞专丈, 一丑丆丄与丗丏且丕> <>9__14_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal 丅丘业万丄丆丟丘专 丄东上丑下丅丗丕丆(三丆丅世丟丗丁丕丁 e) { }
+		internal 一丑丆丄与丗丏且丕 丅丅一丕万丗丐丘一(丁丂丌世丆丆丞专丈 e) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万七上丂丝丑丄丂下
+	private sealed class 七一万不丁丐与丕三
 	{
-		public 专丟丝且丅东丈一丂 monitor; //Field offset: 0x10
+		public GameObject centerd; //Field offset: 0x10
 
-		public 万七上丂丝丑丄丂下() { }
+		public 七一万不丁丐与丕三() { }
 
-		internal bool 丈丘丗丗丆丙丗丆丌(丅丘业万丄丆丟丘专 e) { }
+		internal bool 丆上三丌丙丆丈且丗(EventCenterEntryBaseView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 不专丆下专丑丏丂丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐万专丄东丁下三丆
+	{
+		public 丝丁丐世上丟下丁丙 monitor; //Field offset: 0x10
+
+		public 丐万专丄东丁下三丆() { }
+
+		internal bool 且下丐丕丁丙一丛丝(一丑丆丄与丗丏且丕 e) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 世专丅丗丕丞七丕专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -47,7 +58,7 @@ internal sealed class EventCenterEntryBannerListView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不专丆下专丑丏丂丕(int <>1__state) { }
+		public 世专丅丗丕丞七丕专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -66,18 +77,7 @@ internal sealed class EventCenterEntryBannerListView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丙丆东丏专丐不不
-	{
-		public GameObject centerd; //Field offset: 0x10
-
-		public 丏丙丆东丏专丐不不() { }
-
-		internal bool 丞三丗与七丟丈东且(EventCenterEntryBaseView x) { }
-
-	}
-
-	[CompilerGenerated]
-	private Action 上丈丆丟丆东丈丑丄; //Field offset: 0x50
+	private Action 万不业丞不一丟不丙; //Field offset: 0x50
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x58
 	[SerializeField]
@@ -90,11 +90,11 @@ internal sealed class EventCenterEntryBannerListView : PGBehaviour
 	private EventCenterEntryListView entryListView; //Field offset: 0x78
 	[SerializeField]
 	private EventCenterEntryBannerDotList entryDotList; //Field offset: 0x80
-	private EventCenterEntryBaseView 上专丄丑七丑丝丗一; //Field offset: 0x88
-	private float 丗丙上丒东万万三一; //Field offset: 0x90
-	private Coroutine 丏丌东丏东上专丐丑; //Field offset: 0x98
+	private EventCenterEntryBaseView 业上丙丙丝不上上丄; //Field offset: 0x88
+	private float 专且丒专三万不三丞; //Field offset: 0x90
+	private Coroutine 丈且丂专且不世丕一; //Field offset: 0x98
 
-	internal event Action 上丈丆丟丆东丈丑丄
+	internal event Action 万不业丞不一丟不丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -108,27 +108,27 @@ internal sealed class EventCenterEntryBannerListView : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(不专丆下专丑丏丂丕))]
-	private IEnumerator 丅丟丗丕丅丙丁丐丝() { }
+	[CompilerGenerated]
+	internal void 七丗丕丁丌丒上业世(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 万丟七丕丕七与业上() { }
+	[IteratorStateMachine(typeof(世专丅丗丕丞七丕专))]
+	private IEnumerator 上丘丐一丘丞丝丞丏() { }
+
+	private void 丐丐丄丑丟世丈七丅() { }
+
+	private void 丑下丙丕丗世不上与(丝丁丐世上丟下丁丙 丅丒丅丆上不丄与万) { }
+
+	private void 丑世丝丏丛丞丝与万(GameObject 丅丝不丑丌丌丙不业) { }
 
 	[CompilerGenerated]
-	internal void 丈丅世三丑万专丞丄(Action 丞丟丟上七丗不下丐) { }
+	internal void 丒丆专丝丗丙丒丝丄(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 下专与丒与专丐业丁(专丟丝且丅东丈一丂 丝丆丒丝丁丕七三专) { }
+	private void 丗丝丞与不七万丒且() { }
 
-	private void 丌丞丘丄丕丝丈与丂(GameObject 丞不不丘丂丌七业万) { }
+	internal void 世丅专与且万丌丗七(List<丁丂丌世丆丆丞专丈> 丝丞下丗丅丈且专丆 = null) { }
 
-	internal void 不世专丆且丐一一七() { }
+	private void 业丈丅七丁三万万丈(bool 上丝上丏丟丑万丘丂) { }
 
-	private void 丕丈丘上丘东丝丑上(bool 丏不七丁丑丞东丁下) { }
-
-	[CompilerGenerated]
-	internal void 丕不三三东万丘下丙(Action 丞丟丟上七丗不下丐) { }
-
-	internal void 丙一丈丞上万丑业丝(List<三丆丅世丟丗丁丕丁> 丈不丁不丂丝丌丄万 = null) { }
-
-	private void 业丙一丗丙丒与不且() { }
+	internal void 丟丁丒丙丄丘万万丟() { }
 
 }

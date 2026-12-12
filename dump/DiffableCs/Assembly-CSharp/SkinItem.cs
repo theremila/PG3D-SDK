@@ -2,7 +2,7 @@
 
 public class SkinItem : ScriptableObject
 {
-	internal enum 不丂丁丁丕丞丝一下 : int
+	internal enum 丏丌丄业一不丝丕丆 : int
 	{
 		SkinsCategoryMale = 1100,
 		SkinsCategoryFamele = 1200,
@@ -15,7 +15,7 @@ public class SkinItem : ScriptableObject
 	public int price; //Field offset: 0x20
 	public string currency; //Field offset: 0x28
 	public string localizeKey; //Field offset: 0x30
-	public 不丂丁丁丕丞丝一下 category; //Field offset: 0x38
+	public 丏丌丄业一不丝丕丆 category; //Field offset: 0x38
 	public RatingLeague currentLeague; //Field offset: 0x3C
 
 	public SkinItem() { }

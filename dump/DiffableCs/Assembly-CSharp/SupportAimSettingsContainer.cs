@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [CreateAssetMenu(fileName = "FortniteAutoAimSettings", menuName = "Presets/Settings/FortniteAutoAimSettings")]
-public class SupportAimSettingsContainer : ScriptableObject, 丆丂丅不世丌丝丂丗
+public class SupportAimSettingsContainer : ScriptableObject, 丈丘丙丈丛丅万七丏
 {
 	internal class SupportAimSharedSettingsContainer
 	{

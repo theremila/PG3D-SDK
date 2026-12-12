@@ -5,12 +5,12 @@ internal class ModuleContextCluesAddGadget : ModuleContextCluesBase
 
 	public ModuleContextCluesAddGadget() { }
 
-	internal virtual string 丁丂万业业丑七丌丌() { }
+	internal virtual void 上丗丐丏丘三东东七() { }
 
-	private void 七与丂与丐专七丁三(ModuleGadgetRecord 丟丏丗丕专丘丐丞丛, ModuleGadgetRecord 丛下七丏丕丒丟丑丁) { }
+	private void 专业丁丞丆丐东丅丒(ModuleGadgetRecord 丐丝专世丘丌丗丝东, ModuleGadgetRecord 丞一丞丏丄丌丄丟东) { }
 
-	internal virtual void 世丗丞三下不丑东丑() { }
+	internal virtual void 丗丟丙世专丙上丗丟() { }
 
-	internal virtual void 丛丝丞丗丅丟丝下且() { }
+	internal virtual string 丛丂丏不丄丗丐丗三() { }
 
 }

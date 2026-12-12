@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "field"sv, "_incompleteState"sv, "private GameObject _incompleteState; //Field offset: 0x18"sv, "[SerializeField]"sv, 10, 24},
     {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "field"sv, "_completeState"sv, "private GameObject _completeState; //Field offset: 0x20"sv, "[SerializeField]"sv, 12, 32},
     {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "method"sv, "ProgressCompleteIndicator"sv, "public ProgressCompleteIndicator() { }"sv, ""sv, 14, -1},
-    {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "public void 丙一丈丞上万丑业丝(Texture 丅东不丄与丕丗一丌, bool 上三且七丆丌丐专东) { }"sv, ""sv, 16, -1},
+    {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "method"sv, "世丅专与且万丌丗七"sv, "public void 世丅专与且万丌丗七(Texture 丈丐丑业丘东丆不丒, bool 万丞丛业丁丟与丘丈) { }"sv, ""sv, 16, -1},
     {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "field"sv, "_indicators"sv, "private List<ProgressCompleteIndicator> _indicators; //Field offset: 0x70"sv, "[SerializeField]"sv, 21, 112},
     {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "method"sv, "TemplateEventViewComponentProgressesCompleteIndicator"sv, "public TemplateEventViewComponentProgressesCompleteIndicator() { }"sv, ""sv, 23, -1},
-    {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 25, -1},
+    {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 25, -1},
 }};
 }

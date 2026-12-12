@@ -2,19 +2,19 @@
 
 internal sealed class FortFieldTurretPlatform : PGBehaviour
 {
-	private Material 与丅丙丁业丟丄东不; //Field offset: 0x50
-	private bool 且丒丄丂丄丞丛丛丞; //Field offset: 0x58
-	private Color 与丆丂丐业且万丒丒; //Field offset: 0x5C
-	private Color 七且丑丐丂丄丅专丂; //Field offset: 0x6C
-	private float 丁丕丘世丐专世丁三; //Field offset: 0x7C
+	private Material 丙丂丐丏丆丝丟丏与; //Field offset: 0x50
+	private bool 丄丕丐且不与与世丄; //Field offset: 0x58
+	private Color 丑丆丅丕下丁丆丗与; //Field offset: 0x5C
+	private Color 丈丟上丟专丌丘丝丞; //Field offset: 0x6C
+	private float 万丌不丏丟与不丐丞; //Field offset: 0x7C
 	[SerializeField]
 	private float maxTime; //Field offset: 0x80
-	private bool 丗丛东且世丟丗下东; //Field offset: 0x84
-	private string 一丌丝业丆丟世丁东; //Field offset: 0x88
-	private string 专丐一丛与丙丄丏丆; //Field offset: 0x90
+	private bool 丑丅与七丕丂丏丁丕; //Field offset: 0x84
+	private string 专丝与丟七丙丌丘不; //Field offset: 0x88
+	private string 丛万丈丂一丞丞丁丈; //Field offset: 0x90
 	[SerializeField]
 	private Color colorForWallHack; //Field offset: 0x98
-	private float 七世三丗丙丁丌丙三; //Field offset: 0xA8
+	private float 丟丙丆丈丅不东丟且; //Field offset: 0xA8
 
 	public FortFieldTurretPlatform() { }
 
@@ -22,8 +22,8 @@ internal sealed class FortFieldTurretPlatform : PGBehaviour
 
 	private void Update() { }
 
-	internal void 不丂业丗不丟丏丂丝() { }
+	internal void 上万下下丗丐且丆丏() { }
 
-	internal void 丘丈丑七丞丒东丏丒(float 七世三丗丙丁丌丙三, float 万专丝丒丙上世丕不) { }
+	internal void 丗丂丗不丘东专专丂(float 丟丙丆丈丅不东丟且, float 业上丕丒丝丘且业与) { }
 
 }

@@ -2,7 +2,7 @@
 
 public class AnimationTuner : MonoBehaviour
 {
-	private float 丄专丄世与与丆丏丙; //Field offset: 0x20
+	private float 丘丗丙上且三丒丏丛; //Field offset: 0x20
 	public float maxTime; //Field offset: 0x24
 	[Header("Диапазон случайного времени проигрывания анимации")]
 	public float minTime; //Field offset: 0x28

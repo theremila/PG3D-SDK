@@ -13,9 +13,9 @@ public class ProgressInfoWindow : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 不丅丄万丁且七丘丆(UITweener x) { }
+		internal void 丄上丈且丟丒丑丅丝(UITweener x) { }
 
-		internal void 丐丕上专丅丙丑丌专(UITweener x) { }
+		internal void 丙专且丈丘上万丁丕(UITweener x) { }
 
 	}
 
@@ -27,10 +27,10 @@ public class ProgressInfoWindow : MonoBehaviour
 	private UIScrollView _scroll; //Field offset: 0x30
 	[SerializeField]
 	private WidgetLayout _buttonsWidgetLayout; //Field offset: 0x38
-	private IDisposable 丗丙七丁丆下丄万丅; //Field offset: 0x40
-	private string 丞业丛丗丗丑丗不丏; //Field offset: 0x48
+	private IDisposable 丅丑业万丈业丆下丏; //Field offset: 0x40
+	private string 东上丟业丗与丟丞且; //Field offset: 0x48
 
-	private bool 业与丌一丟不七丁丘
+	private bool 万丌丟丞七三丈丏业
 	{
 		private get { } //Length: 85
 	}
@@ -45,12 +45,12 @@ public class ProgressInfoWindow : MonoBehaviour
 
 	public void U_Hide() { }
 
-	internal static void 丏丙不丆丒业业丗丑() { }
+	private bool 丅下丒专东东上丒三() { }
 
-	internal static void 丗丈丕丁东业丝与丗() { }
+	internal static void 三上丄丆专丂丘丗丞() { }
 
-	private void 东丆业万丅与专不丕() { }
+	private void 与下上丐丁上七不三() { }
 
-	private bool 丝丞三丄丐不丞专丘() { }
+	internal static void 丒丈下丈丑丏且丙丄() { }
 
 }

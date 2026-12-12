@@ -2,12 +2,12 @@
 
 public sealed class DamageTakesRotator : MonoBehaviour
 {
-	private Transform 三上丁丗丒上七丏丗; //Field offset: 0x20
+	private Transform 丐世上丕万丝上丐世; //Field offset: 0x20
 	public InGameGUI inGameGUI; //Field offset: 0x28
-	private bool 丑丂七东三三丛丕丆; //Field offset: 0x30
-	private GameObject 丗丏丐丁丏丟丈东万; //Field offset: 0x38
+	private bool 丟丙丂丈丒丗下上丟; //Field offset: 0x30
+	private GameObject 丛丘丄一丄专东三下; //Field offset: 0x38
 
-	private GameObject 业下丁一不东丙丈丛
+	private GameObject 丗丄万丄丐丙丐丙丟
 	{
 		private get { } //Length: 238
 	}
@@ -18,8 +18,8 @@ public sealed class DamageTakesRotator : MonoBehaviour
 
 	private void Update() { }
 
-	private void 三丛业一不丐且专七() { }
+	private void 七丌丗丘丞丝丕丑世() { }
 
-	private GameObject 丙与七不七丅三丐丌() { }
+	private GameObject 上丄专丞东丙丑丌丑() { }
 
 }

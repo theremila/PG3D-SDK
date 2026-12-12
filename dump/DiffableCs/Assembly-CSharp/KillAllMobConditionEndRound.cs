@@ -2,18 +2,18 @@
 
 internal sealed class KillAllMobConditionEndRound : BaseConditionEndRound
 {
-	private int 七不与不不丑丕不丟; //Field offset: 0x30
+	private int 丁世万丟丛世丙丏丞; //Field offset: 0x30
 
 	public KillAllMobConditionEndRound() { }
 
 	private void OnDestroy() { }
 
-	internal virtual void 不丆与丅丟丑七下丝(Object[] 一万丒下丑丕丗丙丙) { }
+	internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }
 
-	private void 丑丗一专丗丘业丆丄(BaseBot 丛丌丆丗三丑丆下东) { }
+	internal virtual void 三丛丑丈丘世专丈下() { }
 
-	internal virtual void 且不丆丒丑一丑下丞() { }
+	private void 丛丏与丟丁七丐东丙(BaseBot 丗上丟丙丏且七丒万) { }
 
-	internal virtual void 丘且专与丑丐丗业丏() { }
+	internal virtual void 丝丝丙万一丏丛丁世() { }
 
 }

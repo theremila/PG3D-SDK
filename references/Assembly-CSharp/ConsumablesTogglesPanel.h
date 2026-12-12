@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ConsumablesTogglesPanel"sv, "field"sv, "aidConsumableToggle"sv, "internal ConsumablesToggle aidConsumableToggle; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"ConsumablesTogglesPanel"sv, "field"sv, "armorPlateConsumableToggle"sv, "internal ConsumablesToggle armorPlateConsumableToggle; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"ConsumablesTogglesPanel"sv, "method"sv, "ConsumablesTogglesPanel"sv, "public ConsumablesTogglesPanel() { }"sv, ""sv, 11, -1},
-    {"ConsumablesTogglesPanel"sv, "method"sv, "上丕丄万丄丒丙丒丙"sv, "internal void 上丕丄万丄丒丙丒丙() { }"sv, ""sv, 13, -1},
-    {"ConsumablesTogglesPanel"sv, "method"sv, "不丙丗一丈丏丐上专"sv, "private void 不丙丗一丈丏丐上专(bool 专丂丘与下丕专一东) { }"sv, ""sv, 15, -1},
+    {"ConsumablesTogglesPanel"sv, "method"sv, "一丈七业三丕丑不丘"sv, "internal void 一丈七业三丕丑不丘() { }"sv, ""sv, 13, -1},
+    {"ConsumablesTogglesPanel"sv, "method"sv, "丂世丞丂丌丗万丗且"sv, "private void 丂世丞丂丌丗万丗且(bool 上丈丂丒丒丆丑丝东) { }"sv, ""sv, 15, -1},
 }};
 }

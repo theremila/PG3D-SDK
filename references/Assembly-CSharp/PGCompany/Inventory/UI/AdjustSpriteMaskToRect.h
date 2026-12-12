@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.Inventory.UI.AdjustSpriteMaskToRect"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
     {"PGCompany.Inventory.UI.AdjustSpriteMaskToRect"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 20, -1},
     {"PGCompany.Inventory.UI.AdjustSpriteMaskToRect"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 22, -1},
-    {"PGCompany.Inventory.UI.AdjustSpriteMaskToRect"sv, "method"sv, "丙三丟丛丁丑丐丂不"sv, "private void 丙三丟丛丁丑丐丂不() { }"sv, ""sv, 24, -1},
+    {"PGCompany.Inventory.UI.AdjustSpriteMaskToRect"sv, "method"sv, "丘世世丂世上丛且丆"sv, "private void 丘世世丂世上丛且丆() { }"sv, ""sv, 24, -1},
 }};
 }

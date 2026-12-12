@@ -3,46 +3,7 @@
 internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 一不丛丌丘不丐七丂 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public float time; //Field offset: 0x20
-		public InGameGUIPart_PumpkinHunting <>4__this; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 一不丛丌丘不丐七丂(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 七东丏丏三业丟三丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丑丝丑丌东与与不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -62,7 +23,46 @@ internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 七东丏丏三业丟三丙(int <>1__state) { }
+		public 一丑丝丑丌东与与不(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丟不与丞下丆丅丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public float time; //Field offset: 0x20
+		public InGameGUIPart_PumpkinHunting <>4__this; //Field offset: 0x28
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丙丟不与丞下丆丅丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -102,14 +102,14 @@ internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 	private AudioClip _countdownSound; //Field offset: 0x70
 	[SerializeField]
 	private AudioClip _startMatchSound; //Field offset: 0x78
-	private bool 丕丙丈丞丙丗丛丟丌; //Field offset: 0x80
-	private int 三不东丙丞丟丄万丑; //Field offset: 0x84
-	private Coroutine 丒丂下丅三专上业七; //Field offset: 0x88
-	private Color 丘三上不丕丘丞丐丅; //Field offset: 0x90
-	private Color 世丗专丈丛丁丂丟上; //Field offset: 0xA0
-	private bool 丛世丌丈东丙七丞丈; //Field offset: 0xB0
+	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x80
+	private int 丞与丁万丐三丏丕丞; //Field offset: 0x84
+	private Coroutine 上丟专丗丗三万丈丌; //Field offset: 0x88
+	private Color 丏丞专丄下业丙丞丙; //Field offset: 0x90
+	private Color 丛丟丆丛业丅东业丗; //Field offset: 0xA0
+	private bool 丄七上上丏丅丗丕与; //Field offset: 0xB0
 
-	internal PumpkinHuntingNotifications 世下丐丗三丈丈丟丕
+	internal PumpkinHuntingNotifications 一丏世七丐丐丂丅下
 	{
 		internal get { } //Length: 5
 	}
@@ -120,36 +120,36 @@ internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 
 	private void OnDestroy() { }
 
-	internal void 丁丑七丒丏与丞丄丑() { }
+	private void 丂丙丁丟与丝上丂世(int 丘丘丛丂丅丈丐业丕) { }
 
-	internal void 丆丙丑丗丏东下丙东() { }
+	[IteratorStateMachine(typeof(一丑丝丑丌东与与不))]
+	private IEnumerator 七丟且丝下丁丆丁丈(float 上丆丂丒丙丌七丒七) { }
 
-	internal PumpkinHuntingNotifications 万不东专丕丕丒丝丄() { }
+	internal void 三丗不丝东上丂丌丆() { }
 
-	private void 万丐丈专丟一专丈且(string 不业丝一丂丙丏丂丗, int 丏丟七东上上且丑且, int 专丁丕丕丏丞丁丂丂) { }
+	internal void 上上与丛专丏丒丆业() { }
 
-	internal void 丈丂丗丙丆丘万下三() { }
+	private void 上丗丐丏丘三东东七() { }
 
-	[IteratorStateMachine(typeof(七东丏丏三业丟三丙))]
-	private IEnumerator 上与业下丌世丑丐丑(float 东东丒丙丏丟上丘东) { }
+	private void 不丒七丙不且上下丕(int 丞丟丙丅下万丒丙七) { }
 
-	private void 下丕丒世丏与丆上丄(int 专丁丕丕丏丞丁丂丂) { }
+	internal void 丐丕丛丘与万上且丐() { }
 
-	private void 不丅上丞上东丛丒与(int 丞丟丟上七丗不下丐) { }
+	[IteratorStateMachine(typeof(丙丟不与丞下丆丅丆))]
+	internal IEnumerator 专丁丏不丈一不上丌(float 丏一丒上丛丝丏三丌) { }
 
-	internal void 不业丂与丏丌东东上() { }
+	private void 专丈上一下且丒丏业(string 丐世丘丙与丂三丅丄, int 一丏上丌丈丈丘万丁, int 丘丘丛丂丅丈丐业丕) { }
 
-	private void 丏七丂丘上丈丙丂七(int 丞丟丟上七丗不下丐) { }
+	private void 丗与丌丝下丕丙丒丕(int 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(一不丛丌丘不丐七丂))]
-	internal IEnumerator 丐丑丏丐上丐丕丞丈(float 与丒丘一丌不万万丘) { }
+	private void 丗丟丙世专丙上丗丟() { }
 
-	private void 丕丄万丆世丆七丈丗(BaseBot 万三丛丘丘丞丏丁丏) { }
+	internal PumpkinHuntingNotifications 丕万丛丑七一世丕丟() { }
 
-	private void 世丗丞三下不丑东丑() { }
+	private void 世丆丟世丑丆丅与下(int 丞丟丙丅下万丒丙七) { }
 
-	private void 丛丝丞丗丅丟丝下且() { }
+	internal void 丘丙上万东上丄下丟() { }
 
-	private void 丟丌下三丑且丈一三(int 丞丟丟上七丗不下丐) { }
+	private void 丟丄丁丂丆丟与丙专(BaseBot 丆三丞下丌丙丑丞丌) { }
 
 }

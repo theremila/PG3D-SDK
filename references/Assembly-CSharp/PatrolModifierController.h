@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PatrolModifierContro
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "PatrolModifierController"sv, "internal abstract class PatrolModifierController : PGBehaviour"sv, ""sv, 3, -1},
     {"PatrolModifierController"sv, "method"sv, "PatrolModifierController"sv, "protected PatrolModifierController() { }"sv, ""sv, 6, -1},
-    {"PatrolModifierController"sv, "method"sv, "万专丑不丅东东丘丄"sv, "internal abstract Vector3 万专丑不丅东东丘丄() { }"sv, ""sv, 8, -1},
-    {"PatrolModifierController"sv, "method"sv, "丛丌丒丄下丏丆丘丞"sv, "internal abstract void 丛丌丒丄下丏丆丘丞() { }"sv, ""sv, 10, -1},
-    {"PatrolModifierController"sv, "method"sv, "丝丈且丑丞丈七东丗"sv, "internal abstract bool 丝丈且丑丞丈七东丗(Vector3 丙丂丆丞丕丏丘丐丑) { }"sv, ""sv, 12, -1},
-    {"PatrolModifierController"sv, "method"sv, "丝世丅丕一上且丞丑"sv, "internal abstract bool 丝世丅丕一上且丞丑() { }"sv, ""sv, 14, -1},
+    {"PatrolModifierController"sv, "method"sv, "丁丒上下且丒丆三丈"sv, "internal abstract bool 丁丒上下且丒丆三丈(Vector3 丟丞丐丘万丘丟丒丅) { }"sv, ""sv, 8, -1},
+    {"PatrolModifierController"sv, "method"sv, "丅丙丒下世一一丙丏"sv, "internal abstract void 丅丙丒下世一一丙丏() { }"sv, ""sv, 10, -1},
+    {"PatrolModifierController"sv, "method"sv, "与一丟丂业丅丁丆专"sv, "internal abstract Vector3 与一丟丂业丅丁丆专() { }"sv, ""sv, 12, -1},
+    {"PatrolModifierController"sv, "method"sv, "丕丟丘丞专丅丆丘丈"sv, "internal abstract bool 丕丟丘丞专丅丆丘丈() { }"sv, ""sv, 14, -1},
 }};
 }

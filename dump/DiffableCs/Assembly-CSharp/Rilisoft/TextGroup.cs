@@ -4,26 +4,26 @@ namespace Rilisoft;
 public class TextGroup : MonoBehaviour
 {
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private List<UILabel> _labels; //Field offset: 0x20
 	[SerializeField]
 	private string _localizationKey; //Field offset: 0x28
 	[SerializeField]
 	private string _text; //Field offset: 0x30
 
-	public string 丁业且与世东丗丄丞
+	public string 一丝丁丅丕丗丑且丄
 	{
 		 get { } //Length: 5
 		 set { } //Length: 211
 	}
 
-	public string 丒丆丝东与不与且且
+	public string 七丞丝三与丘丞丒下
 	{
 		 get { } //Length: 5
 		 set { } //Length: 211
 	}
 
-	public string 且丁丑七丕世世丝丒
+	public string 世下且丘业不丂丗丆
 	{
 		 get { } //Length: 5
 		 set { } //Length: 211
@@ -39,21 +39,21 @@ public class TextGroup : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_LocalizationKey(string 丞丟丟上七丗不下丐) { }
+	public void set_LocalizationKey(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_Text(string 丞丟丟上七丗不下丐) { }
+	public void set_Text(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_TextTerm(string 丞丟丟上七丗不下丐) { }
+	public void set_TextTerm(string 丞丟丙丅下万丒丙七) { }
 
-	[CompilerGenerated]
-	private void 丈丟丅丅丒丅丕丕丘(UILabel 丅丛丝不且丛丞丄丑) { }
-
-	[CompilerGenerated]
-	private void 上七丏上丙一丙万丛(UILabel 丅丛丝不且丛丞丄丑) { }
-
-	private void 不不丟专丞且丈丆三() { }
+	private void 丄丒丘业世一丂丅丄() { }
 
 	[CompilerGenerated]
-	private void 专一七万丌丆丟丞丑(UILabel 丅丛丝不且丛丞丄丑) { }
+	private void 丐丈丙一丒万不三丄(UILabel 且专丂与下丑丆丅专) { }
+
+	[CompilerGenerated]
+	private void 且专丕业丛丝一丑丒(UILabel 且专丂与下丑丆丅专) { }
+
+	[CompilerGenerated]
+	private void 丞丌丏业丙与不丒与(UILabel 且专丂与下丑丆丅专) { }
 
 }

@@ -3,13 +3,13 @@
 internal sealed class SPViewComponentItemSetEffect : SPViewComponentBase
 {
 	[CompilerGenerated]
-	private sealed class 万上丑丄且一且三丘
+	private sealed class 丄上世丙一丝丟丗东
 	{
-		public 丌与丁丆丞丂下一丙 promotion; //Field offset: 0x10
+		public 丁万丟丒丒丕一丂丝 promotion; //Field offset: 0x10
 
-		public 万上丑丄且一且三丘() { }
+		public 丄上世丙一丝丟丗东() { }
 
-		internal bool 一丂丐丝业丛业丄丁(丂七丙丟丛东丄丑丑 it) { }
+		internal bool 与丗且丆东丈丏下三(上丕丂业丈丐七丆上 it) { }
 
 	}
 
@@ -28,6 +28,6 @@ internal sealed class SPViewComponentItemSetEffect : SPViewComponentBase
 
 	public SPViewComponentItemSetEffect() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 }

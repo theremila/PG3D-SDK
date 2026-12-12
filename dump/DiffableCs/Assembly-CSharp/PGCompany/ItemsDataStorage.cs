@@ -30,6 +30,6 @@ internal sealed class ItemsDataStorage : ScriptableObject
 
 	internal static ItemsDataStorage get_Instance() { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
 }

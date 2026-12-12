@@ -12,6 +12,6 @@ internal sealed class GameModeCell : PGBehaviour
 
 	private void Awake() { }
 
-	internal void 丙一丈丞上万丑业丝(业与东丞七丛万且丝 与下丝专丒上丅业丙) { }
+	internal void 世丅专与且万丌丗七(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑) { }
 
 }

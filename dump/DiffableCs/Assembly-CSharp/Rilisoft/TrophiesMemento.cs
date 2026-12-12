@@ -35,13 +35,13 @@ public struct TrophiesMemento : IEquatable<TrophiesMemento>
 		 get { } //Length: 4
 	}
 
-	public TrophiesMemento(int 丆丐丅世丘七世丝丅, int 万上三丙丟丗不丕下, int 且丏丌下丝丗三世丙) { }
+	public TrophiesMemento(int 丆业丌上丄丒丟东专, int 丌丌丏丟世丈丐丞丄, int 丅下丛不丞上丘丟丛) { }
 
-	public TrophiesMemento(int 丆丐丅世丘七世丝丅, int 万上三丙丟丗不丕下, int 且丏丌下丝丗三世丙, bool 不七专丂丒东丘且丆) { }
+	public TrophiesMemento(int 丆业丌上丄丒丟东专, int 丌丌丏丟世丈丐丞丄, int 丅下丛不丞上丘丟丛, bool 万丝万丅丘丒万丞且) { }
 
-	public override bool Equals(TrophiesMemento 东丙丘丘万七且专丗) { }
+	public override bool Equals(TrophiesMemento 丙丁不下下丅东丄三) { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 	public bool get_Conflicted() { }
 
@@ -57,6 +57,6 @@ public struct TrophiesMemento : IEquatable<TrophiesMemento>
 
 	public virtual string ToString() { }
 
-	internal static TrophiesMemento 丟丅丅不丟丝世丑丗(TrophiesMemento 万丟一专一下与下下, TrophiesMemento 业万丑东不丗丆下七) { }
+	internal static TrophiesMemento 下丆丂丘世世丗且丆(TrophiesMemento 丅丄丆且丑丕七丂丞, TrophiesMemento 七丅与东与丌与丌丒) { }
 
 }

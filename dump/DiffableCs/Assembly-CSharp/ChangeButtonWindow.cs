@@ -10,19 +10,19 @@ internal sealed class ChangeButtonWindow : PGBehaviour
 	private WidgetLayout layout; //Field offset: 0x60
 	[SerializeField]
 	private ScrollViewHelper scrollHelper; //Field offset: 0x68
-	private List<UILabel> 丄一丁万丁上世丄丈; //Field offset: 0x70
-	private List<UILabel> 丒丗世丄丕丛丑三丞; //Field offset: 0x78
+	private List<UILabel> 上丐丞丙丛业不东丑; //Field offset: 0x70
+	private List<UILabel> 丛与丒丝丆丕业丈世; //Field offset: 0x78
 
 	public ChangeButtonWindow() { }
 
-	internal void 上业万丘丆业丑丝丝(List<七丐世下丑丆丁丛丕> 上丈丈七丄丄丘上丏 = null, KeyMappingViewData 丗丛丈七丘与万丙丘 = null) { }
+	internal void 丂三丁丗丘丛与下丁(List<与万世下丒丙业丝丌> 丐丕丅丄三丐且丒丅 = null, KeyMappingViewData 下丌丆丟七丏万丙丁 = null) { }
 
-	private void 与上丌丞业丌万丌专(Dictionary<KeyMappingTabData, List`1<KeyActionData>> 丆丑丟丟丘三与丁丆) { }
+	internal void 丅三丏丂且丘丒丁丘() { }
 
-	internal void 丑且丂丆万世世丄丅() { }
+	private void 丆且不七丟丂丝丟丁(Dictionary<KeyMappingTabData, List`1<KeyActionData>> 且与三三东下东世不) { }
 
-	private void 专丛与丝七东丛不一() { }
+	private void 专丞丁东与专不丄丏() { }
 
-	internal void 丛丙上丏丄丑东丁丘(Dictionary<KeyMappingTabData, List`1<KeyActionData>> 丆丑丟丟丘三与丁丆) { }
+	internal void 丘丐七丁丝丆专丌丙(Dictionary<KeyMappingTabData, List`1<KeyActionData>> 且与三三东下东世不) { }
 
 }

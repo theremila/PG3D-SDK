@@ -11,13 +11,13 @@ internal sealed class LobbyItemDeactivator : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丌丗丑丂丏与丁与丙(上丗不丏业不丟丘丟 <p0>, bool <p1>) { }
+		internal void 丏丒丅丝丞丂不不专(丝丂万丈丕东七丄与 <p0>, bool <p1>) { }
 
 	}
 
-	internal static Action<上丗不丏业不丟丘丟, Boolean> 与业不与丄丂与丂与; //Field offset: 0x0
+	internal static Action<丝丂万丈丕东七丄与, Boolean> 一东专丅丛丒专不专; //Field offset: 0x0
 	[SerializeField]
-	private 上丗不丏业不丟丘丟 _place; //Field offset: 0x50
+	private 丝丂万丈丕东七丄与 _place; //Field offset: 0x50
 	[SerializeField]
 	private bool _enableForTransitionHere; //Field offset: 0x54
 	[SerializeField]
@@ -31,6 +31,6 @@ internal sealed class LobbyItemDeactivator : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 业丗不丛一丟丅丆且(上丗不丏业不丟丘丟 三三三丛丒丂丙丟丒, bool 东丂下丁丕丆丄一丒) { }
+	private void 丕丆丆七与东丁不丛(丝丂万丈丕东七丄与 下丁专七丏东不世世, bool 丅丐丛丛丞丟万丆丕) { }
 
 }

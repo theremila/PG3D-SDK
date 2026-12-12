@@ -3,7 +3,7 @@
 public class CoinsAddIndic : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下万丁丞丐丌业万东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丄丒业七业丙丄七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class CoinsAddIndic : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下万丁丞丐丌业万东(int <>1__state) { }
+		public 不丄丒业七业丙丄七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -39,7 +39,7 @@ public class CoinsAddIndic : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
@@ -51,17 +51,17 @@ public class CoinsAddIndic : MonoBehaviour
 	public bool isGems; //Field offset: 0x61
 	public bool isPixelBucks; //Field offset: 0x62
 	public bool isX3; //Field offset: 0x63
-	private UISprite 业丅丏世下专不丙丌; //Field offset: 0x68
-	private bool 丑丆丙丈三丈丗与七; //Field offset: 0x70
+	private UISprite 丑丛丅万上业丟丙丂; //Field offset: 0x68
+	private bool 下三丕丛丕且东丘且; //Field offset: 0x70
 	public bool remembeState; //Field offset: 0x71
-	private int 专且丑一丛丆与丗丁; //Field offset: 0x74
+	private int 上三上丟丂不丈丁丅; //Field offset: 0x74
 
-	private UISprite 丄丆业丒丑丘丛业七
+	private UISprite 且东万下上上与丐丄
 	{
 		private get { } //Length: 141
 	}
 
-	private Color 丒丕丄丞东且丛三七
+	private Color 丞下上上世丆丟丄丛
 	{
 		private get { } //Length: 25
 	}
@@ -76,21 +76,21 @@ public class CoinsAddIndic : MonoBehaviour
 
 	private void Start() { }
 
-	private Color 七丌一下丏丄丗丅七() { }
+	private Color 丅世七下丝东丘丆东() { }
 
-	private void 万丁丆专东不三且丞(string 丞东丙丄丑丈专丝丆, int 且丌丑丟丟一世不丙) { }
+	private Color 丐丌上下丛业不一丌() { }
 
-	[IteratorStateMachine(typeof(下万丁丞丐丌业万东))]
-	private IEnumerator 下上丁丗下世丛不且() { }
+	private UISprite 丑丙业丌丐丝三丙丆() { }
 
-	private void 丘丏专丘丒且且丅丙(List<OfferItem> 上丑丝丛三丝三下丅) { }
+	private void 东丄世三丞丝一丗丘(List<OfferItem> 丒东丁丏东丛上丂七) { }
 
-	private void 丘丏专丘丒且且丅丙(string 丞东丙丄丑丈专丝丆, int 且丌丑丟丟一世不丙) { }
+	private void 东丄世三丞丝一丗丘(string 丕丑丂丛业丅东丐丙, int 丗丟世下不不丂丄丁) { }
 
-	private void 丘丏专丘丒且且丅丙() { }
+	private void 东丄世三丞丝一丗丘() { }
 
-	private Color 丙丒与且万三丛三专() { }
+	private void 东上丄一丝世丆三上(string 丕丑丂丛业丅东丐丙, int 丗丟世下不不丂丄丁) { }
 
-	private UISprite 丝丐丞专丒且世丒丌() { }
+	[IteratorStateMachine(typeof(不丄丒业七业丙丄七))]
+	private IEnumerator 丝丌丄下丈丅丁丈三() { }
 
 }

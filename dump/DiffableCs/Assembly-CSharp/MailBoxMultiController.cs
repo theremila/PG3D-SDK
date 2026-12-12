@@ -2,11 +2,11 @@
 
 public class MailBoxMultiController : MonoBehaviour
 {
-	internal static MailBoxMultiController 业丅业万世丐万三上; //Field offset: 0x0
-	private static readonly string 专丂万丂三丈丁世世; //Field offset: 0x8
-	internal static readonly string 上下丛万上丑丙丐丐; //Field offset: 0x10
-	internal static readonly string 丛世与一不东丑业上; //Field offset: 0x18
-	internal static readonly string 丐下丑世丂下丄丕丞; //Field offset: 0x20
+	internal static MailBoxMultiController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	private static readonly string 丆且与丏丈七丞丕丂; //Field offset: 0x8
+	internal static readonly string 丙丗专且丒与丁丏丒; //Field offset: 0x10
+	internal static readonly string 丝不专三七且丕且丙; //Field offset: 0x18
+	internal static readonly string 丈丅三世世丁丙丏丞; //Field offset: 0x20
 
 	private static MailBoxMultiController() { }
 
@@ -14,8 +14,8 @@ public class MailBoxMultiController : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 丑丞下三丏七丑丏东(string 东丕丛丐与上丑与下, object 丞丟丟上七丗不下丐) { }
+	internal object 不丏丐丝业不七七丐(string 丝丅七丟上丅一丗丑) { }
 
-	internal object 丝丘丆丝丄丘万丆丟(string 东丕丛丐与上丑与下) { }
+	internal void 丛丌业一与丏与丐丅(string 丝丅七丟上丅一丗丑, object 丞丟丙丅下万丒丙七) { }
 
 }

@@ -3,7 +3,7 @@
 public class SimpleTween : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 三东与下丏下专三丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丑三丘业一不丐丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class SimpleTween : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 三东与下丏下专三丌(int <>1__state) { }
+		public 且丑三丘业一不丐丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,17 +41,17 @@ public class SimpleTween : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private Action 丙下丝丒丌下丛七丌; //Field offset: 0x20
-	protected bool 丆丕丅丑丏丈丁丘丌; //Field offset: 0x28
-	protected float 丒东丟与下七万丛丗; //Field offset: 0x2C
+	private Action 一丝丙一丅三不丒丞; //Field offset: 0x20
+	protected bool 三一万丟丕业丞丐丟; //Field offset: 0x28
+	protected float 丆丘丑丝丁丌丄东丗; //Field offset: 0x2C
 	public bool loop; //Field offset: 0x30
 	public float _duration; //Field offset: 0x34
-	private bool 东世七丘业七丐丗丟; //Field offset: 0x38
+	private bool 丟万丞丁丞且丞与丁; //Field offset: 0x38
 	[SerializeField]
 	public AnimationCurve animationCurve; //Field offset: 0x40
-	private Coroutine 丅丘一且且丅丙不三; //Field offset: 0x48
+	private Coroutine 上一丂七丄丗丅丕专; //Field offset: 0x48
 
-	public event Action 丙下丝丒丌下丛七丌
+	public event Action 一丝丙一丅三不丒丞
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -59,12 +59,12 @@ public class SimpleTween : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public bool 万世业下丑世下业东
+	public bool 丁不七且丞世一三与
 	{
 		 get { } //Length: 5
 	}
 
-	public float 世上七丐丄丅专丒丙
+	public float 世丄丙世丕七一丐三
 	{
 		 get { } //Length: 6
 	}
@@ -72,7 +72,7 @@ public class SimpleTween : MonoBehaviour
 	public SimpleTween() { }
 
 	[CompilerGenerated]
-	public void add_onComplete(Action 丞丟丟上七丗不下丐) { }
+	public void add_onComplete(Action 丞丟丙丅下万丒丙七) { }
 
 	public bool get_IsActive() { }
 
@@ -87,7 +87,7 @@ public class SimpleTween : MonoBehaviour
 	public void PlayRevers() { }
 
 	[CompilerGenerated]
-	public void remove_onComplete(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onComplete(Action 丞丟丙丅下万丒丙七) { }
 
 	public override void SetFinal() { }
 
@@ -96,15 +96,15 @@ public class SimpleTween : MonoBehaviour
 	[ContextMenu("Stop")]
 	public void Stop() { }
 
-	private void 丂万与丁丄七丗丑丞() { }
+	private void 丁丒丒不万丟专下下() { }
 
-	[IteratorStateMachine(typeof(三东与下丏下专三丌))]
-	private IEnumerator 丂上世丅下专与下丌() { }
+	[IteratorStateMachine(typeof(且丑三丘业一不丐丏))]
+	private IEnumerator 丄丈丒丏业丏丙丁丘() { }
 
-	private void 三丒丆丌丐丏丑万世() { }
+	private void 万专丄丑与且丕不丗() { }
 
-	protected override void 丌丅丆丘万丈七丞三(float 丞丟丟上七丗不下丐) { }
+	private void 与专丟与且丟丅一丏() { }
 
-	private void 丐丞丆丙丙东一七丌() { }
+	protected override void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }
 
 }

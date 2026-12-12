@@ -21,23 +21,23 @@ internal class TurretControllerScene_Artillery_Tower : TurretControllerScene_Art
 	private float speedRotateY; //Field offset: 0x294
 	[SerializeField]
 	private float speedRotateX; //Field offset: 0x298
-	private Quaternion 与丛上丟丕丄丘丄丂; //Field offset: 0x29C
-	private Quaternion 不丞下丗丑丁丛丝专; //Field offset: 0x2AC
+	private Quaternion 丞丆丁丒丒丒且上业; //Field offset: 0x29C
+	private Quaternion 专万丑丁东丅且丛万; //Field offset: 0x2AC
 
 	public TurretControllerScene_Artillery_Tower() { }
 
 	protected virtual void LateUpdate() { }
 
-	public virtual void ShotArtillery(Vector2[] 丛丄与且丞丗一丁丐) { }
+	public virtual void ShotArtillery(Vector2[] 专万丈丑下上且一丈) { }
 
 	protected virtual void Update() { }
 
-	private float 丑万丛丁丘万丗丘丒(float 丂丈专下丟丈丛一下, float 与丏东业丐专上丂不) { }
+	private float 一丈丟丌与三丑上丟(float 丛世上丒丁丕丁且一, float 不丐业七丆丙丞不丘) { }
 
-	protected virtual void 丑下丘业丐丑丈丑丂() { }
+	protected virtual void 三丟丟丄丅专与业丕() { }
 
-	protected virtual void 业丛丏丂丏丆丕上上() { }
+	protected virtual void 上丟丂丏丕七七丏七() { }
 
-	protected virtual void 丝一三东丈业专且丞() { }
+	protected virtual void 不丘上不丄不东丘丅() { }
 
 }

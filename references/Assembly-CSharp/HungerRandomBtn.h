@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HungerRandomBtn.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "HungerRandomBtn"sv, "public class HungerRandomBtn : MonoBehaviour"sv, ""sv, 3, -1},
-    {"HungerRandomBtn"sv, "field"sv, "丄不丟且丘丂丄一不"sv, "private UIButton 丄不丟且丘丂丄一不; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"HungerRandomBtn"sv, "field"sv, "丁丝万丏万东丗丑世"sv, "private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"HungerRandomBtn"sv, "method"sv, "HungerRandomBtn"sv, "public HungerRandomBtn() { }"sv, ""sv, 7, -1},
     {"HungerRandomBtn"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"HungerRandomBtn"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 11, -1},
     {"HungerRandomBtn"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},
-    {"HungerRandomBtn"sv, "method"sv, "一丅丄东一专上丕丞"sv, "private void 一丅丄东一专上丕丞() { }"sv, ""sv, 15, -1},
+    {"HungerRandomBtn"sv, "method"sv, "不丞世丅七万世丝丕"sv, "private void 不丞世丅七万世丝丕() { }"sv, ""sv, 15, -1},
 }};
 }

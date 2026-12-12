@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MoveJoystickAdjust.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "MoveJoystickAdjust"sv, "internal sealed class MoveJoystickAdjust : ButtonJoystickAdjust"sv, ""sv, 3, -1},
-    {"MoveJoystickAdjust"sv, "field"sv, "业丕丘不丂三丙丈业"sv, "private AutorunButtonAdjust 业丕丘不丂三丙丈业; //Field offset: 0x90"sv, ""sv, 5, 144},
+    {"MoveJoystickAdjust"sv, "field"sv, "丙丌专丏东丂丕丅三"sv, "private AutorunButtonAdjust 丙丌专丏东丂丕丅三; //Field offset: 0x90"sv, ""sv, 5, 144},
     {"MoveJoystickAdjust"sv, "method"sv, "MoveJoystickAdjust"sv, "public MoveJoystickAdjust() { }"sv, ""sv, 7, -1},
-    {"MoveJoystickAdjust"sv, "method"sv, "丄丞丙丅不与万一业"sv, "internal void 丄丞丙丅不与万一业(AutorunButtonAdjust 不丌丕三丛丘万丙丐) { }"sv, ""sv, 9, -1},
-    {"MoveJoystickAdjust"sv, "method"sv, "丅万丝丗万丞世丂不"sv, "protected virtual bool 丅万丝丗万丞世丂不(Vector3 三三丟丝丕丝上丕专, float 丂丘丟丂丁丐三不丕, Vector3 丂不丆丏丏一专丁丏, out Vector2[] 丂丛业不丏上丒东不, bool 丈丂丘丙业丟且丙丈 = true) { }"sv, ""sv, 11, -1},
-    {"MoveJoystickAdjust"sv, "method"sv, "上丝丕专丐丕业丏专"sv, "internal virtual void 上丝丕专丐丕业丏专(float 丝上丏一与丘丅丞丈) { }"sv, ""sv, 13, -1},
-    {"MoveJoystickAdjust"sv, "method"sv, "专一丄丒丞丈丅丁丂"sv, "internal void 专一丄丒丞丈丅丁丂() { }"sv, ""sv, 15, -1},
-    {"MoveJoystickAdjust"sv, "method"sv, "丗丆丏丈丏业丛丁专"sv, "protected virtual void 丗丆丏丈丏业丛丁专(Vector3 三三丟丝丕丝上丕专) { }"sv, ""sv, 17, -1},
-    {"MoveJoystickAdjust"sv, "method"sv, "丕丝不丂丙业丈丒丒"sv, "protected virtual Vector3 丕丝不丂丙业丈丒丒(Vector3 三三丟丝丕丝上丕专, Vector3 万丄丁丂丅世上丒东, float 丂丘丟丂丁丐三不丕, Vector3 丂不丆丏丏一专丁丏, bool 丘专丅丘丐丄且丂不, bool 丈丂丘丙业丟且丙丈 = true) { }"sv, ""sv, 19, -1},
+    {"MoveJoystickAdjust"sv, "method"sv, "万丟丒七丐与与丒丑"sv, "protected virtual bool 万丟丒七丐与与丒丑(Vector3 上丁丄东专丅丂丏下, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, out Vector2[] 一丟丏丐丏丗且丌丛, bool 丞丄一一丐世丞丗丁 = true) { }"sv, ""sv, 9, -1},
+    {"MoveJoystickAdjust"sv, "method"sv, "下丘三专万丛丟丙丄"sv, "internal void 下丘三专万丛丟丙丄(AutorunButtonAdjust 丑丑东且上不丅丛丙) { }"sv, ""sv, 11, -1},
+    {"MoveJoystickAdjust"sv, "method"sv, "丑丘丁丌丈丈丟上丌"sv, "internal void 丑丘丁丌丈丈丟上丌() { }"sv, ""sv, 13, -1},
+    {"MoveJoystickAdjust"sv, "method"sv, "丗丐不业丑丗丟且丁"sv, "protected virtual Vector3 丗丐不业丑丗丟且丁(Vector3 上丁丄东专丅丂丏下, Vector3 与丒丝丕丏丂丆丐丘, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一, bool 丞丄一一丐世丞丗丁 = true) { }"sv, ""sv, 15, -1},
+    {"MoveJoystickAdjust"sv, "method"sv, "丕且丞丙丗下万丏丕"sv, "internal virtual void 丕且丞丙丗下万丏丕(float 丗丑丝丛不丄业丁万) { }"sv, ""sv, 17, -1},
+    {"MoveJoystickAdjust"sv, "method"sv, "世丑丒万上业且世丞"sv, "protected virtual void 世丑丒万上业且世丞(Vector3 上丁丄东专丅丂丏下) { }"sv, ""sv, 19, -1},
 }};
 }

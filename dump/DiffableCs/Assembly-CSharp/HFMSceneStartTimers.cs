@@ -4,8 +4,8 @@ internal sealed class HFMSceneStartTimers : MonoBehaviour
 {
 	[SerializeField]
 	private TextMesh[] timers; //Field offset: 0x20
-	private int 丌丘丅丅丐丐丕丑丑; //Field offset: 0x28
-	private HideFromMonsterModeController 丌丏与丂不丘专不丛; //Field offset: 0x30
+	private int 丙丛丏不专丞丈专世; //Field offset: 0x28
+	private HideFromMonsterModeController 丘丘丂世丄万丛丏世; //Field offset: 0x30
 
 	public HFMSceneStartTimers() { }
 
@@ -13,6 +13,6 @@ internal sealed class HFMSceneStartTimers : MonoBehaviour
 
 	private void Update() { }
 
-	private void 三与万上丛与丞丄东() { }
+	private void 丛丐丘七丘丂三丁丅() { }
 
 }

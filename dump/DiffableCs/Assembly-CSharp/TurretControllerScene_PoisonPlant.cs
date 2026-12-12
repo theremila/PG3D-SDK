@@ -3,7 +3,7 @@
 internal sealed class TurretControllerScene_PoisonPlant : TurretControllerScene_Tower
 {
 	[CompilerGenerated]
-	private sealed class 一下丟上丐七丈下丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丒丈丄丌世丈丛丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class TurretControllerScene_PoisonPlant : TurretControllerScene_
 		}
 
 		[DebuggerHidden]
-		public 一下丟上丐七丈下丒(int <>1__state) { }
+		public 且丒丈丄丌世丈丛丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -52,9 +52,9 @@ internal sealed class TurretControllerScene_PoisonPlant : TurretControllerScene_
 
 	public TurretControllerScene_PoisonPlant() { }
 
-	[IteratorStateMachine(typeof(一下丟上丐七丈下丒))]
-	private IEnumerator 丐业下丅且丆丆专丅() { }
+	[IteratorStateMachine(typeof(且丒丈丄丌世丈丛丞))]
+	private IEnumerator 丛一丑丏丁不一丏丏() { }
 
-	protected virtual void 丟丗丁丒丑一丏丟不() { }
+	protected virtual void 丝丁世丘世上七丙丑() { }
 
 }

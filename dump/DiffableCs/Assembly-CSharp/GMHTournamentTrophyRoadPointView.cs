@@ -3,7 +3,7 @@
 internal sealed class GMHTournamentTrophyRoadPointView : EndlessScrollCellDynamic
 {
 	[CompilerGenerated]
-	private static Action<GMHTournamentTrophyRoadPointView> 丙丈丒一丅丟丈丈一; //Field offset: 0x0
+	private static Action<GMHTournamentTrophyRoadPointView> 丂丗丝东丆丏丁丏七; //Field offset: 0x0
 	[SerializeField]
 	internal GameObject holder; //Field offset: 0x48
 	[SerializeField]
@@ -64,13 +64,13 @@ internal sealed class GMHTournamentTrophyRoadPointView : EndlessScrollCellDynami
 	internal Transform centerPoint; //Field offset: 0x118
 	[SerializeField]
 	private PGPlaySound reachedSound; //Field offset: 0x120
-	private 丞丆丝丄且与丘上丑 丏丑丞业丑业丕上丝; //Field offset: 0x128
+	private 丁上不丐一丆丆丆且 丅一世丈丌丝丛丏一; //Field offset: 0x128
 	public Transform progressBarPointer; //Field offset: 0x130
 	public List<GameObject> enableOnAnimation; //Field offset: 0x138
-	private bool 丏丗下丒丄丟丗丐下; //Field offset: 0x140
-	private 丕专万丛且万丘且丐 丒丘丅丑丂丝不丏丐; //Field offset: 0x148
+	private bool 与一丈专下三丏专下; //Field offset: 0x140
+	private 万丒不丄七丌世丂丕 丂丐丙丛业七且七丄; //Field offset: 0x148
 
-	internal static event Action<GMHTournamentTrophyRoadPointView> 丙丈丒一丅丟丈丈一
+	internal static event Action<GMHTournamentTrophyRoadPointView> 丂丗丝东丆丏丁丏七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -78,30 +78,30 @@ internal sealed class GMHTournamentTrophyRoadPointView : EndlessScrollCellDynami
 		internal remove { } //Length: 215
 	}
 
-	public int 丅丘丘下丌丙丞上丘
-	{
-		 get { } //Length: 166
-	}
-
-	public bool 下丅东丛与丄专丌丅
+	public bool 三与东丄丄专三丛业
 	{
 		 get { } //Length: 8
 	}
 
-	public 丕专万丛且万丘且丐 丗七且丆世丙且丏丞
+	public int 下业丑丈丁丌丂且丝
+	{
+		 get { } //Length: 166
+	}
+
+	public 万丒不丄七丌世丂丕 丘丗丏丕丐下丝且七
 	{
 		 get { } //Length: 8
 	}
 
 	public GMHTournamentTrophyRoadPointView() { }
 
-	public void AnimateProgressTo(int 丛丙专丆丅下丕与丗, float 七下丂业丈万一业丂) { }
+	public void AnimateProgressTo(int 丑丆丈丑专丈与丝丒, float 丕丐丗且世丘不且三) { }
 
 	public int get_AnimatedProgress() { }
 
 	public bool get_BarAnimationInProgress() { }
 
-	public 丕专万丛且万丘且丐 get_PointData() { }
+	public 万丒不丄七丌世丂丕 get_PointData() { }
 
 	public float GetDistanceToEndge() { }
 
@@ -109,7 +109,7 @@ internal sealed class GMHTournamentTrophyRoadPointView : EndlessScrollCellDynami
 
 	private void OnEnable() { }
 
-	public void OnReachPoint(float 丞丟丟上七丗不下丐) { }
+	public void OnReachPoint(float 丞丟丙丅下万丒丙七) { }
 
 	public virtual void OnSelectStateUpdate() { }
 
@@ -117,21 +117,21 @@ internal sealed class GMHTournamentTrophyRoadPointView : EndlessScrollCellDynami
 
 	public void U_ShowPointInfo() { }
 
-	[CompilerGenerated]
-	private void 万下丕丅与三丁丙一() { }
+	private void 一且业丛七丘丞业东() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
-
-	private void 不丅丄不丟丅三丘丑() { }
+	private void 三三世丛上东一丙上() { }
 
 	[CompilerGenerated]
-	internal static void 世丑丗且丄丟业三上(Action<GMHTournamentTrophyRoadPointView> 丞丟丟上七丗不下丐) { }
-
-	private void 世世业丏丗丘且万不() { }
-
-	internal void 丙一丈丞上万丑业丝(丕专万丛且万丘且丐 丐下业丞丞丏且东万) { }
+	internal static void 丏上且世一丐丝丄七(Action<GMHTournamentTrophyRoadPointView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丞世丈业东下与丙丗(Action<GMHTournamentTrophyRoadPointView> 丞丟丟上七丗不下丐) { }
+	internal static void 丐丑丅丘世下与上上(Action<GMHTournamentTrophyRoadPointView> 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	private void 丑丌丟丈与上丟丙丐() { }
+
+	internal void 丒丁万丄与丕一专丆() { }
+
+	internal void 世丅专与且万丌丗七(万丒不丄七丌世丂丕 丞丈且一与丌且丝业) { }
 
 }

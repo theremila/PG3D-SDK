@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_a9a40587432d33c88a39 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/SubViews/ViewCampaignMatchResultToggleByWin.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultToggleByWin"sv, "internal class ViewCampaignMatchResultToggleByWin : ViewComponent<丝三丛丑丘丛丌不七>"sv, ""sv, 3, -1},
+    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultToggleByWin"sv, "internal class ViewCampaignMatchResultToggleByWin : ViewComponent<且上丌丄世业专东丈>"sv, ""sv, 3, -1},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultToggleByWin"sv, "field"sv, "_enabledIsWin"sv, "private bool _enabledIsWin; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultToggleByWin"sv, "method"sv, "ViewCampaignMatchResultToggleByWin"sv, "public ViewCampaignMatchResultToggleByWin() { }"sv, ""sv, 8, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultToggleByWin"sv, "method"sv, "一专丘东且丁丕丗丛"sv, "protected virtual void 一专丘东且丁丕丗丛() { }"sv, ""sv, 10, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultToggleByWin"sv, "method"sv, "丒世丕丞丛丂三丒丆"sv, "protected virtual void 丒世丕丞丛丂三丒丆() { }"sv, ""sv, 10, -1},
 }};
 }

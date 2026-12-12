@@ -9,6 +9,6 @@ internal sealed class LobbyButtonHint : PGBehaviour
 
 	public LobbyButtonHint() { }
 
-	internal void 丙一丈丞上万丑业丝(LobbyButton 丝丌丑专丌一万世上) { }
+	internal void 世丅专与且万丌丗七(LobbyButton 万丘丐丟东东丗业万) { }
 
 }

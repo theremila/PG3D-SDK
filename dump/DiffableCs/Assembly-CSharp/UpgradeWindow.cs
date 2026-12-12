@@ -3,7 +3,7 @@
 public class UpgradeWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万上上丗丅丕世与东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丁丟丞三丝丌一下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class UpgradeWindow : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万上上丗丅丕世与东(int <>1__state) { }
+		public 丂丁丟丞三丝丌一下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,15 +43,15 @@ public class UpgradeWindow : MonoBehaviour
 	public TweenColor[] upgrades; //Field offset: 0x20
 	public GameObject[] rootUpgradesObjects; //Field offset: 0x28
 	public ItemPreviewUpgradeIndicator[] indicators; //Field offset: 0x30
-	private Coroutine 丕东上丗丙七丘丆丒; //Field offset: 0x38
+	private Coroutine 丘万专一丑下丝东丅; //Field offset: 0x38
 
 	public UpgradeWindow() { }
 
-	public void SetUpgrade(int 专三东丑七世丟丙与, int 丛丁丗丞丛丆丂丟丕) { }
+	public void SetUpgrade(int 丅丂丕且下丅丞七丟, int 七丒三上东一丅不丄) { }
 
-	private void 丌丏丄丆丐万东丙且(IEnumerator 丁丂丐上一且丐丁世) { }
+	private void 万丄丛丆丌东且上丈(IEnumerator 丈丆丞丒且不丙丑丒) { }
 
-	[IteratorStateMachine(typeof(万上上丗丅丕世与东))]
-	private IEnumerator 丏上东丑丞七丏与丅(TweenColor 且丌丄丈丅世东一万) { }
+	[IteratorStateMachine(typeof(丂丁丟丞三丝丌一下))]
+	private IEnumerator 万丒东丒丟一丆丙业(TweenColor 丛与丑专东丁东万丛) { }
 
 }

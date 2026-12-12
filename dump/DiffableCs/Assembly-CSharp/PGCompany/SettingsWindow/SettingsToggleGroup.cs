@@ -3,13 +3,13 @@ namespace PGCompany.SettingsWindow;
 public class SettingsToggleGroup
 {
 	[CompilerGenerated]
-	private sealed class 与丄丅丑下七不丐丞
+	private sealed class 万不世丏业不丆丕上
 	{
 		public string value; //Field offset: 0x10
 
-		public 与丄丅丑下七不丐丞() { }
+		public 万不世丏业不丆丕上() { }
 
-		internal bool 东丒丄世丞下且与丙(ToggleItem x) { }
+		internal bool 不且丏丗万丞专三三(ToggleItem x) { }
 
 	}
 
@@ -29,18 +29,18 @@ public class SettingsToggleGroup
 
 	public SettingsToggleGroup() { }
 
-	private void 七丗丗丝丞万丑上丒() { }
+	public void 一丄丈且丐东不丅专(bool 丞丟丙丅下万丒丙七) { }
 
-	public void 丄丆专丆丝丏下丟丑() { }
+	private void 丄且专丛丛丟丐世一() { }
 
-	public void 万丘丌丟不丛丛丑丂(bool 丞丟丟上七丗不下丐) { }
+	public void 丈一丅丗丐七丌下与(List<ToggleItem> 丂丘世上丈丞丕业丂) { }
 
-	private void 丈丂三丐丛丛丘专专() { }
+	public void 三丂丞丒丟一与上业() { }
 
-	private void 上丛丁世且丕三东丄() { }
+	private void 三业三丕丈万业丏丕() { }
 
-	public void 丒下七丝丐丅丏丙丈(Action<String> 三业丒丝丁专不三丗, string 丞丟丟上七丗不下丐) { }
+	public void 丏丘东丐丗丅丄丝一(Action<String> 不业世上业丙世一丗, string 丞丟丙丅下万丒丙七) { }
 
-	public void 丛专万丄丒专上不七(List<ToggleItem> 丛东万一丘丌专业不) { }
+	private void 丙业丒万丌丑丁东专() { }
 
 }

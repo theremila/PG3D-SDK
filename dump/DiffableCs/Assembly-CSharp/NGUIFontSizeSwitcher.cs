@@ -13,7 +13,7 @@ public class NGUIFontSizeSwitcher : MonoBehaviour
 	[SerializeField]
 	[Tooltip("Font size to use when a Unity dynamic font (True Type Font) is active.")]
 	private int dynamicFontSize; //Field offset: 0x2C
-	private bool 丆七丘丂丆三丟一世; //Field offset: 0x30
+	private bool 丈丌三丕丂不丗一业; //Field offset: 0x30
 
 	public NGUIFontSizeSwitcher() { }
 
@@ -23,6 +23,6 @@ public class NGUIFontSizeSwitcher : MonoBehaviour
 
 	public void UpdateFontSizes() { }
 
-	private void 丛世不不丝专七丅一() { }
+	private void 丆上丄丛丙专万丂丆() { }
 
 }

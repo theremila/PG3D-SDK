@@ -7,6 +7,6 @@ internal sealed class CurrencyMultiplierView : PGBehaviour
 
 	public CurrencyMultiplierView() { }
 
-	internal void 丙一丈丞上万丑业丝(int 丕丝丗七东且不丝下) { }
+	internal void 世丅专与且万丌丗七(int 丏丆丟一丅东丕东上) { }
 
 }

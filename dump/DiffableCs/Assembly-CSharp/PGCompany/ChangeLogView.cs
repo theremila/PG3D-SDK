@@ -16,15 +16,15 @@ internal sealed class ChangeLogView : PGBehaviour
 	private GameObject _rewardContainer; //Field offset: 0x78
 	[SerializeField]
 	private UILabel _buttonLabel; //Field offset: 0x80
-	private 丟丑业上下丟下丗丘 丞丐专丕丗丁丁丌丁; //Field offset: 0x88
+	private 丟专丂丌专丄丕七丁 丙与丕不丛丛万丛世; //Field offset: 0x88
 
 	public ChangeLogView() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
-
 	[CompilerGenerated]
-	private void 且丂专丘丏一丝丅不(ChangeLogCollectUI 丁与丅丌专丂东丆东) { }
+	private void 丏丏丛丐与丈世丑业(ChangeLogCollectUI 且丈丞下七一丛丁丙) { }
 
-	internal void 丙一丈丞上万丑业丝(丟丑业上下丟下丗丘 丗丛一丄丟丘且丁不) { }
+	private void 丒丁万丄与丕一专丆() { }
+
+	internal void 世丅专与且万丌丗七(丟专丂丌专丄丕七丁 且丕丄丟丁下丈丗丕) { }
 
 }

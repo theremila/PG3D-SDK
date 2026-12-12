@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MyMobIgnorIDamageable.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "MyMobIgnorIDamageable"sv, "internal sealed class MyMobIgnorIDamageable : IgnorIDamageable"sv, ""sv, 3, -1},
-    {"MyMobIgnorIDamageable"sv, "field"sv, "丈上世丝七不上七三"sv, "private List<Type> 丈上世丝七不上七三; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"MyMobIgnorIDamageable"sv, "field"sv, "丌下与丕丆与不七丅"sv, "private List<Type> 丌下与丕丆与不七丅; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"MyMobIgnorIDamageable"sv, "method"sv, "MyMobIgnorIDamageable"sv, "public MyMobIgnorIDamageable() { }"sv, ""sv, 7, -1},
-    {"MyMobIgnorIDamageable"sv, "method"sv, "万丗一丕丗七三东与"sv, "internal virtual bool 万丗一丕丗七三东与(Object[] 一万丒下丑丕丗丙丙) { }"sv, ""sv, 9, -1},
+    {"MyMobIgnorIDamageable"sv, "method"sv, "万丘丈丏丑丙丛丐丂"sv, "internal virtual bool 万丘丈丏丑丙丛丐丂(Object[] 丏丏丄世丂东专丘世) { }"sv, ""sv, 9, -1},
 }};
 }

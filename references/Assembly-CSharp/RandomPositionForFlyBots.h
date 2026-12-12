@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RandomPositionForFlyBots.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "RandomPositionForFlyBots"sv, "internal class RandomPositionForFlyBots : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RandomPositionForFlyBots"sv, "field"sv, "世丛丈丐业三丅七丐"sv, "private Vector3 世丛丈丐业三丅七丐; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"RandomPositionForFlyBots"sv, "field"sv, "三丞与丘丐丌下世上"sv, "private Vector3 三丞与丘丐丌下世上; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"RandomPositionForFlyBots"sv, "field"sv, "randomHeight"sv, "public float randomHeight; //Field offset: 0x2C"sv, ""sv, 6, 44},
     {"RandomPositionForFlyBots"sv, "field"sv, "listTransform"sv, "public List<Transform> listTransform; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"RandomPositionForFlyBots"sv, "method"sv, "RandomPositionForFlyBots"sv, "public RandomPositionForFlyBots() { }"sv, ""sv, 9, -1},

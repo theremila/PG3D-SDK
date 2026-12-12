@@ -3,9 +3,9 @@
 public class CustomLod : MonoBehaviour
 {
 	public Renderer[] ren; //Field offset: 0x20
-	private bool 三且丝且丏不上丕丐; //Field offset: 0x28
+	private bool 七丝世丐一丕丟丙丗; //Field offset: 0x28
 
-	public bool 下丛万丄丈一丗丘丕
+	public bool 一丕丝且丌业丕不业
 	{
 		 get { } //Length: 5
 		 set { } //Length: 134
@@ -15,6 +15,6 @@ public class CustomLod : MonoBehaviour
 
 	public bool get_active() { }
 
-	public void set_active(bool 丞丟丟上七丗不下丐) { }
+	public void set_active(bool 丞丟丙丅下万丒丙七) { }
 
 }

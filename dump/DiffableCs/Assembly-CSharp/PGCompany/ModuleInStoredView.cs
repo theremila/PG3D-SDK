@@ -16,20 +16,20 @@ internal class ModuleInStoredView : MonoBehaviour
 	private GameObject _emptyContainer; //Field offset: 0x48
 	[SerializeField]
 	private GameObject _notEmptyContainer; //Field offset: 0x50
-	private 专丘丝丁不丈与丈业 丒丛丐下丏丒丒东业; //Field offset: 0x58
-	private 且丑一丄丄丁丌丆丕 丕丌东丐七与丆丕专; //Field offset: 0x60
+	private 丐丞丗丕丛丘丐万不 三与丈丅一业三下丗; //Field offset: 0x58
+	private 丞丙丄不东丘下丕丆 丝丄丒东丕东丐丈丙; //Field offset: 0x60
 
-	internal ModuleSlotView 万且且丅与丅丅七丛
+	internal ModuleSlotView 丗丁且三丒东丞丛丛
 	{
 		internal get { } //Length: 5
 	}
 
 	public ModuleInStoredView() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal ModuleSlotView 万丕丗三东与丑丒七() { }
 
-	internal ModuleSlotView 丌丅丂不且七丑丂丛() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(专丘丝丁不丈与丈业 丁且丝专下丁丛世丅, 且丑一丄丄丁丌丆丕 世丂丛丂世上丂丂丂) { }
+	internal void 世丅专与且万丌丗七(丐丞丗丕丛丘丐万不 万丌丂东不丈与世专, 丞丙丄不东丘下丕丆 下三丄丐丁与业丝丐) { }
 
 }

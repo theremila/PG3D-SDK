@@ -3,7 +3,7 @@
 internal class MinigameScoreTable : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛三上丕丌东丁丒丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丌丄丁丁下丒三丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class MinigameScoreTable : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛三上丕丌东丁丒丞(int <>1__state) { }
+		public 三丌丄丁丁下丒三丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal class MinigameScoreTable : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟专下东上丅世下丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丆丑上丄丌丁丛丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ internal class MinigameScoreTable : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟专下东上丅世下丗(int <>1__state) { }
+		public 下丆丑上丄丌丁丛丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -78,12 +78,12 @@ internal class MinigameScoreTable : MonoBehaviour
 
 	}
 
-	internal static MinigameScoreTable 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static MinigameScoreTable 上业三三专丝世业世; //Field offset: 0x0
 	public List<MinigameScoreTableItem> listRecords; //Field offset: 0x20
 	public GameObject tableHolder; //Field offset: 0x28
-	private int 且丙丟世丑上专丁丄; //Field offset: 0x30
-	private Coroutine 丈丝下丒丛丕丙丛丂; //Field offset: 0x38
-	private Coroutine 下上丆丏丂一丐丞丁; //Field offset: 0x40
+	private int 下与专丅且丟丆下丕; //Field offset: 0x30
+	private Coroutine 丕丐丏丁丟一三丆丙; //Field offset: 0x38
+	private Coroutine 与丒且丌专丐丌丏与; //Field offset: 0x40
 
 	public MinigameScoreTable() { }
 
@@ -91,28 +91,28 @@ internal class MinigameScoreTable : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丅三丅东丙东丕丛下(int 世且丏不丆万丕专丙, int 且丞与一业丙下丁丏) { }
+	private void 一三一世丟丂丒丅专(int 东东专上专东丘丗万, int 业丒丙丏且丘七丏七) { }
 
-	internal void 丆丁一与丈丕丏丟丟(NetworkStartTable 上不丝三丟丟上丟业) { }
+	private bool 丁且丈上不专丒东丙(int 东东专上专东丘丗万, int 业丒丙丏且丘七丏七) { }
 
-	[IteratorStateMachine(typeof(丟专下东上丅世下丗))]
-	private IEnumerator 万丏专丙东丁丏丘七() { }
+	private void 丂丛丂丅丗不丈丟丏(int 东东专上专东丘丗万, int 业丒丙丏且丘七丏七) { }
 
-	internal void 万专七丏丌专丅与东() { }
+	internal void 七与一丌丑丒且且世(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
 
-	private bool 三专丄丘丟东丌丝不(int 世且丏不丆万丕专丙, int 且丞与一业丙下丁丏) { }
+	internal void 丄业丗业丈丈丒丝专(bool 丟上丞丁丐丁业东丗) { }
 
-	internal void 丐丛三且丑丌一丒与(bool 丁一专丆上丌丈一业) { }
+	internal void 且丗丘丅三与丗丅丑(bool 专丙丏丒不三三三与) { }
 
-	[IteratorStateMachine(typeof(丛三上丕丌东丁丒丞))]
-	private IEnumerator 世丏丝丙丘丞丌丂一() { }
+	internal void 丕丑丝业丌上丏丌万() { }
 
-	private void 世业丞丆丆丛专世丌(int 世且丏不丆万丕专丙, int 且丞与一业丙下丁丏) { }
+	[IteratorStateMachine(typeof(三丌丄丁丁下丒三丅))]
+	private IEnumerator 世东世丄丑下丌与东() { }
 
-	internal void 丙业世丅丌上丌丌丐(bool 且三丆丈丙丏东丏业) { }
+	[IteratorStateMachine(typeof(下丆丑上丄丌丁丛丑))]
+	private IEnumerator 丙一下丗丄三丁七丄() { }
 
-	internal void 东不丁丌不下丙万丒(bool 丁一专丆上丌丈一业) { }
+	internal void 丛丆上且丙丞业丙丅(bool 丟上丞丁丐丁业东丗) { }
 
-	internal void 丝东丒丛丞丟上丟丂(NetworkStartTable 上不丝三丟丟上丟业) { }
+	internal void 丛且丞丕下丙丛丁丟(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
 
 }

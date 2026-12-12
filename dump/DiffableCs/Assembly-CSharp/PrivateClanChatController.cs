@@ -7,23 +7,23 @@ internal sealed class PrivateClanChatController : PGBehaviour
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<String, Boolean> <>9__34_0; //Field offset: 0x8
-		public static Comparison<丁东丐丐万上丒三丌> <>9__53_0; //Field offset: 0x10
+		public static Comparison<丌丅丄七丙丅三丝业> <>9__53_0; //Field offset: 0x10
 		public static Comparison<Transform> <>9__53_1; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丏丅东东七丗丁丒丅(string x) { }
+		internal int 丑丁与世丒与上丁丂(丌丅丄七丙丅三丝业 x, 丌丅丄七丙丅三丝业 y) { }
 
-		internal int 丏丏丅丙与不丆丘上(丁东丐丐万上丒三丌 x, 丁东丐丐万上丒三丌 y) { }
+		internal bool 丙东丘与上业丅上丂(string x) { }
 
-		internal int 东世且丞丌丌丈业丗(Transform x, Transform y) { }
+		internal int 业丟业丂丘丐丂丝下(Transform x, Transform y) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丄专丂东与世下丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与与丄下丆不丗丞下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -42,7 +42,7 @@ internal sealed class PrivateClanChatController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆丄专丂东与世下丄(int <>1__state) { }
+		public 与与丄下丆不丗丞下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,7 +61,7 @@ internal sealed class PrivateClanChatController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丄丙专丁丟丈丑东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丅丒业丈万与丄七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -80,7 +80,7 @@ internal sealed class PrivateClanChatController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东丄丙专丁丟丈丑东(int <>1__state) { }
+		public 丛丅丒业丈万与丄七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -98,12 +98,12 @@ internal sealed class PrivateClanChatController : PGBehaviour
 
 	}
 
-	internal static PrivateClanChatController 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static PrivateClanChatController 丑一三丏不丞上丅万; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _playerUiPrefab; //Field offset: 0x50
 	[SerializeField]
 	private GameObject _messageUiPrefab; //Field offset: 0x58
-	internal GameObject 丝丁丒东丟一丁丂丂; //Field offset: 0x60
+	internal GameObject 丗世东万丑三七三东; //Field offset: 0x60
 	[SerializeField]
 	private Transform _leftInputAnchor; //Field offset: 0x68
 	[SerializeField]
@@ -137,21 +137,21 @@ internal sealed class PrivateClanChatController : PGBehaviour
 	private GameObject _hideSmileButton; //Field offset: 0xE0
 	[SerializeField]
 	private GameObject _buySmileButton; //Field offset: 0xE8
-	private bool 与丟丛万世丌丐丄不; //Field offset: 0xF0
+	private bool 丝不一丟丈丌丈七与; //Field offset: 0xF0
 	public bool _isBoughtSmile; //Field offset: 0xF1
-	private float 丗不丐三丒丛且丕丆; //Field offset: 0xF4
-	private float 丅下丈万东下丅丁丐; //Field offset: 0xF8
-	private float 万丌业丐丁丘丁专丅; //Field offset: 0xFC
-	private float 三丈丐不丗丑与丐丟; //Field offset: 0x100
-	private List<String> 丐万丂丑丕与丗丝与; //Field offset: 0x108
-	private FriendPrevInChatItem 丏丏且世丝丒三东下; //Field offset: 0x110
-	private List<丁东丐丐万上丒三丌> 丙三丏丑丁专不东东; //Field offset: 0x118
-	private List<PrivateMessageItem> 丛丝丂丞一一世丂专; //Field offset: 0x120
-	private UISprite 世三与万丅丆万丄丑; //Field offset: 0x128
-	private UIWidget 丂丌丈丞丞丕三万上; //Field offset: 0x130
-	private bool 东七丟丅丝丝丏一丝; //Field offset: 0x138
+	private float 丑丆丟丏丅丂丆丌业; //Field offset: 0xF4
+	private float 三东且东丕丆七丒丑; //Field offset: 0xF8
+	private float 三一三丅丑丏丆七丝; //Field offset: 0xFC
+	private float 丑一丐丒丗丕丅丙专; //Field offset: 0x100
+	private List<String> 丛业三丁丄丞专东丛; //Field offset: 0x108
+	private FriendPrevInChatItem 丆万世与丂丝三不丞; //Field offset: 0x110
+	private List<丌丅丄七丙丅三丝业> 丁七上丛丙丈丌上丐; //Field offset: 0x118
+	private List<PrivateMessageItem> 丘丑上丙丒丈丒丞丒; //Field offset: 0x120
+	private UISprite 丕丑万丅不不丄丂丘; //Field offset: 0x128
+	private UIWidget 丞与东丛丐业丘丈丆; //Field offset: 0x130
+	private bool 三与丈丁不三丑丈不; //Field offset: 0x138
 
-	internal FriendPrevInChatItem 丈丄三丅丈下丙七丅
+	internal FriendPrevInChatItem 丁丑丐丅丈丄丗丏丏
 	{
 		internal get { } //Length: 8
 	}
@@ -182,9 +182,9 @@ internal sealed class PrivateClanChatController : PGBehaviour
 
 	public void SendPrivateMessage() { }
 
-	public void SendSmile(string 丈丞丐且丛万丗丈丅) { }
+	public void SendSmile(string 三丘万世丕丄且三丅) { }
 
-	public void SetSelectedPlayer(string 与不丘丛与丟且丏三, bool 下七丄丆丂上丁丈且 = true) { }
+	public void SetSelectedPlayer(string 且三丒三丑丗下万业, bool 丂丙丌丞丏丕丅丑丐 = true) { }
 
 	public void ShowSmilePannelOnClick() { }
 
@@ -192,52 +192,52 @@ internal sealed class PrivateClanChatController : PGBehaviour
 
 	public void UpdateFriendItemsInfoAndSort() { }
 
-	private void 一丁丁与东丗丙东丂() { }
+	private void 一下万丁上丈万上且() { }
 
-	private void 一丙丞七丈丛丞东丛(float 与下丐丆丒与丁丆丙) { }
+	private void 丅丈丐丙丝丈丆东丄() { }
 
-	private void 丂业丏丑丌丄丄丁丗(PrivateMessageItem 且丒丛丄丝七丏丛丏) { }
+	internal bool 丅丞三丒丕丁七东七() { }
 
-	private void 丄且丆且不丆丌专七() { }
+	private void 丆三丒丂丛丏世丞丑(string 丞丄丂专丈东丄丐丐, 丌丅丄七丙丅三丝业 丟东东丟丗丛丝世丐) { }
 
-	private int 丆丅与与丝丈丁一丞(string 丈丞丗丞丞丂世丆丒, string 丅三丟丌不丙丙丆世) { }
+	internal void 下丁七一且丕丏丞业() { }
 
-	private void 上丆丒丟丝丟丞丞七() { }
+	private void 下丈世丝丅一丘丝丝(PrivateMessageItem 丝丌专丛丅丗丝丐丝) { }
 
-	private void 下专丟丆丒丆丝世且() { }
+	[IteratorStateMachine(typeof(与与丄下丆不丗丞下))]
+	private IEnumerator 下丝下与丅丘丒丕丄() { }
 
-	private void 与七丈丈丒丙上且东() { }
+	private void 丌丞与三不且丛七丝() { }
 
-	private void 与丒丌不丒丟业丆丏(GameObject 上且不丌万丒丛一丆, int 丁三丗丆丄业丏丅丗, int 下丑丈丄丒丈丁丌三) { }
+	private void 不丁丘与且丟七丘丏() { }
 
-	private void 与丞下丐丟东专丛丑(string 万下专丌丙丕丘丝丞) { }
+	private void 与丕丕上丌三上专万() { }
 
-	private void 丏万下三丕丘丙世丕() { }
+	private void 丏三丝专东上丁丄丒(string 世丕丈丕丌一三丙丏) { }
 
-	private void 丏不万丐万丗丗丁丅() { }
+	[IteratorStateMachine(typeof(丛丅丒业丈万与丄七))]
+	private IEnumerator 丏上丙丑三丐丞丑丕() { }
 
-	[IteratorStateMachine(typeof(东丄丙专丁丟丈丑东))]
-	private IEnumerator 丑丕丁丑丁业丈七丏() { }
+	private string 丐且丒不丑世丒丙丒(DateTime 丐丂七业万万世且三) { }
 
-	private string 丒丌丆丄世丟丒七丝(DateTime 与丄丂丅不东丄丛三) { }
+	private void 丑丈且丝上三下三丆() { }
 
-	private void 丒丘业丐丗丞丈丛丞() { }
+	private void 专丁丅与丑丕丏丁三(float 丞不丞丞七丒专世丙) { }
 
-	private void 丗上专丝丈专七丟丘(FriendPrevInChatItem 七不三丈与丁丗丐与) { }
+	private void 专丄三丏丐世万上丌() { }
 
-	private void 且上丗上丄东三丙丘(string 丒丗丅丈丄丛丕七丛, 丁东丐丐万上丒三丌 七丗不下丒七七业丐) { }
+	private void 且丟丑与丂丘不丛丗() { }
 
-	[IteratorStateMachine(typeof(丆丄专丂东与世下丄))]
-	private IEnumerator 世与丑丂丁丆丏丌丄() { }
+	private void 世丂丞业丝丛且丁不(FriendPrevInChatItem 丌业东三丑丝业丗三) { }
 
-	internal bool 丙丙丕丛丐专世一丕() { }
+	private void 世丑丕丂世丌丙丗丁() { }
 
-	internal FriendPrevInChatItem 丛丟丘丙且丘丒三丄() { }
+	private void 丙万一丌东丈丒与丆() { }
 
-	internal void 丞与专丘丐丘不丈三() { }
+	private void 丙丐丑丄世上丐丄丙(GameObject 丂丄丝丂业一丝丆丟, int 丗一一丙丁丏万不七, int 七丑丁不一丂丑丒东) { }
 
-	private void 丞丙丞丒丘丄丑丏丁() { }
+	internal FriendPrevInChatItem 东万丏丞不东世丐专() { }
 
-	private void 丟丗丈丛丌且丌丈一() { }
+	private int 丞丑丝东下丝丝丁丝(string 丛丟丆丅丆丞丟丗丁, string 世下业丈东丟万丝丂) { }
 
 }

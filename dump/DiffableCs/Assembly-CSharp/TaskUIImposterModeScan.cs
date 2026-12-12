@@ -12,7 +12,7 @@ internal sealed class TaskUIImposterModeScan : TaskUIImposterModeAbstract
 
 		public <>c() { }
 
-		internal void 丗且丗丞下一丌下丅(UILabel x) { }
+		internal void 七丘丙东丛与丁上丂(UILabel x) { }
 
 	}
 
@@ -25,7 +25,7 @@ internal sealed class TaskUIImposterModeScan : TaskUIImposterModeAbstract
 	}
 
 	[CompilerGenerated]
-	private sealed class 世七丏丝丄世一丝丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丗东上且丁丕丅丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -46,7 +46,7 @@ internal sealed class TaskUIImposterModeScan : TaskUIImposterModeAbstract
 		}
 
 		[DebuggerHidden]
-		public 世七丏丝丄世一丝丝(int <>1__state) { }
+		public 三丗东上且丁丕丅丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -82,27 +82,27 @@ internal sealed class TaskUIImposterModeScan : TaskUIImposterModeAbstract
 	private AudioClip fillingClip; //Field offset: 0xA0
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0xA8
-	private float 下丘不丈七下丙丕上; //Field offset: 0xB0
-	private Coroutine 且丘丙丏丄丐丕丙丗; //Field offset: 0xB8
+	private float 万世三上三上一丄丒; //Field offset: 0xB0
+	private Coroutine 丝丈丅丁丈与丂下丛; //Field offset: 0xB8
 
 	public TaskUIImposterModeScan() { }
 
 	protected virtual void OnEnable() { }
 
-	private void 丅东专万丐不业丘且() { }
-
-	[IteratorStateMachine(typeof(世七丏丝丄世一丝丝))]
-	private IEnumerator 丈丏丁一七丙丑丘丙() { }
-
-	protected virtual void 丑万丙丈与丒丆丘七() { }
+	protected virtual void 一丅世丏丛丆丌丈且() { }
 
 	[CompilerGenerated]
-	private void 丒丗丄丏丙丑不丆东() { }
+	private void 丁七丞丌丘丞丌一世() { }
 
-	private void 专丄丁丒下万丙丕丐() { }
+	private void 丆丂丅东丘且丐东与() { }
 
-	protected virtual void 丕丙七万丛业丑万万() { }
+	private void 丈三丒丁丂丝丏业三() { }
 
-	private void 丞业下丘万万一丏与() { }
+	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+
+	private void 丌专上丂丝专丏丘不() { }
+
+	[IteratorStateMachine(typeof(三丗东上且丁丕丅丕))]
+	private IEnumerator 丙东专丗下三下与一() { }
 
 }

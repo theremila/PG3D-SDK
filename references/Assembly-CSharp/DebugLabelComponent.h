@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DebugLabelComponent"sv, "internal sealed class DebugLabelComponent : MonoBehaviour"sv, ""sv, 3, -1},
     {"DebugLabelComponent"sv, "field"sv, "label"sv, "internal UILabel label; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"DebugLabelComponent"sv, "field"sv, "dragScollView"sv, "internal UIDragScrollView dragScollView; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"DebugLabelComponent"sv, "field"sv, "丗丏且上七丑丂丒专"sv, "private Action 丗丏且上七丑丂丒专; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"DebugLabelComponent"sv, "field"sv, "七丏与七丆丐丞丞下"sv, "private Action 七丏与七丆丐丞丞下; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"DebugLabelComponent"sv, "method"sv, "DebugLabelComponent"sv, "public DebugLabelComponent() { }"sv, ""sv, 11, -1},
-    {"DebugLabelComponent"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal DebugLabelComponent 丙一丈丞上万丑业丝(string 三上上丒东丘丝一丅, UIScrollView 丄丈下丑丕丟丗且丛, Color 下三东上丆三丘丟丈 = null) { }"sv, ""sv, 13, -1},
+    {"DebugLabelComponent"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal DebugLabelComponent 世丅专与且万丌丗七(string 丘业丑丕丕丅丙与不, UIScrollView 丘丁丌丟专丝业丙丒, Color 丘东专丑七丗丌业世 = null) { }"sv, ""sv, 13, -1},
 }};
 }

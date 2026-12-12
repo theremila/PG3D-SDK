@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"InGameGUIPart_CapturePoints"sv, "field"sv, "pointCaptureName"sv, "public UILabel pointCaptureName; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"InGameGUIPart_CapturePoints"sv, "field"sv, "message_wait"sv, "public GameObject message_wait; //Field offset: 0x30"sv, ""sv, 6, 48},
     {"InGameGUIPart_CapturePoints"sv, "field"sv, "pointCaptureIndicator"sv, "internal CapturePoints_TimerUI pointCaptureIndicator; //Field offset: 0x38"sv, "[SerializeField]"sv, 8, 56},
-    {"InGameGUIPart_CapturePoints"sv, "field"sv, "世丂专丛且七丑丞一"sv, "private Vector3 世丂专丛且七丑丞一; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"InGameGUIPart_CapturePoints"sv, "field"sv, "三上丗且丗一三丑上"sv, "private Vector3 三上丗且丗一三丑上; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"InGameGUIPart_CapturePoints"sv, "method"sv, "InGameGUIPart_CapturePoints"sv, "public InGameGUIPart_CapturePoints() { }"sv, ""sv, 11, -1},
     {"InGameGUIPart_CapturePoints"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
-    {"InGameGUIPart_CapturePoints"sv, "method"sv, "丌不丞丈丁丐丄七丟"sv, "internal void 丌不丞丈丁丐丄七丟(Vector3 丏丄且且丙丏丑丕丒) { }"sv, ""sv, 15, -1},
+    {"InGameGUIPart_CapturePoints"sv, "method"sv, "丆与丅丞万专丆丒三"sv, "internal void 丆与丅丞万专丆丒三(Vector3 丁丅七丅丅丈丒上丘) { }"sv, ""sv, 15, -1},
 }};
 }

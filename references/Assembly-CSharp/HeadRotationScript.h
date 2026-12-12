@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/HeadRotationScript.c
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "HeadRotationScript"sv, "public class HeadRotationScript : PGBehaviour"sv, ""sv, 3, -1},
     {"HeadRotationScript"sv, "field"sv, "gunPoint"sv, "public Transform gunPoint; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"HeadRotationScript"sv, "field"sv, "与不与丁业丄丌丞丒"sv, "private float 与不与丁业丄丌丞丒; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"HeadRotationScript"sv, "field"sv, "丟东七世丕丁业丈业"sv, "private float 丟东七世丕丁业丈业; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"HeadRotationScript"sv, "method"sv, "HeadRotationScript"sv, "public HeadRotationScript() { }"sv, ""sv, 8, -1},
     {"HeadRotationScript"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 10, -1},
     {"HeadRotationScript"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},

@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TransportViewAnimationController.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TransportViewAnimationController"sv, "internal class TransportViewAnimationController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TransportViewAnimationController"sv, "struct"sv, "丁丐丛丑丑且丛丌丈"sv, "private struct 丁丐丛丑丑且丛丌丈"sv, ""sv, 5, -1},
-    {"TransportViewAnimationController.丁丐丛丑丑且丛丌丈"sv, "field"sv, "七丝专丆一下丄且且"sv, "internal const string 七丝专丆一下丄且且; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"TransportViewAnimationController.丁丐丛丑丑且丛丌丈"sv, "field"sv, "三丌世上丂丕丌上下"sv, "internal const string 三丌世上丂丕丌上下; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"TransportViewAnimationController"sv, "field"sv, "state"sv, "private string state; //Field offset: 0x20"sv, "[SerializeField] [七世与丄专丌丁七东]"sv, 14, 32},
+    {"TransportViewAnimationController"sv, "struct"sv, "丒东丏丙丟业万丟上"sv, "private struct 丒东丏丙丟业万丟上"sv, ""sv, 5, -1},
+    {"TransportViewAnimationController.丒东丏丙丟业万丟上"sv, "field"sv, "一东三七业丕丐丌丏"sv, "internal const string 一东三七业丕丐丌丏; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"TransportViewAnimationController.丒东丏丙丟业万丟上"sv, "field"sv, "丘丛丟丈不专不丌丆"sv, "internal const string 丘丛丟丈不专不丌丆; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"TransportViewAnimationController"sv, "field"sv, "state"sv, "private string state; //Field offset: 0x20"sv, "[SerializeField] [丐丂丅东东丂丂丄丆]"sv, 14, 32},
     {"TransportViewAnimationController"sv, "field"sv, "animations"sv, "private Animation[] animations; //Field offset: 0x28"sv, "[SerializeField]"sv, 16, 40},
-    {"TransportViewAnimationController"sv, "field"sv, "丕业业丝丝丏丆东丄"sv, "private TransportControllerBase 丕业业丝丝丏丆东丄; //Field offset: 0x30"sv, ""sv, 17, 48},
+    {"TransportViewAnimationController"sv, "field"sv, "丏丈丆丘丁丒不丕万"sv, "private TransportControllerBase 丏丈丆丘丁丒不丕万; //Field offset: 0x30"sv, ""sv, 17, 48},
     {"TransportViewAnimationController"sv, "method"sv, "TransportViewAnimationController"sv, "public TransportViewAnimationController() { }"sv, ""sv, 19, -1},
     {"TransportViewAnimationController"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 21, -1},
     {"TransportViewAnimationController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 23, -1},
-    {"TransportViewAnimationController"sv, "method"sv, "七业东丝业与丐丛专"sv, "private void 七业东丝业与丐丛专(string 丅丛丈丐丛丌丄丌丘) { }"sv, ""sv, 25, -1},
+    {"TransportViewAnimationController"sv, "method"sv, "东万三丄丐丘丈丂丗"sv, "private void 东万三丄丐丘丈丂丗(string 丅东东万丄三丝丌丞) { }"sv, ""sv, 25, -1},
 }};
 }

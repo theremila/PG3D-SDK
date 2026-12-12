@@ -12,17 +12,17 @@ internal sealed class PrivacyBannerWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 丒丗丄丏丙丑不丆东() { }
+		internal void 丁七丞丌丘丞丌一世() { }
 
 	}
 
-	private static bool 丞丑丘丕专丄不业丄; //Field offset: 0x0
-	private static bool 丄丟丁且丘下丕丕一; //Field offset: 0x1
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A0
+	private static bool 丕丟七丏丌丐东丘一; //Field offset: 0x0
+	private static bool 一丑丄丞丁三丝业专; //Field offset: 0x1
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0
 	[SerializeField]
 	private UILabel _versionLabel; //Field offset: 0x1A8
 
-	internal static bool 丙丑丈丛丑万丗丈专
+	internal static bool 下丕七东七丞丒丑丌
 	{
 		internal get { } //Length: 480
 	}
@@ -43,6 +43,6 @@ internal sealed class PrivacyBannerWindow : BannerWindow
 
 	public void U_ShowTermsOfUse() { }
 
-	internal static bool 丞丈不丐丐丈丄上且() { }
+	internal static bool 专丁且丆丑下业丏专() { }
 
 }

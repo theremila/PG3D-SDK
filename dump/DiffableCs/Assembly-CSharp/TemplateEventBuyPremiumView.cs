@@ -12,24 +12,24 @@ internal sealed class TemplateEventBuyPremiumView : TemplateEventViewComonentBas
 
 		public <>c() { }
 
-		internal bool 丁丛丕丛不丈丅丞三(TemplateEventPremiumOfferView offer) { }
+		internal bool 一丅东七丕丒世丗与(TemplateEventPremiumOfferView offer) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丅东丕丟丈丁丘丒
+	private sealed class 丏下不与与丝丄丌万
 	{
-		public 丌与丁丆丞丂下一丙 promotion; //Field offset: 0x10
+		public 丁万丟丒丒丕一丂丝 promotion; //Field offset: 0x10
 
-		public 下丅东丕丟丈丁丘丒() { }
+		public 丏下不与与丝丄丌万() { }
 
-		internal bool 丛七丅丕丙丞丐丟丁(东丝丐与丑与丞上丆 offer) { }
+		internal bool 上丒丝且丆丑丞万东(一丟且不一丑丂丙专 offer) { }
 
 	}
 
-	private const string 丗业与业世丁一丏丂; //Field offset: 0x0
-	private const string 丐三丂东不丟世业丅; //Field offset: 0x0
-	private const float 丐丑上专七丛丑丅下; //Field offset: 0x0
+	private const string 丏丛丕不丗丙下丝丌; //Field offset: 0x0
+	private const string 世丐丏丆丗丁丑丕丕; //Field offset: 0x0
+	private const float 专七丌丟丘丁丘丛丕; //Field offset: 0x0
 	[SerializeField]
 	private SimpleBunner simpleBanner; //Field offset: 0x70
 	[SerializeField]
@@ -38,14 +38,14 @@ internal sealed class TemplateEventBuyPremiumView : TemplateEventViewComonentBas
 	private TemplateEventPassShowcaseView passView; //Field offset: 0x80
 	[SerializeField]
 	private List<GameObject> standardViewObjects; //Field offset: 0x88
-	private List<TemplateEventPremiumOfferView> 丌丌七丆不丁丌且丞; //Field offset: 0x90
-	private List<东丝丐与丑与丞上丆> 丘一上丝丙丑且丒七; //Field offset: 0x98
-	private bool 丌一万丈丅下世丘丁; //Field offset: 0xA0
-	private 业丄世一丗一业丕丕 丈万丏万丑丗丕专丞; //Field offset: 0xA4
-	private bool 丛丑丁丟丂丏一世丗; //Field offset: 0xA8
-	private string 丕丝且三万上丌东且; //Field offset: 0xB0
-	private int 丙且丐丈丗丒三万丟; //Field offset: 0xB8
-	private bool 万丄下丝上丕丂丕丛; //Field offset: 0xBC
+	private List<TemplateEventPremiumOfferView> 丙不不七丄世业丐三; //Field offset: 0x90
+	private List<一丟且不一丑丂丙专> 丂丙丑不丕丅且丌专; //Field offset: 0x98
+	private bool 丟丈丕不丟世丁丁下; //Field offset: 0xA0
+	private 丞一专丑三下丙万一 丗丗丟业丒七丏丛专; //Field offset: 0xA4
+	private bool 丟丁丕丄不东下丙丆; //Field offset: 0xA8
+	private string 丁丁丞三与下下七与; //Field offset: 0xB0
+	private int 一丂不丟丕丁丙不丝; //Field offset: 0xB8
+	private bool 丄丏丅且万丝丕三丞; //Field offset: 0xBC
 
 	public TemplateEventBuyPremiumView() { }
 
@@ -59,31 +59,31 @@ internal sealed class TemplateEventBuyPremiumView : TemplateEventViewComonentBas
 
 	public void U_ShowBuyPremiumBanner() { }
 
-	private void 丁三丌与丄丒丕业不() { }
+	private void 一丏东业丟与上世且() { }
 
-	private void 丅一丌丈丅丗一业丏(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三) { }
-
-	internal void 丆丏下丞丛万且丐东(TemplateEventPassShowcaseView 丝丆丙丂上世丙不丏) { }
-
-	internal virtual void 三丄丕丟丕三业丞丝() { }
-
-	private void 上丘丛丄丗下丅业丄() { }
-
-	internal void 不丂丙专丁下丁丝丑(bool 与专丕丏丗丄丅且丆) { }
-
-	private string 丐且丘丟丅丌与三一() { }
+	private void 丁万丁丁丈不丘七专(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
 
 	[CompilerGenerated]
-	private bool 丒不且丞丏专丙丁丏(七万丑丟丅业丂丐丕 丝丞丝丙一丏丟万下) { }
+	private bool 丂丘三丌东丈丝下丆(丘上七丐世一业万且 丘万丄丘丐业丝不下) { }
 
-	private void 且与三丄丏下丐丟丕(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈, int 丝下丙丁丒下丛下丁) { }
+	private string 万一一丂丟丆丞丁丌() { }
 
-	private string 世业上丈丞丗丅万上() { }
+	internal void 上丛一下丂丄丁丑丁(bool 丏丈一业下丈丙丏丘) { }
 
-	private void 东一丄丏丈不丗丞业(丆丆七下丝丆丑七丒<丝丁丂下丅丕丘七业> 丐丈丗丗丟丟三丅丌) { }
+	private void 下丏一丄丄丑丆业不() { }
 
-	private void 东丟下丆丑丁丝丙丄() { }
+	internal void 不万丁业不丛丅万丏(TemplateEventPassShowcaseView 上丝丅东丁三丄一万) { }
 
-	private void 丝丄丛专丘万万丞丂(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
+
+	private string 丘不上东且专不东丙() { }
+
+	private void 丙丗上不世丏业丁丟(丈万丕丆世丂丌业世<与丒丌丈丐丌丅丝下> 丛丁丐丈不下丑丈丈) { }
+
+	private void 丝丑七丅不丕丑丏丝() { }
+
+	private void 丟上不丝东七万上专(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+
+	private void 丟丙丑丄丝一世不三(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, int 丑万专丟专东不业丈) { }
 
 }

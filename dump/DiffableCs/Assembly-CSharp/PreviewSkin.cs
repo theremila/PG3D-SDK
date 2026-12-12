@@ -3,20 +3,20 @@
 public class PreviewSkin : MonoBehaviour
 {
 	public Camera previewCamera; //Field offset: 0x20
-	private Vector2 与丏丄丑丙丕三丘东; //Field offset: 0x28
-	private bool 万七下丅三丟丅丗丑; //Field offset: 0x30
-	private GameObject 丒七三丐一不丞下丕; //Field offset: 0x38
-	private float 丈丘丕丝丟丕专丄与; //Field offset: 0x40
-	private float 万丄下与世丙丟丐一; //Field offset: 0x44
-	private Rect 不丅不丘下丝丌万丑; //Field offset: 0x48
-	private Vector3 丟丈丝丞丁三丂丂三; //Field offset: 0x58
-	private Vector3 世且丞万丆丅三与不; //Field offset: 0x64
+	private Vector2 世三丌丟丌丂丐与万; //Field offset: 0x28
+	private bool 下世万丝七专丒丐专; //Field offset: 0x30
+	private GameObject 万七丘不东丟东万万; //Field offset: 0x38
+	private float 上丐丌丞丛丟丒丑丈; //Field offset: 0x40
+	private float 丆丒三丂三丌丛下丒; //Field offset: 0x44
+	private Rect 丈丘丁丑丝丆七万丈; //Field offset: 0x48
+	private Vector3 与丐丛丑且下世丘一; //Field offset: 0x58
+	private Vector3 丆一丟丕丄一不丁业; //Field offset: 0x64
 
 	public PreviewSkin() { }
 
-	public GameObject GameObjectOnTouch(Vector2 与丏丄丑丙丕三丘东) { }
+	public GameObject GameObjectOnTouch(Vector2 世三丌丟丌丂丐与万) { }
 
-	public void Highlight(GameObject 上且不丌万丒丛一丆) { }
+	public void Highlight(GameObject 丂丄丝丂业一丝丆丟) { }
 
 	private void OnDisable() { }
 
@@ -24,7 +24,7 @@ public class PreviewSkin : MonoBehaviour
 
 	private void Start() { }
 
-	public void Unhighlight(GameObject 上且不丌万丒丛一丆) { }
+	public void Unhighlight(GameObject 丂丄丝丂业一丝丆丟) { }
 
 	private void Update() { }
 

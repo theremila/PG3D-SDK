@@ -21,6 +21,6 @@ internal sealed class CreateAccountWithConsent : MonoBehaviour
 
 	public void OnTargetingCheckboxChanged() { }
 
-	private void 丁一丕丅丐专七丙丒() { }
+	private void 丐万丛丆丐丁丗丄丐() { }
 
 }

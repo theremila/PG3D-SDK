@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "FocusSoundController"sv, "public class FocusSoundController : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.FocusSoundController"sv, "method"sv, "FocusSoundController"sv, "public FocusSoundController() { }"sv, ""sv, 6, -1},
     {"PGCompany.FocusSoundController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 8, -1},
-    {"PGCompany.FocusSoundController"sv, "method"sv, "OnApplicationFocus"sv, "private void OnApplicationFocus(bool 丐丆丅丕丛世丏丆上) { }"sv, ""sv, 10, -1},
-    {"PGCompany.FocusSoundController"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool 丆万丘丕万世一万三) { }"sv, ""sv, 12, -1},
-    {"PGCompany.FocusSoundController"sv, "method"sv, "丙丄丗丒丑丞丄下丈"sv, "private void 丙丄丗丒丑丞丄下丈(bool 丁丂专上与丂与下不) { }"sv, ""sv, 14, -1},
+    {"PGCompany.FocusSoundController"sv, "method"sv, "OnApplicationFocus"sv, "private void OnApplicationFocus(bool 万世丏专丆丟三不丌) { }"sv, ""sv, 10, -1},
+    {"PGCompany.FocusSoundController"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool 万丗丗丂丘万业丂丗) { }"sv, ""sv, 12, -1},
+    {"PGCompany.FocusSoundController"sv, "method"sv, "且下丝丝丄七一三世"sv, "private void 且下丝丝丄七一三世(bool 丂下丅丕万专丝世丕) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -14,27 +14,16 @@ internal sealed class HoldPositionsPointsController : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 下丂下丅与且三丑丛() { }
+		internal bool 丄且下丏且丛与三丐() { }
 
-		internal bool 不丈丅万丘专丕一下() { }
+		internal bool 丏七万丏上七丆丈世() { }
 
-		internal bool 丙与丟丂丕丐丕丟下() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下丈业与不丙丒丟七
-	{
-		public List<Int32> exeptPoints; //Field offset: 0x10
-
-		public 下丈业与不丙丒丟七() { }
-
-		internal bool 不丂丐丐与丗丈万下(HoldPositionsPoint point) { }
+		internal bool 专丑丆丘下东业一丝() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下业丆丂丂下丛丘丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丏丅下丄丆丑一丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -53,7 +42,7 @@ internal sealed class HoldPositionsPointsController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下业丆丂丂下丛丘丈(int <>1__state) { }
+		public 丅丏丅下丄丆丑一丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -68,6 +57,17 @@ internal sealed class HoldPositionsPointsController : PGBehaviour
 
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丈万丒丅与一不专业
+	{
+		public List<Int32> exeptPoints; //Field offset: 0x10
+
+		public 丈万丒丅与一不专业() { }
+
+		internal bool 专丟丐不不丐不丄专(HoldPositionsPoint point) { }
 
 	}
 
@@ -86,29 +86,29 @@ internal sealed class HoldPositionsPointsController : PGBehaviour
 	private int pointCycles; //Field offset: 0x70
 	[SerializeField]
 	private int _newestPointCreateOrder; //Field offset: 0x74
-	private List<HoldPositionsPoint> 东专七且业七丌丛丟; //Field offset: 0x78
-	private List<Int32> 丘上丘万世丐丁丅不; //Field offset: 0x80
-	private HoldPositionsController 上下三丙与丝丛丝丆; //Field offset: 0x88
-	private bool 丆世丐东丙东丟丌一; //Field offset: 0x90
+	private List<HoldPositionsPoint> 上丁丅且世丏丌下丑; //Field offset: 0x78
+	private List<Int32> 丙七丛东专丑丈三丈; //Field offset: 0x80
+	private HoldPositionsController 丆与丄上丝丕丂且不; //Field offset: 0x88
+	private bool 丄与丙丞万与下丄丗; //Field offset: 0x90
 	public Action PointsApplied; //Field offset: 0x98
-	private bool 一世丘上万业专上世; //Field offset: 0xA0
-	private List<Int32> 且七丌东一丛与丂且; //Field offset: 0xA8
-	private List<Int32> 丏上三丈下丗丒丞专; //Field offset: 0xB0
+	private bool 丏不万万丗丆丌与丈; //Field offset: 0xA0
+	private List<Int32> 丒东下丐下丐丗下丝; //Field offset: 0xA8
+	private List<Int32> 丛丄业东丅与上七丏; //Field offset: 0xB0
 
-	private int 丏下丗三丂丈业丁丕
-	{
-		private get { } //Length: 291
-	}
-
-	private int 丗丙丐东丕丑东丅丕
+	private int 丑一丏丕东丟丆丐丆
 	{
 		private get { } //Length: 4
 		private set { } //Length: 4
 	}
 
-	internal HoldPositionsPoint[] 东丗不上丐丘下不世
+	internal HoldPositionsPoint[] 丒丁不专丕丁且丝丞
 	{
 		internal get { } //Length: 5
+	}
+
+	private int 丗业上世丒丟丄与丈
+	{
+		private get { } //Length: 291
 	}
 
 	private static HoldPositionsPointsController() { }
@@ -127,67 +127,67 @@ internal sealed class HoldPositionsPointsController : PGBehaviour
 
 	private void Update() { }
 
-	private void 丄丁与专丏万丘万丟() { }
+	internal HoldPositionsPoint 丄不业丑丁丑三丟丟(int 东三丑丗丟丟丑丘与) { }
 
-	private void 丄东一丗丏丌丄业不() { }
+	private void 丅丄丗丄丞丈丑丗上(int 且丏丛丟丛且专丈丁) { }
 
-	private void 丄东一丗丏丌丄业不(HoldPositionsPoint[] 丌万东万丕与丞丂一) { }
+	private void 丅丑专丘下丟七丄丗() { }
 
-	private void 丅东且丒丞丆丄东丈() { }
+	private void 丆业丞丒与丄下丐丕() { }
 
-	private void 丆下丆专上三专专丝(List<Int32> 且七丌东一丛与丂且) { }
+	private void 丆丝上东上丒世一东(int 丞丟丙丅下万丒丙七) { }
 
-	private void 万七丙业七丙三万下(List<Int32> 上丛专业业丝丌丘丄 = null, bool 丞东下丗丌丂业丕丌 = false) { }
+	private void 万七丙丂业丄丄丘万() { }
 
-	private void 丈丟丝万丗一七三丑() { }
+	private string 三万丅丄上丕丟丘丕() { }
 
-	private void 上丞东上丁专丕丟丕() { }
+	private void 下万丄丕与丟丒下丁() { }
 
-	private void 下且三丗丅丄三上一(int 世丅丑丄三三丛与丄) { }
+	private void 丌丒丁世丕丁东丙丈() { }
 
-	private int 丌不丗三丏丘丑丆丟() { }
+	private void 不与丐丌下丑三丅丑() { }
 
-	private void 丌丒丈丄丒丗丂丞丑(int 世丅丑丄三三丛与丄) { }
+	private void 不丐三丙丂丒三世万() { }
 
-	private void 丌世世与与业专三业() { }
+	private void 丐丅万丞丕丛丄丘丏() { }
 
-	internal HoldPositionsPoint[] 不丏丂东丌业丂丒与() { }
+	private void 丐丅专丂丁丏丗业东() { }
 
-	private void 不丗丗丈丒丐丄下与() { }
+	private void 丐丅专丂丁丏丗业东(HoldPositionsPoint[] 丂丒丒与丏丕丗丙丁) { }
 
-	private int 丏下丂丏丂上七与专() { }
+	private void 丐世丛丞东世业丏丘() { }
 
-	private void 丏丕丄丐丁丈丟下丌(int 丞丟丟上七丗不下丐) { }
+	private void 丒七下丁丛万丐丑丅(Hashtable 专丌世世一丝丙丁丂) { }
 
-	private void 丑丑不业万丕七业东(Hashtable 世上丅且且一世丄上) { }
+	private void 丒与丘世且世丞丛丗() { }
 
-	[IteratorStateMachine(typeof(下业丆丂丂下丛丘丈))]
-	private IEnumerator 丑丗上上丞业丁丌丟() { }
+	internal HoldPositionsPoint[] 丒丑丗丑丄业丑丑丒() { }
 
-	private void 丗丑丄丌丈丌专专丑(List<Int32> 丁下丟丄丑丘专东专) { }
+	private void 丒丕丞上丘不丈七丁(int 且丏丛丟丛且专丈丁) { }
 
-	internal HoldPositionsPoint 且不上万不丄丗丝三(int 丏丛七专三丕丆世一) { }
+	internal List<HoldPositionsPoint> 专丑三丈丕与下丌丘() { }
 
-	private void 且与丘丛丞丈下东丛() { }
+	private void 专世丟丌世不丑丐东(List<Int32> 丒东下丐下丐丗下丝) { }
 
-	private void 丕丐与丗不三丕且丂() { }
+	private void 丗丆丏上丄丝不万一() { }
 
-	private void 世业丗七丆丏三丈世() { }
+	private int 丗专丅丅七丄丁下丕() { }
 
-	private void 丘丂丂丁世专专丒丑() { }
+	[IteratorStateMachine(typeof(丅丏丅下丄丆丑一丕))]
+	private IEnumerator 世下丆丅丟丁丒丄东() { }
 
-	private void 丙不与业不且丗不东() { }
+	private void 业丁丘下丆丝万丕丄(List<Int32> 丆不专不丅丕丈上丑 = null, bool 丂丌丕丁丑不丄丄丞 = false) { }
 
-	private void 丛丞三东丈丝丅丟万() { }
+	private void 业七丗丈上丒专世不() { }
 
-	private void 东丅丌七且一丂丏丌() { }
+	private void 东丁世丝丆丁丏丅一() { }
 
-	private void 东丐专丄丗丁一下业() { }
+	private void 东丂丛丗东丏七丌丐(List<Int32> 与丒丒万丁丆与丕与) { }
 
-	private string 丞世世丑丞一丑丘且() { }
+	private void 东丟丙丈丅丘丌丗上() { }
 
-	internal List<HoldPositionsPoint> 丞丝丝丞与丅上丌不() { }
+	private int 丝东一丄丝丛丁丙丆() { }
 
-	private void 丟上丕与万七一丈丛() { }
+	private void 丞七专丛丈丟专专丒() { }
 
 }

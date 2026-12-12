@@ -2,35 +2,35 @@
 
 public class HeartEffect : MonoBehaviour
 {
-	internal enum 丙丞丄丕丗丌丗且三 : int
+	internal enum 丂不丄专下丗专丄丙 : int
 	{
 		Hearts = 0,
 		Armor = 1,
 		Mech = 2,
 	}
 
-	private UISprite 丕七上丁东三丅上丗; //Field offset: 0x20
-	private bool 丅丒世丕且专三东业; //Field offset: 0x28
-	private bool 丞丞七三丄一业丒不; //Field offset: 0x29
-	private Vector3 丂不丏不上七丐丄丈; //Field offset: 0x2C
-	private string 不丟丅上丒丄丛丐丆; //Field offset: 0x38
+	private UISprite 丙东丗丒三丄万上世; //Field offset: 0x20
+	private bool 下丐三丆与不丛丟专; //Field offset: 0x28
+	private bool 丛一丛世且三三东丙; //Field offset: 0x29
+	private Vector3 丄丒丌专三丛七丅丙; //Field offset: 0x2C
+	private string 丕东丟专且丁丒丁丑; //Field offset: 0x38
 	public int heartIndex; //Field offset: 0x40
-	private readonly String[] 七东与丒丟丁丒丂七; //Field offset: 0x48
+	private readonly String[] 丁丐丄丞三不丙丛丘; //Field offset: 0x48
 
 	public HeartEffect() { }
 
-	public void Animate(int 丏丛七专三丕丆世一, 丙丞丄丕丗丌丗且三 专万丁丌且丌万丟丘) { }
+	public void Animate(int 东三丑丗丟丟丑丘与, 丂不丄专下丗专丄丙 丐丄丈业丆七丆不丕) { }
 
 	private void Awake() { }
 
-	public string GetMechHealthSpriteName(int 丏丛七专三丕丆世一) { }
+	public string GetMechHealthSpriteName(int 东三丑丗丟丟丑丘与) { }
 
-	public void SetIndex(int 丏丛七专三丕丆世一, 丙丞丄丕丗丌丗且三 专万丁丌且丌万丟丘) { }
+	public void SetIndex(int 东三丑丗丟丟丑丘与, 丂不丄专下丗专丄丙 丐丄丈业丆七丆不丕) { }
 
 	private void Update() { }
 
-	private void 上世丐下丈丗丞丗丟(bool 且三丆丈丙丏东丏业) { }
+	private void 丁业且丘万丕下下丕(bool 专丙丏丒不三三三与) { }
 
-	private void 丑丁业一业业丛丌一(string 丂三丝万丄丞丌不丟) { }
+	private void 丂丁丝丏东与且七万(string 丟丝与不丁丑丌万丈) { }
 
 }

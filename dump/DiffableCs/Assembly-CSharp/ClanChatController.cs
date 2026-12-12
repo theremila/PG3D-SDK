@@ -6,9 +6,9 @@ public class ClanChatController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丁东丐丐万上丒三丌, String> <>9__43_0; //Field offset: 0x8
-		public static Func<丌丟丈不丞丌东与丐, String> <>9__43_1; //Field offset: 0x10
-		public static Func<业专丙万丂世丌丄专, Double> <>9__43_4; //Field offset: 0x18
+		public static Func<丌丅丄七丙丅三丝业, String> <>9__43_0; //Field offset: 0x8
+		public static Func<丁一丐专丝丄丐世不, String> <>9__43_1; //Field offset: 0x10
+		public static Func<丅丑三丈世丟三专东, Double> <>9__43_4; //Field offset: 0x18
 		public static Comparison<Transform> <>9__43_5; //Field offset: 0x20
 		public static Comparison<Transform> <>9__65_0; //Field offset: 0x28
 
@@ -16,20 +16,20 @@ public class ClanChatController : MonoBehaviour
 
 		public <>c() { }
 
-		internal string 丏专丂丙丏一丝丈丕(丌丟丈不丞丌东与丐 x) { }
+		internal double 一丗三丘丝一下且万(丅丑三丈世丟三专东 x) { }
 
-		internal double 丗丏丛丌丈丈专上不(业专丙万丂世丌丄专 x) { }
+		internal int 丂丄丐下丈丅丞丒丛(Transform x, Transform y) { }
 
-		internal string 丝丅丒丌下东丙上东(丁东丐丐万上丒三丌 x) { }
+		internal string 与丝三上万丌丁丅丗(丁一丐专丝丄丐世不 x) { }
 
-		internal int 丞万丆丒丂不下丈丟(Transform x, Transform y) { }
+		internal int 且专丂丒丁七丒丁不(Transform x, Transform y) { }
 
-		internal int 丞丟丞丗下丗丒丄丌(Transform x, Transform y) { }
+		internal string 丙丈丗丗丌与丞丒丐(丌丅丄七丙丅三丝业 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下下丏万丞万专专丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丟丝丁丑丗丅丂丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -48,7 +48,7 @@ public class ClanChatController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下下丏万丞万专专丕(int <>1__state) { }
+		public 一丟丝丁丑丗丅丂丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -67,23 +67,23 @@ public class ClanChatController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丘丆丘三丘丝丆丒
+	private sealed class 丑与丞丈专丛丟丐且
 	{
 		public List<String> nonexistedPlayers; //Field offset: 0x10
-		public Func<丁东丐丐万上丒三丌, Boolean> <>9__6; //Field offset: 0x18
+		public Func<丌丅丄七丙丅三丝业, Boolean> <>9__6; //Field offset: 0x18
 
-		public 东丘丆丘三丘丝丆丒() { }
+		public 丑与丞丈专丛丟丐且() { }
 
-		internal bool 七丏上丑丏万丆丐丄(丁东丐丐万上丒三丌 x) { }
+		internal bool 丌丄丗丞丒丏一丛丏(丌丅丄七丙丅三丝业 x) { }
 
-		internal bool 下丅丈丁丟不万丝下(丁东丐丐万上丒三丌 x) { }
+		internal bool 丑一专丄与丘丂丝世(丁一丐专丝丄丐世不 x) { }
 
-		internal bool 丕丘丌三丛丕与一东(丌丟丈不丞丌东与丐 x) { }
+		internal bool 丘一丗丕丑丌与丟三(丌丅丄七丙丅三丝业 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞且丕丏上专且东丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丌三丛丐丙丒丞且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -102,7 +102,7 @@ public class ClanChatController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞且丕丏上专且东丁(int <>1__state) { }
+		public 丘丌三丛丐丙丒丞且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -121,7 +121,7 @@ public class ClanChatController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丛丟且丐三丙丆东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙万丈丐东业丟丑与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -140,7 +140,7 @@ public class ClanChatController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟丛丟且丐三丙丆东(int <>1__state) { }
+		public 丙万丈丐东业丟丑与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -158,10 +158,10 @@ public class ClanChatController : MonoBehaviour
 
 	}
 
-	internal static ClanChatController 业丅业万世丐万三上; //Field offset: 0x0
-	private static List<String> 世三东丝丂丅丝丛七; //Field offset: 0x8
-	private static Color[] 东丂专三与三丂东丌; //Field offset: 0x10
-	private static Dictionary<String, Int32> 丙丐下丗丙世三丅丏; //Field offset: 0x18
+	internal static ClanChatController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	private static List<String> 丏丁东丈上丏三丐丒; //Field offset: 0x8
+	private static Color[] 丟丗丞丘七东东丐下; //Field offset: 0x10
+	private static Dictionary<String, Int32> 业丕三丘不丙一丗专; //Field offset: 0x18
 	[SerializeField]
 	private Transform _chatsContainer; //Field offset: 0x20
 	[SerializeField]
@@ -177,21 +177,21 @@ public class ClanChatController : MonoBehaviour
 	public UIButton chatSendButton; //Field offset: 0x50
 	public UITable chatTable; //Field offset: 0x58
 	public UIScrollView chatScrollView; //Field offset: 0x60
-	private UIPanel 上丕七丆丗且东丕丙; //Field offset: 0x68
+	private UIPanel 且业丒专丕丞丝丁下; //Field offset: 0x68
 	public GameObject serviceMessagePrefab; //Field offset: 0x70
 	public GameObject stickersShopBanner; //Field offset: 0x78
 	public UIInput chatInput; //Field offset: 0x80
 	public AudioClip sendMessageSound; //Field offset: 0x88
 	[SerializeField]
 	private UIPanel _panelSmiles; //Field offset: 0x90
-	private List<业专丙万丂世丌丄专> 业丘丒丁丟丐丑丞丅; //Field offset: 0x98
-	private List<ClanServiceMessageItem> 丛丝丂丞一一世丂专; //Field offset: 0xA0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0xA8
-	private PrivateClanChatController 丘且丒七丒丂丛丆丑; //Field offset: 0xB0
-	private bool 丕丏且丝丗专与丑丂; //Field offset: 0xB8
-	private Comparison<Transform> 与丌丛丙丅业丄丂丒; //Field offset: 0xC0
+	private List<丅丑三丈世丟三专东> 丂东丑不丒丗丗下丒; //Field offset: 0x98
+	private List<ClanServiceMessageItem> 丘丑上丙丒丈丒丞丒; //Field offset: 0xA0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0xA8
+	private PrivateClanChatController 丕丟万丛丟丕专业丆; //Field offset: 0xB0
+	private bool 丈丆丆丆丈丙丐丄丛; //Field offset: 0xB8
+	private Comparison<Transform> 丒丝上上且一专丐与; //Field offset: 0xC0
 
-	private static List<String> 丙业三丕丝东七丐三
+	private static List<String> 丈丛丘丆丛丘丁一丗
 	{
 		private get { } //Length: 460
 	}
@@ -220,63 +220,63 @@ public class ClanChatController : MonoBehaviour
 
 	public void OpenPrivateChat() { }
 
-	public void SendChatMessage(string 三上上丒东丘丝一丅, string 丆丙丂业与丆丞丏丑) { }
+	public void SendChatMessage(string 丘业丑丕丕丅丙与不, string 与丒丛丝丗世不不万) { }
 
-	public void SendSmile(string 丈与万上七丂世丞丕) { }
+	public void SendSmile(string 丄世东丝丁丑世三业) { }
 
 	private void Start() { }
 
 	public void U_Hide() { }
 
-	public void UpdateChatMessages(bool 万丑不三丁丝丑与丛) { }
+	public void UpdateChatMessages(bool 丕丄不丈丝丗东丒一) { }
 
-	private void 丂业丏丑丌丄丄丁丗(ClanServiceMessageItem 且丒丛丄丝七丏丛丏) { }
+	private void 丁丟世丑丘一与丁七() { }
 
-	[IteratorStateMachine(typeof(下下丏万丞万专专丕))]
-	private IEnumerator 丄丆丗不丑丗丐丁丟() { }
+	[IteratorStateMachine(typeof(丘丌三丛丐丙丒丞且))]
+	private IEnumerator 丂丄一三丐上丕三丐() { }
 
-	private static string 丆万丟丞丐世丂丒丙(Color 且丗丌东丕东丏三丙) { }
+	internal void 丅三丏丂且丘丒丁丘() { }
 
-	private void 万丈七丘丙世上丞丟() { }
+	private static List<String> 丆东万丑丞丈七世丁() { }
 
-	private void 丌丌丌不丌万七世丝() { }
+	private void 万丘下丑丑丏世七专() { }
 
-	private void 不丐丕上丗丄丏万丕() { }
+	private void 丈业丆丟一丟与世丕() { }
 
-	internal static void 不丘丛世丞丐丝不万() { }
+	private int 丈丞世世丁丄丒与丐(string 丙丁丆专丘丆与丌上) { }
 
-	private void 与一丈丙业丈丂丑丕() { }
+	private void 三丂丗与丙丂与下与(bool 丆一下万丄三丅丕丙, bool 业丟不一丝丝七与丐) { }
 
-	private void 与丏万丒丐丌且丁上() { }
+	internal static void 三不下丆丘东上且且() { }
 
-	private void 丐丞丂丝丄丏丛与丕(string 丟丝万丏丟丑丈丗业) { }
+	private void 下丈世丝丅一丘丝丝(ClanServiceMessageItem 丝丌专丛丅丗丝丐丝) { }
 
-	private void 丐丟丈下丐丈丕且丝(bool 丆丁丏丟不一三丄世, bool 丒世丐丆万丄东世丄) { }
+	private static string 下世丏丙且丛丛丂七(Color 不丆上东丆东丘丆丒) { }
 
-	internal bool 丑丏丛七丑丝丆丁丝() { }
+	private void 丌专丙丙不世丈丘丂(bool 丆一下万丄三丅丕丙, bool 业丟不一丝丝七与丐) { }
 
-	internal void 丑且丂丆万世世丄丅() { }
+	[IteratorStateMachine(typeof(一丟丝丁丑丗丅丂丏))]
+	private IEnumerator 丏上丙丑三丐丞丑丕(bool 丕丄不丈丝丗东丒一) { }
 
-	[IteratorStateMachine(typeof(丟丛丟且丐三丙丆东))]
-	private IEnumerator 丑丕丁丑丁业丈七丏(bool 万丑不三丁丝丑与丛) { }
+	internal bool 丐丒丝丁丒丏万丗万() { }
 
-	private string 丒丌丆丄世丟丒七丝(DateTime 与丄丂丅不东丄丛三) { }
+	private string 丐且丒不丑世丒丙丒(DateTime 丐丂七业万万世且三) { }
 
-	internal void 丗丈丌丝丒万丘丂丕() { }
+	private void 丑一且不且丟丁丘七() { }
 
-	private void 世万丞世下丐丄业丙(bool 丆丁丏丟不一三丄世, bool 丒世丐丆万丄东世丄) { }
+	private void 丑丗丙丞丒丐一丐且(ClanServiceMessageItem 万丙且丕丑丛丕下下, 丁一丐专丝丄丐世不 丟东东丟丗丛丝世丐) { }
 
-	private static List<String> 丘丗丒世丌不业丄且() { }
+	private void 丑丗丙丞丒丐一丐且(ClanServiceMessageItem 万丙且丕丑丛丕下下, 丌丅丄七丙丅三丝业 丟东东丟丗丛丝世丐) { }
 
-	private int 业丐丏丕且丑丏上东(string 丞丘下三丗且七丄丏) { }
+	internal void 且丞与丙三丕丈上三() { }
 
-	private void 丛丘专丆丄且丒丞丂(丁东丐丐万上丒三丌 七丗不下丒七七业丐) { }
+	private void 丕专东万丙万专丒一(丌丅丄七丙丅三丝业 丟东东丟丗丛丝世丐) { }
 
-	[IteratorStateMachine(typeof(丞且丕丏上专且东丁))]
-	private IEnumerator 东一丒丕世丘万三丌() { }
+	private void 丙丁丗专三丅丆与丏() { }
 
-	private void 丞丞丂丘丌一丛专丏(ClanServiceMessageItem 世丅丐丆丘业丂丒丂, 丁东丐丐万上丒三丌 七丗不下丒七七业丐) { }
+	[IteratorStateMachine(typeof(丙万丈丐东业丟丑与))]
+	private IEnumerator 业万与丏下世丈丆丙() { }
 
-	private void 丞丞丂丘丌一丛专丏(ClanServiceMessageItem 世丅丐丆丘业丂丒丂, 丌丟丈不丞丌东与丐 七丗不下丒七七业丐) { }
+	private void 丟丕丗万丂丞业丈丙(string 三丄丛丛丌丂三丂丏) { }
 
 }

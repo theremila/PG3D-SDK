@@ -18,12 +18,12 @@ internal class EggDropView : PGBehaviour
 	private WidgetLayout _widgetLayoutGuaranted; //Field offset: 0x80
 	[SerializeField]
 	private WidgetLayout _widgetLayoutChanced; //Field offset: 0x88
-	private 丈东且与上丕丅丟丄 丏三下丗丅丁丂丌丙; //Field offset: 0x90
+	private 世丘下丅不丗丂丗丌 丁东丂东丘丄世一丞; //Field offset: 0x90
 
 	public EggDropView() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝) { }
+	internal void 世丅专与且万丌丗七(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗) { }
 
 }

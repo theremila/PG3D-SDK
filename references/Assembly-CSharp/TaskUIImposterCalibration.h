@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TaskUIImposterCalibr
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TaskUIImposterCalibration"sv, "internal class TaskUIImposterCalibration : TaskUIImposterModeAbstract"sv, ""sv, 3, -1},
     {"TaskUIImposterCalibration"sv, "field"sv, "_controls"sv, "private List<ControlGroup> _controls; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
-    {"TaskUIImposterCalibration"sv, "field"sv, "丑丙不丄七丕业业上"sv, "private int 丑丙不丄七丕业业上; //Field offset: 0x70"sv, ""sv, 7, 112},
-    {"TaskUIImposterCalibration"sv, "field"sv, "丟丂丈丕丟丏丌丏丐"sv, "private Random 丟丂丈丕丟丏丌丏丐; //Field offset: 0x78"sv, ""sv, 8, 120},
+    {"TaskUIImposterCalibration"sv, "field"sv, "丞三丆丗丂丛万业丌"sv, "private int 丞三丆丗丂丛万业丌; //Field offset: 0x70"sv, ""sv, 7, 112},
+    {"TaskUIImposterCalibration"sv, "field"sv, "专丆丛一一丏丕丝丌"sv, "private Random 专丆丛一一丏丕丝丌; //Field offset: 0x78"sv, ""sv, 8, 120},
     {"TaskUIImposterCalibration"sv, "method"sv, "TaskUIImposterCalibration"sv, "public TaskUIImposterCalibration() { }"sv, ""sv, 10, -1},
     {"TaskUIImposterCalibration"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
     {"TaskUIImposterCalibration"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "一业万东丒下丌丝与"sv, "private void 一业万东丒下丌丝与(ControlGroup 丕东丂与丞专丄丄丂) { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "丑万丙丈与丒丆丘七"sv, "protected virtual void 丑万丙丈与丒丆丘七() { }"sv, ""sv, 18, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "丕丙七万丛业丑万万"sv, "protected virtual void 丕丙七万丛业丑万万() { }"sv, ""sv, 20, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "一丅世丏丛丆丌丈且"sv, "protected virtual void 一丅世丏丛丆丌丈且() { }"sv, ""sv, 16, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "丈丕丆丏丁丈丛丕丈"sv, "protected virtual void 丈丕丆丏丁丈丛丕丈() { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "丏丛万丗丕三丝丞且"sv, "private void 丏丛万丗丕三丝丞且(ControlGroup 丈丑丘丗丄丛世丛三) { }"sv, ""sv, 20, -1},
 }};
 }

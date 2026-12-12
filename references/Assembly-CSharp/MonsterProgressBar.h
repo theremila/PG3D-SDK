@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"MonsterProgressBar"sv, "field"sv, "points"sv, "private List<MonsterProgressBarMutationPoint> points; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"MonsterProgressBar"sv, "method"sv, "MonsterProgressBar"sv, "public MonsterProgressBar() { }"sv, ""sv, 12, -1},
     {"MonsterProgressBar"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"MonsterProgressBar"sv, "method"sv, "且世丆且三万丞丌丆"sv, "private void 且世丆且三万丞丌丆() { }"sv, ""sv, 16, -1},
+    {"MonsterProgressBar"sv, "method"sv, "且丐丅东丐专万丏不"sv, "private void 且丐丅东丐专万丏不() { }"sv, ""sv, 16, -1},
 }};
 }

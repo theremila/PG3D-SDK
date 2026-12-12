@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/SocialRewardBanner.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany"sv, "class"sv, "SocialRewardBanner"sv, "internal sealed class SocialRewardBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
-    {"PGCompany.SocialRewardBanner"sv, "field"sv, "丐丄一东丄丕与下七"sv, "private static Action<SocialRewardBanner> 丐丄一东丄丕与下七; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"PGCompany.SocialRewardBanner"sv, "field"sv, "下丞世丑专专万丏七"sv, "private 七丐丐万丈丏下丑不 下丞世丑专专万丏七; //Field offset: 0x1A8"sv, ""sv, 7, 424},
+    {"PGCompany.SocialRewardBanner"sv, "field"sv, "丞与丕丙上专不丗丗"sv, "private static Action<SocialRewardBanner> 丞与丕丙上专不丗丗; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.SocialRewardBanner"sv, "field"sv, "与丌丈东丞丞丑丂丆"sv, "private 万丈与不丅丏业丈丌 与丌丈东丞丞丑丂丆; //Field offset: 0x1A8"sv, ""sv, 7, 424},
     {"PGCompany.SocialRewardBanner"sv, "field"sv, "socialRewardView"sv, "private SocialRewardView socialRewardView; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 9, 432},
-    {"PGCompany.SocialRewardBanner"sv, "event"sv, "丐丄一东丄丕与下七"sv, "internal static event Action<SocialRewardBanner> 丐丄一东丄丕与下七"sv, ""sv, 11, -1},
-    {"PGCompany.SocialRewardBanner.丐丄一东丄丕与下七"sv, "accessor"sv, "add"sv, "internal add { } //Length: 215"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"PGCompany.SocialRewardBanner.丐丄一东丄丕与下七"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 215"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"PGCompany.SocialRewardBanner"sv, "event"sv, "丞与丕丙上专不丗丗"sv, "internal static event Action<SocialRewardBanner> 丞与丕丙上专不丗丗"sv, ""sv, 11, -1},
+    {"PGCompany.SocialRewardBanner.丞与丕丙上专不丗丗"sv, "accessor"sv, "add"sv, "internal add { } //Length: 215"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"PGCompany.SocialRewardBanner.丞与丕丙上专不丗丗"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 215"sv, "[CompilerGenerated]"sv, 16, -1},
     {"PGCompany.SocialRewardBanner"sv, "method"sv, "SocialRewardBanner"sv, "public SocialRewardBanner() { }"sv, ""sv, 19, -1},
     {"PGCompany.SocialRewardBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 21, -1},
     {"PGCompany.SocialRewardBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 23, -1},
-    {"PGCompany.SocialRewardBanner"sv, "method"sv, "万丛丑丌丘丞丟丝丘"sv, "internal static void 万丛丑丌丘丞丟丝丘(Action<SocialRewardBanner> 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 26, -1},
-    {"PGCompany.SocialRewardBanner"sv, "method"sv, "世万丛丌东丘丑七丂"sv, "internal static void 世万丛丌东丘丑七丂(Action<SocialRewardBanner> 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 29, -1},
+    {"PGCompany.SocialRewardBanner"sv, "method"sv, "万且三专丒丂世三三"sv, "internal static void 万且三专丒丂世三三(Action<SocialRewardBanner> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"PGCompany.SocialRewardBanner"sv, "method"sv, "不专三丘上万丑东七"sv, "internal static void 不专三丘上万丑东七(Action<SocialRewardBanner> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 29, -1},
 }};
 }

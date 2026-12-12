@@ -3,7 +3,7 @@
 internal sealed class FpsStatistics : MonoBehaviour
 {
 	[CompilerGenerated]
-	private struct 与丐丘丘丐丛下丙丆 : IAsyncStateMachine
+	private struct 三与丅且东丁丄丐丙 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncUniTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -22,10 +22,10 @@ internal sealed class FpsStatistics : MonoBehaviour
 
 	}
 
-	private static FpsStatistics 下万丝丛业丁一丕丁; //Field offset: 0x0
-	private 丐丐丐丆七丝丝东丙 下丞丙丆丕丈丌丐七; //Field offset: 0x20
-	private CancellationTokenSource 丅丛丂且丗上世丗丘; //Field offset: 0x38
-	private bool 下丛万丄丈一丗丘丕; //Field offset: 0x40
+	private static FpsStatistics 上业三三专丝世业世; //Field offset: 0x0
+	private 业且丞世丞丈一且丙 与上丌丌丏丘万业且; //Field offset: 0x20
+	private CancellationTokenSource 丁丙与东丂专且丗丘; //Field offset: 0x38
+	private bool 一丕丝且丌业丕不业; //Field offset: 0x40
 
 	public FpsStatistics() { }
 
@@ -33,27 +33,27 @@ internal sealed class FpsStatistics : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丄一丂丟丏一万丄丟() { }
+	internal static void 丁与下上东丛丑东丐() { }
 
-	internal static void 丈世丟世世丝一丅业() { }
+	internal static void 丆丏且下一专业丝丘() { }
 
-	private void 上一七丄业丟不丒丙() { }
+	private 丞与丑丆下丘不丆七 丆丟丁上七丈三丐丁() { }
 
-	private 业丗万丗不丝丙丕不 丌丁丐丐世丙丟业丞() { }
+	internal static 丞与丑丆下丘不丆七 三丅丈丝丌丑丁丙万() { }
 
-	internal static void 丏丛一丘三专丅丙东() { }
+	internal static void 三与丞且丆丗丞丟丒() { }
 
-	internal static 业丗万丗不丝丙丕不 专丙丝丐丝丒丌丅世() { }
+	private float 丐万丘丌万丐下万丐() { }
 
-	[AsyncStateMachine(typeof(与丐丘丘丐丛下丙丆))]
-	private UniTask 世丑丐不丁丛世丛七(CancellationToken 丙三丏与丞三三东丌) { }
+	[AsyncStateMachine(typeof(三与丅且东丁丄丐丙))]
+	private UniTask 丕与丌丂丄丘丒丂丆(CancellationToken 世丙上丙与不三上且) { }
 
-	internal static void 丛丑丆上丟三下丌丈() { }
+	internal static float 丘丐丝丅丛丞世丂不() { }
 
-	private void 丛丗丌丘丌丄丂世丙(Scene 与丙丄丄万专丈丄丅, LoadSceneMode 丌丂丘一丑丘丘东丐) { }
+	private void 丛丗丄丂丗丒丌丈与(Scene 丐东丕且东丑万丑丆, LoadSceneMode 丌丛丘丈丆丛丝丐下) { }
 
-	private float 丞丛丘且丛丌不三丒() { }
+	private void 东丑丕丙丙丏丝万丛() { }
 
-	internal static float 丞丟丕丁丟丂丏丏万() { }
+	private void 丝丝丆丏丑丕七世丁() { }
 
 }

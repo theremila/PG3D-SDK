@@ -12,11 +12,11 @@ public class WeaponDataScriptableObject : ScriptableObject
 
 		public <>c() { }
 
-		internal WeaponDataScriptableObject 东丄下一七世不丏丈() { }
+		internal WeaponDataScriptableObject 丗东丈不丑丏东丑丘() { }
 
 	}
 
-	private static readonly 世丟七丐丕上专万丘<WeaponDataScriptableObject> s_instance; //Field offset: 0x0
+	private static readonly 丅专丈万七丝下东专<WeaponDataScriptableObject> s_instance; //Field offset: 0x0
 	[SerializeField]
 	internal AudioClip ShootToEnemyClip; //Field offset: 0x18
 	[SerializeField]

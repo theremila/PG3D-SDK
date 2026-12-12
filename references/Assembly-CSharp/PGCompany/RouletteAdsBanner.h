@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_293befc625efba192584 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/RouletteAdsBanner.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"PGCompany"sv, "class"sv, "RouletteAdsBanner"sv, "internal sealed class RouletteAdsBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "class"sv, "RouletteAdsBanner"sv, "internal sealed class RouletteAdsBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"PGCompany.RouletteAdsBanner"sv, "field"sv, "_instanceUI"sv, "private RouletteAdsInstanceUI _instanceUI; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.RouletteAdsBanner"sv, "method"sv, "RouletteAdsBanner"sv, "public RouletteAdsBanner() { }"sv, ""sv, 8, -1},
     {"PGCompany.RouletteAdsBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},

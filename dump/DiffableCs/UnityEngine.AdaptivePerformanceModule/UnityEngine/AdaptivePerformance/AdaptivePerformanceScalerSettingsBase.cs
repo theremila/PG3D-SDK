@@ -41,7 +41,7 @@ public class AdaptivePerformanceScalerSettingsBase
 
 	public int maxLevel
 	{
-		 get { } //Length: 3212
+		 get { } //Length: 6
 		 set { } //Length: 4
 	}
 

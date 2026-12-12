@@ -9,46 +9,46 @@ public class SafeZonesController : MonoBehaviour
 		public float timeMove; //Field offset: 0x8
 		public float damagePercent; //Field offset: 0xC
 
-		public SafeZoneParameters(float 丂丘丟丂丁丐三不丕, float 丑七丗丛三丛丛丌七, float 丟丑丈丑专丈丈丐一, float 丝丁下丗丑一丛下七) { }
+		public SafeZoneParameters(float 万丘三一丕万业丂不, float 丁业丙丕丄丝专一丏, float 不丐三不丑丄丛丅万, float 丞丕丈丙下万丏丂丁) { }
 
 	}
 
-	public struct 专丏东丗丝丌丑不且
+	public struct 下丛世世丘丑东丈丑
 	{
-		internal int 丝丄丕世一丂业丗丑; //Field offset: 0x0
-		internal int 一万丝下丌上丗丈丐; //Field offset: 0x4
+		internal int 丒一丘丑世且丕丞丒; //Field offset: 0x0
+		internal int 不与东与丙丞丐丐与; //Field offset: 0x4
 
 	}
 
-	internal const int 丞下丐丙上丕业丕丘; //Field offset: 0x0
-	private static Dictionary<String, Object> 丛丏丗一万丅丗丞东; //Field offset: 0x0
+	internal const int 丅丅世丐丝丆七丛丞; //Field offset: 0x0
+	private static Dictionary<String, Object> 专丟丐一丐丝业世丌; //Field offset: 0x0
 	public float startZoneRadius; //Field offset: 0x20
 	public float startZoneTimeShow; //Field offset: 0x24
 	public float startZoneTimeStay; //Field offset: 0x28
 	public SafeZoneParameters[] zoneParameters; //Field offset: 0x30
-	private MapSafeZone[] 世万丅业丟丄丈丟东; //Field offset: 0x38
-	private GameObject 万上丌上丈专下丛丆; //Field offset: 0x40
-	private Material 丑丁专丌专丂万业万; //Field offset: 0x48
+	private MapSafeZone[] 丂东丛世专专丕丁丛; //Field offset: 0x38
+	private GameObject 下丙丙且丏丐不丕丄; //Field offset: 0x40
+	private Material 丛丂丆丛丞与与丅专; //Field offset: 0x48
 	[CompilerGenerated]
-	private bool <丝丑丟与世东万丄丌>k__BackingField; //Field offset: 0x50
+	private bool <丑世一丘丕丟丑七丗>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private float <丙与世丆丗且东专丆>k__BackingField; //Field offset: 0x54
-	private float 三丝丑丄不丘业且丟; //Field offset: 0x58
+	private float <丏一与丝七且东万且>k__BackingField; //Field offset: 0x54
+	private float 业上与且丞且丝丕万; //Field offset: 0x58
 	[CompilerGenerated]
-	private float <世丒专东东丝丝丏业>k__BackingField; //Field offset: 0x5C
-	internal List<专丏东丗丝丌丑不且> 丐丅丝七不万业上丘; //Field offset: 0x60
+	private float <东上丝一丁丑业丂丅>k__BackingField; //Field offset: 0x5C
+	internal List<下丛世世丘丑东丈丑> 丂丌丑丂不不世世丏; //Field offset: 0x60
 	[CompilerGenerated]
-	private Vector3 <丗丙丐专丄且不丛丐>k__BackingField; //Field offset: 0x68
+	private Vector3 <丐丏一丁丒东三且丞>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private float <东丁丄丈上丅一丙丂>k__BackingField; //Field offset: 0x74
+	private float <丐与一丒丘丑丛三丕>k__BackingField; //Field offset: 0x74
 	[CompilerGenerated]
-	private float <丘且丈不丘丕丂丞丝>k__BackingField; //Field offset: 0x78
+	private float <丈一丆业不丂丒丅万>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private Vector3 <业且三世丈且专丟一>k__BackingField; //Field offset: 0x7C
+	private Vector3 <丝丒丌丁专下丈丑世>k__BackingField; //Field offset: 0x7C
 	[CompilerGenerated]
-	private float <丙丆万丗丅上丆丁丙>k__BackingField; //Field offset: 0x88
+	private float <丝丅丑上丙东一下与>k__BackingField; //Field offset: 0x88
 
-	public private bool 丂丘丝丏丝丞丁丙万
+	public private bool 七丐三丘丛丕万丗丂
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -56,7 +56,7 @@ public class SafeZonesController : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	public private float 七丗专丁丂一三丑丙
+	public private float 三丟丟丞一丂三且丑
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -64,7 +64,23 @@ public class SafeZonesController : MonoBehaviour
 		private set { } //Length: 6
 	}
 
-	public private float 丆东东三丌丘专丛丄
+	public private float 丌七东东丌丏丕上丞
+	{
+		[CompilerGenerated]
+		 get { } //Length: 6
+		[CompilerGenerated]
+		private set { } //Length: 6
+	}
+
+	public private float 不东丏一三上丟三丁
+	{
+		[CompilerGenerated]
+		 get { } //Length: 6
+		[CompilerGenerated]
+		private set { } //Length: 6
+	}
+
+	public private float 与丕上丘与七上丁丐
 	{
 		[CompilerGenerated]
 		 get { } //Length: 9
@@ -72,7 +88,7 @@ public class SafeZonesController : MonoBehaviour
 		private set { } //Length: 9
 	}
 
-	public private float 上丝与丅且丕世丗七
+	public private float 丏丌业丄丗世丏一丄
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -80,7 +96,7 @@ public class SafeZonesController : MonoBehaviour
 		private set { } //Length: 6
 	}
 
-	public private Vector3 不专丆丅丘丗丞东七
+	public private Vector3 丒丏丅丗丛与丂世丑
 	{
 		[CompilerGenerated]
 		 get { } //Length: 22
@@ -88,23 +104,7 @@ public class SafeZonesController : MonoBehaviour
 		private set { } //Length: 19
 	}
 
-	public private float 不丛不一一上丝丘丌
-	{
-		[CompilerGenerated]
-		 get { } //Length: 6
-		[CompilerGenerated]
-		private set { } //Length: 6
-	}
-
-	public private float 丗丏且上丛丈丒与不
-	{
-		[CompilerGenerated]
-		 get { } //Length: 6
-		[CompilerGenerated]
-		private set { } //Length: 6
-	}
-
-	public private Vector3 且丂一东丟丝丗丄丛
+	public private Vector3 丟丁世丗丌丟丄丏三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
@@ -140,46 +140,46 @@ public class SafeZonesController : MonoBehaviour
 	[CompilerGenerated]
 	public float get_zoneNextTimer() { }
 
-	public bool IsInSafeZoneRadius(Vector3 三三丟丝丕丝上丕专) { }
+	public bool IsInSafeZoneRadius(Vector3 上丁丄东专丅丂丏下) { }
 
-	public bool IsOutOfCurrentZoneRadius(Vector3 三三丟丝丕丝上丕专) { }
+	public bool IsOutOfCurrentZoneRadius(Vector3 上丁丄东专丅丂丏下) { }
 
-	public void SelectRandomZones(int 三不丐丗丟业丑丄丌) { }
+	public void SelectRandomZones(int 一丅与下丂世丞与丘) { }
 
 	private void Update() { }
 
-	private void 丁丛丙不业丐七七丒() { }
-
-	internal static void 丄丆丈东丅专七丙三(Dictionary<String, Object> 上七丝丑丛丟不东丌) { }
-
-	private void 丆丅丏一丘业专丏业() { }
-
-	private void 丆丕上丏专业丏丘且() { }
+	[CompilerGenerated]
+	private void 丂丒世且丕丟三与丛(float 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 不上丆丟丄丑丞丗丁(bool 丞丟丟上七丗不下丐) { }
+	private void 丅上丞一丁丒三业一(bool 丞丟丙丅下万丒丙七) { }
+
+	internal static void 丅丛丛丐与丘丆丝丗(Dictionary<String, Object> 与丒三东丅丐丈东丕) { }
+
+	private void 丌丂丌丙丁丐丏丁业() { }
+
+	private void 丐丏丐丑丛丂丑丄丑() { }
+
+	private void 丒丂丝万丕丏丈不且() { }
 
 	[CompilerGenerated]
-	private void 丒下丕丑丗丟丈丞三(float 丞丟丟上七丗不下丐) { }
+	private void 且丄丄丘丈丘丌丞丙(float 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 专丄丆七下丞与东丗(float 丞丟丟上七丗不下丐) { }
+	private void 丘一下世丛丗丒三丂(float 丞丟丙丅下万丒丙七) { }
+
+	internal 下丛世世丘丑东丈丑 丘丕丛丄丗丌丗专三() { }
 
 	[CompilerGenerated]
-	private void 专丐且丟丝东丈且丘(Vector3 丞丟丟上七丗不下丐) { }
+	private void 丙丅丐丞丘丞丕丗丌(Vector3 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 世丆丕上下三业且丌(float 丞丟丟上七丗不下丐) { }
-
-	internal 专丏东丗丝丌丑不且 丙丑丑丝七丐丂专一() { }
+	private void 丙丐且丂且且丒丏丆(Vector3 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丛与且丂丁东丕三三(float 丞丟丟上七丗不下丐) { }
+	private void 丞世业一丆下且丆不(float 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 东下丐丝一一东丟三(Vector3 丞丟丟上七丗不下丐) { }
-
-	[CompilerGenerated]
-	private void 东丗世丙丈丕丆业且(float 丞丟丟上七丗不下丐) { }
+	private void 丟丏丟三丏与上丒丌(float 丞丟丙丅下万丒丙七) { }
 
 }

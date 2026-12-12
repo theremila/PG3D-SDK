@@ -5,16 +5,16 @@ public class SetupLodForDistance : MonoBehaviour
 	public LODGroup[] Lod; //Field offset: 0x20
 	public float defaultFov; //Field offset: 0x28
 	public Single[] distanceLevels; //Field offset: 0x30
-	private Single[] 丛丝丏一丂一万丝下; //Field offset: 0x38
+	private Single[] 丅丆不丈世一丌不一; //Field offset: 0x38
 
 	public SetupLodForDistance() { }
 
-	private void 丆丒万三专不丞丟万() { }
+	private void 丈不丁丘丕丐丈世下() { }
 
-	private float 三丅七三丞丕丄下丛(Transform 丑世万丝与上七丗丗) { }
+	private float 丗丛丐丆且丝丑七丈(LODGroup 丈与丕丙丛万上丕下) { }
 
-	private float 丑不丟丛下丑丟万一(LODGroup 丏一业丞丑下丆业丟) { }
+	private float 丛丄丏丆三万专上丈(Transform 丝丟丟下七丟三且丞) { }
 
-	private float 丞丟上下丝三一丈东(float 丑丏丗丙丄丏丁不且, float 丅丐万下丙丂丁丆业) { }
+	private float 丟丐七不一丝业三丄(float 丅不七丛丁丒丗丄丅, float 世丞丞一丒不业丁丟) { }
 
 }

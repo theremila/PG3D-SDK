@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/LeaderboardNewYear2023/LeaderboardInitialize.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.LeaderboardNewYear2023"sv, "class"sv, "LeaderboardInitialize"sv, "public sealed class LeaderboardInitialize : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "_leaderboardType"sv, "private 丆丛丟丅丄专丙丄丞 _leaderboardType; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "_leaderboardType"sv, "private 丐丗一丑丞丞下丑丏 _leaderboardType; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "_leaderboardView"sv, "private LeaderboardView _leaderboardView; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "丐丛丄一下丕且丏丈"sv, "private 业丑丏与丟丙丘丘丂 丐丛丄一下丕且丏丈; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "东丂丌与下丆业丑丗"sv, "private int 东丂丌与下丆业丑丗; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "丅世东且丝上上一万"sv, "private 丆丛丟丅丄专丙丄丞 丅世东且丝上上一万; //Field offset: 0x3C"sv, ""sv, 11, 60},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "丗上丗专丑与丘丗丆"sv, "private 与七丞丕丝下丄万丝 丗上丗专丑与丘丗丆; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "丄世与不上万丆丝丒"sv, "private int 丄世与不上万丆丝丒; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "field"sv, "不万丝丅专丗丑丕丌"sv, "private 丐丗一丑丞丞下丑丏 不万丝丅专丗丑丕丌; //Field offset: 0x3C"sv, ""sv, 11, 60},
     {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "method"sv, "LeaderboardInitialize"sv, "public LeaderboardInitialize() { }"sv, ""sv, 13, -1},
     {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "method"sv, "丏丕丐上丞丂丂七世"sv, "internal void 丏丕丐上丞丂丂七世(丆丛丟丅丄专丙丄丞 东业丞丏丘且丄丁与) { }"sv, ""sv, 17, -1},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "method"sv, "东不丞东丂不丄不丕"sv, "private void 东不丞东丂不丄不丕() { }"sv, ""sv, 19, -1},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "method"sv, "丞丑且丕丄丗业且丕"sv, "private void 丞丑且丕丄丗业且丕() { }"sv, ""sv, 21, -1},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "method"sv, "丘上丒丘丐丆一丗与"sv, "private void 丘上丒丘丐丆一丗与() { }"sv, ""sv, 17, -1},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "method"sv, "丛三丗丑业丆三且三"sv, "internal void 丛三丗丑业丆三且三(丐丗一丑丞丞下丑丏 丐世专业业丂且专丂) { }"sv, ""sv, 19, -1},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardInitialize"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 21, -1},
 }};
 }

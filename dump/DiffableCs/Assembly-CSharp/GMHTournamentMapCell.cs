@@ -11,11 +11,11 @@ internal sealed class GMHTournamentMapCell : PGBehaviour
 	[SerializeField]
 	private float fadedAlpha; //Field offset: 0x68
 	[CompilerGenerated]
-	private 业与东丞七丛万且丝 <丝丁丛丑丑下且丌丄>k__BackingField; //Field offset: 0x6C
+	private 与丁东一丛丕不丄丞 <丙丞丙丒丆丘丂不丈>k__BackingField; //Field offset: 0x6C
 	[CompilerGenerated]
-	private string <东丂丂丂丁丛世与丂>k__BackingField; //Field offset: 0x70
+	private string <万丒与丌上丏且丕丘>k__BackingField; //Field offset: 0x70
 
-	internal string 下丁上丆一不七丘丌
+	internal string 万丄东万丝丅丒丌上
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -23,12 +23,7 @@ internal sealed class GMHTournamentMapCell : PGBehaviour
 		private set { } //Length: 13
 	}
 
-	internal float 丒下东业下与丘丅专
-	{
-		internal get { } //Length: 42
-	}
-
-	internal 业与东丞七丛万且丝 业与东丞七丛万且丝
+	internal 与丁东一丛丕不丄丞 与丁东一丛丕不丄丞
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -36,24 +31,29 @@ internal sealed class GMHTournamentMapCell : PGBehaviour
 		private set { } //Length: 4
 	}
 
+	internal float 丝丏丙不专下丈丝丑
+	{
+		internal get { } //Length: 42
+	}
+
 	public GMHTournamentMapCell() { }
 
-	[CompilerGenerated]
-	private void 丁丛丂万且专丙丕下(业与东丞七丛万且丝 丞丟丟上七丗不下丐) { }
-
-	internal float 丂丘丗万丌丏万丕专() { }
+	internal void 丂丐丁且且丙不丞丏(bool 丛丅三丑丄丏丏不丐) { }
 
 	[CompilerGenerated]
-	private void 七一丑丂下丅丅世丙(string 丞丟丟上七丗不下丐) { }
+	private void 丄丆丘丑丂丏丛丏七(string 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal 业与东丞七丛万且丝 三丟丁丝不七世丂三() { }
-
-	internal void 丙一丈丞上万丑业丝(业与东丞七丛万且丝 与下丝专丒上丅业丙, SceneInfo 与丙丄丄万专丈丄丅) { }
-
-	internal void 丛丄丑一上丟且丙一(bool 专丘万七上丑上丐万) { }
+	internal string 丆东业三丕三丙且东() { }
 
 	[CompilerGenerated]
-	internal string 丝丌与丛一与且丟丟() { }
+	internal 与丁东一丛丕不丄丞 万丑丑丙丄三七与丅() { }
+
+	[CompilerGenerated]
+	private void 不七世丆丅上丟专东(与丁东一丛丕不丄丞 丞丟丙丅下万丒丙七) { }
+
+	internal float 丏不三业丒丗丕丞丙() { }
+
+	internal void 世丅专与且万丌丗七(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, SceneInfo 丐东丕且东丑万丑丆) { }
 
 }

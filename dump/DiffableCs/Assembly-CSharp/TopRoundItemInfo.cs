@@ -6,12 +6,12 @@ internal sealed class TopRoundItemInfo : PGBehaviour
 	private List<UISprite> _listIcon; //Field offset: 0x50
 	[SerializeField]
 	private UILabel _text; //Field offset: 0x58
-	private 丈丞丏与不丂丌且不 丈万丞丑万七专与下; //Field offset: 0x60
+	private 世丁上与丂万业东丌 且专丆与丞丐业且丑; //Field offset: 0x60
 
 	public TopRoundItemInfo() { }
 
-	internal void 一丌丕下专丌七丒丌() { }
+	internal void 与丛一上丐丈丐与丌() { }
 
-	internal void 丛下不丕世七丌丛世(丈丞丏与不丂丌且不 世丅丐丆丘业丂丒丂) { }
+	internal void 东丌七世丅三丄丂丂(世丁上与丂万业东丌 万丙且丕丑丛丕下下) { }
 
 }

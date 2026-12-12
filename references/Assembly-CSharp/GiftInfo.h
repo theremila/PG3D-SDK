@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GiftInfo.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {""sv, "class"sv, "GiftInfo"sv, "public class GiftInfo"sv, ""sv, 3, -1},
-    {"GiftInfo"sv, "field"sv, "Counts"sv, "internal List<丁丕三丟业丟七专不> Counts; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"GiftInfo"sv, "field"sv, "Counts"sv, "internal List<丑丑丗丂丝丗丕三专> Counts; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"GiftInfo"sv, "field"sv, "HasParts"sv, "public bool HasParts; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"GiftInfo"sv, "field"sv, "Id"sv, "public string Id; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"GiftInfo"sv, "field"sv, "KeyTranslateInfo"sv, "public string KeyTranslateInfo; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"GiftInfo"sv, "field"sv, "RootInfo"sv, "public GiftInfo RootInfo; //Field offset: 0x30"sv, "[七世与丄专丌丁七东]"sv, 10, 48},
-    {"GiftInfo"sv, "field"sv, "itemParams"sv, "internal 丂七丙丟丛东丄丑丑 itemParams; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"GiftInfo"sv, "field"sv, "RootInfo"sv, "public GiftInfo RootInfo; //Field offset: 0x30"sv, "[丐丂丅东东丂丂丄丆]"sv, 10, 48},
+    {"GiftInfo"sv, "field"sv, "itemParams"sv, "internal 上丕丂业丈丐七丆上 itemParams; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"GiftInfo"sv, "field"sv, "Setting"sv, "internal GiftSettingType Setting; //Field offset: 0x78"sv, ""sv, 12, 120},
     {"GiftInfo"sv, "property"sv, "Count"sv, "internal int Count"sv, ""sv, 14, -1},
     {"GiftInfo.Count"sv, "accessor"sv, "get"sv, "internal get { } //Length: 389"sv, ""sv, 16, -1},
@@ -26,6 +26,6 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"GiftInfo"sv, "method"sv, "get_Count"sv, "internal int get_Count() { }"sv, ""sv, 31, -1},
     {"GiftInfo"sv, "method"sv, "get_InternalCount"sv, "private int get_InternalCount() { }"sv, ""sv, 33, -1},
     {"GiftInfo"sv, "method"sv, "get_TypeShopCat"sv, "public Nullable<CategoryNames> get_TypeShopCat() { }"sv, ""sv, 35, -1},
-    {"GiftInfo"sv, "method"sv, "与丂上丘一丂三丆万"sv, "internal static GiftInfo 与丂上丘一丂三丆万(GiftInfo 丆丛专丏丈丗丟万丙, string 丐不东丒丁一丆丅丙, int 且丌丑丟丟一世不丙 = 1) { }"sv, ""sv, 37, -1},
+    {"GiftInfo"sv, "method"sv, "丐丙丁丂且上不且丝"sv, "internal static GiftInfo 丐丙丁丂且上不且丝(GiftInfo 万丙丟丘上与万不丟, string 且丒东上丂丝丂丒与, int 丗丟世下不不丂丄丁 = 1) { }"sv, ""sv, 37, -1},
 }};
 }

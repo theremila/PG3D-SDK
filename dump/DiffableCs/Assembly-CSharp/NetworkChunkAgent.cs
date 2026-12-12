@@ -2,15 +2,15 @@
 
 public class NetworkChunkAgent : MonoBehaviour
 {
-	private int 丙万七丏丈丗业上丆; //Field offset: 0x20
-	private List<Byte> 专世丏世丂丏业七与; //Field offset: 0x28
-	private List<Byte> 丄一丞且丈下丏上丅; //Field offset: 0x30
-	private List<Byte> 上三上丌七丏丟东七; //Field offset: 0x38
+	private int 下与丕上丈丆丁与丈; //Field offset: 0x20
+	private List<Byte> 丌世下丆丕三丗上丅; //Field offset: 0x28
+	private List<Byte> 东且丙丑丞丂丒丞丘; //Field offset: 0x30
+	private List<Byte> 丟丐丒丗丐丐丟专丑; //Field offset: 0x38
 	public Action<Int32> OnChunkChange; //Field offset: 0x40
 	[CompilerGenerated]
-	private bool <丂丁丞上东业丄专世>k__BackingField; //Field offset: 0x48
+	private bool <丆丂丗业专丑七丝丒>k__BackingField; //Field offset: 0x48
 
-	internal bool 丙上与三丆七且东三
+	internal bool 丒丕东万丅丒丗丌且
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -24,18 +24,18 @@ public class NetworkChunkAgent : MonoBehaviour
 
 	public void ResetChunk() { }
 
-	public void UpdateByChunk(int 丏丏丒丏丂万丞丘丟) { }
+	public void UpdateByChunk(int 丘七丒丏下丐丛丟丗) { }
 
-	public void UpdateByPosition(Vector3 三三丟丝丕丝上丕专) { }
+	public void UpdateByPosition(Vector3 上丁丄东专丅丂丏下) { }
 
-	private void 七丐丝丅丆丅丅东丆(int 与丅丑不东丕丒丂且) { }
+	private void 万下业七业丏丆东一(int 东万专丄上丄与丘丘) { }
 
-	[CompilerGenerated]
-	internal void 丏丅丈丂丐丙丛丝丝(bool 丞丟丟上七丗不下丐) { }
-
-	private void 丐不丑丅上下且业丐() { }
+	private void 丐一丆丞丏丒东上不() { }
 
 	[CompilerGenerated]
-	internal bool 丒业丘丆不丗丁丙丆() { }
+	internal void 丐丄丟一丕丂七丝丕(bool 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal bool 业丈一不丛丐专丕丈() { }
 
 }

@@ -9,21 +9,21 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/UI/FloatingWidget.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {"PGCompany.UI"sv, "class"sv, "FloatingWidget"sv, "internal class FloatingWidget : MonoBehaviour"sv, "[RequireComponent(typeof(UIWidget))]"sv, 4, -1},
-    {"PGCompany.UI.FloatingWidget"sv, "enum"sv, "与丄与万丌下丞不丒"sv, "internal enum 与丄与万丌下丞不丒 : int"sv, ""sv, 6, -1},
-    {"PGCompany.UI.FloatingWidget.与丄与万丌下丞不丒"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 8, -1},
-    {"PGCompany.UI.FloatingWidget.与丄与万丌下丞不丒"sv, "enum_value"sv, "Lerp"sv, "Lerp = 1,"sv, ""sv, 9, -1},
-    {"PGCompany.UI.FloatingWidget.与丄与万丌下丞不丒"sv, "enum_value"sv, "MoveTowards"sv, "MoveTowards = 2,"sv, ""sv, 10, -1},
+    {"PGCompany.UI.FloatingWidget"sv, "enum"sv, "丂东丙东丁丐丅三万"sv, "internal enum 丂东丙东丁丐丅三万 : int"sv, ""sv, 6, -1},
+    {"PGCompany.UI.FloatingWidget.丂东丙东丁丐丅三万"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 8, -1},
+    {"PGCompany.UI.FloatingWidget.丂东丙东丁丐丅三万"sv, "enum_value"sv, "Lerp"sv, "Lerp = 1,"sv, ""sv, 9, -1},
+    {"PGCompany.UI.FloatingWidget.丂东丙东丁丐丅三万"sv, "enum_value"sv, "MoveTowards"sv, "MoveTowards = 2,"sv, ""sv, 10, -1},
     {"PGCompany.UI.FloatingWidget"sv, "field"sv, "ClampPanel"sv, "internal UIPanel ClampPanel; //Field offset: 0x20"sv, "[SerializeField]"sv, 14, 32},
     {"PGCompany.UI.FloatingWidget"sv, "field"sv, "Anchor"sv, "internal Transform Anchor; //Field offset: 0x28"sv, "[SerializeField]"sv, 16, 40},
     {"PGCompany.UI.FloatingWidget"sv, "field"sv, "ClampHorizontal"sv, "internal bool ClampHorizontal; //Field offset: 0x30"sv, "[SerializeField]"sv, 18, 48},
     {"PGCompany.UI.FloatingWidget"sv, "field"sv, "ClampVertical"sv, "internal bool ClampVertical; //Field offset: 0x31"sv, "[SerializeField]"sv, 20, 49},
     {"PGCompany.UI.FloatingWidget"sv, "field"sv, "_sizeWidget"sv, "private UIWidget _sizeWidget; //Field offset: 0x38"sv, "[SerializeField]"sv, 22, 56},
     {"PGCompany.UI.FloatingWidget"sv, "field"sv, "_body"sv, "private UIWidget _body; //Field offset: 0x40"sv, "[SerializeField]"sv, 24, 64},
-    {"PGCompany.UI.FloatingWidget"sv, "field"sv, "lerpType"sv, "private 与丄与万丌下丞不丒 lerpType; //Field offset: 0x48"sv, "[SerializeField]"sv, 26, 72},
+    {"PGCompany.UI.FloatingWidget"sv, "field"sv, "lerpType"sv, "private 丂东丙东丁丐丅三万 lerpType; //Field offset: 0x48"sv, "[SerializeField]"sv, 26, 72},
     {"PGCompany.UI.FloatingWidget"sv, "field"sv, "lerpParam"sv, "private float lerpParam; //Field offset: 0x4C"sv, "[SerializeField]"sv, 28, 76},
     {"PGCompany.UI.FloatingWidget"sv, "method"sv, "FloatingWidget"sv, "public FloatingWidget() { }"sv, ""sv, 30, -1},
     {"PGCompany.UI.FloatingWidget"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 32, -1},
     {"PGCompany.UI.FloatingWidget"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 34, -1},
-    {"PGCompany.UI.FloatingWidget"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(Transform 与世不丒业丘丝丟丒, UIPanel 丝丂丆不丁丞万一丑) { }"sv, ""sv, 36, -1},
+    {"PGCompany.UI.FloatingWidget"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(Transform 丈丕丌丁上上世丏万, UIPanel 七丒丄丞丟丈丙与世) { }"sv, ""sv, 36, -1},
 }};
 }

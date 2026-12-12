@@ -5,6 +5,6 @@ internal sealed class GeneratorControllerScene_Radar : GeneratorControllerScene
 
 	public GeneratorControllerScene_Radar() { }
 
-	internal virtual void 丈丂丗丙丆丘万下三(byte 丟丝万丏丟丑丈丗业, BaseEquipmentController 丌丏与丂不丘专不丛) { }
+	internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }
 
 }

@@ -4,31 +4,31 @@ internal class ArmoryCategorySelector : SelectableButtonController
 {
 	[SerializeField]
 	private MiniPoolMonoBehaviour _buttonsPool; //Field offset: 0x68
-	private readonly List<SelectableButton> 丆丈丟丄世丈丕下丆; //Field offset: 0x70
-	private readonly List<东丗丒不且下七丌三> 业丈丅丌丟丄专丐丁; //Field offset: 0x78
+	private readonly List<SelectableButton> 专一丆东丗丄丄丙丐; //Field offset: 0x70
+	private readonly List<丌丈丞丝上东丟丁专> 丘丟与丛七丒丗七东; //Field offset: 0x78
 
-	internal ArmoryCategoryButton 丁丒世专丁东丝东世
+	internal ArmoryCategoryButton 丌下丏东丒专丈丟世
 	{
 		internal get { } //Length: 114
 	}
 
-	internal 东丗丒不且下七丌三 业一不丏丁一丕丁丏
+	internal 丌丈丞丝上东丟丁专 业丐与丝三与且业专
 	{
 		internal get { } //Length: 111
 	}
 
 	public ArmoryCategorySelector() { }
 
-	internal void 丄专丆世丙丑万丗万(东丗丒不且下七丌三 丟丒丁丏丁丛丁下丈) { }
+	private void 丂丝丒丙丆丞丂丗丘() { }
 
-	internal void 不东丕东东丞丂丝丒() { }
+	internal void 丐丆丟世丄丗丄东丟(丌丈丞丝上东丟丁专 丏与丘丆专丞丛且专) { }
 
-	internal ArmoryCategoryButton 丏且万三丕丁丌丘丞() { }
+	internal void 丐万一与丑世丅且世() { }
 
-	internal 东丗丒不且下七丌三 且丅上丛一丁万不丌() { }
+	internal ArmoryCategoryButton 专万东一丂丕丌丅丘() { }
 
-	internal void 丙一丈丞上万丑业丝(IReadOnlyList<东丗丒不且下七丌三> 丂丟丘世下丝业丒不, 东丗丒不且下七丌三 丑上七丁万丙不丈丟) { }
+	internal 丌丈丞丝上东丟丁专 专丑专丂不丟丑且丒() { }
 
-	private void 东丂丗丘世丁不丐丘() { }
+	internal void 世丅专与且万丌丗七(IReadOnlyList<丌丈丞丝上东丟丁专> 万丝业丈丅丆丙丂丌, 丌丈丞丝上东丟丁专 不业业丏不丅下丌七) { }
 
 }

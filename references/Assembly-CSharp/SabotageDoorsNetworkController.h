@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_31db0d2917fe6745b68a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SabotageDoorsNetworkController.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {""sv, "class"sv, "SabotageDoorsNetworkController"sv, "public sealed class SabotageDoorsNetworkController : PhotonEventBehaviour, 三上丏丆东丙下丂丐"sv, ""sv, 3, -1},
-    {"SabotageDoorsNetworkController"sv, "enum"sv, "丁上且丏丕东丆丟不"sv, "private enum 丁上且丏丕东丆丟不 : int"sv, ""sv, 5, -1},
-    {"SabotageDoorsNetworkController.丁上且丏丕东丆丟不"sv, "enum_value"sv, "StartDoorSabotage"sv, "StartDoorSabotage = 0,"sv, ""sv, 7, -1},
+    {""sv, "class"sv, "SabotageDoorsNetworkController"sv, "public sealed class SabotageDoorsNetworkController : PhotonEventBehaviour, 丌三业丗丞与丕下丅"sv, ""sv, 3, -1},
+    {"SabotageDoorsNetworkController"sv, "enum"sv, "丗专业上丛专且且下"sv, "private enum 丗专业上丛专且且下 : int"sv, ""sv, 5, -1},
+    {"SabotageDoorsNetworkController.丗专业上丛专且且下"sv, "enum_value"sv, "StartDoorSabotage"sv, "StartDoorSabotage = 0,"sv, ""sv, 7, -1},
     {"SabotageDoorsNetworkController"sv, "method"sv, "SabotageDoorsNetworkController"sv, "public SabotageDoorsNetworkController() { }"sv, ""sv, 11, -1},
-    {"SabotageDoorsNetworkController"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }"sv, ""sv, 13, -1},
-    {"SabotageDoorsNetworkController"sv, "method"sv, "丅世东丙丞丄丈丄东"sv, "internal void 丅世东丙丞丄丈丄东(int 丙丄丕丆丈万丙上专) { }"sv, ""sv, 15, -1},
+    {"SabotageDoorsNetworkController"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 13, -1},
+    {"SabotageDoorsNetworkController"sv, "method"sv, "东丁三三业丁丆三丐"sv, "internal void 东丁三三业丁丆三丐(int 丅下丌丘丂丌七七丒) { }"sv, ""sv, 15, -1},
 }};
 }

@@ -11,6 +11,6 @@ public class LobbyCraftLikeButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丅丄丙不丄上下丞上() { }
+	private void 丗丄且丞丂丐万丝丟() { }
 
 }

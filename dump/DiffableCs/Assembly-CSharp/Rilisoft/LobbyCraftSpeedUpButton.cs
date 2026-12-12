@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal sealed class LobbyCraftSpeedUpButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛丒丕丝三丂丙且与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁三一丂丒且丆一专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class LobbyCraftSpeedUpButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛丒丕丝三丂丙且与(int <>1__state) { }
+		public 丁三一丂丒且丆一专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class LobbyCraftSpeedUpButton : MonoBehaviour
 
 	}
 
-	internal static LobbyCraftSpeedUpButton 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static LobbyCraftSpeedUpButton 丑一三丏不丞上丅万; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _container; //Field offset: 0x20
 	[SerializeField]
@@ -61,7 +61,7 @@ internal sealed class LobbyCraftSpeedUpButton : MonoBehaviour
 	[SerializeField]
 	private GameObject _objInternetDisabled; //Field offset: 0x60
 
-	private UIBasicSprite 世丟东丗三丐丄三丛
+	private UIBasicSprite 丌丕丅丄且丙下且一
 	{
 		private get { } //Length: 107
 	}
@@ -74,21 +74,21 @@ internal sealed class LobbyCraftSpeedUpButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 一丂丂三专丒不丞丁() { }
+	private void 丁丐丕下丄丌丞世上() { }
 
-	private void 七三专且专丒丐不丂() { }
+	[IteratorStateMachine(typeof(丁三一丂丒且丆一专))]
+	internal IEnumerator 丁丗丅七下与丒丟下() { }
 
-	private void 万一丆丆上丄丘专东() { }
+	private void 丅下丞与一丙丑丈东(丁下丝丕丞丈不丘与 丕世上丌丆丌丑丆且) { }
 
-	private void 万丕丝丒丄丁丄下下() { }
+	private void 丏丏下业三丗且不丅() { }
 
-	private UIBasicSprite 上丁丝三丗且三下上() { }
+	private UIBasicSprite 丑丁丒专且丐丐三专() { }
 
-	private void 丑丛丂与丁万业丏世(上丝与丘丅丕丄丝一 且丄丐丄丒丌东丙万) { }
+	private void 丒丏三丂丄丆丄丈丙() { }
 
-	private void 丕七业丄一七丕与丑(上丝与丘丅丕丄丝一 且丄丐丄丒丌东丙万) { }
+	private void 丛万世丘丝丕丛丕丆() { }
 
-	[IteratorStateMachine(typeof(丛丒丕丝三丂丙且与))]
-	internal IEnumerator 丕丏丆上丐丅万丐丏() { }
+	private void 东丞丈丒业丝丑世丆(丁下丝丕丞丈不丘与 丕世上丌丆丌丑丆且) { }
 
 }

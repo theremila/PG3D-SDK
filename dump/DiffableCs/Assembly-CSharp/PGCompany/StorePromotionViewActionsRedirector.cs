@@ -17,10 +17,10 @@ internal class StorePromotionViewActionsRedirector : MonoBehaviour
 
 	public StorePromotionViewActionsRedirector() { }
 
-	internal void 丆且丆丒丈且世丕七() { }
+	internal void 一丑东一丒丂丌丗丒() { }
 
-	internal void 上东丆丂与与丆三丄() { }
+	internal void 丈丛丝世丑丟丛丂一() { }
 
-	internal void 且且丂丌丕丁丕丐丑() { }
+	internal void 上丄丗丏丝不丆下上() { }
 
 }

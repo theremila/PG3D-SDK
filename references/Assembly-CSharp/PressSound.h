@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/PressSound.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "PressSound"sv, "public class PressSound : MonoBehaviour"sv, ""sv, 3, -1},
     {"PressSound"sv, "field"sv, "source"sv, "public AudioSource source; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PressSound"sv, "field"sv, "不丑丑专丞业丏且东"sv, "private float 不丑丑专丞业丏且东; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"PressSound"sv, "field"sv, "不且专丈丛与丑丏丝"sv, "private bool 不且专丈丛与丑丏丝; //Field offset: 0x2C"sv, ""sv, 7, 44},
+    {"PressSound"sv, "field"sv, "丌丆七丏专丝不丏丙"sv, "private float 丌丆七丏专丝不丏丙; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"PressSound"sv, "field"sv, "与丝丁丗且且丆丑丟"sv, "private bool 与丝丁丗且且丆丑丟; //Field offset: 0x2C"sv, ""sv, 7, 44},
     {"PressSound"sv, "method"sv, "PressSound"sv, "public PressSound() { }"sv, ""sv, 9, -1},
     {"PressSound"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},
-    {"PressSound"sv, "method"sv, "丘丕丟丗丏丏下丈丈"sv, "private void 丘丕丟丗丏丏下丈丈() { }"sv, ""sv, 13, -1},
+    {"PressSound"sv, "method"sv, "专丙万丌丂丑丕丒丝"sv, "private void 专丙万丌丂丑丕丒丝() { }"sv, ""sv, 13, -1},
 }};
 }

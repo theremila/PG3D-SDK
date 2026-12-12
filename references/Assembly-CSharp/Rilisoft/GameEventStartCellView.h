@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventStartCellView"sv, "internal class GameEventStartCellView : GameEventFakeCellView"sv, ""sv, 3, -1},
     {"Rilisoft.GameEventStartCellView"sv, "field"sv, "_selectedIndicator"sv, "private GameObject _selectedIndicator; //Field offset: 0x28"sv, "[SerializeField]"sv, 6, 40},
     {"Rilisoft.GameEventStartCellView"sv, "method"sv, "GameEventStartCellView"sv, "public GameEventStartCellView() { }"sv, ""sv, 8, -1},
-    {"Rilisoft.GameEventStartCellView"sv, "method"sv, "业丕丗世与世专与丞"sv, "protected virtual void 业丕丗世与世专与丞() { }"sv, ""sv, 10, -1},
+    {"Rilisoft.GameEventStartCellView"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "protected virtual void 丆丁丙下万丛且丟一() { }"sv, ""sv, 10, -1},
 }};
 }

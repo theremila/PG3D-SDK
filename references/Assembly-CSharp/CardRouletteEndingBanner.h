@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CardRouletteEndingBanner.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "CardRouletteEndingBanner"sv, "internal sealed class CardRouletteEndingBanner : SimpleBunner"sv, ""sv, 3, -1},
-    {"CardRouletteEndingBanner"sv, "field"sv, "丏专丂丏不东东丝三"sv, "private const int 丏专丂丏不东东丝三; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"CardRouletteEndingBanner"sv, "field"sv, "七丐三东丝丌七丁业"sv, "private const int 七丐三东丝丌七丁业; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"CardRouletteEndingBanner"sv, "field"sv, "不丁丝丘丘丑丘业世"sv, "private const int 不丁丝丘丘丑丘业世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"CardRouletteEndingBanner"sv, "field"sv, "丏三世不丗丁丆丕丆"sv, "private const int 丏三世不丗丁丆丕丆; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"CardRouletteEndingBanner"sv, "field"sv, "timerUi"sv, "private TimerUI timerUi; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
-    {"CardRouletteEndingBanner"sv, "field"sv, "一七丄丆丏专三且且"sv, "private 丏丗丅丑丏丂丗丙与 一七丄丆丏专三且且; //Field offset: 0x68"sv, ""sv, 9, 104},
+    {"CardRouletteEndingBanner"sv, "field"sv, "丏丈丁丕丌上丟专一"sv, "private 丙世丂丏丈丒业丘丌 丏丈丁丕丌上丟专一; //Field offset: 0x68"sv, ""sv, 9, 104},
     {"CardRouletteEndingBanner"sv, "method"sv, "CardRouletteEndingBanner"sv, "public CardRouletteEndingBanner() { }"sv, ""sv, 11, -1},
     {"CardRouletteEndingBanner"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 13, -1},
-    {"CardRouletteEndingBanner"sv, "method"sv, "上专世丕丄专且丌丄"sv, "private void 上专世丕丄专且丌丄() { }"sv, ""sv, 15, -1},
-    {"CardRouletteEndingBanner"sv, "method"sv, "丒丐丅丕丕一丕丆专"sv, "internal static bool 丒丐丅丕丕一丕丆专(int 专丘丑丒丅三东丞一) { }"sv, ""sv, 17, -1},
-    {"CardRouletteEndingBanner"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丏丗丅丑丏丂丗丙与 七丛丁下业丑丂且丈) { }"sv, ""sv, 19, -1},
+    {"CardRouletteEndingBanner"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丙世丂丏丈丒业丘丌 专丅丐丑丆丕三丅丐) { }"sv, ""sv, 15, -1},
+    {"CardRouletteEndingBanner"sv, "method"sv, "世东丐丕丟丘丟丘丝"sv, "internal static bool 世东丐丕丟丘丟丘丝(int 丈丂丅丘丒丆丗丌三) { }"sv, ""sv, 17, -1},
+    {"CardRouletteEndingBanner"sv, "method"sv, "丘丈丟丒世业下丏丙"sv, "private void 丘丈丟丒世业下丏丙() { }"sv, ""sv, 19, -1},
 }};
 }

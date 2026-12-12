@@ -3,7 +3,7 @@
 public class WeaponParticleDelay : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与丝丁丂丂丌丄丏万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘上丌且丆丒丆丁万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class WeaponParticleDelay : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与丝丁丂丂丌丄丏万(int <>1__state) { }
+		public 丘上丌且丆丒丆丁万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,11 +41,11 @@ public class WeaponParticleDelay : MonoBehaviour
 
 	}
 
-	private Animation 丈丒丗丐业业丒丙丛; //Field offset: 0x20
+	private Animation 丌丘丘东专世丅丌七; //Field offset: 0x20
 	public string animationName; //Field offset: 0x28
 	public float delay; //Field offset: 0x30
 	public ParticleSystem partSystem; //Field offset: 0x38
-	private Coroutine 三不丆业丐丄丄上东; //Field offset: 0x40
+	private Coroutine 且丛丂下业丂世丌下; //Field offset: 0x40
 
 	public WeaponParticleDelay() { }
 
@@ -55,7 +55,7 @@ public class WeaponParticleDelay : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(与丝丁丂丂丌丄丏万))]
-	private IEnumerator 世且丒丒上与丛丌丙(float 丄专丄世与与丆丏丙) { }
+	[IteratorStateMachine(typeof(丘上丌且丆丒丆丁万))]
+	private IEnumerator 丁业三丆世东三七丟(float 丘丗丙上且三丒丏丛) { }
 
 }

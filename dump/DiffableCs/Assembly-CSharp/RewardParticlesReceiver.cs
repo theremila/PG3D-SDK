@@ -3,7 +3,7 @@
 internal sealed class RewardParticlesReceiver : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世业丙丞丞丘万万丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下不丘丁下丂丅丘丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class RewardParticlesReceiver : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世业丙丞丞丘万万丏(int <>1__state) { }
+		public 下不丘丁下丂丅丘丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,17 +41,17 @@ internal sealed class RewardParticlesReceiver : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private Action 三丞不丂七与丒上丑; //Field offset: 0x50
+	private Action 丑万上丒万丏丕与丝; //Field offset: 0x50
 	[SerializeField]
 	private GameObject enableOnRecive; //Field offset: 0x58
 	[SerializeField]
 	internal SimpleTweenePlayer onReciveAnimation; //Field offset: 0x60
 	[SerializeField]
 	private float enableTime; //Field offset: 0x68
-	private float 上一下丐与与且丌与; //Field offset: 0x6C
-	private Coroutine 丙丈业且专丑且丗丕; //Field offset: 0x70
+	private float 世上丐丁丒丕一东专; //Field offset: 0x6C
+	private Coroutine 丑三丅丄丑东丄一且; //Field offset: 0x70
 
-	internal event Action 三丞不丂七与丒上丑
+	internal event Action 丑万上丒万丏丕与丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -65,19 +65,19 @@ internal sealed class RewardParticlesReceiver : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 七丄与丄三丕丛丐一(RewardParticle 丒不丙丂丛与丅丅丆) { }
+	private void 万东丆业业万万不丝() { }
 
-	private void 丅上丏与丏丗丐丈丌() { }
+	private void 三丛七丂不丞三丄丛() { }
 
-	[CompilerGenerated]
-	internal void 下丕不丐丘丑丗丅丑(Action 丞丟丟上七丗不下丐) { }
-
-	private void 不且丟丄与丈丟丄丂() { }
+	[IteratorStateMachine(typeof(下不丘丁下丂丅丘丝))]
+	private IEnumerator 丒丆丏丟丂丙与丞三() { }
 
 	[CompilerGenerated]
-	internal void 世不不下丕丈丞丑一(Action 丞丟丟上七丗不下丐) { }
+	internal void 且丛上下七丄丞丆丆(Action 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(世业丙丞丞丘万万丏))]
-	private IEnumerator 丟万丛万丙丈丘丝丕() { }
+	internal void 东丅丕丛丑丗丏丝世(RewardParticle 丒丈丝上丝丝业上丆) { }
+
+	[CompilerGenerated]
+	internal void 丟丂丙丛业丆与丞东(Action 丞丟丙丅下万丒丙七) { }
 
 }

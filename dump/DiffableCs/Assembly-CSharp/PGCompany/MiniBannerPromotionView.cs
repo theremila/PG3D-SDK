@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class MiniBannerPromotionView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丛丞丆丞丅丒且且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丌丛世一丏丛丁不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -27,7 +27,7 @@ internal sealed class MiniBannerPromotionView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒丛丞丆丞丅丒且且(int <>1__state) { }
+		public 上丌丛世一丏丛丁不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,14 +61,14 @@ internal sealed class MiniBannerPromotionView : PGBehaviour
 	private UIBasicSprite _bgSprite; //Field offset: 0x80
 	[SerializeField]
 	private UIBasicSprite _bgPattern; //Field offset: 0x88
-	private StorePromotionConfig 业丟与丂丘与丂世丐; //Field offset: 0x90
-	private 三丙东丛丐丁世丒万 丄丝丛丒丞丕东东丗; //Field offset: 0x98
-	private OfferModule 丘丒专世东且丞一不; //Field offset: 0xA0
-	private Color 丗丂丆丙下三丒世东; //Field offset: 0xA4
-	private string 丛丘丂丄丙丟且丐丟; //Field offset: 0xB8
-	private Texture 东下丒万且丒一丗一; //Field offset: 0xC0
-	private bool 丂上下丗万东丗上丑; //Field offset: 0xC8
-	private Coroutine 丑丁丂丑丕七丙专不; //Field offset: 0xD0
+	private StorePromotionConfig 丑丂丑与丕万且丛丙; //Field offset: 0x90
+	private 丛世与丌专丌三且丘 不丌三上丞万丄丆丒; //Field offset: 0x98
+	private OfferModule 且业丆丞世七丐丌丕; //Field offset: 0xA0
+	private Color 一丟万三上专万业不; //Field offset: 0xA4
+	private string 东业丄三丑丅下三丏; //Field offset: 0xB8
+	private Texture 丆丅不与丐丑上三丞; //Field offset: 0xC0
+	private bool 丌三丄丘七丞丏业丝; //Field offset: 0xC8
+	private Coroutine 丝丕世丗丘下丙业世; //Field offset: 0xD0
 
 	public MiniBannerPromotionView() { }
 
@@ -76,9 +76,9 @@ internal sealed class MiniBannerPromotionView : PGBehaviour
 
 	private void Start() { }
 
-	internal bool 三丄丕丟丕三业丞丝(BonusData 丗不专下丒丗丞丝丄) { }
+	internal bool 丒丁万丄与丕一专丆(BonusData 上丗丝万七丅丏万且) { }
 
-	[IteratorStateMachine(typeof(丒丛丞丆丞丅丒且且))]
-	private IEnumerator 丞丒丂丛七世丆丏东() { }
+	[IteratorStateMachine(typeof(上丌丛世一丏丛丁不))]
+	private IEnumerator 专丈与丗丅三丄丈丘() { }
 
 }

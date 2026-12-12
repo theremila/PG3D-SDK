@@ -12,15 +12,15 @@ internal sealed class GoblinHeader : PGBehaviour
 
 		public <>c() { }
 
-		internal string 丈丈东丒世丄丒丙一(int x) { }
+		internal string 丅丂上丝丝丙上丗万(int x) { }
 
 	}
 
 	[SerializeField]
 	private TextMeshBounds _textMeshBounds; //Field offset: 0x50
-	private Func<Int32, String> 上一下业与丛专丁丗; //Field offset: 0x58
+	private Func<Int32, String> 一丐丈丄丅丈丞丏丅; //Field offset: 0x58
 
-	public Func<Int32, String> 丐丄且上丏丟万且七
+	public Func<Int32, String> 丞丌丈丗一丏一丂且
 	{
 		 get { } //Length: 272
 		 set { } //Length: 13
@@ -30,8 +30,8 @@ internal sealed class GoblinHeader : PGBehaviour
 
 	public Func<Int32, String> get_TimeFormatter() { }
 
-	public void set_TimeFormatter(Func<Int32, String> 丞丟丟上七丗不下丐) { }
+	public void set_TimeFormatter(Func<Int32, String> 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙一丈丞上万丑业丝(int 与丒丘一丌不万万丘) { }
+	internal void 世丅专与且万丌丗七(int 丏一丒上丛丝丏三丌) { }
 
 }

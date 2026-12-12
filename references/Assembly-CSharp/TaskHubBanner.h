@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b3043d6401e3ffc0a403 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TaskHubBanner.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {""sv, "class"sv, "TaskHubBanner"sv, "internal sealed class TaskHubBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "TaskHubBanner"sv, "internal sealed class TaskHubBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"TaskHubBanner"sv, "field"sv, "taskHubView_A"sv, "internal TaskHubView taskHubView_A; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"TaskHubBanner"sv, "field"sv, "taskHubView_B"sv, "internal TaskHubView taskHubView_B; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 8, 432},
     {"TaskHubBanner"sv, "method"sv, "TaskHubBanner"sv, "public TaskHubBanner() { }"sv, ""sv, 10, -1},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"TaskHubBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 24, -1},
     {"TaskHubBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 26, -1},
     {"TaskHubBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 28, -1},
-    {"TaskHubBanner"sv, "method"sv, "下不万世丗丘丈丙丁"sv, "private TaskHubView 下不万世丗丘丈丙丁() { }"sv, ""sv, 30, -1},
-    {"TaskHubBanner"sv, "method"sv, "丕丝丐且下一丛丝丑"sv, "private void 丕丝丐且下一丛丝丑() { }"sv, ""sv, 32, -1},
+    {"TaskHubBanner"sv, "method"sv, "丒且丄下丗丂一三丘"sv, "private TaskHubView 丒且丄下丗丂一三丘() { }"sv, ""sv, 30, -1},
+    {"TaskHubBanner"sv, "method"sv, "丒世业东丂且与丕业"sv, "private void 丒世业东丂且与丕业() { }"sv, ""sv, 32, -1},
 }};
 }

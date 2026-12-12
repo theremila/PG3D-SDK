@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"WeaponAOEDamager"sv, "field"sv, "onGroundEffectName"sv, "internal string onGroundEffectName; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"WeaponAOEDamager"sv, "field"sv, "damageRadius"sv, "private float damageRadius; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"WeaponAOEDamager"sv, "field"sv, "damageMultiplier"sv, "private float damageMultiplier; //Field offset: 0x2C"sv, "[SerializeField]"sv, 10, 44},
-    {"WeaponAOEDamager"sv, "field"sv, "typeDead"sv, "private 丞丗丄丛七丘世世丕 typeDead; //Field offset: 0x30"sv, "[SerializeField]"sv, 12, 48},
+    {"WeaponAOEDamager"sv, "field"sv, "typeDead"sv, "private 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x30"sv, "[SerializeField]"sv, 12, 48},
     {"WeaponAOEDamager"sv, "field"sv, "isPoison"sv, "private bool isPoison; //Field offset: 0x34"sv, "[SerializeField]"sv, 14, 52},
     {"WeaponAOEDamager"sv, "field"sv, "poisonSettings"sv, "private WeaponInfoForPoison poisonSettings; //Field offset: 0x38"sv, "[SerializeField]"sv, 16, 56},
     {"WeaponAOEDamager"sv, "method"sv, "WeaponAOEDamager"sv, "public WeaponAOEDamager() { }"sv, ""sv, 18, -1},
-    {"WeaponAOEDamager"sv, "method"sv, "三下三丟东丅七业三"sv, "private void 三下三丟东丅七业三(WeaponSounds 世世丈下丆丟丆业下, float 七丘不一丛丏丝丟丝) { }"sv, ""sv, 20, -1},
+    {"WeaponAOEDamager"sv, "method"sv, "东丗一且与东与丝且"sv, "private void 东丗一且与东与丝且(WeaponSounds 丙一下丒丗万一三丐, float 丞且业丄下丈东七专) { }"sv, ""sv, 20, -1},
 }};
 }

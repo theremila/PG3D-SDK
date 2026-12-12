@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Armory/LoopContentArmoryCell.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.Armory"sv, "class"sv, "LoopContentArmoryCell"sv, "internal sealed class LoopContentArmoryCell : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Armory.LoopContentArmoryCell"sv, "field"sv, "丆丁丞丟丏上不丟下"sv, "private 丂七丙丟丛东丄丑丑 丆丁丞丟丏上不丟下; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"PGCompany.Armory.LoopContentArmoryCell"sv, "field"sv, "丘丗丘丅丛丂丕专下"sv, "private Dictionary<String, LoopGuiBase> 丘丗丘丅丛丂丕专下; //Field offset: 0x90"sv, ""sv, 6, 144},
+    {"PGCompany.Armory.LoopContentArmoryCell"sv, "field"sv, "下丑丏东丘丈丌万东"sv, "private 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.Armory.LoopContentArmoryCell"sv, "field"sv, "丁专丅上丝东东丑丏"sv, "private Dictionary<String, LoopGuiBase> 丁专丅上丝东东丑丏; //Field offset: 0x90"sv, ""sv, 6, 144},
     {"PGCompany.Armory.LoopContentArmoryCell"sv, "method"sv, "LoopContentArmoryCell"sv, "public LoopContentArmoryCell() { }"sv, ""sv, 8, -1},
-    {"PGCompany.Armory.LoopContentArmoryCell"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }"sv, ""sv, 10, -1},
-    {"PGCompany.Armory.LoopContentArmoryCell"sv, "method"sv, "丟丛丒丅丛丒丌丙丆"sv, "private LoopGuiBase 丟丛丒丅丛丒丌丙丆(丘丟专丆业丈丆东东 丏七丌三丄丁且丘丁) { }"sv, ""sv, 12, -1},
+    {"PGCompany.Armory.LoopContentArmoryCell"sv, "method"sv, "丒丙丗丛与丑不下丁"sv, "private LoopGuiBase 丒丙丗丛与丑不下丁(丝东丑丟与丕丝丞东 丌丗丞丗万丕业丑丛) { }"sv, ""sv, 10, -1},
+    {"PGCompany.Armory.LoopContentArmoryCell"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }"sv, ""sv, 12, -1},
 }};
 }

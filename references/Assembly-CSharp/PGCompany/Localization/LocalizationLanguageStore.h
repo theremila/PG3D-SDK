@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.Localization"sv, "class"sv, "LocalizationLanguageStore"sv, "public class LocalizationLanguageStore : ScriptableObject"sv, ""sv, 3, -1},
     {"PGCompany.Localization.LocalizationLanguageStore"sv, "field"sv, "LanguageDictionary"sv, "public List<LanguageEntry> LanguageDictionary; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"PGCompany.Localization.LocalizationLanguageStore"sv, "method"sv, "LocalizationLanguageStore"sv, "public LocalizationLanguageStore() { }"sv, ""sv, 7, -1},
-    {"PGCompany.Localization.LocalizationLanguageStore"sv, "method"sv, "下七不丑专万丄七上"sv, "public void 下七不丑专万丄七上(string 丞丝丒万丄上丒丅丑, int 丏丛七专三丕丆世一, string 丞丟丟上七丗不下丐, string 与丌丂丙丅丟丟专丛) { }"sv, ""sv, 9, -1},
+    {"PGCompany.Localization.LocalizationLanguageStore"sv, "method"sv, "丄丘专丁丟丈丄世丐"sv, "public void 丄丘专丁丟丈丄世丐(string 丁丑上丌下专丈一丆, int 东三丑丗丟丟丑丘与, string 丞丟丙丅下万丒丙七, string 三丐与丆丕丂丞丄且) { }"sv, ""sv, 9, -1},
 }};
 }

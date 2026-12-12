@@ -9,13 +9,13 @@ public class ClanCurrencyView : MonoBehaviour
 	[SerializeField]
 	private UIBasicSprite _texture; //Field offset: 0x30
 	[CompilerGenerated]
-	private GameCurrencyData <七丂业丂丝与丘万上>k__BackingField; //Field offset: 0x38
+	private GameCurrencyData <专丑上丟丝丝丗丝万>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action<ClanCurrencyView> 丏丐丆专丗丄丅丌丕; //Field offset: 0x40
+	private Action<ClanCurrencyView> 丄专丏万丅丙七七且; //Field offset: 0x40
 	[CompilerGenerated]
-	private Action<ClanCurrencyView> 丑丙丑一不专世丙丘; //Field offset: 0x48
+	private Action<ClanCurrencyView> 丐万一万丆三丛丞世; //Field offset: 0x48
 
-	public event Action<ClanCurrencyView> 丏丐丆专丗丄丅丌丕
+	public event Action<ClanCurrencyView> 丄专丏万丅丙七七且
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -23,7 +23,7 @@ public class ClanCurrencyView : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public event Action<ClanCurrencyView> 丑丙丑一不专世丙丘
+	public event Action<ClanCurrencyView> 丐万一万丆三丛丞世
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -31,7 +31,12 @@ public class ClanCurrencyView : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public private GameCurrencyData 丕丕丒丝丄丄三三万
+	private UIBasicSprite 丌丕丅丄且丙下且一
+	{
+		private get { } //Length: 107
+	}
+
+	public private GameCurrencyData 丏丟丗一丙业丛丁丈
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,18 +44,13 @@ public class ClanCurrencyView : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	private UIBasicSprite 世丟东丗三丐丄三丛
-	{
-		private get { } //Length: 107
-	}
-
 	public ClanCurrencyView() { }
 
 	[CompilerGenerated]
-	public void add_Click(Action<ClanCurrencyView> 丞丟丟上七丗不下丐) { }
+	public void add_Click(Action<ClanCurrencyView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_GiftClick(Action<ClanCurrencyView> 丞丟丟上七丗不下丐) { }
+	public void add_GiftClick(Action<ClanCurrencyView> 丞丟丙丅下万丒丙七) { }
 
 	private void Awake() { }
 
@@ -62,24 +62,24 @@ public class ClanCurrencyView : MonoBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public void remove_Click(Action<ClanCurrencyView> 丞丟丟上七丗不下丐) { }
+	public void remove_Click(Action<ClanCurrencyView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_GiftClick(Action<ClanCurrencyView> 丞丟丟上七丗不下丐) { }
+	public void remove_GiftClick(Action<ClanCurrencyView> 丞丟丙丅下万丒丙七) { }
 
-	public void Set(GameCurrencyData 三丘下三丕丐七东丆) { }
+	public void Set(GameCurrencyData 丙丌丟丙且丙下丟丆) { }
 
 	public void U_Click() { }
 
 	public void U_GiftClick() { }
 
-	private UIBasicSprite 上丁丝三丗且三下上() { }
-
-	private void 下丈丆丂与丗丆丒丞() { }
-
 	[CompilerGenerated]
-	private void 下业丁丒三丝七丏上(GameCurrencyData 丞丟丟上七丗不下丐) { }
+	private void 与丐丐业丝三丂与丏(GameCurrencyData 丞丟丙丅下万丒丙七) { }
 
-	private void 丌且世丄丅丁不丈世(GameCurrencyData 三丘下三丕丐七东丆) { }
+	private UIBasicSprite 丑丁丒专且丐丐三专() { }
+
+	private void 丛三世一下且丘且丏() { }
+
+	private void 丝丂丝专丏丏丕丒丒(GameCurrencyData 丙丌丟丙且丙下丟丆) { }
 
 }

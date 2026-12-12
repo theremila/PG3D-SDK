@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExpCameraDisabler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ExpCameraDisabler"sv, "internal sealed class ExpCameraDisabler : PGBehaviour"sv, ""sv, 3, -1},
-    {"ExpCameraDisabler"sv, "field"sv, "丛专丙且丐丄丘丘不"sv, "private bool 丛专丙且丐丄丘丘不; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ExpCameraDisabler"sv, "field"sv, "且业与世丟专一丄三"sv, "private bool 且业与世丟专一丄三; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"ExpCameraDisabler"sv, "method"sv, "ExpCameraDisabler"sv, "public ExpCameraDisabler() { }"sv, ""sv, 7, -1},
     {"ExpCameraDisabler"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 9, -1},
     {"ExpCameraDisabler"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},

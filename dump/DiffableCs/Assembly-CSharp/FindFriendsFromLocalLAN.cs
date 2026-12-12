@@ -3,7 +3,7 @@
 internal sealed class FindFriendsFromLocalLAN : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丗丘丞丗丛业丌丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丗下丂七丂丆丂丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class FindFriendsFromLocalLAN : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏丗丘丞丗丛业丌丞(int <>1__state) { }
+		public 专丗下丂七丂丆丂丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,26 +41,26 @@ internal sealed class FindFriendsFromLocalLAN : MonoBehaviour
 
 	}
 
-	internal static bool 三专丄丌丌丗七七丘; //Field offset: 0x0
-	internal static List<String> 丌三丑东不丗一上与; //Field offset: 0x8
-	internal static Action 丞下丞丅丒丅丞丌丞; //Field offset: 0x10
-	private UdpClient 不丙不丅丞丝丐业丆; //Field offset: 0x20
-	private bool 丌东丏丑三世专业丆; //Field offset: 0x28
-	private float 丕丄七三且丂丈世丈; //Field offset: 0x2C
-	private float 丅一业不三丈丞下业; //Field offset: 0x30
-	private bool 下丟丗三丝且世丑丘; //Field offset: 0x34
-	private bool 且世与丈一丝丕一丌; //Field offset: 0x35
-	private List<String> 丅丌丂丈东丁丈业丒; //Field offset: 0x38
-	private readonly List<String> 丂丝业三丝丐丗丁丒; //Field offset: 0x40
-	private bool 万丏万七丅丝三不丒; //Field offset: 0x48
-	private string 丐七丄世丘丛丑七丕; //Field offset: 0x50
+	internal static bool 世丝上丂丂丌丂一丘; //Field offset: 0x0
+	internal static List<String> 丒丌丝丑丏丛不丛东; //Field offset: 0x8
+	internal static Action 七丞丁下丞丗下丛东; //Field offset: 0x10
+	private UdpClient 一丄不丙丈万上与丅; //Field offset: 0x20
+	private bool 七丌业丟专七世一丅; //Field offset: 0x28
+	private float 丕丘不丛业丗丕不丗; //Field offset: 0x2C
+	private float 丌丗丌丈业丗丌三丏; //Field offset: 0x30
+	private bool 丝丂丙下丒万上业业; //Field offset: 0x34
+	private bool 且丐丏丒业下丐下丞; //Field offset: 0x35
+	private List<String> 丆业专丈业丁丁丑一; //Field offset: 0x38
+	private readonly List<String> 且丒丕世七丏不丅丝; //Field offset: 0x40
+	private bool 丘万上丞丞丄丞丐三; //Field offset: 0x48
+	private string 丏万不丄一东业丏一; //Field offset: 0x50
 
 	private static FindFriendsFromLocalLAN() { }
 
 	public FindFriendsFromLocalLAN() { }
 
-	[IteratorStateMachine(typeof(丏丗丘丞丗丛业丌丞))]
-	private IEnumerator OnApplicationPause(bool 且丞且丄丂东一且丏) { }
+	[IteratorStateMachine(typeof(专丗下丂七丂丆丂丅))]
+	private IEnumerator OnApplicationPause(bool 丐丂上丁丂万且且不) { }
 
 	private void Start() { }
 
@@ -68,14 +68,14 @@ internal sealed class FindFriendsFromLocalLAN : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丝七万丁丐三三一() { }
+	private void 丌与丕上世丙不万丂() { }
 
-	private void 万丂一丝丙三三丛丝() { }
+	private void 丐与且丕丕丒七丅丌(UdpClient 上丐业丞丏且与丒丒, Exception 丁丗丄丂一丗万三一) { }
 
-	private void 三丈丏世丐丏丆丑丈(UdpClient 业丛丙丕丘丂丐丅专, Exception 且与丆丐业丗丒丟丝) { }
+	private void 丐丟丏业丂丟一下且() { }
 
-	private void 丙丝下上七丈下东丆() { }
+	private void 丘七一丑丄丏业万不(IAsyncResult 丕丈丐丝业丕丞丏丏) { }
 
-	private void 丟业丆世丕七与世丛(IAsyncResult 丁业丌且与三丁丘丄) { }
+	private void 丛丙丝东丞丘丛专上() { }
 
 }

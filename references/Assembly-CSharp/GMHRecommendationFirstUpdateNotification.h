@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GMHRecommendationFirstUpdateNotification.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "GMHRecommendationFirstUpdateNotification"sv, "internal sealed class GMHRecommendationFirstUpdateNotification : PGBehaviour"sv, ""sv, 3, -1},
-    {"GMHRecommendationFirstUpdateNotification"sv, "field"sv, "丁丁世七三丕世丟丂"sv, "private GameObject 丁丁世七三丕世丟丂; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"GMHRecommendationFirstUpdateNotification"sv, "field"sv, "丞丆丛丛一丑专丂世"sv, "private GameObject 丞丆丛丛一丑专丂世; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"GMHRecommendationFirstUpdateNotification"sv, "method"sv, "GMHRecommendationFirstUpdateNotification"sv, "public GMHRecommendationFirstUpdateNotification() { }"sv, ""sv, 7, -1},
     {"GMHRecommendationFirstUpdateNotification"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 9, -1},
     {"GMHRecommendationFirstUpdateNotification"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},

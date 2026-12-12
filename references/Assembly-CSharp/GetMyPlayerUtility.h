@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GetMyPlayerUtility.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "GetMyPlayerUtility"sv, "internal sealed class GetMyPlayerUtility : PGBehaviour"sv, ""sv, 3, -1},
-    {"GetMyPlayerUtility"sv, "field"sv, "丐一且丝丕与不丑丁"sv, "private const string 丐一且丝丕与不丑丁; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"GetMyPlayerUtility"sv, "field"sv, "下丙丟丝且丒丒丌丟"sv, "private const string 下丙丟丝且丒丒丌丟; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"GetMyPlayerUtility"sv, "field"sv, "myPlayer"sv, "internal Player_move_c myPlayer; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"GetMyPlayerUtility"sv, "field"sv, "minX"sv, "public float minX; //Field offset: 0x58"sv, ""sv, 8, 88},
     {"GetMyPlayerUtility"sv, "field"sv, "maxX"sv, "public float maxX; //Field offset: 0x5C"sv, ""sv, 9, 92},
     {"GetMyPlayerUtility"sv, "method"sv, "GetMyPlayerUtility"sv, "public GetMyPlayerUtility() { }"sv, ""sv, 11, -1},
     {"GetMyPlayerUtility"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 13, -1},
-    {"GetMyPlayerUtility"sv, "method"sv, "丕下丏东一专丆专丅"sv, "private void 丕下丏东一专丆专丅() { }"sv, ""sv, 15, -1},
+    {"GetMyPlayerUtility"sv, "method"sv, "万专丈丞丆下丛丄东"sv, "private void 万专丈丞丆下丛丄东() { }"sv, ""sv, 15, -1},
 }};
 }

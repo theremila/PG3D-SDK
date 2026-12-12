@@ -13,13 +13,13 @@ public class PrivateMessageItem : AbstractMessageItem
 
 		public <>c() { }
 
-		internal void 与下三丁不专丏丗丛(FriendPrevInChatItem x) { }
+		internal void 万丒世东丟丕下丝丞(FriendPrevInChatItem x) { }
 
-		internal void 丑丄不丗丙下丒上且(FriendPrevInChatItem x) { }
+		internal void 丈一且丝丁上丏下丘(FriendPrevInChatItem x) { }
 
 	}
 
-	internal enum 一丘与丗东丂丏与东 : int
+	internal enum 丒下且丂丅万丕丘丗 : int
 	{
 		None = 0,
 		PrivateFriend = 1,
@@ -40,28 +40,28 @@ public class PrivateMessageItem : AbstractMessageItem
 	public UILabel otherTimeLabel; //Field offset: 0x88
 	public UISprite otherSmileSprite; //Field offset: 0x90
 	public UIWidget otherWidget; //Field offset: 0x98
-	public 一丘与丗东丂丏与东 SelectTypeChat; //Field offset: 0xA0
+	public 丒下且丂丅万丕丘丗 SelectTypeChat; //Field offset: 0xA0
 
 	public PrivateMessageItem() { }
 
 	private void Awake() { }
 
-	public virtual void SetBackground(丞一丈丄专与丘且不 丗丏且上七丑丂丒专) { }
+	public virtual void SetBackground(丁东与上丈七世上一 七丏与七丆丐丞丞下) { }
 
-	public virtual void SetFon(bool 丌丐上丟三丐丛丕丛) { }
+	public virtual void SetFon(bool 丘丌三丝丆丙一专丈) { }
 
-	public virtual void SetWidth(int 丘丒下丛丒丂丅丄丐) { }
+	public virtual void SetWidth(int 丗丅不丝万丝丂丁上) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丄丒丘专不丛丒丕三() { }
+	private void 丂与丙丞丂丆三丂万() { }
 
-	private void 万丅专丅专丌丄下东() { }
+	private void 丆丘丙一丘丙业丗丘() { }
 
-	private void 与丞不与上万丟丘丆() { }
+	private void 丗丁丄且丌丈丑丈上() { }
 
-	private void 世丄丁丂业丕丛丁丙() { }
+	private void 丟丐丘东丈丟万丆丄() { }
 
 }

@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/PetHealingComponent.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "PetHealingComponent"sv, "public class PetHealingComponent : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.PetHealingComponent"sv, "field"sv, "丈不专丝专丈丕丅三"sv, "private 丞丅世且丐丞丁丆且 丈不专丝专丈丕丅三; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.PetHealingComponent"sv, "field"sv, "世丞丂三上丘丑丘不"sv, "private PetEngine 世丞丂三上丘丑丘不; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"Rilisoft.PetHealingComponent"sv, "field"sv, "专丒丁丏丁丑上丒下"sv, "private float 专丒丁丏丁丑上丒下; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"Rilisoft.PetHealingComponent"sv, "property"sv, "且三一不丙丝上万东"sv, "private float 且三一不丙丝上万东"sv, ""sv, 9, -1},
-    {"Rilisoft.PetHealingComponent.且三一不丙丝上万东"sv, "accessor"sv, "get"sv, "private get { } //Length: 7"sv, ""sv, 11, -1},
+    {"Rilisoft.PetHealingComponent"sv, "field"sv, "业丑专丛三世丈丞丟"sv, "private 下丒世丂丒丁丌不下 业丑专丛三世丈丞丟; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.PetHealingComponent"sv, "field"sv, "上丙丗业不丁丝丐上"sv, "private PetEngine 上丙丗业不丁丝丐上; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.PetHealingComponent"sv, "field"sv, "丘丈丗丐丒丁丕丐世"sv, "private float 丘丈丗丐丒丁丕丐世; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"Rilisoft.PetHealingComponent"sv, "property"sv, "丐丛专一上七丐丘丞"sv, "private float 丐丛专一上七丐丘丞"sv, ""sv, 9, -1},
+    {"Rilisoft.PetHealingComponent.丐丛专一上七丐丘丞"sv, "accessor"sv, "get"sv, "private get { } //Length: 7"sv, ""sv, 11, -1},
     {"Rilisoft.PetHealingComponent"sv, "method"sv, "PetHealingComponent"sv, "public PetHealingComponent() { }"sv, ""sv, 14, -1},
     {"Rilisoft.PetHealingComponent"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"Rilisoft.PetHealingComponent"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
-    {"Rilisoft.PetHealingComponent"sv, "method"sv, "丁丟一丌丂下丘丗丏"sv, "private float 丁丟一丌丂下丘丗丏() { }"sv, ""sv, 20, -1},
-    {"Rilisoft.PetHealingComponent"sv, "method"sv, "丄世一丄丞丞丂丑不"sv, "private void 丄世一丄丞丞丂丑不(丞丅世且丐丞丁丆且 丅不下与不丙丘丒世, 丞丅世且丐丞丁丆且 上丌专丅丑丏丅丘业) { }"sv, ""sv, 22, -1},
-    {"Rilisoft.PetHealingComponent"sv, "method"sv, "三丗丁丗东丗丑不丞"sv, "internal void 三丗丁丗东丗丑不丞() { }"sv, ""sv, 24, -1},
+    {"Rilisoft.PetHealingComponent"sv, "method"sv, "下丆七东丞丑丏丝下"sv, "private float 下丆七东丞丑丏丝下() { }"sv, ""sv, 20, -1},
+    {"Rilisoft.PetHealingComponent"sv, "method"sv, "丏丙丅万与三丕丕丟"sv, "private void 丏丙丅万与三丕丕丟(下丒世丂丒丁丌不下 下专世三三专丛丌丑, 下丒世丂丒丁丌不下 丌三丅丝丕丟丁与丘) { }"sv, ""sv, 22, -1},
+    {"Rilisoft.PetHealingComponent"sv, "method"sv, "丐与丈丆丆东且丈不"sv, "internal void 丐与丈丆丆东且丈不() { }"sv, ""sv, 24, -1},
 }};
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "TextBackgroundUpdater"sv, "internal sealed class TextBackgroundUpdater : PGBehaviour"sv, ""sv, 3, -1},
     {"TextBackgroundUpdater"sv, "field"sv, "_label"sv, "private UILabel _label; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"TextBackgroundUpdater"sv, "field"sv, "_rects"sv, "private List<UIRect> _rects; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"TextBackgroundUpdater"sv, "field"sv, "世丏丏丁丌丒丘世丙"sv, "private string 世丏丏丁丌丒丘世丙; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"TextBackgroundUpdater"sv, "field"sv, "丒三丛丏与丛丌业七"sv, "private string 丒三丛丏与丛丌业七; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"TextBackgroundUpdater"sv, "method"sv, "TextBackgroundUpdater"sv, "public TextBackgroundUpdater() { }"sv, ""sv, 11, -1},
     {"TextBackgroundUpdater"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 13, -1},
 }};

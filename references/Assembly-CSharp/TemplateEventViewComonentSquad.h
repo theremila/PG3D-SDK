@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"TemplateEventViewComonentSquad"sv, "field"sv, "lockedOnProgressUIParty"sv, "private lockedOnProgressUI lockedOnProgressUIParty; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"TemplateEventViewComonentSquad"sv, "method"sv, "TemplateEventViewComonentSquad"sv, "public TemplateEventViewComonentSquad() { }"sv, ""sv, 10, -1},
     {"TemplateEventViewComonentSquad"sv, "method"sv, "U_SquadPressed"sv, "public void U_SquadPressed() { }"sv, ""sv, 12, -1},
-    {"TemplateEventViewComonentSquad"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 14, -1},
+    {"TemplateEventViewComonentSquad"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 14, -1},
 }};
 }

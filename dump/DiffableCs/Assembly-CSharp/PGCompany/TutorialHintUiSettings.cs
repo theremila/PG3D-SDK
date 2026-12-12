@@ -8,7 +8,7 @@ public class TutorialHintUiSettings : ScriptableObject
 	public Vector3 resourceOffset; //Field offset: 0x24
 	[Header("Смещение стрелочки относительно её точки привязки")]
 	public Vector2 arrowOffset; //Field offset: 0x30
-	public 东不东丟丘丅丌丝丑 arrowPosition; //Field offset: 0x38
+	public 且且丕丗丟不丈丆丁 arrowPosition; //Field offset: 0x38
 
 	public TutorialHintUiSettings() { }
 

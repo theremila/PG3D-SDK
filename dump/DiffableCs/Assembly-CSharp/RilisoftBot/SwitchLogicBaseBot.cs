@@ -14,18 +14,18 @@ internal class SwitchLogicBaseBot : MonoBehaviour
 	}
 
 	public List<LogicInfoBaseBot> listLogicMob; //Field offset: 0x20
-	private List<LogicInfoBaseBot> 与不万且丙专丅不丞; //Field offset: 0x28
+	private List<LogicInfoBaseBot> 丘专丂不丂丘上丈上; //Field offset: 0x28
 	public BotAiController botController; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<BaseBot> 丝丌东丂丙丒丌东三; //Field offset: 0x38
+	private Action<BaseBot> 业丐丆不丞丟丐下一; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action 三与丛上不丑丗丙不; //Field offset: 0x40
-	private BaseBot 下下七与丗丅丙丐丄; //Field offset: 0x48
+	private Action 丁七丒七丙丞丅丑与; //Field offset: 0x40
+	private BaseBot 专与不丌丁七下丄丐; //Field offset: 0x48
 	public Animation animation; //Field offset: 0x50
-	private float 一下七下丝丈丂丂七; //Field offset: 0x58
-	private bool 丆世东世一丆一丛丐; //Field offset: 0x5C
+	private float 丘不丕上丙专上丒丞; //Field offset: 0x58
+	private bool 专东东丛三下丛丄丂; //Field offset: 0x5C
 
-	internal event Action 三与丛上不丑丗丙不
+	internal event Action 丁七丒七丙丞丅丑与
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -33,7 +33,7 @@ internal class SwitchLogicBaseBot : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action<BaseBot> 丝丌东丂丙丒丌东三
+	internal event Action<BaseBot> 业丐丆不丞丟丐下一
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -50,25 +50,25 @@ internal class SwitchLogicBaseBot : MonoBehaviour
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal void 万丏专丌七世丁丈丈(Action 丞丟丟上七丗不下丐) { }
-
-	private LogicInfoBaseBot 不丂一东且丑丈上与() { }
+	internal void 七不丅与丏丞且丁万(Action<BaseBot> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丑丞上丗丛七丗丅丁(Action<BaseBot> 丞丟丟上七丗不下丐) { }
+	internal void 丄丝丌上世一上与上(Action<BaseBot> 丞丟丙丅下万丒丙七) { }
 
-	private void 丒丁丞上丟丂丛丕专(LogicInfoBaseBot 下业业丕万丈丄东且) { }
-
-	private void 丒七下一一丁七世专(BaseBot 丛丌丆丗三丑丆下东, float 丄丞七世不一丘专丐) { }
-
-	private void 丗丌丛丐万丄丁丞丟(BaseBot 丛丌丆丗三丑丆下东, float 丙世上丂业万丅丝丛, bool 丛丄一丛丁专不不丂 = true, 且业丏与七丘东丝丞 世丙与丙丅东丝下丈 = 0) { }
+	private void 丌丌丛专丝丂上丙不(LogicInfoBaseBot 三世丒不不丂一丄丛) { }
 
 	[CompilerGenerated]
-	internal void 且丐丛丛丙丗一丒专(Action 丞丟丟上七丗不下丐) { }
+	internal void 丐丐丙丂东丒一不丒(Action 丞丟丙丅下万丒丙七) { }
+
+	private LogicInfoBaseBot 丑丄丝丐丁七丂丝丁() { }
+
+	private LogicInfoBaseBot 专丄业且一且东丏丌() { }
 
 	[CompilerGenerated]
-	internal void 丕不丏丘丑丙丏不丆(Action<BaseBot> 丞丟丟上七丗不下丐) { }
+	internal void 专东丞丟丂下万丙丈(Action 丞丟丙丅下万丒丙七) { }
 
-	private LogicInfoBaseBot 世业不丒丏丑丛三丄() { }
+	private void 丙丙世丞专业丁丕丞(BaseBot 丗上丟丙丏且七丒万, float 万丏丌业东丈丏丅丗) { }
+
+	private void 丟丟万世且丌丟不七(BaseBot 丗上丟丙丏且七丒万, float 丛东丁业丅一东七丐, bool 丆丄丌业丄丙丅且丈 = true, 丆七丂不万万丆与下 丁下丗丏丛丄万不下 = 0) { }
 
 }

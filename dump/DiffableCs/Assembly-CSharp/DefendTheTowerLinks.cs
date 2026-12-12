@@ -2,7 +2,7 @@
 
 internal sealed class DefendTheTowerLinks : MonoBehaviour
 {
-	private static DefendTheTowerLinks 丑丝丈下下下丁丗丒; //Field offset: 0x0
+	private static DefendTheTowerLinks 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
 	[SerializeField]
 	private List<SettingsSpawnMobWave> settingsSpawnMobWaves; //Field offset: 0x20
 	[SerializeField]
@@ -26,14 +26,14 @@ internal sealed class DefendTheTowerLinks : MonoBehaviour
 	internal GameObject RedCube; //Field offset: 0x68
 	[SerializeField]
 	internal GameObject GreenCube; //Field offset: 0x70
-	private Collider 丆丆丟丈丙与与丌业; //Field offset: 0x78
+	private Collider 丏丒与丆且不万丙专; //Field offset: 0x78
 
-	internal static DefendTheTowerLinks 丒丘丆丒丟丕万东东
+	internal static DefendTheTowerLinks 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 54
 	}
 
-	internal SettingsSpawnMobWave[] 且世丁丅与丟丟上丙
+	internal SettingsSpawnMobWave[] 丟丙东丕丏丛下丄七
 	{
 		internal get { } //Length: 68
 	}
@@ -46,12 +46,12 @@ internal sealed class DefendTheTowerLinks : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 丁上丗三丁不丙七上(GameObject 丆丒世丛丑丒上丘丞) { }
+	internal void 上丏丄丝丞丏七不丝(GameObject 丅上七一万丛丒丙一) { }
 
-	internal Collider 丏丘一丛不万东丘与(Transform 丄下丐丆下下丗三丗) { }
+	internal Collider 下丁丝丝丐世万与丂(Transform 丆丕丞万丁丗东且丝) { }
 
-	internal SettingsSpawnMobWave[] 丐丁丂世丅丑丞下丙() { }
+	internal static DefendTheTowerLinks 丌丗丆丌不丑丝世下() { }
 
-	internal static DefendTheTowerLinks 丑下与丕一丈丅丁丛() { }
+	internal SettingsSpawnMobWave[] 业七下丐丟丛丆丗东() { }
 
 }

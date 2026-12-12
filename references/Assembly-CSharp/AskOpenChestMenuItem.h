@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AskOpenChestMenuItem.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "AskOpenChestMenuItem"sv, "public class AskOpenChestMenuItem : ContextMenuItemBase"sv, ""sv, 3, -1},
-    {"AskOpenChestMenuItem"sv, "field"sv, "丄不丟且丘丂丄一不"sv, "private UIButton 丄不丟且丘丂丄一不; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"AskOpenChestMenuItem"sv, "field"sv, "丁丝万丏万东丗丑世"sv, "private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"AskOpenChestMenuItem"sv, "method"sv, "AskOpenChestMenuItem"sv, "public AskOpenChestMenuItem() { }"sv, ""sv, 7, -1},
     {"AskOpenChestMenuItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"AskOpenChestMenuItem"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 11, -1},

@@ -6,13 +6,13 @@ internal sealed class ClanBuildingCunstructionBunner : SimpleBunner
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丌丞丛且七丘且丂业, Int32> <>9__13_0; //Field offset: 0x8
+		public static Func<一丑上丅丌丛上三丝, Int32> <>9__13_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丘业业三与丗丕丏丛(丌丞丛且七丘且丂业 x) { }
+		internal int 丛上世丙丝丝七丏三(一丑上丅丌丛上三丝 x) { }
 
 	}
 
@@ -28,8 +28,8 @@ internal sealed class ClanBuildingCunstructionBunner : SimpleBunner
 	private ClanBuildingInvestmentView investmentView; //Field offset: 0x80
 	[SerializeField]
 	private ClanBuildingGraphicView buildingGraphicView; //Field offset: 0x88
-	private List<ClanBuildingInvestorView> 东下七且三万丘丞丆; //Field offset: 0x90
-	internal 丂丑丒业七丆上不专 丆东且且丘丏世世专; //Field offset: 0x98
+	private List<ClanBuildingInvestorView> 上七丟丏丅丐丟丏东; //Field offset: 0x90
+	internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0x98
 
 	public ClanBuildingCunstructionBunner() { }
 
@@ -43,8 +43,8 @@ internal sealed class ClanBuildingCunstructionBunner : SimpleBunner
 
 	public void UpdateView() { }
 
-	internal void 丙一丈丞上万丑业丝(丂丑丒业七丆上不专 丞丘不上丅丏一下三) { }
+	internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }
 
-	private void 东下万与丘且丟丒丞(int 丟丛丙丏丅丗丗丘丝) { }
+	private void 丝丏丂一东三丌丄专(int 丝丗一丞丛业丗丅丐) { }
 
 }

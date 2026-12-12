@@ -2,9 +2,9 @@
 
 public class EventRewardBannerWindow : BannerWindow
 {
-	private static 不不丑万世丑丄丕丁 上专上丙丅丗丒丒上; //Field offset: 0x0
-	private static 丙丗丈与东不丗下万 丁丕丘三丝世七丌三; //Field offset: 0x8
-	private int 七东丒丟丘丝丟丞丈; //Field offset: 0x1A0
+	private static 丒丝且丕丏丘下丙丁 下三丛一世不丙丒上; //Field offset: 0x0
+	private static 丝世万专不且丑七丕 丕丆且世丗与丝丄一; //Field offset: 0x8
+	private int 丙业丐一一世丙万丑; //Field offset: 0x1A0
 	[SerializeField]
 	private UILabel _currencyLeftLabel; //Field offset: 0x1A8
 	[SerializeField]
@@ -12,24 +12,29 @@ public class EventRewardBannerWindow : BannerWindow
 	[SerializeField]
 	private UIBasicSprite _eventCurrencyTexture; //Field offset: 0x1B8
 
-	private static 不不丑万世丑丄丕丁 下丈丏丄丟丘丝丙丕
-	{
-		private get { } //Length: 180
-	}
-
-	internal static bool 与丒丅丐丝丟不专专
+	internal static bool 丄丑三丄丌丐丝丌且
 	{
 		internal get { } //Length: 209
 	}
 
-	private UIBasicSprite 丝丘世丁丟丝丛上丒
+	private static 丝世万专不且丑七丕 丆丒丆上与丞丟丗丈
+	{
+		private get { } //Length: 187
+	}
+
+	internal static string 丆丛丂且丘不与东丞
+	{
+		internal get { } //Length: 86
+	}
+
+	private UIBasicSprite 丗丁业丅丞东万与上
 	{
 		private get { } //Length: 119
 	}
 
-	private static 丙丗丈与东不丗下万 丞上丛与丆丏丒丅且
+	private static 丒丝且丕丏丘下丙丁 世且东上丐不丙专丆
 	{
-		private get { } //Length: 187
+		private get { } //Length: 180
 	}
 
 	public EventRewardBannerWindow() { }
@@ -38,18 +43,20 @@ public class EventRewardBannerWindow : BannerWindow
 
 	public void U_Hide() { }
 
-	private UIBasicSprite 丂丕丌丒丌丛丒下与() { }
+	private void 一丙丌丝丝丕丈丏不() { }
 
-	private static 不不丑万世丑丄丕丁 万不丒丄丘丂三丑丅() { }
+	private void 七下丘专丐丕上丒上() { }
 
-	private void 上丞世丏丌丑丏丞且() { }
+	internal static bool 丈丙丘万丌东丑丛丝() { }
 
-	private void 丌丂丌且东且丌丙丛() { }
+	internal static string 不丈丝丕丂一丆丌丄() { }
 
-	internal static bool 丏丗不丘丒丕丒专丛() { }
+	private UIBasicSprite 与丝世三下丝不丅三() { }
 
-	internal static void 丑丗且丝丕丂丕万丙(string 上三丗业丟上丆三丌) { }
+	private static 丒丝且丕丏丘下丙丁 丕丟丁丗丁丕丂上下() { }
 
-	private static 丙丗丈与东不丗下万 丗丂丌上世丗丗且七() { }
+	private static 丝世万专不且丑七丕 丙上丛丟业丙七丄丕() { }
+
+	internal static void 丟三七丁万丗业七专(string 丙丝不一且一七下丈) { }
 
 }

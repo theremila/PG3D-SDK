@@ -32,11 +32,11 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"EmailInputPanel"sv, "method"sv, "ReplaceSubsciptionWaitingButtonHandler"sv, "public void ReplaceSubsciptionWaitingButtonHandler() { }"sv, ""sv, 31, -1},
     {"EmailInputPanel"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 33, -1},
     {"EmailInputPanel"sv, "method"sv, "SubsciptionButtonHandler"sv, "public void SubsciptionButtonHandler() { }"sv, ""sv, 35, -1},
-    {"EmailInputPanel"sv, "method"sv, "丅且丌万丆上丒业丕"sv, "private void 丅且丌万丆上丒业丕(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 37, -1},
-    {"EmailInputPanel"sv, "method"sv, "丈上丆丝丁丂世丐丂"sv, "internal void 丈上丆丝丁丂世丐丂() { }"sv, ""sv, 39, -1},
-    {"EmailInputPanel"sv, "method"sv, "丌丞丗丝一丕丈丙丌"sv, "private void 丌丞丗丝一丕丈丙丌(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 41, -1},
-    {"EmailInputPanel"sv, "method"sv, "丏丁丛丝七丈丌丞与"sv, "internal void 丏丁丛丝七丈丌丞与() { }"sv, ""sv, 43, -1},
-    {"EmailInputPanel"sv, "method"sv, "丏且一丁丆丙三一与"sv, "private void 丏且一丁丆丙三一与(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 45, -1},
-    {"EmailInputPanel"sv, "method"sv, "丕丝下丗丗与业专丝"sv, "private void 丕丝下丗丗与业专丝(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 47, -1},
+    {"EmailInputPanel"sv, "method"sv, "一世丄丆丕丝东七丄"sv, "private void 一世丄丆丕丝东七丄(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 37, -1},
+    {"EmailInputPanel"sv, "method"sv, "一丟不丅丄丗丏丗丟"sv, "private void 一丟不丅丄丗丏丗丟(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 39, -1},
+    {"EmailInputPanel"sv, "method"sv, "丅丈丞丐三丝丘上下"sv, "internal void 丅丈丞丐三丝丘上下() { }"sv, ""sv, 41, -1},
+    {"EmailInputPanel"sv, "method"sv, "万与丁丐丈丕万丈与"sv, "private void 万与丁丐丈丕万丈与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 43, -1},
+    {"EmailInputPanel"sv, "method"sv, "业丆丁万且业丑丘与"sv, "internal void 业丆丁万且业丑丘与() { }"sv, ""sv, 45, -1},
+    {"EmailInputPanel"sv, "method"sv, "丞不一丝丙下丐一丐"sv, "private void 丞不一丝丙下丐一丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 47, -1},
 }};
 }

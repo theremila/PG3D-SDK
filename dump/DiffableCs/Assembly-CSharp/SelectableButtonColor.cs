@@ -3,13 +3,13 @@
 internal sealed class SelectableButtonColor : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万上丑丄且一且三丘
+	private sealed class 丄上世丙一丝丟丗东
 	{
 		public Color colorToSet; //Field offset: 0x10
 
-		public 万上丑丄且一且三丘() { }
+		public 丄上世丙一丝丟丗东() { }
 
-		internal void 丞七上丁不下丕丗丕(UIWidget ressiver) { }
+		internal void 丛丈万下业丟业七与(UIWidget ressiver) { }
 
 	}
 

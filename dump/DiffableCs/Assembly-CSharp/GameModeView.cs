@@ -8,17 +8,17 @@ internal sealed class GameModeView : PGBehaviour
 	private UIBasicSprite icon; //Field offset: 0x58
 	[SerializeField]
 	private UIBasicSprite texture; //Field offset: 0x60
-	private 业与东丞七丛万且丝 三丏且丂丈且丌丛丐; //Field offset: 0x68
+	private 与丁东一丛丕不丄丞 丝丛丞丗丁丞丕与东; //Field offset: 0x68
 
-	internal 业与东丞七丛万且丝 业与东丞七丛万且丝
+	internal 与丁东一丛丕不丄丞 与丁东一丛丕不丄丞
 	{
 		internal get { } //Length: 4
 	}
 
 	public GameModeView() { }
 
-	internal 业与东丞七丛万且丝 三丟丁丝不七世丂三() { }
+	internal 与丁东一丛丕不丄丞 万丑丑丙丄三七与丅() { }
 
-	internal void 丙一丈丞上万丑业丝(业与东丞七丛万且丝 与下丝专丒上丅业丙) { }
+	internal void 世丅专与且万丌丗七(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑) { }
 
 }

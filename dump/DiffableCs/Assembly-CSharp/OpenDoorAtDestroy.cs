@@ -17,12 +17,12 @@ internal sealed class OpenDoorAtDestroy : PGBehaviour
 
 	private void OnDestroy() { }
 
-	internal void 一丁丐丞不丄丆丅东(DamageableObject 丏专专丏丌丒丑丗业) { }
+	private void 一丂业丄丙丕丆丕且() { }
 
-	internal void 丆且业丙丒丆丙且且(Collider 丅丙丝丟丟丏丙世丏) { }
+	private void 丈丕丙丟上一丒七不() { }
 
-	private void 上丐业丆丄丙丗专丏() { }
+	internal void 丌世丐丏丌丌且丆不(DamageableObject 上下专七丆丙丞丄与) { }
 
-	private void 丟东万丆一上不且丛() { }
+	internal void 丗不丏丆丐丕丌丑业(Collider 丏万丝东世丂丁丕丄) { }
 
 }

@@ -7,15 +7,15 @@ public class PopupList : PGBehaviour
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Action<GameObject> <>9__20_0; //Field offset: 0x8
-		public static Action<丟上专七丁上丆丄丘> <>9__22_0; //Field offset: 0x10
+		public static Action<丘丑丆丗丐丐与丑且> <>9__22_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 三丗三一丟丁丄丂东(GameObject x) { }
+		internal void 下丄丈丐与下丄丄东(丘丑丆丗丐丐与丑且 x) { }
 
-		internal void 丟丒不丗与丑丗世世(丟上专七丁上丆丄丘 x) { }
+		internal void 丗丐丑且丆丆不且专(GameObject x) { }
 
 	}
 
@@ -31,16 +31,16 @@ public class PopupList : PGBehaviour
 	private UIGrid _itemsGrid; //Field offset: 0x70
 	[SerializeField]
 	private UILabel _headerLabel; //Field offset: 0x78
-	private bool 专万七丒丗丙且世丐; //Field offset: 0x80
-	private 丟上专七丁上丆丄丘 丏丂不业丟丞丌一万; //Field offset: 0x88
-	private readonly List<丟上专七丁上丆丄丘> 三下三丐丄丘上东丒; //Field offset: 0x90
-	private readonly List<GameObject> 专丗专丛丏三且世丞; //Field offset: 0x98
-	internal Action 丈丞丆丗丌丕万丙丕; //Field offset: 0xA0
-	internal Action 专丙丌业万丑丐丑七; //Field offset: 0xA8
+	private bool 丈丈世业丅不丕丕丐; //Field offset: 0x80
+	private 丘丑丆丗丐丐与丑且 且东丕丗三世丁一下; //Field offset: 0x88
+	private readonly List<丘丑丆丗丐丐与丑且> 上丘丌丂丆万不丆丕; //Field offset: 0x90
+	private readonly List<GameObject> 丏丘丅上专不丞丒丘; //Field offset: 0x98
+	internal Action 丄世与丄万丗丟下万; //Field offset: 0xA0
+	internal Action 丕与下丏丛丛丆一丁; //Field offset: 0xA8
 	[CompilerGenerated]
-	private Action<丟上专七丁上丆丄丘> 业丑丘丗丆丑丛上上; //Field offset: 0xB0
+	private Action<丘丑丆丗丐丐与丑且> 丈丂下丆丁万丂丙丛; //Field offset: 0xB0
 
-	internal event Action<丟上专七丁上丆丄丘> 业丑丘丗丆丑丛上上
+	internal event Action<丘丑丆丗丐丐与丑且> 丈丂下丆丁万丂丙丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 186
@@ -48,19 +48,19 @@ public class PopupList : PGBehaviour
 		internal remove { } //Length: 186
 	}
 
-	internal 丟上专七丁上丆丄丘 七且丞丕三丘丟专丏
+	internal 丘丑丆丗丐丐与丑且 丕万丌丌丏丞丕丞丌
 	{
 		internal get { } //Length: 8
 	}
 
-	internal bool 丌世丐东丙丛万不丆
+	internal bool 丕丛丒丛丝丘丆丄丌
 	{
 		internal get { } //Length: 8
 	}
 
 	public PopupList() { }
 
-	public void AddItemWithValue(string 丞丟丟上七丗不下丐) { }
+	public void AddItemWithValue(string 丞丟丙丅下万丒丙七) { }
 
 	private void Awake() { }
 
@@ -72,28 +72,28 @@ public class PopupList : PGBehaviour
 
 	public void Open() { }
 
-	public void SelectItemWithValue(string 丞丟丟上七丗不下丐) { }
+	public void SelectItemWithValue(string 丞丟丙丅下万丒丙七) { }
 
-	public void U_ItemClick(丟上专七丁上丆丄丘 世丅丐丆丘业丂丒丂) { }
+	public void U_ItemClick(丘丑丆丗丐丐与丑且 万丙且丕丑丛丕下下) { }
 
 	public void U_OpenClose() { }
 
+	private void 一丁三丘丕世三三一(丘丑丆丗丐丐与丑且 万丙且丕丑丛丕下下) { }
+
+	private void 丂一与丂万丘丘世丑() { }
+
+	internal bool 丈下丗丏专万丒丅丛() { }
+
+	private void 丈丏丟丌丑丟丟不专(丘丑丆丗丐丐与丑且 万丙且丕丑丛丕下下) { }
+
 	[CompilerGenerated]
-	internal void 丄丌且丅丒且丒业丗(Action<丟上专七丁上丆丄丘> 丞丟丟上七丗不下丐) { }
+	internal void 丌三上丌丅丒丌丙三(Action<丘丑丆丗丐丐与丑且> 丞丟丙丅下万丒丙七) { }
 
-	internal 丟上专七丁上丆丄丘 丈世上与丅世且一丘() { }
+	private void 丌下丝丆世丈且专丘(丘丑丆丗丐丐与丑且 万丙且丕丑丛丕下下) { }
 
-	private void 丈丛不不丟丌专一丙(丟上专七丁上丆丄丘 世丅丐丆丘业丂丒丂) { }
-
-	private void 丐东与丛丐丑丞一丛(丟上专七丁上丆丄丘 世丅丐丆丘业丂丒丂) { }
+	internal 丘丑丆丗丐丐与丑且 丏丘丗世一不业不丄() { }
 
 	[CompilerGenerated]
-	internal void 专不世丈丌下丘丙与(Action<丟上专七丁上丆丄丘> 丞丟丟上七丗不下丐) { }
-
-	private void 且丌下丕丙丙丘与丁(丟上专七丁上丆丄丘 世丅丐丆丘业丂丒丂) { }
-
-	internal bool 丙与丌上丑丝丌丈丟() { }
-
-	private void 丝丕丛且三上丁丏上() { }
+	internal void 东丑丁三丈丁丛丄丕(Action<丘丑丆丗丐丐与丑且> 丞丟丙丅下万丒丙七) { }
 
 }

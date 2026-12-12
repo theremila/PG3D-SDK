@@ -15,6 +15,6 @@ internal sealed class WeaponEfficiencyUI : PGBehaviour
 
 	public WeaponEfficiencyUI() { }
 
-	internal void 丙一丈丞上万丑业丝(丑万丌丟七丙丈丕万 丌丝丘一丛世丘丌业) { }
+	internal void 世丅专与且万丌丗七(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }
 
 }

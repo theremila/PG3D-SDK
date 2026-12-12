@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"TeamNumberOfPlayer"sv, "field"sv, "button4x4"sv, "public GameObject button4x4; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"TeamNumberOfPlayer"sv, "field"sv, "button5x5"sv, "public GameObject button5x5; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"TeamNumberOfPlayer"sv, "method"sv, "TeamNumberOfPlayer"sv, "public TeamNumberOfPlayer() { }"sv, ""sv, 11, -1},
-    {"TeamNumberOfPlayer"sv, "method"sv, "SetValue"sv, "public void SetValue(int 东丄与丏一东丐丂丕) { }"sv, ""sv, 13, -1},
+    {"TeamNumberOfPlayer"sv, "method"sv, "SetValue"sv, "public void SetValue(int 东世丂丗丐一丐丄丒) { }"sv, ""sv, 13, -1},
     {"TeamNumberOfPlayer"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
-    {"TeamNumberOfPlayer"sv, "method"sv, "专东丕丌一丑丂与丌"sv, "private void 专东丕丌一丑丂与丌(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 17, -1},
-    {"TeamNumberOfPlayer"sv, "method"sv, "且丕一丛业丂丟丑丄"sv, "private void 且丕一丛业丂丟丑丄(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 19, -1},
-    {"TeamNumberOfPlayer"sv, "method"sv, "业丂一一东世七丐丆"sv, "private void 业丂一一东世七丐丆(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 21, -1},
-    {"TeamNumberOfPlayer"sv, "method"sv, "丛不上丁七三三丞丆"sv, "private void 丛不上丁七三三丞丆(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 23, -1},
+    {"TeamNumberOfPlayer"sv, "method"sv, "丁丄丁万下专丈丑丌"sv, "private void 丁丄丁万下专丈丑丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 17, -1},
+    {"TeamNumberOfPlayer"sv, "method"sv, "万专丛丆丈业丗丂万"sv, "private void 万专丛丆丈业丗丂万(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 19, -1},
+    {"TeamNumberOfPlayer"sv, "method"sv, "上与万一与丌且丑不"sv, "private void 上与万一与丌且丑不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 21, -1},
+    {"TeamNumberOfPlayer"sv, "method"sv, "东丝三东丞七丆东丂"sv, "private void 东丝三东丞七丆东丂(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 23, -1},
 }};
 }

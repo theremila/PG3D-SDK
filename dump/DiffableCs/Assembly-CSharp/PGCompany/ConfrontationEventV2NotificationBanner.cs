@@ -30,7 +30,7 @@ internal sealed class ConfrontationEventV2NotificationBanner : BannerWindowWithB
 	[Header("Collect Rewards")]
 	[SerializeField]
 	private GameObject _state_CollectRewards; //Field offset: 0x1F8
-	protected IDisposable 世丒世上丈三丆七上; //Field offset: 0x200
+	protected IDisposable 上丛丅三丏下丁丁万; //Field offset: 0x200
 
 	public ConfrontationEventV2NotificationBanner() { }
 
@@ -44,29 +44,29 @@ internal sealed class ConfrontationEventV2NotificationBanner : BannerWindowWithB
 
 	public void U_GoToEvent() { }
 
-	private void 丆万丂丏丄与一丌丛(七七世丐丅丆上下丞 丑专一丁上不丑丛三) { }
+	private bool 丂三丁丗丘丛与下丁(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
 
-	private void 丈丌丘专且万业与三(七七世丐丅丆上下丞 丑专一丁上不丑丛三) { }
+	private void 丂丑丙七丛不丑丌丁(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
 
-	private void 三且丂丑丛万七下丟(七七世丐丅丆上下丞 丑专一丁上不丑丛三) { }
+	private void 丅上丗丏万下丐丐丐(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
 
-	private bool 上业万丘丆业丑丝丝(七七世丐丅丆上下丞 丑专一丁上不丑丛三) { }
-
-	private void 下一丄丄丙三丒丛丁(七七世丐丅丆上下丞 丑专一丁上不丑丛三) { }
+	private void 万业上丆三丕丂一丝(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
 
 	[CompilerGenerated]
-	private void 与三丛七且丂三丗下() { }
+	private void 上丈丈丌三丞世且与() { }
+
+	private void 不下丒丝三三专业万(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
+
+	private void 丑丛丒七七专且三丞(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
 
 	[CompilerGenerated]
-	private void 丏且一与丁丆七专丂() { }
+	private void 世与丕丆世丞丈丏业() { }
+
+	private void 业专丑丆一丙丞丞一(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
+
+	private void 丛业与丆丌丙下丒丐(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
 
 	[CompilerGenerated]
-	private void 且丂世世丈丆丛丘世() { }
-
-	private void 世丌三丂丝丅丘下不(七七世丐丅丆上下丞 丑专一丁上不丑丛三) { }
-
-	private void 业丄万丈丈业丒丁三(七七世丐丅丆上下丞 丑专一丁上不丑丛三) { }
-
-	private void 丟专下上专丛丕丆专(七七世丐丅丆上下丞 丑专一丁上不丑丛三) { }
+	private void 丞下丂世万上不丘丁() { }
 
 }

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PortalDamageZoneTrigger.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "PortalDamageZoneTrigger"sv, "public class PortalDamageZoneTrigger : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PortalDamageZoneTrigger"sv, "field"sv, "丕一丕丞丐东丅丄东"sv, "private PortalQuestList 丕一丕丞丐东丅丄东; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PortalDamageZoneTrigger"sv, "field"sv, "丆丘丄专丟丌东丙丂"sv, "private PortalQuestList 丆丘丄专丟丌东丙丂; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PortalDamageZoneTrigger"sv, "method"sv, "PortalDamageZoneTrigger"sv, "public PortalDamageZoneTrigger() { }"sv, ""sv, 7, -1},
-    {"PortalDamageZoneTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 一东上上丐与丘丐东) { }"sv, ""sv, 9, -1},
-    {"PortalDamageZoneTrigger"sv, "method"sv, "Setup"sv, "public void Setup(PortalQuestList 丝丈上且业丑丄专丄) { }"sv, ""sv, 11, -1},
+    {"PortalDamageZoneTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }"sv, ""sv, 9, -1},
+    {"PortalDamageZoneTrigger"sv, "method"sv, "Setup"sv, "public void Setup(PortalQuestList 丟丂上丝专专不丗与) { }"sv, ""sv, 11, -1},
 }};
 }

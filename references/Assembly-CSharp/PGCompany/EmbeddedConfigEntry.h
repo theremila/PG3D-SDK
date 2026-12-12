@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PGCompany.EmbeddedConfigEntry"sv, "property"sv, "ConfigJson"sv, "public string ConfigJson"sv, ""sv, 24, -1},
     {"PGCompany.EmbeddedConfigEntry.ConfigJson"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 26, -1},
     {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "EmbeddedConfigEntry"sv, "private static EmbeddedConfigEntry() { }"sv, ""sv, 29, -1},
-    {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "EmbeddedConfigEntry"sv, "public EmbeddedConfigEntry(ConfigId 丏七丛丙丞丑丝一专, string 丂世丟丘与业世丛丞) { }"sv, ""sv, 31, -1},
+    {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "EmbeddedConfigEntry"sv, "public EmbeddedConfigEntry(ConfigId 丆丈丁业丄世丌丗丒, string 丄丙丁丙下丗丟丛丞) { }"sv, ""sv, 31, -1},
     {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "get_ConfigHash"sv, "public string get_ConfigHash() { }"sv, ""sv, 33, -1},
     {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "get_ConfigId"sv, "public ConfigId get_ConfigId() { }"sv, ""sv, 35, -1},
     {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "get_ConfigJson"sv, "public string get_ConfigJson() { }"sv, ""sv, 37, -1},
-    {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "丂业万世丄丄丕上上"sv, "internal static string 丂业万世丄丄丕上上(string 丛丗一七下业上丄丞) { }"sv, ""sv, 39, -1},
-    {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "丕丏丅丈三丗丞丝专"sv, "internal void 丕丏丅丈三丗丞丝专() { }"sv, ""sv, 41, -1},
+    {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "下丆丙一东丑丒丘一"sv, "internal void 下丆丙一东丑丒丘一() { }"sv, ""sv, 39, -1},
+    {"PGCompany.EmbeddedConfigEntry"sv, "method"sv, "丞业丅丆业与丄丝丙"sv, "internal static string 丞业丅丆业与丄丝丙(string 丂丂业丏丆且万丛丞) { }"sv, ""sv, 41, -1},
 }};
 }

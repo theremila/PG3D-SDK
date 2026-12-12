@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class ZombieGameView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丌丐丕丙与丄七丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丆七丟丆与丌世丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -35,7 +35,7 @@ public class ZombieGameView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏丌丐丕丙与丄七丝(int <>1__state) { }
+		public 丟丆七丟丆与丌世丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,27 +53,27 @@ public class ZombieGameView : MonoBehaviour
 
 	}
 
-	protected const string 丅丟丕丂丂丘丗下专; //Field offset: 0x0
-	protected const string 业丈七丂丛丁丂丛丕; //Field offset: 0x0
-	protected const string 丑丙丁丅丈丏丘丒丅; //Field offset: 0x0
+	protected const string 东丙丂丗丒丘丈不丅; //Field offset: 0x0
+	protected const string 且丌东丗丗上丁丑丅; //Field offset: 0x0
+	protected const string 丟丝丛丄三万丙丛东; //Field offset: 0x0
 	[CompilerGenerated]
-	private static ZombieGameView <丐丛与专不一且丏世>k__BackingField; //Field offset: 0x0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
-	private Vector4 丟下丗丙丐丄丛丆丆; //Field offset: 0x28
-	protected bool 一七丑丌丁丘丙与不; //Field offset: 0x38
-	private bool 七丝丛丒丂丙丌专东; //Field offset: 0x39
+	private static ZombieGameView <东丛丞丂丆丙丌上丅>k__BackingField; //Field offset: 0x0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private Vector4 丆丂丆丘丈与丅专且; //Field offset: 0x28
+	protected bool 丞丏丒丑丄一丘万丗; //Field offset: 0x38
+	private bool 丘丅与丟丙不丂丝丄; //Field offset: 0x39
 	[SerializeField]
-	private 丏丂丕与业丂下丘丛 currentPrise; //Field offset: 0x40
+	private 丁与丝丈丒丟丟专世 currentPrise; //Field offset: 0x40
 	[CompilerGenerated]
-	private 丘丌丑专七专七世丈 <下且丂丂三三下丈丟>k__BackingField; //Field offset: 0x48
+	private 丝丒七不丟丄丕下丄 <丘丄专丁丈丄丛丒丂>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private bool <丏丌丟上东不丝东丐>k__BackingField; //Field offset: 0x50
+	private bool <丘丄不丄丝丝丘东且>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private float <万丞丌丑丗丅丆丝下>k__BackingField; //Field offset: 0x54
+	private float <世丌丄世丌与且一下>k__BackingField; //Field offset: 0x54
 	[CompilerGenerated]
-	private EventHandler 东丙上与丐丛丅与丂; //Field offset: 0x58
+	private EventHandler 丙丅丗业东丆七上七; //Field offset: 0x58
 	[CompilerGenerated]
-	private EventHandler 世世丌不三业东丞丐; //Field offset: 0x60
+	private EventHandler 丆丒丛世东丌丒丞丐; //Field offset: 0x60
 	[SerializeField]
 	protected UIScrollView _scroll; //Field offset: 0x68
 	[SerializeField]
@@ -104,7 +104,7 @@ public class ZombieGameView : MonoBehaviour
 	[SerializeField]
 	private GameEventRewardView RewardView; //Field offset: 0xD0
 
-	internal event EventHandler 世世丌不三业东丞丐
+	internal event EventHandler 丆丒丛世东丌丒丞丐
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -112,7 +112,7 @@ public class ZombieGameView : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event EventHandler 东丙上与丐丛丅与丂
+	internal event EventHandler 丙丅丗业东丆七上七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -120,28 +120,7 @@ public class ZombieGameView : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	protected private float 丅不丆东丑丂丛与下
-	{
-		[CompilerGenerated]
-		 get { } //Length: 6
-		[CompilerGenerated]
-		private set { } //Length: 6
-	}
-
-	public private bool 丑丝丒万丐专一丌丕
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	public 丘丌丑专七专七世丈 丘下丘丘一上丌且丕
-	{
-		 get { } //Length: 5
-	}
-
-	protected 丘丌丑专七专七世丈 东丄与三东丙三丘一
+	protected 丝丒七不丟丄丕下丄 一丂丆上七专丂三下
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -149,7 +128,7 @@ public class ZombieGameView : MonoBehaviour
 		 set { } //Length: 13
 	}
 
-	internal static ZombieGameView 丟丝丆丘丈丘丘丅丂
+	internal static ZombieGameView 丁丗七业丄与专专丝
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -157,20 +136,41 @@ public class ZombieGameView : MonoBehaviour
 		private set { } //Length: 81
 	}
 
+	protected private float 丄丐丁丈丟丁丟东丙
+	{
+		[CompilerGenerated]
+		 get { } //Length: 6
+		[CompilerGenerated]
+		private set { } //Length: 6
+	}
+
+	public 丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟
+	{
+		 get { } //Length: 5
+	}
+
+	public private bool 丑不万与丁且丝世万
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
 	public ZombieGameView() { }
 
-	public void AddReward(GameEventItemData 世丅丐丆丘业丂丒丂) { }
+	public void AddReward(GameEventItemData 万丙且丕丑丛丕下下) { }
 
 	private void Awake() { }
 
-	public 丘丌丑专七专七世丈 get_gameEvent() { }
+	public 丝丒七不丟丄丕下丄 get_gameEvent() { }
 
 	[CompilerGenerated]
 	public bool get_ToCenterMoving() { }
 
 	public void GetReward() { }
 
-	public void MoveScrollTo(Transform 下丑丞丛丛丏世丐丆, bool 丒三下万丌丈不丈丆, int 专丕丗专上世丝一且) { }
+	public void MoveScrollTo(Transform 上世业且丁丝且丆丘, bool 专丂丁丞丙世丘丈三, int 上三且丏世丞丛万业) { }
 
 	public void OnBackColiderClick() { }
 
@@ -182,52 +182,52 @@ public class ZombieGameView : MonoBehaviour
 
 	public void OnWatch() { }
 
-	public void ShowChest(上上世丏丟丁丝一三 丏丆一丌专丁丙东丞) { }
+	public void ShowChest(丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝) { }
 
-	private void 丁丆业丑丏三丌丈丙(int 丐丅丄三下东且丏不) { }
+	protected void 丁丗丄业丞东丐万且() { }
 
-	[IteratorStateMachine(typeof(丏丌丐丕丙与丄七丝))]
-	private IEnumerator 丄丁三万丄与丐丙丝(GameObject 且丄丐丄丒丌东丙万, Vector3 丁丆下世下一丐丟丒, float 丘丒下丛丒丂丅丄丐, int 专丕丗专上世丝一且) { }
+	private void 丂丆丘丒专丅且丁一(GameEventScrollView 丗丞丏与万业丘专业) { }
 
-	[CompilerGenerated]
-	internal void 丆下丝丙上丑且丆丅(EventHandler 丞丟丟上七丗不下丐) { }
+	protected void 丂丆丙不且丆万丅丌() { }
 
 	[CompilerGenerated]
-	protected float 三不丐丄丂不丌丌丒() { }
-
-	protected void 不万丕丙下丑与丆丐() { }
+	private void 七不丏世丑丐丄丗专(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private static void 丐丐世专丅丘世丏万(ZombieGameView 丞丟丟上七丗不下丐) { }
+	internal void 丆万与丝丄丒丕七七(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丐丗业丛丁与丂丐丑(EventHandler 丞丟丟上七丗不下丐) { }
+	internal void 万一业丈丑不丈丗与(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	protected 丘丌丑专七专七世丈 丑丁下东且一丌丂丐() { }
+	internal void 万丌丕与丂世丒东丞(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static ZombieGameView 专丅丌下丆丑丛丆丙() { }
-
-	private void 丗丈丝东丞丕丐丗丙(GameEventScrollView 丐下丝丁丁丏丆万丁) { }
-
-	protected void 且丙万上万丈且且世() { }
+	private void 丈丑丂丑一丞上业丕(float 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丕丅丛丐丆专丙专丑(float 丞丟丟上七丗不下丐) { }
+	internal static ZombieGameView 三东丌上三丘一丛丕() { }
 
 	[CompilerGenerated]
-	private void 丘丝丒丑三丅丌上丝(bool 丞丟丟上七丗不下丐) { }
+	private static void 上丛专丒一与丝丌丐(ZombieGameView 丞丟丙丅下万丒丙七) { }
 
-	private void 业万丑丑东丞下丗丞() { }
+	private void 下丛丐丞丝丞丈丌业(int 三业专丐丈东丙专三) { }
 
-	[CompilerGenerated]
-	protected void 东下丅丂丅与且七丅(丘丌丑专七专七世丈 丞丟丟上七丗不下丐) { }
-
-	[CompilerGenerated]
-	internal void 丝丄丗丌专丁丄不丈(EventHandler 丞丟丟上七丗不下丐) { }
+	private void 与业业丏丒丞上丒业() { }
 
 	[CompilerGenerated]
-	internal void 丝专专一丁丝丂丁东(EventHandler 丞丟丟上七丗不下丐) { }
+	protected float 丘丐专一专丟丑丛丟() { }
+
+	[IteratorStateMachine(typeof(丟丆七丟丆与丌世丛))]
+	private IEnumerator 业丘七丈上丌三世专(GameObject 丕世上丌丆丌丑丆且, Vector3 上丑丘世专丗业东东, float 丗丅不丝万丝丂丁上, int 上三且丏世丞丛万业) { }
+
+	[CompilerGenerated]
+	protected void 业丘丘丞丅且丌世丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	protected 丝丒七不丟丄丕下丄 丛丐三丏专丟万丙丗() { }
+
+	[CompilerGenerated]
+	internal void 丟丞丆专丂丌丗三丂(EventHandler 丞丟丙丅下万丒丙七) { }
 
 }

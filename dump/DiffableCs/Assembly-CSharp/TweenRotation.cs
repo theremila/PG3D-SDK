@@ -6,21 +6,21 @@ public class TweenRotation : UITweener
 	public Vector3 from; //Field offset: 0x80
 	public Vector3 to; //Field offset: 0x8C
 	public bool quaternionLerp; //Field offset: 0x98
-	private Transform 七丘七丘丁丁专丄七; //Field offset: 0xA0
-
-	public Transform 丌丙下丆业丒且一丄
-	{
-		 get { } //Length: 136
-	}
+	private Transform 七三业专丙丄丝上丈; //Field offset: 0xA0
 
 	[Obsolete("Use 'value' instead")]
-	public Quaternion 丞与丘丈丈丗丌丟丑
+	public Quaternion 丆丗世世丟与一丁下
 	{
 		 get { } //Length: 63
 		 set { } //Length: 56
 	}
 
-	public Quaternion 丞丟丟上七丗不下丐
+	public Transform 上专七万丂丅丑七丙
+	{
+		 get { } //Length: 136
+	}
+
+	public Quaternion 丞丟丙丅下万丒丙七
 	{
 		 get { } //Length: 63
 		 set { } //Length: 56
@@ -28,7 +28,7 @@ public class TweenRotation : UITweener
 
 	public TweenRotation() { }
 
-	public static TweenRotation Begin(GameObject 上且不丌万丒丛一丆, float 上丆丗丙丐丘丅丄丈, Quaternion 丒七丂专东丝丄丛与) { }
+	public static TweenRotation Begin(GameObject 丂丄丝丂业一丝丆丟, float 丆丒丂上丌万丟丗丗, Quaternion 下上丑丝丘丌且丈不) { }
 
 	public Transform get_cachedTransform() { }
 
@@ -36,9 +36,9 @@ public class TweenRotation : UITweener
 
 	public Quaternion get_value() { }
 
-	public void set_rotation(Quaternion 丞丟丟上七丗不下丐) { }
+	public void set_rotation(Quaternion 丞丟丙丅下万丒丙七) { }
 
-	public void set_value(Quaternion 丞丟丟上七丗不下丐) { }
+	public void set_value(Quaternion 丞丟丙丅下万丒丙七) { }
 
 	[ContextMenu("Set 'To' to current value")]
 	public virtual void SetEndToCurrentValue() { }
@@ -46,10 +46,10 @@ public class TweenRotation : UITweener
 	[ContextMenu("Set 'From' to current value")]
 	public virtual void SetStartToCurrentValue() { }
 
-	private void 三且上世下丗丂丐丘() { }
+	private void 丑万丒不不东三上丐() { }
 
-	protected virtual void 丌丅丆丘万丈七丞三(float 三上丐丕丅且丘业且, bool 东丞丆业丒东七丑丒) { }
+	private void 丕丛七丄丄丂万丞不() { }
 
-	private void 专万丌专丅丝丏专丈() { }
+	protected virtual void 世丆丑丛丗丒丅丁三(float 下丞下丙丛且丙丅丛, bool 丘且丆丆丒且三丕丟) { }
 
 }

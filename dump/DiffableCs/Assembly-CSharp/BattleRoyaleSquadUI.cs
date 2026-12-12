@@ -14,6 +14,6 @@ public class BattleRoyaleSquadUI : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丆万丄丏丁下下东与() { }
+	private void 世丞丅丈丄不丝世丁() { }
 
 }

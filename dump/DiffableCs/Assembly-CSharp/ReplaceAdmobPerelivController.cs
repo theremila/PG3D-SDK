@@ -3,7 +3,7 @@
 internal sealed class ReplaceAdmobPerelivController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟丈世不丙丌丌丅丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丈丅丂万丅丄专下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ internal sealed class ReplaceAdmobPerelivController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟丈世不丙丌丌丅丈(int <>1__state) { }
+		public 丄丈丅丂万丅丄专下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,71 +42,71 @@ internal sealed class ReplaceAdmobPerelivController : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
-	private static int 专丕丞丝丗丗一万七; //Field offset: 0x0
-	private static int 丕丒下丒丆丟丗业丞; //Field offset: 0x4
+	private static int 丟丝丟丟与丄丟丟不; //Field offset: 0x0
+	private static int 丛丙业丟丌且与丏丂; //Field offset: 0x4
 	[CompilerGenerated]
-	private static ReplaceAdmobPerelivController <丌丏丞不丕下上上丗>k__BackingField; //Field offset: 0x8
-	internal bool 丆丏且丞丐一丘丕业; //Field offset: 0x20
-	private string 丏丙丆三上丕丈丐下; //Field offset: 0x28
-	private Texture2D 丝丘下世下丕上丟一; //Field offset: 0x30
-	private IReadOnlyList<String> 一不丅丙上丕且丝东; //Field offset: 0x38
-	private long 专且丁三万丕不丁不; //Field offset: 0x40
+	private static ReplaceAdmobPerelivController <丞丅丄下世且下丘专>k__BackingField; //Field offset: 0x8
+	internal bool 丏世丗丘丞丛与七丑; //Field offset: 0x20
+	private string 丌丄丈丂上且与丆丄; //Field offset: 0x28
+	private Texture2D 丑丑丆与丗下下丝丅; //Field offset: 0x30
+	private IReadOnlyList<String> 丏丛丞丟不丂丕丄不; //Field offset: 0x38
+	private long 一专丗丟一与丝丄丈; //Field offset: 0x40
 	[CompilerGenerated]
-	private bool <丝丗丏三上丂七三丑>k__BackingField; //Field offset: 0x48
+	private bool <七丏丙与上丁下丗专>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private bool <七七下业丝丞东且三>k__BackingField; //Field offset: 0x49
+	private bool <丘不丛丏与不丐丙丝>k__BackingField; //Field offset: 0x49
 
-	internal bool 丂丙丘上丟万专下业
+	internal bool 一一万与世下万不上
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		internal set { } //Length: 4
+	}
+
+	internal bool 丁一下且丛下丑丂丞
 	{
 		internal get { } //Length: 122
 	}
 
-	internal bool 丅世丈丈且丁三丁东
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		internal set { } //Length: 4
-	}
-
-	internal bool 丅业丟丙业丆丒丈下
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		internal set { } //Length: 4
-	}
-
-	internal Texture2D 丑万丝下丐丌七不丌
-	{
-		internal get { } //Length: 5
-	}
-
-	internal string 专丘世不丝丁丒与万
-	{
-		internal get { } //Length: 5
-	}
-
-	private static bool 丕丄丌丟丘丙丞上丂
+	private static bool 丄世丒不与丆丂三一
 	{
 		private get { } //Length: 64
 	}
 
-	private IReadOnlyList<String> 世丕丄上丅一七丟丈
+	internal string 丅丄丙万丅丅丙丞丒
+	{
+		internal get { } //Length: 5
+	}
+
+	private IReadOnlyList<String> 丑丕与七丘东丆丏丄
 	{
 		private get { } //Length: 5
 	}
 
-	internal static ReplaceAdmobPerelivController 业丅业万世丐万三上
+	internal bool 专丏一丑丏丗丐一下
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		internal set { } //Length: 4
+	}
+
+	internal static ReplaceAdmobPerelivController 丘下一丐丕丑与东丝
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 110
+	}
+
+	internal Texture2D 丘丞七丈丗丂丘东丟
+	{
+		internal get { } //Length: 5
 	}
 
 	private static ReplaceAdmobPerelivController() { }
@@ -115,49 +115,49 @@ internal sealed class ReplaceAdmobPerelivController : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 与不丁下丘丑丏丐下) { }
+	private void OnApplicationPause(bool 专丑丗丄丗下业丅七) { }
 
 	[CompilerGenerated]
-	internal static ReplaceAdmobPerelivController 一丅与一丅丐下万丛() { }
+	private static void 一业丛丈丂丆丗丏不(ReplaceAdmobPerelivController 丞丟丙丅下万丒丙七) { }
 
-	internal static void 一上丄专丁业上下不(string 丁与丆丞且丄七下与) { }
+	internal void 丁丑丑丐丄不丒丁七() { }
 
-	[CompilerGenerated]
-	internal bool 一丙三丘丅与专与业() { }
+	internal static void 丆下万丌上丑丄下丝(string 丁丝七丟丅丑丁丛丌) { }
 
-	[CompilerGenerated]
-	internal void 丁丌丂丅丐丐专丞丐(bool 丞丟丟上七丗不下丐) { }
+	private string 丈丅丑下上丗与丐丗(string 丞丙丏丁东东丄丕丟) { }
 
-	[CompilerGenerated]
-	internal void 丂丂业七丄丆世丈且(bool 丞丟丟上七丗不下丐) { }
+	private static bool 下世丝丘与丞丁丐丄() { }
 
 	[CompilerGenerated]
-	private static void 丄东东丙世丆东丑丂(ReplaceAdmobPerelivController 丞丟丟上七丗不下丐) { }
-
-	private static bool 不丌世丘丂丅丕丙专() { }
+	internal void 丌丐不丑上不下丗丛(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal bool 不丘专专专七丛丈丒() { }
+	internal void 与丂下丌下丄丛丟丁(bool 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(丟丈世不丙丌丌丅丈))]
-	private IEnumerator 与一不且专与上丅丕(IReadOnlyList<String> 与丛丂丌专东业业丕, IReadOnlyList<String> 业上丐丌丙丗不万七, int 丏丛七专三丕丆世一) { }
+	[CompilerGenerated]
+	internal bool 与不丌丟与丈万不丛() { }
 
-	internal 丐丌丒丆且且业丏上 丏不上且下与丄丞丆() { }
+	internal Texture2D 丑丁且丂丏三丆丈七() { }
 
-	private string 丐专丂丒世业丙丘不(string 丐丈丙丄三丟一丘世) { }
+	[IteratorStateMachine(typeof(丄丈丅丂万丅丄专下))]
+	private IEnumerator 丒与下丙万丝丆且世(IReadOnlyList<String> 且丁专业丞丏丕万世, IReadOnlyList<String> 丂万丘且上下丟上不, int 东三丑丗丟丟丑丘与) { }
 
-	internal static void 丐丙三丟一丑丕三丑() { }
+	internal void 丕丐丕丈专丏不丐七() { }
 
-	internal Texture2D 丗丄丑上丛七业不七() { }
+	[CompilerGenerated]
+	internal bool 丘万三且丝丑一丅丂() { }
 
-	internal bool 丗丞丄七丄丒丞丞上() { }
+	internal 三丌下丆业七不丗与 丘丌三不与一一丙丐() { }
 
-	internal void 丙东丁丏专丄丑且丂() { }
+	internal static void 丘丞且丁丅丝丈丕丏() { }
 
-	private IReadOnlyList<String> 业三丟丌丒专三丅丏() { }
+	internal string 丙万丙丙丙丝且专丈() { }
 
-	internal void 业专丛专丁丄不不丄() { }
+	internal bool 业七万业丂丙丝丙三() { }
 
-	internal string 东丘一丟丈丈丗丆丞() { }
+	[CompilerGenerated]
+	internal static ReplaceAdmobPerelivController 丛丟丂丂丈上丟丒丑() { }
+
+	private IReadOnlyList<String> 丟丈专且万万七上与() { }
 
 }

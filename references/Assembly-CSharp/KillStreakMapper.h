@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "KillStreakMapper"sv, "public class KillStreakMapper : MonoBehaviour"sv, ""sv, 3, -1},
     {"KillStreakMapper"sv, "field"sv, "killstreakRenderer"sv, "public Renderer killstreakRenderer; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"KillStreakMapper"sv, "field"sv, "killstreakAtlas"sv, "public UIAtlas killstreakAtlas; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"KillStreakMapper"sv, "field"sv, "一东丏丌丛丗七丗丌"sv, "private Vector2 一东丏丌丛丗七丗丌; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"KillStreakMapper"sv, "field"sv, "世业不丄丈丗丘丕丟"sv, "private Vector2 世业不丄丈丗丘丕丟; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"KillStreakMapper"sv, "field"sv, "killstreakAnimator"sv, "public Animator killstreakAnimator; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"KillStreakMapper"sv, "method"sv, "KillStreakMapper"sv, "public KillStreakMapper() { }"sv, ""sv, 10, -1},
     {"KillStreakMapper"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
-    {"KillStreakMapper"sv, "method"sv, "上下且丏不丂丅与丟"sv, "internal void 上下且丏不丂丅与丟(string 不丟丅上丒丄丛丐丆) { }"sv, ""sv, 14, -1},
+    {"KillStreakMapper"sv, "method"sv, "丐业一丂丕丒且且丗"sv, "internal void 丐业一丂丕丒且且丗(string 丕东丟专且丁丒丁丑) { }"sv, ""sv, 14, -1},
 }};
 }

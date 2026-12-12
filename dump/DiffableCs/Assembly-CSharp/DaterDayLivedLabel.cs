@@ -2,7 +2,7 @@
 
 public class DaterDayLivedLabel : MonoBehaviour
 {
-	private UILabel 丄丕丏七丟上不七丈; //Field offset: 0x20
+	private UILabel 丁万且丛丝丆七上万; //Field offset: 0x20
 
 	public DaterDayLivedLabel() { }
 
@@ -14,8 +14,8 @@ public class DaterDayLivedLabel : MonoBehaviour
 
 	private void Start() { }
 
-	private void 东丆业万丅与专不丕() { }
+	private void 与下上丐丁上七不三() { }
 
-	private void 丞丂丗且东丈上丑丘() { }
+	private void 与丕丁且丏丕丄万丞() { }
 
 }

@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public class GameEventMostExpensiveItemsView : MonoBehaviour, 丂下丌万丆下七下且, 丙且丐不丙丐专世丐, 且丈丘丝丗丆业与丌<丘丌丑专七专七世丈, 丕丗东丑丒专丒丆丛>
+public class GameEventMostExpensiveItemsView : MonoBehaviour, 丝丆专丄丂七一丆丟, 丛丘不丐丑丆丒专下, 且丂世万丕业世丒丏<丝丒七不丟丄丕下丄, 业东业且丅丆三世丛>
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -13,18 +13,18 @@ public class GameEventMostExpensiveItemsView : MonoBehaviour, 丂下丌万丆下
 
 		public <>c() { }
 
-		internal int 三上丘与一丈不丅下(GameEventItem i) { }
+		internal int 丄下丞丒丈丂丅万丄(GameEventItem i) { }
 
-		internal GameEventItem 下丆业上下上丛一上(GameEventItemContainer c) { }
+		internal GameEventItem 丞业丌丁丁丏丘丟丆(GameEventItemContainer c) { }
 
 	}
 
 	[CompilerGenerated]
-	private 丘丌丑专七专七世丈 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x20
+	private 丝丒七不丟丄丕下丄 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丕丗东丑丒专丒丆丛 <丐三丏专业丒丞且丄>k__BackingField; //Field offset: 0x28
+	private 业东业且丅丆三世丛 <东下丞丝丘丒丐上上>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<GameEventItemData> 丅丐丒万东丁丌东丙; //Field offset: 0x30
+	private Action<GameEventItemData> 丕专丐丅丈且丞丂不; //Field offset: 0x30
 	[SerializeField]
 	private UIGrid _grid; //Field offset: 0x38
 	[SerializeField]
@@ -32,7 +32,7 @@ public class GameEventMostExpensiveItemsView : MonoBehaviour, 丂下丌万丆下
 	[SerializeField]
 	private UILabel _remainingRewardsLabel; //Field offset: 0x48
 
-	public event Action<GameEventItemData> 丅丐丒万东丁丌东丙
+	public event Action<GameEventItemData> 丕专丐丅丈且丞丂不
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -40,7 +40,7 @@ public class GameEventMostExpensiveItemsView : MonoBehaviour, 丂下丌万丆下
 		 remove { } //Length: 172
 	}
 
-	public override 丕丗东丑丒专丒丆丛 丁业三丅丕丆丁丑世
+	public override 业东业且丅丆三世丛 丗丁丞丛丑丗丛丙丂
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -48,12 +48,7 @@ public class GameEventMostExpensiveItemsView : MonoBehaviour, 丂下丌万丆下
 		 set { } //Length: 13
 	}
 
-	public override bool 七丆丐丂一业丁与上
-	{
-		 get { } //Length: 35
-	}
-
-	public private override 丘丌丑专七专七世丈 与丐七与下丞丘丘丐
+	public private override 丝丒七不丟丄丕下丄 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,38 +56,43 @@ public class GameEventMostExpensiveItemsView : MonoBehaviour, 丂下丌万丆下
 		private set { } //Length: 13
 	}
 
+	public override bool 丝丈丌丞一丆下丄丑
+	{
+		 get { } //Length: 35
+	}
+
 	public GameEventMostExpensiveItemsView() { }
 
 	[CompilerGenerated]
-	public void add_OnItemClicked(Action<GameEventItemData> 丞丟丟上七丗不下丐) { }
+	public void add_OnItemClicked(Action<GameEventItemData> 丞丟丙丅下万丒丙七) { }
 
 	public override bool get___InterfaceEnabled() { }
 
 	[CompilerGenerated]
-	public override 丘丌丑专七专七世丈 get_Context() { }
+	public override 丝丒七不丟丄丕下丄 get_Context() { }
 
 	[CompilerGenerated]
-	public override 丕丗东丑丒专丒丆丛 get_Parameter() { }
+	public override 业东业且丅丆三世丛 get_Parameter() { }
 
 	public override void HideWindow() { }
 
 	[CompilerGenerated]
-	public void remove_OnItemClicked(Action<GameEventItemData> 丞丟丟上七丗不下丐) { }
+	public void remove_OnItemClicked(Action<GameEventItemData> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public override void set_Parameter(丕丗东丑丒专丒丆丛 丞丟丟上七丗不下丐) { }
+	public override void set_Parameter(业东业且丅丆三世丛 丞丟丙丅下万丒丙七) { }
 
-	public override void Setup(丘丌丑专七专七世丈 丁与丆丞且丄七下与, 丕丗东丑丒专丒丆丛 业丕丆且丞与万上丈) { }
+	public override void Setup(丝丒七不丟丄丕下丄 丁丝七丟丅丑丁丛丌, 业东业且丅丆三世丛 丁丘丙丏丙丏万丝世) { }
 
 	public override void ShowWindow() { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(丘丌丑专七专七世丈 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
 
-	private void 丄丅上万丛丟丂万下(GameEventItemGui 丐下丝丁丁丏丆万丁) { }
+	private void 丆丞丟不与丞上七三(GameEventItemGui 丗丞丏与万业丘专业) { }
 
-	private void 丒丅丗丄上与丐丘七() { }
+	private List<GameEventItem> 下万丈专不丛三丟不() { }
 
-	private List<GameEventItem> 业专丏万丑与与丅专() { }
+	private void 世丁下三且一一丛丝() { }
 
 }

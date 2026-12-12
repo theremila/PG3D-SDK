@@ -9,6 +9,6 @@ public class ItemTypeIndicesScriptableObject_GENERATED : ScriptableObject
 
 	public ItemTypeIndicesScriptableObject_GENERATED() { }
 
-	public List<不丑万专一与三丒专> 丄丞专一丗上万丏丐() { }
+	public List<业上不丆丕丕丑丘丑> 丑丏丁一不丏丕下丐() { }
 
 }

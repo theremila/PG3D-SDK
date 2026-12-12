@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"DrawByPlayerPos"sv, "field"sv, "plain"sv, "public Transform plain; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"DrawByPlayerPos"sv, "method"sv, "DrawByPlayerPos"sv, "public DrawByPlayerPos() { }"sv, ""sv, 9, -1},
     {"DrawByPlayerPos"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},
-    {"DrawByPlayerPos"sv, "method"sv, "丏丞丌下世丏七丌丞"sv, "private bool 丏丞丌下世丏七丌丞(Transform 丑世万丝与上七丗丗, out Vector2 丈丄丅上丄丘三东业) { }"sv, ""sv, 13, -1},
+    {"DrawByPlayerPos"sv, "method"sv, "丁丆丑丛三丌丌三丝"sv, "private bool 丁丆丑丛三丌丌三丝(Transform 丝丟丟下七丟三且丞, out Vector2 下丑丒丅丌丕上七丝) { }"sv, ""sv, 13, -1},
 }};
 }

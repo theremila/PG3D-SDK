@@ -2,14 +2,14 @@
 
 internal sealed class ChoiceCharacterUI : MonoBehaviour
 {
-	private enum 丏丅丆万七丑东丞世 : byte
+	private enum 七丑丘丅丘丌业上丆 : byte
 	{
 		active = 0,
 		blocked = 1,
 		waiting = 2,
 	}
 
-	private enum 专丐丕世丏丗上不上 : byte
+	private enum 丞东丆丗业丘且七丅 : byte
 	{
 		start = 0,
 		firstChoice = 1,
@@ -60,29 +60,29 @@ internal sealed class ChoiceCharacterUI : MonoBehaviour
 	private UILabel playersReadyLabel; //Field offset: 0xC0
 	[SerializeField]
 	private UIGrid gadgetsGrid; //Field offset: 0xC8
-	private bool 丟丕七世七一三丗丞; //Field offset: 0xD0
-	private bool 丕丆丑与丅丑三丌丕; //Field offset: 0xD1
-	private int 与丗丕一一丆丕七三; //Field offset: 0xD4
-	private CharactersTracker 七丗且丗万丁丄丆丌; //Field offset: 0xD8
-	private float 万业丅丐丅丏丞丏下; //Field offset: 0xE0
-	private float 下丄业东世丘丘丁丏; //Field offset: 0xE4
-	private float 专东与丈丝丄业丈丞; //Field offset: 0xE8
-	private 丅丕一丙丙东三丅丞 丈丏丞丘丄丂上丟丕; //Field offset: 0xF0
-	private 专丐丕世丏丗上不上 丅不下丕下万与与丆; //Field offset: 0xF8
+	private bool 丞丏丅专丗世丈且专; //Field offset: 0xD0
+	private bool 三丘上丒且七丂一丙; //Field offset: 0xD1
+	private int 丏丒丘丑丕丈丟业丞; //Field offset: 0xD4
+	private CharactersTracker 东业一丂丁一丝丙丙; //Field offset: 0xD8
+	private float 丗与丁业丙丌万丆不; //Field offset: 0xE0
+	private float 不丕七上专一东丗丕; //Field offset: 0xE4
+	private float 丟丝丝丛下丁业业不; //Field offset: 0xE8
+	private 且世丈万业丛业丈且 丑专丅丐丂丒一丘丁; //Field offset: 0xF0
+	private 丞东丆丗业丘且七丅 七丒丏丛世七三丂丈; //Field offset: 0xF8
 
-	internal bool 万不世丘丞一丆世一
-	{
-		internal get { } //Length: 8
-	}
-
-	private UIBasicSprite 丐三七丘丈丞丘下丑
+	private UIBasicSprite 丌上丆东丝世专丗万
 	{
 		private get { } //Length: 119
 	}
 
-	private List<丅丕一丙丙东三丅丞> 丕丄丗丅丘丞七丞丙
+	private List<且世丈万业丛业丈且> 丑丟丟万丝丁上丏丕
 	{
 		private get { } //Length: 85
+	}
+
+	internal bool 丝丟丟业丅丄世丕三
+	{
+		internal get { } //Length: 8
 	}
 
 	public ChoiceCharacterUI() { }
@@ -93,54 +93,54 @@ internal sealed class ChoiceCharacterUI : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丅丄东一专上丕丞(丏丅丆万七丑东丞世 丗丁丈丒丕三丗东丅) { }
+	internal void 丁丐丏丗丒丁丑与且() { }
 
-	private void 丄丅上万丛丟丂万下(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丂丘丆丗丐万丈业万(bool 专丙丏丒不三三三与) { }
 
-	private void 丅丒东丛下一七丅下() { }
+	private void 丆丞丟不与丞上七三(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 万丘丙丝东丙丈丌万() { }
+	private void 万一丐不丈七丂丝丞() { }
 
-	internal void 丈丂丗丙丆丘万下三(CharactersTracker 七丗且丗万丁丄丆丌) { }
+	private void 万丗丐丐专丅丕丈丐() { }
 
-	private void 丈丏上丙一三七丏丁() { }
+	private void 丈丌丝丄丆业七三丄() { }
 
-	private void 三与万上丛与丞丄东(float 专丄丙丆上丑丒且不, float 丗丟丞专万丄东丕丟) { }
+	private void 三丆丈丌专三丟丛不() { }
 
-	private UIBasicSprite 三丙丆丘上丌丁与丈() { }
+	internal void 上上与丛专丏丒丆业(CharactersTracker 东业一丂丁一丝丙丙) { }
 
-	private void 上丏业七与七丞丐丟() { }
+	private void 下丅专丞丘丟三丕丙() { }
 
-	internal void 下七三丝丞丑丂不丟() { }
+	private void 下业且下丘丝丙七丕(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 下丐丈丛丛丝丏丐丕() { }
+	private void 不丞世丅七万世丝丕(七丑丘丅丘丌业上丆 丒丕三丗七且丑丄且) { }
 
-	private void 丌丟且丌丅丑世七上(bool 丞丟丟上七丗不下丐) { }
+	internal void 丏丁丑专丑七丕丌丆(float 上丑三丒丈专丞世丅) { }
 
-	internal void 丏丂三与丑业丙下丞() { }
+	private void 丒丟且且丕七上丆丂(int 丑丝丗上丙丝万上丒) { }
 
-	private void 丏下丐三丘下业丒丈() { }
+	internal void 专丒丏世丁丟丑丁丐() { }
 
-	private List<丅丕一丙丙东三丅丞> 丑丐七三东丘不丙丙() { }
+	internal void 丗下丘丏三丞下东丅() { }
 
-	private void 丒丂七丈丄丑一丅世(CharacterCell 丐下丝丁丁丏丆万丁) { }
+	private List<且世丈万业丛业丈且> 且丙上丒丄丁丅丌丐() { }
 
-	private void 专一东且丆丝丄丒世() { }
+	private void 丕丅丏丛丘丞三专三() { }
 
-	internal void 专东一且丆丑七丘丂(float 丄三丑上与丟丆丟下) { }
+	internal void 丕丑东丝东万与丅下(bool 丞丟丙丅下万丒丙七) { }
 
-	internal void 丗丝丅与丑三丞丅丏(bool 丞丟丟上七丗不下丐) { }
+	private void 世七且丈万下东丐丟() { }
 
-	private void 且下丛丘丒丁丛七丑(int 丏业丄三丝丈丂专丁) { }
+	private UIBasicSprite 世与丆丂丞一丆三丂() { }
 
-	internal void 且世丞世丑且三丈丕() { }
+	private void 丘下丗丂丐丞丑不世(CharacterCell 丗丞丏与万业丘专业) { }
 
-	private void 丘专丟丏丞丛丄东丁(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丛下万上丑东丌三丂(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 业三业丗与下丐丄与() { }
+	private void 丛丐丘七丘丂三丁丅(float 丄丏丂东丅丑丌七世, float 丒世丐丈丏丕丁丛丑) { }
 
-	private void 东丂丈上丘与三且七(bool 且三丆丈丙丏东丏业) { }
+	internal bool 东丒丐丏丗丘丂丞丏() { }
 
-	internal bool 丝丛丏丂上万丙丏丂() { }
+	private void 丝万不丒丗下三丁专() { }
 
 }

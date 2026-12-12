@@ -3,7 +3,7 @@
 internal sealed class LoadingAnimation : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世一七东丕丄丈丆丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丈一专东丛丞不上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class LoadingAnimation : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世一七东丕丄丈丆丅(int <>1__state) { }
+		public 不丈一专东丛丞不上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,22 +43,22 @@ internal sealed class LoadingAnimation : PGBehaviour
 
 	[SerializeField]
 	private UILabel _label; //Field offset: 0x50
-	private Coroutine 下一丑七一专上丏丅; //Field offset: 0x58
+	private Coroutine 世丕下专上丛东丂丆; //Field offset: 0x58
 
-	internal bool 与丘丝上丈丕丐丌且
+	internal bool 丌丏不上丐世丅丏丝
 	{
 		internal get { } //Length: 35
 	}
 
 	public LoadingAnimation() { }
 
-	internal void 上业万丘丆业丑丝丝(string 三上上丒东丘丝一丅, float 与丒丘一丌不万万丘 = -1) { }
+	internal void 丂三丁丗丘丛与下丁(string 丘业丑丕丕丅丙与不, float 丏一丒上丛丝丏三丌 = -1) { }
 
-	internal bool 下丄丁丈丒丛丘丘丌() { }
+	[IteratorStateMachine(typeof(不丈一专东丛丞不上))]
+	private IEnumerator 丂三下世丅丏世丑丘(float 丏一丒上丛丝丏三丌) { }
 
-	[IteratorStateMachine(typeof(世一七东丕丄丈丆丅))]
-	private IEnumerator 丐万丞丛业丘丌丌丐(float 与丒丘一丌不万万丘) { }
+	internal bool 七丕七丕丏丛丁丌三() { }
 
-	internal void 丑且丂丆万世世丄丅() { }
+	internal void 丅三丏丂且丘丒丁丘() { }
 
 }

@@ -12,11 +12,11 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 万丏丁丅上丁丕丒丒() { }
+		internal void 东丙丑业丕东业丐丑() { }
 
 	}
 
-	internal enum 丕不丛与与丙与专东 : int
+	internal enum 三丅丆东一丌丘丂不 : int
 	{
 		Unknown = 0,
 		BeforeNursery = 10,
@@ -25,7 +25,7 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕与丗世丌丄丒丅丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上三上丌丂丄丏专丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -43,7 +43,7 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 		}
 
 		[DebuggerHidden]
-		public 丕与丗世丌丄丒丅丂(int <>1__state) { }
+		public 上三上丌丂丄丏专丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,9 +61,9 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 
 	}
 
-	private static RollbackEggsAndTournamentBannerWindow 丑丝丈下下下丁丗丒; //Field offset: 0x0
-	private static 丙丗丈与东不丗下万 丐丙与丈丆业专一专; //Field offset: 0x8
-	private static 丕不丛与与丙与专东 丗世世丙丅丟丛一丝; //Field offset: 0x10
+	private static RollbackEggsAndTournamentBannerWindow 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static 丝世万专不且丑七丕 丟且丆丄三上下世世; //Field offset: 0x8
+	private static 三丅丆东一丌丘丂不 丌丐丕丞不丘丌三丛; //Field offset: 0x10
 	[SerializeField]
 	private GameObject _tournamentWithReward; //Field offset: 0x1A0
 	[SerializeField]
@@ -86,10 +86,10 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 	private UILabel _petsText; //Field offset: 0x1E8
 	[SerializeField]
 	private EggsMigrationView _eggsMigrationView; //Field offset: 0x1F0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1F8
-	private Coroutine 东东业与七丄世丞丝; //Field offset: 0x200
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1F8
+	private Coroutine 丟丐丗下丆不万下丕; //Field offset: 0x200
 
-	internal static bool 丙丑丈丛丑万丗丈专
+	internal static bool 下丕七东七丞丒丑丌
 	{
 		internal get { } //Length: 3
 	}
@@ -114,15 +114,15 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 
 	public void U_HideTornament() { }
 
-	[IteratorStateMachine(typeof(丕与丗世丌丄丒丅丂))]
-	private IEnumerator 与三七丐东丈丗一丒() { }
+	[IteratorStateMachine(typeof(上三上丌丂丄丏专丟))]
+	private IEnumerator 丈丅丐世丈东丝丛丞() { }
 
-	protected virtual void 专上丝丝不下丗不万(BannerWindowType 东丞丏丂且七不业三) { }
+	protected virtual void 丈丙且世万丁丌丄东(BannerWindowType 丌与丆丂丁世丁三丒) { }
 
-	internal static void 丘七下丁万下丁丐丈() { }
+	internal static bool 专丁且丆丑下业丏专() { }
 
-	private static 丕不丛与与丙与专东 丙丄丆专不东万三丆() { }
+	private static 三丅丆东一丌丘丂不 世不丅且东七专东丐() { }
 
-	internal static bool 丞丈不丐丐丈丄上且() { }
+	internal static void 业下丆丛丙丙丅丞丄() { }
 
 }

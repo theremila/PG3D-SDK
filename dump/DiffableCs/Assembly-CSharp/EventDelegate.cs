@@ -25,26 +25,26 @@ public class EventDelegate
 
 		public Parameter() { }
 
-		public Parameter(object 且丄丐丄丒丌东丙万, string 上专丕不丅丈丈东丑) { }
+		public Parameter(object 丕世上丌丆丌丑丆且, string 丞丁丑丁万丆业丏丆) { }
 
-		public Parameter(object 世丑业丄东丁世丙丕) { }
+		public Parameter(object 丟不丏丐三丈丏不业) { }
 
 		public Type get_type() { }
 
 		public object get_value() { }
 
-		public void set_value(object 丞丟丟上七丗不下丐) { }
+		public void set_value(object 丞丟丙丅下万丒丙七) { }
 
 	}
 
-	internal sealed class 丌丈丙丕与丐东业丝 : MulticastDelegate
+	internal sealed class 且丂与三七丕丗丟丘 : MulticastDelegate
 	{
 
-		public 丌丈丙丕与丐东业丝(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 且丂与三七丕丗丟丘(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
 		public override void Invoke() { }
 
@@ -58,7 +58,7 @@ public class EventDelegate
 	[SerializeField]
 	private Parameter[] mParameters; //Field offset: 0x20
 	public bool oneShot; //Field offset: 0x28
-	private 丌丈丙丕与丐东业丝 mCachedCallback; //Field offset: 0x30
+	private 且丂与三七丕丗丟丘 mCachedCallback; //Field offset: 0x30
 	private bool mRawDelegate; //Field offset: 0x38
 	private bool mCached; //Field offset: 0x39
 	private MethodInfo mMethod; //Field offset: 0x40
@@ -94,13 +94,13 @@ public class EventDelegate
 
 	private static EventDelegate() { }
 
-	public EventDelegate(MonoBehaviour 下丑丞丛丛丏世丐丆, string 丒丌不一万丒丛丈丈) { }
+	public EventDelegate(MonoBehaviour 上世业且丁丝且丆丘, string 丏丑与东丁丘万三不) { }
 
 	public EventDelegate() { }
 
-	public EventDelegate(丌丈丙丕与丐东业丝 丅业丈丄丟丏业丞丐) { }
+	public EventDelegate(且丂与三七丕丗丟丘 丒专下七丝丁丅丕丂) { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 	public bool get_isEnabled() { }
 
@@ -114,44 +114,44 @@ public class EventDelegate
 
 	public virtual int GetHashCode() { }
 
-	public static bool Remove(List<EventDelegate> 且不世丌丄丘丁丄丈, 丌丈丙丕与丐东业丝 丑一丁丒丈丂丕丛丘) { }
+	public static bool Remove(List<EventDelegate> 丞世丟丐丄丆一不丞, 且丂与三七丕丗丟丘 东七下丆且丗东丏丞) { }
 
-	public static bool Remove(List<EventDelegate> 且不世丌丄丘丁丄丈, EventDelegate 丑三丗丝业专丟丌丏) { }
+	public static bool Remove(List<EventDelegate> 丞世丟丐丄丆一不丞, EventDelegate 丈丟丏丛世丅丕东专) { }
 
-	public void set_methodName(string 丞丟丟上七丗不下丐) { }
+	public void set_methodName(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_target(MonoBehaviour 丞丟丟上七丗不下丐) { }
+	public void set_target(MonoBehaviour 丞丟丙丅下万丒丙七) { }
 
 	public virtual string ToString() { }
 
-	private static bool 丂丗七一丆下丙丒且(丌丈丙丕与丐东业丝 丑一丁丒丈丂丕丛丘) { }
+	private void 七丝下丏丂丆丛东丄() { }
 
-	public static bool 丂丗七一丆下丙丒且(List<EventDelegate> 且不世丌丄丘丁丄丈) { }
+	private static bool 丆丒且丛丐一且丛上(且丂与三七丕丗丟丘 东七下丆且丗东丏丞) { }
 
-	public static void 丆丒万三专不丞丟万(List<EventDelegate> 且不世丌丄丘丁丄丈) { }
+	public static bool 丆丒且丛丐一且丛上(List<EventDelegate> 丞世丟丐丄丆一不丞) { }
 
-	public bool 丆丒万三专不丞丟万() { }
+	public static void 丈不丁丘丕丐丈世下(List<EventDelegate> 丞世丟丐丄丆一不丞) { }
 
-	private static string 万专丌丌一丐丘丛专(丌丈丙丕与丐东业丝 丑一丁丒丈丂丕丛丘) { }
+	public bool 丈不丁丘丕丐丈世下() { }
 
-	public static EventDelegate 不丆与丅丟丑七下丝(List<EventDelegate> 且不世丌丄丘丁丄丈, 丌丈丙丕与丐东业丝 丑一丁丒丈丂丕丛丘) { }
+	public static void 丈不万丟东专丟业丒(List<EventDelegate> 丞世丟丐丄丆一不丞, EventDelegate 上丞丅丐丒丈丆且丒) { }
 
-	public static void 不丆与丅丟丑七下丝(List<EventDelegate> 且不世丌丄丘丁丄丈, EventDelegate 与丁丄专丑万一丂世) { }
+	public void 丈不万丟东专丟业丒(MonoBehaviour 上世业且丁丝且丆丘, string 丏丑与东丁丘万三不) { }
 
-	private void 不丆与丅丟丑七下丝(丌丈丙丕与丐东业丝 丅业丈丄丟丏业丞丐) { }
+	private void 丈不万丟东专丟业丒(且丂与三七丕丗丟丘 丒专下七丝丁丅丕丂) { }
 
-	public void 不丆与丅丟丑七下丝(MonoBehaviour 下丑丞丛丛丏世丐丆, string 丒丌不一万丒丛丈丈) { }
+	public static EventDelegate 丈不万丟东专丟业丒(List<EventDelegate> 丞世丟丐丄丆一不丞, 且丂与三七丕丗丟丘 东七下丆且丗东丏丞) { }
 
-	public void 专丛与丝七东丛不一() { }
+	private static string 专丕丐丒且世丑丑丄(且丂与三七丕丗丟丘 东七下丆且丗东丏丞) { }
 
-	public static EventDelegate 丕东丞三丗丄丌丅专(List<EventDelegate> 且不世丌丄丘丁丄丈, 丌丈丙丕与丐东业丝 丑一丁丒丈丂丕丛丘) { }
+	public void 专丞丁东与专不丄丏() { }
 
-	public static EventDelegate 丕东丞三丗丄丌丅专(List<EventDelegate> 且不世丌丄丘丁丄丈, 丌丈丙丕与丐东业丝 丑一丁丒丈丂丕丛丘, bool 不专上丛且丞丕丁丞) { }
+	public static EventDelegate 世丈丟万丗丂丁世丒(List<EventDelegate> 丞世丟丐丄丆一不丞, 且丂与三七丕丗丟丘 东七下丆且丗东丏丞) { }
 
-	public static void 丕东丞三丗丄丌丅专(List<EventDelegate> 且不世丌丄丘丁丄丈, EventDelegate 丑三丗丝业专丟丌丏) { }
+	public static EventDelegate 世丈丟万丗丂丁世丒(List<EventDelegate> 丞世丟丐丄丆一不丞, 且丂与三七丕丗丟丘 东七下丆且丗东丏丞, bool 七丆下七丂丁丐丆丂) { }
 
-	public static void 丕东丞三丗丄丌丅专(List<EventDelegate> 且不世丌丄丘丁丄丈, EventDelegate 丑三丗丝业专丟丌丏, bool 不专上丛且丞丕丁丞) { }
+	public static void 世丈丟万丗丂丁世丒(List<EventDelegate> 丞世丟丐丄丆一不丞, EventDelegate 丈丟丏丛世丅丕东专) { }
 
-	private void 丟丟一一东东丟丘丏() { }
+	public static void 世丈丟万丗丂丁世丒(List<EventDelegate> 丞世丟丐丄丆一不丞, EventDelegate 丈丟丏丛世丅丕东专, bool 七丆下七丂丁丐丆丂) { }
 
 }

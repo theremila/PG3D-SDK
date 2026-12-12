@@ -41,7 +41,7 @@ inline constexpr std::array<Declaration, 75> declarations{{
     {"System.Collections.Generic.LinkedList"sv, "property"sv, "First"sv, "public LinkedListNode<T> First"sv, ""sv, 59, -1},
     {"System.Collections.Generic.LinkedList.First"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 61, -1},
     {"System.Collections.Generic.LinkedList"sv, "property"sv, "Last"sv, "public LinkedListNode<T> Last"sv, ""sv, 64, -1},
-    {"System.Collections.Generic.LinkedList.Last"sv, "accessor"sv, "get"sv, "get { } //Length: 19"sv, ""sv, 66, -1},
+    {"System.Collections.Generic.LinkedList.Last"sv, "accessor"sv, "get"sv, "get { } //Length: 168"sv, ""sv, 66, -1},
     {"System.Collections.Generic.LinkedList"sv, "property"sv, "System.Collections.Generic.ICollection<T>.IsReadOnly"sv, "private override bool System.Collections.Generic.ICollection<T>.IsReadOnly"sv, ""sv, 69, -1},
     {"System.Collections.Generic.LinkedList.System.Collections.Generic.ICollection<T>.IsReadOnly"sv, "accessor"sv, "get"sv, "private get { } //Length: 3"sv, ""sv, 71, -1},
     {"System.Collections.Generic.LinkedList"sv, "property"sv, "System.Collections.ICollection.IsSynchronized"sv, "private override bool System.Collections.ICollection.IsSynchronized"sv, ""sv, 74, -1},

@@ -34,16 +34,16 @@ public class EmailInputPanel : MonoBehaviour
 
 	public void SubsciptionButtonHandler() { }
 
-	private void 丅且丌万丆上丒业丕(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 一世丄丆丕丝东七丄(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 丈上丆丝丁丂世丐丂() { }
+	private void 一丟不丅丄丗丏丗丟(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丌丞丗丝一丕丈丙丌(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 丅丈丞丐三丝丘上下() { }
 
-	internal void 丏丁丛丝七丈丌丞与() { }
+	private void 万与丁丐丈丕万丈与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丏且一丁丆丙三一与(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 业丆丁万且业丑丘与() { }
 
-	private void 丕丝下丗丗与业专丝(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丞不一丝丙下丐一丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

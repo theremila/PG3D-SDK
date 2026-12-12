@@ -4,7 +4,7 @@ internal sealed class GMHTournamentSelectedModeView : PGBehaviour
 {
 	[SerializeField]
 	private GMHTournamentModeView modeView; //Field offset: 0x50
-	private 丁丕世丗丏一丞上丌 丛丕丏丗与丗下世与; //Field offset: 0x58
+	private 上下丏丁且丏且丆丅 丂与丏丙东丈一丛丗; //Field offset: 0x58
 
 	public GMHTournamentSelectedModeView() { }
 
@@ -12,10 +12,10 @@ internal sealed class GMHTournamentSelectedModeView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丏丏丞不七七丝一七(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }
+	internal void 世丅专与且万丌丗七(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }
 
-	internal void 丙一丈丞上万丑业丝(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }
+	private void 丛世丑丄不丌一万不(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }
 
 }

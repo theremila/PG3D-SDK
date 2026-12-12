@@ -3,7 +3,7 @@
 public class WeaponHealingReloadEffect : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 丗丁丗丅且三专丂东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丄丙丐且七丛与业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class WeaponHealingReloadEffect : WeaponReloadEffect
 		}
 
 		[DebuggerHidden]
-		public 丗丁丗丅且三专丂东(int <>1__state) { }
+		public 丕丄丙丐且七丛与业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,13 +50,13 @@ public class WeaponHealingReloadEffect : WeaponReloadEffect
 	private float healTeammateRadius; //Field offset: 0x44
 	[SerializeField]
 	private float armorValue; //Field offset: 0x48
-	private Coroutine 丞丞与一丗世万专丈; //Field offset: 0x50
+	private Coroutine 丈东业世丁丅丅丅丙; //Field offset: 0x50
 
 	public WeaponHealingReloadEffect() { }
 
-	[IteratorStateMachine(typeof(丗丁丗丅且三专丂东))]
-	private IEnumerator 七丌三丆万一丝东丕() { }
+	internal virtual void 一丞三丞丘丅丆丐丂() { }
 
-	internal virtual void 丏万丛丄丗丄与专上() { }
+	[IteratorStateMachine(typeof(丕丄丙丐且七丛与业))]
+	private IEnumerator 丟且丕业与丁丕七丅() { }
 
 }

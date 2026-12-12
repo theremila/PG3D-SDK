@@ -12,22 +12,22 @@ public class ButtonJoystickAdjust : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 业丆上与且业世与七(UISprite b) { }
+		internal bool 丄丑丕丆丙三下东丟(UISprite b) { }
 
 	}
 
-	internal static EventHandler<EventArgs> 丟一丏丄丕不上丗丈; //Field offset: 0x0
-	 ControlSizeController 世丟丑一丏且与丒丂; //Field offset: 0x20
-	private float 与上丞世丄三上丁丘; //Field offset: 0x28
+	internal static EventHandler<EventArgs> 丏专丁万下丂不世且; //Field offset: 0x0
+	 ControlSizeController 丂丙下丏丏丗东丁丑; //Field offset: 0x20
+	private float 丗丘丂七丌丝丝丂一; //Field offset: 0x28
 	public bool _isDrag; //Field offset: 0x2C
-	private bool 上丙下丈丅不丂丟丝; //Field offset: 0x2D
-	private bool 丁丞丑世且下且东丗; //Field offset: 0x2E
-	private bool 丘丟丝丝丏丐与丕丝; //Field offset: 0x2F
-	private Nullable<Vector3> 丞丂上丕丛丆丙丐丗; //Field offset: 0x30
-	private Nullable<Vector3> 丞丄丅上丏丟专三丒; //Field offset: 0x40
-	private UISprite[] 丆丏丕丌七丛不丆丈; //Field offset: 0x50
-	private Boolean[] 丌世丄丝七丕下丛丟; //Field offset: 0x58
-	private UISprite 丌上丞丟丞丟丆丛丁; //Field offset: 0x60
+	private bool 丁丅丗丅与丏与丑丘; //Field offset: 0x2D
+	private bool 东丘丗上丕丅不专丒; //Field offset: 0x2E
+	private bool 七世丙丛丘丁丛丑丝; //Field offset: 0x2F
+	private Nullable<Vector3> 丅业丗丛且丟丝下丐; //Field offset: 0x30
+	private Nullable<Vector3> 丌丘丗丆丌不丐与丏; //Field offset: 0x40
+	private UISprite[] 丑丑一丏丝下丆上丆; //Field offset: 0x50
+	private Boolean[] 七东东丏丁且不丒丆; //Field offset: 0x58
+	private UISprite 丌一丛丙专一不丌上; //Field offset: 0x60
 	public GameObject defaultControlSprite; //Field offset: 0x68
 	public GameObject daterControlSprite; //Field offset: 0x70
 	public bool IsDefaultPosLeft; //Field offset: 0x78
@@ -35,10 +35,10 @@ public class ButtonJoystickAdjust : MonoBehaviour
 	public float TimeBlink; //Field offset: 0x7C
 	[SerializeField]
 	 ScreenZonesController screenZones; //Field offset: 0x80
-	private bool 丙专东丘万七丘丆世; //Field offset: 0x88
-	private bool 丙业丝且丅业丞丌与; //Field offset: 0x89
+	private bool 一丕丅丂丈丈丟丅丄; //Field offset: 0x88
+	private bool 丕专丕丈丏丁丛丌丕; //Field offset: 0x89
 
-	internal override bool 丆丝丒与丕世丕丈丙
+	internal override bool 不一万丁丄上丌丄丛
 	{
 		internal get { } //Length: 3
 	}
@@ -47,56 +47,56 @@ public class ButtonJoystickAdjust : MonoBehaviour
 
 	public void CheckForCollisionWithMap() { }
 
-	public bool CheckInConstraints(Vector2 丕且不与丅丄丒丙万, int 丘丒下丛丒丂丅丄丐) { }
+	public bool CheckInConstraints(Vector2 丐丑丆丏丛丞与丅东, int 丗丅不丝万丝丂丁上) { }
 
-	public bool CheckInConstraints(int 丘丒下丛丒丂丅丄丐, out Vector2[] 丂与丁丂丂与丒丏丘) { }
+	public bool CheckInConstraints(int 丗丅不丝万丝丂丁上, out Vector2[] 业丘丞丒丘丒丆丝丄) { }
 
-	public override bool CheckInConstraints(Vector2 丕且不与丅丄丒丙万, int 丘丒下丛丒丂丅丄丐, out Vector2[] 丂与丁丂丂与丒丏丘) { }
+	public override bool CheckInConstraints(Vector2 丐丑丆丏丛丞与丅东, int 丗丅不丝万丝丂丁上, out Vector2[] 业丘丞丒丘丒丆丝丄) { }
 
-	public Vector3 ClampPosInConstraints(Vector3 丝不丗丙丏丌万丌丂, float 丂丘丟丂丁丐三不丕) { }
+	public Vector3 ClampPosInConstraints(Vector3 丌丅与丙丈三丟不三, float 万丘三一丕万业丂不) { }
 
 	public bool IsDrag() { }
 
 	private void LateUpdate() { }
 
-	private void OnDrag(Vector2 丏丟七东上上且丑且) { }
+	private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
 
-	private void OnPress(bool 丆世丆丒不丟丝不丌) { }
+	private void OnPress(bool 丘东丌丌丌万丕丗丝) { }
 
 	private void Start() { }
 
 	public void Touch() { }
 
-	protected override bool 丅万丝丗万丞世丂不(Vector3 三三丟丝丕丝上丕专, float 丂丘丟丂丁丐三不丕, Vector3 丂不丆丏丏一专丁丏, out Vector2[] 丂丛业不丏上丒东不, bool 丈丂丘丙业丟且丙丈 = true) { }
+	private bool 丆丄丟丛三七丁专丕(Vector2 上丁丄东专丅丂丏下) { }
 
-	protected override Nullable<Vector3> 丆丝丑丒丆丈丅一丙(Vector2 丏丟七东上上且丑且) { }
-
-	internal override void 上丝丕专丐丕业丏专(float 丝上丏一与丘丅丞丈) { }
-
-	internal override bool 下与丄丂上丑一丂下() { }
-
-	internal static void 丑丐丛东丒丅业万一(Transform 七业丆丑丙丛丌丌东, float 丝上丏一与丘丅丞丈) { }
+	protected override bool 万丟丒七丐与与丒丑(Vector3 上丁丄东专丅丂丏下, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, out Vector2[] 一丟丏丐丏丗且丌丛, bool 丞丄一一丐世丞丗丁 = true) { }
 
 	[CompilerGenerated]
-	private bool 丒丆丒且丑丆丙且丅(UISprite 丝丘丅丘丐且万丅丂) { }
+	private bool 丈丛丑万丛丄丅丅一(UISprite 丐世丐专不丈丝且七) { }
 
-	internal void 丒丐丆丘与丞七东丒(Vector3 三三丟丝丕丝上丕专) { }
+	private Vector2[] 三丙东丑专丛与东丌(Vector2 三丞与丘丐丌下世上, int 万丏丐丒七丁丙丈丕) { }
 
-	protected override void 丗丆丏丈丏业丛丁专(Vector3 三三丟丝丕丝上丕专) { }
+	private bool 上世丐丏丈丂业业东(Vector2 丐丑丆丏丛丞与丅东, int 丗丅不丝万丝丂丁上) { }
 
-	private static List<UIBasicSprite> 且丏丑丒丅丅丁丛丝(Transform 丐丈丘上万丌丝丕丈) { }
-
-	private void 丕丁丗丏丁丆丄不东() { }
-
-	protected override Vector3 丕丝不丂丙业丈丒丒(Vector3 三三丟丝丕丝上丕专, Vector3 万丄丁丂丅世上丒东, float 丂丘丟丂丁丐三不丕, Vector3 丂不丆丏丏一专丁丏, bool 丘专丅丘丐丄且丂不, bool 丈丂丘丙业丟且丙丈 = true) { }
+	private void 丒七丂且丞丝丑丘丂() { }
 
 	[CompilerGenerated]
-	private bool 世下丈丞世七丒丏下(UISprite 丝丘丅丘丐且万丅丂) { }
+	private bool 专丒丈万丘丂丌丂七(UISprite 丐世丐专不丈丝且七) { }
 
-	private bool 丘丕三一丒丌下专丅(Vector2 丕且不与丅丄丒丙万, int 丘丒下丛丒丂丅丄丐) { }
+	protected override Vector3 丗丐不业丑丗丟且丁(Vector3 上丁丄东专丅丂丏下, Vector3 与丒丝丕丏丂丆丐丘, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一, bool 丞丄一一丐世丞丗丁 = true) { }
 
-	private Vector2[] 丙丒丝丄世丗丁一丈(Vector2 世丛丈丐业三丅七丐, int 丁下三世万东业丟丏) { }
+	internal static void 丕上丑丈丐业丝丆三(Transform 一丞一与丂上丗丗丆, float 丗丑丝丛不丄业丁万) { }
 
-	private bool 东丑丙业丘丈万丙丈(Vector2 三三丟丝丕丝上丕专) { }
+	internal override void 丕且丞丙丗下万丏丕(float 丗丑丝丛不丄业丁万) { }
+
+	protected override void 世丑丒万上业且世丞(Vector3 上丁丄东专丅丂丏下) { }
+
+	internal override bool 丙丁业丄万下丁下东() { }
+
+	internal void 丛丆丑世丁丌丌丒不(Vector3 上丁丄东专丅丂丏下) { }
+
+	protected override Nullable<Vector3> 丛丆丝丞专下不丁七(Vector2 一丏上丌丈丈丘万丁) { }
+
+	private static List<UIBasicSprite> 丝丘专丐业下丄专世(Transform 不丑丛丄丝不丞丆丒) { }
 
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"DungeonsPlayerPoints"sv, "field"sv, "points"sv, "public SiegeCharacterPoint[] points; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DungeonsPlayerPoints"sv, "method"sv, "DungeonsPlayerPoints"sv, "public DungeonsPlayerPoints() { }"sv, ""sv, 7, -1},
     {"DungeonsPlayerPoints"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 9, -1},
-    {"DungeonsPlayerPoints"sv, "method"sv, "丝丐下丆万三丌七丅"sv, "internal void 丝丐下丆万三丌七丅(List<NetworkStartTable> 不丗丗丈丌下不三专, List<丆与丘万丌丒丒丌丁> 丁丁丐下丌丆七且丝) { }"sv, ""sv, 11, -1},
+    {"DungeonsPlayerPoints"sv, "method"sv, "不一丂丛丘丝丙七丆"sv, "internal void 不一丂丛丘丝丙七丆(List<NetworkStartTable> 专丞丒万一丟丆且七, List<丐下丏丘三丙上三三> 一丒丙七丟丁丙丌万) { }"sv, ""sv, 11, -1},
 }};
 }

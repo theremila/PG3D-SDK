@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"PGCompany.PresentationView"sv, "field"sv, "LinearFogEnd"sv, "public float LinearFogEnd; //Field offset: 0x70"sv, ""sv, 9, 112},
     {"PGCompany.PresentationView"sv, "field"sv, "ambientLignt"sv, "public Color ambientLignt; //Field offset: 0x74"sv, ""sv, 10, 116},
     {"PGCompany.PresentationView"sv, "field"sv, "OnSkipButtonClick"sv, "public Action OnSkipButtonClick; //Field offset: 0x88"sv, ""sv, 11, 136},
-    {"PGCompany.PresentationView"sv, "field"sv, "丑丁七丐丐东与丗丅"sv, "internal bool 丑丁七丐丐东与丗丅; //Field offset: 0x90"sv, ""sv, 12, 144},
-    {"PGCompany.PresentationView"sv, "field"sv, "丄世丗丈不丗丞丕丒"sv, "private 专上一丒专丗丟丙丘 丄世丗丈不丗丞丕丒; //Field offset: 0x98"sv, ""sv, 13, 152},
+    {"PGCompany.PresentationView"sv, "field"sv, "丁丘且丟不七丝丐丑"sv, "internal bool 丁丘且丟不七丝丐丑; //Field offset: 0x90"sv, ""sv, 12, 144},
+    {"PGCompany.PresentationView"sv, "field"sv, "丌丁丄丁丁一丙丑丑"sv, "private 丗丅丘丕丌丏下上三 丌丁丄丁丁一丙丑丑; //Field offset: 0x98"sv, ""sv, 13, 152},
     {"PGCompany.PresentationView"sv, "method"sv, "PresentationView"sv, "public PresentationView() { }"sv, ""sv, 15, -1},
     {"PGCompany.PresentationView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
     {"PGCompany.PresentationView"sv, "method"sv, "U_SkipButtonClick"sv, "public void U_SkipButtonClick() { }"sv, ""sv, 19, -1},
-    {"PGCompany.PresentationView"sv, "method"sv, "东不丞东丂不丄不丕"sv, "internal void 东不丞东丂不丄不丕(Action 丏丝丈丟丁丆专丂专, Action 丌丁且上且丆不丟七) { }"sv, ""sv, 21, -1},
+    {"PGCompany.PresentationView"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "internal void 丝丞丄下丝且丞丙丒(Action 丗丗丐丈丗丅业上一, Action 丝万丟三东丘丞专不) { }"sv, ""sv, 21, -1},
 }};
 }

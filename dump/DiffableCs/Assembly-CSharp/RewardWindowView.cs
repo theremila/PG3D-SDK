@@ -18,24 +18,24 @@ public class RewardWindowView : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丂丙丑专丏丕丁世丈(ItemCounter x) { }
+		internal bool 丅三丒丑丐丗七丛三(ShardCounter counter) { }
 
-		internal bool 丄丈丅三与丌丙丙不(DetailsCounter counter) { }
+		internal void 不一丅东丗丕丑丙丑(DetailsCounter x) { }
 
-		internal TournamentReward 万丘东丞丙与上丈业(TournamentController x) { }
+		internal TournamentReward 与丘与三丞丘丕丆不(TournamentController x) { }
 
-		internal bool 丌世丕东丕丌丄东且(ShardCounter counter) { }
+		internal bool 专丆七不与专丒三且(ItemCounter go) { }
 
-		internal void 与不不丏丐下与丒丈(ShardCounter x) { }
+		internal void 丕专丁丒丐丝丐丗丛(ShardCounter x) { }
 
-		internal bool 丒下丐业上万丗丝业(ItemCounter go) { }
+		internal void 丙丂丛下丌且丄丝丏(ItemCounter x) { }
 
-		internal void 丒丘上丟丂丏丆不上(DetailsCounter x) { }
+		internal bool 丟丗丁三下丛与丌丁(DetailsCounter counter) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆且丕七丅丐七丈丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丌丅丘丒丐丕丑丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -54,7 +54,7 @@ public class RewardWindowView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆且丕七丅丐七丈丒(int <>1__state) { }
+		public 且丌丅丘丒丐丕丑丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -72,8 +72,8 @@ public class RewardWindowView : MonoBehaviour
 
 	}
 
-	private const string 丆丅丘丒丆丌不丅丞; //Field offset: 0x0
-	private const string 丕丞丌业丕丅不丅不; //Field offset: 0x0
+	private const string 不丕专万上七丕丌丆; //Field offset: 0x0
+	private const string 丙七丂丂丟丄丒丈丙; //Field offset: 0x0
 	[SerializeField]
 	private UIBasicSprite battlePassReward; //Field offset: 0x20
 	[SerializeField]
@@ -125,17 +125,17 @@ public class RewardWindowView : MonoBehaviour
 	private PiggyProgressView _piggyProgressView; //Field offset: 0xF8
 	[SerializeField]
 	private Texture armRaceModePointsIcon; //Field offset: 0x100
-	private UIBasicSprite 丅丒且丐丝丑丞丆专; //Field offset: 0x108
-	private UILabel[] 不丌下丏万丕丌丕丙; //Field offset: 0x110
-	private bool 丞丘丈丘丒丟与丝业; //Field offset: 0x118
-	private bool 丂丆万丌丄丗业丆丞; //Field offset: 0x119
-	private bool 东丛丁丐丕丟丄丑丕; //Field offset: 0x11A
-	private bool 专东丛丏东与丛三不; //Field offset: 0x11B
-	private bool 丏专七丂丟丏丕丝丁; //Field offset: 0x11C
-	private bool 丟丟丞丄丗东丌万丑; //Field offset: 0x11D
-	private bool 上与丂下丟世万丛专; //Field offset: 0x11E
-	private bool 丐丒业与丛丘专东万; //Field offset: 0x11F
-	private bool 下不丛七专丑丌丈丈; //Field offset: 0x120
+	private UIBasicSprite 丁丅且丟丝且丟东不; //Field offset: 0x108
+	private UILabel[] 三丐丆下丏丁丌一业; //Field offset: 0x110
+	private bool 丕上丏丛丐丙世丌丆; //Field offset: 0x118
+	private bool 丗下丄丙丅丟丂专且; //Field offset: 0x119
+	private bool 丗丙七丗丆丞丏丈上; //Field offset: 0x11A
+	private bool 万丛丂世丙丅丛丈业; //Field offset: 0x11B
+	private bool 丆一丐专上丞不丆世; //Field offset: 0x11C
+	private bool 丑世下丗丟丁世不丆; //Field offset: 0x11D
+	private bool 丑丘上丆七丄丈不丙; //Field offset: 0x11E
+	private bool 下丟丝三业丒下万东; //Field offset: 0x11F
+	private bool 丏丞丘丕丆丞丗丕万; //Field offset: 0x120
 	public float countingDuration; //Field offset: 0x124
 	[SerializeField]
 	private UIBasicSprite eventReward; //Field offset: 0x128
@@ -157,16 +157,16 @@ public class RewardWindowView : MonoBehaviour
 	[Header("универсальный счетчик для осколков")]
 	[SerializeField]
 	private ShardCounter _templateEventItemReward; //Field offset: 0x178
-	private Dictionary<Int32, ShardCounter> 不丛不专丟七丅一与; //Field offset: 0x180
+	private Dictionary<Int32, ShardCounter> 丆丕业专丐丂下丙丑; //Field offset: 0x180
 	[Header("универсальный счетчик для деталей")]
 	[SerializeField]
 	private DetailsCounter _templateEventDetailsReward; //Field offset: 0x188
-	private Dictionary<Int32, DetailsCounter> 与丙上丄丂专丛丆丂; //Field offset: 0x190
+	private Dictionary<Int32, DetailsCounter> 丛且专业丈不不丑上; //Field offset: 0x190
 	[Header("универсальный счетчик для предметов")]
 	[SerializeField]
 	private ItemCounter _itemCounterExample; //Field offset: 0x198
 	[CanBeNull]
-	private Dictionary<Int32, ItemCounter> 丏丄丏且三一三七丂; //Field offset: 0x1A0
+	private Dictionary<Int32, ItemCounter> 丌且七万丁丅下专不; //Field offset: 0x1A0
 	[Header("Лейблы к наградам")]
 	[SerializeField]
 	private UILabel[] rewardBattleaPassCurrencyLabel; //Field offset: 0x1A8
@@ -224,7 +224,7 @@ public class RewardWindowView : MonoBehaviour
 	private Transform targetTrophyRoad; //Field offset: 0x278
 	[SerializeField]
 	private UIBasicSprite[] trophyItems; //Field offset: 0x280
-	private bool 且丏专万东业丝丘丐; //Field offset: 0x288
+	private bool 丕丙且丒丝下且专丕; //Field offset: 0x288
 	[Header("Объекты наград с анимациями")]
 	public GameObject x2Daily; //Field offset: 0x290
 	public GameObject x2Advert; //Field offset: 0x298
@@ -238,159 +238,159 @@ public class RewardWindowView : MonoBehaviour
 	public GameObject Booster; //Field offset: 0x2C8
 	public GameObject GemsHarvester; //Field offset: 0x2D0
 
-	public UIBasicSprite 一丞丘不丄东丅丄丒
+	public UIBasicSprite 丁丒丈丁丒不万丟丘
 	{
 		 get { } //Length: 5
 	}
 
-	public UIBasicSprite 丁丁专丙丐东与丛丅
+	public UIBasicSprite 丁丘丏七丙专丘丗丂
 	{
 		 get { } //Length: 8
 	}
 
-	public UIBasicSprite 丁丝业丘东丅丗丏丗
+	public UIBasicSprite 丁丝业七丑丈东七丐
 	{
 		 get { } //Length: 8
 	}
 
-	public UIBasicSprite 丂丈且丟世丅世万专
+	public UIBasicSprite 七一丐丟下专丟丙一
+	{
+		 get { } //Length: 8
+	}
+
+	public UIBasicSprite 七丂业丄丛丛七丈丞
 	{
 		 get { } //Length: 5
 	}
 
-	public UIBasicSprite 丂丌丟丟且丘世丗上
+	public GameObject 丄丛丏专丒丌万丘丟
 	{
 		 get { } //Length: 8
 	}
 
-	public GameObject 丂丐丁世丘下丐一丅
+	public UIBasicSprite 丅世下丅丗丐万七业
 	{
 		 get { } //Length: 8
 	}
 
-	public UIBasicSprite 七世丕下丄丂三丘丟
+	public UIBasicSprite 丈丂下丘七且且与东
+	{
+		 get { } //Length: 8
+	}
+
+	public UIBasicSprite 丈专下丗丆专丏三世
+	{
+		 get { } //Length: 8
+	}
+
+	public UIBasicSprite 三业丁丘丈丄丙丒不
+	{
+		 get { } //Length: 119
+	}
+
+	public UIBasicSprite 三业上与丆丕丂丕丂
 	{
 		 get { } //Length: 5
 	}
 
-	public UIBasicSprite 丄七丈丟丈世丂丆丝
-	{
-		 get { } //Length: 8
-	}
-
-	public GameObject 丄三丒丒丞下业丁丕
-	{
-		 get { } //Length: 8
-	}
-
-	public UIBasicSprite 丆丏丌丄丞丟丐丈万
-	{
-		 get { } //Length: 8
-	}
-
-	public UIBasicSprite 丆丕丌丈万专丛丁丙
-	{
-		 get { } //Length: 8
-	}
-
-	public UIBasicSprite 丈丝上丌万三丂东不
-	{
-		 get { } //Length: 8
-	}
-
-	public UIBasicSprite 三丙丈丁不丒不丞上
-	{
-		 get { } //Length: 8
-	}
-
-	public GameObject 上专丒三丒丞丗丟丄
-	{
-		 get { } //Length: 8
-	}
-
-	private static CultureInfo 上专东下丏万下一七
+	private static CultureInfo 上丕且丑丗丄丈丒丘
 	{
 		private get { } //Length: 64
 	}
 
-	public UIBasicSprite 丌三且七三且三丏丗
-	{
-		 get { } //Length: 119
-	}
-
-	public Transform 丏丝丕丞业丏丁丏丐
+	public UIBasicSprite 上丘丟东丗下丆丂丕
 	{
 		 get { } //Length: 8
 	}
 
-	public UIBasicSprite 专下丅东丞丟与丑万
+	public GameObject 下丁丞丟且一且丅一
 	{
 		 get { } //Length: 8
 	}
 
-	public UIBasicSprite 丗万万丆与丏丈三丐
+	public UIBasicSprite 丌丏东三丗丟丗丐丙
 	{
 		 get { } //Length: 5
 	}
 
-	public UIBasicSprite 且丘丆丕下丂丁丑东
+	public UIBasicSprite 丌丞下与三丟丟东上
 	{
 		 get { } //Length: 8
 	}
 
-	public Transform 世丌丞丘丂上丌世与
-	{
-		 get { } //Length: 8
-	}
-
-	public Transform 世丟丁丟下丝丆与丆
-	{
-		 get { } //Length: 8
-	}
-
-	public UIBasicSprite 丙丑丘与丅丌丈上专
-	{
-		 get { } //Length: 8
-	}
-
-	public UIBasicSprite 业业专东丞丞丐上丅
+	public UIBasicSprite 不丂七七丑丑丁一丞
 	{
 		 get { } //Length: 119
 	}
 
-	public UIBasicSprite 丛丂丟七丁丒专丝丝
+	public UIBasicSprite 不丛丝丒丐七不丏丝
 	{
 		 get { } //Length: 119
 	}
 
-	public UIBasicSprite[] 丛万丆东业丏业丝丏
+	public UIBasicSprite 不丟丄三丞丑丛丏丘
+	{
+		 get { } //Length: 8
+	}
+
+	public GameObject 丏丁丐业下丈丁丁不
+	{
+		 get { } //Length: 8
+	}
+
+	public UIBasicSprite 丐丈万专丒不不丂一
+	{
+		 get { } //Length: 5
+	}
+
+	public Transform 丑丝丛且丕丏东七丌
+	{
+		 get { } //Length: 8
+	}
+
+	public UIBasicSprite 丒丑丕不丗上不丞丛
+	{
+		 get { } //Length: 8
+	}
+
+	public UIBasicSprite 专一业丙丒丒丛丞丂
+	{
+		 get { } //Length: 5
+	}
+
+	public UIBasicSprite 丘一专三东业丕不丑
+	{
+		 get { } //Length: 8
+	}
+
+	public Transform 丘丈丕丂丙与丞丘丛
+	{
+		 get { } //Length: 8
+	}
+
+	public Transform 丙丒三下七下且三丈
+	{
+		 get { } //Length: 8
+	}
+
+	public UIBasicSprite 业下丅丙世丟世七丆
+	{
+		 get { } //Length: 8
+	}
+
+	public UIBasicSprite[] 业丝丕万丝丘丑东丅
 	{
 		 get { } //Length: 394
 	}
 
-	public UIBasicSprite 丛不丟丁丈丗丌丕丕
-	{
-		 get { } //Length: 5
-	}
-
-	public UIBasicSprite 丞丅丄丌下丛七丌下
+	public GameObject 东不丅东丐丏专丌丒
 	{
 		 get { } //Length: 8
 	}
 
-	public GameObject 丞万上三丈业东专下
+	public UIBasicSprite 丟丗不丕不丆丒丙丗
 	{
 		 get { } //Length: 8
-	}
-
-	public UIBasicSprite 丞丈七丒七丐丟丟丒
-	{
-		 get { } //Length: 8
-	}
-
-	public UIBasicSprite 丞丞业与万三七上上
-	{
-		 get { } //Length: 5
 	}
 
 	public RewardWindowView() { }
@@ -403,7 +403,7 @@ public class RewardWindowView : MonoBehaviour
 
 	public void DisableTrophies() { }
 
-	public bool EnableRewardAnimationForType(东丑丕丂丅丆丁三丌 专万丁丌且丌万丟丘) { }
+	public bool EnableRewardAnimationForType(丝上万一丞丈丁丑且 丐丄丈业丆七丆不丕) { }
 
 	public UIBasicSprite get_BalanceBrawlLeaderboardPointsReward() { }
 
@@ -465,7 +465,7 @@ public class RewardWindowView : MonoBehaviour
 
 	public UIBasicSprite get_WinterEvent2023LeaderboardPointsReward() { }
 
-	public GameObject GetRewardFrameForType(东丑丕丂丅丆丁三丌 专万丁丌且丌万丟丘) { }
+	public GameObject GetRewardFrameForType(丝上万一丞丈丁丑且 丐丄丈业丆七丆不丕) { }
 
 	public bool IsCounting() { }
 
@@ -475,75 +475,75 @@ public class RewardWindowView : MonoBehaviour
 
 	public void RunCounting() { }
 
-	public void SetRewardSpriteColor(UIBasicSprite 丁丛丅下七三丑丂丞, Color 下三东上丆三丘丟丈) { }
+	public void SetRewardSpriteColor(UIBasicSprite 专下丌与丆丞丛世丗, Color 丘东专丑七丗丌业世) { }
 
-	public void ShowTrophiesForItems(List<Texture> 丌丆东丒万丝业丛丘) { }
+	public void ShowTrophiesForItems(List<Texture> 与万丒东东丗丕下丑) { }
 
 	public void StopCounting() { }
 
-	internal void 一七丄七上丅不专七(int 且丌丑丟丟一世不丙) { }
+	internal void 丁丑丐七丛丞丅不下(int 万丘丒丑丒丙一且丞, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 一丗丌丕东东三丄丒(int 下丅七下丄上上七丆, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 丁丘万丕不丕丝丘丛(OfferItem 万丙且丕丑丛丕下下) { }
 
-	internal void 丁丁丄丟万丐丛丄七(bool 丑丏丝业丈丂一丙上, int 丈丟丌丞丕丛东丛丄, float 丑一业丈东七丈三不) { }
+	internal void 丁丟丁上丟且丑丕丐(int 丅丁丆万业丛三丌不, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 丂一丏专世丗世丙业(OfferItem 世丅丐丆丘业丂丒丂) { }
+	internal void 丂丑丈世丒丐丌一不(int 丑丅不专丞丂丏丗东, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 七专不业丌丛丟丂丆(东丟一丌丄丆丘丑丑 世丅丐丆丘业丂丒丂, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 丄与一丝丒丕丅三丏(int 丗丟世下不不丂丄丁) { }
 
-	internal void 丄丁丏且一丐且丄丟(int 世丞世丟三下丁一专) { }
+	internal void 丆丘专世且且丝丒下(int 东下丒丆与丏东丝世) { }
 
-	internal void 丅丏丅丞三世丛东丆(int 丕与丁丅丘丘丒下丈) { }
+	internal void 万丂世上丄丗丅世丘(int 丟丐丁丄三下业丞三, int 丝丅与丆一与不丈丗, int 丕丟丙丆丌丆丟丐丂, int 下且与万丗丄丄丕丁, int 下东丄三丂一丑丐上, bool 与万丞丘丁丕丏丐丁, int 丂丄丆丕且丑七下丐, int 丛专丂丅与丈丑丛丏, int 万丘丒丑丒丙一且丞, int 丁丟丛丆丑丙丂丗丗, OfferItem 万丙且丕丑丛丕下下, OfferItem 不丙上丐下丕丆上丘, 万三业丕世丏丅专丛 上一丄丕丟专丕世丗, int 东下丒丆与丏东丝世, 丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝, int 丟丄丈丝丈丂丂三三, List<上丕丂业丈丐七丆上> 丘东丏丛业专丛丕丒, int 丟丁丟丏世万世丂丆, int 一三丟业丛七丌且丆, int 三七丒丝丈世丛丛丘, 丟下丏丌丅丆与丈专 丐且丏丐丗丈丐丄丟, int 丞丆丘东丛丁七一丕, int 丙专丛丆与下丂三不, Dictionary<Int32, Int32> 业专丘丝丄丙丟世丆, Dictionary<Int32, Int32> 丞丛与丁上丐丛专丛) { }
 
-	internal void 丈下丞上丌丅丐一丌(int 且丌丑丟丟一世不丙) { }
+	internal void 万不上七丆丗丝丆丂(int 专万丂上一世且下丙, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 丈丘丑丝一丅东丐丌(int 丕与丁丅丘丘丒下丈, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 万世七专丄丌丄七丂(万三业丕世丏丅专丛 万丙且丕丑丛丕下下, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 丈业丛丁丄丌上丕与(Dictionary<Int32, Int32> 下专万丞丌丘不不丂) { }
+	internal void 丈一丛七且丏丐丝丌(int 丅丙丙一专丆丐业一, bool 业三丆丁丟丝丗丆与, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 丈丟一世业万且丙丕(int 七专世东下上不丑丝, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 丈不东丟丄丝丅丄不(int 丗丟世下不不丂丄丁) { }
 
-	[IteratorStateMachine(typeof(丆且丕七丅丐七丈丒))]
-	private IEnumerator 三一丗专丁丕丙与丆(Animator 丒三下万丌丈不丈丆) { }
+	internal void 丈丞不七丈七丏业与(int 丙丕丁丟东丅丛丕丅, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 三七一丏丟丗丘丐丘(int 丆世专丈丐丁一七丂, bool 丕丏丈丛丝专三丛万, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 三且下专丅上丕上丑(List<上丕丂业丈丐七丆上> 丗下一东丒丟丙七东) { }
 
-	private bool 上丅丙上丞万万下三(List<丂七丙丟丛东丄丑丑> 丗丞丟业丑丗上丞丛, int 一丁且下丕且万丁世) { }
+	internal void 三丕一丈与丐丑东丞(bool 三丂丆丐丌丛东丆与, int 丈丞上万丈丁东专丐, float 丒与丕丆丝与下丘丂) { }
 
-	internal void 上丝下丘丁丁一一丝(int 丌丄丗上一丗丈世丁, int 丞下下丌丏丐丄专丘, int 世丆丞上丒丐丞七专, int 丛丌丕世上丐丗丈万, int 丝丁七丂丙上世东丂, bool 丄东丗下丗丒一丙丅, int 丑东丒上丝世世丕万, int 七专世东下上不丑丝, int 三七业丆与上与丏与, int 七丌丂专下三丘丘丁, OfferItem 世丅丐丆丘业丂丒丂, OfferItem 丄七下丟丈丈丝丑丏, 东丟一丌丄丆丘丑丑 丕丆丘丗一丌丙丁丑, int 一丝丐丌丂丐丆七丌, 上上世丏丟丁丝一三 丏丆一丌专丁丙东丞, int 丆丏不丁丛且三世下, List<丂七丙丟丛东丄丑丑> 丘丗上下丛丙丆丅下, int 丂丌丙丁丈丘丂丙七, int 且丘丟丗丗丒丁三丟, int 与不丅丙下丝丄下与, 与丁不上丆不丘与丛 丅丆丈丆丕一三丛三, int 丑丄丛世丐丂丌丒丕, int 丂东丘三且一与丐丗, Dictionary<Int32, Int32> 丟丘与万丐丐丄上丏, Dictionary<Int32, Int32> 丅丅丙东三万一丙丗) { }
+	internal void 上专与丁丌丈丅丝丈(int 丗丟世下不不丂丄丁) { }
 
-	private bool 丌一丝丞丐丘世丅丕(int 一丁且下丕且万丁世) { }
+	internal void 上专丏三七丞七上世(Dictionary<Int32, Int32> 丗丂下丐东下一三丅, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘 = null, bool 业丙丙丏丙万世丂丏 = false) { }
 
-	internal void 不丕丆丕丛与与世丏(int 且丌丑丟丟一世不丙) { }
+	internal void 上专东丗丂丘丁丅丟(int 丑丒业业不世不丑上, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 与上上丙与丈丅丁丑(List<丂七丙丟丛东丄丑丑> 丌丆东丒万丝业丛丘, RewardWindowController 世丒上丄丑且一世丄) { }
+	[IteratorStateMachine(typeof(且丌丅丘丒丐丕丑丛))]
+	private IEnumerator 下东丁上与丅业下业(Animator 专丂丁丞丙世丘丈三) { }
 
-	private static CultureInfo 丏一三丈丝与一丐丂() { }
+	internal void 丌丏丝且丑丞万丈下(int 丗丟世下不不丂丄丁) { }
 
-	internal void 丏丁与下丐丄且丐业(int 且丌丑丟丟一世不丙) { }
+	internal void 不丆一丄丆丁丞万一(Dictionary<Int32, Int32> 丗丂下丐东下一三丅) { }
 
-	internal void 丐丁丏丞丆丆上世不(int 一丝丐丌丂丐丆七丌) { }
+	private bool 不丗丗丁与东专丙东(int 丅世丄下丄丂丐下丝) { }
 
-	internal void 丐丛七丌丕丗东丗业() { }
+	internal void 与万丌丄专丑丛且丅(OfferItem 丛丐丑丗专丛丂丝不, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 丑丂丑丑丈丏丞丞丏(int 专丌丌丌丈丕丐丘丆, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 与上七万专七且丗与(int 丅丁丆万业丛三丌不) { }
 
-	internal void 丑丞丆下丙丞丐万丑(int 且丌丑丟丟一世不丙) { }
+	internal void 与东丙丗丒丆丈不丈() { }
 
-	internal void 丗丑丁七丘丂丌专七(OfferItem 丐丝丘丈专上七世丆, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 丏三丏丑一与丝不丞(List<上丕丂业丈丐七丆上> 与万丒东东丗丕下丑, RewardWindowController 上丏丟世世丒丝丞丈) { }
 
-	internal void 丗丘丈上丞丐下上丘(Dictionary<Int32, Int32> 下专万丞丌丘不不丂, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三 = null, bool 丏世万丝丟万丆丝丝 = false) { }
+	internal void 丑丟与一丒不丛七丂(int 丛专丂丅与丈丑丛丏, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 且东丕丑丅一丂丁丏(int 三七业丆与上与丏与, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	private bool 专丙且且上业业丈丑(List<上丕丂业丈丐七丆上> 丗下一东丒丟丙七东, int 丅世丄下丄丂丐下丝) { }
 
-	internal void 世东丁丘丟下丝丏丐(List<丂七丙丟丛东丄丑丑> 丗丞丟业丑丗上丞丛) { }
+	internal void 且丞丘且专丐一丗专(int 丝不与丌与一丞丛丐, 丗七万丒丗丁万上万 丐丅上丞丈三且专丘, bool 业丙丙丏丙万世丂丏) { }
 
-	internal void 业与业一丐与丌下一(int 丙丅不下丞丒七不丅, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 丙丕丂丌丕丙丄东丝(int 丁一下且一丐丏丗丌) { }
 
-	internal void 东与丘丌丗丝丆世丗(int 丑专丙业丐上不丕专, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	private static CultureInfo 业丛三业丅三下丞业() { }
 
-	internal void 东丙一丙不且丗丙专() { }
+	internal void 丟丁丗丅不上与丌丄() { }
 
-	internal void 丞丌丕东丒与丘丘丄(int 丒一下且业下下丒丆, 专丞丝丒丛三专丄丟 丅三丒上丕丒丙下三, bool 丏世万丝丟万丆丝丝) { }
+	internal void 丟丆丐丘丛丛丟丞上(int 丗丟世下不不丂丄丁) { }
 
 }

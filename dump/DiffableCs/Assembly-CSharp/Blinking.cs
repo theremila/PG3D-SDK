@@ -4,9 +4,9 @@
 public class Blinking : MonoBehaviour
 {
 	public float halfCycle; //Field offset: 0x20
-	private UISprite 丌上丞丟丞丟丆丛丁; //Field offset: 0x28
-	private float 丏丒与专一万丌与丕; //Field offset: 0x30
-	private Color 上丛下丐与丛丒丐丌; //Field offset: 0x34
+	private UISprite 丌一丛丙专一不丌上; //Field offset: 0x28
+	private float 丞丄丌丌与丝七丟丁; //Field offset: 0x30
+	private Color 丑丐三丟丛丙不万丈; //Field offset: 0x34
 
 	public Blinking() { }
 

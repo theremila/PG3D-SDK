@@ -2,7 +2,7 @@
 
 internal sealed class ShurikenMovementTurretRocket : BaseMovementTurretRocket
 {
-	private TurretControllerScene_BoomerangRocketLauncher 丐丂丄万丅丞世丈丐; //Field offset: 0x70
+	private TurretControllerScene_BoomerangRocketLauncher 丆丄丒下丝丝且丄丗; //Field offset: 0x70
 	[SerializeField]
 	private Vector3 startPosition; //Field offset: 0x78
 	[SerializeField]
@@ -13,27 +13,27 @@ internal sealed class ShurikenMovementTurretRocket : BaseMovementTurretRocket
 	private bool nowMoveToTarget; //Field offset: 0x94
 	[SerializeField]
 	private float distanceDelta; //Field offset: 0x98
-	private Vector3 丏丅专丘丒且丟丕丆; //Field offset: 0x9C
-	private bool 丟丁丆丈上业业丆上; //Field offset: 0xA8
-	private float 丐丙丞丏丆业丘丂丕; //Field offset: 0xAC
-	private Vector3 丙丕丂不丄丞且丏丘; //Field offset: 0xB0
+	private Vector3 世与丟丈下且丒与丅; //Field offset: 0x9C
+	private bool 东专业专一丕不丕万; //Field offset: 0xA8
+	private float 丄世万丑上丙专丞丛; //Field offset: 0xAC
+	private Vector3 丄丙丒丘丞丌丘丈上; //Field offset: 0xB0
 	[SerializeField]
 	private RotatorOnOff rotator; //Field offset: 0xC0
 
 	public ShurikenMovementTurretRocket() { }
 
-	private bool 七一丐万丏丞丛丐丘(Vector3 丛丌丄且专丐丞七一) { }
+	private void 与丛丒丕世上丕丁丙() { }
 
-	protected virtual void 丆且丝丗丕丏丑丆丘() { }
+	private bool 丐七丕万丂不丐下丑(Vector3 丂丕上上且丕上七丟) { }
 
-	private void 三丌世上丂丕丌上下() { }
+	protected virtual void 丐丟丞丅丂丞丅业丒() { }
 
-	internal void 下丌不东丙丛与丕丈() { }
+	internal virtual void 专七丒东丈丘上丅丄(Vector3 世丕丆丐丌不与丕丞, float 万一丏三丕业三下丙, float 丅不七丛丁丒丗丄丅) { }
 
-	internal void 丐一一丞丅一东丑下(TurretControllerScene_BoomerangRocketLauncher 丐丂丄万丅丞世丈丐) { }
+	internal void 丗丅一丕且丐丘世丕(TurretControllerScene_BoomerangRocketLauncher 丆丄丒下丝丝且丄丗) { }
 
-	internal virtual void 专丙丝万万丞与东上(Vector3 丒丂丅与与丂世丁丞, float 丑丛丘丌上丑丕丘丄, float 丑丏丗丙丄丏丁不且) { }
+	internal void 丕一丞丏丝丌丗三丕() { }
 
-	private void 丘丁丁丏且专丅丞丄() { }
+	private void 丘丛丟丈不专不丌丆() { }
 
 }

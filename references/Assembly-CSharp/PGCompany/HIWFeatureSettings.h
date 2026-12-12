@@ -29,6 +29,6 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"PGCompany.HIWFeatureSettings"sv, "field"sv, "descriptionKey"sv, "public string descriptionKey; //Field offset: 0xA8"sv, ""sv, 30, 168},
     {"PGCompany.HIWFeatureSettings"sv, "field"sv, "ruleFx"sv, "public GameObject ruleFx; //Field offset: 0xB0"sv, ""sv, 31, 176},
     {"PGCompany.HIWFeatureSettings"sv, "method"sv, "HIWFeatureSettings"sv, "public HIWFeatureSettings() { }"sv, ""sv, 33, -1},
-    {"PGCompany.HIWFeatureSettings"sv, "method"sv, "丄丏与丟业丂万上丝"sv, "public static bool 丄丏与丟业丂万上丝(Item 丟丑东不丟万丒三下) { }"sv, ""sv, 35, -1},
+    {"PGCompany.HIWFeatureSettings"sv, "method"sv, "丒丟丕丒下上丂三丏"sv, "public static bool 丒丟丕丒下上丂三丏(Item 丐丅丙丗与业丌上丅) { }"sv, ""sv, 35, -1},
 }};
 }

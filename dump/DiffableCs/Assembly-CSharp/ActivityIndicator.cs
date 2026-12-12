@@ -3,7 +3,7 @@
 public sealed class ActivityIndicator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐不丄下业七丛且下 : IEnumerable<Single>, IEnumerable, IEnumerator<Single>, IEnumerator, IDisposable
+	private sealed class 万丞下一业一东丁丁 : IEnumerable<Single>, IEnumerable, IEnumerator<Single>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private float <>2__current; //Field offset: 0x14
@@ -28,7 +28,7 @@ public sealed class ActivityIndicator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丐不丄下业七丛且下(int <>1__state) { }
+		public 万丞下一业一东丁丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,7 +53,7 @@ public sealed class ActivityIndicator : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞丞丌丌三业业丌丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丄丌丄丑丑一世丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -72,7 +72,7 @@ public sealed class ActivityIndicator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丞丌丌三业业丌丆(int <>1__state) { }
+		public 不丄丌丄丑丑一世丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -90,16 +90,16 @@ public sealed class ActivityIndicator : MonoBehaviour
 
 	}
 
-	internal static ActivityIndicator 下万丝丛业丁一丕丁; //Field offset: 0x0
-	internal const string 丈丟丞丈丝专与业业; //Field offset: 0x0
-	private static float 且丆东丝丗七丆丄业; //Field offset: 0x8
-	private static LoadingTipsView 三丗专三世丑丌丆丗; //Field offset: 0x10
-	private static bool 丑丕三丈世丂丗上世; //Field offset: 0x18
+	internal static ActivityIndicator 上业三三专丝世业世; //Field offset: 0x0
+	internal const string 丅丝丒与丏不丐与且; //Field offset: 0x0
+	private static float 丙专丈丆三不专丂丙; //Field offset: 0x8
+	private static LoadingTipsView 丆七丌丝丐专丘丞一; //Field offset: 0x10
+	private static bool 丑七丁与丗且下丛丂; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<Boolean> 丂业专上丐丁三丁丁; //Field offset: 0x20
-	private static float 业丟丁万万三下不一; //Field offset: 0x28
-	private Vector3 上专丏一丅三丛世七; //Field offset: 0x20
-	private Vector3 丕丂万丞丅丐不丕七; //Field offset: 0x2C
+	private static Action<Boolean> 丝丂丈专丐与下丙业; //Field offset: 0x20
+	private static float 丄丐丛丝不且丝丌丟; //Field offset: 0x28
+	private Vector3 丒丑七不丂丝东且上; //Field offset: 0x20
+	private Vector3 丗丂三丛丛丄丘丑丐; //Field offset: 0x2C
 	public Camera needCam; //Field offset: 0x38
 	public GameObject panelWindowLoading; //Field offset: 0x40
 	public GameObject panelIndicator; //Field offset: 0x48
@@ -114,12 +114,12 @@ public sealed class ActivityIndicator : MonoBehaviour
 	public UITexture txProgressBar; //Field offset: 0x90
 	public UIFont bitmapFont; //Field offset: 0x98
 	public UILabel idLabel; //Field offset: 0xA0
-	private bool 丅丅不丘上世丛且丌; //Field offset: 0xA8
-	private float 与七丁世不与丅丈且; //Field offset: 0xAC
-	private bool 丕丏万丑丐且丟业万; //Field offset: 0xB0
-	private GameObject 丄丏丞丅业世下丁丗; //Field offset: 0xB8
+	private bool 七不三丕世丅丝丗丁; //Field offset: 0xA8
+	private float 丈丏丈丒万业下丙丁; //Field offset: 0xAC
+	private bool 丁丈丒丘丒丐丑且丅; //Field offset: 0xB0
+	private GameObject 七丑丂丁丞丏丅丘丗; //Field offset: 0xB8
 
-	internal static event Action<Boolean> 丂业专上丐丁三丁丁
+	internal static event Action<Boolean> 丝丂丈专丐与下丙业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -127,23 +127,23 @@ public sealed class ActivityIndicator : MonoBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static bool 丅三丄丏丏丑丗下万
+	internal static bool 三丂且丝三丌丙丆丆
 	{
-		internal get { } //Length: 147
+		internal set { } //Length: 771
 	}
 
-	internal static float 丘不下丁上丅世万世
+	internal static float 三与丞丏丒丝上丌七
 	{
 		internal get { } //Length: 56
 		internal set { } //Length: 586
 	}
 
-	internal static bool 丙丑丗丟丛万丐三丁
+	internal static bool 丐丕世世丙下丗专丌
 	{
-		internal set { } //Length: 771
+		internal get { } //Length: 147
 	}
 
-	internal static bool 丝一丄丆上丞丘丙专
+	internal static bool 丝一丄丆丒丈世丏万
 	{
 		internal get { } //Length: 221
 		internal set { } //Length: 715
@@ -157,52 +157,52 @@ public sealed class ActivityIndicator : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丐不丄下业七丛且下))]
-	public IEnumerable<Single> ReplaceLoadingFon(Texture 一丕丗丏丞丆丟丙丘, float 上丆丗丙丐丘丅丄丈) { }
+	[IteratorStateMachine(typeof(万丞下一业一东丁丁))]
+	public IEnumerable<Single> ReplaceLoadingFon(Texture 丐丗丙丗万丞不世且, float 丆丒丂上丌万丟丗丗) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丁丘世不上丝丘丘丂() { }
+	private void 一丐丆丛丐丏丅万丁() { }
 
-	internal static void 七丅且丙丅世一三丏() { }
+	private void 丁丐丆七三下丌丗丞() { }
 
-	internal static void 七三世上丒丌上丗三(bool 丞丟丟上七丗不下丐) { }
+	internal static bool 七与业丈不一三丘丟() { }
 
-	private void 丄丏丂下丄丈丁不丌() { }
+	internal static void 七丟世丘丟丈丛丂世(bool 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丈丙丕三且丑丒丙丐(float 丞丟丟上七丗不下丐) { }
+	internal void 丅丐丑丅丙上丏世丁() { }
 
-	private void 上丏与且丄与丑一三() { }
-
-	private void 上丝一丗且三丐丒万() { }
-
-	internal static void 不丟业丙世丌丗丂丑(bool 丞丟丟上七丗不下丐) { }
-
-	private void 丏上丐丏丈业丘与与() { }
-
-	internal static void 丐丕业丆丌丐丌丝丌(Texture 一丕丗丏丞丆丟丙丘, int 且丄业丁七丘丂上丛 = -1) { }
-
-	[IteratorStateMachine(typeof(丞丞丌丌三业业丌丆))]
-	private IEnumerator 丐丝丄下丌丐丙东丐() { }
-
-	private void 丒万与三丈不丕丘且() { }
-
-	internal static bool 专下三丅丄且丐丑丏() { }
+	private void 万丘丞丂丛丘丁丐业(Scene 丑世丌丛丐丝丈且七, Scene 丝丄丙七上丁丗业三) { }
 
 	[CompilerGenerated]
-	internal static void 专丏丆丁专丏丅与丙(Action<Boolean> 丞丟丟上七丗不下丐) { }
-
-	internal static float 丕丆丘三丞丄丐丌丈() { }
-
-	internal static bool 丙丛丄丆一专丙万丅() { }
-
-	private void 东三业丄且丂丝丑与(Scene 万与七丕丟丝万丒世, Scene 丛业丟丑丁与世东丄) { }
-
-	private void 丞丂丗且东丈上丑丘() { }
+	internal static void 丌丁业且世丅不丁丅(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丞且世丟七丑丈丗丘(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	internal static void 丌丆一丝万丁业丅丑(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+
+	private void 丌专且七上丛丆丈丄() { }
+
+	[IteratorStateMachine(typeof(不丄丌丄丑丑一世丐))]
+	private IEnumerator 不下丕上七丞三丝丘() { }
+
+	internal static void 与丈三丐丈丑丘世与(float 丞丟丙丅下万丒丙七) { }
+
+	private void 与丕丁且丏丕丄万丞() { }
+
+	internal static void 丏不丂丂一丅丗上与(Texture 丐丗丙丗万丞不世且, int 与丒三七丝世丈与丄 = -1) { }
+
+	private void 丏丛一丑丛丆东一专() { }
+
+	internal static void 丐丄丛世丛丌丟世丏(bool 丞丟丙丅下万丒丙七) { }
+
+	internal static float 丕丟下不七丟且下丗() { }
+
+	internal static void 世七丞丞丈丂下丐丛() { }
+
+	private void 世丒丆丅万丞丏不丗() { }
+
+	internal static bool 丛丌世且丕丗丄专丄() { }
 
 }

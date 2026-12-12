@@ -19,8 +19,8 @@ internal sealed class PopUpOneGadgetUi : PopUpOneItemUI
 
 	protected virtual void Update() { }
 
-	internal virtual void 下世丒不东丙丁丐丁(int 丕七东丒丟万丆丟丘, int 专丞丆与专丙丄一丌, bool 丛丈下一丗丈丁三丟) { }
+	internal virtual void 专丂业丙下下世丛丈(int 丕丄丏上丝丛丈且丑, int 且丘丛丕丒与丕丑丗, bool 丒不三与三上下不丒) { }
 
-	protected virtual void 东不丞东丂不丄不丕(string 东与丛专丑世七上专) { }
+	protected virtual void 丝丞丄下丝且丞丙丒(string 丕丕万七丅业丆丐丝) { }
 
 }

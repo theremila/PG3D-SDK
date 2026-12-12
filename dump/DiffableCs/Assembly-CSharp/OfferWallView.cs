@@ -3,8 +3,8 @@
 internal sealed class OfferWallView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 万丟与丘丐丝丒专丑; //Field offset: 0x50
-	private 丂丌上丛丏丌丙万丄 丈世丅丁业丄丂丏丌; //Field offset: 0x58
+	private Action 丛丑业丛丞丑丑不专; //Field offset: 0x50
+	private 业丕丁不丗上丒丈丏 丏业丐下丙业丂丈丐; //Field offset: 0x58
 	[SerializeField]
 	private GuiApplyersGroup applyersGroup; //Field offset: 0x60
 	[SerializeField]
@@ -17,9 +17,9 @@ internal sealed class OfferWallView : PGBehaviour
 	private UILabel multiplayerLabel; //Field offset: 0x80
 	[SerializeField]
 	private TimerUI _timerUI; //Field offset: 0x88
-	private string 丕丛丂丕丛丗丅丅丌; //Field offset: 0x90
+	private string 丛东且丗丐不三万丂; //Field offset: 0x90
 
-	internal event Action 万丟与丘丐丝丒专丑
+	internal event Action 丛丑业丛丞丑丑不专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -27,7 +27,7 @@ internal sealed class OfferWallView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal int 七业丁丞丝丛丈三丘
+	internal int 丕丏丝丏丏世专上丒
 	{
 		internal get { } //Length: 19
 	}
@@ -40,16 +40,16 @@ internal sealed class OfferWallView : PGBehaviour
 
 	public void U_OfferWallButtonPressed() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	[CompilerGenerated]
+	internal void 丏丈业丐丏丄丏下上(Action 丞丟丙丅下万丒丙七) { }
 
-	internal int 三丛丏一丕一丅不丁() { }
+	internal void 丒丁万丄与丕一专丆() { }
+
+	internal int 丒不丈丈丁丝丐丝丝() { }
 
 	[CompilerGenerated]
-	internal void 丐丆丂与丛且丂丌丝(Action 丞丟丟上七丗不下丐) { }
+	internal void 丕丈业丅下丄丂一东(Action 丞丟丙丅下万丒丙七) { }
 
-	[CompilerGenerated]
-	internal void 且万三丂一丝世丁七(Action 丞丟丟上七丗不下丐) { }
-
-	internal void 丙一丈丞上万丑业丝(丂丌上丛丏丌丙万丄 丕丄七丛一世丁丌上, string 丘专丁丂与丙一丟丈) { }
+	internal void 世丅专与且万丌丗七(业丕丁不丗上丒丈丏 三下丞丗丈丈与丗万, string 丁丌丛业下下丑世业) { }
 
 }

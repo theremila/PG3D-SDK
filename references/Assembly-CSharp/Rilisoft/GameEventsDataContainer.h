@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dbc01a1a2a0080d03f8c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventsDataContainer.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Rilisoft"sv, "class"sv, "GameEventsDataContainer"sv, "internal class GameEventsDataContainer"sv, "[丑丗丐丈下丂丑丕与(ConfigId::GameEvents (2), 丑丕丏丕不丆丟丝下::NewtonSoftJson (1), True)]"sv, 4, -1},
+    {"Rilisoft"sv, "class"sv, "GameEventsDataContainer"sv, "internal class GameEventsDataContainer"sv, "[一七七丙丕丘丏东下(ConfigId::GameEvents (2), 丝丐东不丟丏丒与丟::NewtonSoftJson (1), True)]"sv, 4, -1},
     {"Rilisoft.GameEventsDataContainer"sv, "field"sv, "Events"sv, "internal List<GameEventData> Events; //Field offset: 0x10"sv, "[JsonProperty(\"events\")]"sv, 7, 16},
     {"Rilisoft.GameEventsDataContainer"sv, "field"sv, "DropChanceData"sv, "internal GameEventDropChanceData DropChanceData; //Field offset: 0x18"sv, "[JsonProperty(\"chance_data\")]"sv, 9, 24},
     {"Rilisoft.GameEventsDataContainer"sv, "method"sv, "GameEventsDataContainer"sv, "public GameEventsDataContainer() { }"sv, ""sv, 11, -1},

@@ -3,15 +3,15 @@
 [DisallowMultipleComponent]
 public sealed class TimeLabel : MonoBehaviour
 {
-	private UILabel 丁丈上下下三丕丅丝; //Field offset: 0x20
+	private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20
 	public AudioSource timerSound; //Field offset: 0x28
 	public ParticleSystem timerParticles; //Field offset: 0x30
-	private Vector3 丂不丏不上七丐丄丈; //Field offset: 0x38
-	private bool 下上丁丗下世丛不且; //Field offset: 0x44
-	private float 与三一上丆不丞丑东; //Field offset: 0x48
-	private float 丛丌且上丛丒业东丕; //Field offset: 0x4C
+	private Vector3 丄丒丌专三丛七丅丙; //Field offset: 0x38
+	private bool 丝丌丄下丈丅丁丈三; //Field offset: 0x44
+	private float 丙丝丟一七世丕三丙; //Field offset: 0x48
+	private float 丅丆丟丐业丒丗丛丈; //Field offset: 0x4C
 
-	public static float 丕专丅丆不丑丆三丑
+	public static float 丌万世上不丏与丄丟
 	{
 		 get { } //Length: 2109
 	}

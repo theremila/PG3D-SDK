@@ -6,6 +6,6 @@ public class MapText : MonoBehaviour
 
 	public MapText() { }
 
-	public void UpdatePosition(Vector2 丝不丗丙丏丌万丌丂) { }
+	public void UpdatePosition(Vector2 丌丅与丙丈三丟不三) { }
 
 }

@@ -1,10 +1,10 @@
 namespace PGCompany.Campaign.SubViews;
 
-internal class ViewCampaignMatchResultArmory : ViewComponent<丝三丛丑丘丛丌不七>
+internal class ViewCampaignMatchResultArmory : ViewComponent<且上丌丄世业专东丈>
 {
 
 	public ViewCampaignMatchResultArmory() { }
 
-	protected virtual void 一专丘东且丁丕丗丛() { }
+	protected virtual void 丒世丕丞丛丂三丒丆() { }
 
 }

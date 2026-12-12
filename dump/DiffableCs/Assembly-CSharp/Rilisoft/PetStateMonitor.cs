@@ -2,11 +2,11 @@ namespace Rilisoft;
 
 public abstract class PetStateMonitor : MonoBehaviour
 {
-	private PetEngine 且丅丏上丐丐不丏上; //Field offset: 0x20
+	private PetEngine 世东丛丟丏丟一不丏; //Field offset: 0x20
 	[SerializeField]
-	protected 丞丅世且丐丞丁丆且 LookToState; //Field offset: 0x28
+	protected 下丒世丂丒丁丌不下 LookToState; //Field offset: 0x28
 
-	internal PetEngine 丟丘丗丛丈东丐上且
+	internal PetEngine 业丑下丘不丑丆七丞
 	{
 		internal get { } //Length: 187
 	}
@@ -15,14 +15,14 @@ public abstract class PetStateMonitor : MonoBehaviour
 
 	protected override void Awake() { }
 
-	internal PetEngine 七丛丁丂丙丐上专丛() { }
+	protected abstract void 上丐与丁丌下三丐不() { }
 
-	protected abstract void 丅丙丟世丗丘万业丈() { }
+	protected abstract void 丏不丝专丝丑专七丅() { }
 
-	private void 丆一七丐丂丕丟丄丁(丞丅世且丐丞丁丆且 三丌丌丗丅万与万且, 丞丅世且丐丞丁丆且 丁丝丆丝丝丘丅丈丝) { }
+	private void 丒丁丘丛业七业丑丄(下丒世丂丒丁丌不下 上丕丆世丁三世丘丙, 下丒世丂丒丁丌不下 丑丑七丕丗丆丅丑丙) { }
 
-	protected override void 且三丘丁丐丂一丛丐() { }
+	protected override void 且丂丛一丟业丗不丞() { }
 
-	protected abstract void 丙且丗下丆丕一丙丕() { }
+	internal PetEngine 丛丟丂丘与丄上业丑() { }
 
 }

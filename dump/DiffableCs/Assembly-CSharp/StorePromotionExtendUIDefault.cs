@@ -11,6 +11,6 @@ internal class StorePromotionExtendUIDefault : StorePromotionExtendUIAbstract
 
 	protected virtual void OnEnable() { }
 
-	internal void 丙一丈丞上万丑业丝() { }
+	internal void 世丅专与且万丌丗七() { }
 
 }

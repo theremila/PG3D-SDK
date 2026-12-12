@@ -19,7 +19,7 @@ public class IndexedCollectionPropertyBag : PropertyBag<TList>, IListPropertyBag
 
 		public virtual string Name
 		{
-			 get { } //Length: 184
+			 get { } //Length: 33
 		}
 
 		public ListElementProperty() { }

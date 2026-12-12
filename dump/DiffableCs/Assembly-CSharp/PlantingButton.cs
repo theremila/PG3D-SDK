@@ -2,7 +2,7 @@
 
 internal sealed class PlantingButton : MonoBehaviour
 {
-	private const float 万丅丛丛丟丙丗丅丘; //Field offset: 0x0
+	private const float 上丅业且丂万丞丁且; //Field offset: 0x0
 	[SerializeField]
 	private GameObject stateNormal; //Field offset: 0x20
 	[SerializeField]
@@ -17,11 +17,11 @@ internal sealed class PlantingButton : MonoBehaviour
 	private UILabel percentsLabel; //Field offset: 0x48
 	[SerializeField]
 	private SimpleTweenePlayer ResetPlayer; //Field offset: 0x50
-	private ButtonHandler 丂丟世与七三丐丘丑; //Field offset: 0x58
-	private bool 世丅丅丐丅万丗丄丈; //Field offset: 0x60
-	private float 丄丟丘三丝万七丄丌; //Field offset: 0x64
-	private float 且东丄丅下丌东丏且; //Field offset: 0x68
-	private bool 丑丏丝业丈丂一丙上; //Field offset: 0x6C
+	private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x58
+	private bool 丄丌丘丏丘东世丑丁; //Field offset: 0x60
+	private float 丒丄丅七东不丌世丅; //Field offset: 0x64
+	private float 丁上丑一世丅丝丛丑; //Field offset: 0x68
+	private bool 三丂丆丐丌丛东丆与; //Field offset: 0x6C
 
 	public PlantingButton() { }
 
@@ -31,16 +31,16 @@ internal sealed class PlantingButton : MonoBehaviour
 
 	private void Update() { }
 
-	private void 七丑丈丟不下丏三一() { }
+	private void 七丛丘丐丒丆下上下() { }
 
-	private void 丄一上丌丈下一万丒() { }
+	internal void 丆丁丙下万丛且丟一(bool 丟世丕丄丝丒丁不专, float 丈丞上万丈丁东专丐 = 0) { }
 
-	internal void 丐七丕丟三专业丘万(bool 丞丟丟上七丗不下丐) { }
+	private void 丈丒丏万七万丑丆丟() { }
 
-	internal void 世丑东下专下丏且丏() { }
+	internal void 三下业七且丝三与丄() { }
 
-	private void 世专丌丑丁丌世万丘(bool 丌丛丛与丒丑丕一丟, float 丈丟丌丞丕丛东丛丄 = 0) { }
+	private void 下不丏丘丄下丗下丒(bool 丟世丕丄丝丒丁不专, float 丈丞上万丈丁东专丐 = 0) { }
 
-	internal void 业丕丗世与世专与丞(bool 丌丛丛与丒丑丕一丟, float 丈丟丌丞丕丛东丛丄 = 0) { }
+	internal void 丞上丄丐专丏丛丏丁(bool 丞丟丙丅下万丒丙七) { }
 
 }

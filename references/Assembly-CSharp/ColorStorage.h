@@ -24,8 +24,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"ColorStorage.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 273"sv, ""sv, 30, -1},
     {"ColorStorage"sv, "method"sv, "ColorStorage"sv, "public ColorStorage() { }"sv, ""sv, 33, -1},
     {"ColorStorage"sv, "method"sv, "get_Instance"sv, "public static ColorStorage get_Instance() { }"sv, ""sv, 35, -1},
-    {"ColorStorage"sv, "method"sv, "一丗且丟丗且丁丌丕"sv, "public static bool 一丗且丟丗且丁丌丕(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 37, -1},
-    {"ColorStorage"sv, "method"sv, "三丟丆丕丅丆丆丄丑"sv, "public void 三丟丆丕丅丆丆丄丑() { }"sv, ""sv, 39, -1},
-    {"ColorStorage"sv, "method"sv, "与与万不丏丗丘丏东"sv, "public static Color 与与万不丏丗丘丏东(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 41, -1},
+    {"ColorStorage"sv, "method"sv, "一丘丁丝丗不丅丟丙"sv, "public static Color 一丘丁丝丗不丅丟丙(string 丞七专万丞丐一三丒) { }"sv, ""sv, 37, -1},
+    {"ColorStorage"sv, "method"sv, "丂丝业丁丝丞丌上丗"sv, "public static bool 丂丝业丁丝丞丌上丗(string 丞七专万丞丐一三丒) { }"sv, ""sv, 39, -1},
+    {"ColorStorage"sv, "method"sv, "丅丄丁专丝丛丙三丞"sv, "public void 丅丄丁专丝丛丙三丞() { }"sv, ""sv, 41, -1},
 }};
 }

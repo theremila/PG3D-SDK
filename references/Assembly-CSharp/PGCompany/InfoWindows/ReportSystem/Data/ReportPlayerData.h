@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.InfoWindows.ReportSystem.Data.ReportPlayerData"sv, "field"sv, "reportCount"sv, "public ReportCountExpiration reportCount; //Field offset: 0x18"sv, "[JsonProperty(\"c\")]"sv, 8, 24},
     {"PGCompany.InfoWindows.ReportSystem.Data.ReportPlayerData"sv, "field"sv, "reports"sv, "public List<ReportedPlayerExpiration> reports; //Field offset: 0x20"sv, "[JsonProperty(\"r\")]"sv, 10, 32},
     {"PGCompany.InfoWindows.ReportSystem.Data.ReportPlayerData"sv, "method"sv, "ReportPlayerData"sv, "public ReportPlayerData() { }"sv, ""sv, 12, -1},
-    {"PGCompany.InfoWindows.ReportSystem.Data.ReportPlayerData"sv, "method"sv, "ReportPlayerData"sv, "public ReportPlayerData(int 且丝丝丂丙上丟丁万, ReportCountExpiration 丑下下丆丗上东专丙, List<ReportedPlayerExpiration> 世上东万七丌丏万丈) { }"sv, ""sv, 14, -1},
+    {"PGCompany.InfoWindows.ReportSystem.Data.ReportPlayerData"sv, "method"sv, "ReportPlayerData"sv, "public ReportPlayerData(int 丁丅丆丛丅丟丈世丁, ReportCountExpiration 丘且世七丞丒不且不, List<ReportedPlayerExpiration> 丑业业与世丑下且丈) { }"sv, ""sv, 14, -1},
 }};
 }

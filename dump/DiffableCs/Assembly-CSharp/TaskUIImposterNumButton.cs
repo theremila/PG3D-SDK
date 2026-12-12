@@ -3,7 +3,7 @@
 internal sealed class TaskUIImposterNumButton : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<TaskUIImposterNumButton> 丕丟丂专丛丑丈万一; //Field offset: 0x50
+	private Action<TaskUIImposterNumButton> 东且丘丁丌丌七丑丟; //Field offset: 0x50
 	[SerializeField]
 	internal UIButton button; //Field offset: 0x58
 	[SerializeField]
@@ -15,9 +15,9 @@ internal sealed class TaskUIImposterNumButton : PGBehaviour
 	[SerializeField]
 	private GameObject _failedGO; //Field offset: 0x78
 	[CompilerGenerated]
-	private int <丕上丕东业与丝上一>k__BackingField; //Field offset: 0x80
+	private int <丝丗业丝且丗丏丗丄>k__BackingField; //Field offset: 0x80
 
-	internal event Action<TaskUIImposterNumButton> 丕丟丂专丛丑丈万一
+	internal event Action<TaskUIImposterNumButton> 东且丘丁丌丌七丑丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -25,7 +25,7 @@ internal sealed class TaskUIImposterNumButton : PGBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal int 丅下丆丑丞专万丘专
+	internal int 丁丝业丕与丛丞丄丅
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -33,12 +33,12 @@ internal sealed class TaskUIImposterNumButton : PGBehaviour
 		private set { } //Length: 7
 	}
 
-	internal bool 丛世且三丄丅丐世万
+	internal bool 丗与丝三世东丏丛丐
 	{
 		internal get { } //Length: 127
 	}
 
-	internal bool 丞万丛丁丒不不丞丒
+	internal bool 世丝且一丂丞专丄三
 	{
 		internal get { } //Length: 127
 	}
@@ -49,26 +49,26 @@ internal sealed class TaskUIImposterNumButton : PGBehaviour
 
 	internal void Reset() { }
 
-	internal bool 一丘丞丆丕丂万丙丘() { }
+	internal void 丄丟丛丑专世丏丝且(bool 丒丕三丗七且丑丄且) { }
 
-	internal void 丂丞丌丈丛丁丌丙不(bool 丗丁丈丒丕三丗东丅) { }
-
-	[CompilerGenerated]
-	internal void 丅丞丈丗专丅丅丐丘(Action<TaskUIImposterNumButton> 丞丟丟上七丗不下丐) { }
-
-	internal bool 上下不三丙专丈丆七() { }
-
-	internal void 丙一丈丞上万丑业丝(int 丝丌三七丘丄丈丐专) { }
-
-	internal void 丛丑与世丛一丐一丙(bool 丗丁丈丒丕三丗东丅) { }
+	internal bool 上业丙丑不丆丄丒一() { }
 
 	[CompilerGenerated]
-	internal void 丝丙丂丟丗三丈丝上(Action<TaskUIImposterNumButton> 丞丟丟上七丗不下丐) { }
+	internal int 上丛且丙丆丂丆丐丟() { }
+
+	internal void 下丙与丏丟丗业丟与(bool 丒丕三丗七且丑丄且) { }
 
 	[CompilerGenerated]
-	private void 丟丐丄丆丗世丑丂丏(int 丞丟丟上七丗不下丐) { }
+	private void 丌丆丗下丝丙丙丟专(int 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal int 丟丒丈丞丗丞下世丝() { }
+	internal void 丌丝丏丛丆一万三专(Action<TaskUIImposterNumButton> 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 专丛丒丆丝丛丟世三(Action<TaskUIImposterNumButton> 丞丟丙丅下万丒丙七) { }
+
+	internal bool 丕丌万一丏丅三丟世() { }
+
+	internal void 世丅专与且万丌丗七(int 丞丐东丙丟丞丙丆不) { }
 
 }

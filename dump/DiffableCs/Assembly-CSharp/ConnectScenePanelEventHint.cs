@@ -4,20 +4,20 @@ internal sealed class ConnectScenePanelEventHint : PGBehaviour
 {
 	public ButtonHandler mapEventHintBlockBtn; //Field offset: 0x50
 	public MapEventWindowUI mapEventWindow; //Field offset: 0x58
-	private Dictionary<丕上丆七业丁世丑丘, MapEventWindowUI> 丈丗丅丂丕东丁且世; //Field offset: 0x60
+	private Dictionary<丆专丑万丈丝业丁丈, MapEventWindowUI> 丐丏丙丑丐丑丄丘下; //Field offset: 0x60
 
 	public ConnectScenePanelEventHint() { }
 
-	internal bool 丄丂丝下不丆丘丈丝() { }
+	private void 丅丑丌丈世且丅丙七(世不上丒丈丅三丄丛 丒丛丛丆丆丄丒七业, bool 丟世专七丗丁丁且丙) { }
 
-	private void 丅丛丐丟丗与下不丞(丂丐丒专丗不丛不不 丟一丛与下三七与丐, bool 丝丕丏七与七三与丅) { }
+	private MapEventWindowUI 丗七丑专与丏业丘丘(丆专丑万丈丝业丁丈 丘丂万丞丁上丌上丑) { }
 
-	internal void 丆丞丏与丝丈丑不七() { }
+	internal void 且丟丅丕万世万三丐() { }
 
-	private MapEventWindowUI 万上丙丌世三东丄丏(丕上丆七业丁世丑丘 丒下丘三丄丂不世三) { }
+	private MapEventWindowUI 丕丟丝世丟丞不丐丈(丆专丑万丈丝业丁丈 丙丐丗与与与丛下与) { }
 
-	private MapEventWindowUI 丛丝丐丘丁丌丛一业(丕上丆七业丁世丑丘 不不丛不丕丐丙丘且) { }
+	internal bool 丘业东上丙且丞丑丈() { }
 
-	internal void 丞丛丏世丂丘一不专(丂丐丒专丗不丛不不 丟一丛与下三七与丐, bool 丝丕丏七与七三与丅) { }
+	internal void 业丌上丛三丁一丑丄(世不上丒丈丅三丄丛 丒丛丛丆丆丄丒七业, bool 丟世专七丗丁丁且丙) { }
 
 }

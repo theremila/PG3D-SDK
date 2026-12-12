@@ -3,8 +3,8 @@ namespace Rilisoft;
 public class NestBanner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 专丙丌业万丑丐丑七; //Field offset: 0x0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
+	private static Action 丕与下丏丛丛丆一丁; //Field offset: 0x0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
 	[SerializeField]
 	private TextGroup _conditionText; //Field offset: 0x28
 	[SerializeField]
@@ -18,7 +18,7 @@ public class NestBanner : MonoBehaviour
 	[SerializeField]
 	private GameObject _window; //Field offset: 0x50
 
-	internal static event Action 专丙丌业万丑丐丑七
+	internal static event Action 丕与下丏丛丛丆一丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -26,27 +26,27 @@ public class NestBanner : MonoBehaviour
 		internal remove { } //Length: 180
 	}
 
-	public bool 丟三不丂丝下丆丝丙
+	public bool 丞丑不丂丝丟丒东七
 	{
 		 get { } //Length: 29
 	}
 
 	public NestBanner() { }
 
-	public void EnableTouchBlocker(bool 东丌上丑东世一一专) { }
+	public void EnableTouchBlocker(bool 东七七丙世不丙丑丗) { }
 
 	public bool get_IsVisible() { }
 
 	public void Hide() { }
 
-	[CompilerGenerated]
-	internal static void 丈丌不丟丘世丌东丝(Action 丞丟丟上七丗不下丐) { }
-
-	internal void 上业万丘丆业丑丝丝(EggIncubatorProgress 下万七与与丁丑一丐) { }
-
-	private void 丑丌丟与丆丘专七丆(七丐世下丑丆丁丛丕 七不世不丆丈丙丄业, object 丞丟丟上七丗不下丐) { }
+	internal void 丂三丁丗丘丛与下丁(EggIncubatorProgress 业丒丄世丟丄且丒丒) { }
 
 	[CompilerGenerated]
-	internal static void 且丅丆丑丙丕不不丁(Action 丞丟丟上七丗不下丐) { }
+	internal static void 与丌下丌丟丂七丑一(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丐丙丝业丏丄下三丁(与万世下丒丙业丝丌 一丒丟丟丆一丈与丙, object 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal static void 且丙三世丅七丙丙丁(Action 丞丟丙丅下万丒丙七) { }
 
 }

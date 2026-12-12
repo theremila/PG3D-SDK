@@ -2,7 +2,7 @@ namespace PGCompany;
 
 public class IosIdfaPermission : BannerWindow
 {
-	internal static bool 万世业下丑世下业东; //Field offset: 0x0
+	internal static bool 丁不七且丞世一三与; //Field offset: 0x0
 	[SerializeField]
 	private UILabel bannerTxtLabel; //Field offset: 0x1A0
 

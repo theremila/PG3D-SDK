@@ -12,20 +12,20 @@ internal sealed class AskNameManager : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 一上丏且丅丟丛三上() { }
+		internal void 不万丏下下一丛丘上() { }
 
 	}
 
-	internal const string 丂丑丝丝万东丒与丈; //Field offset: 0x0
-	internal static AskNameManager 下万丝丛业丁一丕丁; //Field offset: 0x0
-	internal static bool 上三且七丆丌丐专东; //Field offset: 0x8
-	private static bool 三东上业专丆丑三丟; //Field offset: 0x9
-	private static Coroutine 丈丁丟不上丘与丈专; //Field offset: 0x10
-	private IDisposable 丅七不丐不丟丑丏丞; //Field offset: 0x20
+	internal const string 不丄丆七丏业丗丗七; //Field offset: 0x0
+	internal static AskNameManager 上业三三专丝世业世; //Field offset: 0x0
+	internal static bool 万丞丛业丁丟与丘丈; //Field offset: 0x8
+	private static bool 丗与七丏丝丄丙上丅; //Field offset: 0x9
+	private static Coroutine 业一一丟一丄东丆丘; //Field offset: 0x10
+	private IDisposable 七丏丏丈下三丐一丟; //Field offset: 0x20
 	public UIButton btnSetName; //Field offset: 0x28
-	private string 万世与丏丞丆丁丒丌; //Field offset: 0x30
+	private string 丂上业与丄丁专上丁; //Field offset: 0x30
 	public UIInput inputPlayerName; //Field offset: 0x38
-	private bool 丆丝丈丛世一丘丕丒; //Field offset: 0x40
+	private bool 丕丌丗丄丗丐丛一丘; //Field offset: 0x40
 	public UILabel lbPlayerName; //Field offset: 0x48
 	public GameObject objPanelEnterName; //Field offset: 0x50
 	public GameObject objPanelSetName; //Field offset: 0x58
@@ -34,17 +34,17 @@ internal sealed class AskNameManager : MonoBehaviour
 	public GameObject tapToEditNickLabel; //Field offset: 0x70
 	public GameObject newPlayerNameGUI; //Field offset: 0x78
 
-	private bool 下丞一丁下一丄丙且
-	{
-		private get { } //Length: 45
-	}
-
-	internal static bool 不丌三三东万丐丝丒
+	internal static bool 三丗丈丅专丂丞一丗
 	{
 		internal get { } //Length: 72
 	}
 
-	internal static bool 业丌丆不丞丕丄与东
+	private bool 不丑丄丝丅丝丞丗丗
+	{
+		private get { } //Length: 45
+	}
+
+	internal static bool 且丝且丘一丄丑世丒
 	{
 		internal get { } //Length: 90
 		internal set { } //Length: 147
@@ -70,29 +70,29 @@ internal sealed class AskNameManager : MonoBehaviour
 
 	public void SaveChooseName() { }
 
-	public void SaveChooseNameOutside(string 丐下丄丆丏世丁一一) { }
+	public void SaveChooseNameOutside(string 丞七专万丞丐一三丒) { }
 
 	[ContextMenu("Show Window")]
 	public void TestShow() { }
 
-	internal static void 丂丁丙丟丂丝丁丅七(bool 丞丟丟上七丗不下丐) { }
+	internal static bool 丁一上丅三七一一丌() { }
 
-	private void 上丄万丌业丁万一丁() { }
+	private string 三丐世东丈不丏下专() { }
 
-	internal void 下下七丕丑世下业丗() { }
+	internal static void 丌业七上七丑万丆上(bool 丞丟丙丅下万丒丙七) { }
 
-	private bool 下丞东丒下丌业丑上() { }
+	internal static bool 与七世丆东专丅上丅() { }
 
-	private string 丒丅丑丌七丈丕丁丒() { }
+	private void 丏上不三不丞丄丝丒() { }
 
-	private void 丒专丒三与丆丙丘丝(bool 丏丝丆丞万丛三丅丙) { }
+	internal static bool 专丌丆丙丒三丗世丝() { }
 
-	internal static bool 丒且世丆与丒专丏丏() { }
+	private void 丗且丞丛丛丟业一丞() { }
 
-	internal static bool 且丅丙专且丄丄且丝() { }
+	internal void 丙丄丞丝丁与七丐丌() { }
 
-	private void 丕丏丑丂丌一丑丞七() { }
+	private void 业七与上丅丝丝丏东(bool 丘丂丌不丝丅世万丁) { }
 
-	internal static bool 丛丝丛三三丗业丙丅() { }
+	private bool 丞丅不丟丂丄三丈丆() { }
 
 }

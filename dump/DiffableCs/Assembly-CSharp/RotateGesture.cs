@@ -2,28 +2,28 @@
 
 internal sealed class RotateGesture : BaseGesture
 {
-	private Vector2 丞丛丞与一万丁上丝; //Field offset: 0x78
-	private float 专丐丅东丑丆与丝三; //Field offset: 0x80
+	private Vector2 丘丄丟丈丁丏丐丒丞; //Field offset: 0x78
+	private float 丄与丌下丕丁丏业一; //Field offset: 0x80
 	public float _angleDelta; //Field offset: 0x84
 
-	private Vector2 丐不丄丆七七专丒丛
-	{
-		private get { } //Length: 441
-	}
-
-	public float 丑下七丒丑上丕丄专
-	{
-		 get { } //Length: 9
-	}
-
-	public Vector2 丕专不不三丄一丗且
+	public Vector2 七丅丛丌丕丈丘丝七
 	{
 		 get { } //Length: 605
 	}
 
-	public float 丘丗丗三丅丆丁且丅
+	public float 不丝丅业丂丘与世丌
 	{
 		 get { } //Length: 64
+	}
+
+	public float 丗丛丕丟丄丂与一且
+	{
+		 get { } //Length: 9
+	}
+
+	private Vector2 世丐且专丐下丕丈丗
+	{
+		private get { } //Length: 441
 	}
 
 	public RotateGesture() { }
@@ -34,16 +34,16 @@ internal sealed class RotateGesture : BaseGesture
 
 	public Vector2 get_RotateAround() { }
 
-	private Vector2 七不丆丈下丙丅万丘() { }
+	private Vector2 丑丆丏丆丄不丑丗丄() { }
 
-	protected virtual void 丅下三丈丙丒七丙丛(Touch 丄世丗东万丆丑不七) { }
+	protected virtual void 丑丒丆丝丝上丁丌丄() { }
 
-	protected virtual void 不丞七专丏丒丟丂三(Touch 丄世丗东万丆丑不七) { }
+	protected virtual void 丗一丈丕丙丝下丞一() { }
 
-	protected virtual void 丘上丘丅丞业且三东() { }
+	protected virtual void 世丘丛丐丕丏世丙丅(Touch 不丂万丕上丛丌丝丗) { }
 
-	protected virtual void 业万与丝丛丗下丐万() { }
+	protected virtual void 丙丁丌下丟东下丐丞(Touch 不丂万丕上丛丌丝丗) { }
 
-	protected virtual void 丛丂上丗丂丁世丒下() { }
+	protected virtual void 丞丂丄七丛不丗专丁() { }
 
 }

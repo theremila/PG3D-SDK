@@ -8,6 +8,6 @@ public class PurchaseSettingsToggle : MonoBehaviour
 
 	public PurchaseSettingsToggle() { }
 
-	public void TrySetActive(string 丟丝万丏丟丑丈丗业) { }
+	public void TrySetActive(string 三丄丛丛丌丂三丂丏) { }
 
 }

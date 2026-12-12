@@ -9,7 +9,7 @@ internal sealed class MapHint : HintPopup
 	public AssetBundlesStateMonitorView monitorView; //Field offset: 0x68
 	public GameObject enableIfBundleLoaded; //Field offset: 0x70
 	public GameObject disableIfBundleLoaded; //Field offset: 0x78
-	private 不丕丏丞世七东丁丘 丏丐东万一丌丐丒丛; //Field offset: 0x80
+	private 丒下一世丗丕与丅万 丏丑丕万丕与专七东; //Field offset: 0x80
 
 	public MapHint() { }
 
@@ -21,10 +21,10 @@ internal sealed class MapHint : HintPopup
 
 	public void U_DownloadButtonPressed() { }
 
-	internal void 三且丐专丐世上丆上(SceneInfo 三一丒丌丐万下与业) { }
+	internal void 丌东丝丞丟丐下丂丅(SceneInfo 丂上丂丑丝丂丛上丅) { }
 
-	internal void 三且丐专丐世上丆上(SceneInfo 三一丒丌丐万下与业, 业与东丞七丛万且丝 下丂丟丛不丅丆三丏) { }
+	internal void 丌东丝丞丟丐下丂丅(SceneInfo 丂上丂丑丝丂丛上丅, 与丁东一丛丕不丄丞 丛丑丄丑丞丆丕丛丂) { }
 
-	internal void 三且丐专丐世上丆上(不丕丏丞世七东丁丘 东丂三丑不东一丛丙) { }
+	internal void 丌东丝丞丟丐下丂丅(丒下一世丗丕与丅万 丐且丈丑丏丌专丂不) { }
 
 }

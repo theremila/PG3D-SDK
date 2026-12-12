@@ -3,7 +3,7 @@ namespace Rilisoft.PixelGun3D;
 public sealed class RegenerationMode : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丞且丈七丆万丒丂上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丙丂丝世下丝上丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public sealed class RegenerationMode : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞且丈七丆万丒丂上(int <>1__state) { }
+		public 丐丙丂丝世下丝上丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,13 +41,13 @@ public sealed class RegenerationMode : MonoBehaviour
 
 	}
 
-	private Player_move_c 丆专三丒不丈丏丑一; //Field offset: 0x20
+	private Player_move_c 东丕丒丘丆丟丘上丁; //Field offset: 0x20
 
 	public RegenerationMode() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丞且丈七丆万丒丂上))]
-	private IEnumerator 丙丗丐丘丝丄丟丄三() { }
+	[IteratorStateMachine(typeof(丐丙丂丝世下丝上丟))]
+	private IEnumerator 丞丟不丄丅丑丛与丞() { }
 
 }

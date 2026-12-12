@@ -6,17 +6,17 @@ public sealed class BlindWeaponComponent : WeaponComponent
 	[Header("Blind Effect")]
 	[SerializeField]
 	[Tooltip("Which Player_move_c.PlayerEffect to send to the victim (e.g. blindBrownSand).")]
-	private 丄与下丞下下丄丏丟 blindEffect; //Field offset: 0x58
+	private 丙不丄丗丐丗东与三 blindEffect; //Field offset: 0x58
 	[SerializeField]
 	[Tooltip("How long the blind effect lasts on the victim, in seconds.")]
 	private float isBlindEffectTime; //Field offset: 0x5C
 
-	internal 丄与下丞下下丄丏丟 不丕丝丒业万下丟丟
+	internal 丙不丄丗丐丗东与三 丘丏丈丂丈上三七且
 	{
 		internal get { } //Length: 4
 	}
 
-	public float 丏世东丛丐世万丅七
+	public float 丞丆丅丂下丂丈与业
 	{
 		 get { } //Length: 6
 	}
@@ -25,8 +25,8 @@ public sealed class BlindWeaponComponent : WeaponComponent
 
 	public float get_IsBlindEffectTime() { }
 
-	internal 丄与下丞下下丄丏丟 世丕丑丙三丁世与与() { }
+	internal void 丕丟丌丁丌上丐丗丆(GameObject 上世业且丁丝且丆丘, string 一丐丅世丑丑丙丞且, float 丈丅三丗丘丅上东与, PixelView 万与万丐丅一下丌丌) { }
 
-	internal void 业丞上丌不丕丝业上(GameObject 下丑丞丛丛丏世丐丆, string 丄万上丆与丘且一丆, float 东丂丕丑丕下丏三丌, PixelView 专丝丂丞丄丟一专丁) { }
+	internal 丙不丄丗丐丗东与三 东且业世丛万丞三丟() { }
 
 }

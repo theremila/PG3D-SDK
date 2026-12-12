@@ -7,7 +7,7 @@ internal abstract class SubscribeOnTriggerObject : MonoBehaviour
 	[SerializeField]
 	private PhotonView _photonView; //Field offset: 0x28
 
-	internal PhotonView 丄东丑三业丗丏业丑
+	internal PhotonView 丙丒丐专专上丞下丞
 	{
 		internal get { } //Length: 141
 	}
@@ -18,10 +18,10 @@ internal abstract class SubscribeOnTriggerObject : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	protected abstract void 丁上丄不丂下丘万丒(int 三世丈丐丘不七东万) { }
+	protected abstract void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }
 
-	internal PhotonView 丒丄丆下与丐丈丁专() { }
+	internal PhotonView 且丟丂丁世万上一丂() { }
 
-	internal void 且上且丂丄七丑东丗(PhotonView 丞万下且丄与上且丙) { }
+	internal void 丙丂丟东丘与丙丙专(PhotonView 世丄与丛丌丑且世业) { }
 
 }

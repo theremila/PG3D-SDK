@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ParticleStackController"sv, "public class ParticleStackController : MonoBehaviour"sv, ""sv, 3, -1},
     {"ParticleStackController"sv, "field"sv, "prefab"sv, "public GameObject prefab; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ParticleStackController"sv, "field"sv, "capacity"sv, "public int capacity; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ParticleStackController"sv, "field"sv, "且丌丑丟丟一世不丙"sv, "private int 且丌丑丟丟一世不丙; //Field offset: 0x2C"sv, ""sv, 7, 44},
-    {"ParticleStackController"sv, "field"sv, "丕丆丞丏丏世丐丝丌"sv, "private GameObject[] 丕丆丞丏丏世丐丝丌; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"ParticleStackController"sv, "field"sv, "丗丟世下不不丂丄丁"sv, "private int 丗丟世下不不丂丄丁; //Field offset: 0x2C"sv, ""sv, 7, 44},
+    {"ParticleStackController"sv, "field"sv, "业丆万丈丅且专丑丌"sv, "private GameObject[] 业丆万丈丅且专丑丌; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"ParticleStackController"sv, "method"sv, "ParticleStackController"sv, "public ParticleStackController() { }"sv, ""sv, 10, -1},
     {"ParticleStackController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"ParticleStackController"sv, "method"sv, "GetParticle"sv, "public GameObject GetParticle() { }"sv, ""sv, 14, -1},
-    {"ParticleStackController"sv, "method"sv, "ReturnParticle"sv, "public void ReturnParticle(GameObject 且丗丄东不丏丆丒世) { }"sv, ""sv, 16, -1},
+    {"ParticleStackController"sv, "method"sv, "ReturnParticle"sv, "public void ReturnParticle(GameObject 丅丛丛专丘丗丘不万) { }"sv, ""sv, 16, -1},
 }};
 }

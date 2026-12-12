@@ -6,18 +6,18 @@ public class MapPreviewGUI : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<HashSet`1<业与东丞七丛万且丝>> <>9__22_0; //Field offset: 0x8
+		public static Func<HashSet`1<与丁东一丛丕不丄丞>> <>9__22_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal HashSet<业与东丞七丛万且丝> 丈丏专上丑上上且丕() { }
+		internal HashSet<与丁东一丛丕不丄丞> 东上丝丅丘上丑且不() { }
 
 	}
 
 	[HideInInspector]
-	internal 丂丝世业丟丘下上丙 丕一丒丛丄丏丑且丒; //Field offset: 0x50
+	internal 丛丙丄一东上一七丙 丏丞丂且业与丈专丝; //Field offset: 0x50
 	public UITexture mapTexture; //Field offset: 0x68
 	public UILabel mapName; //Field offset: 0x70
 	public GameObject team; //Field offset: 0x78
@@ -34,10 +34,10 @@ public class MapPreviewGUI : PGBehaviour
 	private ItemListSlides _itemListSlides; //Field offset: 0xC0
 	public int myIndex; //Field offset: 0xC8
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private int _ratingVal; //Field offset: 0xCC
 
-	private int 丕丆丆丝丝万丟三丕
+	private int 丄且下与丏不丆丈丁
 	{
 		private get { } //Length: 7
 		private set { } //Length: 281
@@ -49,22 +49,22 @@ public class MapPreviewGUI : PGBehaviour
 
 	private void OnDisable() { }
 
-	public void SetItemIndexes(IEnumerable<Int32> 与丘丅三丒一丟丆丞) { }
+	public void SetItemIndexes(IEnumerable<Int32> 世业万七一与丟上丁) { }
 
 	public void UpdateMapSize() { }
 
 	public void UpdatePopularity() { }
 
-	private int 一丑丅与不下世上丟() { }
+	private void 丄丕丁丑丁不世丑丟() { }
 
-	private void 丁丙一丄丙一丟万三() { }
+	private int 丅三与丏万三丆与上() { }
 
-	private void 丈下世丁下业一一丗(int 丞丟丟上七丗不下丐) { }
+	private void 丈万丞东丒上万东丅(int 丞丟丙丅下万丒丙七) { }
 
-	private void 丐三三丅业丘丑丙万() { }
+	private void 丌丁七下丄业万丄与() { }
 
-	private void 东与丌丘丗丙丁丙丈() { }
+	private void 丐万丅下下丗丒世丝() { }
 
-	internal void 丝丞丙世不上丆丕与() { }
+	internal void 丙与且丁丘丟丅丙丒() { }
 
 }

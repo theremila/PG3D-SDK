@@ -6,7 +6,7 @@ public sealed class MapPreviewController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<HashSet`1<业与东丞七丛万且丝>> <>9__85_0; //Field offset: 0x8
+		public static Func<HashSet`1<与丁东一丛丕不丄丞>> <>9__85_0; //Field offset: 0x8
 		public static Func<UILabel, GameObject> <>9__90_0; //Field offset: 0x10
 		public static Func<HintObject, HintItem> <>9__95_0; //Field offset: 0x18
 
@@ -14,16 +14,16 @@ public sealed class MapPreviewController : MonoBehaviour
 
 		public <>c() { }
 
-		internal HintItem 丄丁丅七丌丂丏丒丁(HintObject x) { }
+		internal HintItem 三下丝丘世丌丆丁不(HintObject x) { }
 
-		internal GameObject 丏下丅不丒专丘且丝(UILabel x) { }
+		internal HashSet<与丁东一丛丕不丄丞> 丏世丏丁丄上且丄世() { }
 
-		internal HashSet<业与东丞七丛万且丝> 业世东业丆丌丝下世() { }
+		internal GameObject 丟丂丞万丆丒三不且(UILabel x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万与丅丄丗世与上丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆下丆丌业上不且且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -43,7 +43,7 @@ public sealed class MapPreviewController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万与丅丄丗世与上丏(int <>1__state) { }
+		public 丆下丆丌业上不且且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,7 +61,7 @@ public sealed class MapPreviewController : MonoBehaviour
 
 	}
 
-	private readonly String[] 丕丁丐七业丏且丈与; //Field offset: 0x20
+	private readonly String[] 与不丐丐上丑与万下; //Field offset: 0x20
 	public SceneInfo curSceneInfo; //Field offset: 0x28
 	public UILabel NameMapLbl; //Field offset: 0x30
 	public UILabel GameModeLabel; //Field offset: 0x38
@@ -111,21 +111,21 @@ public sealed class MapPreviewController : MonoBehaviour
 	public Transform hintPointLeft; //Field offset: 0x170
 	public Transform hintPointCenter; //Field offset: 0x178
 	public Transform hintPointRight; //Field offset: 0x180
-	internal int 东丗与丅丞丞丑七专; //Field offset: 0x188
-	private MyCenterOnChild 丘丕上丅丙丟与东丈; //Field offset: 0x190
+	internal int 丕三上丞丕万丆一丝; //Field offset: 0x188
+	private MyCenterOnChild 七一丟不丑上丟丙丟; //Field offset: 0x190
 	public bool squadMode; //Field offset: 0x198
-	internal 丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏; //Field offset: 0x1A0
+	internal 世不上丒丈丅三丄丛 丝下丕丕上丌上七七; //Field offset: 0x1A0
 	public LockerSquadButton Locker; //Field offset: 0x1A8
-	internal bool 丝业丒不且丄一丁丐; //Field offset: 0x1B0
-	private bool 世丝丐丏丗三下丐万; //Field offset: 0x1B1
-	internal 业与东丞七丛万且丝 丘一丑丙丙丗一一丙; //Field offset: 0x1B4
-	internal 业与东丞七丛万且丝 下丂丟丛不丅丆三丏; //Field offset: 0x1B8
+	internal bool 不丛七下与丁丂下下; //Field offset: 0x1B0
+	private bool 丁丑专丙专丞业丕丛; //Field offset: 0x1B1
+	internal 与丁东一丛丕不丄丞 丝丄丈丒丏与与丈丌; //Field offset: 0x1B4
+	internal 与丁东一丛丕不丄丞 丛丑丄丑丞丆丕丛丂; //Field offset: 0x1B8
 	[SerializeField]
 	private GameObject sizeMapContainer; //Field offset: 0x1C0
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private int _ratingVal; //Field offset: 0x1C8
-	internal 丂丟丟一七丄丌且丘 丌世下丁丄丟丄一丕; //Field offset: 0x1D0
+	internal 丄丌丈丄丘与业丕丄 丑丘丈丞丈丒上丏丗; //Field offset: 0x1D0
 	public SetHeadLabelText timeLeftLabel; //Field offset: 0x1D8
 	[SerializeField]
 	internal GameObject rotationGameModeContainer; //Field offset: 0x1E0
@@ -136,11 +136,11 @@ public sealed class MapPreviewController : MonoBehaviour
 	[SerializeField]
 	internal TimerUI rotationGameModeTimer; //Field offset: 0x1F8
 	public AssetBundlesStateMonitorView monitorView; //Field offset: 0x200
-	private bool 丄丏丒丁丂丘丆丅丗; //Field offset: 0x208
-	private 专丟丝且丅东丈一丂 上与丁丗世专七丒世; //Field offset: 0x210
-	private bool 丌上上且万丌丆丗且; //Field offset: 0x218
+	private bool 丂三丈丘万丕丗业丕; //Field offset: 0x208
+	private 丝丁丐世上丟下丁丙 下专丅东丛不丞丝丝; //Field offset: 0x210
+	private bool 业与丘丗与丑丑丛丞; //Field offset: 0x218
 
-	private int 丕丆丆丝丝万丟三丕
+	private int 丄且下与丏不丆丈丁
 	{
 		private get { } //Length: 7
 		private set { } //Length: 366
@@ -148,8 +148,8 @@ public sealed class MapPreviewController : MonoBehaviour
 
 	public MapPreviewController() { }
 
-	[IteratorStateMachine(typeof(万与丅丄丗世与上丏))]
-	public IEnumerator MyWaitForSeconds(float 业丑丈丑专万万丛丕) { }
+	[IteratorStateMachine(typeof(丆下丆丌业上不且且))]
+	public IEnumerator MyWaitForSeconds(float 丏一且世不丟三丒东) { }
 
 	private void OnClick() { }
 
@@ -163,50 +163,50 @@ public sealed class MapPreviewController : MonoBehaviour
 
 	private void Start() { }
 
-	public void ToggleValueChange(bool 丞丟丟上七丗不下丐) { }
+	public void ToggleValueChange(bool 丞丟丙丅下万丒丙七) { }
 
 	public void TurnOffLabels() { }
 
 	public void Update() { }
 
-	private int 一丑丅与不下世上丟() { }
+	internal void 七专不业丗丝三丂且(string 丂与丙丂丐丒七三一) { }
 
-	private void 丁丙一丄丙一丟万三() { }
+	private void 丄丕丁丑丁不世丑丟() { }
 
-	private void 丈下世丁下业一一丗(int 丞丟丟上七丗不下丐) { }
+	private int 丅三与丏万三丆与上() { }
 
-	internal void 丈丝七七且世一丘七() { }
+	private void 丈万丞东丒上万东丅(int 丞丟丙丅下万丒丙七) { }
 
-	internal void 上世且丘丘丟丌世丄() { }
+	internal void 不丙且丌丝丝丑丂丗(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	internal void 上东丑丗丆丁不万世() { }
+	private void 丐万丅下下丗丒世丝() { }
 
-	private void 下丞丞丞丞丒且丟丏(bool 丆专丆七丛丁丆万丂) { }
+	internal void 丐且世万丏世丘一丌(与丁东一丛丕不丄丞 丛丑丄丑丞丆丕丛丂, SceneInfo 东世丄业专丟下丘丕, bool 万丅丈业丟丞丐丏三, 世不上丒丈丅三丄丛 不七丕不丄丒丟业丆 = null) { }
 
-	internal void 丏与且丁且丌丂丅丝(SceneInfo 丏丞丞丑与与七丂不) { }
+	internal void 丐东三上丙丄不丑丅(与丁东一丛丕不丄丞 丛丑丄丑丞丆丕丛丂, Texture 丛不丙不丌丂丗丗丕) { }
 
-	internal void 丐三丟丘丏不丙丛七(业与东丞七丛万且丝 下丂丟丛不丅丆三丏, SceneInfo 丝丂丌丆丟七七丈三) { }
+	internal void 专东丈丕丑丑丒下丐(SceneInfo 丗东丏丟丕丗丛丛丒) { }
 
-	internal void 丒下万丌丝丒丅东丐() { }
+	internal void 专丟东七世世一七丄() { }
 
-	private void 且不七世丅丛且万与() { }
+	internal void 丗三三丝丈丛丛丑丑(与丁东一丛丕不丄丞 丛丑丄丑丞丆丕丛丂, Texture 丂三丈丅丂万上丏丏) { }
 
-	internal void 丘丙下丄丌业专上丗(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
+	private void 丘丑丟世丛丐丁世丕(bool 且丗丑丁万不不丐上) { }
 
-	internal void 业丁丞上丅丕专三丄(业与东丞七丛万且丝 下丂丟丛不丅丆三丏, SceneInfo 丝丂丌丆丟七七丈三, bool 一丕丕丝丗不万三世, 丂丐丒专丗不丛不不 丂丂不丁丙世丕丏丞 = null) { }
+	internal void 丙与且丁丘丟丅丙丒() { }
 
-	internal void 丛丏丙七丝丛丆丙丌(业与东丞七丛万且丝 下丂丟丛不丅丆三丏, Texture 丐不丗丂东与业丁与) { }
+	private void 业丑世丆下丝丒丄丁() { }
 
-	private void 东与丌丘丗丙丁丙丈() { }
+	internal void 丛丁丈丂丝丛上丙丒() { }
 
-	internal void 丝专丞下专丕丆丑丒(string 东一丄丕丞丘七丝与) { }
+	internal void 丛丑万七上丟丆专丆() { }
 
-	internal void 丝丞丙世不上丆丕与() { }
+	internal void 东丂与丙丌丆丙专与(与丁东一丛丕不丄丞 丛丑丄丑丞丆丕丛丂, SceneInfo 东世丄业专丟下丘丕) { }
 
-	internal void 丞丘丐丘下丕世丂丏() { }
+	internal void 东丒丁丂不丕东与丂() { }
 
-	internal void 丟丘东丞丏三三丄丗(业与东丞七丛万且丝 下丂丟丛不丅丆三丏, Texture 丟一且丛丁丘世丛丈) { }
+	private void 丞丄与丕丄东丛丞七() { }
 
-	private void 丟丞丁丆上丑丌世世() { }
+	internal void 丟丒丂丅丘丘一丞丂() { }
 
 }

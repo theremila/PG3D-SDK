@@ -32,6 +32,6 @@ public class HIWFeatureSettings : ScriptableObject
 
 	public HIWFeatureSettings() { }
 
-	public static bool 丄丏与丟业丂万上丝(Item 丟丑东不丟万丒三下) { }
+	public static bool 丒丟丕丒下上丂三丏(Item 丐丅丙丗与业丌上丅) { }
 
 }

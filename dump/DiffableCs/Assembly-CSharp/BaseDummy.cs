@@ -2,22 +2,8 @@
 
 public class BaseDummy : MonoBehaviour
 {
-	internal enum 不丞下三丙三丝丁丅 : int
-	{
-		AverageOnTier = 0,
-		LowestOnTier = 1,
-		HighestOnTier = 2,
-	}
-
-	internal enum 丐下丟世与丆丆业丏 : int
-	{
-		None = 0,
-		LowArmorOnTier = 1,
-		TopArmorOnTier = 2,
-	}
-
 	[CompilerGenerated]
-	private sealed class 丗世丕丄丌下世丄丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丑丕丏且丟上一丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +23,7 @@ public class BaseDummy : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗世丕丄丌下世丄丂(int <>1__state) { }
+		public 丅丑丕丏且丟上一丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,7 +42,7 @@ public class BaseDummy : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丙丂丗丑下丈丞丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丁丕丛且丟丘丏丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -75,7 +61,7 @@ public class BaseDummy : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丙丂丗丑下丈丞丘(int <>1__state) { }
+		public 丑丁丕丛且丟丘丏丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -93,28 +79,42 @@ public class BaseDummy : MonoBehaviour
 
 	}
 
+	internal enum 业丆丘丝丟上一与专 : int
+	{
+		None = 0,
+		LowArmorOnTier = 1,
+		TopArmorOnTier = 2,
+	}
+
+	internal enum 业丞下与不丑丈丝丟 : int
+	{
+		AverageOnTier = 0,
+		LowestOnTier = 1,
+		HighestOnTier = 2,
+	}
+
 	public float health; //Field offset: 0x20
-	private float 丞丘丘丄一丂丞丟不; //Field offset: 0x24
+	private float 丙丞专业丗丗丙丕丞; //Field offset: 0x24
 	public float awakeTime; //Field offset: 0x28
 	public float hideTime; //Field offset: 0x2C
-	private bool 丆世丆丒不丟丝不丌; //Field offset: 0x30
-	private bool 丅丞丘与丏世专业丝; //Field offset: 0x31
+	private bool 丘东丌丌丌万丕丗丝; //Field offset: 0x30
+	private bool 下世丗丑上丞丂丄丘; //Field offset: 0x31
 	public bool flyTarget; //Field offset: 0x32
 	public bool hidingTarget; //Field offset: 0x33
-	private Animation 丒世上丈下不一万丘; //Field offset: 0x38
-	private AudioSource 业丗东丂丁丂丙一丂; //Field offset: 0x40
-	private float 丕丅且东丅丐丈一专; //Field offset: 0x48
-	private float 丘丞东丗不七丕丟丞; //Field offset: 0x4C
+	private Animation 且丟业不丌万丕丈一; //Field offset: 0x38
+	private AudioSource 三上丑丐丝丝丝丁丘; //Field offset: 0x40
+	private float 三丏业丟丏丌丘万丑; //Field offset: 0x48
+	private float 丌丄不丐丌丙丂丒不; //Field offset: 0x4C
 	public Collider[] colliders; //Field offset: 0x50
 	public Transform armorArmLeft; //Field offset: 0x58
 	public Transform armorArmRight; //Field offset: 0x60
 	public Transform armorPoint; //Field offset: 0x68
-	public 不丞下三丙三丝丁丅 healthType; //Field offset: 0x70
-	public 丐下丟世与丆丆业丏 armorType; //Field offset: 0x74
+	public 业丞下与不丑丈丝丟 healthType; //Field offset: 0x70
+	public 业丆丘丝丟上一与专 armorType; //Field offset: 0x74
 	public SkinnedMeshRenderer skinnedMesh; //Field offset: 0x78
 	public Texture hitTexture; //Field offset: 0x80
-	private Texture 丘丘丒丏专丒不丁丐; //Field offset: 0x88
-	private Material 丐世丆丟丅且丌丅业; //Field offset: 0x90
+	private Texture 丒丝万七东丑丆丄下; //Field offset: 0x88
+	private Material 丄上丑专三下丗丗专; //Field offset: 0x90
 	public AudioClip hitSound; //Field offset: 0x98
 	public AudioClip upSound; //Field offset: 0xA0
 	public AudioClip downSound; //Field offset: 0xA8
@@ -122,7 +122,7 @@ public class BaseDummy : MonoBehaviour
 	public GameObject jetpackSounds; //Field offset: 0xB8
 	public Transform explosionEffect; //Field offset: 0xC0
 
-	public bool 丁丐与东不丞丈丂东
+	public bool 丕专丐丂丞七丐下丁
 	{
 		 get { } //Length: 5
 	}
@@ -135,30 +135,30 @@ public class BaseDummy : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void SetArmor(string 三丟三丛业丈丅专世) { }
+	public void SetArmor(string 丆丛下丈丆丈业一世) { }
 
-	public void SetTextureForBody(Texture 丅东不丄与丕丗一丌) { }
+	public void SetTextureForBody(Texture 丈丐丑业丘东丆不丒) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丄丐丂丞且且丁丑万() { }
+	private void 丁丒业且一专丒丈丘() { }
 
-	private void 三丛丂上不不与丄丒() { }
+	[IteratorStateMachine(typeof(丑丁丕丛且丟丘丏丁))]
+	private IEnumerator 丄万三丆丑丏丕三上() { }
 
-	private void 下三丒下不三丟七丑() { }
+	private void 丏丈丁专三万丁丗丅(int 丗丟丁丘上丛丅丘丘) { }
 
-	private void 不三不丁丝一上丞专(int 业丒丁一丗上丑丛与) { }
+	[IteratorStateMachine(typeof(丅丑丕丏且丟上一丝))]
+	private IEnumerator 丑丏丄下东丑丁与且(bool 丄丆一丗且丕丟丟下) { }
 
-	private void 与丘丄丒世丑业丁业() { }
+	private void 丗三丅业七丄丞上下() { }
 
-	[IteratorStateMachine(typeof(丗世丕丄丌下世丄丂))]
-	private IEnumerator 丑丈丛丝丞世丙上丙(bool 丒丑专丂业丏下丏丂) { }
+	internal void 丕丝万丙丈丘丞丏丈(float 丒三丏下丕丆七丙万, 丆七丂不万万丆与下 世丒丙东丘下上与丑) { }
 
-	[IteratorStateMachine(typeof(且丙丂丗丑下丈丞丘))]
-	private IEnumerator 丗丆丐上丝东丙丑上() { }
+	private void 东世丁丆丄丕万丌三() { }
 
-	internal void 东丂东丗丟丝丈与专(float 丌丒下一丐丙丛七丄, 且业丏与七丘东丝丞 丌丕一万且上丈丅丑) { }
+	private void 丞丏三万丕东与丆丙() { }
 
 }

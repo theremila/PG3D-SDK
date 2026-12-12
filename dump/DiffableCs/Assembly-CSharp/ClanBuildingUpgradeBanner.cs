@@ -2,7 +2,7 @@
 
 internal sealed class ClanBuildingUpgradeBanner : SimpleBunner
 {
-	internal enum 丛一万丒丕丏丅丐且 : int
+	internal enum 东丘丁专丄上业丐上 : int
 	{
 		None = 0,
 		Normal = 1,
@@ -11,7 +11,7 @@ internal sealed class ClanBuildingUpgradeBanner : SimpleBunner
 		WaitResponse = 4,
 	}
 
-	internal static readonly List<世丟与丁七世丙世不> 专世世丈丌下丘专丝; //Field offset: 0x0
+	internal static readonly List<丌丗丈下丟丈丙世丙> 且丄专上丘丕一丙丐; //Field offset: 0x0
 	[SerializeField]
 	private GameObject state_Normal; //Field offset: 0x60
 	[SerializeField]
@@ -28,11 +28,11 @@ internal sealed class ClanBuildingUpgradeBanner : SimpleBunner
 	private UIBasicSprite bigTexture; //Field offset: 0x90
 	[SerializeField]
 	private InventoryItemView investPriceView; //Field offset: 0x98
-	private List<丂七丙丟丛东丄丑丑> 丟丆丞丌业丐丕三下; //Field offset: 0xA0
-	private 丛一万丒丕丏丅丐且 不三万不七丕丒丟丂; //Field offset: 0xA8
-	private 丛一万丒丕丏丅丐且 丌丄丛丘丛一下世三; //Field offset: 0xAC
-	internal 丂丑丒业七丆上不专 丆东且且丘丏世世专; //Field offset: 0xB0
-	private int 与三丐丝丙下世丁业; //Field offset: 0xB8
+	private List<上丕丂业丈丐七丆上> 丁丂丑东三万业丞业; //Field offset: 0xA0
+	private 东丘丁专丄上业丐上 丌东丗丘丆东与一丂; //Field offset: 0xA8
+	private 东丘丁专丄上业丐上 七丄丐丏东丐且且丆; //Field offset: 0xAC
+	internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0xB0
+	private int 丅三丌下丈丕丆丁丒; //Field offset: 0xB8
 
 	private static ClanBuildingUpgradeBanner() { }
 
@@ -46,26 +46,26 @@ internal sealed class ClanBuildingUpgradeBanner : SimpleBunner
 
 	public void U_UpgradeButton() { }
 
-	private 丛一万丒丕丏丅丐且 一万丄丒丙丕丟丏丞() { }
+	private void 丆丂丂丞丈万丗且丗() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private 东丘丁专丄上业丐上 万七下上丐且不丆丕() { }
 
-	private void 与上丁丂丏下丟一丅(string 丞东丙丄丑丈专丝丆, bool 丝丐丗丟专丞丘丑丄) { }
+	private void 丑丂丅丐七下丈丕丁() { }
 
-	private void 专一丘丙丞丘丕丝丝() { }
+	private void 丑七丞丆三丙丕丁万() { }
 
-	private void 丗七业丆丟丕一丏七() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 世丆一下东且一丒一() { }
+	private void 丒与一丒与丆丛专丌(string 丕丑丂丛业丅东丐丙, bool 丙一丕丏丏丆专丌上) { }
 
-	internal void 丙一丈丞上万丑业丝(丂丑丒业七丆上不专 专丅丗丟七丟丆丐丟) { }
+	private void 专丏三丈下丁一七丛() { }
 
-	private void 业与丛丁与上丁丙丑() { }
+	private void 丕丈与下丑丆丂三丐() { }
 
-	private void 丛世丗丅丘丑与丒与() { }
+	internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丑丞丟丕且业与丄丁) { }
 
-	private void 丝丆丟丅丛丙世一丅(int 丟丛丙丏丅丗丗丘丝) { }
+	private void 世下丏丈丁丏丆一三() { }
 
-	private void 丟丘丟丅丝丏丛丄丛() { }
+	private void 丛丂丁专上丏丒不七(int 丝丗一丞丛业丗丅丐) { }
 
 }

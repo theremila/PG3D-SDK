@@ -4,16 +4,16 @@
 public class MyCenterOnChild : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action<GameObject> 万丅与丙上丗丈丞丄; //Field offset: 0x20
+	private Action<GameObject> 丕丞丞丈下东丐丂丁; //Field offset: 0x20
 	public bool endlessScroll; //Field offset: 0x28
-	private GameObject 丐不不丑七丛丒专丈; //Field offset: 0x30
-	private UIScrollView 丆丏丗不丝三丙丈不; //Field offset: 0x38
+	private GameObject 丏丙丝业万丑丘东丛; //Field offset: 0x30
+	private UIScrollView 丑丝丗业与丕丗七丄; //Field offset: 0x38
 	public float nextPageThreshold; //Field offset: 0x40
-	public 丟丄三世且丅丏且万 onFinished; //Field offset: 0x48
-	public 世丂丟丁一丝丘上且 onCenter; //Field offset: 0x50
+	public 三世丌丌丛不丄专丅 onFinished; //Field offset: 0x48
+	public 丑丏下丌上丐丏上东 onCenter; //Field offset: 0x50
 	public float springStrength; //Field offset: 0x58
 
-	internal event Action<GameObject> 万丅与丙上丗丈丞丄
+	internal event Action<GameObject> 丕丞丞丈下东丐丂丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -21,7 +21,7 @@ public class MyCenterOnChild : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	public GameObject 丅丐上上东业丏丒丞
+	public GameObject 七丝下上丟丟丂万丐
 	{
 		 get { } //Length: 5
 	}
@@ -32,9 +32,9 @@ public class MyCenterOnChild : MonoBehaviour
 
 	public bool CanCenterOnPrev() { }
 
-	public void CenterOn(Transform 下丑丞丛丛丏世丐丆) { }
+	public void CenterOn(Transform 上世业且丁丝且丆丘) { }
 
-	public void CenterOnInstant(Transform 下丑丞丛丛丏世丐丆) { }
+	public void CenterOnInstant(Transform 上世业且丁丝且丆丘) { }
 
 	public void CenterOnNext() { }
 
@@ -46,18 +46,18 @@ public class MyCenterOnChild : MonoBehaviour
 
 	private void OnValidate() { }
 
-	public void Recenter(bool 丒丝上丌丌东丞万万 = false) { }
+	public void Recenter(bool 丐丆丗下丙世东业丅 = false) { }
+
+	private void 且三丞丆东丈丄丑丟(Transform 上世业且丁丝且丆丘, Vector3 不与丂丘丄丐丟丄丈) { }
+
+	private void 且丒不不丞丈世丞丄() { }
+
+	private void 丕丝丆丞丂丟丟三下(Transform 上世业且丁丝且丆丘, Vector3 不与丂丘丄丐丟丄丈) { }
 
 	[CompilerGenerated]
-	internal void 丄不丄业三丂万丄丈(Action<GameObject> 丞丟丟上七丗不下丐) { }
-
-	private void 不丝七丄与丌丌业丗(Transform 下丑丞丛丛丏世丐丆, Vector3 丒丗丏丅丙丞丆丟世) { }
-
-	private void 丕丄丄世丑专下上业() { }
-
-	private void 业与丄丝丂丑丈业万(Transform 下丑丞丛丛丏世丐丆, Vector3 丒丗丏丅丙丞丆丟世) { }
+	internal void 世三丆丟东专世一丞(Action<GameObject> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 东下且丂丌丗不不丌(Action<GameObject> 丞丟丟上七丗不下丐) { }
+	internal void 世世丝一丑丌丌丙丂(Action<GameObject> 丞丟丙丅下万丒丙七) { }
 
 }

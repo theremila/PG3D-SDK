@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"CapturePoints_TimerUI"sv, "field"sv, "pointCircle"sv, "private PointCircleUI pointCircle; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"CapturePoints_TimerUI"sv, "field"sv, "indicatorContainer"sv, "private GameObject indicatorContainer; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"CapturePoints_TimerUI"sv, "method"sv, "CapturePoints_TimerUI"sv, "public CapturePoints_TimerUI() { }"sv, ""sv, 10, -1},
-    {"CapturePoints_TimerUI"sv, "method"sv, "丂与丒丗丌丂丄丘世"sv, "internal void 丂与丒丗丌丂丄丘世(string 三上上丒东丘丝一丅) { }"sv, ""sv, 12, -1},
-    {"CapturePoints_TimerUI"sv, "method"sv, "上丞丄万丕丝丝丂丌"sv, "internal void 上丞丄万丕丝丝丂丌(bool 专下丄丈上丙丑东丏, bool 万不丂专丛三专丈上, bool 不丙丛与七与丕丐东, bool 与丄丞丘东一一上丏, bool 丐与三丄丏丄丐丗丏, bool 丕下丏丒丈不一世丝, float 丌丏不丕东专一丅丅) { }"sv, ""sv, 14, -1},
-    {"CapturePoints_TimerUI"sv, "method"sv, "丐且三丒丘万丅丘丕"sv, "internal void 丐且三丒丘万丅丘丕(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 16, -1},
+    {"CapturePoints_TimerUI"sv, "method"sv, "丈丂丅丆且万且不丈"sv, "internal void 丈丂丅丆且万且不丈(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 12, -1},
+    {"CapturePoints_TimerUI"sv, "method"sv, "丏丒丒丘丆丂丞丟丐"sv, "internal void 丏丒丒丘丆丂丞丟丐(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 14, -1},
+    {"CapturePoints_TimerUI"sv, "method"sv, "丕业且世丒丕业七丄"sv, "internal void 丕业且世丒丕业七丄(bool 专丗万丄丝世世与丞, bool 丗七三东丆丞丒世下, bool 万业丘丂丝丞与丆七, bool 上丆丌且丄丞丑丟丒, bool 丙丗下东丙专万七丙, bool 且丘丝丘丅七丙万丒, float 不业丘丑丝且丆丅丛) { }"sv, ""sv, 16, -1},
 }};
 }

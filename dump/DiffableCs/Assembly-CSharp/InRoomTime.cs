@@ -3,7 +3,7 @@
 public class InRoomTime : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与七东丛专丂丞东上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下一丟业与丛丆不丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class InRoomTime : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与七东丛专丂丞东上(int <>1__state) { }
+		public 下一丟业与丛丆不丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,22 +40,22 @@ public class InRoomTime : MonoBehaviour
 
 	}
 
-	private const string 丘专丁与下丐丝丙丆; //Field offset: 0x0
-	private int 七丝业七丛丞不丅丁; //Field offset: 0x20
+	private const string 丟东丄业与丈丝丅七; //Field offset: 0x0
+	private int 丙丝丐东丌业丛丞一; //Field offset: 0x20
 
-	public bool 丂丞三且万丟专丄丞
+	public bool 七丑丂丂丘丄丅丂丁
 	{
 		 get { } //Length: 163
 	}
 
-	public double 丌东丄丌丟与东丝与
-	{
-		 get { } //Length: 126
-	}
-
-	public int 丝万丄世丕丅丘丈丄
+	public int 丒一专一专丙专丌丄
 	{
 		 get { } //Length: 114
+	}
+
+	public double 专专世与丌丈不丁丈
+	{
+		 get { } //Length: 126
 	}
 
 	public InRoomTime() { }
@@ -68,11 +68,11 @@ public class InRoomTime : MonoBehaviour
 
 	public void OnJoinedRoom() { }
 
-	public void OnMasterClientSwitched(丆与丘万丌丒丒丌丁 丌丏与专不上丒丘丟) { }
+	public void OnMasterClientSwitched(丐下丏丘三丙上三三 丂丗万丆七三丗东丟) { }
 
-	public void OnPhotonCustomRoomPropertiesChanged(Hashtable 世上丅且且一世丄上) { }
+	public void OnPhotonCustomRoomPropertiesChanged(Hashtable 专丌世世一丝丙丁丂) { }
 
-	[IteratorStateMachine(typeof(与七东丛专丂丞东上))]
+	[IteratorStateMachine(typeof(下一丟业与丛丆不丝))]
 	internal IEnumerator SetRoomStartTimestamp() { }
 
 }

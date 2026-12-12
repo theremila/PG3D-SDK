@@ -19,17 +19,17 @@ internal sealed class CopyActiveSelfState : PGBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	private void 丁下三丞七丄丛三世(Behaviour 丈丞丗丞丞丂世丆丒) { }
+	private void 一不丁丗丞丗丁丘不(Behaviour 丛丟丆丅丆丞丟丗丁) { }
+
+	private void 丆丁丙下万丛且丟一() { }
 
 	[CompilerGenerated]
-	private void 丄丏丗下丅丛东丈丆(Behaviour 丈丞丗丞丞丂世丆丒) { }
+	private void 丗上七业丅丗与下丝(Behaviour 丛丟丆丅丆丞丟丗丁) { }
 
 	[CompilerGenerated]
-	private void 且丕丌丁上丞丏丘业(Behaviour 丈丞丗丞丞丂世丆丒) { }
+	private void 且下丑丑丂七七东丒(Behaviour 丛丟丆丅丆丞丟丗丁) { }
 
 	[CompilerGenerated]
-	private void 世丄丁丏丐丌丈丁丌(Behaviour 丈丞丗丞丞丂世丆丒) { }
-
-	private void 业丕丗世与世专与丞() { }
+	private void 丝万丆不且丟丒业丈(Behaviour 丛丟丆丅丆丞丟丗丁) { }
 
 }

@@ -27,6 +27,6 @@ internal sealed class CameraMoverForDirectory
 
 	public CameraMoverForDirectory() { }
 
-	internal void 世丒丛丏丒丆丛且下() { }
+	internal void 丈丛丁丗三丘丝七丛() { }
 
 }

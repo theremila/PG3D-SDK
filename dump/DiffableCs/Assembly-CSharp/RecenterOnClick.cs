@@ -2,7 +2,7 @@
 
 internal sealed class RecenterOnClick : PGBehaviour
 {
-	private MyCenterOnChild 上不丌丌七一丏专且; //Field offset: 0x50
+	private MyCenterOnChild 丆与三丘丘与丐丞丙; //Field offset: 0x50
 
 	public RecenterOnClick() { }
 

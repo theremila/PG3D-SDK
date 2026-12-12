@@ -7,72 +7,34 @@ internal sealed class PopUpWeaponWindow : PGBehaviour
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Action<PopUpOneItemUI> <>9__44_0; //Field offset: 0x8
-		public static Comparison<丞丑丁与上东丗丝丌> <>9__51_0; //Field offset: 0x10
-		public static Comparison<丞丑丁与上东丗丝丌> <>9__51_1; //Field offset: 0x18
+		public static Comparison<专丂不丅丂丄与丄丙> <>9__51_0; //Field offset: 0x10
+		public static Comparison<专丂不丅丂丄与丄丙> <>9__51_1; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丅且丅七丌丐丑丒丈(丞丑丁与上东丗丝丌 w1, 丞丑丁与上东丗丝丌 w2) { }
+		internal int 丅丙丅专上上丄一丒(专丂不丅丂丄与丄丙 w1, 专丂不丅丂丄与丄丙 w2) { }
 
-		internal void 与一丐丐丄丄不东丛(PopUpOneItemUI value) { }
+		internal void 上丏丐丝业丕丑丆丝(PopUpOneItemUI value) { }
 
-		internal int 丕丏下丟东丒丕丆丛(丞丑丁与上东丗丝丌 w1, 丞丑丁与上东丗丝丌 w2) { }
+		internal int 丟三丒丅丟丏下不丅(专丂不丅丂丄与丄丙 w1, 专丂不丅丂丄与丄丙 w2) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌七丙丈东丞丛一丅
+	private sealed class 丄丑丆业东丗七万丑
 	{
-		public 丞丑丁与上东丗丝丌 pickUpWeapon; //Field offset: 0x10
+		public 专丂不丅丂丄与丄丙 pickUpWeapon; //Field offset: 0x10
 
-		public 丌七丙丈东丞丛一丅() { }
+		public 丄丑丆业东丗七万丑() { }
 
-		internal bool 丆丟丒上丕三丅丂丟(丞丑丁与上东丗丝丌 x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 与丘丂与丑一丝与丞 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public PopUpWeaponWindow <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 与丘丂与丑一丝与丞(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal bool 万万一丄一专丗丗丆(专丂不丅丂丄与丄丙 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丂业丕丗丐丈丂且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丆三且丙下丏三七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -91,7 +53,7 @@ internal sealed class PopUpWeaponWindow : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗丂业丕丗丐丈丂且(int <>1__state) { }
+		public 丅丆三且丙下丏三七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -110,13 +72,51 @@ internal sealed class PopUpWeaponWindow : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘丈不不丝丞且三丌
+	private sealed class 丈丒七丟丁丞万丙丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
-		public 丞丑丁与上东丗丝丌 pickUpWeapon; //Field offset: 0x10
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public PopUpWeaponWindow <>4__this; //Field offset: 0x20
 
-		public 丘丈不不丝丞且三丌() { }
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
 
-		internal bool 专东不丅丗丗丟丟丅(丞丑丁与上东丗丝丌 x) { }
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丈丒七丟丁丞万丙丆(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘丕丞丑且丘丘专上
+	{
+		public 专丂不丅丂丄与丄丙 pickUpWeapon; //Field offset: 0x10
+
+		public 丘丕丞丑且丘丘专上() { }
+
+		internal bool 业丐世丐东丗三丗丈(专丂不丅丂丄与丄丙 x) { }
 
 	}
 
@@ -127,7 +127,7 @@ internal sealed class PopUpWeaponWindow : PGBehaviour
 	[SerializeField]
 	private GameObject popUpObject; //Field offset: 0x60
 	[SerializeField]
-	private List<丞丑丁与上东丗丝丌> currentItemBonuses; //Field offset: 0x68
+	private List<专丂不丅丂丄与丄丙> currentItemBonuses; //Field offset: 0x68
 	[SerializeField]
 	private GameObject itemsListGameObject; //Field offset: 0x70
 	[SerializeField]
@@ -144,9 +144,9 @@ internal sealed class PopUpWeaponWindow : PGBehaviour
 	private GameObject headerGadgets; //Field offset: 0xA0
 	[SerializeField]
 	private GameObject headerConsumables; //Field offset: 0xA8
-	private List<PopUpOneItemUI> 丕不丅丂且丟丟与丆; //Field offset: 0xB0
-	private List<PopUpOneItemUI> 丐丛专不与丕下丁丒; //Field offset: 0xB8
-	private List<PopUpOneItemUI> 东七丘不东丒丕业丝; //Field offset: 0xC0
+	private List<PopUpOneItemUI> 丆丒与专丛七丞丙丈; //Field offset: 0xB0
+	private List<PopUpOneItemUI> 丞丑三世丗上世丒专; //Field offset: 0xB8
+	private List<PopUpOneItemUI> 下下丛七下丞东丐丌; //Field offset: 0xC0
 	[SerializeField]
 	private GameObject itemCategoryHeaderTemplate; //Field offset: 0xC8
 	[SerializeField]
@@ -155,7 +155,7 @@ internal sealed class PopUpWeaponWindow : PGBehaviour
 	private GameObject itemStackGadgetTemplate; //Field offset: 0xD8
 	[SerializeField]
 	private GameObject itemStackConsumableTemplate; //Field offset: 0xE0
-	private bool 丝丒丑丒与三且丗丟; //Field offset: 0xE8
+	private bool 丛丄丁与丙丅丄上丝; //Field offset: 0xE8
 	[SerializeField]
 	internal TouchButton openCloseTouchButton; //Field offset: 0xF0
 	[SerializeField]
@@ -170,20 +170,20 @@ internal sealed class PopUpWeaponWindow : PGBehaviour
 	private TweenAlpha tweenAlphaForPanel; //Field offset: 0x118
 	[SerializeField]
 	private GamepadTipView gamepadTip; //Field offset: 0x120
-	private bool 一东丁七丘丕丄与世; //Field offset: 0x128
-	private bool 丕丁东一丈丈下丘丘; //Field offset: 0x129
+	private bool 丙丕世业丞丄不丟一; //Field offset: 0x128
+	private bool 丂丈丛丑上丘丗丘丗; //Field offset: 0x129
 	[SerializeField]
 	private GameObject tweenPlayerOnLootNearby; //Field offset: 0x130
-	private int 丂丑丆丑丝丒丗一下; //Field offset: 0x138
-	private bool 与丘万七七东丝东丕; //Field offset: 0x13C
-	private bool 丐业专七专丐丅七东; //Field offset: 0x13D
+	private int 下丌丙丗丈丌丁丂丞; //Field offset: 0x138
+	private bool 丗丈不不丈上丗丈万; //Field offset: 0x13C
+	private bool 丝丟世东世且丙丒丞; //Field offset: 0x13D
 	[SerializeField]
 	private Dictionary<Int32, Single> timeTouch; //Field offset: 0x140
 	[SerializeField]
 	private float deltaTouchTime; //Field offset: 0x148
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x150
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x150
 
-	internal bool 丐丝丁丞丗且丝丕专
+	internal bool 专丄丒丞丗专丒丌世
 	{
 		internal get { } //Length: 53
 	}
@@ -200,58 +200,58 @@ internal sealed class PopUpWeaponWindow : PGBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丗丂业丕丗丐丈丂且))]
-	private IEnumerator 丁丆丛东不丏丐不丒() { }
+	internal bool 丁与一丌丗下东东三(专丂不丅丂丄与丄丙 丂与丄丛丄东一上七) { }
 
-	private bool 丂丞业丟丑丐丗丈三() { }
+	internal void 丁与丘丁丛万专丄丘() { }
 
-	[IteratorStateMachine(typeof(与丘丂与丑一丝与丞))]
-	private IEnumerator 丄丘丝丄下专业下上() { }
+	private void 丆下上专丆丛丈不丗() { }
 
-	internal void 丆丂与丂丟上专丅丞() { }
+	private void 丈丄七丆丏丆且丑上() { }
 
-	internal bool 万丗业丁万丈丑丐七(丞丑丁与上东丗丝丌 丄且丛丅丆三丒丒与) { }
+	private bool 下丆丁七丅丕不丆且() { }
 
-	private void 丈专丐丘丙丐丁丘东() { }
+	private void 下丝世丞丆丌一万七() { }
 
-	private void 上丗丌三丂丑丆三丄() { }
+	[IteratorStateMachine(typeof(丅丆三且丙下丏三七))]
+	private IEnumerator 不丞世业丛丌丙丅丈() { }
 
-	private void 丌不丂且丁一下东丁() { }
+	internal void 丏丕丝东丐与丘专丅(专丂不丅丂丄与丄丙 丂与丄丛丄东一上七, bool 不下丟业七丕丛世业 = false) { }
 
-	private bool 不且丅业丌丘丌丒丐() { }
+	private static int 丐七丟丈丄东三丘丒() { }
 
-	private void 丏丂丆且丐丗丌丁丝(丟不丈丐丞且业丘丁 丘业三丛丁与业丈丟) { }
+	private void 丐丙丝业丏丄下三丁(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
-	private void 丏丂丆且丐丗丌丁丝() { }
+	private void 丑下与丄丝东丂丅丏() { }
 
-	private void 丏丌东下丌丈丕丝丝() { }
+	internal void 丒三业丗丌丄世世下() { }
 
-	private void 丏丛丑不下丟七业业() { }
+	internal bool 专万且专丕丑丆丙丂() { }
 
-	private void 丑丅专丂业丝丙世万() { }
+	internal void 丗且三丏丌且丐丂丟() { }
 
-	private void 丑丌丟与丆丘专七丆(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	private void 丗丘上丂下丕丂丁丛() { }
 
-	private void 丒不丁丄东丘一丝三(丞丑丁与上东丗丝丌 丘丑专丗专丌一丁丄) { }
+	private void 且丆丁世丕丑丆丏丆() { }
 
-	internal bool 专与丛丂丞世丞丅东(Vector2 丄世丗东万丆丑不七) { }
+	[IteratorStateMachine(typeof(丈丒七丟丁丞万丙丆))]
+	private IEnumerator 且不丛不丞与丂不丏() { }
 
-	private void 丗丆丅专专丛与业业() { }
+	private void 且丏丘丛丛丝三丗东() { }
 
-	private void 丗上丕丞丗丑丟不丟(bool 三业三上丆一丌丛丛) { }
+	private void 世丛且万丈一丐丅丒() { }
 
-	internal void 且丈丐与丂丂东丈与(丞丑丁与上东丗丝丌 丄且丛丅丆三丒丒与, bool 丌丕丕丘丙与丈丟丟 = false) { }
+	private bool 丙丐丁世丟丝丏丙万() { }
 
-	private void 世业丗丐下丐丞丙丏() { }
+	private void 丙世专丂七丄丐且丗() { }
 
-	private void 丙丈丗与丛丞丅上丂() { }
+	internal bool 业丘丛丈七不丈世业(Vector2 不丂万丕上丛丌丝丗) { }
 
-	internal void 丙下丘且丆专丏丕丆() { }
+	private void 丝不丗丐丑七专丁丛(bool 丑三且丗万丕丄丅且) { }
 
-	internal bool 东三丆丌丂下专丌丐() { }
+	private void 丝世丗丂丘东丟东上(专丂不丅丂丄与丄丙 丏丂丄世不丅万丘丝) { }
 
-	internal void 丝业业与丑且丑世丕() { }
+	private void 丞丂世丒丅下丂七与() { }
 
-	private static int 丞丏与且丌上丞业丞() { }
+	private void 丞丂世丒丅下丂七与(丂万丙丟丒丕丒丒丁 丁丘东丞丈丗丟丁上) { }
 
 }

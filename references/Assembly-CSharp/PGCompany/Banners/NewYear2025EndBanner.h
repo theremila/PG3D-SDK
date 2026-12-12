@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_5518f6750c532ca6fc0d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Banners/NewYear2025EndBanner.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"PGCompany.Banners"sv, "class"sv, "NewYear2025EndBanner"sv, "public class NewYear2025EndBanner : BannerWindow, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {"PGCompany.Banners"sv, "class"sv, "NewYear2025EndBanner"sv, "public class NewYear2025EndBanner : BannerWindow, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"PGCompany.Banners.NewYear2025EndBanner"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PGCompany.Banners.NewYear2025EndBanner.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"PGCompany.Banners.NewYear2025EndBanner.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Action<丂下丆业丟且与专丈> <>9__2_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"PGCompany.Banners.NewYear2025EndBanner.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Action<丗丗丒丕丕丑七丁丙> <>9__2_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.Banners.NewYear2025EndBanner.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.Banners.NewYear2025EndBanner.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.Banners.NewYear2025EndBanner.<>c"sv, "method"sv, "一丏丌丞丁上丏专丑"sv, "internal void 一丏丌丞丁上丏专丑(丂下丆业丟且与专丈 fetched) { }"sv, ""sv, 15, -1},
-    {"PGCompany.Banners.NewYear2025EndBanner"sv, "field"sv, "丐丟丕上上东丛三丄"sv, "private static 丂下丆业丟且与专丈 丐丟丕上上东丛三丄; //Field offset: 0x0"sv, "[CanBeNull]"sv, 20, 0},
+    {"PGCompany.Banners.NewYear2025EndBanner.<>c"sv, "method"sv, "万丂业丟且丐丞丐上"sv, "internal void 万丂业丟且丐丞丐上(丗丗丒丕丕丑七丁丙 fetched) { }"sv, ""sv, 15, -1},
+    {"PGCompany.Banners.NewYear2025EndBanner"sv, "field"sv, "丒东丆且不丆不丟丞"sv, "private static 丗丗丒丕丕丑七丁丙 丒东丆且不丆不丟丞; //Field offset: 0x0"sv, "[CanBeNull]"sv, 20, 0},
     {"PGCompany.Banners.NewYear2025EndBanner"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 22, 416},
     {"PGCompany.Banners.NewYear2025EndBanner"sv, "method"sv, "NewYear2025EndBanner"sv, "public NewYear2025EndBanner() { }"sv, ""sv, 24, -1},
     {"PGCompany.Banners.NewYear2025EndBanner"sv, "method"sv, "GetCanShow"sv, "public static bool GetCanShow() { }"sv, ""sv, 26, -1},

@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"EggDropView"sv, "field"sv, "iconsChanced"sv, "private List<UITexture> iconsChanced; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"EggDropView"sv, "field"sv, "_widgetLayoutGuaranted"sv, "private WidgetLayout _widgetLayoutGuaranted; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"EggDropView"sv, "field"sv, "_widgetLayoutChanced"sv, "private WidgetLayout _widgetLayoutChanced; //Field offset: 0x88"sv, "[SerializeField]"sv, 20, 136},
-    {"EggDropView"sv, "field"sv, "丏三下丗丅丁丂丌丙"sv, "private 丈东且与上丕丅丟丄 丏三下丗丅丁丂丌丙; //Field offset: 0x90"sv, ""sv, 21, 144},
+    {"EggDropView"sv, "field"sv, "丁东丂东丘丄世一丞"sv, "private 世丘下丅不丗丂丗丌 丁东丂东丘丄世一丞; //Field offset: 0x90"sv, ""sv, 21, 144},
     {"EggDropView"sv, "method"sv, "EggDropView"sv, "public EggDropView() { }"sv, ""sv, 23, -1},
-    {"EggDropView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 25, -1},
-    {"EggDropView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝) { }"sv, ""sv, 27, -1},
+    {"EggDropView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 25, -1},
+    {"EggDropView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗) { }"sv, ""sv, 27, -1},
 }};
 }

@@ -20,10 +20,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"DialogBannerView"sv, "field"sv, "rectsToUpdate"sv, "private List<UIRect> rectsToUpdate; //Field offset: 0x90"sv, "[SerializeField]"sv, 22, 144},
     {"DialogBannerView"sv, "field"sv, "layouts"sv, "private List<WidgetLayout> layouts; //Field offset: 0x98"sv, "[SerializeField]"sv, 24, 152},
     {"DialogBannerView"sv, "field"sv, "viewGroups"sv, "private List<ViewGroup> viewGroups; //Field offset: 0xA0"sv, "[SerializeField]"sv, 26, 160},
-    {"DialogBannerView"sv, "field"sv, "上丐七七三业上与万"sv, "private DialogBannerViewData 上丐七七三业上与万; //Field offset: 0xA8"sv, ""sv, 27, 168},
+    {"DialogBannerView"sv, "field"sv, "丛丐丐业丝丑丘丌丆"sv, "private DialogBannerViewData 丛丐丐业丝丑丘丌丆; //Field offset: 0xA8"sv, ""sv, 27, 168},
     {"DialogBannerView"sv, "method"sv, "DialogBannerView"sv, "public DialogBannerView() { }"sv, ""sv, 29, -1},
     {"DialogBannerView"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 31, -1},
-    {"DialogBannerView"sv, "method"sv, "Show"sv, "public void Show(DialogBannerViewData 丗丛丈七丘与万丙丘) { }"sv, ""sv, 33, -1},
+    {"DialogBannerView"sv, "method"sv, "Show"sv, "public void Show(DialogBannerViewData 下丌丆丟七丏万丙丁) { }"sv, ""sv, 33, -1},
     {"DialogBannerView"sv, "method"sv, "U_Cancel"sv, "public void U_Cancel() { }"sv, ""sv, 35, -1},
     {"DialogBannerView"sv, "method"sv, "U_Ok"sv, "public void U_Ok() { }"sv, ""sv, 37, -1},
 }};

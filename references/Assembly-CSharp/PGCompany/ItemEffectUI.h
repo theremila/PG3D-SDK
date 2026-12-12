@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.ItemEffectUI"sv, "field"sv, "_nameLabel"sv, "private UILabel _nameLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.ItemEffectUI"sv, "field"sv, "_icon"sv, "private UISprite _icon; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.ItemEffectUI"sv, "method"sv, "ItemEffectUI"sv, "public ItemEffectUI() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ItemEffectUI"sv, "method"sv, "不与丛丝丈下万丝且"sv, "internal void 不与丛丝丈下万丝且(string 三上上丒东丘丝一丅) { }"sv, ""sv, 12, -1},
-    {"PGCompany.ItemEffectUI"sv, "method"sv, "不与丛丝丈下万丝且"sv, "internal void 不与丛丝丈下万丝且(不上丗丞七丟丛万丄 丘丄且丌丁丐丝丂丅) { }"sv, ""sv, 14, -1},
+    {"PGCompany.ItemEffectUI"sv, "method"sv, "世丞东丟不下东丛丁"sv, "internal void 世丞东丟不下东丛丁(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 12, -1},
+    {"PGCompany.ItemEffectUI"sv, "method"sv, "世丞东丟不下东丛丁"sv, "internal void 世丞东丟不下东丛丁(丑不七丐万三业七丟 七不与丅丛丌下东三) { }"sv, ""sv, 14, -1},
 }};
 }

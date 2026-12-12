@@ -3,23 +3,23 @@
 internal sealed class PauseGUIController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static PauseGUIController <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
+	private static PauseGUIController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
 	public static Action OnUnpause; //Field offset: 0x8
 	[SerializeField]
 	private UIGrid _buttonsGrid; //Field offset: 0x20
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x28
-	private UIPanel 世丌丂丂东专一下与; //Field offset: 0x30
-	private float 丝丁业丅专丒丂丑丗; //Field offset: 0x38
-	private 丙丏丞丄丝丅丗下丑<PauseNGUIController> 东丘丙丈丘丘丏丘东; //Field offset: 0x40
-	private bool 丈丆丆丛丄丐丒与且; //Field offset: 0x48
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x28
+	private UIPanel 不丈专世丝与东东三; //Field offset: 0x30
+	private float 东丕专丝丟世丒丏不; //Field offset: 0x38
+	private 丙万世丗丁专东东丗<PauseNGUIController> 万世七丙丞丆专丆丙; //Field offset: 0x40
+	private bool 丘丞丑且东世丐丛世; //Field offset: 0x48
 	[SerializeField]
 	private Transform _battlePassHolder; //Field offset: 0x50
 	[SerializeField]
 	private Transform _pixelPassHolder; //Field offset: 0x58
 	[SerializeField]
 	private Transform _clanWarV2Holder; //Field offset: 0x60
-	private PixelPassTasksInGameUI 丁七不七丑丗且丐丟; //Field offset: 0x68
-	private ClanWarV2ViewPanel 丘丈且上世一世丙丘; //Field offset: 0x70
+	private PixelPassTasksInGameUI 丕且丕丐丙丒下丘丒; //Field offset: 0x68
+	private ClanWarV2ViewPanel 一丁丟七世丞万丆丑; //Field offset: 0x70
 	[SerializeField]
 	private GameObject customPrivateGameInfo; //Field offset: 0x78
 	[SerializeField]
@@ -27,9 +27,9 @@ internal sealed class PauseGUIController : MonoBehaviour
 	[SerializeField]
 	private UILabel roomNameLabel; //Field offset: 0x88
 	[CanBeNull]
-	private FreePlayTasksViewWindow 丕七上丒丛不且丐丆; //Field offset: 0x90
-	private UIPanel 三丗东七丏三专丏丂; //Field offset: 0x98
-	private float 丘东三世东丙七丁七; //Field offset: 0xA0
+	private FreePlayTasksViewWindow 丁丄丂丌丞丐上丒业; //Field offset: 0x90
+	private UIPanel 丒东丘丗丏丝丆丛丘; //Field offset: 0x98
+	private float 与丌世丘丑丙丛丂丝; //Field offset: 0xA0
 	[SerializeField]
 	private UIButton _btnResume; //Field offset: 0xA8
 	[SerializeField]
@@ -56,22 +56,22 @@ internal sealed class PauseGUIController : MonoBehaviour
 	[SerializeField]
 	private UIButton _btnTasks; //Field offset: 0x100
 
-	private bool 丈万专丆三且东丙丌
-	{
-		private get { } //Length: 304
-	}
-
-	private UIPanel 丈上丙丑七丄世丒丗
+	private UIPanel 丈丑丗业下与丂东一
 	{
 		private get { } //Length: 284
 	}
 
-	public bool 丌不上七丌丐丂不万
+	internal UIButton 丌丛下下丁一丒业丄
+	{
+		internal get { } //Length: 8
+	}
+
+	public bool 丏丅万丒丛一丝与世
 	{
 		 get { } //Length: 35
 	}
 
-	internal static PauseGUIController 丒丘丆丒丟丕万东东
+	internal static PauseGUIController 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -79,14 +79,14 @@ internal sealed class PauseGUIController : MonoBehaviour
 		private set { } //Length: 81
 	}
 
-	public PauseNGUIController 专丙丆丛丙丐丄丐丗
+	private bool 世丂丁丂万丞丒丛丙
 	{
-		 get { } //Length: 273
+		private get { } //Length: 304
 	}
 
-	internal UIButton 业丕七丛万丟丌丙丆
+	public PauseNGUIController 东丂下三丌丁丁丘丕
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 273
 	}
 
 	public PauseGUIController() { }
@@ -111,71 +111,71 @@ internal sealed class PauseGUIController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丐丆丁下丈丞世一() { }
+	[CompilerGenerated]
+	private void 丁业丟万七丕丕丏丝(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丁且且丟东丏丕业丝() { }
+	private void 丂丂世丟不专业丝丑() { }
 
-	private void 丁丛专专丆且丕世三() { }
+	private void 丂且下丅丒且三丘丒() { }
+
+	private void 七丄丒七不七丐不专() { }
 
 	[CompilerGenerated]
-	private void 丂且上专丝丟与丝东(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丄丅丙丛丈一丟丕东(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丂丛万万丈业世丗专() { }
+	private void 丈不丆不丑东不丕丁() { }
 
-	private void 七丆丙三东专丞丕丛() { }
-
-	private void 万下丁丏丐专丁丗丕(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private UIPanel 丈丘丕丄丑丒东丄丛() { }
+	private void 三丏丞丘与不万丌丁() { }
 
 	[CompilerGenerated]
-	private void 三丅万丘丟万丘万丞(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 上丑丙丈丒七丈丐丅(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 三丒世且丂丂丑丟世() { }
+	private void 下不丈丟万世丅世丌() { }
 
-	private bool 下不丌丌万丄丅与世() { }
-
-	private void 与丏丄丈东丕丆丈专() { }
-
-	private void 丏丅丈万一七且丙东() { }
-
-	private void 丐丒丈且丄丙丐上丘() { }
+	private void 下世丐丅丌丞丒世丁() { }
 
 	[CompilerGenerated]
-	private void 丐丕丁七丂不丐世丛(object 丂且一丙丅丄丆丕下, EventArgs 丗丈丅丛丛丙丒丆与) { }
+	internal static PauseGUIController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	internal static PauseGUIController 丑下与丕一丈丅丁丛() { }
+	private static void 丌且丏丗且丞丐丟东(PauseGUIController 丞丟丙丅下万丒丙七) { }
+
+	private bool 不丗万业丗世丅东不() { }
+
+	private void 与丞丕丒七丏丑丝丄(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丏专一与丌三丝丗丕() { }
+
+	private UIPanel 丐专丌丟下丛丟丄丐() { }
+
+	private void 专丌七丟丙业丟丞丏() { }
+
+	private void 专东一世丛丗丏丝且() { }
 
 	[CompilerGenerated]
-	private void 丒丅丅丐丅世丅专丟(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 专丅丅万丙三且丆且() { }
+	private void 丗丈丌上丙七一七与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	private void 丗万专丛七七丛业丅(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丗丟丛丘丄且且七丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 且专不丁丈丐丌三下() { }
+
+	private void 且业丗丏丁丕丝丏且() { }
+
+	private void 世世万专东专丄丘丟() { }
+
+	private void 世业丟丆丌不业不丒(bool 三丂丆丐丌丛东丆与) { }
+
+	private void 丘与专下世丕丗丈业() { }
+
+	internal UIButton 业丏丂丝丐丏丝丞世() { }
+
+	private bool 东上丙专万丈一且丈() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(PauseGUIController 丞丟丟上七丗不下丐) { }
-
-	private void 且万万七丘丈丗丒丏() { }
+	private void 东丞丂丞七丏三丞丏(object 丑丝东不且丂七且丞, EventArgs 丁上一与一业丑丗不) { }
 
 	[CompilerGenerated]
-	private void 世丄与丏丏丝丄丄丄(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 世丛一世丑丈丄东丛() { }
-
-	private bool 丙七业下万丐丌丘丏() { }
-
-	private void 丙丌丁丒丄下专丑下(bool 丑丏丝业丈丂一丙上) { }
-
-	internal UIButton 丙专且下丏丈丗东丗() { }
-
-	private void 丛下三且世业业丏丆() { }
-
-	[CompilerGenerated]
-	private void 丞丛与丑上下丏丘丟(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 丟丗不丈上丕与丁丁() { }
+	private void 丝丞一万下丘丆丐万(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.GiftLobbyHeader"sv, "method"sv, "GiftLobbyHeader"sv, "public GiftLobbyHeader() { }"sv, ""sv, 20, -1},
     {"Rilisoft.GiftLobbyHeader"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"Rilisoft.GiftLobbyHeader"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 24, -1},
-    {"Rilisoft.GiftLobbyHeader"sv, "method"sv, "丏丗丄丌一三一丏丘"sv, "private void 丏丗丄丌一三一丏丘() { }"sv, ""sv, 26, -1},
+    {"Rilisoft.GiftLobbyHeader"sv, "method"sv, "丅下丝下丙丒丅丙丛"sv, "private void 丅下丝下丙丒丅丙丛() { }"sv, ""sv, 26, -1},
 }};
 }

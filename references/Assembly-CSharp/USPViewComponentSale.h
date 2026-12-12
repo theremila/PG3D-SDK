@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"USPViewComponentSale"sv, "field"sv, "textAndDiscountLabelv2"sv, "private UILabel textAndDiscountLabelv2; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
     {"USPViewComponentSale"sv, "field"sv, "widgetLayouts"sv, "private List<WidgetLayout> widgetLayouts; //Field offset: 0x78"sv, "[SerializeField]"sv, 14, 120},
     {"USPViewComponentSale"sv, "method"sv, "USPViewComponentSale"sv, "public USPViewComponentSale() { }"sv, ""sv, 16, -1},
-    {"USPViewComponentSale"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 18, -1},
+    {"USPViewComponentSale"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 18, -1},
 }};
 }

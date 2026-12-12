@@ -17,41 +17,32 @@ internal class AuthSceneController : MonoBehaviour
 
 		public <>c() { }
 
-		internal string 丂丞上丕丐丕丏且丞(KeyValuePair<String, Object> x) { }
+		internal long 丁丏丌丞丂丑丆丑丟() { }
 
-		internal object 三与三丏丒业三丗丞(KeyValuePair<String, Object> y) { }
+		internal string 丁丒且三七专下丑丘(KeyValuePair<String, Object> x) { }
 
-		internal object 丌七丁专丄且丈丆业(KeyValuePair<String, Object> y) { }
+		internal string 丒业与一且专丗专不(KeyValuePair<String, Object> x) { }
 
-		internal void 丑七七丟东七东丗丅(string subscriber, Exception ex) { }
+		internal void 丗世丘东丌不丅专丅(string subscriber, Exception ex) { }
 
-		internal string 丑丅丘丌七丈业专三(KeyValuePair<String, Object> x) { }
+		internal void 丕丁丌业一专丞丘丞(string subscriber, long ms) { }
 
-		internal long 丙丆七丘丘万上丒万() { }
+		internal object 世丈丞且专丑万丗世(KeyValuePair<String, Object> y) { }
 
-		internal bool 东业丂专一世世丑丑() { }
+		internal object 世丞丝上丞丄丗丛世(KeyValuePair<String, Object> y) { }
 
-		internal void 丝世一东专丁世下丒(string subscriber, long ms) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈业丞丈与丞丗一丌
-	{
-		public bool authFinished; //Field offset: 0x10
-
-		public 丈业丞丈与丞丗一丌() { }
-
-		internal void 丌东不东丗丝上世一() { }
+		internal bool 东丒丌丕丂丑丛东丙() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上一丘丕东世丌丏丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丑东丆丑丏丌丞上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public Action callback; //Field offset: 0x20
+		public AuthSceneController <>4__this; //Field offset: 0x20
+		private float <waitStartTime>5__2; //Field offset: 0x28
+		private IEnumerator<HashSet`1<String>> <getServerSlotsListCoroutine>5__3; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -66,7 +57,7 @@ internal class AuthSceneController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上一丘丕东世丌丏丂(int <>1__state) { }
+		public 丂丑东丆丑丏丌丞上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -85,7 +76,7 @@ internal class AuthSceneController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丈丕下丞一丟丛丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅业丂与丙不丐丏丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -107,7 +98,7 @@ internal class AuthSceneController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丈丕下丞一丟丛丑(int <>1__state) { }
+		public 丅业丂与丙不丐丏丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -126,7 +117,52 @@ internal class AuthSceneController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 专不东丗丟丗丆不丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三下丕丆世与下一上 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public AuthSceneController <>4__this; //Field offset: 0x20
+		public ProgressChoise choiseType; //Field offset: 0x28
+		public Action onLocalChosen; //Field offset: 0x30
+		public Action onRemoteChosen; //Field offset: 0x38
+		private Task<Dictionary`2<String, Object>> <task>5__2; //Field offset: 0x40
+		private Dictionary<String, Object> <localSocialProgress>5__3; //Field offset: 0x48
+		private 丁万丙七东不丑丄丑 <bindedCharacter>5__4; //Field offset: 0x50
+		private Dictionary<String, Object> <serverSocialProgress>5__5; //Field offset: 0x58
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 三下丕丆世与下一上(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌下上业上丅七丐丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -145,7 +181,7 @@ internal class AuthSceneController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专不东丗丟丗丆不丒(int <>1__state) { }
+		public 丌下上业上丅七丐丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -164,7 +200,56 @@ internal class AuthSceneController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗七丙万丆万丙业丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不上且丁丐丑一丁丛
+	{
+		public bool authFinished; //Field offset: 0x10
+
+		public 不上且丁丐丑一丁丛() { }
+
+		internal void 一丗万丐丑七与专专() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 与丏不丁丁丙七不丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public AuthSceneController <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 与丏不丁丁丙七不丐(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丏丛丘丐丈专七下丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private object <>2__current; //Field offset: 0x0
@@ -185,7 +270,7 @@ internal class AuthSceneController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗七丙万丆万丙业丘(int <>1__state) { }
+		public 丏丛丘丐丈专七下丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -204,7 +289,121 @@ internal class AuthSceneController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗三且三丅一七业丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丁丛丛专丑万万丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public Action callback; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 专丁丛丛专丑万万丕(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丕丟丏且丏丏丘丝业 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public AuthSceneController <>4__this; //Field offset: 0x20
+		private IEnumerator<ValueTuple`2<Single, 丗一丏业世业丌丕丘>> <progressSynchonizationCoroutine>5__2; //Field offset: 0x28
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丕丟丏且丏丏丘丝业(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘丑丑丏专下丐丅万 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丘丑丑丏专下丐丅万(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 业丛丞丐且丄丆丂与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -223,7 +422,7 @@ internal class AuthSceneController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗三且三丅一七业丝(int <>1__state) { }
+		public 业丛丞丐且丄丆丂与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -242,11 +441,11 @@ internal class AuthSceneController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丄万丅丐丘丘下丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丑丕丑丑丛丟专万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		private 丈业丞丈与丞丗一丌 <>8__1; //Field offset: 0x20
+		private 不上且丁丐丑一丁丛 <>8__1; //Field offset: 0x20
 		private float <waitStartTime>5__2; //Field offset: 0x28
 		private Action <onAuthFinished>5__3; //Field offset: 0x30
 
@@ -263,7 +462,7 @@ internal class AuthSceneController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丄万丅丐丘丘下丌(int <>1__state) { }
+		public 丝丑丕丑丑丛丟专万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -279,267 +478,52 @@ internal class AuthSceneController : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世且三丝丆丌丟万世 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public AuthSceneController <>4__this; //Field offset: 0x20
-		private IEnumerator<ValueTuple`2<Single, 丟丐专三丑丄不上且>> <progressSynchonizationCoroutine>5__2; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世且三丝丆丌丟万世(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
+	private static bool <世丅丙丝一丞丐丗丐>k__BackingField; //Field offset: 0x0
+	internal const long 与丌丙丘丟丁丐丛东; //Field offset: 0x0
 	[CompilerGenerated]
-	private sealed class 丘三上三丒丝上丕丛 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public AuthSceneController <>4__this; //Field offset: 0x20
-		public ProgressChoise choiseType; //Field offset: 0x28
-		public Action onLocalChosen; //Field offset: 0x30
-		public Action onRemoteChosen; //Field offset: 0x38
-		private Task<Dictionary`2<String, Object>> <task>5__2; //Field offset: 0x40
-		private Dictionary<String, Object> <localSocialProgress>5__3; //Field offset: 0x48
-		private 三丌丒丐与丏七丛丄 <bindedCharacter>5__4; //Field offset: 0x50
-		private Dictionary<String, Object> <serverSocialProgress>5__5; //Field offset: 0x58
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丘三上三丒丝上丕丛(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
+	private static bool <且丄丄万丐万七丗上>k__BackingField; //Field offset: 0x1
 	[CompilerGenerated]
-	private sealed class 丘丕丛丂丄丟业丁业 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public AuthSceneController <>4__this; //Field offset: 0x20
-		private float <waitStartTime>5__2; //Field offset: 0x28
-		private IEnumerator<HashSet`1<String>> <getServerSlotsListCoroutine>5__3; //Field offset: 0x30
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丘丕丛丂丄丟业丁业(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
+	private static AuthSceneController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private sealed class 丙下丒丕丅丙丄一丝 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public AuthSceneController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丙下丒丕丅丙丄一丝(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
+	private static AuthSceneState <丑丂丘丛三丐丘丄不>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private sealed class 丙丛丐七东东丌七不 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丙丛丐七东东丌七不(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
+	private static bool <丙且丈一丛丕丘丙专>k__BackingField; //Field offset: 0x14
 	[CompilerGenerated]
-	private static bool <下丌与丝丁三丟丗丈>k__BackingField; //Field offset: 0x0
-	internal const long 下万不东丞丞且丒丈; //Field offset: 0x0
+	private static bool <丄丒专丝专丅丑下下>k__BackingField; //Field offset: 0x15
 	[CompilerGenerated]
-	private static bool <三丟专东万丙东丌丞>k__BackingField; //Field offset: 0x1
+	private static bool <一丙丏万专专东与丅>k__BackingField; //Field offset: 0x16
 	[CompilerGenerated]
-	private static AuthSceneController <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x8
+	private static bool <丈丝万丗上一丄下业>k__BackingField; //Field offset: 0x17
 	[CompilerGenerated]
-	private static AuthSceneState <丏专丙丙丅世丌专丂>k__BackingField; //Field offset: 0x10
+	private static bool <一丈三丞与东上与丐>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private static bool <丅一下丂丘丟丞且东>k__BackingField; //Field offset: 0x14
+	private static bool <丂业丙且丑丗丏一丐>k__BackingField; //Field offset: 0x19
 	[CompilerGenerated]
-	private static bool <丄不一业丕上丂丗下>k__BackingField; //Field offset: 0x15
+	private static Action 丕丁丂业业三丕丅丘; //Field offset: 0x20
 	[CompilerGenerated]
-	private static bool <三丟三丐与东一丅丆>k__BackingField; //Field offset: 0x16
+	private static Action 丛丗丄丂丗丒丌丈与; //Field offset: 0x28
 	[CompilerGenerated]
-	private static bool <丆万丈丐丏丝丟丅七>k__BackingField; //Field offset: 0x17
+	private static Action 东与丕三丆丅丐丅一; //Field offset: 0x30
+	internal static Func<Int64> 丏丂一丅丗丑丌七丘; //Field offset: 0x38
+	internal static Action<String, Int64> 世丛丕丌丄下丌丅万; //Field offset: 0x40
 	[CompilerGenerated]
-	private static bool <丕丂万丌丆丞七丅丆>k__BackingField; //Field offset: 0x18
+	private static Action 丂专丅丟一不不丗业; //Field offset: 0x48
 	[CompilerGenerated]
-	private static bool <东世丞且丄丕丑且丁>k__BackingField; //Field offset: 0x19
-	[CompilerGenerated]
-	private static Action 一丂专丆丂业丐丅不; //Field offset: 0x20
-	[CompilerGenerated]
-	private static Action 丛丗丌丘丌丄丂世丙; //Field offset: 0x28
-	[CompilerGenerated]
-	private static Action 丄与丅世丌丅专七丂; //Field offset: 0x30
-	internal static Func<Int64> 丛丘万丐下三丆东丕; //Field offset: 0x38
-	internal static Action<String, Int64> 丘万丆丘丝业丟与丞; //Field offset: 0x40
-	[CompilerGenerated]
-	private static Action 丄东东丐世丆丏丌不; //Field offset: 0x48
-	[CompilerGenerated]
-	private AuthSceneLoginGui <丞且丕世世万丛万丞>k__BackingField; //Field offset: 0x20
+	private AuthSceneLoginGui <丘丛丈丁业丆一上丝>k__BackingField; //Field offset: 0x20
 	[SerializeField]
 	private AuthInterfaceController _authInterface; //Field offset: 0x28
-	private Action 与丄丛丕上丏丂丐东; //Field offset: 0x30
-	private Action 丝丛不不丂下丟三业; //Field offset: 0x38
-	private Action 丙丁丒丅丅东丅丞丂; //Field offset: 0x40
-	private bool 七丛丗丝丘七丑世丏; //Field offset: 0x48
+	private Action 丗七丐丙丟三丒丁一; //Field offset: 0x30
+	private Action 丑丙丞丐七丂丘丈专; //Field offset: 0x38
+	private Action 与丑一丗丏且丑丌且; //Field offset: 0x40
+	private bool 丅丑丘万丆丞丁丕丆; //Field offset: 0x48
 	public BankBannersHolder bannersHolder; //Field offset: 0x50
 
-	internal static event Action 一丂专丆丂业丐丅不
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 242
-		[CompilerGenerated]
-		internal remove { } //Length: 242
-	}
-
-	internal static event Action 丄与丅世丌丅专七丂
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 242
-		[CompilerGenerated]
-		internal remove { } //Length: 242
-	}
-
-	public static event Action 丄东东丐世丆丏丌不
+	public static event Action 丂专丅丟一不不丗业
 	{
 		[CompilerGenerated]
 		 add { } //Length: 242
@@ -547,7 +531,7 @@ internal class AuthSceneController : MonoBehaviour
 		 remove { } //Length: 242
 	}
 
-	internal static event Action 丛丗丌丘丌丄丂世丙
+	internal static event Action 丕丁丂业业三丕丅丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -555,39 +539,23 @@ internal class AuthSceneController : MonoBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal static bool 七丂专丕丕七丐丒一
+	internal static event Action 丛丗丄丂丗丒丌丈与
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		internal add { } //Length: 242
 		[CompilerGenerated]
-		internal set { } //Length: 83
+		internal remove { } //Length: 242
 	}
 
-	private static bool 丄万不丏丅丈丁丝丗
+	internal static event Action 东与丕三丆丅丐丅一
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		internal add { } //Length: 242
 		[CompilerGenerated]
-		private set { } //Length: 84
+		internal remove { } //Length: 242
 	}
 
-	internal static bool 万丕上不三一不丑丌
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 79
-		[CompilerGenerated]
-		private set { } //Length: 84
-	}
-
-	private static bool 三万下丘世丂丁丙与
-	{
-		[CompilerGenerated]
-		private get { } //Length: 79
-		[CompilerGenerated]
-		private set { } //Length: 84
-	}
-
-	internal static bool 上万丝丄丐一丙丄丏
+	internal static bool 一丏丂丈丘一丌下丒
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -595,15 +563,7 @@ internal class AuthSceneController : MonoBehaviour
 		private set { } //Length: 84
 	}
 
-	internal static AuthSceneState 丌三丞世丂丈不丌专
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 78
-		[CompilerGenerated]
-		internal set { } //Length: 83
-	}
-
-	internal static bool 与丟丒与丘丒且丞丈
+	internal static bool 丂丆一丝东世丏丒专
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -611,15 +571,52 @@ internal class AuthSceneController : MonoBehaviour
 		internal set { } //Length: 84
 	}
 
-	internal AuthSceneLoginGui 丑丆丅万且上丘三丝
+	internal static bool 丆专与丒丛专与丒丈
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		internal get { } //Length: 79
 		[CompilerGenerated]
-		private set { } //Length: 13
+		internal set { } //Length: 84
 	}
 
-	internal static AuthSceneController 丒丘丆丒丟丕万东东
+	private static bool 丈万丟丅丝丌与丘丁
+	{
+		[CompilerGenerated]
+		private get { } //Length: 79
+		[CompilerGenerated]
+		private set { } //Length: 84
+	}
+
+	internal static bool 丈丟丌一丞丁世七下
+	{
+		internal get { } //Length: 128
+	}
+
+	internal static bool 上丑丛一东东丟丞丌
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 78
+		[CompilerGenerated]
+		internal set { } //Length: 83
+	}
+
+	internal static bool 与不下与不丟丕丆丝
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 79
+		[CompilerGenerated]
+		internal set { } //Length: 84
+	}
+
+	internal static AuthSceneState 丏丏丁不下专且丆东
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 78
+		[CompilerGenerated]
+		internal set { } //Length: 83
+	}
+
+	internal static AuthSceneController 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -627,30 +624,33 @@ internal class AuthSceneController : MonoBehaviour
 		private set { } //Length: 110
 	}
 
-	internal static bool 丕丆专丏且丑丗丞丑
+	internal AuthSceneLoginGui 丒万丙丝丁丟一东上
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	internal static bool 丕一且下三世丑上三
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
 		[CompilerGenerated]
-		internal set { } //Length: 84
+		private set { } //Length: 84
 	}
 
-	internal static bool 丛丘万世丑丘丏丘丄
-	{
-		internal get { } //Length: 128
-	}
-
-	internal static bool 丝丁一且下丝丐丒业
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 79
-		[CompilerGenerated]
-		internal set { } //Length: 84
-	}
-
-	internal AuthInterfaceController 丝丏世一丛世丐丐丒
+	internal AuthInterfaceController 丕东丁七世丟丛七丄
 	{
 		internal get { } //Length: 5
+	}
+
+	private static bool 世丂丙不丁丏三万丘
+	{
+		[CompilerGenerated]
+		private get { } //Length: 79
+		[CompilerGenerated]
+		private set { } //Length: 84
 	}
 
 	private static AuthSceneController() { }
@@ -658,7 +658,7 @@ internal class AuthSceneController : MonoBehaviour
 	public AuthSceneController() { }
 
 	[CompilerGenerated]
-	public static void add_OnStartAuthorization(Action 丞丟丟上七丗不下丐) { }
+	public static void add_OnStartAuthorization(Action 丞丟丙丅下万丒丙七) { }
 
 	private void Awake() { }
 
@@ -666,229 +666,229 @@ internal class AuthSceneController : MonoBehaviour
 
 	public void NoNetworkConnection() { }
 
-	private void OnApplicationPause(bool 且丞且丄丂东一且丏) { }
+	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
 
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public static void remove_OnStartAuthorization(Action 丞丟丟上七丗不下丐) { }
+	public static void remove_OnStartAuthorization(Action 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 一丑丟丙三丏世丏丘(Action 丞丟丟上七丗不下丐) { }
+	private void 一七丏丅丞丛不业七(七丞丅丘丅丝一七丗 丈丞三且且丅东七丟) { }
 
-	private void 一丝丗不万丕丗丘丌(丘丏丈丟丕丕丂一专 丙丛丟万上丗丛丗丒) { }
+	private void 一丆丐丗三万万丘万() { }
 
-	private void 丁不丐丝丟丝丐丞丅() { }
+	private void 丁丆丏丏丙丗丆丅东() { }
 
-	[IteratorStateMachine(typeof(世且三丝丆丌丟万世))]
-	private IEnumerator 丂丅且万且丅丏一不() { }
+	[IteratorStateMachine(typeof(丌下上业上丅七丐丘))]
+	private IEnumerator 丁丘丁且丝上丆丌且() { }
 
-	private void 丂丟丛丈专专丁丕丈() { }
-
-	[CompilerGenerated]
-	private void 丄丄且不丂丛丝丒一() { }
-
-	private void 丄丌世东下丙丘丅丏() { }
-
-	private void 丅丄丗丝丑丁丕丈丛() { }
+	private void 丁丛丅丏东丙丟且七() { }
 
 	[CompilerGenerated]
-	internal static void 丅丅丆三丟丁业上丛(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丅丒丑丞丘与不专不() { }
-
-	private bool 丅丗下丆且丘东丈专(Action 业且丏不丐丙丅与万) { }
-
-	[IteratorStateMachine(typeof(丘丕丛丂丄丟业丁业))]
-	private IEnumerator 丅且丌丝丝丞丞丞丁() { }
-
-	private void 丅东丁三丆七丞三丌() { }
-
-	[IteratorStateMachine(typeof(丗三且三丅一七业丝))]
-	private IEnumerator 丅丟丄下丕丘三丟丙() { }
+	internal static bool 丂与丈七与丗一且丝() { }
 
 	[CompilerGenerated]
-	private static void 丆丅丛丌业丟世丐丞(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丂丐上丟丟丐丐三丂(bool 丞丟丙丅下万丒丙七) { }
+
+	private void 丂丗丟丘丗丟丄丆万() { }
+
+	private void 七一且下丁丕丑丒专() { }
+
+	[IteratorStateMachine(typeof(丘丑丑丏专下丐丅万))]
+	private IEnumerator 丄丏丞丐一丘丈业丘() { }
+
+	private void 丅丅丏丒上丗丞丏丆() { }
+
+	private void 丅丏业上丌七丆丞上(AuthSceneState 丒丕三丗七且丑丄且) { }
 
 	[CompilerGenerated]
-	internal AuthSceneLoginGui 丆丆丝与东丁丐与七() { }
+	internal static void 丆丗不七丞且丗丛丟(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丆与与丕与丑丆七丗(AuthSceneLoginGui 丞丟丟上七丗不下丐) { }
-
-	private void 丆丘丏不丂业丅东丐() { }
-
-	private void 丆丙丁丂丛世一业丅(string 丘丗丟丗与丆上专且) { }
+	private static void 丆业上丏丈丂丏丙丟(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丆丝丄丈丙丄世丅丙(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丆丝与东且丁丝丅不(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丆丞世且丅丂丌东丂(Action 丞丟丟上七丗不下丐) { }
+	internal static bool 万丄丏业且丅丏丗专() { }
 
-	private void 万下丑丌丁丅七业七() { }
-
-	private void 万且七三丁丐且一丑() { }
-
-	[CompilerGenerated]
-	private static void 丈一丗丛丌专三下丂(bool 丞丟丟上七丗不下丐) { }
-
-	private void 丈万万上丂三丒丙七() { }
+	[IteratorStateMachine(typeof(丝丑丕丑丑丛丟专万))]
+	private IEnumerator 万三丒丁丕一与三丆() { }
 
 	[CompilerGenerated]
-	internal static bool 丈与丝一一丛丕丛丘() { }
+	internal static void 万不专丏三丈一丕丅(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丈丗上专丏丟丐业七() { }
-
-	[IteratorStateMachine(typeof(丘三上三丒丝上丕丛))]
-	private IEnumerator 丈丙世丁万丙三丁不(ProgressChoise 丂东丛世与丑丙丝万, Action 丅专三丟且丞丆下一, Action 丂丈七丏丕七丒丘万) { }
+	[IteratorStateMachine(typeof(专丁丛丛专丑万万丕))]
+	private IEnumerator 万丛一丗一丆丘业丞(Action 东七下丆且丗东丏丞) { }
 
 	[CompilerGenerated]
-	private static bool 丈丟丒丆丏丛丘丆丗() { }
-
-	internal static bool 三丄丂丘丅丞专丐业() { }
+	internal static void 万丝丝丘丙丙丛丅世(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private static bool 三丌丄七与丟丒丄丐() { }
+	private void 丈丑业丏丙万丞丑业() { }
 
-	private void 上丌一丂且丆丆不上() { }
+	private void 丈丗丘丗与丞丌丗丞() { }
 
-	[CompilerGenerated]
-	private void 上不丂丗丂一丛丆上() { }
-
-	[IteratorStateMachine(typeof(且丄万丅丐丘丘下丌))]
-	private IEnumerator 上业丁丌丈丆丗丁万() { }
-
-	[IteratorStateMachine(typeof(丗七丙万丆万丙业丘))]
-	private IEnumerator 下且丛丄东七丅东丕(Task<T> 一专丂丏丝丞与不丐, Action 丅专三丟且丞丆下一, Action 丂丈七丏丕七丒丘万) { }
+	private void 丈业专丞业丈丛不业() { }
 
 	[CompilerGenerated]
-	internal static void 丌丕专三丈丝丕丕丌(Action 丞丟丟上七丗不下丐) { }
+	internal static bool 三三七不且世世七与() { }
+
+	private void 三丌七丄丞丐与丌上() { }
+
+	[IteratorStateMachine(typeof(三下丕丆世与下一上))]
+	private IEnumerator 三丛丏丆丆三且丟下(ProgressChoise 丗丐丟与世丛丞丄丄, Action 且丌丞丁丛丏丆丄丑, Action 一丛丞与一万丄丝丒) { }
+
+	private void 上丆万丙丂不丑业丂() { }
+
+	private void 上下下丝丅不丘丒丈() { }
+
+	[IteratorStateMachine(typeof(与丏不丁丁丙七不丐))]
+	private IEnumerator 上丐丗丂丐上七丐丝() { }
+
+	[IteratorStateMachine(typeof(丂丑东丆丑丏丌丞上))]
+	private IEnumerator 下业丌丙丝一丟丞丕() { }
 
 	[CompilerGenerated]
-	internal static void 丌丝一丂丅且丝丞丙(bool 丞丟丟上七丗不下丐) { }
-
-	private void 不丐丗一丐丂且丄丈(AuthSceneState 丗丁丈丒丕三丗东丅) { }
-
-	[IteratorStateMachine(typeof(上一丘丕东世丌丏丂))]
-	private IEnumerator 不且下丆丅且业上丌(Action 丑一丁丒丈丂丕丛丘) { }
-
-	private void 不且丐丒上丙丅丐丑(ProgressChoise 丂东丛世与丑丙丝万, Action 丅专三丟且丞丆下一, Action 丂丈七丏丕七丒丘万) { }
-
-	private void 不丝万丆丆丐丟东七() { }
+	internal static AuthSceneController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	internal static bool 不丟丙与上丏丁丞东() { }
+	private static void 丌且丏丗且丞丐丟东(AuthSceneController 丞丟丙丅下万丒丙七) { }
 
-	private void 与一丈且丕下业丅丘() { }
+	private void 丌丟不万丟丞业丄丞() { }
 
-	private void 与丌丘上丐世丛丌丒() { }
+	internal AuthInterfaceController 不丁丅专丝丏丅丛丗() { }
 
-	[CompilerGenerated]
-	internal static void 与丑丄且一一丒七丕(bool 丞丟丟上七丗不下丐) { }
-
-	[CompilerGenerated]
-	internal static bool 丏专上丛一不丈下丅() { }
-
-	internal void 丑丈万万世丛丗不丏(string 丏业万丙丝丕丈丙下) { }
+	internal static void 不丁丗丛丙东丆丞丆() { }
 
 	[CompilerGenerated]
-	internal static AuthSceneController 丑下与丕一丈丅丁丛() { }
+	internal static void 丏丅丂丘且丑业专丙(Action 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(专不东丗丟丗丆不丒))]
-	private IEnumerator 丑丏丌东丄世丌下一() { }
-
-	[CompilerGenerated]
-	private static void 丑丟丙丕丄下丑丛一(bool 丞丟丟上七丗不下丐) { }
-
-	private void 丒七东丑丑世丂东丑() { }
-
-	private void 丒下丂丟丝丁丗三专() { }
+	private void 丏上七专丐丅丟丆丙() { }
 
 	[CompilerGenerated]
-	private static void 专丘丈万七丘不丏丙(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丏上丛丞丄东丘丐上() { }
+
+	private void 丏丐丏业三丑丅丐不() { }
+
+	private void 丏丒丙下且一丙丘丐(AuthSceneState 丒丕三丗七且丑丄且) { }
+
+	private void 丏丟丝不不丐丛丄丅() { }
+
+	internal static int 丑丐世上下与东丝丅(Delegate[] 丈三丁丒丙下三下丘, Action<String, Exception> 丙业三丅丅东丕丛丕) { }
+
+	private void 丑东世丈丏专丒丂万() { }
+
+	private void 丒丁三东丂万丘三丒() { }
+
+	private void 丒丂丒丄丕丞七上丑() { }
 
 	[CompilerGenerated]
-	internal static void 丗万三丗不丛世丝一(Action 丞丟丟上七丗不下丐) { }
+	internal static bool 丒万丄下七丑丄丕丒() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(AuthSceneController 丞丟丟上七丗不下丐) { }
+	internal static void 丒三三丈业丙且丌丝(AuthSceneState 丞丟丙丅下万丒丙七) { }
 
-	private static void 且丂丌丄丑不丕一下() { }
+	private void 丒丒丆丄丞丝丈上东() { }
 
-	private void 且下且丘七丈与专七(AuthSceneState 丗丁丈丒丕三丗东丅) { }
-
-	[CompilerGenerated]
-	internal static AuthSceneState 丕丂丒丌丅专丅东业() { }
-
-	private void 丕万专丂一丝下丞丂() { }
-
-	internal static void 丕专丝丐丂上丛丄专() { }
-
-	private void 丕业丐七不万丐丗丂() { }
-
-	private void 丕东世丛专丌丞丗一() { }
-
-	private void 丕丟丁七丞一专丛丁() { }
-
-	[IteratorStateMachine(typeof(专丈丕下丞一丟丛丑))]
-	private IEnumerator 世一丞世丕丕丒世丗() { }
-
-	internal static bool 世丌一且丅三丕万丏() { }
+	private void 专丐业丁丏丁三丏上() { }
 
 	[CompilerGenerated]
-	internal static void 世丏丞不万下三世丄(AuthSceneState 丞丟丟上七丗不下丐) { }
+	internal static AuthSceneState 专业一丄丅丌丑丄丏() { }
 
-	private void 丘丂丗丌与世丌丈七() { }
+	private void 专丞七丂丛世丏下丏(Task<T> 丒丘丙丘丏丒丕丒丐, Action 且丌丞丁丛丏丆丄丑, Action 一丛丞与一万丄丝丒) { }
 
-	[CompilerGenerated]
-	internal static void 丙丂东业丕东与丆丆(Action 丞丟丟上七丗不下丐) { }
+	private static string 丗专丙丌丆丄七丆丁(Delegate 丅且丄丞且丏东不世) { }
 
-	[IteratorStateMachine(typeof(丙下丒丕丅丙丄一丝))]
-	private IEnumerator 丙业丆丕丄三丕丝丅() { }
+	internal static bool 丗丕丙世专丌三丄不() { }
 
-	private void 丙业丟丑七业丙丂上() { }
+	private static void 且丐丕丏不七不世丛() { }
 
-	[CompilerGenerated]
-	internal static bool 丙丞丄不丑丁丌万专() { }
+	[IteratorStateMachine(typeof(丕丟丏且丏丏丘丝业))]
+	private IEnumerator 丕万世丑下丘丐业丙() { }
 
-	private static string 业丅一丒丏丕七下丆(Delegate 丈丕丘丈丂万丗东丅) { }
-
-	internal AuthInterfaceController 业不丈丟专东世丈世() { }
-
-	internal static int 业业世不丕丆不万丁(Delegate[] 丏上丈丄世丄不丅业, Action<String, Exception> 丌丑丑丝与丗丝丗与) { }
-
-	internal static bool 丛上与丂丁丒丅下丙() { }
-
-	private void 东丅丏上丝丝不且丈() { }
-
-	private void 丝丐不丏三与丏丌丌() { }
-
-	[IteratorStateMachine(typeof(丙丛丐七东东丌七不))]
-	private IEnumerator 丝世且不丌丌丘丟丅() { }
-
-	private void 丝丛丁丂业丅下丂丛(Task<T> 一专丂丏丝丞与不丐, Action 丅专三丟且丞丆下一, Action 丂丈七丏丕七丒丘万) { }
+	private void 丕丌东丗一丄与业丈() { }
 
 	[CompilerGenerated]
-	internal static bool 丞万丌下丈丙丗丞上() { }
-
-	private void 丞东丐一丒丑丘丅业() { }
+	internal static void 丕丞丏下且丁丅专丒(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static bool 丟丂丑丝下丅丘丙不() { }
+	private static bool 丕丟专丛丐丁丅丛丙() { }
 
-	private void 丟丄与丞世上与业业() { }
+	internal void 世丂丑丞且丁丈丁世(string 丙丟丆丕丅丐丛七丈) { }
+
+	private bool 世丈上丛且专丘丑丄(Action 丑七业丑丗丆七丏上) { }
 
 	[CompilerGenerated]
-	internal static void 丟上东万丕与东丏不() { }
+	private static void 世专下上与专上丛三(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丟丒业七丑三不丌且(bool 丞丟丟上七丗不下丐) { }
+	internal static bool 丘丁下丛业万丆东丄() { }
 
-	private void 丟丝专世万下一业丝() { }
+	private void 丘丆下丂一万丁丞丒() { }
+
+	[IteratorStateMachine(typeof(丏丛丘丐丈专七下丛))]
+	private IEnumerator 丘下丁一丄丌东丂不(Task<T> 丒丘丙丘丏丒丕丒丐, Action 且丌丞丁丛丏丆丄丑, Action 一丛丞与一万丄丝丒) { }
+
+	[CompilerGenerated]
+	private static bool 丘且丏丒丞与丘不丛() { }
+
+	private void 丙丅世丅丄丗丘丈东(东下三丘丏万丛丝丕 三专丕万一上丗下丞) { }
+
+	private void 丙万丅丑不丅上丟万() { }
+
+	[CompilerGenerated]
+	internal static void 丙万丞东丄三丁丑丁(Action 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal static void 丙下万丑丞业丐三世(bool 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal static bool 业丑丈丌不丗专下东() { }
+
+	[CompilerGenerated]
+	private static void 业丝专世丛与丏丅上(bool 丞丟丙丅下万丒丙七) { }
+
+	[IteratorStateMachine(typeof(丅业丂与丙不丐丏丘))]
+	private IEnumerator 东与丘丈且丑丅下丕() { }
+
+	[IteratorStateMachine(typeof(业丛丞丐且丄丆丂与))]
+	private IEnumerator 东且丒丂七上丈与丐() { }
+
+	private void 东丘丌丙下业与世不() { }
+
+	[CompilerGenerated]
+	internal AuthSceneLoginGui 丝丁且丐且丕下丌丁() { }
+
+	private void 丝下丒丛不丞丆丄丙(string 丁丁且七丞万丆丁丑) { }
+
+	[CompilerGenerated]
+	private static void 丝与丁丙丈丒丕一上(bool 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	private void 丞下丏丟丄三上且世(AuthSceneLoginGui 丞丟丙丅下万丒丙七) { }
+
+	private void 丞丌丗丐专七丟丌丗() { }
+
+	[CompilerGenerated]
+	private void 丞专上不丒丂万丑丝() { }
+
+	internal static bool 丞专专丘丞东丝丑下() { }
+
+	private void 丞丛上丕丗丕万丆东(ProgressChoise 丗丐丟与世丛丞丄丄, Action 且丌丞丁丛丏丆丄丑, Action 一丛丞与一万丄丝丒) { }
+
+	[CompilerGenerated]
+	internal static void 丟丅丕一丏丑上丐丂(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丟万丑丟丆丌丒业丏() { }
+
+	internal static bool 丟丌一丈三下丗不丅() { }
+
+	private void 丟丗丏下世三丌丁丙() { }
 
 }

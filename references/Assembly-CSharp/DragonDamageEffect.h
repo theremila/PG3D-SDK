@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/DragonDamageEffect.c
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DragonDamageEffect"sv, "public class DragonDamageEffect : MonoBehaviour"sv, ""sv, 3, -1},
     {"DragonDamageEffect"sv, "field"sv, "lifeTime"sv, "public float lifeTime; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"DragonDamageEffect"sv, "field"sv, "七丄三业七丑丅丏丕"sv, "private float 七丄三业七丑丅丏丕; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"DragonDamageEffect"sv, "field"sv, "专专丁万丕与东不丅"sv, "private float 专专丁万丕与东不丅; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"DragonDamageEffect"sv, "method"sv, "DragonDamageEffect"sv, "public DragonDamageEffect() { }"sv, ""sv, 8, -1},
     {"DragonDamageEffect"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"DragonDamageEffect"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},

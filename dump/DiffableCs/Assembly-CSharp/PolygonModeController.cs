@@ -2,18 +2,18 @@
 
 public class PolygonModeController : GameModeController
 {
-	internal Action 三丛丂上不不与丄丒; //Field offset: 0x270
+	internal Action 东世丁丆丄丕万丌三; //Field offset: 0x270
 
 	public PolygonModeController() { }
 
-	internal void 丁丒万上丘丅丐丟东(GameObject 丝丆丈丌丟丄丑下丌) { }
+	internal void 丄丌丅丅上丙丙丑丝(GameObject 一丐丈世丐世丙丙一) { }
 
-	protected virtual void 丂丐丂丒不上与丌丗() { }
+	protected virtual void 丗丝丙丘业丌丙一不() { }
 
-	internal void 七七一丝丄丕世下万() { }
+	protected virtual void 丕丝丒七丝丗东业专() { }
 
-	protected virtual void 丑丙且丏丐丘丟三七() { }
+	internal void 世丐三上丗与丗丙丝() { }
 
-	internal void 世丝万一丘专丁丒丗() { }
+	internal void 丝下丑业丕丅丏丕万() { }
 
 }

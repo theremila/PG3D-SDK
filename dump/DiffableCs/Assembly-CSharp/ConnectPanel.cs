@@ -15,7 +15,7 @@ public class ConnectPanel : MonoBehaviour
 	private GameObject phoneImage; //Field offset: 0x60
 	[SerializeField]
 	private GameObject pcImage; //Field offset: 0x68
-	private bool 丅丁与丏一丈丅且丝; //Field offset: 0x70
+	private bool 丌丟丘专丄下丗丑丛; //Field offset: 0x70
 
 	public ConnectPanel() { }
 
@@ -25,12 +25,12 @@ public class ConnectPanel : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丆万上丛丁下与丛丑() { }
+	internal void 丄丆丁且东丂下且万() { }
 
-	internal void 丈丕不万三丄一丕丁() { }
+	internal void 万丐万丑丝且不丛丂() { }
 
-	private void 丌丒丟业且丈下丕丝() { }
+	private void 专丘丟丁丄丈丙下丕() { }
 
-	internal void 丛丆上丏世与丈上丌() { }
+	internal void 丗上丒丁三与丅丅丆() { }
 
 }

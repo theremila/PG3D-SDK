@@ -2,9 +2,9 @@ namespace Rilisoft;
 
 internal class GachaClickHandler : MonoBehaviour
 {
-	private static GachaClickHandler 丝丞丛丆东丐且丌丌; //Field offset: 0x0
+	private static GachaClickHandler 丞丞丂丏七丛丝世丘; //Field offset: 0x0
 
-	internal static GachaClickHandler 丒丘丆丒丟丕万东东
+	internal static GachaClickHandler 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 54
 	}
@@ -17,6 +17,6 @@ internal class GachaClickHandler : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal static GachaClickHandler 丑下与丕一丈丅丁丛() { }
+	internal static GachaClickHandler 丌丗丆丌不丑丝世下() { }
 
 }

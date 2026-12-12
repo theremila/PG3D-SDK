@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class ProfileViewKeeper : PGBehaviour, 丂下丌万丆下七下且, 丙且丐不丙丐专世丐
+internal sealed class ProfileViewKeeper : PGBehaviour, 丝丆专丄丂七一丆丟, 丛丘不丐丑丆丒专下
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,12 +12,12 @@ internal sealed class ProfileViewKeeper : PGBehaviour, 丂下丌万丆下七下�
 
 		public <>c() { }
 
-		internal void 世丁丛与丅世丆七专() { }
+		internal void 丟丐丝丁丘专丘丒丙() { }
 
 	}
 
-	internal static ProfileViewKeeper 丒丘丆丒丟丕万东东; //Field offset: 0x0
-	internal static readonly Version 丅三下下丘东丙丈三; //Field offset: 0x8
+	internal static ProfileViewKeeper 丑一三丏不丞上丅万; //Field offset: 0x0
+	internal static readonly Version 丘业丐丄东业与丆丌; //Field offset: 0x8
 	[SerializeField]
 	private GameObject myProfileGameObject; //Field offset: 0x50
 	[SerializeField]
@@ -26,31 +26,31 @@ internal sealed class ProfileViewKeeper : PGBehaviour, 丂下丌万丆下七下�
 	private PlayerProfileViewController myPlayerProfileViewController; //Field offset: 0x60
 	[SerializeField]
 	private PlayerProfileViewController otherPlayerProfileViewController; //Field offset: 0x68
-	internal GameObject 丈丗世丟丕万丁丅丑; //Field offset: 0x70
-	internal GameObject 丞专世与与丏丌丑丛; //Field offset: 0x78
-	internal Action 丏丏不丏丄丝一丅一; //Field offset: 0x80
-	private string 丟一丕丟丄东丛丟丘; //Field offset: 0x88
-	private int 丆丄丗三丌丁丕东丄; //Field offset: 0x90
+	internal GameObject 丄业丛不丕七与丄上; //Field offset: 0x70
+	internal GameObject 丒丅丆东丗丆丌丛丁; //Field offset: 0x78
+	internal Action 丂与丂东丕丌业专丙; //Field offset: 0x80
+	private string 且丙丞世丛七东业丒; //Field offset: 0x88
+	private int 三丁与丆丄一丕不与; //Field offset: 0x90
 	[CompilerGenerated]
-	private 三丁丏丈丙丗东丕丁 <丅与丂丄专丛丙丛丁>k__BackingField; //Field offset: 0x94
+	private 不一业丑丆丂世七且 <丙丝一丗丞一丂丞业>k__BackingField; //Field offset: 0x94
 
-	public override bool 七丆丐丂一业丁与上
-	{
-		 get { } //Length: 35
-		 set { } //Length: 45
-	}
-
-	public bool 丄丘丄丈一下专丕丕
-	{
-		 get { } //Length: 63
-	}
-
-	internal 三丁丏丈丙丗东丕丁 三丁丏丈丙丗东丕丁
+	internal 不一业丑丆丂世七且 不一业丑丆丂世七且
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
 		[CompilerGenerated]
 		private set { } //Length: 7
+	}
+
+	public bool 丙丌丟丑不与丁上丐
+	{
+		 get { } //Length: 63
+	}
+
+	public override bool 丝丈丌丞一丆下丄丑
+	{
+		 get { } //Length: 35
+		 set { } //Length: 45
 	}
 
 	private static ProfileViewKeeper() { }
@@ -67,24 +67,24 @@ internal sealed class ProfileViewKeeper : PGBehaviour, 丂下丌万丆下七下�
 
 	private void OnDestroy() { }
 
-	public void set___InterfaceEnabled(bool 丞丟丟上七丗不下丐) { }
+	public void set___InterfaceEnabled(bool 丞丟丙丅下万丒丙七) { }
 
 	public override void ShowWindow() { }
 
-	[CompilerGenerated]
-	internal 三丁丏丈丙丗东丕丁 丅一丝丑丏丗万丞丒() { }
-
-	private void 丅业丘与且丝丈丙丗() { }
-
-	internal void 丆丘丞七上七万丕下(三丁丏丈丙丗东丕丁 东上业丞丂丕一丕丌, GameObject 专丆丏丄上七丄一上) { }
-
-	internal void 不丕一丏丛丌万不丝(string 丄丟万丄下世丈丐与, int 丘丂丄上三丒丆专丞, 且丘丙不丘丝七丛业 专万丁丌且丌万丟丘, Action<Boolean> 世丐且三丕且丕丄丘 = null) { }
+	internal void 丂专丒丅下丝且上三() { }
 
 	[CompilerGenerated]
-	private void 丏丏丆丈丅下丁丂上(三丁丏丈丙丗东丕丁 丞丟丟上七丗不下丐) { }
+	private void 丈上东丄丕业丅下丕(不一业丑丆丂世七且 丞丟丙丅下万丒丙七) { }
 
-	internal void 丑丞上丅丑丙丌丘丅(bool 丈丈丙丙丅丛丒丙下, bool 丕丂丁丂与三丒丈三) { }
+	internal void 丌世三丌丏丂东丑丗(不一业丑丆丂世七且 丒丞三丘且丗丕丂七, GameObject 丛世万世丅不丝三上) { }
 
-	internal void 且丘丈三丛丑世丌丙() { }
+	private void 丐且万三丑上丙丛丛() { }
+
+	internal void 丘与丆丅且七丂且业(string 丒丝一专丝丟上丙与, int 专不丅七丙且丄丂业, 丘不一丞丄丅业丘丄 丐丄丈业丆七丆不丕, Action<Boolean> 三且丈三七丁丒三丒 = null) { }
+
+	internal void 业丐丆丙丏万丆专东(bool 下丒丈东丏下丈且丙, bool 丞东丟丛三丗东三三) { }
+
+	[CompilerGenerated]
+	internal 不一业丑丆丂世七且 业丗东丌业万丒丘丏() { }
 
 }

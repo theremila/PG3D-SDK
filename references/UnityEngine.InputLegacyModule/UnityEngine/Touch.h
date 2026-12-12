@@ -53,7 +53,7 @@ inline constexpr std::array<Declaration, 63> declarations{{
     {"UnityEngine.Touch"sv, "property"sv, "tapCount"sv, "public int tapCount"sv, ""sv, 84, -1},
     {"UnityEngine.Touch.tapCount"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 86, -1},
     {"UnityEngine.Touch"sv, "property"sv, "type"sv, "public TouchType type"sv, ""sv, 89, -1},
-    {"UnityEngine.Touch.type"sv, "accessor"sv, "get"sv, "get { } //Length: 3212"sv, ""sv, 91, -1},
+    {"UnityEngine.Touch.type"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 91, -1},
     {"UnityEngine.Touch"sv, "method"sv, "get_altitudeAngle"sv, "public float get_altitudeAngle() { }"sv, ""sv, 94, -1},
     {"UnityEngine.Touch"sv, "method"sv, "get_azimuthAngle"sv, "public float get_azimuthAngle() { }"sv, ""sv, 96, -1},
     {"UnityEngine.Touch"sv, "method"sv, "get_deltaPosition"sv, "public Vector2 get_deltaPosition() { }"sv, ""sv, 98, -1},

@@ -3,26 +3,26 @@ namespace PGCompany;
 internal class OpenGuiWindowAnalyticsController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static bool <丄丐丄丈专丙丐不丞>k__BackingField; //Field offset: 0x0
-	private const float 丂丅丑七丅丝丐丝丈; //Field offset: 0x0
-	private const int 丏丁东丑丂上丗丂丒; //Field offset: 0x0
-	private const int 世丄丂与丒丁丈世丐; //Field offset: 0x0
-	private static OpenGuiWindowAnalyticsController 丑丝丈下下下丁丗丒; //Field offset: 0x8
-	private int 东丁丝与丂东丅万与; //Field offset: 0x20
-	private List<String> 丟与丄丟丗上丝专丌; //Field offset: 0x28
-	private float 丏丌不七与丘丙世且; //Field offset: 0x30
+	private static bool <丘丄万丂与丌丒丁丞>k__BackingField; //Field offset: 0x0
+	private const float 丞丏世万东不三东不; //Field offset: 0x0
+	private const int 丒丂丅三不丅丟三且; //Field offset: 0x0
+	private const int 业不丘丙丄世丒且且; //Field offset: 0x0
+	private static OpenGuiWindowAnalyticsController 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
+	private int 上丏丄丙丏丏丈与丝; //Field offset: 0x20
+	private List<String> 丈丆万丄万丄丄七丏; //Field offset: 0x28
+	private float 丗丘不丘三丒丂与下; //Field offset: 0x30
 
-	internal static bool 丏丂七丙三丏与下世
+	internal static OpenGuiWindowAnalyticsController 丑一三丏不丞上丅万
+	{
+		internal get { } //Length: 375
+	}
+
+	internal static bool 丞丝三丌丅丞丆丅一
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
 		[CompilerGenerated]
 		internal set { } //Length: 83
-	}
-
-	internal static OpenGuiWindowAnalyticsController 丒丘丆丒丟丕万东东
-	{
-		internal get { } //Length: 375
 	}
 
 	private static OpenGuiWindowAnalyticsController() { }
@@ -31,20 +31,20 @@ internal class OpenGuiWindowAnalyticsController : MonoBehaviour
 
 	private void LateUpdate() { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
+
+	private void 丄专丗丑丘丄丙一丈() { }
 
 	[CompilerGenerated]
-	internal static void 丂三世专丁丙一丞丁(bool 丞丟丟上七丗不下丐) { }
+	internal static bool 丆东丌三丘丅丛丛丞() { }
 
-	private void 丌上丘丘一丑丌丑上() { }
+	internal void 上丗丐丏丘三东东七() { }
 
-	internal static OpenGuiWindowAnalyticsController 丑下与丕一丈丅丁丛() { }
+	private void 丌丒三丈东业下上丄(string 丆且丟丝丟丛丕丐丒) { }
+
+	internal static OpenGuiWindowAnalyticsController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	internal static bool 丒专上丁下丝丕专丙() { }
-
-	internal void 丛丝丞丗丅丟丝下且() { }
-
-	private void 丞专丟丙丁丌不一丑(string 丏一丌丛丁丒且丞丄) { }
+	internal static void 丏丞丘丙三丕万丅东(bool 丞丟丙丅下万丒丙七) { }
 
 }

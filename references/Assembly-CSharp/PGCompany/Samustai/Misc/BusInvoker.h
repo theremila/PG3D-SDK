@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/M
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "BusInvoker"sv, "public class BusInvoker : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.Misc.BusInvoker"sv, "method"sv, "BusInvoker"sv, "public BusInvoker() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Samustai.Misc.BusInvoker"sv, "method"sv, "Invoke"sv, "public void Invoke(string 丟丝万丏丟丑丈丗业) { }"sv, ""sv, 8, -1},
+    {"PGCompany.Samustai.Misc.BusInvoker"sv, "method"sv, "Invoke"sv, "public void Invoke(string 三丄丛丛丌丂三丂丏) { }"sv, ""sv, 8, -1},
 }};
 }

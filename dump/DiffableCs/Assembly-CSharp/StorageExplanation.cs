@@ -23,8 +23,8 @@ internal sealed class StorageExplanation : MonoBehaviour
 
 	public void HandleQuit() { }
 
-	public void SetContinueCallback(Action 且万丘丘丈丕丅丈且) { }
+	public void SetContinueCallback(Action 一不丝一丂丕丕丟一) { }
 
-	public void SetVisibiliity(bool 丄世丈七不丙丂丂丘) { }
+	public void SetVisibiliity(bool 丕丕丙专丟七丁丏三) { }
 
 }

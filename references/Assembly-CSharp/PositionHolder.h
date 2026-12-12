@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"PositionHolder"sv, "method"sv, "PositionHolder"sv, "public PositionHolder() { }"sv, ""sv, 19, -1},
     {"PositionHolder"sv, "method"sv, "CorrectLoadState"sv, "public void CorrectLoadState() { }"sv, "[ContextMenu(\"Correct Load\")]"sv, 22, -1},
     {"PositionHolder"sv, "method"sv, "LoadState"sv, "public void LoadState() { }"sv, "[ContextMenu(\"Load\")]"sv, 25, -1},
-    {"PositionHolder"sv, "method"sv, "SetState"sv, "public void SetState(int 丗丁丈丒丕三丗东丅) { }"sv, ""sv, 27, -1},
-    {"PositionHolder"sv, "method"sv, "上世丕丛丂丌丂三一"sv, "private void 上世丕丛丂丌丂三一() { }"sv, ""sv, 29, -1},
+    {"PositionHolder"sv, "method"sv, "SetState"sv, "public void SetState(int 丒丕三丗七且丑丄且) { }"sv, ""sv, 27, -1},
+    {"PositionHolder"sv, "method"sv, "丞七下丞七三丒丑丕"sv, "private void 丞七下丞七三丒丑丕() { }"sv, ""sv, 29, -1},
 }};
 }

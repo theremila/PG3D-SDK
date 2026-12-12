@@ -2,7 +2,7 @@
 
 public class DeadRagdollController : MonoBehaviour
 {
-	internal enum 丗丏丆东丛丘丅丌专 : int
+	internal enum 东专丌丒丅上不上与 : int
 	{
 		none = 0,
 		burn = 1,
@@ -17,10 +17,10 @@ public class DeadRagdollController : MonoBehaviour
 		pixelStorm = 10,
 	}
 
-	private static string 上丏万丑三上东丕丆; //Field offset: 0x0
-	private static string 业丁七丒丂东丛丘丅; //Field offset: 0x8
-	private static string 丆丑丑丏丐业且丙丑; //Field offset: 0x10
-	private static string 丛上丈且丐丑世上丈; //Field offset: 0x18
+	private static string 丂丕丐丟专丛丕与丏; //Field offset: 0x0
+	private static string 丂业丞丅丞且丈丁上; //Field offset: 0x8
+	private static string 丞上丐丈丁专丄丒万; //Field offset: 0x10
+	private static string 丗丈下丆东且与丂专; //Field offset: 0x18
 	[SerializeField]
 	private float impulseMultiplier; //Field offset: 0x20
 	[SerializeField]
@@ -55,32 +55,32 @@ public class DeadRagdollController : MonoBehaviour
 	private ParticleSystem meltRedParticles; //Field offset: 0x88
 	[SerializeField]
 	private ParticleSystem meltSoulsParticles; //Field offset: 0x90
-	private bool 不丐业专丆东丄业丁; //Field offset: 0x98
-	private Dictionary<Rigidbody, Transform> 七丈丁丄与丆丅丌三; //Field offset: 0xA0
+	private bool 业丏世丟丝丏丐东上; //Field offset: 0x98
+	private Dictionary<Rigidbody, Transform> 与一三丞东丌且上丅; //Field offset: 0xA0
 	[SerializeField]
 	private Vector3[] _bonePositions; //Field offset: 0xA8
 	[SerializeField]
 	private Quaternion[] _boneRotation; //Field offset: 0xB0
-	private Material 下丏下丙丏与丙丅丌; //Field offset: 0xB8
-	private float 丈丌上丛七万丞丆与; //Field offset: 0xC0
-	private float 丘丗丕丟一丁上丞一; //Field offset: 0xC4
-	private float 丁万丂三万丝丞丂一; //Field offset: 0xC8
-	private int 丛东万丂丟上与丏与; //Field offset: 0xCC
-	private bool 丂上丈专丑不与丑丒; //Field offset: 0xD0
-	private bool 下与丞丛万东东下丏; //Field offset: 0xD1
-	private bool 丝丈万丙丞丒丁丙与; //Field offset: 0xD2
-	private Transform 且丂七丕丁丅丞三丛; //Field offset: 0xD8
-	private float 业上东丞不一业丐丕; //Field offset: 0xE0
+	private Material 东三世丛丘一丂丗丆; //Field offset: 0xB8
+	private float 上丑丆世丗丛丛世丅; //Field offset: 0xC0
+	private float 丈丄丏丌丗世世丆业; //Field offset: 0xC4
+	private float 丈东丞且丄丟不丑业; //Field offset: 0xC8
+	private int 丁丌业丝丒丅丈丆丝; //Field offset: 0xCC
+	private bool 业丗三不丒且丆丛东; //Field offset: 0xD0
+	private bool 丄丙丌丞专丛丐不下; //Field offset: 0xD1
+	private bool 一丝丘业上丌丌丗业; //Field offset: 0xD2
+	private Transform 丑下丏丆丟丄不世丕; //Field offset: 0xD8
+	private float 丒丘丈东丕丏丑丛丛; //Field offset: 0xE0
 	public bool br; //Field offset: 0xE4
 
-	public Transform 一下丅万丈丁丙丑丒
-	{
-		 get { } //Length: 8
-	}
-
-	private Dictionary<Rigidbody, Transform> 下业一丂万丕丛万专
+	private Dictionary<Rigidbody, Transform> 万丂与万丝专丘丁下
 	{
 		private get { } //Length: 229
+	}
+
+	public Transform 不丏东丏万丘丅世上
+	{
+		 get { } //Length: 8
 	}
 
 	private static DeadRagdollController() { }
@@ -91,26 +91,26 @@ public class DeadRagdollController : MonoBehaviour
 
 	public void LoadBoneParams() { }
 
-	public void StartAnim(Color 丄丕丁丄丌一下下丏, Texture 丛丈丗上丆丄丛下丄, RoyaleAvatar 丑丂丄三丙三世丞丗, 丗丏丆东丛丘丅丌专 丟丁丒三丐丁不下丘, Vector3 世丑专丏下丟丌丌与, Vector3 丕丂丕专丟与世丄丗, float 丙下万丝下丟上不一 = 400) { }
+	public void StartAnim(Color 不丒丙丗丆丄且丗丕, Texture 专上丒万丕丙丁七丅, RoyaleAvatar 丝三上世丑专丏丏丆, 东专丌丒丅上不上与 丙丟丈丐丒三丒丒且, Vector3 丌丘丅丝七世丏丟丈, Vector3 丘丑七东东世一丞丛, float 丆丝一丛丏三三东丄 = 400) { }
 
 	public void UpdateRagdoll() { }
 
-	private void 三丂且丛丌七丘下丄(Color 丄丕丁丄丌一下下丏) { }
+	private void 七一丒且丂丏丗业与() { }
 
-	private void 丐一且专与丝丙丁上(float 丞东下业且世丆一丒 = 1) { }
+	private Dictionary<Rigidbody, Transform> 丌丕丕世丏丏万专丗() { }
 
-	private void 丑丁丏丆且丗丏不专(bool 丛上世丏丗丆丙丟丄) { }
+	private void 丒丁七丈一丞丙丌东() { }
 
-	private void 丗且丟丑丈丁丐业丕() { }
+	private void 且丘下丗丗下且下丑(Color 不丒丙丗丆丄且丗丕) { }
 
-	private Dictionary<Rigidbody, Transform> 丘丑丒丘专下且与丑() { }
+	private void 丕三丟一丕专丑世东(bool 丑与丐且丞丞丕丏上) { }
 
-	private void 丙丆与丈且丕丗专丗() { }
+	private void 业丟三丕丅业丅丐丑(Color 不丒丙丗丆丄且丗丕, Texture 业不丕丛丞丘下丐丘) { }
 
-	private void 东一上丄不丛丕丒业(Color 丄丕丁丄丌一下下丏, Texture 一丈业七丛丌丁丂丅) { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private void 丞下丌丞丝丅丗与东(bool 丑与丐且丞丞丕丏上) { }
 
-	private void 东专丑万七三与丟一(bool 丛上世丏丗丆丙丟丄) { }
+	private void 丟且丈丒东世丗丁下(float 不丘丈不丅三丆专丏 = 1) { }
 
 }

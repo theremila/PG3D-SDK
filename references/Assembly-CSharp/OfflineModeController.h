@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "OfflineModeController"sv, "public class OfflineModeController : GameModeController"sv, ""sv, 3, -1},
     {"OfflineModeController"sv, "method"sv, "OfflineModeController"sv, "public OfflineModeController() { }"sv, ""sv, 6, -1},
     {"OfflineModeController"sv, "method"sv, "AfterInitialization"sv, "public virtual void AfterInitialization() { }"sv, ""sv, 8, -1},
-    {"OfflineModeController"sv, "method"sv, "一丛业不与丂丛丈专"sv, "internal virtual void 一丛业不与丂丛丈专() { }"sv, ""sv, 10, -1},
-    {"OfflineModeController"sv, "method"sv, "丁丒万上丘丅丐丟东"sv, "internal void 丁丒万上丘丅丐丟东(GameObject 丝丆丈丌丟丄丑下丌) { }"sv, ""sv, 12, -1},
-    {"OfflineModeController"sv, "method"sv, "丂丐丂丒不上与丌丗"sv, "protected virtual void 丂丐丂丒不上与丌丗() { }"sv, ""sv, 14, -1},
-    {"OfflineModeController"sv, "method"sv, "不丏丐业丄丈专丏丌"sv, "protected virtual void 不丏丐业丄丈专丏丌(bool 万丁丝丝丄且丆不业) { }"sv, ""sv, 16, -1},
-    {"OfflineModeController"sv, "method"sv, "丑丙且丏丐丘丟三七"sv, "protected virtual void 丑丙且丏丐丘丟三七() { }"sv, ""sv, 18, -1},
+    {"OfflineModeController"sv, "method"sv, "七专七三一不丆三丞"sv, "protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }"sv, ""sv, 10, -1},
+    {"OfflineModeController"sv, "method"sv, "丄丌丅丅上丙丙丑丝"sv, "internal void 丄丌丅丅上丙丙丑丝(GameObject 一丐丈世丐世丙丙一) { }"sv, ""sv, 12, -1},
+    {"OfflineModeController"sv, "method"sv, "丗丝丙丘业丌丙一不"sv, "protected virtual void 丗丝丙丘业丌丙一不() { }"sv, ""sv, 14, -1},
+    {"OfflineModeController"sv, "method"sv, "且丁世丗丝一丄丛丛"sv, "internal virtual void 且丁世丗丝一丄丛丛() { }"sv, ""sv, 16, -1},
+    {"OfflineModeController"sv, "method"sv, "丕丝丒七丝丗东业专"sv, "protected virtual void 丕丝丒七丝丗东业专() { }"sv, ""sv, 18, -1},
 }};
 }

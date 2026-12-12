@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_4f14d5b2f736a98626da {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanBuildingsMainUI.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {""sv, "class"sv, "ClanBuildingsMainUI"sv, "public class ClanBuildingsMainUI : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "ClanBuildingsMainUI"sv, "public class ClanBuildingsMainUI : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"ClanBuildingsMainUI"sv, "field"sv, "buildingViewEample"sv, "private ClanBuildingView buildingViewEample; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"ClanBuildingsMainUI"sv, "field"sv, "comingSoonEample"sv, "private GameObject comingSoonEample; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 8, 432},
     {"ClanBuildingsMainUI"sv, "field"sv, "comingSoonNextEample"sv, "private GameObject comingSoonNextEample; //Field offset: 0x1B8"sv, "[SerializeField]"sv, 10, 440},
     {"ClanBuildingsMainUI"sv, "field"sv, "buildingsLayout"sv, "private WidgetLayout buildingsLayout; //Field offset: 0x1C0"sv, "[SerializeField]"sv, 12, 448},
-    {"ClanBuildingsMainUI"sv, "property"sv, "丄丘丄丈一下专丕丕"sv, "public static bool 丄丘丄丈一下专丕丕"sv, ""sv, 14, -1},
-    {"ClanBuildingsMainUI.丄丘丄丈一下专丕丕"sv, "accessor"sv, "get"sv, "get { } //Length: 492"sv, ""sv, 16, -1},
+    {"ClanBuildingsMainUI"sv, "property"sv, "丙丌丟丑不与丁上丐"sv, "public static bool 丙丌丟丑不与丁上丐"sv, ""sv, 14, -1},
+    {"ClanBuildingsMainUI.丙丌丟丑不与丁上丐"sv, "accessor"sv, "get"sv, "get { } //Length: 492"sv, ""sv, 16, -1},
     {"ClanBuildingsMainUI"sv, "method"sv, "ClanBuildingsMainUI"sv, "public ClanBuildingsMainUI() { }"sv, ""sv, 19, -1},
     {"ClanBuildingsMainUI"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 21, -1},
     {"ClanBuildingsMainUI"sv, "method"sv, "get_InterfaceEnabled"sv, "public static bool get_InterfaceEnabled() { }"sv, ""sv, 23, -1},

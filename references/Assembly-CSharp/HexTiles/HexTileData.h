@@ -21,12 +21,12 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"HexTiles.HexTileData"sv, "property"sv, "Position"sv, "public private HexPosition Position"sv, ""sv, 28, -1},
     {"HexTiles.HexTileData.Position"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 31, -1},
     {"HexTiles.HexTileData.Position"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 33, -1},
-    {"HexTiles.HexTileData"sv, "method"sv, "HexTileData"sv, "public HexTileData(HexPosition 三三丟丝丕丝上丕专, float 丑丕上一丄丝一丂与, Material 丒丐丘丞七丅丁丙丛) { }"sv, ""sv, 36, -1},
+    {"HexTiles.HexTileData"sv, "method"sv, "HexTileData"sv, "public HexTileData(HexPosition 上丁丄东专丅丂丏下, float 丒丘丆丁丗丕丑丅丝, Material 丑业三丛丞丝丑丈三) { }"sv, ""sv, 36, -1},
     {"HexTiles.HexTileData"sv, "method"sv, "get_Diameter"sv, "public float get_Diameter() { }"sv, "[CompilerGenerated]"sv, 39, -1},
     {"HexTiles.HexTileData"sv, "method"sv, "get_Material"sv, "public Material get_Material() { }"sv, "[CompilerGenerated]"sv, 42, -1},
     {"HexTiles.HexTileData"sv, "method"sv, "get_Position"sv, "public HexPosition get_Position() { }"sv, "[CompilerGenerated]"sv, 45, -1},
-    {"HexTiles.HexTileData"sv, "method"sv, "set_Diameter"sv, "private void set_Diameter(float 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 48, -1},
-    {"HexTiles.HexTileData"sv, "method"sv, "set_Material"sv, "private void set_Material(Material 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 51, -1},
-    {"HexTiles.HexTileData"sv, "method"sv, "set_Position"sv, "private void set_Position(HexPosition 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 54, -1},
+    {"HexTiles.HexTileData"sv, "method"sv, "set_Diameter"sv, "private void set_Diameter(float 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 48, -1},
+    {"HexTiles.HexTileData"sv, "method"sv, "set_Material"sv, "private void set_Material(Material 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 51, -1},
+    {"HexTiles.HexTileData"sv, "method"sv, "set_Position"sv, "private void set_Position(HexPosition 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 54, -1},
 }};
 }

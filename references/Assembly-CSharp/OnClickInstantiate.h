@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "OnClickInstantiate"sv, "public class OnClickInstantiate : MonoBehaviour"sv, ""sv, 3, -1},
     {"OnClickInstantiate"sv, "field"sv, "Prefab"sv, "public GameObject Prefab; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"OnClickInstantiate"sv, "field"sv, "InstantiateType"sv, "public int InstantiateType; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"OnClickInstantiate"sv, "field"sv, "丛丕丒上七三丘不万"sv, "private String[] 丛丕丒上七三丘不万; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"OnClickInstantiate"sv, "field"sv, "与与丝专业丄东丂丛"sv, "private String[] 与与丝专业丄东丂丛; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"OnClickInstantiate"sv, "field"sv, "showGui"sv, "public bool showGui; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"OnClickInstantiate"sv, "method"sv, "OnClickInstantiate"sv, "public OnClickInstantiate() { }"sv, ""sv, 10, -1},
     {"OnClickInstantiate"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 12, -1},

@@ -2,7 +2,14 @@
 
 internal sealed class PixelLegendsController : MonoBehaviour
 {
-	public enum 三丄丕下丛丝与丑丞 : byte
+	public enum 丑一业丛丟丐丛且丄 : byte
+	{
+		None = 0,
+		Character = 1,
+		CharacterSelection = 2,
+	}
+
+	public enum 世丗专下三丄丕丑七 : byte
 	{
 		None = 0,
 		Waiting = 1,
@@ -10,107 +17,100 @@ internal sealed class PixelLegendsController : MonoBehaviour
 		End = 3,
 	}
 
-	public enum 丟业丛专丙下丄七丁 : byte
-	{
-		None = 0,
-		Character = 1,
-		CharacterSelection = 2,
-	}
-
-	internal static PixelLegendsController 丒丘丆丒丟丕万东东; //Field offset: 0x0
-	private static bool 丝三丁丞丅丟丗世一; //Field offset: 0x8
-	private static Dictionary<丅丕一丙丙东三丅丞, Int32[]> 丑丁世丌不丈丕丛东; //Field offset: 0x10
-	private static bool 丟万丆且下丘丂丄专; //Field offset: 0x18
-	internal string 丈丄丘丁世不丒丝丄; //Field offset: 0x20
-	internal double 丐丈世丗丘丘丅业与; //Field offset: 0x28
-	internal double 丗丏不丝且三丟丟七; //Field offset: 0x30
-	internal double 东丄下丄下七丞丘下; //Field offset: 0x38
-	internal double 丗丅且与一万丈上丙; //Field offset: 0x40
-	internal double 丆不丐丒丟丅万丄丄; //Field offset: 0x48
-	internal double 丞业七万一丞丂上丝; //Field offset: 0x50
-	internal string 丁丌不丛七丕专丝丏; //Field offset: 0x58
-	internal string 东不七下不丌丅丒丄; //Field offset: 0x60
-	private bool 一丗丁丈不一万丁丐; //Field offset: 0x68
-	private bool 与丄丁三丐丛丄业丅; //Field offset: 0x69
+	internal static PixelLegendsController 丑一三丏不丞上丅万; //Field offset: 0x0
+	private static bool 丞业丘丝丘丆丄一世; //Field offset: 0x8
+	private static Dictionary<且世丈万业丛业丈且, Int32[]> 丒与与丆专不东丝丁; //Field offset: 0x10
+	private static bool 七东东丕丗专业丈上; //Field offset: 0x18
+	internal string 丟丞丘丌丛丌上丌丝; //Field offset: 0x20
+	internal double 丁丈且丗丄世丈丑丒; //Field offset: 0x28
+	internal double 丌丘丆三丈丂丒下丟; //Field offset: 0x30
+	internal double 下丛上东丆七三丆与; //Field offset: 0x38
+	internal double 丂丌丏丛且丕丁丒与; //Field offset: 0x40
+	internal double 丑万丌东丂上与与丅; //Field offset: 0x48
+	internal double 业丏丝不业丆上丌丝; //Field offset: 0x50
+	internal string 丞一万丐不丅丑与下; //Field offset: 0x58
+	internal string 丞与东丏丏丈一且丕; //Field offset: 0x60
+	private bool 丂业且丑丈一一丂一; //Field offset: 0x68
+	private bool 丒一上与丏丏且丆丂; //Field offset: 0x69
 	[SerializeField]
 	internal List<NetworkStartTable> blueTeam; //Field offset: 0x70
 	[SerializeField]
 	internal List<NetworkStartTable> redTeam; //Field offset: 0x78
-	public List<丆与丘万丌丒丒丌丁> connectingBlueTeam; //Field offset: 0x80
-	public List<丆与丘万丌丒丒丌丁> connectingRedTeam; //Field offset: 0x88
-	private 三丄丕下丛丝与丑丞 丁专业丟专丌丗丑专; //Field offset: 0x90
-	private TeamCharactersTracker 丆丗丐专丞且丘丒与; //Field offset: 0x98
-	private 丅丕一丙丙东三丅丞 丈丏丞丘丄丂上丟丕; //Field offset: 0xA0
-	private 丑丌丞丆丝专七丒丌 丝丐丆丛万丈下丌丑; //Field offset: 0xA8
-	private 丑丌丞丆丝专七丒丌 丝万丞丂丁丂丞专丝; //Field offset: 0xB0
-	private float 世专一丐丏三丂丁丅; //Field offset: 0xB8
-	private float 不一一上丅且丁业下; //Field offset: 0xBC
-	internal bool 丐专丑丄不丑丈丄一; //Field offset: 0xC0
-	private double 丐丕丟丒下丑丕丒丙; //Field offset: 0xC8
+	public List<丐下丏丘三丙上三三> connectingBlueTeam; //Field offset: 0x80
+	public List<丐下丏丘三丙上三三> connectingRedTeam; //Field offset: 0x88
+	private 世丗专下三丄丕丑七 丈下七丝下东丒不下; //Field offset: 0x90
+	private TeamCharactersTracker 与下下丗丗丁丏丏丐; //Field offset: 0x98
+	private 且世丈万业丛业丈且 丑专丅丐丂丒一丘丁; //Field offset: 0xA0
+	private 丟万丈丁丁丛丛丕东 业专丞丝丙业丈业与; //Field offset: 0xA8
+	private 丟万丈丁丁丛丛丕东 丗丛专丞世丐丑丑丆; //Field offset: 0xB0
+	private float 丈一七下不丂丂丆丒; //Field offset: 0xB8
+	private float 丐七万丝丏丕丛不丒; //Field offset: 0xBC
+	internal bool 丅丙丛三东七业丕丁; //Field offset: 0xC0
+	private double 丛丕丈万丘丐丑丂且; //Field offset: 0xC8
 
-	private float 丁丑丘丑下丕万上与
+	private float 一丙丘丄丐丈上丒丏
 	{
 		private get { } //Length: 429
 	}
 
-	internal float 丆丆丅业丘且丑丈万
-	{
-		internal get { } //Length: 109
-	}
-
-	private bool 万丛丞世丌丁丝丈丞
-	{
-		private get { } //Length: 123
-	}
-
-	internal 三丄丕下丛丝与丑丞 三七丐三丈且丆丟三
-	{
-		internal get { } //Length: 8
-	}
-
-	public double 丐丂上业且东七丁丕
+	public double 丁丑一丁丅丝与丞丝
 	{
 		 get { } //Length: 117
 	}
 
-	internal static bool 丐不丄丅七万东三丆
+	private double 七丕丏下一丒丟丈丞
+	{
+		private get { } //Length: 226
+	}
+
+	internal float 万丟丒业丛不丝与丞
+	{
+		internal get { } //Length: 109
+	}
+
+	internal bool 三东与丂万丘七丑东
+	{
+		internal get { } //Length: 11
+	}
+
+	internal bool 上丂丏丘丞丌七丘七
+	{
+		internal get { } //Length: 11
+	}
+
+	internal 世丗专下三丄丕丑七 与丈丛丗丄丆丝丏丘
+	{
+		internal get { } //Length: 8
+	}
+
+	internal static bool 丐丛丈万丙丅七丏丝
 	{
 		internal get { } //Length: 327
 	}
 
-	internal bool 丐丟丏东丈丑业不丟
+	internal bool 丒丌丛丆丑一丝业丈
 	{
 		internal get { } //Length: 161
 	}
 
-	internal bool 丗丌丈不世丞丕三万
+	internal bool 丗下丙丌专七丁丝丌
 	{
 		internal get { } //Length: 26
 	}
 
-	internal bool 世且万不世丗七丞丛
+	private bool 世丐上丅且丈世业世
 	{
-		internal get { } //Length: 11
+		private get { } //Length: 123
 	}
 
-	internal bool 丘丘专丕专业三三与
+	internal bool 东一丟一上丐下丂不
 	{
 		internal get { } //Length: 143
 	}
 
-	internal bool 丛丌七丕世丘丐丄丈
-	{
-		internal get { } //Length: 11
-	}
-
-	public float 东七丝丛丏三丙丒东
+	public float 丟上丟业万丗世丅丐
 	{
 		 get { } //Length: 114
-	}
-
-	private double 东与不专丕丙丄七丆
-	{
-		private get { } //Length: 226
 	}
 
 	private static PixelLegendsController() { }
@@ -129,84 +129,84 @@ internal sealed class PixelLegendsController : MonoBehaviour
 
 	private void Update() { }
 
-	internal float 一三七上三与万丒丛() { }
+	private void 一丆东业丘丘下专丝() { }
 
-	internal bool 丁丘一丈专丅丛丅且() { }
+	private void 丁丘三不丒丂丆丕七() { }
 
-	private static Int32[] 丂专丐不丑一丟丒丙(丅丕一丙丙东三丅丞 丗丈丕丈万丌丒丏三) { }
+	private void 丂丂丆丗丒业上丟丝() { }
 
-	internal void 丂丘丁丗丛丕丒丝一() { }
+	internal bool 丂丕业万丏丐丑世丂() { }
 
-	private void 丂丝丐丟东丘世丝上() { }
+	internal void 七下上丘七丑丟丐丟() { }
 
-	internal 三丄丕下丛丝与丑丞 丄丙下一一七丞丄丏() { }
+	private void 丄丆丁不七丒丗丐上() { }
 
-	private void 万丌丂丛丐丁业丝与() { }
+	internal void 丄丆丕丗七丐丐丟七(float 丝丝丙丄丅丐万丞丘, float 东丒不丙丟不丂丐丂) { }
 
-	internal bool 丈丄丐丏世丑世丘三() { }
+	private void 丅丞丐丘丟与三丞丆(bool 丞丟丙丅下万丒丙七) { }
 
-	internal void 丈丏与丘下与丝丌丒() { }
+	private void 丆下丐业丅丐世丘丌() { }
 
-	private void 丈东丈且丅七丆丘丆() { }
+	private void 丆专丂丛丅丝与专丙() { }
 
-	private void 三与丝丅丄丂万丟丐() { }
+	private bool 丆专三丘丅与丟丞东() { }
 
-	internal bool 三丗丆上丆丙三丂丗() { }
+	private void 丆世丐丒三与丁丆丒() { }
 
-	private float 三丗且丑丂业丘万与() { }
+	internal bool 万丏业一丒不丁丕下() { }
 
-	internal void 上丝业丟丐丗丝丟丐() { }
+	internal bool 万丝万丟丁七下东丕() { }
 
-	internal void 下丐世七丙丛世丄丏() { }
+	private void 丈业上不丞丏且丐丗(且世丈万业丛业丈且 上专丙世丏丙丈丟专) { }
 
-	internal void 下丛世业丂下东丘丙(float 丄万丕专七下丕万与, float 丌丌丄丌丌丒业世丘) { }
+	internal void 上丆丝丘丆三丟丟丌() { }
 
-	private void 丌一丘丗丑丗丅三丅() { }
+	private void 上丘万丕业上东专丈(bool 七丗不丑丈丘丞丅丄) { }
 
-	private bool 丌七丌丒丒丕东世且() { }
+	internal void 上丟丐丒万三丝丕与() { }
 
-	private void 与丕丌七丛丝下丙业() { }
+	private void 下七丄丛丏丄丗丛丞() { }
 
-	private void 丏不丕专丑且丑丌丏(Object[] 世上丅且且一世丄上) { }
+	private void 下下丞三丐丑上万七() { }
 
-	private void 丏丒三不业万丛三一(bool 万丁丝丝丄且丆不业) { }
+	internal bool 下丒丘不下且丆丑与() { }
 
-	internal void 丐下专丕与一丑丑与() { }
+	internal 世丗专下三丄丕丑七 不丒丘世世上丙丘丘() { }
 
-	private void 丐丘丘不东丆一丆丌(bool 丞丟丟上七丗不下丐) { }
+	private void 与丁丏万一专丞丈丆(世丗专下三丄丕丑七 上丈丂丒丒丆丑丝东) { }
 
-	private void 丑与丆专丈丗下丛上(三丄丕下丛丝与丑丞 专丂丘与下丕专一东) { }
+	internal 世丗专下三丄丕丑七 与上不丒丘世丕三丈() { }
 
-	private void 丑丑不业万丕七业东(Hashtable 世上丅且且一世丄上) { }
+	private static Int32[] 与且万上丆丝丒丕丏(且世丈万业丛业丈且 丁丟世三丒且东丛世) { }
 
-	private void 丑业三与丟丑丘丐东(丅丕一丙丙东三丅丞 万业东上丆丛不三丙) { }
+	private void 与丞丑丌世业丛不丛() { }
 
-	internal bool 丒丄丑万丗下丁与丐() { }
+	private void 丒七下丁丛万丐丑丅(Hashtable 专丌世世一丝丙丁丂) { }
 
-	internal bool 专业与专丙丌丐业丄() { }
+	internal void 丒业丕丕丏丛万丆上() { }
 
-	private double 丗丂丂七七一与一丙() { }
+	private void 专丁丘与七万一丟丕(Object[] 专丌世世一丝丙丁丂) { }
 
-	private void 丗丟东丅丘且丙丗丕() { }
+	private float 丗丁专丕丂世丏专一() { }
 
-	private void 丕丅东丑丙丙丏丈丄() { }
+	private void 且丌丘与丕不三丝下() { }
 
-	internal static bool 丕世东丐丞丛专丈丑() { }
+	private double 丕丏丞一丐与世丗丐() { }
 
-	private void 丘上东丅与一丛丄丂() { }
+	private void 世与丆丑丐丑专与丏() { }
 
-	private void 丘丏丝丅丈专万丘不() { }
+	internal void 世丟丗丐丙丂丗丆丏() { }
 
-	internal void 丘且上上丑丛丐丛丟() { }
+	internal bool 丘丛丝丘丗丁专一丛() { }
 
-	internal 三丄丕下丛丝与丑丞 丙东丄丅丏三丗三下() { }
+	internal bool 丙丘万东丌丂与丕七() { }
 
-	internal bool 丛丂世上丂丌下丙丂() { }
+	internal float 丛丙丐三丈丟三万丕() { }
 
-	private void 丛丞丞丒丝不丒东且() { }
+	internal void 丛丝丒业且丅丝丏丕() { }
 
-	private void 东下丙丘丛丞东专一() { }
+	internal static bool 东丂丕丅丙七业专丕() { }
 
-	private void 丞丛丑丘丌丛东丐丌() { }
+	private void 丞丟七丑丏业世丕三() { }
 
 }

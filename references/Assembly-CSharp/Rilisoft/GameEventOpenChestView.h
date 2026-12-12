@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventOpenChestView.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventOpenChestView"sv, "public class GameEventOpenChestView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.GameEventOpenChestView"sv, "field"sv, "专丌业丝丏丅丗丄丆"sv, "private int 专丌业丝丏丅丗丄丆; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.GameEventOpenChestView"sv, "field"sv, "丝丝与丙东专不丞且"sv, "private int 丝丝与丙东专不丞且; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.GameEventOpenChestView"sv, "field"sv, "_headerLabel"sv, "private UILabel _headerLabel; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"Rilisoft.GameEventOpenChestView"sv, "field"sv, "_countLabel"sv, "private UILabel _countLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"Rilisoft.GameEventOpenChestView"sv, "field"sv, "_eventCurrency"sv, "private GameObject _eventCurrency; //Field offset: 0x38"sv, "[SerializeField]"sv, 11, 56},
@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft.GameEventOpenChestView"sv, "field"sv, "_coins"sv, "private GameObject _coins; //Field offset: 0x48"sv, "[SerializeField]"sv, 15, 72},
     {"Rilisoft.GameEventOpenChestView"sv, "method"sv, "GameEventOpenChestView"sv, "public GameEventOpenChestView() { }"sv, ""sv, 17, -1},
     {"Rilisoft.GameEventOpenChestView"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.GameEventOpenChestView"sv, "method"sv, "Set"sv, "public void Set(int 与丘丘丏且业丛且丅, string 丞东丙丄丑丈专丝丆, int 东不丅丞丞一与丗一 = 1) { }"sv, ""sv, 21, -1},
+    {"Rilisoft.GameEventOpenChestView"sv, "method"sv, "Set"sv, "public void Set(int 丞丒且丗丂丐丗丞丏, string 丕丑丂丛业丅东丐丙, int 一丐丘丅丛丑丆丈丞 = 1) { }"sv, ""sv, 21, -1},
 }};
 }

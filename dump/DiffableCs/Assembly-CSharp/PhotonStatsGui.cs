@@ -16,7 +16,7 @@ public class PhotonStatsGui : MonoBehaviour
 
 	public void Start() { }
 
-	public void TrafficStatsWindow(int 丝丒丕丞七丛且丟丘) { }
+	public void TrafficStatsWindow(int 丆丝专丂丒丅丏丄一) { }
 
 	public void Update() { }
 

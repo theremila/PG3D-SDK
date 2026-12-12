@@ -2,20 +2,20 @@
 
 internal class EventCenterEntryViewComponentBase : PGBehaviour
 {
-	protected Action<GameObject> 丙万丐丐丞丆丐丕丂; //Field offset: 0x50
-	private 三丆丅世丟丗丁丕丁 丗丄且丝世下丐东上; //Field offset: 0x58
+	protected Action<GameObject> 与丟与三三丒与丞丁; //Field offset: 0x50
+	private 丁丂丌世丆丆丞专丈 丁一万上业丗丈世下; //Field offset: 0x58
 
-	internal 三丆丅世丟丗丁丕丁 三丆丅世丟丗丁丕丁
+	internal 丁丂丌世丆丆丞专丈 丁丂丌世丆丆丞专丈
 	{
 		internal get { } //Length: 5
 	}
 
 	public EventCenterEntryViewComponentBase() { }
 
-	internal 三丆丅世丟丗丁丕丁 丁丝不丟不丌丞丟丐() { }
+	internal 丁丂丌世丆丆丞专丈 七上丈丄业丒丙世丈() { }
 
-	internal override void 三丄丕丟丕三业丞丝() { }
+	internal override void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(三丆丅世丟丗丁丕丁 丘丂丆丁丈下丒一与, Action<GameObject> 世丆丑一丁丑丛丌一 = null) { }
+	internal void 世丅专与且万丌丗七(丁丂丌世丆丆丞专丈 丗业丄业世丈丙世七, Action<GameObject> 丄丄一丐丕丑丄不丗 = null) { }
 
 }

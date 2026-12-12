@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PromotionRewards_InfoUI"sv, "field"sv, "_titleLabel"sv, "private UILabel _titleLabel; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
     {"PromotionRewards_InfoUI"sv, "field"sv, "_itemListUi"sv, "private ItemListUI _itemListUi; //Field offset: 0x90"sv, "[SerializeField]"sv, 8, 144},
     {"PromotionRewards_InfoUI"sv, "field"sv, "_scrollViewHelper"sv, "private ScrollViewHelper _scrollViewHelper; //Field offset: 0x98"sv, "[SerializeField]"sv, 10, 152},
-    {"PromotionRewards_InfoUI"sv, "field"sv, "丗丟丐七下不丆丅丕"sv, "private IDisposable 丗丟丐七下不丆丅丕; //Field offset: 0xA0"sv, ""sv, 11, 160},
+    {"PromotionRewards_InfoUI"sv, "field"sv, "下丞专一业丙世丝丂"sv, "private IDisposable 下丞专一业丙世丝丂; //Field offset: 0xA0"sv, ""sv, 11, 160},
     {"PromotionRewards_InfoUI"sv, "method"sv, "PromotionRewards_InfoUI"sv, "public PromotionRewards_InfoUI() { }"sv, ""sv, 13, -1},
     {"PromotionRewards_InfoUI"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 15, -1},
     {"PromotionRewards_InfoUI"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 17, -1},
-    {"PromotionRewards_InfoUI"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "protected virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 19, -1},
-    {"PromotionRewards_InfoUI"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈, object 丗不专下丒丗丞丝丄 = null, 与丑不丙丞丅丒丒丐 三三三丛丒丂丙丟丒 = 0) { }"sv, ""sv, 21, -1},
-    {"PromotionRewards_InfoUI"sv, "method"sv, "丝业专丏丞业丝丕东"sv, "private void 丝业专丏丞业丝丕东() { }"sv, ""sv, 23, -1},
+    {"PromotionRewards_InfoUI"sv, "method"sv, "丌丌丏且与丝丗丗丁"sv, "private void 丌丌丏且与丝丗丗丁() { }"sv, ""sv, 19, -1},
+    {"PromotionRewards_InfoUI"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "protected virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 21, -1},
+    {"PromotionRewards_InfoUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, object 上丗丝万七丅丏万且 = null, 丐丒上丅丆丌丛丟丒 下丁专七丏东不世世 = 0) { }"sv, ""sv, 23, -1},
 }};
 }

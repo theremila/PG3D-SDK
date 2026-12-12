@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Profile/ProfileNew/PlayerProfileCustomizationCellButtonController.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.Profile.ProfileNew"sv, "class"sv, "PlayerProfileCustomizationCellButtonController"sv, "public class PlayerProfileCustomizationCellButtonController : SelectableButtonController"sv, ""sv, 3, -1},
-    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "field"sv, "丘丏丐丈丟三且不丙"sv, "private Action<PlayerProfileCell> 丘丏丐丈丟三且不丙; //Field offset: 0x68"sv, "[CompilerGenerated]"sv, 6, 104},
-    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "event"sv, "丘丏丐丈丟三且不丙"sv, "internal event Action<PlayerProfileCell> 丘丏丐丈丟三且不丙"sv, ""sv, 8, -1},
-    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController.丘丏丐丈丟三且不丙"sv, "accessor"sv, "add"sv, "internal add { } //Length: 172"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController.丘丏丐丈丟三且不丙"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "field"sv, "丂丆丗丗丈丂丘上东"sv, "private Action<PlayerProfileCell> 丂丆丗丗丈丂丘上东; //Field offset: 0x68"sv, "[CompilerGenerated]"sv, 6, 104},
+    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "event"sv, "丂丆丗丗丈丂丘上东"sv, "internal event Action<PlayerProfileCell> 丂丆丗丗丈丂丘上东"sv, ""sv, 8, -1},
+    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController.丂丆丗丗丈丂丘上东"sv, "accessor"sv, "add"sv, "internal add { } //Length: 172"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController.丂丆丗丗丈丂丘上东"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "method"sv, "PlayerProfileCustomizationCellButtonController"sv, "public PlayerProfileCustomizationCellButtonController() { }"sv, ""sv, 16, -1},
-    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "method"sv, "SelectButton"sv, "public virtual bool SelectButton(SelectableButton 丞丌丑丕业丕丑丁三) { }"sv, ""sv, 18, -1},
-    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "method"sv, "丂丗丐专一丘丏丕不"sv, "internal void 丂丗丐专一丘丏丕不(Action<PlayerProfileCell> 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "method"sv, "东丐且不丙丛丌丘丝"sv, "internal void 东丐且不丙丛丌丘丝(Action<PlayerProfileCell> 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "method"sv, "SelectButton"sv, "public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }"sv, ""sv, 18, -1},
+    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "method"sv, "下东三丁丏丗丂丑下"sv, "internal void 下东三丁丏丗丂丑下(Action<PlayerProfileCell> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"PGCompany.Profile.ProfileNew.PlayerProfileCustomizationCellButtonController"sv, "method"sv, "不丛东丏业丕丌丁上"sv, "internal void 不丛东丏业丕丌丁上(Action<PlayerProfileCell> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

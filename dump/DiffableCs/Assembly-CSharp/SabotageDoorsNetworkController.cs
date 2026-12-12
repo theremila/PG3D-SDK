@@ -1,8 +1,8 @@
 //Type is in global namespace
 
-public sealed class SabotageDoorsNetworkController : PhotonEventBehaviour, 三上丏丆东丙下丂丐
+public sealed class SabotageDoorsNetworkController : PhotonEventBehaviour, 丌三业丗丞与丕下丅
 {
-	private enum 丁上且丏丕东丆丟不 : int
+	private enum 丗专业上丛专且且下 : int
 	{
 		StartDoorSabotage = 0,
 	}
@@ -10,8 +10,8 @@ public sealed class SabotageDoorsNetworkController : PhotonEventBehaviour, 三�
 
 	public SabotageDoorsNetworkController() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	internal void 丅世东丙丞丄丈丄东(int 丙丄丕丆丈万丙上专) { }
+	internal void 东丁三三业丁丆三丐(int 丅下丌丘丂丌七七丒) { }
 
 }

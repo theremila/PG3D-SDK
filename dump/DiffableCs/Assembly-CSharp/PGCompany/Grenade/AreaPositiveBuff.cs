@@ -2,7 +2,7 @@ namespace PGCompany.Grenade;
 
 public class AreaPositiveBuff : MonoBehaviour
 {
-	private enum 丒一丆丝且丞东丞丈 : int
+	private enum 业丙丝丅丙丐不丆万 : int
 	{
 		BonusSpeed = 0,
 		BonusAttack = 1,
@@ -10,7 +10,7 @@ public class AreaPositiveBuff : MonoBehaviour
 
 	[Header("Settings effects")]
 	[SerializeField]
-	private 丒一丆丝且丞东丞丈[] arrayAreaPositiveEffec; //Field offset: 0x20
+	private 业丙丝丅丙丐不丆万[] arrayAreaPositiveEffec; //Field offset: 0x20
 	[SerializeField]
 	private float radiusDetectTarget; //Field offset: 0x28
 	[SerializeField]
@@ -31,14 +31,14 @@ public class AreaPositiveBuff : MonoBehaviour
 	private bool isIncludeVehicles; //Field offset: 0x3C
 	[SerializeField]
 	private bool isIncludeOwnVehicle; //Field offset: 0x3D
-	private Player_move_c 丘不不上丝丘丛世不; //Field offset: 0x40
-	private bool 丆丕丅丑丏丈丁丘丌; //Field offset: 0x48
-	private float 东且专丁丄丐丁上且; //Field offset: 0x4C
-	private int 专丛一丅丌一业丈七; //Field offset: 0x50
-	private List<Transform> 上东与丌丆世下丕丝; //Field offset: 0x58
-	private Transform 丄下万丗世丑丐世丟; //Field offset: 0x60
-	private bool 丂丑上一丆七丕且万; //Field offset: 0x68
-	private bool 丏丌丙丑业丞世丑丞; //Field offset: 0x69
+	private Player_move_c 丞丛不且且一丄丞丗; //Field offset: 0x40
+	private bool 三一万丟丕业丞丐丟; //Field offset: 0x48
+	private float 丒丁专丝丂丕丛世世; //Field offset: 0x4C
+	private int 不专不丙丒丏丙专世; //Field offset: 0x50
+	private List<Transform> 丄世与上丙东与丙丈; //Field offset: 0x58
+	private Transform 丅丈业丐专丝三丆下; //Field offset: 0x60
+	private bool 丂丂丅丄丙丂一专丟; //Field offset: 0x68
+	private bool 万丆丅丗业丆丈丗丒; //Field offset: 0x69
 
 	public AreaPositiveBuff() { }
 
@@ -48,14 +48,14 @@ public class AreaPositiveBuff : MonoBehaviour
 
 	private void Update() { }
 
-	private void 七丏丞丄三万丟下丛() { }
+	private void 三丛丟万丛东丌世丅(Transform 上世业且丁丝且丆丘) { }
 
-	private void 丒不丅丙丛丗丐丄丗(Transform 下丑丞丛丛丏世丐丆) { }
+	internal void 下丛丛七专丏丌丏不(Player_move_c 上下业三下丂丝丕不) { }
 
-	internal void 丗与一丏万丟三丘丅(int 丟丑东不丟万丒三下) { }
+	private void 丗东东丈丗丞不与丗(Transform 上世业且丁丝且丆丘) { }
 
-	private void 且下丄一丆丂丟丂且(Transform 下丑丞丛丛丏世丐丆) { }
+	internal void 丕丝且丝东丞上丌三(int 丐丅丙丗与业丌上丅) { }
 
-	internal void 世丞万丘丞三丌与七(Player_move_c 丂丒丁丂丕丈丑丞丝) { }
+	private void 丞下丙丂七丅丁丑丂() { }
 
 }

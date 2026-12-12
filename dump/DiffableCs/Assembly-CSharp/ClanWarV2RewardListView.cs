@@ -6,13 +6,13 @@ internal sealed class ClanWarV2RewardListView : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丒三丒丄丞与丞丕三, Int32> <>9__9_0; //Field offset: 0x8
+		public static Func<东上丁不不丐与万丑, Int32> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 且丂专丘丏一丝丅不(丒三丒丄丞与丞丕三 member) { }
+		internal int 丏丏丛丐与丈世丑业(东上丁不不丐与万丑 member) { }
 
 	}
 
@@ -33,12 +33,12 @@ internal sealed class ClanWarV2RewardListView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丂丝七丛且七下丄丑() { }
+	private void 一丏丝三丛东丛专丄(与丟专丟丑丘丂上丆 且下下丅丂丆丅业丅) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丐且业丈丑丌七丝丈() { }
 
-	private void 专七七丙且专丗丞丂(丛专丛丐丒丝丛三一 下丈丐下丈专业丐丘) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝() { }
+	internal void 世丅专与且万丌丗七() { }
 
 }

@@ -9,25 +9,17 @@ internal sealed class FortDamageableGenerator : PGBehaviour
 	private BaseIsInside _isInsidePlayer; //Field offset: 0x58
 	[SerializeField]
 	private BaseIsInside _isInsideFortObject; //Field offset: 0x60
-	private int 世丒下业东七丕与丗; //Field offset: 0x68
+	private int 丈专丗万业下丒丂下; //Field offset: 0x68
 	[CompilerGenerated]
-	private Action<Int32> 丂丞与上不丙丅与丄; //Field offset: 0x70
+	private Action<Int32> 丅丛丈世丕专丏丄专; //Field offset: 0x70
 	[CompilerGenerated]
-	private Action<Boolean> 丏且丝丝下丘世不丕; //Field offset: 0x78
-	private bool 上专丝丈专上丝丙东; //Field offset: 0x80
+	private Action<Boolean> 丝丟下丙丒丐丌专丆; //Field offset: 0x78
+	private bool 丄东丁丌世丘丑丝丅; //Field offset: 0x80
 	[CompilerGenerated]
-	private Action<Int32> 上丘丁丅业丂丙丘一; //Field offset: 0x88
-	private int 丄丄丂丕丙丂丆丅丆; //Field offset: 0x90
+	private Action<Int32> 一丗丙丁丄丗且丗丕; //Field offset: 0x88
+	private int 丕七丛丗一丘丗丈一; //Field offset: 0x90
 
-	public event Action<Int32> 丂丞与上不丙丅与丄
-	{
-		[CompilerGenerated]
-		 add { } //Length: 172
-		[CompilerGenerated]
-		 remove { } //Length: 172
-	}
-
-	public event Action<Int32> 上丘丁丅业丂丙丘一
+	public event Action<Int32> 一丗丙丁丄丗且丗丕
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -35,7 +27,7 @@ internal sealed class FortDamageableGenerator : PGBehaviour
 		 remove { } //Length: 186
 	}
 
-	public event Action<Boolean> 丏且丝丝下丘世不丕
+	public event Action<Int32> 丅丛丈世丕专丏丄专
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -43,17 +35,25 @@ internal sealed class FortDamageableGenerator : PGBehaviour
 		 remove { } //Length: 172
 	}
 
-	internal DamageableObject 七丛丁丅丛不且东且
+	public event Action<Boolean> 丝丟下丙丒丐丌专丆
+	{
+		[CompilerGenerated]
+		 add { } //Length: 172
+		[CompilerGenerated]
+		 remove { } //Length: 172
+	}
+
+	internal DamageableObject 丆丌万上丌与与丕丑
 	{
 		internal get { } //Length: 5
 	}
 
-	public int 丞丈丁与丅与丅业丅
+	public int 且丒一丏丌丆丟万丄
 	{
 		 get { } //Length: 7
 	}
 
-	internal int 丞三丙丆丁丐丛丅与
+	internal int 东三一七丆世丗且丌
 	{
 		internal get { } //Length: 4
 	}
@@ -61,13 +61,13 @@ internal sealed class FortDamageableGenerator : PGBehaviour
 	public FortDamageableGenerator() { }
 
 	[CompilerGenerated]
-	public void add_OnChangeMobCount(Action<Int32> 丞丟丟上七丗不下丐) { }
+	public void add_OnChangeMobCount(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_OnChangePlayerCount(Action<Int32> 丞丟丟上七丗不下丐) { }
+	public void add_OnChangePlayerCount(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_OnEnterMyPlayer(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	public void add_OnEnterMyPlayer(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
 	private void Awake() { }
 
@@ -76,26 +76,26 @@ internal sealed class FortDamageableGenerator : PGBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public void remove_OnChangeMobCount(Action<Int32> 丞丟丟上七丗不下丐) { }
+	public void remove_OnChangeMobCount(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OnChangePlayerCount(Action<Int32> 丞丟丟上七丗不下丐) { }
+	public void remove_OnChangePlayerCount(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OnEnterMyPlayer(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	public void remove_OnEnterMyPlayer(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
 	private void Update() { }
 
-	internal DamageableObject 丅且一丑丐丌丈世与() { }
+	internal DamageableObject 丂丌丕丘丟三三丟丒() { }
 
-	private void 万与丟丄丟不一与丝() { }
+	private void 丏业丒与丒丝丅丟东() { }
 
-	internal bool 上且东世业万且丟丕() { }
+	internal bool 丐世上业丏丏丁丛且() { }
 
-	private void 下丘丈不丆东业丏万() { }
+	internal int 专丏东丏丑丌一丙不() { }
 
-	internal int 丕丗丙丒业东下万丘() { }
+	private void 丕丏丏丙专丌丏且下() { }
 
-	private void 世丕万三丕丄丘专不() { }
+	private void 丝丄丟丂三专三丗上() { }
 
 }

@@ -14,34 +14,45 @@ public class SeasonEndView : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丌丆丕丝丛丈下丌丏(FrameResizer x) { }
+		internal void 丑专丝不业丅丘下丄(FrameResizer x) { }
 
-		internal SkinItem 丌万专专业丒三世丛(KeyValuePair<String, SkinItem> kvp) { }
+		internal void 丛丅丏丄专不专丁丄(FrameResizer x) { }
 
-		internal void 世丅丐七丟丁丅丂丕(FrameResizer x) { }
+		internal SkinItem 丛丆丐丗专丁丛丁丞(KeyValuePair<String, SkinItem> kvp) { }
 
 	}
 
+	internal enum 丁丑一丌一丙三丐七 : int
+	{
+		None = 0,
+		SeasonEnd = 1,
+		LeagueChange = 2,
+	}
+
 	[CompilerGenerated]
-	private sealed class 丈业丞丈与丞丗一丌
+	private sealed class 不上且丁丐丑一丁丛
 	{
 		public Action endAction; //Field offset: 0x10
 
-		public 丈业丞丈与丞丗一丌() { }
+		public 不上且丁丐丑一丁丛() { }
 
-		internal void 世丄且丕且丙丈丈业() { }
+		internal void 丐一丕业不专丘丏丙() { }
 
-	}
-
-	private enum 专万不且世万丘丂业 : int
-	{
-		None = 0,
-		ShowLeague = 1,
-		Close = 2,
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丒丌东丒且且万且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丙丕丕万上丒丕丘
+	{
+		public RatingLeague league; //Field offset: 0x10
+
+		public 丐丙丕丕万上丒丕丘() { }
+
+		internal bool 丑下万且丁七丒丐丆(KeyValuePair<String, SkinItem> kvp) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘丞丕与丒丟丘下世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -62,7 +73,7 @@ public class SeasonEndView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丒丌东丒且且万且(int <>1__state) { }
+		public 丘丞丕与丒丟丘下世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -80,35 +91,24 @@ public class SeasonEndView : MonoBehaviour
 
 	}
 
-	internal enum 丗且丕丞丗上万丛丙 : int
+	private enum 东与丒丈丑丗丂丟丗 : int
 	{
 		None = 0,
-		SeasonEnd = 1,
-		LeagueChange = 2,
+		ShowLeague = 1,
+		Close = 2,
 	}
 
+	private static SeasonEndView 上业三三专丝世业世; //Field offset: 0x0
+	private const string 丁丂且下丏丟万丟万; //Field offset: 0x0
+	private static Transform 不丘丗世丛丗丈不丏; //Field offset: 0x8
+	internal static bool 上丂业丂且世丘上七; //Field offset: 0x10
+	internal static bool 世丛丐丌丁丙丛丞丑; //Field offset: 0x11
 	[CompilerGenerated]
-	private sealed class 丛三下丈丈丘上与三
-	{
-		public RatingLeague league; //Field offset: 0x10
-
-		public 丛三下丈丈丘上与三() { }
-
-		internal bool 丌业丐丅上世丒丂且(KeyValuePair<String, SkinItem> kvp) { }
-
-	}
-
-	private static SeasonEndView 下万丝丛业丁一丕丁; //Field offset: 0x0
-	private const string 丟丗丞丄丈丘丅丕丒; //Field offset: 0x0
-	private static Transform 三业丆丁丞下丒丌万; //Field offset: 0x8
-	internal static bool 丂专丘丐一丑且丛丂; //Field offset: 0x10
-	internal static bool 丟丝三丌世丞丕与丂; //Field offset: 0x11
-	[CompilerGenerated]
-	private static int <丕下丒世丐业东丘万>k__BackingField; //Field offset: 0x14
-	private static Coroutine 丛丏与丕专一丕丝丐; //Field offset: 0x18
-	private Action 东丙丄不丂丁一丂与; //Field offset: 0x20
-	private Nullable<Boolean> 丗丐丑丕丁三丂丛丕; //Field offset: 0x28
-	public 丗且丕丞丗上万丛丙 ViewState; //Field offset: 0x2C
+	private static int <与丌丛丂专与专丟不>k__BackingField; //Field offset: 0x14
+	private static Coroutine 丞丁且上与丁一丅七; //Field offset: 0x18
+	private Action 不业丐丑七丐且丛三; //Field offset: 0x20
+	private Nullable<Boolean> 不丛一七丛上七丅丄; //Field offset: 0x28
+	public 丁丑一丌一丙三丐七 ViewState; //Field offset: 0x2C
 	[Header("Titles")]
 	public UILabel[] SeasonTitle; //Field offset: 0x30
 	public UILabel[] LeagueTitle; //Field offset: 0x38
@@ -170,47 +170,37 @@ public class SeasonEndView : MonoBehaviour
 	private UILabel _resetTrophiesLeabel; //Field offset: 0x110
 	[Space(10)]
 	public ButtonHandler ButtonBackground; //Field offset: 0x118
-	private 专万不且世万丘丂业 一丂丛丕丂丐丗丛万; //Field offset: 0x120
-	private TournamentReward 一东丒丆丏丒丕不上; //Field offset: 0x128
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x130
-	private int 与丁丆丐一世三且东; //Field offset: 0x138
-	private int 丘丐世万丞丄丒丙世; //Field offset: 0x13C
+	private 东与丒丈丑丗丂丟丗 与丂不丗丝下三丅丐; //Field offset: 0x120
+	private TournamentReward 丁专丝丞丞世一丞三; //Field offset: 0x128
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x130
+	private int 丐万七三下丐丘丝丏; //Field offset: 0x138
+	private int 下专丙与东丛丆丒丛; //Field offset: 0x13C
 	[SerializeField]
 	private Camera cupsCamera; //Field offset: 0x140
 	[SerializeField]
 	private GameObject tapToContinueLableObject; //Field offset: 0x148
 
-	public Transform 一丌且与专丂丘丄丞
-	{
-		 get { } //Length: 8
-	}
-
-	public UIBasicSprite[] 丆丆丒与丝丅东丄丏
+	public UIBasicSprite[] 丄丂业万与丘专丁丞
 	{
 		 get { } //Length: 374
 	}
 
-	public AudioClip 上专且世丈三丂七专
+	public AudioClip 三不丐且丑丒丟上丈
 	{
 		 get { } //Length: 8
 	}
 
-	public AudioClip[] 丏丌丆与丌一上一万
-	{
-		 get { } //Length: 8
-	}
-
-	public AudioClip 丑下七与专东丂世与
-	{
-		 get { } //Length: 8
-	}
-
-	public static SeasonEndView 丒丘丆丒丟丕万东东
+	public static SeasonEndView 丑一三丏不丞上丅万
 	{
 		 get { } //Length: 54
 	}
 
-	internal static int 丗专丁专丈七丐丒下
+	public Transform 丑丝丛且丕丏东七丌
+	{
+		 get { } //Length: 8
+	}
+
+	internal static int 丕不不丙丐万丌丝丙
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -218,7 +208,17 @@ public class SeasonEndView : MonoBehaviour
 		private set { } //Length: 59
 	}
 
-	public Transform 世丟丁丟下丝丆与丆
+	public AudioClip 世万三下不丆专丝丆
+	{
+		 get { } //Length: 8
+	}
+
+	public Transform 丝丌丐世丏丟丙世丐
+	{
+		 get { } //Length: 8
+	}
+
+	public AudioClip[] 丞东丈丒丛不三丆丒
 	{
 		 get { } //Length: 8
 	}
@@ -243,7 +243,7 @@ public class SeasonEndView : MonoBehaviour
 
 	public UIBasicSprite[] get_TrophyItemsTextures() { }
 
-	public void HandleContinueClicked(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	public void HandleContinueClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	private void OnDestroy() { }
 
@@ -251,53 +251,53 @@ public class SeasonEndView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 一丞丌三东丅丑丆丙() { }
+	private void 丂一三丛专丏丄东丐(ShieldView 丄上丄丛丛下世丄丟, int 三丘世丗丌东丘丄丁, GameObject[] 万与丏下万丛丞与不) { }
 
-	private void 一丟丝丏且丆上世丅(TournamentReward 丐丄丗丑丗丁丆万丁) { }
+	private string 丂丕丆且七丐不丞与(RatingLeague 丟丅丄与专上丆丙三) { }
 
-	private string 丁不业上世丂丗七丕(RatingLeague 专丏不专丅世丙丂丘) { }
+	private void 丆丐东丛丐丟专丞丛(Action 丗丟丘不万丁丝上丅) { }
 
-	private void 丅上下一下东且下丐() { }
+	private void 万丕丞丏丒七丒丛专() { }
 
-	private void 丅丒上三丟丙万丛丙(TournamentReward 丕丟丈上丌且与丗丝) { }
-
-	private string 丆丆三丒丛丈丅下丌(RatingLeague 专丏不专丅世丙丂丘) { }
-
-	private void 上丌上丅丝丈丛丆丏() { }
-
-	[IteratorStateMachine(typeof(专丒丌东丒且且万且))]
-	private static IEnumerator 上丛丅一丌丂丄丙丙(Transform 三且一不丑丝丐万丏, Action 丑丏世万丆丘下丒丂, TournamentReward 丐丄丗丑丗丁丆万丁) { }
-
-	private void 下上上丅丗三丗丅丈(OfferItem 丐丄丗丑丗丁丆万丁) { }
-
-	private void 与丌丈丝专丒丅业业() { }
-
-	private void 丐七丟丏丞丄丛丙丗(TournamentReward 丐丄丗丑丗丁丆万丁) { }
-
-	private string 丐上丂万万丐丄七丐(RatingLeague 专丏不专丅世丙丂丘) { }
+	private void 三业丛丁丟丞且与丈(TournamentReward 与丟丒下上世丒丗上) { }
 
 	[CompilerGenerated]
-	internal static int 专七丌丂丏丗丐世世() { }
+	internal static int 上丆丌且丛丛上丄上() { }
 
-	private List<Texture> 专下丟丞丝七不丄丌(RatingLeague 专丏不专丅世丙丂丘, List<String> 万万下上世丝专丕丘) { }
+	private void 丌丌丏且与丝丗丗丁() { }
 
-	private void 丗丛七上且东丟上丈(Action 丈丒丐三丙丑丐丄万) { }
+	private void 丌丗专丈不丗丁丟丕() { }
 
-	private string 丕丒丏丗七丈下丟丛() { }
-
-	private void 丛东丁丕丟世下万一() { }
-
-	private void 丛丟三丁业丝丘丁七() { }
-
-	private void 东丂丑万丐三丟丘丛() { }
-
-	internal static void 东丈世丐丐万下丑丞(Transform 三且一不丑丝丐万丏, Action 丑丏世万丆丘下丒丂, TournamentReward 丐丄丗丑丗丁丆万丁) { }
-
-	private void 丝丌丞丅万专丝丒上(ShieldView 丏丏丆丗万丌丙丏三, int 一丙丅丘东丗下丝丟, GameObject[] 丟丟上专丁丝丝东万) { }
-
-	private void 丝业专丏丞业丝丕东() { }
+	[IteratorStateMachine(typeof(丘丞丕与丒丟丘下世))]
+	private static IEnumerator 与丏丈丄丄不丘丕丏(Transform 丟丅丂东业不三丙三, Action 丝丁丘丙世丐东丅下, TournamentReward 与丟丒下上世丒丗上) { }
 
 	[CompilerGenerated]
-	private static void 丟丅丛不丆丅丐一万(int 丞丟丟上七丗不下丐) { }
+	private static void 丏丏丙不专丄丌万丑(int 丞丟丙丅下万丒丙七) { }
+
+	private void 丑下丁丕丙不万丟丑() { }
+
+	private void 丒万丑丅丟丁丘丝丙() { }
+
+	private string 丒丐丁丁丗丙丑且上(RatingLeague 丟丅丄与专上丆丙三) { }
+
+	private string 丗业丝且不下丒业丕(RatingLeague 丟丅丄与专上丆丙三) { }
+
+	private void 丕丅专一且世丟丈丏() { }
+
+	internal static void 业丏丅七丟一丅世丝(Transform 丟丅丂东业不三丙三, Action 丝丁丘丙世丐东丅下, TournamentReward 与丟丒下上世丒丗上) { }
+
+	private void 业丕不丌与东世丞不(TournamentReward 三不丄丕东丐丁丕三) { }
+
+	private string 丛丛丈下三不专下丁() { }
+
+	private void 东丝丄丝上丙丏丂丙(OfferItem 与丟丒下上世丒丗上) { }
+
+	private void 丞丕不丂丟丝上丁不() { }
+
+	private List<Texture> 丟一丗丏丙丑丏且丏(RatingLeague 丟丅丄与专上丆丙三, List<String> 丟专三丑丛与一丛丑) { }
+
+	private void 丟与丙丝三丂丒丁世(TournamentReward 与丟丒下上世丒丗上) { }
+
+	private void 丟业上世丝丌万七丁() { }
 
 }

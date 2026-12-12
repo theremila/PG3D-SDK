@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BonuseWithWeight.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "struct"sv, "BonuseWithWeight"sv, "public struct BonuseWithWeight"sv, ""sv, 3, -1},
-    {"BonuseWithWeight"sv, "field"sv, "typeBonuse"sv, "public 丛丈丐万丄丝丟七上 typeBonuse; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BonuseWithWeight"sv, "field"sv, "typeBonuse"sv, "public 且丂丄且丈丂丂丆丒 typeBonuse; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"BonuseWithWeight"sv, "field"sv, "weightBonuse"sv, "public float weightBonuse; //Field offset: 0x4"sv, ""sv, 6, 4},
 }};
 }

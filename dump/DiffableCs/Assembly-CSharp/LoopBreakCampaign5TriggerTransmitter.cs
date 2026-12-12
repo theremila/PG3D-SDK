@@ -2,15 +2,15 @@
 
 public class LoopBreakCampaign5TriggerTransmitter : PGBehaviour
 {
-	public 丘丛丐丒不东丝三三 triggerType; //Field offset: 0x50
+	public 丒东丕一丕丂上丞丕 triggerType; //Field offset: 0x50
 	public bool isOneTimeTrigger; //Field offset: 0x54
-	private Action<丘丛丐丒不东丝三三> 丘一丂丟丙东丁丌丗; //Field offset: 0x58
-	private bool 丆下丆丏丙丂丂上专; //Field offset: 0x60
+	private Action<丒东丕一丕丂上丞丕> 丅丄东丟丆东专业丐; //Field offset: 0x58
+	private bool 专不丏世业丝丕一丟; //Field offset: 0x60
 
 	public LoopBreakCampaign5TriggerTransmitter() { }
 
-	private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
 
-	public void Setup(Action<丘丛丐丒不东丝三三> 丗丏且上七丑丂丒专) { }
+	public void Setup(Action<丒东丕一丕丂上丞丕> 七丏与七丆丐丞丞下) { }
 
 }

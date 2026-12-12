@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.DevChangeRuntimeId"sv, "field"sv, "_id"sv, "private string _id; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.DevChangeRuntimeId"sv, "field"sv, "_idHash"sv, "private string _idHash; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PGCompany.DevChangeRuntimeId"sv, "method"sv, "DevChangeRuntimeId"sv, "public DevChangeRuntimeId() { }"sv, ""sv, 10, -1},
-    {"PGCompany.DevChangeRuntimeId"sv, "method"sv, "丁丗丌丗一丟丟丞三"sv, "private void 丁丗丌丗一丟丟丞三() { }"sv, ""sv, 12, -1},
+    {"PGCompany.DevChangeRuntimeId"sv, "method"sv, "丞丆丁丕丂丙丐丙与"sv, "private void 丞丆丁丕丂丙丐丙与() { }"sv, ""sv, 12, -1},
 }};
 }

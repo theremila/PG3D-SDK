@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"IRewardView"sv, "field"sv, "nameLabel"sv, "private UILabel nameLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"IRewardView"sv, "field"sv, "descriptionLabel"sv, "private UILabel descriptionLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"IRewardView"sv, "field"sv, "countOrSecondsLabel"sv, "private UILabel countOrSecondsLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
-    {"IRewardView"sv, "field"sv, "一丅丝丕丛丘世丙丂"sv, "private 与丆丐丘丏万丗专与 一丅丝丕丛丘世丙丂; //Field offset: 0x78"sv, ""sv, 15, 120},
-    {"IRewardView"sv, "property"sv, "上七上丌世丑丐东丕"sv, "public 与丆丐丘丏万丗专与 上七上丌世丑丐东丕"sv, ""sv, 17, -1},
-    {"IRewardView.上七上丌世丑丐东丕"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 19, -1},
+    {"IRewardView"sv, "field"sv, "不万丆世丆丕丐世丘"sv, "private 不丏业且丗世丙不世 不万丆世丆丕丐世丘; //Field offset: 0x78"sv, ""sv, 15, 120},
+    {"IRewardView"sv, "property"sv, "下丘丕业且丅且下丏"sv, "public 不丏业且丗世丙不世 下丘丕业且丅且下丏"sv, ""sv, 17, -1},
+    {"IRewardView.下丘丕业且丅且下丏"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 19, -1},
     {"IRewardView"sv, "method"sv, "IRewardView"sv, "public IRewardView() { }"sv, ""sv, 22, -1},
-    {"IRewardView"sv, "method"sv, "get_Reward"sv, "public 与丆丐丘丏万丗专与 get_Reward() { }"sv, ""sv, 24, -1},
-    {"IRewardView"sv, "method"sv, "Setup"sv, "public void Setup(与丆丐丘丏万丗专与 丐丄丗丑丗丁丆万丁) { }"sv, ""sv, 26, -1},
+    {"IRewardView"sv, "method"sv, "get_Reward"sv, "public 不丏业且丗世丙不世 get_Reward() { }"sv, ""sv, 24, -1},
+    {"IRewardView"sv, "method"sv, "Setup"sv, "public void Setup(不丏业且丗世丙不世 与丟丒下上世丒丗上) { }"sv, ""sv, 26, -1},
     {"IRewardView"sv, "method"sv, "UpdateView"sv, "public void UpdateView() { }"sv, ""sv, 28, -1},
 }};
 }

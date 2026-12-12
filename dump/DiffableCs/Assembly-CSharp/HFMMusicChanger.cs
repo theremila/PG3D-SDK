@@ -11,6 +11,6 @@ internal sealed class HFMMusicChanger : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丗万上不东丞业丘不(bool 丛上丌东丕下丟万丗) { }
+	private void 丞丙丟丛下上丆三丆(bool 一丄丞一万丞不丝丛) { }
 
 }

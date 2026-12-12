@@ -2,18 +2,18 @@
 
 internal class TaskHubTabViewComponentBase : PGBehaviour
 {
-	internal TaskHubTabViewBase 丐丛上丂丑丑丙丈且; //Field offset: 0x50
-	protected 丗丅丐下专丗丂世丗 丒上不丒丂丟丕丁下; //Field offset: 0x58
+	internal TaskHubTabViewBase 与丂七丟丘丐丐上丘; //Field offset: 0x50
+	protected 不丏丈丈丛专丏三丒 且丟丐万丑丐丐丈丌; //Field offset: 0x58
 
-	internal 丗丅丐下专丗丂世丗 不丛三丈专上专丒丟
+	internal 不丏丈丈丛专丏三丒 不东丑东专丗三丂丕
 	{
 		internal get { } //Length: 5
 	}
 
 	public TaskHubTabViewComponentBase() { }
 
-	internal 丗丅丐下专丗丂世丗 丐与丏与东丗下丏丏() { }
+	internal 不丏丈丈丛专丏三丒 丌丂三与丅不下丁丞() { }
 
-	internal override void 丙一丈丞上万丑业丝(丗丅丐下专丗丂世丗 丌丏不丛丗丕丆丁丁) { }
+	internal override void 世丅专与且万丌丗七(不丏丈丈丛专丏三丒 万万丁丝丄丕不且一) { }
 
 }

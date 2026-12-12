@@ -42,32 +42,32 @@ internal sealed class AdvertisingChestWindowView : MonoBehaviour
 	internal AudioClip timerCompleted; //Field offset: 0xB0
 	[SerializeField]
 	internal TargetsAdsPolicyBanner policyBanner; //Field offset: 0xB8
-	private Action 丅三丌万丞三且一与; //Field offset: 0xC0
-	private Action 不丗丗丞丙不丏专不; //Field offset: 0xC8
-	private Action 丗万丞丐业丙丘且万; //Field offset: 0xD0
-	private Action 丐丗丒三丌丂丂三丘; //Field offset: 0xD8
+	private Action 丙丝丕丐丅丈丑且丟; //Field offset: 0xC0
+	private Action 与上不丗丐东丑丆与; //Field offset: 0xC8
+	private Action 七世丆丙丏专下丅丘; //Field offset: 0xD0
+	private Action 丗万业丛七丏丟丞丆; //Field offset: 0xD8
 
-	internal Action 丂丙万与丌丆与丂丞
+	internal Action 一丌丑丘丙丌丁业丟
 	{
 		internal set { } //Length: 19
 	}
 
-	internal Action 丌丗丞七世丞丑世不
-	{
-		internal set { } //Length: 19
-	}
-
-	private static bool 丕丄丌丟丘丙丞上丂
+	private static bool 丄世丒不与丆丂三一
 	{
 		private get { } //Length: 7
 	}
 
-	internal Action 业丆东丄与丟三丐万
+	internal Action 三丌丈东丗丄丅七丞
 	{
 		internal set { } //Length: 19
 	}
 
-	internal Action 丞上丆丈丟不与东丌
+	internal Action 世与丆下丞且丗丘丏
+	{
+		internal set { } //Length: 19
+	}
+
+	internal Action 丛丟丘丅丒上丏不丌
 	{
 		internal set { } //Length: 19
 	}
@@ -82,18 +82,18 @@ internal sealed class AdvertisingChestWindowView : MonoBehaviour
 
 	private void OnDisable() { }
 
-	internal void 七世丒一丁三丘丌丗(Action 丞丟丟上七丗不下丐) { }
+	internal void 一东与丂不丕丅专上(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丄丄丐丞丈且丏上东(Action 丞丟丟上七丗不下丐) { }
+	internal void 丄且世上丙东丗下一(Action 丞丟丙丅下万丒丙七) { }
 
-	private static bool 不丌世丘丂丅丕丙专() { }
+	private static bool 下世丝丘与丞丁丐丄() { }
 
-	internal bool 丏丂丂丆丁世东三丗(AudioClip 丛丝专丘且丞丒丝丅) { }
+	internal void 世丞丕丌七下丄丈上(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丐丟丆上丝丝丂丄万(Action 丞丟丟上七丗不下丐) { }
+	internal bool 丙丗丘世下东丛丞丘(AudioClip 一丏七下丈万丟丅业) { }
 
-	private void 丒丞丗丆丑业下丘丛() { }
+	private void 东上万丗丕丆不丆丏() { }
 
-	internal void 丝东东三丁丐一丁丝(Action 丞丟丟上七丗不下丐) { }
+	internal void 丟下丆丄丁丂不丙丑(Action 丞丟丙丅下万丒丙七) { }
 
 }

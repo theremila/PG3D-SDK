@@ -3,7 +3,7 @@
 public sealed class WeaponSwipeController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟东丅丕业丅与丆万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丝与万万丝丆丛专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public sealed class WeaponSwipeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟东丅丕业丅与丆万(int <>1__state) { }
+		public 丗丝与万万丝丆丛专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,11 +42,11 @@ public sealed class WeaponSwipeController : MonoBehaviour
 
 	}
 
-	private UIWrapContent 不丛不丗丗丕丕丑万; //Field offset: 0x20
-	private UIScrollView 丄丗上丁丗下不丛丟; //Field offset: 0x28
-	private Player_move_c 下丒丄且丙丘专上三; //Field offset: 0x30
-	private MyCenterOnChild 丄丑丁丂丆丗丁丕上; //Field offset: 0x38
-	private bool 专丘下下丗丁丈东世; //Field offset: 0x40
+	private UIWrapContent 丟丝丒丌专丗丒不丟; //Field offset: 0x20
+	private UIScrollView 一世丅丄上一丕上丒; //Field offset: 0x28
+	private Player_move_c 丘业七丙丏丙东下三; //Field offset: 0x30
+	private MyCenterOnChild 且专世丂丌丏丆丐丞; //Field offset: 0x38
+	private bool 世丐丒上丛世上丂丆; //Field offset: 0x40
 
 	public WeaponSwipeController() { }
 
@@ -58,11 +58,11 @@ public sealed class WeaponSwipeController : MonoBehaviour
 
 	public void UpdateContent() { }
 
-	[IteratorStateMachine(typeof(丟东丅丕业丅与丆万))]
-	private IEnumerator 丂七七丗丕七不丈丞(float 业丑丈丑专万万丛丕) { }
+	private void 丂丁不丑三东三丗世() { }
 
-	private void 三下丂丂东东丄下丙() { }
+	[IteratorStateMachine(typeof(丗丝与万万丝丆丛专))]
+	private IEnumerator 丈丗丌东丅丅丗丅丌(float 丏一且世不丟三丒东) { }
 
-	private void 东丞丘一七丘丐且丌() { }
+	private void 丏丁业上业下丁业丅() { }
 
 }

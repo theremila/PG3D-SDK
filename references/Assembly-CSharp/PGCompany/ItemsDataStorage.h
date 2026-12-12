@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"PGCompany.ItemsDataStorage.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 332"sv, ""sv, 26, -1},
     {"PGCompany.ItemsDataStorage"sv, "method"sv, "ItemsDataStorage"sv, "public ItemsDataStorage() { }"sv, ""sv, 29, -1},
     {"PGCompany.ItemsDataStorage"sv, "method"sv, "get_Instance"sv, "internal static ItemsDataStorage get_Instance() { }"sv, ""sv, 31, -1},
-    {"PGCompany.ItemsDataStorage"sv, "method"sv, "东不丞东丂不丄不丕"sv, "private void 东不丞东丂不丄不丕() { }"sv, ""sv, 33, -1},
+    {"PGCompany.ItemsDataStorage"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 33, -1},
 }};
 }

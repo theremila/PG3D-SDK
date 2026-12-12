@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"TemplateEventViewComonentProgressView"sv, "method"sv, "TemplateEventViewComonentProgressView"sv, "public TemplateEventViewComonentProgressView() { }"sv, ""sv, 14, -1},
     {"TemplateEventViewComonentProgressView"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
     {"TemplateEventViewComonentProgressView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
-    {"TemplateEventViewComonentProgressView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, 与丗且七丌一丐丗丅 上世丆一丞丘丛丏丆) { }"sv, ""sv, 20, -1},
+    {"TemplateEventViewComonentProgressView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }"sv, ""sv, 20, -1},
 }};
 }

@@ -3,8 +3,8 @@ namespace Rilisoft;
 [ExecuteInEditMode]
 internal class LobbyItemSkyboxComponent : MonoBehaviour
 {
-	private Color 丝丑丁丐三丝丒丅专; //Field offset: 0x20
-	private FogSettings 丆世丁丛丝不下七丅; //Field offset: 0x30
+	private Color 丕丁丈专一业丈与丏; //Field offset: 0x20
+	private FogSettings 且丝万丘丛丈下丌丒; //Field offset: 0x30
 	[SerializeField]
 	private List<GameObject> _listObjectsInLobby; //Field offset: 0x38
 	[SerializeField]
@@ -20,6 +20,6 @@ internal class LobbyItemSkyboxComponent : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丞业丙丆与丗丌下丝(bool 丞与丑丐东业丂上世) { }
+	internal void 东东丏丘万丒丛丟不(bool 丘丅丟丝丕丑丄下丌) { }
 
 }

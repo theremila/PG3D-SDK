@@ -3,7 +3,7 @@
 public class OnOpenModuleChestUI : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁万丒丒与与一丒丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞东丈丅丒丘丌东丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class OnOpenModuleChestUI : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁万丒丒与与一丒丂(int <>1__state) { }
+		public 丞东丈丅丒丘丌东丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,16 +40,16 @@ public class OnOpenModuleChestUI : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丌世丐东丙丛万不丆; //Field offset: 0x0
+	private static Action 丕丛丒丛丝丘丆丄丌; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丑世丗丁世下三与丕; //Field offset: 0x8
+	private static Action 专丅丗丛业七丒丒丌; //Field offset: 0x8
 	[CompilerGenerated]
-	private static OnOpenModuleChestUI <专丝一丄丞三丟丏万>k__BackingField; //Field offset: 0x10
+	private static OnOpenModuleChestUI <业与丁丕丌丌世丘上>k__BackingField; //Field offset: 0x10
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x20
 	[SerializeField]
@@ -64,23 +64,15 @@ public class OnOpenModuleChestUI : MonoBehaviour
 	private float animateRewardDelay; //Field offset: 0x48
 	[SerializeField]
 	private List<UILabel> headerLabels; //Field offset: 0x50
-	private ModuleChestAnimationController 丅七世万丆丌上丟丅; //Field offset: 0x58
+	private ModuleChestAnimationController 下丘丏丈不丄世丄一; //Field offset: 0x58
 	[SerializeField]
 	private GameObject modulesTutorialHint; //Field offset: 0x60
-	private List<InventoryItemView> 一丐丘丒丆一且不东; //Field offset: 0x68
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x70
-	private Transform 丝丑丝丐丒丏七丅丂; //Field offset: 0x78
-	private AudioClip 与丈丒丅丞丙丛丂丈; //Field offset: 0x80
+	private List<InventoryItemView> 丞丌丑不丕丐丆与业; //Field offset: 0x68
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x70
+	private Transform 三不且专丐丘丐一东; //Field offset: 0x78
+	private AudioClip 七且丞丈丏丞一专丕; //Field offset: 0x80
 
-	internal static event Action 丌世丐东丙丛万不丆
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 180
-		[CompilerGenerated]
-		internal remove { } //Length: 180
-	}
-
-	internal static event Action 丑世丗丁世下三与丕
+	internal static event Action 专丅丗丛业七丒丒丌
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -88,7 +80,20 @@ public class OnOpenModuleChestUI : MonoBehaviour
 		internal remove { } //Length: 184
 	}
 
-	internal static OnOpenModuleChestUI 一丂丅东丞丏丏丟业
+	internal static event Action 丕丛丒丛丝丘丆丄丌
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 180
+		[CompilerGenerated]
+		internal remove { } //Length: 180
+	}
+
+	private AudioClip 丂丆丆丄丙丙丒下丐
+	{
+		private get { } //Length: 100
+	}
+
+	internal static OnOpenModuleChestUI 世丗万丞丄东上丘七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -96,12 +101,7 @@ public class OnOpenModuleChestUI : MonoBehaviour
 		private set { } //Length: 86
 	}
 
-	private AudioClip 下且丗丝业丐丏丂丞
-	{
-		private get { } //Length: 100
-	}
-
-	private AudioClip 丟万不且丂丒三三丄
+	private AudioClip 东上丄丙丆丂上下上
 	{
 		private get { } //Length: 202
 	}
@@ -110,40 +110,40 @@ public class OnOpenModuleChestUI : MonoBehaviour
 
 	public void Hide() { }
 
-	private AudioClip 一上丙专东丒上七上() { }
+	[CompilerGenerated]
+	private void 丆丛丌上不三丏丆丄() { }
 
-	private void 七丄一丕上丏丌丑丙() { }
+	private AudioClip 丈丄丛丑丒万七丈丒() { }
 
 	[CompilerGenerated]
-	internal static void 七丝且丘七丁下七丌(Action 丞丟丟上七丗不下丐) { }
-
-	private AudioClip 丆丈丙丙丂上下丟下() { }
+	internal static void 下丝不丟丆业丒一丈(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丆业丞丂丛丈丛丆与(Action 丞丟丟上七丗不下丐) { }
+	private static void 丌三丈丙上丕丅丞不(OnOpenModuleChestUI 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static OnOpenModuleChestUI 三丕丅丌丙东丄丅丌() { }
+	internal static OnOpenModuleChestUI 不万丟丝不丞丕世丂() { }
 
-	[IteratorStateMachine(typeof(丁万丒丒与与一丒丂))]
-	private IEnumerator 上丁业专与丕丙七丝() { }
-
-	private void 上丈丑下丌不丅丘丞(List<OfferItem> 下专万丞丌丘不不丂) { }
+	private void 与丆三丗丅丞不丛三() { }
 
 	[CompilerGenerated]
-	internal static void 丑专三丈丕丂专丂丕(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丏丗下丞丐丄丁丆丈(Action 丞丟丙丅下万丒丙七) { }
+
+	private AudioClip 丐世丐丗上丁一丑丏() { }
+
+	private void 且丄丕丕丁七东丟丝() { }
+
+	internal void 丘丏业丏丛不一丘丌(丈丑丏世一丆丒丝丁 丑且丁世丙下七丏丝, List<OfferItem> 丗丂下丐东下一三丅, Transform 不丘丗世丛丗丈不丏) { }
 
 	[CompilerGenerated]
-	internal static void 专下下且与业丐丌丘(Action 丞丟丟上七丗不下丐) { }
+	internal static void 业三不丂丒丁丌丏丆(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private static void 丗下丁丅七丗一丛丕(OnOpenModuleChestUI 丞丟丟上七丗不下丐) { }
+	internal static void 业与专不丈丙不丆下(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丘丕丛东丈丗东业丏() { }
+	private void 业丟不丅万丘丝丁丕(List<OfferItem> 丗丂下丐东下一三丅) { }
 
-	[CompilerGenerated]
-	private void 丛万不丘丑下东万丆() { }
-
-	internal void 丞丘丆万丒一专丘世(七不丒东一丐万丞东 丏丆一丌专丁丙东丞, List<OfferItem> 下专万丞丌丘不不丂, Transform 三业丆丁丞下丒丌万) { }
+	[IteratorStateMachine(typeof(丞东丈丅丒丘丌东丗))]
+	private IEnumerator 东丛丅一上丐丐丐与() { }
 
 }

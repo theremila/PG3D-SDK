@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "InGameGUIPart_MonsterHunter"sv, "internal sealed class InGameGUIPart_MonsterHunter : InGameGUIPartContainer"sv, ""sv, 3, -1},
     {"InGameGUIPart_MonsterHunter"sv, "field"sv, "monsterBarHP"sv, "internal ProgressBarUI monsterBarHP; //Field offset: 0x28"sv, "[SerializeField]"sv, 6, 40},
     {"InGameGUIPart_MonsterHunter"sv, "field"sv, "monsterNameLabel"sv, "private GameStageEvent monsterNameLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 8, 48},
-    {"InGameGUIPart_MonsterHunter"sv, "field"sv, "下丂一三且丘东丞丝"sv, "private string 下丂一三且丘东丞丝; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"InGameGUIPart_MonsterHunter"sv, "field"sv, "丏丕七一东丆丄丂丆"sv, "private string 丏丕七一东丆丄丂丆; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"InGameGUIPart_MonsterHunter"sv, "method"sv, "InGameGUIPart_MonsterHunter"sv, "public InGameGUIPart_MonsterHunter() { }"sv, ""sv, 11, -1},
     {"InGameGUIPart_MonsterHunter"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
-    {"InGameGUIPart_MonsterHunter"sv, "method"sv, "丏三且丝一七丌一东"sv, "internal void 丏三且丝一七丌一东(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 15, -1},
+    {"InGameGUIPart_MonsterHunter"sv, "method"sv, "丂丐丘丑七丅丛丌三"sv, "internal void 丂丐丘丑七丅丛丌三(string 丞七专万丞丐一三丒) { }"sv, ""sv, 15, -1},
 }};
 }

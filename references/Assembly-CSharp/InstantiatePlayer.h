@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/InstantiatePlayer.cs
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "InstantiatePlayer"sv, "internal class InstantiatePlayer : MonoBehaviour"sv, ""sv, 3, -1},
     {"InstantiatePlayer"sv, "field"sv, "_examplePlayerPrefab"sv, "private GameObject _examplePlayerPrefab; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"InstantiatePlayer"sv, "field"sv, "一丅丈丙不上丆七丈"sv, "private GameObject 一丅丈丙不上丆七丈; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"InstantiatePlayer"sv, "field"sv, "丒丑丆丄且丆下专下"sv, "private GameObject 丒丑丆丄且丆下专下; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"InstantiatePlayer"sv, "method"sv, "InstantiatePlayer"sv, "public InstantiatePlayer() { }"sv, ""sv, 9, -1},
     {"InstantiatePlayer"sv, "method"sv, "DestroyPlayer"sv, "public void DestroyPlayer() { }"sv, ""sv, 11, -1},
-    {"InstantiatePlayer"sv, "method"sv, "SpawnPlayer"sv, "public void SpawnPlayer(Transform 丟不丐三且丒且丙丕) { }"sv, ""sv, 13, -1},
+    {"InstantiatePlayer"sv, "method"sv, "SpawnPlayer"sv, "public void SpawnPlayer(Transform 上丅丟丂丌东丛下丝) { }"sv, ""sv, 13, -1},
 }};
 }

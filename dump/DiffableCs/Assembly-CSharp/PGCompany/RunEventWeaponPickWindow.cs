@@ -1,23 +1,23 @@
 namespace PGCompany;
 
-internal sealed class RunEventWeaponPickWindow : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class RunEventWeaponPickWindow : BannerWindowWithBack, 丞且世东丟世万丒东
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丄丘丏专与丑丂万丒, Int32> <>9__25_0; //Field offset: 0x8
+		public static Func<丘东七丛丏与丝丒丒, Int32> <>9__25_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丆丘世丁万丅丒且七(丄丘丏专与丑丂万丒 type) { }
+		internal int 丏万与丆丆七丝东专(丘东七丛丏与丝丒丒 type) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞三丂丆上且丈与丘
+	private sealed class 丗丂丟丒丐世丁且一
 	{
 		public int eventId; //Field offset: 0x10
 		public string runId; //Field offset: 0x18
@@ -26,17 +26,17 @@ internal sealed class RunEventWeaponPickWindow : BannerWindowWithBack, 三一丈
 		public int weaponIndex; //Field offset: 0x30
 		public RunEventWeaponPickWindow <>4__this; //Field offset: 0x38
 
-		public 丞三丂丆上且丈与丘() { }
+		public 丗丂丟丒丐世丁且一() { }
 
-		internal void 不七丝东丕丆丗世万() { }
+		internal void 丏东丁丁丟上丙丑七() { }
 
 	}
 
-	private const string 丄一丏丅丈丐丝且丑; //Field offset: 0x0
-	private const string 丑且丌丆丅业丏丙专; //Field offset: 0x0
-	private const string 丐丟万丒丒丏丘丆丆; //Field offset: 0x0
-	private const string 专东业下丆专丈丅丁; //Field offset: 0x0
-	private const string 万专丄丅丈丗丄东丒; //Field offset: 0x0
+	private const string 丕丗不丟业丕丞专丛; //Field offset: 0x0
+	private const string 一丟丟七丒丟丑丑丟; //Field offset: 0x0
+	private const string 世一丄丗专万与一丒; //Field offset: 0x0
+	private const string 丏三业不不丕与且丑; //Field offset: 0x0
+	private const string 三丐丐不下丑丞一丕; //Field offset: 0x0
 	[SerializeField]
 	private UILabel titleLabel; //Field offset: 0x1A8
 	[SerializeField]
@@ -61,13 +61,13 @@ internal sealed class RunEventWeaponPickWindow : BannerWindowWithBack, 三一丈
 	private UILabel surrenderLabel; //Field offset: 0x1F8
 	[SerializeField]
 	private UIButton backButton; //Field offset: 0x200
-	private 丛万丏东丑丒丏专丘 丈丄丐丛不丕丌三且; //Field offset: 0x208
-	private string 丄丒世丈业丁丌丞丛; //Field offset: 0x210
-	private int 丛丅丈三丌三丘丒与; //Field offset: 0x218
-	private bool 丅七丟东专与丕丏丐; //Field offset: 0x21C
-	private bool 专万七丒丗丙且世丐; //Field offset: 0x21D
-	private string 丙丙丂丄世东万丂丆; //Field offset: 0x220
-	private string 丕上东丝业一丒丗丝; //Field offset: 0x228
+	private 三下丒丞丗丛丒下丘 丅业丈丅不丆一七丘; //Field offset: 0x208
+	private string 业与东丆不丘丑丙上; //Field offset: 0x210
+	private int 丟一世丐丌丒专丘丘; //Field offset: 0x218
+	private bool 三丂七丗丝业丆丞丅; //Field offset: 0x21C
+	private bool 丈丈世业丅不丕丕丐; //Field offset: 0x21D
+	private string 下丑一不丁丕丂与不; //Field offset: 0x220
+	private string 丆丂丟丌丌下丑丄丒; //Field offset: 0x228
 
 	public RunEventWeaponPickWindow() { }
 
@@ -89,37 +89,37 @@ internal sealed class RunEventWeaponPickWindow : BannerWindowWithBack, 三一丈
 
 	public override void TurnOn() { }
 
-	internal static string 丁丈专三丙下丂丒丁(丛万丏东丑丒丏专丘 上丈且七丐丛丒业丗, 丒丛丞丟世业丙万万 丂七丛丙丒丕丘丌丟) { }
+	internal static void 丂三丁丗丘丛与下丁(三下丒丞丗丛丒下丘 丙丙丐丂下丝万丒丈) { }
 
-	private void 七专丑下与三丑三丐(RunEventWeaponCardView 一丈丏丑万不丑丂丞) { }
+	private void 七专丕丝丅下一丟丆() { }
 
-	private void 丄一下丙丆丂专丛丕() { }
-
-	private 丒丛丞丟世业丙万万 万东业丝丐丁三与丆() { }
-
-	private void 万丞三丝下三不且丗(丒丛丞丟世业丙万万 丂七丛丙丒丕丘丌丟) { }
-
-	private void 三丈一丅一且丙丁世(string 且与丆丐业丗丒丟丝) { }
-
-	private void 三东与丕专且丒丕丁() { }
-
-	internal static void 上业万丘丆业丑丝丝(丛万丏东丑丒丏专丘 上丈且七丐丛丒业丗) { }
-
-	private void 丌丐专上东丈丒世丅(RunEventWeaponCardView 一丈丏丑万不丑丂丞) { }
-
-	internal static List<丄丘丏专与丑丂万丒> 与丄丂丝丟丒万丘上(丛万丏东丑丒丏专丘 上丈且七丐丛丒业丗) { }
-
-	private void 丑丕不丘丅三丂东上() { }
-
-	private void 丒一东且丅东且丙丑(丒丛丞丟世业丙万万 丂七丛丙丒丕丘丌丟) { }
-
-	private void 专丒丅丌且东丈丂丛() { }
-
-	internal static void 世丗丘与丁不七不丗(Transform 丛上上丕万丐三丘且, 丛万丏东丑丒丏专丘 上丈且七丐丛丒业丗, int 东业丒丌丐上东丝丅) { }
-
-	private void 丝丗世丄丏丗丏不上(IReadOnlyList<Int32> 丌丕与丛业上丐丕不) { }
+	private void 丆下丘业丒丂东下七() { }
 
 	[CompilerGenerated]
-	private bool 丟丄万丄丞丄且丟丌(丄丘丏专与丑丂万丒 专万丁丌且丌万丟丘) { }
+	private bool 丌丝丙丕丁丈世业丆(丘东七丛丏与丝丒丒 丐丄丈业丆七丆不丕) { }
+
+	private void 不丗七三一且丟丙世(七丒丒不与不丄丐丘 丗丟丗下丛下专丈丐) { }
+
+	private void 不丞丌丂丌丑一丛丁() { }
+
+	private 七丒丒不与不丄丐丘 专丅与丟丕世丞丂东() { }
+
+	private void 丗东丟不丂丒东丒丒(string 丁丗丄丂一丗万三一) { }
+
+	private void 丕丟东东丅丛丗丏专() { }
+
+	private void 丙不丂丗丘丝丌丆丂(IReadOnlyList<Int32> 东世世丂丘丒丐不七) { }
+
+	internal static string 丛丂丟丙丝丝丏丒丁(三下丒丞丗丛丒下丘 丙丙丐丂下丝万丒丈, 七丒丒不与不丄丐丘 丗丟丗下丛下专丈丐) { }
+
+	internal static void 丛丆七上下上丛业三(Transform 万丙丕下丏三丐七丘, 三下丒丞丗丛丒下丘 丙丙丐丂下丝万丒丈, int 不丒下丕丑七丈丘下) { }
+
+	private void 东丟丏丐且专丅丒上(RunEventWeaponCardView 上丆丏丕丗一业与丏) { }
+
+	private void 丝丅丑丝丟万丅丂丐(RunEventWeaponCardView 上丆丏丕丗一业与丏) { }
+
+	internal static List<丘东七丛丏与丝丒丒> 丝丕丞丌丐且丗丆丆(三下丒丞丗丛丒下丘 丙丙丐丂下丝万丒丈) { }
+
+	private void 丞一万丆东丒丝万丑(七丒丒不与不丄丐丘 丗丟丗下丛下专丈丐) { }
 
 }

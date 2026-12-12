@@ -6,20 +6,20 @@ public class UIDoubleDragScrollView : MonoBehaviour
 	public UIScrollView verticalScrollView; //Field offset: 0x20
 	public UIScrollView horizontalScrollView; //Field offset: 0x28
 	public float checkThreshold; //Field offset: 0x30
-	private bool 七七丄丕专万丒丅一; //Field offset: 0x34
-	private bool 丑三一下丐丙上丟三; //Field offset: 0x35
-	private Vector2 世丒与丂上丈丛丂不; //Field offset: 0x38
+	private bool 丛不三丗丝专东世世; //Field offset: 0x34
+	private bool 丗丆七丐丕万丟丐丄; //Field offset: 0x35
+	private Vector2 七东七丅丈世丂东一; //Field offset: 0x38
 
 	public UIDoubleDragScrollView() { }
 
 	private void OnDisable() { }
 
-	private void OnDrag(Vector2 丏丟七东上上且丑且) { }
+	private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
 
-	public void OnPan(Vector2 丏丟七东上上且丑且) { }
+	public void OnPan(Vector2 一丏上丌丈丈丘万丁) { }
 
-	private void OnPress(bool 丏不七丁丑丞东丁下) { }
+	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
 
-	private void OnScroll(float 丏丟七东上上且丑且) { }
+	private void OnScroll(float 一丏上丌丈丈丘万丁) { }
 
 }

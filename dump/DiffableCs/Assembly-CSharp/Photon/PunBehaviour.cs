@@ -1,6 +1,6 @@
 namespace Photon;
 
-public class PunBehaviour : MonoBehaviour, 丗丞丁丘专丁丙丞丝
+public class PunBehaviour : MonoBehaviour, 业丛万下丂东专三专
 {
 
 	public PunBehaviour() { }
@@ -31,7 +31,7 @@ public class PunBehaviour : MonoBehaviour, 丗丞丁丘专丁丙丞丝
 
 	public override void OnLobbyStatisticsUpdate() { }
 
-	public override void OnMasterClientSwitched(丆与丘万丌丒丒丌丁 newMasterClient) { }
+	public override void OnMasterClientSwitched(丐下丏丘三丙上三三 newMasterClient) { }
 
 	public override void OnOwnershipRequest(Object[] viewAndPlayer) { }
 
@@ -41,17 +41,17 @@ public class PunBehaviour : MonoBehaviour, 丗丞丁丘专丁丙丞丝
 
 	public override void OnPhotonCustomRoomPropertiesChanged(Hashtable propertiesThatChanged) { }
 
-	public override void OnPhotonInstantiate(丙专三丏丌丒业一且 info) { }
+	public override void OnPhotonInstantiate(业且东丕三丁丟与世 info) { }
 
 	public override void OnPhotonJoinRoomFailed(Object[] codeAndMsg) { }
 
 	public override void OnPhotonMaxCccuReached() { }
 
-	public override void OnPhotonPlayerActivityChanged(丆与丘万丌丒丒丌丁 otherPlayer) { }
+	public override void OnPhotonPlayerActivityChanged(丐下丏丘三丙上三三 otherPlayer) { }
 
-	public override void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 newPlayer) { }
+	public override void OnPhotonPlayerConnected(丐下丏丘三丙上三三 newPlayer) { }
 
-	public override void OnPhotonPlayerDisconnected(丆与丘万丌丒丒丌丁 otherPlayer) { }
+	public override void OnPhotonPlayerDisconnected(丐下丏丘三丙上三三 otherPlayer) { }
 
 	public override void OnPhotonPlayerPropertiesChanged(Object[] playerAndUpdatedProps) { }
 

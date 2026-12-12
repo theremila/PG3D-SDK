@@ -3,9 +3,9 @@
 [DisallowMultipleComponent]
 internal sealed class KillsLabel : MonoBehaviour
 {
-	private UILabel 丁丈上下下三丕丅丝; //Field offset: 0x20
-	private InGameGUI 丒丛丞丐且不上丆丏; //Field offset: 0x28
-	private KeyValuePair<Int32, String> 丕丒三丂丝下丅与丞; //Field offset: 0x30
+	private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20
+	private InGameGUI 下丏三丘业丙丙且丑; //Field offset: 0x28
+	private KeyValuePair<Int32, String> 丗万丒丞丁下丑丆丆; //Field offset: 0x30
 
 	public KillsLabel() { }
 
@@ -13,6 +13,6 @@ internal sealed class KillsLabel : MonoBehaviour
 
 	private void Update() { }
 
-	private string 丞丆丆丅丕世业丒丟(int 七专世上上七东丏七) { }
+	private string 上丐丞丘世丆世丅下(int 丑不丟丘丑专丂世丕) { }
 
 }

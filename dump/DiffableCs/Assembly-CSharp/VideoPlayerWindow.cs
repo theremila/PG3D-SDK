@@ -3,7 +3,45 @@
 internal sealed class VideoPlayerWindow : BannerWindow
 {
 	[CompilerGenerated]
-	private sealed class 下三丂丌三三上丝丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七东东丘不丘丗与不 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public VideoPlayerWindow <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 七东东丘不丘丗与不(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟专丌丞丁丁丌三丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +62,7 @@ internal sealed class VideoPlayerWindow : BannerWindow
 		}
 
 		[DebuggerHidden]
-		public 下三丂丌三三上丝丏(int <>1__state) { }
+		public 丟专丌丞丁丁丌三丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,58 +80,20 @@ internal sealed class VideoPlayerWindow : BannerWindow
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 下丙丕丐丞丁丂丕丆 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public VideoPlayerWindow <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 下丙丕丐丞丁丂丕丆(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal static VideoPlayerWindow 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static VideoPlayerWindow 丑一三丏不丞上丅万; //Field offset: 0x0
 	[SerializeField]
 	private GameObject redirectPanel; //Field offset: 0x1A0
 	[SerializeField]
 	private GameObject skipButton; //Field offset: 0x1A8
-	private int 丅上与且丑不世万业; //Field offset: 0x1B0
-	private int 与丈丁丈丑丒丟丕丒; //Field offset: 0x1B4
-	private string 丝丈丐丄丅七一三丗; //Field offset: 0x1B8
-	private VideoPlayer 丂丌业丛丗丗一丝丛; //Field offset: 0x1C0
-	private bool 不丝丛丅丛上与丒且; //Field offset: 0x1C8
-	private bool 且丛世丛且丌下丘一; //Field offset: 0x1C9
-	private List<GameObject> 上东东丌东丛丝丗丟; //Field offset: 0x1D0
+	private int 丙丘丕丏丏丝万丝丗; //Field offset: 0x1B0
+	private int 下丈丑且丒丝丂专不; //Field offset: 0x1B4
+	private string 专三七丕专不丝业丝; //Field offset: 0x1B8
+	private VideoPlayer 丟丒丌丟丑万丙东下; //Field offset: 0x1C0
+	private bool 万丘丟一一业七一万; //Field offset: 0x1C8
+	private bool 丄业三东丂丛一专万; //Field offset: 0x1C9
+	private List<GameObject> 上七丄丐丙丒东万丞; //Field offset: 0x1D0
 
-	private static bool 丕丄丌丟丘丙丞上丂
+	private static bool 丄世丒不与丆丂三一
 	{
 		private get { } //Length: 64
 	}
@@ -108,21 +108,21 @@ internal sealed class VideoPlayerWindow : BannerWindow
 
 	public virtual void Show() { }
 
-	[IteratorStateMachine(typeof(下三丂丌三三上丝丏))]
+	[IteratorStateMachine(typeof(丟专丌丞丁丁丌三丙))]
 	private IEnumerator ShowVideoCoroutine() { }
 
-	[IteratorStateMachine(typeof(下丙丕丐丞丁丂丕丆))]
-	private IEnumerator 万专丑丘一丑七丑丄() { }
-
-	private static bool 不丌世丘丂丅丕丙专() { }
+	[IteratorStateMachine(typeof(七东东丘不丘丗与不))]
+	private IEnumerator 丂丒丏三丂丐七七丌() { }
 
 	[CompilerGenerated]
-	private void 丑三丛丆丐丘万世世(VideoPlayer 与七万丘且上丅丘丌) { }
+	private void 万丂一七丅且丁不丂(VideoPlayer 丕万世丒专丄业不丝) { }
 
-	private void 专丙丕上七东丛丞丈(VideoPlayer 丂丌业丛丗丗一丝丛) { }
+	private static bool 下世丝丘与丞丁丐丄() { }
+
+	private void 与丅丗东丙丞丙七丆(VideoPlayer 丟丒丌丟丑万丙东下) { }
 
 	[CompilerGenerated]
 	[DebuggerHidden]
-	private void 丘丁东不且丟丕丗丈() { }
+	private void 东丆丗丒丙一丕丌丞() { }
 
 }

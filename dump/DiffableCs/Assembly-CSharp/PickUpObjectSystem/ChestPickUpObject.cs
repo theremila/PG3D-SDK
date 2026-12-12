@@ -3,7 +3,7 @@ namespace PickUpObjectSystem;
 internal sealed class ChestPickUpObject : PickUpObject
 {
 
-	internal short 三丙丒且不丛丄丄与
+	internal short 丏专下上且一上且丝
 	{
 		internal get { } //Length: 91
 	}
@@ -16,8 +16,8 @@ internal sealed class ChestPickUpObject : PickUpObject
 
 	public virtual int GetCurrentAmmoInClip() { }
 
-	internal short 业丑丁丐丙丒丙东业() { }
+	internal short 且一丈丂与万丁丟且() { }
 
-	internal void 东不丞东丂不丄不丕(丘丘丑业丐三丅丒丁 东且丅丞丌东七丄丁) { }
+	internal void 丝丞丄下丝且丞丙丒(世与丟东三与丙丝丄 上丁丆丑七丐丕丕三) { }
 
 }

@@ -11,12 +11,12 @@ internal sealed class OfferwallButtonController : PGBehaviour
 	[SerializeField]
 	private GuiApplyersGroup _applyersGroup; //Field offset: 0x68
 
-	private static bool 万世业下丑世下业东
+	private static bool 丁不七且丞世一三与
 	{
 		private get { } //Length: 7
 	}
 
-	private static bool 丕丄丌丟丘丙丞上丂
+	private static bool 丄世丒不与丆丂三一
 	{
 		private get { } //Length: 64
 	}
@@ -29,16 +29,16 @@ internal sealed class OfferwallButtonController : PGBehaviour
 
 	public void U_OfferwallButtonPressed() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private bool 一丝专东丅丁下下专(out UILabel 不丑丛丐与专专丞丅) { }
 
-	private static bool 不丌世丘丂丅丕丙专() { }
+	private static bool 下世丝丘与丞丁丐丄() { }
 
-	private bool 丐一七世三丌七丄丕(out UILabel 丞丏下丗丗万世丘丌) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private static bool 丐丕且丞丅与丄上万() { }
+	private bool 丒七丐丅与不与丁丏(out GameObject 上丝丑丘一且丟丅不) { }
 
-	private bool 世丑与丕丅世且世丕(out GameObject 丞一丟丂世丌三与与) { }
+	private static bool 且丕丕丈一下业下丅() { }
 
-	private static bool 丙下丑七丏七丄下丝(string 丞丝丒万丄上丒丅丑, out string 不丛丌世丙丐丏丄与) { }
+	private static bool 丕东不丙丞丙丝丈三(string 丁丑上丌下专丈一丆, out string 万世上一丘丆丈世丄) { }
 
 }

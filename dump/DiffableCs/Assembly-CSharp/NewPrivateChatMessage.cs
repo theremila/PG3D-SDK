@@ -2,7 +2,7 @@
 
 public class NewPrivateChatMessage : MonoBehaviour
 {
-	private GameObject 丂世丘丁丈丕上三丏; //Field offset: 0x20
+	private GameObject 下丘丁世与丘丝世专; //Field offset: 0x20
 
 	public NewPrivateChatMessage() { }
 
@@ -10,6 +10,6 @@ public class NewPrivateChatMessage : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丏丗业丗丆丑丈万丘() { }
+	private void 一丆与丄一业上丟上() { }
 
 }

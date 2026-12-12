@@ -4,10 +4,10 @@
 public class UITypeControlLayoutSwitcher : MonoBehaviour
 {
 	[SerializeField]
-	private 下丌丟上丟业丗丅东 typeControl; //Field offset: 0x20
-	private UIToggle 丐世三东丕丄七丂丟; //Field offset: 0x28
+	private 丄上丂丛东不且丙七 typeControl; //Field offset: 0x20
+	private UIToggle 丅专业丛上上丆下丞; //Field offset: 0x28
 
-	internal 下丌丟上丟业丗丅东 不丆三丁三丁专丏丝
+	internal 丄上丂丛东不且丙七 业丈七丆三丆丗业丅
 	{
 		internal get { } //Length: 4
 	}
@@ -18,12 +18,12 @@ public class UITypeControlLayoutSwitcher : MonoBehaviour
 
 	private void Start() { }
 
-	private void 七下一丄丞丛一且万() { }
+	internal void 一丘丙丂上一丑丒丒(丄上丂丛东不且丙七 丐丄丈业丆七丆不丕) { }
 
-	internal 下丌丟上丟业丗丅东 丄丁万业下三丒丕与() { }
+	private void 丂一三丙丅上东专丕() { }
 
-	internal void 丑丆一与丏东业丏一(bool 丄丌万一专丁丆丕丄) { }
+	internal void 丆丌不丗丙丆且且业(bool 丗三丛丄与丁丆丗丆) { }
 
-	internal void 丕世丄丗丁丈与丝下(下丌丟上丟业丗丅东 专万丁丌且丌万丟丘) { }
+	internal 丄上丂丛东不且丙七 专丏不万世丏上三丐() { }
 
 }

@@ -3,17 +3,17 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 internal sealed class InGameTimeKeeper : MonoBehaviour
 {
-	private const string 且丗且丄三丟东丆丒; //Field offset: 0x0
-	private static InGameTimeKeeper 丝丞丛丆东丐且丌丌; //Field offset: 0x0
-	private double 丂专丆丈丐上丆上丅; //Field offset: 0x20
-	private DateTime 丞丕下与丈丙丛丟且; //Field offset: 0x28
+	private const string 丏丅上上不万丕丑专; //Field offset: 0x0
+	private static InGameTimeKeeper 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	private double 丆丘丘丛丝下丘丗丁; //Field offset: 0x20
+	private DateTime 业且与不丗七丈丈丅; //Field offset: 0x28
 
-	internal TimeSpan 丁丌不丙七丟丝丘丛
+	internal TimeSpan 三七上丐丌下万丅丐
 	{
 		internal get { } //Length: 84
 	}
 
-	internal static InGameTimeKeeper 丒丘丆丒丟丕万东东
+	internal static InGameTimeKeeper 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 286
 	}
@@ -24,18 +24,18 @@ internal sealed class InGameTimeKeeper : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 且丞且丄丂东一且丏) { }
+	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
 
 	private void Start() { }
 
-	internal TimeSpan 丆丐丏丌丌丙丘专丟(DateTime 与丄丂丅不东丄丛三) { }
+	internal TimeSpan 丁丞丕不丕上丞业丆() { }
 
-	internal void 丈丂丗丙丆丘万下三() { }
+	internal TimeSpan 三世下丒不世专三业(DateTime 丐丂七业万万世且三) { }
 
-	internal void 上世丕丛丂丌丂三一() { }
+	internal void 上上与丛专丏丒丆业() { }
 
-	internal static InGameTimeKeeper 丑下与丕一丈丅丁丛() { }
+	internal static InGameTimeKeeper 丌丗丆丌不丑丝世下() { }
 
-	internal TimeSpan 东丕丒业世丈且丌丒() { }
+	internal void 丞七下丞七三丒丑丕() { }
 
 }

@@ -2,12 +2,12 @@
 
 public sealed class PauseNGUIController : ControlsSettingsBase, IDisposable
 {
-	internal static PauseNGUIController 业丅业万世丐万三上; //Field offset: 0x0
+	internal static PauseNGUIController 丘下一丐丕丑与东丝; //Field offset: 0x0
 	public UIButton resumeButton; //Field offset: 0x88
 	[SerializeField]
 	internal ChangeButtonWindow changeButtonWindow; //Field offset: 0x90
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x98
-	private IDisposable 丄且丞丐东丄丄丈丁; //Field offset: 0xA0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x98
+	private IDisposable 丂丑丝丙丐与丏丁丑; //Field offset: 0xA0
 
 	public PauseNGUIController() { }
 
@@ -27,22 +27,22 @@ public sealed class PauseNGUIController : ControlsSettingsBase, IDisposable
 
 	private void Update() { }
 
-	protected virtual void 七丅世丆万丘专丁丛(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 一丘万丂万东且世业(Dictionary<KeyMappingTabData, List`1<KeyActionData>> 且与三三东下东世不) { }
 
-	private void 丄丅东且业专丆丂下() { }
+	protected virtual void 丄丁七万一丗七丅丄(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丄丆丛与丏业丞业万(Dictionary<KeyMappingTabData, List`1<KeyActionData>> 丆丑丟丟丘三与丁丆) { }
+	private void 丈丙丛三东丁且下丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丆不丌丄丒丏七丗丅(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丒丈不且东丅下丐丂() { }
 
-	private bool 丆丕与与丞丟丙七不() { }
+	private void 丒专丈业丂丟一丟丄() { }
 
-	private void 丆丙丈上丅丏上丙业(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private bool 世丂丁丂万丞丒丛丙() { }
 
-	private bool 丈万专丆三且东丙丌() { }
+	private bool 丘丞与万一上上丒丗() { }
 
-	protected virtual void 专业丝专丙丛丘专丗(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	protected virtual void 丛专万丆丙专丆丂丅(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 世丙专丗一一丝业丛() { }
+	private void 丟丟下万东七丈丌丁(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

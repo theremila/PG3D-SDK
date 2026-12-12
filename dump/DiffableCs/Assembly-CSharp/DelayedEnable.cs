@@ -3,7 +3,7 @@
 internal sealed class DelayedEnable : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一上丙丄三七丂且万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丏丌丛业丌上丁丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class DelayedEnable : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一上丙丄三七丂且万(int <>1__state) { }
+		public 丝丏丌丛业丌上丁丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,7 +49,7 @@ internal sealed class DelayedEnable : PGBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(一上丙丄三七丂且万))]
-	private IEnumerator 丆且丆丘万丒丏丌专() { }
+	[IteratorStateMachine(typeof(丝丏丌丛业丌上丁丗))]
+	private IEnumerator 丏丏丞丄丘丆与一丝() { }
 
 }

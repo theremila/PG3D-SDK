@@ -3,7 +3,7 @@
 public class PreloadTexture : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下三丟丌与丅丄世丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丁丝丄丆丂三丕上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class PreloadTexture : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下三丟丌与丅丄世丁(int <>1__state) { }
+		public 丏丁丝丄丆丂三丕上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ public class PreloadTexture : MonoBehaviour
 	}
 
 	public bool clearMemoryOnUnload; //Field offset: 0x20
-	private UITexture 业一丈丏丒上丛专世; //Field offset: 0x28
+	private UITexture 丗东丙丑丏丆丞下下; //Field offset: 0x28
 	public string pathTexture; //Field offset: 0x30
 
 	public PreloadTexture() { }
@@ -50,7 +50,7 @@ public class PreloadTexture : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(下三丟丌与丅丄世丁))]
-	private IEnumerator 上丕丘丘不一世丕丂() { }
+	[IteratorStateMachine(typeof(丏丁丝丄丆丂三丕上))]
+	private IEnumerator 丄七一丐丙丌丕丐七() { }
 
 }

@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/InGameGUIPart_Dungeo
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "InGameGUIPart_Dungeons"sv, "public class InGameGUIPart_Dungeons : InGameGUIPartContainer"sv, ""sv, 3, -1},
     {"InGameGUIPart_Dungeons"sv, "field"sv, "_progressBar"sv, "private ProgressBarUI _progressBar; //Field offset: 0x28"sv, "[SerializeField]"sv, 6, 40},
-    {"InGameGUIPart_Dungeons"sv, "property"sv, "专三七下东三丕业世"sv, "internal ProgressBarUI 专三七下东三丕业世"sv, ""sv, 8, -1},
-    {"InGameGUIPart_Dungeons.专三七下东三丕业世"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"InGameGUIPart_Dungeons"sv, "property"sv, "丝丕丟丕七丄三丛与"sv, "internal ProgressBarUI 丝丕丟丕七丄三丛与"sv, ""sv, 8, -1},
+    {"InGameGUIPart_Dungeons.丝丕丟丕七丄三丛与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
     {"InGameGUIPart_Dungeons"sv, "method"sv, "InGameGUIPart_Dungeons"sv, "public InGameGUIPart_Dungeons() { }"sv, ""sv, 13, -1},
     {"InGameGUIPart_Dungeons"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
-    {"InGameGUIPart_Dungeons"sv, "method"sv, "丈丅丁一丒东不上一"sv, "internal ProgressBarUI 丈丅丁一丒东不上一() { }"sv, ""sv, 17, -1},
+    {"InGameGUIPart_Dungeons"sv, "method"sv, "丙丌丆与一丆丄不丑"sv, "internal ProgressBarUI 丙丌丆与一丆丄不丑() { }"sv, ""sv, 17, -1},
 }};
 }

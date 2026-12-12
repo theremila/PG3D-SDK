@@ -6,23 +6,23 @@ internal sealed class BingoProgressSelectorView : TemplateEventViewComonentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action <>9__39_0; //Field offset: 0x8
-		public static Func<UIButton, IEnumerable`1<EventDelegate>> <>9__45_0; //Field offset: 0x10
-		public static Func<EventDelegate, MonoBehaviour> <>9__45_1; //Field offset: 0x18
+		public static Action <>9__40_0; //Field offset: 0x8
+		public static Func<UIButton, IEnumerable`1<EventDelegate>> <>9__46_0; //Field offset: 0x10
+		public static Func<EventDelegate, MonoBehaviour> <>9__46_1; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal MonoBehaviour 丌万下丏丅丐丅与丐(EventDelegate callback) { }
+		internal IEnumerable<EventDelegate> 万丘丛东丌丟丙万丗(UIButton button) { }
 
-		internal void 与丅丆丘丑业丙丟丈() { }
+		internal MonoBehaviour 丗丙丗且专与万东一(EventDelegate callback) { }
 
-		internal IEnumerable<EventDelegate> 丝丐一下专丑丁丘专(UIButton button) { }
+		internal void 业不丛丗与一丏丁丕() { }
 
 	}
 
-	public enum 丙与七丒上丞东与丑 : int
+	public enum 丌丂丅丐上丈专上丈 : int
 	{
 		None = 0,
 		Draw = 1,
@@ -53,17 +53,17 @@ internal sealed class BingoProgressSelectorView : TemplateEventViewComonentBase
 	private List<GameObject> enableIfEventCompleted; //Field offset: 0xC0
 	[SerializeField]
 	private List<GameObject> disableIfEventCompleted; //Field offset: 0xC8
-	private readonly List<丂东丆世丈丘丕丛丑> 一与丑丏丗三丂丘丛; //Field offset: 0xD0
-	private BingoProgressView 丙丕下丂丕丂丑丕丆; //Field offset: 0xD8
-	private PaginatorView 丄专万东丈三丗丌东; //Field offset: 0xE0
-	private BingoRewardCardView 丗下丈丘且一七一丟; //Field offset: 0xE8
-	private BingoRewardCardView 下不万丅丕丞丏丕三; //Field offset: 0xF0
-	private UIButton 上丄丟丐丛丂丞专丂; //Field offset: 0xF8
-	private UIButton 丙上上东丗丟丐丈丅; //Field offset: 0x100
-	private int 不三不丈丒丝丄丞专; //Field offset: 0x108
-	private bool 丝丌且丐丑丑与丙且; //Field offset: 0x10C
+	private readonly List<与丐丛丏丅不丌世丐> 丞丈丞与丑丐不丛专; //Field offset: 0xD0
+	private BingoProgressView 丐丆丅专七业一丝专; //Field offset: 0xD8
+	private PaginatorView 不三丘丐专丛丙丁丏; //Field offset: 0xE0
+	private BingoRewardCardView 丑丒丘丙丝一丘世丈; //Field offset: 0xE8
+	private BingoRewardCardView 丙业丑东丆丌丛与丌; //Field offset: 0xF0
+	private UIButton 下不且丁一万丗丌丂; //Field offset: 0xF8
+	private UIButton 丆丛丌万丈下丑七七; //Field offset: 0x100
+	private int 丁七专丟不丅丂万丛; //Field offset: 0x108
+	private bool 东与丞一丑三丝丞七; //Field offset: 0x10C
 
-	private 丂东丆世丈丘丕丛丑 东丂丕丝丑丌丂丅七
+	private 与丐丛丏丅不丌世丐 一丑七丕丂丅不丕丆
 	{
 		private get { } //Length: 124
 	}
@@ -78,62 +78,64 @@ internal sealed class BingoProgressSelectorView : TemplateEventViewComonentBase
 
 	public void U_ToStore() { }
 
-	internal static int 丁上丗万七丂且七一(bool 丑上七丁万丙不丈丟, 世七丐丄丝丒上丌丛 丛丛丝东一丑丙与丕, int 万丆下丑丝三丈丈丞, int 且丌丑丟丟一世不丙) { }
+	private static void 丁丄丟丅世丂丄七丛(Transform 丛万与丞丅丒丄且丂) { }
 
-	private void 七丒上业丕上丏丒丗() { }
-
-	private void 七丙世丟七专万丙丗() { }
-
-	private void 丅丂一丐丙丅丟丄丙() { }
+	private void 丁丄丟丅世丂丄七丛(Transform 丛万与丞丅丒丄且丂, 上丕丂业丈丐七丆上 万丙且丕丑丛丕下下) { }
 
 	[CompilerGenerated]
-	private void 丅丄万且专上丌世丝(GameObject 丏丙下下万世丒丏七) { }
+	private void 丁万丁丈丟且丗丕下(GameObject 且下世丛东丝丟丘丂) { }
 
-	internal static List<丂七丙丟丛东丄丑丑> 丅丕丗三丛丆下与七(世七丐丄丝丒上丌丛 丛丛丝东一丑丙与丕) { }
+	private void 丁丗丘丝丄丁丅丏专(与一丁丛丆且丁不专 丐丂丑丁且上一三丟) { }
 
-	[CompilerGenerated]
-	private void 丈丁丑下丏丒世丐丅(GameObject 丏丙下下万世丒丏七) { }
+	private static bool 丂三一业丗丌丈丂七(与丐丛丏丅不丌世丐 丅丟丗丐丌丐丕丘丝) { }
 
-	private void 丈丂业不丞且丟丘丞() { }
+	internal static 丌丂丅丐上丈专上丈 七万东丗丏丒七丒丏(bool 丕丅东下丁丌丟丁丝, bool 丌丕丁丁丘丂丘丆丂, bool 业三丙世丈专丕丙丒) { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal static TemplateEventBuyPremiumView 丅丏不丅丝丞丁丒万(Transform 丟丄丛丒业丏丅丗丞) { }
 
-	internal static TemplateEventBuyPremiumView 上丅丄丟下丟三不丆(Transform 丄且丐不丛七业丕上) { }
+	private void 丅东三万丑丑丟东不() { }
 
-	private void 丌丈世丗丌丐丑丘不(丂东丆世丈丘丕丛丑 丈丟丌丞丕丛东丛丄, 世七丐丄丝丒上丌丛 丛丛丝东一丑丙与丕) { }
+	private void 丆丁丙下万丛且丟一() { }
 
-	[CompilerGenerated]
-	private bool 丌丌下业世丂丑专丅(int 丏丛七专三丕丆世一) { }
+	internal static int 丈丄一丛丆下且丑七(bool 不业业丏不丅下丌七, 万且丗丟丏世丄丛与 且上东七丟且丐丄且, int 业丄丂丙丟且丄丛丆, int 丗丟世下不不丂丄丁) { }
 
-	private void 丌业丁丛丝丂丂三丙(丏丗且丟三丏丐不一 丌丗与丈丂下丂丛七) { }
-
-	private void 不丅三丘一不丏丏不(Transform 丅丈丂丌丕丁专专丝, 丂七丙丟丛东丄丑丑 世丅丐丆丘业丂丒丂) { }
-
-	private static void 不丅三丘一不丏丏不(Transform 丅丈丂丌丕丁专专丝) { }
-
-	private int 不上丛丞与且丗上丐() { }
-
-	private void 不专东丒丕丈一与丅(int 丏丛七专三丕丆世一) { }
-
-	private void 丑丑丌丅七丒丞丞不(丂东丆世丈丘丕丛丑 丈丟丌丞丕丛东丛丄, 世七丐丄丝丒上丌丛 丛丛丝东一丑丙与丕) { }
+	private void 丈业业七上丅丗东丛(与丐丛丏丅不丌世丐 丈丞上万丈丁东专丐, 万且丗丟丏世丄丛与 且上东七丟且丐丄且) { }
 
 	[CompilerGenerated]
-	private void 且丂丏丂与丏万丟上() { }
+	private void 三丆万丝不专且丟丝() { }
 
-	private static bool 丕丟丁丅与丏丝且专(丂东丆世丈丘丕丛丑 丐一业丆不丈万专丏) { }
+	[CompilerGenerated]
+	private bool 丌丐丐三丂丆丂丏丂(int 东三丑丗丟丟丑丘与) { }
 
-	private void 世丗丞三下不丑东丑() { }
+	[CompilerGenerated]
+	private void 不专且丒上上下上下(GameObject 且下世丛东丝丟丘丂) { }
 
-	private void 业不丛一不丆丞丆丞(丂东丆世丈丘丕丛丑 丈丟丌丞丕丛东丛丄, 七上且下丕且丁丐丆 丗丏且上七丑丂丒专) { }
+	private void 与丅丑七丙丛丛丕丒() { }
 
-	private void 业丕丗世与世专与丞() { }
+	internal static bool 丐丆丝上丕万丅丄三(bool 丕丅东下丁丌丟丁丝, bool 丌丕丁丁丘丂丘丆丂, bool 丄一且三丞业丗专丁) { }
 
-	internal static bool 丛七业万专丁丐丐丂(bool 下丆与丁丅丂丅丒丈, bool 丐业丈丙丝不专七丞) { }
+	internal static bool 丐丆丝上丕万丅丄三(bool 丕丅东下丁丌丟丁丝, bool 丌丕丁丁丘丂丘丆丂) { }
 
-	internal static 丙与七丒上丞东与丑 东且丗下丐丈丟丘世(bool 下丆与丁丅丂丅丒丈, bool 丐业丈丙丝不专七丞, bool 东丟丆丞丗丞东丒三) { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	internal static void 丞丏东丄丑七丕三三(Transform 世丆七丆丐丝丗七丁, 丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, 丂七丙丟丛东丄丑丑 世丅丐丆丘业丂丒丂) { }
+	internal static List<上丕丂业丈丐七丆上> 丗丒一东丆丞世丈丕(万且丗丟丏世丄丛与 且上东七丟且丐丄且) { }
 
-	private 丂东丆世丈丘丕丛丑 丟丂丁丗丆专万下丑() { }
+	private void 丗丟丙世专丙上丗丟() { }
+
+	private void 丕丄专七丏丙丈丝丏(与丐丛丏丅不丌世丐 丈丞上万丈丁东专丐, 七丏且丛丛一丌丄七 七丏与七丆丐丞丞下) { }
+
+	private void 世丞丈丁丛七丘上丅(int 东三丑丗丟丟丑丘与) { }
+
+	private 与丐丛丏丅不丌世丐 丙丏丅专丘上丌一丗() { }
+
+	private int 丙丏丟丏丕丌上上与() { }
+
+	internal static void 业丙丝万丙丞专丞丄(Transform 下丑丆丘专丙丌与丆, 三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 上丕丂业丈丐七丆上 万丙且丕丑丛丕下下) { }
+
+	private void 丛丘世三丂七丒丞丙() { }
+
+	private void 东一东丕丞世万丌东() { }
+
+	private void 丟丏丅丕三丄丑丛万(与丐丛丏丅不丌世丐 丈丞上万丈丁东专丐, 万且丗丟丏世丄丛与 且上东七丟且丐丄且) { }
 
 }

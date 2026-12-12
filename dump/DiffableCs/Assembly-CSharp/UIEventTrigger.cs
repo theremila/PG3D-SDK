@@ -18,7 +18,7 @@ public class UIEventTrigger : MonoBehaviour
 	public List<EventDelegate> onDragOut; //Field offset: 0x78
 	public List<EventDelegate> onDrag; //Field offset: 0x80
 
-	public bool 万一七专丄丒业丝丁
+	public bool 丝丙专三丛业丐东世
 	{
 		 get { } //Length: 243
 	}

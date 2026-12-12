@@ -5,7 +5,7 @@ public class HoleBulletStackController : MonoBehaviour
 	private class HoleCollection
 	{
 		[SerializeField]
-		internal 丟且丗丞丝丕丘丆世 type; //Field offset: 0x10
+		internal 丄且丛下专丅丈业丆 type; //Field offset: 0x10
 		[SerializeField]
 		internal HoleScript[] array; //Field offset: 0x18
 
@@ -13,8 +13,8 @@ public class HoleBulletStackController : MonoBehaviour
 
 	}
 
-	internal static HoleBulletStackController 业丅业万世丐万三上; //Field offset: 0x0
-	private Int32[] 丁丂一丛丟丝下丂上; //Field offset: 0x20
+	internal static HoleBulletStackController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	private Int32[] 专丑下丒一丆丑丈丏; //Field offset: 0x20
 	[SerializeField]
 	private HoleCollection[] holes; //Field offset: 0x28
 	[SerializeField]
@@ -24,7 +24,7 @@ public class HoleBulletStackController : MonoBehaviour
 
 	public HoleBulletStackController() { }
 
-	public HoleScript GetCurrent(int 专万丁丌且丌万丟丘 = 0) { }
+	public HoleScript GetCurrent(int 丐丄丈业丆七丆不丕 = 0) { }
 
 	private void OnDestroy() { }
 

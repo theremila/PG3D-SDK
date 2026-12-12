@@ -6,10 +6,10 @@ internal class LeaderboardButton : MonoBehaviour
 	private GameObject _myTeamLabel; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _notMyTeamLabel; //Field offset: 0x28
-	private bool 万东丘丕丟丆东一世; //Field offset: 0x30
+	private bool 丕丟丈丕与丑丅丕三; //Field offset: 0x30
 
 	public LeaderboardButton() { }
 
-	internal void 专丏丟丅丝丆丄丕丛(bool 丞丂丄丈万丒丈丙专) { }
+	internal void 丟丗丌三丕与丑不丐(bool 丕丒不丑专丄丁不丟) { }
 
 }

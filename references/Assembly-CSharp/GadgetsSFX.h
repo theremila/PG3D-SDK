@@ -66,6 +66,6 @@ inline constexpr std::array<Declaration, 59> declarations{{
     {"GadgetsSFX"sv, "field"sv, "invictibleRushEffect"sv, "public PlayGadgetSFX invictibleRushEffect; //Field offset: 0x1B0"sv, ""sv, 64, 432},
     {"GadgetsSFX"sv, "field"sv, "customBurningEffects"sv, "public NamedBurningEffect[] customBurningEffects; //Field offset: 0x1B8"sv, ""sv, 65, 440},
     {"GadgetsSFX"sv, "method"sv, "GadgetsSFX"sv, "public GadgetsSFX() { }"sv, ""sv, 67, -1},
-    {"GadgetsSFX"sv, "method"sv, "GetCustomBurningEffect"sv, "public PlayGadgetSFX GetCustomBurningEffect(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 69, -1},
+    {"GadgetsSFX"sv, "method"sv, "GetCustomBurningEffect"sv, "public PlayGadgetSFX GetCustomBurningEffect(string 丞七专万丞丐一三丒) { }"sv, ""sv, 69, -1},
 }};
 }

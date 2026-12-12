@@ -3,7 +3,7 @@
 internal sealed class FoundSecretNotif : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丂丞丆丝丗丕丕丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丆世丐丞丐丗丞一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class FoundSecretNotif : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丂丞丆丝丗丕丕丙(int <>1__state) { }
+		public 东丆世丐丞丐丗丞一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -52,7 +52,7 @@ internal sealed class FoundSecretNotif : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丄丂丞丆丝丗丕丕丙))]
-	private IEnumerator 丄丌丄三丑丌上业东(float 丆专丆七丛丁丆万丂) { }
+	[IteratorStateMachine(typeof(东丆世丐丞丐丗丞一))]
+	private IEnumerator 丘丙丆丝丘丂七丑丕(float 且丗丑丁万不不丐上) { }
 
 }

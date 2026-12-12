@@ -2,16 +2,16 @@
 
 internal sealed class DestroyDamageableObjectConditionEndRound : BaseConditionEndRound
 {
-	private DamageableObject 丌下与七丑且世上丛; //Field offset: 0x30
+	private DamageableObject 丌且一丙七丞三业世; //Field offset: 0x30
 
 	public DestroyDamageableObjectConditionEndRound() { }
 
-	internal virtual void 不丆与丅丟丑七下丝(Object[] 一万丒下丑丕丗丙丙) { }
+	internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }
 
-	internal virtual void 且不丆丒丑一丑下丞() { }
+	internal virtual void 三丛丑丈丘世专丈下() { }
 
-	internal virtual void 丘且专与丑丐丗业丏() { }
+	private void 上丝七丝东三丑丛丄() { }
 
-	private void 业业丛丞丐七且丆丒() { }
+	internal virtual void 丝丝丙万一丏丛丁世() { }
 
 }

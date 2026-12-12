@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WeaponDeathEffect.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "WeaponDeathEffect"sv, "internal abstract class WeaponDeathEffect : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WeaponDeathEffect"sv, "field"sv, "世世丈下丆丟丆业下"sv, "internal WeaponSounds 世世丈下丆丟丆业下; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"WeaponDeathEffect"sv, "field"sv, "丙一下丒丗万一三丐"sv, "internal WeaponSounds 丙一下丒丗万一三丐; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"WeaponDeathEffect"sv, "method"sv, "WeaponDeathEffect"sv, "protected WeaponDeathEffect() { }"sv, ""sv, 7, -1},
 }};
 }

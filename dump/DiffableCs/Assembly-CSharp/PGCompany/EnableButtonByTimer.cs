@@ -6,7 +6,7 @@ public class EnableButtonByTimer : MonoBehaviour
 	private UIButton _button; //Field offset: 0x20
 	[SerializeField]
 	private float _time; //Field offset: 0x28
-	private float 丗与一丘丈丑丕世一; //Field offset: 0x2C
+	private float 东专一丛丁且专不世; //Field offset: 0x2C
 
 	public EnableButtonByTimer() { }
 

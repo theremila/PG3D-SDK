@@ -6,13 +6,13 @@ internal sealed class MultipleGuiNotification : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<丏下一丝丞三丆丘丙, 丅丐丙且专丅丐丞丗>, Int32> <>9__12_0; //Field offset: 0x8
+		public static Func<KeyValuePair`2<丝丛且丈丕丛丈丂丘, 丕世丌丙专世丝丞下>, Int32> <>9__12_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 东业丑丟丒丝且东丑(KeyValuePair<丏下一丝丞三丆丘丙, 丅丐丙且专丅丐丞丗> x) { }
+		internal int 丑专丏丟丟与专丒丈(KeyValuePair<丝丛且丈丕丛丈丂丘, 丕世丌丙专世丝丞下> x) { }
 
 	}
 
@@ -21,9 +21,9 @@ internal sealed class MultipleGuiNotification : PGBehaviour
 	[SerializeField]
 	private List<UILabel> _labels; //Field offset: 0x58
 	[SerializeField]
-	private List<丏下一丝丞三丆丘丙> _types; //Field offset: 0x60
+	private List<丝丛且丈丕丛丈丂丘> _types; //Field offset: 0x60
 	[NotNull]
-	private readonly Dictionary<丏下一丝丞三丆丘丙, 丅丐丙且专丅丐丞丗> 丁上专丕不东专丗丈; //Field offset: 0x68
+	private readonly Dictionary<丝丛且丈丕丛丈丂丘, 丕世丌丙专世丝丞下> 三东丟三与丗丅丙七; //Field offset: 0x68
 
 	public MultipleGuiNotification() { }
 
@@ -33,16 +33,16 @@ internal sealed class MultipleGuiNotification : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 一丒世丞丞丘丝丑丄(丝丛且丈丕丛丈丂丘 世丈丐万丒三丗丕丈) { }
 
-	private void 下丒丁一万丆与专丈() { }
+	private void 七丝万丌丅丙一三丙() { }
 
-	private void 与丅丁七丙七丏东丒(丘丌丟丁丂丗丏且不 丂三上丅丛丁丂且丏) { }
+	private void 丆七万世不世丈三丈(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }
 
-	private void 专丕丑七专丏丗东与() { }
+	private void 丐丟丞不丄丗三丁丆() { }
 
-	private void 丙一丈丞上万丑业丝(丘丌丟丁丂丗丏且不 丂三上丅丛丁丂且丏) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丙东丞丝一丘丟与业(丏下一丝丞三丆丘丙 丏丌丅丐丒丗丌丞丒) { }
+	private void 世丅专与且万丌丗七(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }
 
 }

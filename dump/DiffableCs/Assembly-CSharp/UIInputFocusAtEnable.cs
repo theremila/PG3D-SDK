@@ -4,7 +4,7 @@
 public class UIInputFocusAtEnable : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丝与丛上丞丌丞丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丁丐丙三丟丁丛东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class UIInputFocusAtEnable : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丝与丛上丞丌丞丒(int <>1__state) { }
+		public 丙丁丐丙三丟丁丛东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,10 +42,10 @@ public class UIInputFocusAtEnable : MonoBehaviour
 
 	}
 
-	private const float 丕且丟丘三下丁丟丒; //Field offset: 0x0
-	private bool 丈与丐不丌七丒丆丙; //Field offset: 0x20
+	private const float 丗不东丝丈丁丅下不; //Field offset: 0x0
+	private bool 丄三丙丆且丐丌丅一; //Field offset: 0x20
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private UIInput _input; //Field offset: 0x28
 	[SerializeField]
 	[Tooltip("Применить только один раз")]
@@ -57,7 +57,7 @@ public class UIInputFocusAtEnable : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(万丝与丛上丞丌丞丒))]
-	private IEnumerator 丏丏丏万业丗丝丒丒() { }
+	[IteratorStateMachine(typeof(丙丁丐丙三丟丁丛东))]
+	private IEnumerator 且丞丅上丂一丞上丑() { }
 
 }

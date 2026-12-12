@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ViewSettings.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ViewSettings"sv, "internal class ViewSettings"sv, ""sv, 3, -1},
-    {"ViewSettings"sv, "field"sv, "aspectRatio"sv, "internal 丘丑丘万丟万丂丏丘 aspectRatio; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
+    {"ViewSettings"sv, "field"sv, "aspectRatio"sv, "internal 丁丞丗丐丟丛丂丅丟 aspectRatio; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
     {"ViewSettings"sv, "field"sv, "pagesScrollScale"sv, "internal float pagesScrollScale; //Field offset: 0x14"sv, "[SerializeField]"sv, 8, 20},
     {"ViewSettings"sv, "field"sv, "mainViewHeight"sv, "internal int mainViewHeight; //Field offset: 0x18"sv, "[SerializeField]"sv, 10, 24},
     {"ViewSettings"sv, "field"sv, "buttonsPosition"sv, "internal int buttonsPosition; //Field offset: 0x1C"sv, "[SerializeField]"sv, 12, 28},

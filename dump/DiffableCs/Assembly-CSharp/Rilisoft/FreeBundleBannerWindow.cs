@@ -2,9 +2,9 @@ namespace Rilisoft;
 
 public class FreeBundleBannerWindow : BannerWindow
 {
-	private static 不不丑万世丑丄丕丁 丞三丁业下业丘丗下; //Field offset: 0x0
+	private static 丒丝且丕丏丘下丙丁 丏丈丏下丒不不丈丟; //Field offset: 0x0
 
-	internal static bool 与丒丅丐丝丟不专专
+	internal static bool 丄丑三丄丌丐丝丌且
 	{
 		internal get { } //Length: 3
 	}
@@ -13,6 +13,6 @@ public class FreeBundleBannerWindow : BannerWindow
 
 	public virtual void Hide() { }
 
-	internal static bool 丏丗不丘丒丕丒专丛() { }
+	internal static bool 丈丙丘万丌东丑丛丝() { }
 
 }

@@ -5,7 +5,7 @@ internal sealed class AdsButtonController : PGBehaviour
 	[SerializeField]
 	private GameObject adsButton; //Field offset: 0x50
 
-	internal bool 万世业下丑世下业东
+	internal bool 丁不七且丞世一三与
 	{
 		internal get { } //Length: 222
 	}
@@ -18,10 +18,10 @@ internal sealed class AdsButtonController : PGBehaviour
 
 	public void U_AdsButtonPressed() { }
 
-	private void 一丅丄东一专上丕丞() { }
+	private void 不丞世丅七万世丝丕() { }
 
-	internal bool 丐丕且丞丅与丄上万() { }
+	private void 丐下一丏东业下丟业() { }
 
-	private void 丙丌丁丂且丄一与丞() { }
+	internal bool 且丕丕丈一下业下丅() { }
 
 }

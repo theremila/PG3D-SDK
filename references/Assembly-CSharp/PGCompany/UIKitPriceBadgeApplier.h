@@ -19,10 +19,10 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany.UIKitPriceBadgeApplier"sv, "field"sv, "normalColor"sv, "public Color normalColor; //Field offset: 0x54"sv, ""sv, 12, 84},
     {"PGCompany.UIKitPriceBadgeApplier"sv, "field"sv, "notEnoughColor"sv, "public Color notEnoughColor; //Field offset: 0x64"sv, ""sv, 13, 100},
     {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "UIKitPriceBadgeApplier"sv, "public UIKitPriceBadgeApplier() { }"sv, ""sv, 15, -1},
-    {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "Apply"sv, "public void Apply(UIKitPriceBadgeSettings 丆专丆七丛丁丆万丂) { }"sv, ""sv, 17, -1},
+    {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "Apply"sv, "public void Apply(UIKitPriceBadgeSettings 且丗丑丁万不不丐上) { }"sv, ""sv, 17, -1},
     {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
-    {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "SetEnough"sv, "public void SetEnough(bool 丙丅丂上丙丐丑业丂) { }"sv, ""sv, 21, -1},
-    {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "SetPrice"sv, "public void SetPrice(int 丑与世丈专不丕丛丞, bool 丙丅丂上丙丐丑业丂) { }"sv, ""sv, 23, -1},
-    {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "SetSize"sv, "public void SetSize(int 丏丛七专三丕丆世一) { }"sv, ""sv, 25, -1},
+    {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "SetEnough"sv, "public void SetEnough(bool 业业东丂下丘上世世) { }"sv, ""sv, 21, -1},
+    {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "SetPrice"sv, "public void SetPrice(int 丈丁不丟丅丙丌丄业, bool 业业东丂下丘上世世) { }"sv, ""sv, 23, -1},
+    {"PGCompany.UIKitPriceBadgeApplier"sv, "method"sv, "SetSize"sv, "public void SetSize(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 25, -1},
 }};
 }

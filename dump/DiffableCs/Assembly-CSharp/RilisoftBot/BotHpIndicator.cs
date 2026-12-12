@@ -3,20 +3,159 @@ namespace RilisoftBot;
 public class BotHpIndicator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上一下丏不丝丑且丒
+	private sealed class 七上丁万丌丒丒丌丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
-		public SkinName skinName; //Field offset: 0x10
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BotHpIndicator <>4__this; //Field offset: 0x20
 
-		public 上一下丏不丝丑且丒() { }
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
 
-		internal float 世丂丟丗丞不丙丗世() { }
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
 
-		internal float 丘丆丑丌丌万丂丙丘() { }
+		[DebuggerHidden]
+		public 七上丁万丌丒丒丌丆(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上万世且东丌丄专不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丞万上丏丐丈不丌
+	{
+		public SkinName skinName; //Field offset: 0x10
+
+		public 丐丞万上丏丐丈不丌() { }
+
+		internal float 一丕丆一丄且万丘丄() { }
+
+		internal float 且三丕丅丑业丏一丕() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丕与一丑东丐业业万
+	{
+		public BaseBot bot; //Field offset: 0x10
+		public TrainingEnemy dummy; //Field offset: 0x18
+		public SkinName skinName; //Field offset: 0x20
+
+		public 丕与一丑东丐业业万() { }
+
+		internal float 丆下丂丙丏丙丒丒丟() { }
+
+		internal float 万丛丐丟东与丙丈世() { }
+
+		internal float 不不丐东丗丂丞东世() { }
+
+		internal float 丑丘世丅丑丌丑东丙() { }
+
+		internal float 丘上丘丕下丌丝丆下() { }
+
+		internal float 丛与丑丛丕丕下一上() { }
+
+	}
+
+	public class 丛一世丟丑丐丏丙专
+	{
+		[CompilerGenerated]
+		private sealed class <>c
+		{
+			public static readonly <>c <>9; //Field offset: 0x0
+			public static Func<Single> <>9__2_0; //Field offset: 0x8
+			public static Func<Single> <>9__2_1; //Field offset: 0x10
+
+			private static <>c() { }
+
+			public <>c() { }
+
+			internal float 与丐一一丆与丁丟下() { }
+
+			internal float 丝丘东丘丛东与丗东() { }
+
+		}
+
+		private readonly Func<Single> 专丏丑专与世不世世; //Field offset: 0x10
+		private readonly Func<Single> 丏丁丌世丑一丒丆丈; //Field offset: 0x18
+
+		public float 下丛丐万三丏丑丏丝
+		{
+			 get { } //Length: 37
+		}
+
+		public float 东七丑下一且三专丒
+		{
+			 get { } //Length: 37
+		}
+
+		public 丛一世丟丑丐丏丙专(Func<Single> 丘丏七丞世丕且丄丂, Func<Single> 一七丛丗世丙东丘上) { }
+
+		public float 上专与丏丏七与丄上() { }
+
+		public float 丟丒丕世不丏业丘丗() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝丌七丁专与丗丑一 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BotHpIndicator <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丝丌七丁专与丗丑一(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞与七丛丘丞上万丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +175,7 @@ public class BotHpIndicator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上万世且东丌丄专不(int <>1__state) { }
+		public 丞与七丛丘丞上万丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,205 +193,66 @@ public class BotHpIndicator : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丏且丆丈丂丏丆丐下 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BotHpIndicator <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丏且丆丈丂丏丆丐下(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	public class 丗世世专丑丏与与不
-	{
-		[CompilerGenerated]
-		private sealed class <>c
-		{
-			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<Single> <>9__2_0; //Field offset: 0x8
-			public static Func<Single> <>9__2_1; //Field offset: 0x10
-
-			private static <>c() { }
-
-			public <>c() { }
-
-			internal float 丗一上专丟丒丆丞万() { }
-
-			internal float 业丟丄丕丏丈上下世() { }
-
-		}
-
-		private readonly Func<Single> 七业东丛一与业丝不; //Field offset: 0x10
-		private readonly Func<Single> 上丅丘丂不丆丁业一; //Field offset: 0x18
-
-		public float 丂不上不丛丛丂上丏
-		{
-			 get { } //Length: 37
-		}
-
-		public float 丄丙丗丅丟三丛丏丄
-		{
-			 get { } //Length: 37
-		}
-
-		public 丗世世专丑丏与与不(Func<Single> 丅不丆丘丒丌丘丆丙, Func<Single> 丐丟丂上东下上丐业) { }
-
-		public float 丑上丝专不丑丑七丙() { }
-
-		public float 丑丝丟三丛丗业丏丟() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 世丄丌丝丈万丟下上 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BotHpIndicator <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世丄丌丝丈万丟下上(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛丟丙丄业丗丐丆丗
-	{
-		public BaseBot bot; //Field offset: 0x10
-		public TrainingEnemy dummy; //Field offset: 0x18
-		public SkinName skinName; //Field offset: 0x20
-
-		public 丛丟丙丄业丗丐丆丗() { }
-
-		internal float 丂七上丗丆丈专丛丆() { }
-
-		internal float 丄业一丙丒丅下丗丏() { }
-
-		internal float 丆三丕东丆丞丘丏丁() { }
-
-		internal float 上丏丐丒丑与丗丄专() { }
-
-		internal float 丐丂丑丒与丞丄东丑() { }
-
-		internal float 丝丅七丏丛丐且丌丗() { }
-
-	}
-
-	private const string 万业丒丆下丒丌一丈; //Field offset: 0x0
-	private const string 丂丒丟专上丙丏丕丘; //Field offset: 0x0
-	private const string 丝丌上万丟丒丝丒丞; //Field offset: 0x0
-	private static IconModuleMob 丑专专丐丙三丘丝丏; //Field offset: 0x0
-	private static ClassIconController 丕丟东丗丟上丕三丏; //Field offset: 0x8
-	private static List<GameObject> 丑丈下丂丒丂丙丒丝; //Field offset: 0x10
+	private const string 丙丁丑丑万东丁丛丆; //Field offset: 0x0
+	private const string 世丆丏一丐丆且丗丞; //Field offset: 0x0
+	private const string 丝丟丛丂丌丗丘丅世; //Field offset: 0x0
+	private static IconModuleMob 丗丕丞丘上专丆专丞; //Field offset: 0x0
+	private static ClassIconController 下丙丒专且与丝丗丏; //Field offset: 0x8
+	private static List<GameObject> 专丂不丘业不丂丗丕; //Field offset: 0x10
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private float _currentScale; //Field offset: 0x20
-	private float 业丟专东丝世丏丏丒; //Field offset: 0x24
+	private float 丒且下不丙丄丝丟丈; //Field offset: 0x24
 	[SerializeField]
 	private GameObject _frame; //Field offset: 0x28
-	private Transform 丕丌东上丐丏丄世丁; //Field offset: 0x30
-	internal bool 与不丑下丈三且丑丗; //Field offset: 0x38
+	private Transform 一丆丌下与一丁丕丆; //Field offset: 0x30
+	internal bool 下万七丒丌丗丏一东; //Field offset: 0x38
 	[SerializeField]
 	private Transform _healthBar; //Field offset: 0x40
-	private 丗世世专丑丏与与不 丈丌丌丄丒丞丆且丕; //Field offset: 0x48
-	private IconModuleMob 万丞丘且丄一丘东丑; //Field offset: 0x50
-	private float 一丐丌业丗万丅下丅; //Field offset: 0x58
-	internal List<GameObject> 丁丕专与与丟丞专一; //Field offset: 0x60
+	private 丛一世丟丑丐丏丙专 东丑丁丈七丛丂丑万; //Field offset: 0x48
+	private IconModuleMob 丝丙丘万丈丟万一丞; //Field offset: 0x50
+	private float 上一丁世丘丕丆丑丝; //Field offset: 0x58
+	internal List<GameObject> 丒丆与丟丑丁世三丞; //Field offset: 0x60
 
-	internal bool 丆且丄东丗三三丑丄
-	{
-		internal get { } //Length: 91
-	}
-
-	internal Transform 下丅专丗下与世丛上
+	internal Transform 丄丌丈丑丆一丗丌丆
 	{
 		internal get { } //Length: 135
+	}
+
+	internal bool 丗业与不丅万上丄丌
+	{
+		internal get { } //Length: 91
 	}
 
 	public BotHpIndicator() { }
 
 	private void Awake() { }
 
-	[IteratorStateMachine(typeof(世丄丌丝丈万丟下上))]
+	[IteratorStateMachine(typeof(七上丁万丌丒丒丌丆))]
 	private IEnumerator Start() { }
 
-	[IteratorStateMachine(typeof(丏且丆丈丂丏丆丐下))]
-	private IEnumerator 丁东三丄丙丑且丈丏() { }
+	internal void 丂三丁丗丘丛与下丁() { }
 
-	private static IconModuleMob 丅丞丙世三丁丈专丆() { }
+	internal Transform 七丁东一丄丂丙丏万() { }
 
-	internal void 丆且丏丏一与丗丈丝() { }
+	private static ClassIconController 万七丙丏丙丁一丗丈() { }
 
-	private 丗世世专丑丏与与不 三丄丌且丏丈丄丂丈(SkinName 丐世丈上业丁与丆专) { }
+	private static IconModuleMob 下丒丝丒业与万丏丒() { }
 
-	internal void 上业万丘丆业丑丝丝() { }
+	[IteratorStateMachine(typeof(丞与七丛丘丞上万丈))]
+	private IEnumerator 下世上丏丑与与下丌() { }
 
-	private static ClassIconController 上丛丈丅丈与七丝专() { }
+	private static List<GameObject> 丒丙上业丏东丞丛专() { }
 
-	internal Transform 下丝丐东丘专丟丅七() { }
+	[IteratorStateMachine(typeof(丝丌七丁专与丗丑一))]
+	private IEnumerator 世丞丈丞丞丈丕丘丟() { }
 
-	internal bool 与丐丈且丑丅丘丏丐() { }
+	internal bool 丘丂丐不且与丂丒业() { }
 
-	[IteratorStateMachine(typeof(上万世且东丌丄专不))]
-	private IEnumerator 丐世东丝下丆丄丆丘() { }
+	internal static void 丙丘丝一丂丝上丘丁() { }
 
-	private static List<GameObject> 丒丑东上丐丗一丕丞() { }
+	private 丛一世丟丑丐丏丙专 丟丌丏丂丗丁丒东三(SkinName 丘丝丝丞上丛丁上丙) { }
 
-	internal static void 专东丐下丌丁丈丗丏() { }
+	internal void 丟丝丏丆不与业丗万() { }
 
 }

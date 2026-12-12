@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EnemyCreationZone.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "EnemyCreationZone"sv, "internal class EnemyCreationZone : MonoBehaviour"sv, ""sv, 3, -1},
-    {"EnemyCreationZone"sv, "field"sv, "上万业丄业丝万丐丈"sv, "internal Transform 上万业丄业丝万丐丈; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"EnemyCreationZone"sv, "field"sv, "丙业丝业专丂且与一"sv, "internal Transform 丙业丝业专丂且与一; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"EnemyCreationZone"sv, "field"sv, "boxCollider"sv, "public BoxCollider boxCollider; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"EnemyCreationZone"sv, "field"sv, "IsBossSpawnPoint"sv, "public bool IsBossSpawnPoint; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"EnemyCreationZone"sv, "method"sv, "EnemyCreationZone"sv, "public EnemyCreationZone() { }"sv, ""sv, 9, -1},

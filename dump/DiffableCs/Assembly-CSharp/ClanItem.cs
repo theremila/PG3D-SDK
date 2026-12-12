@@ -2,15 +2,15 @@
 
 public class ClanItem
 {
-	private 世丟七丐丕上专万丘<Texture> _backgroundTexture; //Field offset: 0x10
+	private 丅专丈万七丝下东专<Texture> _backgroundTexture; //Field offset: 0x10
 	[SerializeField]
 	private int _count; //Field offset: 0x18
 	[SerializeField]
 	private string _id; //Field offset: 0x20
-	private 世丟七丐丕上专万丘<ItemRarity> _rarity; //Field offset: 0x28
+	private 丅专丈万七丝下东专<ItemRarity> _rarity; //Field offset: 0x28
 	[SerializeField]
 	private int _sortOrder; //Field offset: 0x30
-	private 世丟七丐丕上专万丘<Texture> _texture; //Field offset: 0x38
+	private 丅专丈万七丝下东专<Texture> _texture; //Field offset: 0x38
 	[SerializeField]
 	private ClanItemType _type; //Field offset: 0x40
 	private bool _isDefaultItem; //Field offset: 0x44
@@ -68,7 +68,7 @@ public class ClanItem
 
 	public ClanItem() { }
 
-	public ClanItem(ClanItemType 专万丁丌且丌万丟丘, string 丟丝万丏丟丑丈丗业, int 且丌丑丟丟一世不丙 = 1, int 丕丆丐丟专一丆丁丄 = 0) { }
+	public ClanItem(ClanItemType 丐丄丈业丆七丆不丕, string 三丄丛丛丌丂三丂丏, int 丗丟世下不不丂丄丁 = 1, int 丆丁东丅丐一丙丝丟 = 0) { }
 
 	public Texture get_BackgroundTexture() { }
 
@@ -90,23 +90,23 @@ public class ClanItem
 
 	public ClanItemType get_Type() { }
 
-	public void set_Count(int 丞丟丟上七丗不下丐) { }
+	public void set_Count(int 丞丟丙丅下万丒丙七) { }
 
 	public virtual string ToString() { }
 
-	private static Texture 丂丑丝丒丂丕丕世专(ClanItem 世丅丐丆丘业丂丒丂) { }
+	[CompilerGenerated]
+	private Texture 丄丐丘丕专丙丟业丟() { }
 
 	[CompilerGenerated]
-	private Texture 上丝丅丄万丑丞丄三() { }
+	private ItemRarity 上丗三七业下不七丘() { }
+
+	private static Texture 与丐丟丄丞丑世丑上(ClanItem 万丙且丕丑丛丕下下) { }
 
 	[CompilerGenerated]
-	private ItemRarity 下丈丘东世专世万丙() { }
+	private Texture 专下专下丌丄业专丂() { }
 
-	[CompilerGenerated]
-	private Texture 与不专不专丙一三世() { }
+	private static ItemRarity 且三与丒丏丆丆丙世(ClanItem 万丙且丕丑丛丕下下) { }
 
-	private static Texture 与丞丄上丏与丂丅丙(ClanItem 世丅丐丆丘业丂丒丂) { }
-
-	private static ItemRarity 丒七丏且东上七丛丐(ClanItem 世丅丐丆丘业丂丒丂) { }
+	private static Texture 丝丌丒与丟丛东上丕(ClanItem 万丙且丕丑丛丕下下) { }
 
 }

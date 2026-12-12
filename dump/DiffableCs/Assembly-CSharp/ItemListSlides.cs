@@ -12,25 +12,25 @@ internal sealed class ItemListSlides : PGBehaviour
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x60
 	[SerializeField]
 	private Transform mover; //Field offset: 0x68
-	private List<丂七丙丟丛东丄丑丑> 丌丆东丒万丝业丛丘; //Field offset: 0x70
-	private List<InventoryItemView> 一丐丘丒丆一且不东; //Field offset: 0x78
-	private int 丂不不七三下丅丁丙; //Field offset: 0x80
-	private float 丞丗丙上不丞与不七; //Field offset: 0x84
-	private bool 丟丁丆丈上业业丆上; //Field offset: 0x88
-	private Vector3 丌丌一一业七丆专丒; //Field offset: 0x8C
+	private List<上丕丂业丈丐七丆上> 与万丒东东丗丕下丑; //Field offset: 0x70
+	private List<InventoryItemView> 丞丌丑不丕丐丆与业; //Field offset: 0x78
+	private int 万丙不丐丐丁与丆丝; //Field offset: 0x80
+	private float 与世丞业丟丛丅专上; //Field offset: 0x84
+	private bool 东专业专一丕不丕万; //Field offset: 0x88
+	private Vector3 丞丕丄丒专七东丂与; //Field offset: 0x8C
 
 	public ItemListSlides() { }
 
 	private void Update() { }
 
-	private void 不专丅丝丙业专东七() { }
+	private void 丄丅丅且丂丘丆上业() { }
 
-	private void 丗丕丂下七丆丁丛且() { }
+	private void 上东丐丕丞丟丛丒与() { }
 
-	internal void 丙一丈丞上万丑业丝(IEnumerable<Int32> 丄丈专上东丏丗丄丏) { }
+	internal void 世丅专与且万丌丗七(IEnumerable<Int32> 三丟丌丄上丈上丛丑) { }
 
-	internal void 丙一丈丞上万丑业丝(List<丂七丙丟丛东丄丑丑> 专万不丂世与七丟丟) { }
+	internal void 世丅专与且万丌丗七(List<上丕丂业丈丐七丆上> 专丅丅丏丛丆专丂丝) { }
 
-	private void 丝丂下丈丝下丂三丟() { }
+	private void 丘下丄丒丐三业丟丝() { }
 
 }

@@ -3,29 +3,21 @@
 public class ClanWarV2MapUI : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<Vector2> 丕丙丗丝丄丗丑丛专; //Field offset: 0x0
+	private static Action<Vector2> 丑丘丏且专与与七丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Boolean> 丏丞丂丐专七丑丙丅; //Field offset: 0x8
+	private static Action<Boolean> 东三丞世三万丅丐三; //Field offset: 0x8
 	[SerializeField]
 	internal ClanWarV2View clanWarView; //Field offset: 0x20
 	public UIWidget widget; //Field offset: 0x28
-	private Nullable<DiscreteVector2> 且上不三丁一丏上一; //Field offset: 0x30
-	private bool 丐上丈东世丞丗丟与; //Field offset: 0x3C
+	private Nullable<DiscreteVector2> 专业与丁世上七丐丂; //Field offset: 0x30
+	private bool 丅丕丞专世丛丒丕不; //Field offset: 0x3C
 	[SerializeField]
 	private Transform fortsUiHolder; //Field offset: 0x40
 	[SerializeField]
 	private MiniPoolMonoBehaviour fortUiPool; //Field offset: 0x48
-	private List<ClanWarV2FortUI> 丘丌上丌不丈丂丘下; //Field offset: 0x50
+	private List<ClanWarV2FortUI> 丟上丑丙且专丁丂丐; //Field offset: 0x50
 
-	public static event Action<Boolean> 丏丞丂丐专七丑丙丅
-	{
-		[CompilerGenerated]
-		 add { } //Length: 223
-		[CompilerGenerated]
-		 remove { } //Length: 223
-	}
-
-	public static event Action<Vector2> 丕丙丗丝丄丗丑丛专
+	public static event Action<Vector2> 丑丘丏且专与与七丏
 	{
 		[CompilerGenerated]
 		 add { } //Length: 215
@@ -33,38 +25,46 @@ public class ClanWarV2MapUI : MonoBehaviour
 		 remove { } //Length: 215
 	}
 
+	public static event Action<Boolean> 东三丞世三万丅丐三
+	{
+		[CompilerGenerated]
+		 add { } //Length: 223
+		[CompilerGenerated]
+		 remove { } //Length: 223
+	}
+
 	public ClanWarV2MapUI() { }
 
 	[CompilerGenerated]
-	public static void add_onDrag(Action<Vector2> 丞丟丟上七丗不下丐) { }
+	public static void add_onDrag(Action<Vector2> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public static void add_onPress(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	public static void add_onPress(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
 	private void OnDisable() { }
 
-	private void OnDrag(Vector2 丞丟丟上七丗不下丐) { }
+	private void OnDrag(Vector2 丞丟丙丅下万丒丙七) { }
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 丏不七丁丑丞东丁下) { }
+	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
 
 	[CompilerGenerated]
-	public static void remove_onDrag(Action<Vector2> 丞丟丟上七丗不下丐) { }
+	public static void remove_onDrag(Action<Vector2> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public static void remove_onPress(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	public static void remove_onPress(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
-	public void SetBottomAnchor(int 丞丟丟上七丗不下丐) { }
+	public void SetBottomAnchor(int 丞丟丙丅下万丒丙七) { }
 
-	private void 丂上丑且丝上丛丙下() { }
+	private void 丁丑万丌一丑不丏丗(Touch 不丂万丕上丛丌丝丗) { }
 
-	private void 丂东业丟丏丝丝上丐(bool 丏不七丁丑丞东丁下, Vector3 不下丁七一丅丛丝丙 = null) { }
+	private void 丒与丛与丄业丁上且() { }
 
-	private void 下丒七丁万三丗丘丛() { }
+	private void 丒丞不不万下七丘且(bool 上丝上丏丟丑万丘丂, Vector3 丗丞丁业丈不丗丏丂 = null) { }
 
-	private void 丐丂丈丞丞丑丝丈业(Touch 丄世丗东万丆丑不七) { }
+	private void 丞丈丅世丐上三丒丞() { }
 
-	private void 丟丞丄万不丘三七下() { }
+	private void 丟丕万上丙丏丕专丆() { }
 
 }

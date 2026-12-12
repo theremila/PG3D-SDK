@@ -9,7 +9,7 @@ internal class WeaponAOEDamager : MonoBehaviour
 	[SerializeField]
 	private float damageMultiplier; //Field offset: 0x2C
 	[SerializeField]
-	private 丞丗丄丛七丘世世丕 typeDead; //Field offset: 0x30
+	private 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x30
 	[SerializeField]
 	private bool isPoison; //Field offset: 0x34
 	[SerializeField]
@@ -17,6 +17,6 @@ internal class WeaponAOEDamager : MonoBehaviour
 
 	public WeaponAOEDamager() { }
 
-	private void 三下三丟东丅七业三(WeaponSounds 世世丈下丆丟丆业下, float 七丘不一丛丏丝丟丝) { }
+	private void 东丗一且与东与丝且(WeaponSounds 丙一下丒丗万一三丐, float 丞且业丄下丈东七专) { }
 
 }

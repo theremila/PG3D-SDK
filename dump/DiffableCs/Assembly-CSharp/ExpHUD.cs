@@ -12,6 +12,6 @@ public class ExpHUD : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丗且七丝七一三且丒() { }
+	private void 丑三世丆七丘丗丅丒() { }
 
 }

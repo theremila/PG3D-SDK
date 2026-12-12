@@ -30,8 +30,8 @@ internal sealed class <>f__AnonymousType4
 	[DebuggerHidden]
 	public virtual string ToString() { }
 
-	public <AmmoInClip>j__TPar 三丘丄业丑丐丏丌丘() { }
+	public <AmmoInClip>j__TPar 丈三丟丙丂丆丈丒丈() { }
 
-	public <AmmoInBackpack>j__TPar 不丞丕丅丟丛不不丏() { }
+	public <AmmoInBackpack>j__TPar 丘丘专丂下丟业三丅() { }
 
 }

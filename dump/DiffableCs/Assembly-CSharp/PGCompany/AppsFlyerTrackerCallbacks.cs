@@ -2,14 +2,14 @@ namespace PGCompany;
 
 internal sealed class AppsFlyerTrackerCallbacks : MonoBehaviour, IAppsFlyerConversionData
 {
-	private static AppsFlyerTrackerCallbacks 丝丞丛丆东丐且丌丌; //Field offset: 0x0
-	private bool 丂丝七万丅丝丄丏下; //Field offset: 0x20
+	private static AppsFlyerTrackerCallbacks 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	private bool 世东丙丗丕丙七丑丁; //Field offset: 0x20
 	[CompilerGenerated]
-	private EventHandler<String> 万东丈丒丈下不一东; //Field offset: 0x28
+	private EventHandler<String> 不且丛下丟专丞万丈; //Field offset: 0x28
 	[CompilerGenerated]
-	private EventHandler<String> 丂丄丑丙丟丏万丏丏; //Field offset: 0x30
+	private EventHandler<String> 丑丛与丘万丒丑上丅; //Field offset: 0x30
 
-	internal event EventHandler<String> 丂丄丑丙丟丏万丏丏
+	internal event EventHandler<String> 不且丛下丟专丞万丈
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -17,7 +17,7 @@ internal sealed class AppsFlyerTrackerCallbacks : MonoBehaviour, IAppsFlyerConve
 		internal remove { } //Length: 172
 	}
 
-	internal event EventHandler<String> 万东丈丒丈下不一东
+	internal event EventHandler<String> 丑丛与丘万丒丑上丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -25,50 +25,50 @@ internal sealed class AppsFlyerTrackerCallbacks : MonoBehaviour, IAppsFlyerConve
 		internal remove { } //Length: 172
 	}
 
-	internal static AppsFlyerTrackerCallbacks 丒丘丆丒丟丕万东东
-	{
-		internal get { } //Length: 516
-	}
-
-	private static bool 丕丄丌丟丘丙丞上丂
+	private static bool 丄世丒不与丆丂三一
 	{
 		private get { } //Length: 3
+	}
+
+	internal static AppsFlyerTrackerCallbacks 丑一三丏不丞上丅万
+	{
+		internal get { } //Length: 516
 	}
 
 	private static AppsFlyerTrackerCallbacks() { }
 
 	private AppsFlyerTrackerCallbacks() { }
 
-	public override void onAppOpenAttribution(string 三丏丏丟丌丂丒东一) { }
+	public override void onAppOpenAttribution(string 丛下丏三一丕且且一) { }
 
-	public override void onAppOpenAttributionFailure(string 丏业万丙丝丕丈丙下) { }
+	public override void onAppOpenAttributionFailure(string 丙丟丆丕丅丐丛七丈) { }
 
-	public override void onConversionDataFail(string 丏业万丙丝丕丈丙下) { }
+	public override void onConversionDataFail(string 丙丟丆丕丅丐丛七丈) { }
 
-	public override void onConversionDataSuccess(string 丁上七三不下丝丈丌) { }
+	public override void onConversionDataSuccess(string 丑世且丕不丘丆丏世) { }
 
-	public void onOpenStoreLinkGenerated(string 丙丂与丝丞上丆丆丏) { }
+	public void onOpenStoreLinkGenerated(string 丑丟丕世七丕丞一丛) { }
 
-	[CompilerGenerated]
-	internal void 丆七丐业与丌三丈丝(EventHandler<String> 丞丟丟上七丗不下丐) { }
+	internal void 丁专丐丄丒东丏丙丟() { }
 
-	[CompilerGenerated]
-	internal void 丌丆与丐丈丛世万丈(EventHandler<String> 丞丟丟上七丗不下丐) { }
-
-	private static bool 不丌世丘丂丅丕丙专() { }
-
-	internal static AppsFlyerTrackerCallbacks 丑下与丕一丈丅丁丛() { }
-
-	internal void 丒三丅丝东不丛丟专() { }
+	private void 丂丕丑丅三丑丌丅丂(object 丑丝东不且丂七且丞, EventArgs 丐丂丑丁且上一三丟) { }
 
 	[CompilerGenerated]
-	internal void 丕丒上不丘丘丛丟业(EventHandler<String> 丞丟丟上七丗不下丐) { }
-
-	private static AppsFlyerTrackerCallbacks 世丄丅丄七三不丅且() { }
-
-	private void 丘丘与丛且三丟丑丒(object 丂且一丙丅丄丆丕下, EventArgs 丌丗与丈丂下丂丛七) { }
+	internal void 万丘丗丂丆且丐丌丞(EventHandler<String> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 东七丆丝不丟丒丘三(EventHandler<String> 丞丟丟上七丗不下丐) { }
+	internal void 丈丁东业七丞丅丅万(EventHandler<String> 丞丟丙丅下万丒丙七) { }
+
+	private static bool 下世丝丘与丞丁丐丄() { }
+
+	private static AppsFlyerTrackerCallbacks 丌不七丈丞丐丈丞三() { }
+
+	internal static AppsFlyerTrackerCallbacks 丌丗丆丌不丑丝世下() { }
+
+	[CompilerGenerated]
+	internal void 且丗丗七业丕丛丘丑(EventHandler<String> 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 丕丁与世丘下丛上丒(EventHandler<String> 丞丟丙丅下万丒丙七) { }
 
 }

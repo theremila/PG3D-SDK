@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/BackRanksTapReceiver
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "BackRanksTapReceiver"sv, "public sealed class BackRanksTapReceiver : MonoBehaviour"sv, ""sv, 3, -1},
     {"BackRanksTapReceiver"sv, "field"sv, "networkStartTableNGUIController"sv, "internal NetworkStartTableNGUIController networkStartTableNGUIController; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"BackRanksTapReceiver"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"BackRanksTapReceiver"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"BackRanksTapReceiver"sv, "method"sv, "BackRanksTapReceiver"sv, "public BackRanksTapReceiver() { }"sv, ""sv, 9, -1},
     {"BackRanksTapReceiver"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 11, -1},
     {"BackRanksTapReceiver"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 13, -1},

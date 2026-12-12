@@ -19,6 +19,6 @@ internal sealed class LotteryPityEventCenterTabView : LotteryPityViewBase
 
 	public LotteryPityEventCenterTabView() { }
 
-	protected virtual void 丄一下丙丆丂专丛丕(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丗丐丝丘丄丗丂丅丘 丗丁丈丒丕三丗东丅) { }
+	protected virtual void 七专丕丝丅下一丟丆(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
 
 }

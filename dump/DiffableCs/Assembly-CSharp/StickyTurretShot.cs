@@ -20,8 +20,8 @@ internal sealed class StickyTurretShot : PGBehaviour
 
 	private void Awake() { }
 
-	private void 三丕丁丕与丛丏丙万(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑, float 七丒丙一丝三丆丑丅, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, string 丅不丗丘丗丒业丏丈) { }
+	private void 丁丌丝丘丈丑丑一且(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏, float 上三丏丁丅下丝上专, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, string 丗丌丒丛丝丏上丘丕) { }
 
-	internal void 丟丗丁丒丑一丏丟不(Transform 下丑丞丛丛丏世丐丆, float 七丒丙一丝三丆丑丅, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, string 丅不丗丘丗丒业丏丈, bool 丌丐上丟三丐丛丕丛) { }
+	internal void 丝丁世丘世上七丙丑(Transform 上世业且丁丝且丆丘, float 上三丏丁丅下丝上专, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, string 丗丌丒丛丝丏上丘丕, bool 丘丌三丝丆丙一专丈) { }
 
 }

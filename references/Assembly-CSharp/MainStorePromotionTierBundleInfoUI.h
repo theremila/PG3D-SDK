@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "MainStorePromotionTierBundleInfoUI"sv, "internal sealed class MainStorePromotionTierBundleInfoUI : MainStorePromotionInfoUI"sv, ""sv, 3, -1},
     {"MainStorePromotionTierBundleInfoUI"sv, "field"sv, "novicePromotionView"sv, "private StorePromotionSelectorView novicePromotionView; //Field offset: 0x108"sv, "[SerializeField]"sv, 6, 264},
     {"MainStorePromotionTierBundleInfoUI"sv, "method"sv, "MainStorePromotionTierBundleInfoUI"sv, "public MainStorePromotionTierBundleInfoUI() { }"sv, ""sv, 8, -1},
-    {"MainStorePromotionTierBundleInfoUI"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈, object 丗不专下丒丗丞丝丄 = null, 与丑不丙丞丅丒丒丐 三三三丛丒丂丙丟丒 = 0) { }"sv, ""sv, 10, -1},
+    {"MainStorePromotionTierBundleInfoUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, object 上丗丝万七丅丏万且 = null, 丐丒上丅丆丌丛丟丒 下丁专七丏东不世世 = 0) { }"sv, ""sv, 10, -1},
 }};
 }

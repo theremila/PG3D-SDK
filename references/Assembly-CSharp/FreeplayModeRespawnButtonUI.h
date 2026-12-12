@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FreeplayModeRespawnButtonUI"sv, "field"sv, "_uiButton"sv, "private UIButton _uiButton; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"FreeplayModeRespawnButtonUI"sv, "field"sv, "_locationLabel"sv, "private UILabel _locationLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"FreeplayModeRespawnButtonUI"sv, "method"sv, "FreeplayModeRespawnButtonUI"sv, "public FreeplayModeRespawnButtonUI() { }"sv, ""sv, 10, -1},
-    {"FreeplayModeRespawnButtonUI"sv, "method"sv, "专业丞丑丂丌丟丞丛"sv, "internal void 专业丞丑丂丌丟丞丛(string 三与专业万丏专上世) { }"sv, ""sv, 12, -1},
-    {"FreeplayModeRespawnButtonUI"sv, "method"sv, "东不丞东丂不丄不丕"sv, "internal void 东不丞东丂不丄不丕(EventDelegate 专业与与丞业东丕丘) { }"sv, ""sv, 14, -1},
+    {"FreeplayModeRespawnButtonUI"sv, "method"sv, "丂与与丛丁专丗丞业"sv, "internal void 丂与与丛丁专丗丞业(string 丆丐丆丟丒一丕丙专) { }"sv, ""sv, 12, -1},
+    {"FreeplayModeRespawnButtonUI"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "internal void 丝丞丄下丝且丞丙丒(EventDelegate 不丘丗丕丏丘万万且) { }"sv, ""sv, 14, -1},
 }};
 }

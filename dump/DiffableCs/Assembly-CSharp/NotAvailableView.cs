@@ -3,13 +3,13 @@
 internal sealed class NotAvailableView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专丟丂丛世上丒丈丗
+	private sealed class 下丌丒三丗万万丈丅
 	{
 		public OfferItemType itemType; //Field offset: 0x10
 
-		public 专丟丂丛世上丒丈丗() { }
+		public 下丌丒三丗万万丈丅() { }
 
-		internal bool 丅三丁世丄丒丝丙万(NotAvailableData x) { }
+		internal bool 丈东丏丞丌丛丈与丒(NotAvailableData x) { }
 
 	}
 
@@ -19,16 +19,16 @@ internal sealed class NotAvailableView : PGBehaviour
 
 	public NotAvailableView() { }
 
-	public void Init(OfferItemType 丄业丒丕丅不与丝与, int 与三一上丆不丞丑东, string 丑业三业上丏丟丝丂 = null, Action 丌丗不丒丟丌丅丁丛 = null) { }
+	public void Init(OfferItemType 丞三万丂三世丐丞上, int 丙丝丟一七世丕三丙, string 丌丝丟丄丈丆七且七 = null, Action 丟丝丄七一丑丌丆七 = null) { }
 
-	internal int 七丞七业上丆丂丈丅(int 与三一上丆不丞丑东, Nullable<Int64> 世丆与世丌丆专丈东 = null) { }
+	internal static bool 丆专与下丒且丛丘丞(string 丌丝丟丄丈丆七且七, out OfferItemType 丕丙丆丁与三万东万) { }
 
-	internal static Texture2D 丄丕丑丏东丞丘东丞(NotAvailableDataSet 丂丄丟丏丕丌不专丘, OfferItemType 丄业丒丕丅不与丝与) { }
+	internal static Texture2D 丌丆丐丟丐世专专丅(NotAvailableDataSet 丅世丂丛三丅东丏上, OfferItemType 丞三万丂三世丐丞上) { }
 
-	internal static Texture2D 丄丕丑丏东丞丘东丞(NotAvailableDataSet 丂丄丟丏丕丌不专丘, OfferItemType 丄业丒丕丅不与丝与, string 丑业三业上丏丟丝丂) { }
+	internal static Texture2D 丌丆丐丟丐世专专丅(NotAvailableDataSet 丅世丂丛三丅东丏上, OfferItemType 丞三万丂三世丐丞上, string 丌丝丟丄丈丆七且七) { }
 
-	internal static bool 三丝丂丌且丌七三三(string 丑业三业上丏丟丝丂, out OfferItemType 上万万东丆下世丛业) { }
+	internal void 丑丅丁与且丘丛丙世(int 丙丝丟一七世丕三丙) { }
 
-	internal void 与丐专丂丗专丈丕三(int 与三一上丆不丞丑东) { }
+	internal int 业丏丏下丂上七一丟(int 丙丝丟一七世丕三丙, Nullable<Int64> 丒上丅丌丛上不一丏 = null) { }
 
 }

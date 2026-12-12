@@ -1,8 +1,8 @@
 namespace PGCompany;
 
-public class EventBonusActivationHeadZone : EventBonusHeadZone, 三上丏丆东丙下丂丐
+public class EventBonusActivationHeadZone : EventBonusHeadZone, 丌三业丗丞与丕下丅
 {
-	public enum 丑专丝丟丁东丁丗丂 : byte
+	public enum 丐丂且丄丕丞不东丘 : byte
 	{
 		Off = 1,
 		Activation = 2,
@@ -11,7 +11,7 @@ public class EventBonusActivationHeadZone : EventBonusHeadZone, 三上丏丆东�
 	}
 
 	[CompilerGenerated]
-	private static Action<EventBonusActivationHeadZone, 丑专丝丟丁东丁丗丂> 丙丙三三与万与丝丝; //Field offset: 0x0
+	private static Action<EventBonusActivationHeadZone, 丐丂且丄丕丞不东丘> 东三丛一不丘三丈丞; //Field offset: 0x0
 	[SerializeField]
 	private float radiusActivation; //Field offset: 0x38
 	[SerializeField]
@@ -22,12 +22,12 @@ public class EventBonusActivationHeadZone : EventBonusHeadZone, 三上丏丆东�
 	private GameObject activatedEffect; //Field offset: 0x50
 	[SerializeField]
 	private GameObject reloadEffect; //Field offset: 0x58
-	private 丑专丝丟丁东丁丗丂 丐上三东丞丑丅东丑; //Field offset: 0x60
-	private double 丕世丐下丛丟丏丙丙; //Field offset: 0x68
-	private double 且不丘丈丏上业丗丂; //Field offset: 0x70
-	private 东丐丏丛与丆与丁不 东世丈丁丑下东丒丝; //Field offset: 0x78
+	private 丐丂且丄丕丞不东丘 丒且丏丂东丁丆丏丞; //Field offset: 0x60
+	private double 丂丂丄下丌下专七丐; //Field offset: 0x68
+	private double 丐丏专丏世丌专一丁; //Field offset: 0x70
+	private 丛三且丞世丁丈丈丈 丕不丗丌丗三丈丞业; //Field offset: 0x78
 
-	internal static event Action<EventBonusActivationHeadZone, 丑专丝丟丁东丁丗丂> 丙丙三三与万与丝丝
+	internal static event Action<EventBonusActivationHeadZone, 丐丂且丄丕丞不东丘> 东三丛一不丘三丈丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -35,33 +35,33 @@ public class EventBonusActivationHeadZone : EventBonusHeadZone, 三上丏丆东�
 		internal remove { } //Length: 215
 	}
 
-	internal double 丌且一东三且丑丐丄
+	internal double 七丞丐不丒丏万丘丘
 	{
 		internal get { } //Length: 6
 	}
 
 	public EventBonusActivationHeadZone() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+
+	protected virtual void 一丑丙丑世且丂东丟() { }
+
+	private void 丄丄丏丅丂丌丌一七() { }
 
 	[CompilerGenerated]
-	internal static void 丁七丅不丂丕三丘不(Action<EventBonusActivationHeadZone, 丑专丝丟丁东丁丗丂> 丞丟丟上七丗不下丐) { }
+	internal static void 丆一与丆丑丆业丈下(Action<EventBonusActivationHeadZone, 丐丂且丄丕丞不东丘> 丞丟丙丅下万丒丙七) { }
 
-	internal double 上东丞丅万丑丞丙世() { }
+	internal bool 丆一东丆丙丁丝与丁() { }
 
-	internal void 下丌下丐万丒不下一(bool 丐丗万三丗上东丒丛 = false) { }
+	internal void 丌丆丞丗丒丛与丆丘(bool 丝丈丒丑丕丕世三上 = false) { }
 
-	internal bool 不丗七万丏与丛三丕() { }
+	internal bool 与丈专七丌丗一丂丌(float 丅不七丛丁丒丗丄丅, out float 丗丘丕丁上不不万业) { }
 
-	private void 丑丁七丙丙上丏丒丐(丑专丝丟丁东丁丗丂 丗丁丈丒丕三丗东丅, double 专不业丆丑丞丝七三) { }
+	private void 丏丆丒丘三丑丙不丑(丐丂且丄丕丞不东丘 丒丕三丗七且丑丄且, double 丟专丛丞丘一丙丏且) { }
 
-	internal bool 且丕不丏不丙丏上丞(float 丑丏丗丙丄丏丁不且, out float 丈东丈且东丗丛下丈) { }
-
-	protected virtual void 丝且丕丈丄丕上且业() { }
+	internal double 丏三丘丛世丁七丘与() { }
 
 	[CompilerGenerated]
-	internal static void 丞丝丝丅业丆丆业丟(Action<EventBonusActivationHeadZone, 丑专丝丟丁东丁丗丂> 丞丟丟上七丗不下丐) { }
-
-	private void 丟丐丝丐丐一丄三业() { }
+	internal static void 丛丘丆一丛丑且丒丘(Action<EventBonusActivationHeadZone, 丐丂且丄丕丞不东丘> 丞丟丙丅下万丒丙七) { }
 
 }

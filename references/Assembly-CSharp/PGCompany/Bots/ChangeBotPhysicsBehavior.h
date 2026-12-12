@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Bots/ChangeBotPhysicsBehavior.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.Bots"sv, "class"sv, "ChangeBotPhysicsBehavior"sv, "internal class ChangeBotPhysicsBehavior : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Bots.ChangeBotPhysicsBehavior"sv, "field"sv, "丙东丞丈丁丈业丈丙"sv, "private HashSet<Collider> 丙东丞丈丁丈业丈丙; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.Bots.ChangeBotPhysicsBehavior"sv, "field"sv, "丈丈丝丑丈七丌丅丑"sv, "private HashSet<Collider> 丈丈丝丑丈七丌丅丑; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"PGCompany.Bots.ChangeBotPhysicsBehavior"sv, "method"sv, "ChangeBotPhysicsBehavior"sv, "public ChangeBotPhysicsBehavior() { }"sv, ""sv, 7, -1},
-    {"PGCompany.Bots.ChangeBotPhysicsBehavior"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }"sv, ""sv, 9, -1},
+    {"PGCompany.Bots.ChangeBotPhysicsBehavior"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 9, -1},
 }};
 }

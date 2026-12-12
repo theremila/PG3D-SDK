@@ -21,7 +21,7 @@ internal sealed class TransformScaler : PGBehaviour
 
 	[SerializeField]
 	private ScalingParams[] transforms; //Field offset: 0x50
-	private Single[] 丘东下丕丐东不下世; //Field offset: 0x58
+	private Single[] 丈与七业七丏丞丌业; //Field offset: 0x58
 
 	public TransformScaler() { }
 
@@ -31,6 +31,6 @@ internal sealed class TransformScaler : PGBehaviour
 
 	private void Update() { }
 
-	private void 丌丟丒丅丛下丌丞丂() { }
+	private void 丒专丅世七丛丁丟丝() { }
 
 }

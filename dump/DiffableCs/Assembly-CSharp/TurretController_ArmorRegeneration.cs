@@ -4,13 +4,13 @@ internal class TurretController_ArmorRegeneration : TurretController
 {
 	public float regenerateRadius; //Field offset: 0x1C8
 	public float timeRegenerate; //Field offset: 0x1CC
-	private float 上丅三丆丒丝丂丐丝; //Field offset: 0x1D0
-	private float 与不上世丙丁丕丐丗; //Field offset: 0x1D4
+	private float 且世丝丟丗丑丞丈万; //Field offset: 0x1D0
+	private float 丁一丄丐丒丗丙丙不; //Field offset: 0x1D4
 
 	public TurretController_ArmorRegeneration() { }
 
-	protected virtual void 三丟丆丟不下且业且(东丏丘世丏三丐三丘 世丐丗丙丙丒丒丏丄, int 专丗丘一丏丈丌东丌, int 丕丘且一丐丞业七丘) { }
+	protected virtual void 与丗丕三与丏丞七丒() { }
 
-	protected virtual void 丛不丈三丁东丏且丛() { }
+	protected virtual void 且丆丐东不下丆丘丞(下七丈丑业万一丛丟 丄丞专且世丞丗丘万, int 丝下丏丕丆丂万丑上, int 丁东东丈丈丘下丟丒) { }
 
 }

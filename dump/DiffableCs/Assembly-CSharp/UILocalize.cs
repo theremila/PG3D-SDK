@@ -6,9 +6,9 @@
 public class UILocalize : MonoBehaviour
 {
 	public string key; //Field offset: 0x20
-	private bool 丈丑丂丑万丁业七世; //Field offset: 0x28
+	private bool 丈丅丑万世丘丏与丁; //Field offset: 0x28
 
-	public string 丞丟丟上七丗不下丐
+	public string 丞丟丙丅下万丒丙七
 	{
 		 set { } //Length: 817
 	}
@@ -17,10 +17,10 @@ public class UILocalize : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_value(string 丞丟丟上七丗不下丐) { }
+	public void set_value(string 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
-	private void 丛世不不丝专七丅一() { }
+	private void 丆上丄丛丙专万丂丆() { }
 
 }

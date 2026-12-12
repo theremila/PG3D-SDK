@@ -8,14 +8,14 @@ internal sealed class SPVCSubscriptionBuyResubRewardsView : SPViewComponentBase
 	private ScrollViewHelper scrollViewHelper; //Field offset: 0x60
 	[SerializeField]
 	private List<UIRect> rectsToUpdate; //Field offset: 0x68
-	private 丙世丈丂三丂丕与一 丒丁万丂丒丏丁与丈; //Field offset: 0x70
+	private 丞不丈万丞丗丏丐专 丈丙丐丞丏丟丁丝丟; //Field offset: 0x70
 
 	public SPVCSubscriptionBuyResubRewardsView() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private void 丈丞丂丈丟丛丛丁丂() { }
+	private List<不丟丄三丞丑丛丏丘> 丂丈丙丘世丄一丞丈() { }
 
-	private List<丁丁专丙丐东与丛丅> 下丆上丗丛丆业丅丑() { }
+	private void 下丛丙丑丌丏业业三() { }
 
 }

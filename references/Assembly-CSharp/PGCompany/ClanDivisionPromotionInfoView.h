@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanDivisionPromotionInfoView.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "ClanDivisionPromotionInfoView"sv, "public class ClanDivisionPromotionInfoView : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.ClanDivisionPromotionInfoView"sv, "field"sv, "丛专业丁不万丝三丞"sv, "private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.ClanDivisionPromotionInfoView"sv, "field"sv, "丟一丟丒业丒丛丈丟"sv, "private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"PGCompany.ClanDivisionPromotionInfoView"sv, "method"sv, "ClanDivisionPromotionInfoView"sv, "public ClanDivisionPromotionInfoView() { }"sv, ""sv, 7, -1},
     {"PGCompany.ClanDivisionPromotionInfoView"sv, "method"sv, "GoToClanWar"sv, "public void GoToClanWar() { }"sv, ""sv, 9, -1},
     {"PGCompany.ClanDivisionPromotionInfoView"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 11, -1},

@@ -1,11 +1,11 @@
 //Type is in global namespace
 
-[RequireComponent(typeof(UIToggle))]
 [RequireComponent(typeof(UISprite))]
+[RequireComponent(typeof(UIToggle))]
 public class RilisoftAlphaToggle : MonoBehaviour
 {
-	private UIToggle 丐世三东丕丄七丂丟; //Field offset: 0x20
-	private UISprite 世丏丙丂丘与丝不丈; //Field offset: 0x28
+	private UIToggle 丅专业丛上上丆下丞; //Field offset: 0x20
+	private UISprite 丗丕世东丟丂丂丘丌; //Field offset: 0x28
 	[Range(0, 1)]
 	public float alphaOffState; //Field offset: 0x30
 	[Range(0, 1)]

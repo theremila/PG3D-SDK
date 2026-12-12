@@ -4,7 +4,7 @@ internal sealed class RenderersChecker : PGBehaviour
 {
 	public static List<String> troubledRenderers; //Field offset: 0x0
 
-	public static string 不丒丘万丅丂业东丒
+	public static string 丟且专万万上世不东
 	{
 		 get { } //Length: 309
 	}
@@ -13,9 +13,9 @@ internal sealed class RenderersChecker : PGBehaviour
 
 	public RenderersChecker() { }
 
-	public static void CheckAllMeshRenderers(GameObject 丕丆万业丗丛七专且, string 一丏世世上丟一丈世 = "") { }
+	public static void CheckAllMeshRenderers(GameObject 丏丘东丗万东丕丗丑, string 丁丕万丒丙丘上上专 = "") { }
 
-	public static void CheckAllMeshRenderers(GameObject[] 丅丆丝丈丕丁东一丛, string 一丏世世上丟一丈世 = "") { }
+	public static void CheckAllMeshRenderers(GameObject[] 万丆丁丙与世丕丂业, string 丁丕万丒丙丘上上专 = "") { }
 
 	public static void ClearTroubledRenderers() { }
 
@@ -23,8 +23,8 @@ internal sealed class RenderersChecker : PGBehaviour
 
 	public static void LogTroubledRenderers() { }
 
-	private static bool 丄丂丑丅下东丆丙丐(Renderer 丂且上丘业上不丌丟) { }
+	private static bool 万下丘业丛专丈丁丐(Material 丑业三丛丞丝丑丈三) { }
 
-	private static bool 专七丏丏下丌与与丞(Material 丒丐丘丞七丅丁丙丛) { }
+	private static bool 丈丙丙与丁丟上丗下(Renderer 丌业丕丐三丒丙丕丕) { }
 
 }

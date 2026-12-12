@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AnimationTuner.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "AnimationTuner"sv, "public class AnimationTuner : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AnimationTuner"sv, "field"sv, "丄专丄世与与丆丏丙"sv, "private float 丄专丄世与与丆丏丙; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AnimationTuner"sv, "field"sv, "丘丗丙上且三丒丏丛"sv, "private float 丘丗丙上且三丒丏丛; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AnimationTuner"sv, "field"sv, "maxTime"sv, "public float maxTime; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"AnimationTuner"sv, "field"sv, "minTime"sv, "public float minTime; //Field offset: 0x28"sv, "[Header(\"Диапазон случайного времени проигрывания анимации\")]"sv, 8, 40},
     {"AnimationTuner"sv, "field"sv, "targetAnimation"sv, "public Animation targetAnimation; //Field offset: 0x30"sv, ""sv, 9, 48},

@@ -2,15 +2,15 @@ namespace Rilisoft;
 
 internal abstract class VTableHolder : MonoBehaviour
 {
-	private 丈丅丑丟上丘丌且丄 丏东丁丞东三丁丌不; //Field offset: 0x28
+	private 丒丄专专丞丁三丘丆 七丞下上七专一丑丛; //Field offset: 0x28
 
-	internal 丈丅丑丟上丘丌且丄 丈丅丑丟上丘丌且丄
+	internal 丒丄专专丞丁三丘丆 丒丄专专丞丁三丘丆
 	{
 		internal get { } //Length: 5
 	}
 
 	internal VTableHolder() { }
 
-	internal 丈丅丑丟上丘丌且丄 丄丅丈上世丒丝上丛() { }
+	internal 丒丄专专丞丁三丘丆 丛三丏丝丆丄丏丗专() { }
 
 }

@@ -316,13 +316,13 @@ public class SortedDictionary : IDictionary<TKey, TValue>, ICollection<KeyValueP
 
 	public override int Count
 	{
-		 get { } //Length: 52
+		 get { } //Length: 45
 	}
 
 	public override TValue Item
 	{
 		 get { } //Length: 253
-		 set { } //Length: 332
+		 set { } //Length: 357
 	}
 
 	public KeyCollection<TKey, TValue> Keys
@@ -378,7 +378,7 @@ public class SortedDictionary : IDictionary<TKey, TValue>, ICollection<KeyValueP
 	private override object System.Collections.IDictionary.Item
 	{
 		private get { } //Length: 425
-		private set { } //Length: 870
+		private set { } //Length: 891
 	}
 
 	private override ICollection System.Collections.IDictionary.Keys

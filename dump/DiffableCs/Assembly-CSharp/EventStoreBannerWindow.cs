@@ -3,7 +3,7 @@
 public class EventStoreBannerWindow : BannerWindow
 {
 	[CompilerGenerated]
-	private sealed class 丌丆丄丂世下丄丄专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专一七不丈丐丗与丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class EventStoreBannerWindow : BannerWindow
 		}
 
 		[DebuggerHidden]
-		public 丌丆丄丂世下丄丄专(int <>1__state) { }
+		public 专一七不丈丐丗与丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,8 +40,8 @@ public class EventStoreBannerWindow : BannerWindow
 
 	}
 
-	private static 丙丗丈与东不丗下万 丒业万丕丏丒丟丏丌; //Field offset: 0x0
-	private static 丙丗丈与东不丗下万 丟三专丈丙业丏与丄; //Field offset: 0x8
+	private static 丝世万专不且丑七丕 丒丟丕丑丘万丘丗丐; //Field offset: 0x0
+	private static 丝世万专不且丑七丕 丘丏东丕丁一丑专专; //Field offset: 0x8
 	[SerializeField]
 	private UIBasicSprite _busTexture; //Field offset: 0x1A0
 	[SerializeField]
@@ -50,11 +50,11 @@ public class EventStoreBannerWindow : BannerWindow
 	private List<UILabel> _headerLabels; //Field offset: 0x1B0
 	[SerializeField]
 	private UILabel _descriptionLabel; //Field offset: 0x1B8
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1C0
-	private int 丂丁丟万丈三丒丕丒; //Field offset: 0x1C8
-	private 丞业东世专丄丛丙丛 且丑丕丌下丏世丟丅; //Field offset: 0x1D0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1C0
+	private int 与丅丁丅丟丆丗丆下; //Field offset: 0x1C8
+	private 丌三丆丞万丆丘丅丕 丘丂丟丙三七丛丄丒; //Field offset: 0x1D0
 
-	public static bool 与丒丅丐丝丟不专专
+	public static bool 丄丑三丄丌丐丝丌且
 	{
 		 get { } //Length: 932
 	}
@@ -75,11 +75,11 @@ public class EventStoreBannerWindow : BannerWindow
 
 	public void U_HideAndOpenBank() { }
 
-	[IteratorStateMachine(typeof(丌丆丄丂世下丄丄专))]
-	private IEnumerator 万七丑丌下丞丒丏下() { }
+	private void 万业丕丘三万丘丈丞() { }
 
-	private void 丑丅三丅三上丟丅下() { }
+	private static TimeSpan 专丛专不世下丒七万() { }
 
-	private static TimeSpan 丘上丌丟七丞丈业丒() { }
+	[IteratorStateMachine(typeof(专一七不丈丐丗与丕))]
+	private IEnumerator 丘丘丙与丗万三丅业() { }
 
 }

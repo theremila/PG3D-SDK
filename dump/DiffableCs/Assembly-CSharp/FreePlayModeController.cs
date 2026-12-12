@@ -2,89 +2,89 @@
 
 internal sealed class FreePlayModeController : OnlineModeController
 {
-	internal const int 丂丌丝业万世丄丅三; //Field offset: 0x0
+	internal const int 丙且七丛丄丕且丕丑; //Field offset: 0x0
 	public FreeplayModeVehicleController vehicleController; //Field offset: 0x320
 	public FreeplayScoreController timeScoreController; //Field offset: 0x328
-	public 东丑万丄丂世三丐下 squadUiController; //Field offset: 0x330
-	private FreeplayVehicleSpawnSelector 世丞与且七丛丝丈丐; //Field offset: 0x338
+	public 丂上丟一丆不三丑丒 squadUiController; //Field offset: 0x330
+	private FreeplayVehicleSpawnSelector 万丞丌丐丌丌业业丐; //Field offset: 0x338
 	[SerializeField]
 	private AudioClip carSpawnSound; //Field offset: 0x340
-	internal 丒七丂丌丆不丘且丂 丙万丙丟丌丛丗专万; //Field offset: 0x348
+	internal 丅丂业万世世东丂丁 世上丞丛丟丞丞丂业; //Field offset: 0x348
 	[SerializeField]
 	private AudioSourcesManager audioManager; //Field offset: 0x350
 
-	internal FreeplayVehicleSpawnSelector 丁丞丌丈三且丙丞东
+	internal FreeplayVehicleSpawnSelector 丁丌丁丛且丏丆三丆
 	{
 		internal set { } //Length: 159
 	}
 
-	internal bool 万丒丗丝且万专业丟
-	{
-		internal get { } //Length: 27
-	}
-
-	internal virtual bool 丝不丝世东丒且丝丆
+	internal virtual bool 丁世丁丁丐丁丂丙丑
 	{
 		internal get { } //Length: 3
+	}
+
+	internal bool 东丆丛业丌丛丏丏丂
+	{
+		internal get { } //Length: 27
 	}
 
 	public FreePlayModeController() { }
 
 	public virtual void Initialize() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丏一丁丆丗丁丝与丈) { }
+	public virtual void LocalEndMode(BaseConditionEndRound 丛丅专丌丐丕丄东丕) { }
 
 	private void OnDestroy() { }
 
-	private void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 且丄丐丄丒丌东丙万) { }
+	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 丕世上丌丆丌丑丆且) { }
 
-	private void OnPhotonPlayerDisconnected(丆与丘万丌丒丒丌丁 且丄丐丄丒丌东丙万) { }
+	private void OnPhotonPlayerDisconnected(丐下丏丘三丙上三三 丕世上丌丆丌丑丆且) { }
 
 	private void Start() { }
 
-	internal virtual bool 一丑丏七丛丑业丏丑(丗丙下业丄与丄专丈 丗丁丈丒丕三丗东丅) { }
+	private void 丁七七世七专丈丒丆() { }
 
-	internal virtual bool 一专七不丆丗丒丈丅() { }
+	internal void 七丅丛丈丄丝且一丌() { }
 
-	internal virtual bool 一丕世一丙且与丕上() { }
+	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
 
-	internal void 一东一丗业丈丂丂丐(string 丙丐丅丟丕丌丘丌与, NetworkStartTable 丝丆丈丌丟丄丑下丌) { }
-
-	internal bool 丂丆丒丐丁丁丝七七(string 七丌且丞丟与丁丕丗) { }
+	internal virtual bool 丄丅丛丂丘上万东丟() { }
 
 	[CompilerGenerated]
-	private void 丂丒不丙业丟丙业丘() { }
+	private void 丅丄丆丏丂丏下丗丟() { }
 
-	internal void 丂丛东丝丗不丑业丐(FreeplayVehicleSpawnSelector 丞丟丟上七丗不下丐) { }
+	internal void 丅丌三丙世三且丑且() { }
 
-	internal virtual void 七专丈丕丘丞丄下与(AudioSourseOnOff 与七万丘且上丅丘丌) { }
+	internal virtual bool 丅丗七七丏东万且丕(AudioSourseOnOff 丕万世丒专丄业不丝) { }
 
-	protected virtual void 丅丂下丕丑不东丆与() { }
+	internal bool 下丈丏丒丟丞丝三丙() { }
 
-	internal void 丆下丐丏丈丕丄丛丑(Player_move_c 丒丐丈上丐丈丆丞丘, bool 下三丞丑丆东专丂下) { }
+	internal void 丌三丑丘丈丞不丞丑(FreeplayVehicleSpawnSelector 丞丟丙丅下万丒丙七) { }
 
-	internal void 万丄丐丒丁丏丅三丗() { }
+	internal bool 不丐丝丂丞丏万且丁(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	internal bool 丈丟丘业世丒业丑丆() { }
+	internal void 与下丑丟东丅丞丘丘(Player_move_c 七丏丈东不与丐丆上, bool 且三丗丏东丑且东且) { }
 
-	internal bool 不丆丂三丙上丟丞三(FreeplayVehicleOwner 丝上丘七业且丞丟丛) { }
+	protected virtual void 丏丐丂丌丒丝丆丙丝() { }
 
-	protected virtual void 不丏丐业丄丈专丏丌(bool 万丁丝丝丄且丆不业) { }
+	internal void 丐丘丁丆业丒丘丂丏(NetworkStartTable 丈丑丝与丝丅丕上专) { }
 
-	private void 丑三七下丂丑七七丞(丂丟丟一七丄丌且丘 东七丕下下且丟东一) { }
+	internal void 丑业七上丑七丗丕下(string 丛业丗丌丄丌丅丛下, NetworkStartTable 一丐丈世丐世丙丙一) { }
 
-	protected virtual void 丑丙且丏丐丘丟三七() { }
+	internal bool 丗丌丙丟丅丒丟一丐(FreeplayVehicleOwner 丕丙丏三不丈丈下丄) { }
 
-	internal virtual void 丗世丒七丛丆丒丂丄() { }
+	protected virtual void 丕丝丒七丝丗东业专() { }
 
-	internal virtual bool 且三万丗东丑丄丙丆(AudioSourseOnOff 与七万丘且上丅丘丌) { }
+	private void 丕丟丙丒丂东丘下丈(丄丌丈丄丘与业丕丄 三一丄三丏丌与且丞) { }
 
-	internal void 世万丟上世下东丁下() { }
+	internal virtual bool 世丌三业丟七丕丄下() { }
 
-	internal bool 丘丐七一丐丕丈下丗(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	internal virtual void 丛丌专丗丌丁丞专世(AudioSourseOnOff 丕万世丒专丄业不丝) { }
 
-	private void 丙丁丗丄丌丑一业上() { }
+	internal bool 丝三丘丏与丅世丆丘(string 丑丌且一不丁丈丏专) { }
 
-	internal void 丝丘丅专丕丐世与上(NetworkStartTable 丈丌丄丏丌丒丂丗丟) { }
+	internal virtual bool 丝上下丁丞丐与东丑(丂七丗下与丌丌万丌 丒丕三丗七且丑丄且) { }
+
+	internal virtual void 丟上丝丛丗业丁下丌() { }
 
 }

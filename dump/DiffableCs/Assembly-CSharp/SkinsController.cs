@@ -2,51 +2,51 @@
 
 public sealed class SkinsController : MonoBehaviour
 {
-	internal static String[] 业一上丄丒丏一丕丆; //Field offset: 0x0
-	internal const string 且与且丁丙丗丑且一; //Field offset: 0x0
-	internal const string 丅丒丝丅丗丛丛丏丛; //Field offset: 0x0
-	internal const string 万一丛不不丟万丄三; //Field offset: 0x0
-	internal const string 丄丑丆丅丕丆万丐丝; //Field offset: 0x0
-	internal const string 丂专丅不专万丌东东; //Field offset: 0x0
-	internal const string 丛丟丗万丕丞三丑不; //Field offset: 0x0
-	internal static String[] 不不丒丄丐丛丐三丞; //Field offset: 0x8
+	internal static String[] 丂丝丄世丒丏丌丗东; //Field offset: 0x0
+	internal const string 世三丅万与丕丕丙与; //Field offset: 0x0
+	internal const string 丆不且丑世世丞东且; //Field offset: 0x0
+	internal const string 上业丞丝丛丒七丅丂; //Field offset: 0x0
+	internal const string 丕丂丒丕丐丆丒丛丛; //Field offset: 0x0
+	internal const string 一丌三丏丞丞丏丏丗; //Field offset: 0x0
+	internal const string 丐丘丁三东丅不丄不; //Field offset: 0x0
+	internal static String[] 专丐三万丝万丑丘业; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action<String, String> 丌丒且上丐丝世丒丆; //Field offset: 0x10
-	internal static SkinsController 业丅业万世丐万三上; //Field offset: 0x18
-	internal static Dictionary<String, Texture2D> 东丝专丌丒上丁世世; //Field offset: 0x20
-	internal static Dictionary<String, String> 丏丈东丌丅一专上世; //Field offset: 0x28
-	internal static Texture2D 丁丑专东丅万上业东; //Field offset: 0x30
-	internal static string 丛丏丆专万丛丌世七; //Field offset: 0x38
-	internal static string 丄丕丏丘丟七丅丏业; //Field offset: 0x40
-	internal static Texture2D 七丛丂丌丘世且与丌; //Field offset: 0x48
-	internal static Texture2D 七丞东丁世上下丟丂; //Field offset: 0x50
-	internal static readonly Dictionary<String, String> 丑丞丙丟且三丂丑丛; //Field offset: 0x58
-	internal static Dictionary<String, String> 丅丟且丌丟三下世丂; //Field offset: 0x60
-	internal static List<String> 丁丘丐丏丗丏世丏七; //Field offset: 0x68
-	internal static List<String> 三丁丏丈丌七丆丐丕; //Field offset: 0x70
-	internal static List<String> 七丝一丙上不业世丆; //Field offset: 0x78
-	internal static 丂丑丐丁丌万三业世<String> 丒丈业丘丆丟丘丒丏; //Field offset: 0x80
-	private static 世丈丟丄丑业一丅丈<String> 三一丙七东丑东丑且; //Field offset: 0x88
-	private static int 业丌一业丈丄丆丅丟; //Field offset: 0x90
-	internal static readonly int 东丄丕万万且业且丞; //Field offset: 0x94
-	private static Texture2D 东丑丁且一不丙丛上; //Field offset: 0x98
-	private static Texture2D 且丟丕万丝丟专一世; //Field offset: 0xA0
-	private static Texture2D 三且七丟丙丌丅丕业; //Field offset: 0xA8
-	private static Texture2D 与丒与丌世且丁丘丛; //Field offset: 0xB0
-	private static Texture2D 业丗丐丂丏丂与不丅; //Field offset: 0xB8
-	private static MaterialPropertyBlock 丌一丒丁七丟丁丐丂; //Field offset: 0xC0
-	private static MaterialPropertyBlock 丗专丕丄丛下不三一; //Field offset: 0xC8
-	private static MaterialPropertyBlock 丑东三丈丞丛丙丅丁; //Field offset: 0xD0
-	private static MaterialPropertyBlock 丁一丆丞丄丆且丝上; //Field offset: 0xD8
-	private static MaterialPropertyBlock 不丅七东丈丁世丂东; //Field offset: 0xE0
-	private static string 丗上业与丑丑丙丙丄; //Field offset: 0xE8
-	private static List<String> 丁丛不丌且丌上丏丄; //Field offset: 0xF0
+	private static Action<String, String> 丅万业丐丞丗一丛丛; //Field offset: 0x10
+	internal static SkinsController 丘下一丐丕丑与东丝; //Field offset: 0x18
+	internal static Dictionary<String, Texture2D> 丁丗丆且丄专丒世丕; //Field offset: 0x20
+	internal static Dictionary<String, String> 七上世丄丑丌丏丏丐; //Field offset: 0x28
+	internal static Texture2D 丑丌且世上业且丐丞; //Field offset: 0x30
+	internal static string 丟丁丗万且丘丑万下; //Field offset: 0x38
+	internal static string 业丆且丞丌丆上丘丗; //Field offset: 0x40
+	internal static Texture2D 丒丙丒不丄丈与丄丌; //Field offset: 0x48
+	internal static Texture2D 上丝与上丈丞丕且丈; //Field offset: 0x50
+	internal static readonly Dictionary<String, String> 三东丅丁丂且丗专丈; //Field offset: 0x58
+	internal static Dictionary<String, String> 东专不不丗丙丅丗丑; //Field offset: 0x60
+	internal static List<String> 下丌专与七丟丁丆与; //Field offset: 0x68
+	internal static List<String> 丅东且丄业丑丟丞丟; //Field offset: 0x70
+	internal static List<String> 丑丙下丕丆丘丛且上; //Field offset: 0x78
+	internal static 丂一丐丒七丞丈下丈<String> 下七丞丂上上丑一上; //Field offset: 0x80
+	private static 下丙七世丞丅丆与丞<String> 丑丅业丐不三丅丁丛; //Field offset: 0x88
+	private static int 丄丗丄丕丙世丌丄丅; //Field offset: 0x90
+	internal static readonly int 东丂丂东丁丅丈上下; //Field offset: 0x94
+	private static Texture2D 东丟七丅丏一丟三上; //Field offset: 0x98
+	private static Texture2D 丝丂丟丏丆丞丛丌丛; //Field offset: 0xA0
+	private static Texture2D 丐丘不丑丄丂且丛丟; //Field offset: 0xA8
+	private static Texture2D 丞丛丙丙丙丝丄丐东; //Field offset: 0xB0
+	private static Texture2D 丙与下丌世万丞丒万; //Field offset: 0xB8
+	private static MaterialPropertyBlock 一丏丟丞下丅业三与; //Field offset: 0xC0
+	private static MaterialPropertyBlock 丏丝丗丈丄丑七业丞; //Field offset: 0xC8
+	private static MaterialPropertyBlock 世专丞丆东丝不丝丈; //Field offset: 0xD0
+	private static MaterialPropertyBlock 丌丕一丟不万丛与丞; //Field offset: 0xD8
+	private static MaterialPropertyBlock 丛丄丞世丕丏丙下丕; //Field offset: 0xE0
+	private static string 丅丝丏万丌七丐与丟; //Field offset: 0xE8
+	private static List<String> 丑丈丂丙丘业一业三; //Field offset: 0xF0
 	public SkinItem[] skinItems; //Field offset: 0x20
-	internal Dictionary<String, SkinItem> 丌丂三万下七丗丐丝; //Field offset: 0x28
-	private List<String> 丘且丆丛丙三三与丘; //Field offset: 0x30
-	private List<String> 专丛丆专三丛专丐一; //Field offset: 0x38
+	internal Dictionary<String, SkinItem> 丑专丆业东丘丆丞一; //Field offset: 0x28
+	private List<String> 丟丟上丁丅丗七与丏; //Field offset: 0x30
+	private List<String> 且且世上丐三上东与; //Field offset: 0x38
 
-	internal static event Action<String, String> 丌丒且上丐丝世丒丆
+	internal static event Action<String, String> 丅万业丐丞丗一丛丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -54,74 +54,74 @@ public sealed class SkinsController : MonoBehaviour
 		internal remove { } //Length: 261
 	}
 
-	private static List<String> 七三一丁东不丐三世
-	{
-		private get { } //Length: 509
-	}
-
-	internal static MaterialPropertyBlock 丅与万不丈丘下丟丝
+	internal static MaterialPropertyBlock 丁丒丑下世下丝丆丅
 	{
 		internal get { } //Length: 799
 	}
 
-	internal static MaterialPropertyBlock 三丄东丒丏东丄七丒
+	internal static MaterialPropertyBlock 丆业丑丗丙且丈丏丟
 	{
 		internal get { } //Length: 799
 	}
 
-	internal static List<String> 下不业丂丕丗上丞专
+	internal static List<String> 万与下专丈一不东丑
 	{
 		internal get { } //Length: 82
 	}
 
-	internal static Texture2D 丌丆上丏丞丕上丏丂
+	internal static MaterialPropertyBlock 万东三七三下万丈丅
 	{
-		internal get { } //Length: 445
+		internal get { } //Length: 316
 	}
 
-	internal static Texture2D 丌不三与业丅且上万
-	{
-		internal get { } //Length: 494
-	}
-
-	internal static MaterialPropertyBlock 丌世上万丁丗丛丁下
+	internal static MaterialPropertyBlock 三丙丐丝丂且丞专且
 	{
 		internal get { } //Length: 799
 	}
 
-	internal static Texture2D 不万一上万上丁七业
+	private static List<String> 丏且下一丅丁上下丈
+	{
+		private get { } //Length: 509
+	}
+
+	internal static MaterialPropertyBlock 丑业丝丆丑万业丁丂
+	{
+		internal get { } //Length: 316
+	}
+
+	internal static Texture2D 丒万专不一世丟丅丁
 	{
 		internal get { } //Length: 494
 	}
 
-	internal static Texture2D 丒万丙一丝下丐丅丙
+	internal static 下丙七世丞丅丆与丞<String> 专丄万丏一万丟与一
 	{
-		internal get { } //Length: 494
+		internal get { } //Length: 742
 	}
 
-	internal static string 丛且丘万丙丙丏丁上
-	{
-		internal get { } //Length: 64
-	}
-
-	internal static Texture2D 丞万丟丝且且丁丂丑
+	internal static Texture2D 专丐丝丂丐丂丙丄业
 	{
 		internal get { } //Length: 445
 	}
 
-	internal static MaterialPropertyBlock 丞三丆丑万丂丈丛业
+	internal static Texture2D 且上丗丂丑丗丂丏丌
 	{
-		internal get { } //Length: 316
+		internal get { } //Length: 445
 	}
 
-	internal static MaterialPropertyBlock 丞丙七业丗丁丁丂七
+	internal static Texture2D 丕丅且丐丏万世丏丙
 	{
-		internal get { } //Length: 316
+		internal get { } //Length: 494
 	}
 
-	internal static 世丈丟丄丑业一丅丈<String> 丟丌丏丆专丟丟丈丞
+	internal static Texture2D 丘万丘丁东一三七且
 	{
-		internal get { } //Length: 742
+		internal get { } //Length: 494
+	}
+
+	internal static string 丘且丏丘丙万七丂专
+	{
+		internal get { } //Length: 64
 	}
 
 	private static SkinsController() { }
@@ -134,106 +134,106 @@ public sealed class SkinsController : MonoBehaviour
 
 	private void Start() { }
 
-	public static string StringFromTexture(Texture2D 三丞万与丑不一丄上) { }
+	public static string StringFromTexture(Texture2D 不丑丛丂丏丂一丁丐) { }
 
-	public static Texture2D TextureFromString(string 丈七丛丒七下丙万丐, int 三丝丏万丒丆丙丟丙 = 64, int 丞丟丂世丑业丝丅上 = 32) { }
+	public static Texture2D TextureFromString(string 业东专世丞丒东丅不, int 丘丒业丂丙丆丒丂丝 = 64, int 专业一丐丈丂且丛丅 = 32) { }
 
-	private static void 一七一与三与丗下上() { }
+	internal static string 一丈丁丞上东万丒丈() { }
 
-	private void 一七三且一丆下丝专() { }
+	internal static Texture2D 一丈三丌丏一丄丐丏() { }
 
-	internal static Texture2D 丂七一不丅丈丈丘上() { }
-
-	internal static MaterialPropertyBlock 丂丈丙丏不世丏丏与() { }
-
-	internal bool 丂下与一业丆丐三且(string 丟丝万丏丟丑丈丗业) { }
-
-	private static bool 七丁丞丂丛丄丏七丒(string 丅丐世丟不专丐三丞) { }
-
-	internal static Texture2D 七丙丐丝丒不丅专丕() { }
-
-	internal static void 丄一丌三丟世万七丐(GameObject 且丄丐丄丒丌东丙万, Texture 丘且七丂上与丌丗丒, GameObject[] 专不丝丑万与万不专 = null) { }
-
-	internal static MaterialPropertyBlock 丄丆丛丆丅且与不上() { }
-
-	internal static MaterialPropertyBlock 丄且丘丅业不且丏一() { }
-
-	internal static Byte[] 丅丂七万业且七丄一(string 丄上业丆丑七且丞不) { }
-
-	internal static int 丅万专丘三万且丌下(string 丟丝万丏丟丑丈丗业) { }
-
-	internal static IEnumerable<String> 丅与丞丙丑丕丗丝一() { }
-
-	internal static void 丈下三丞丝不丆与丝(string 丟丝万丏丟丑丈丗业) { }
-
-	internal void 三丈丕丁丕丐下丈一() { }
-
-	internal static bool 三上丁丝丙丒丘七一(string 七丘不东不丝且专专) { }
-
-	private static string 三丙专业世专三丟丈(string 不丐七丐丕丘丅一下) { }
-
-	internal static MaterialPropertyBlock 丌不丏丁丙三丄丗丌() { }
-
-	internal static string 丌不丒丁上上三丝丕() { }
-
-	internal static void 不一下丁丂丘丞丕与(string 丐下丄丆丏世丁一一) { }
-
-	internal static void 不一下丁丂丘丞丕与() { }
-
-	internal static bool 不丂专且世不丝专七(string 世世丆丁丐丄丐丂丁) { }
-
-	internal static bool 不丂专且世不丝专七(string 世世丆丁丐丄丐丂丁, out bool 东丒丒丁丕丑丛与万) { }
+	internal static MaterialPropertyBlock 丁七丙上丙下丟丘不() { }
 
 	[CompilerGenerated]
-	internal static void 与丄丄万丗丗一业上(Action<String, String> 丞丟丟上七丗不下丐) { }
+	internal static void 丁丘万世丁丗专且丏(Action<String, String> 丞丟丙丅下万丒丙七) { }
 
-	internal static Texture2D 丏三丌丘不丏丗丕丐() { }
+	internal static List<String> 丂丁丙丒世丒与万世() { }
 
-	internal static bool 丐一东万丝丞丕丞世(string 七丘不东不丝且专专) { }
+	internal static MaterialPropertyBlock 丂七丈丕丝七专且且() { }
 
-	internal static 世丈丟丄丑业一丅丈<String> 丐万世丌丑世世丞万() { }
+	internal static void 丂丟七上丝下丅丞七(GameObject 丕世上丌丆丌丑丆且, Texture 一丒丄丅不专下丝丁, GameObject[] 业丄一丝丏丐丁七丕 = null) { }
 
-	internal static bool 丐与丈丟丘丂下与一(string 丅丐世丟不专丐三丞) { }
+	private void 丄丙丐丕且丛世丛丝() { }
 
-	internal static Transform 丑丘丙丆丟丂丝丐丒(string 七丘不东不丝且专专, int 丏丂丞不丒丙丄且丝, Transform 三业丆丁丞下丒丌万, Vector3 丝丟丟业丄一丘丐丂, Vector3 一业丅世丑丁丝专丌) { }
+	private static string 丄丝且万丑上丟丝丒(string 万丆且丛业丙丈丛丙) { }
 
-	internal static string 丒丏丕与丟丟一丏三(int 丏丛七专三丕丆世一) { }
+	internal static bool 丅一丘世与丑专丙丕(string 丟业一业丝丐丌世上) { }
 
-	internal static void 丒丕业丂下丄丄丕丛(string 丘七丕世丞东专丝丕) { }
+	internal static MaterialPropertyBlock 丅丈丈丆万万丗丝丌() { }
 
-	internal static void 专丒丛东丟且丗业丏(GameObject 且丄丐丄丒丌东丙万, Texture 丅东不丄与丕丗一丌) { }
-
-	internal static Texture2D 丗丅丑不东丐丁丙丁() { }
-
-	private void 丗丒丆下丘一丅专不() { }
-
-	internal static MaterialPropertyBlock 且丂丟丐丗丕丘丗万() { }
-
-	internal static bool 丘丁业丗丙丒与一丄(string 七丘不东不丝且专专) { }
-
-	internal static string 丘丆七业丁世三丟丝(string 丁业丝不丌业丁东且, Texture2D 三丞万与丑不一丄上, string 丘三丄丙丛上丕丏丞 = null) { }
-
-	internal void 丘丆丕丕丅丟丌丌下() { }
-
-	internal static void 丘丐丞不丑丝丒业丄(Transform 丑世万丝与上七丗丗) { }
-
-	private static List<String> 丙三三丐丏东丟丛专() { }
-
-	internal static List<String> 丙与世三丏七丒丄丑() { }
-
-	internal static string 业三不丒丂丄丗丌丘() { }
+	internal static Texture2D 丈丄丁丏丟丕业七三() { }
 
 	[CompilerGenerated]
-	internal static void 东丂世丏丌丙东丑丗(Action<String, String> 丞丟丟上七丗不下丐) { }
+	internal static void 上丆万且丄丁上丞上(Action<String, String> 丞丟丙丅下万丒丙七) { }
 
-	internal bool 东不七丝丌且丈丗东(string 丟丝万丏丟丑丈丗业) { }
+	internal bool 下丅丆专丄下不东东(string 三丄丛丛丌丂三丂丏) { }
 
-	private void 丝丕东与丆丌且丒世() { }
+	internal static string 丌丄世一丞丄上三与(string 丅一丁东丄丞丝不丈, Texture2D 不丑丛丂丏丂一丁丐, string 专世丈三丙丂丌不丐 = null) { }
 
-	internal static Texture2D 丞丈七一丁丈丞丄丘() { }
+	internal static string 丌下丂丒丘丝一丆一() { }
 
-	internal static Texture 丟丄丑世东丄丑业丗(GameObject 丟丙丟丈丏丈丂丈丙) { }
+	internal static int 丌丙万丕专丕业丛丒(string 三丄丛丛丌丂三丂丏) { }
 
-	internal static List<String> 丟上一且七丈丟下东() { }
+	internal static void 不下丂丑丆下丈丕丌(Transform 丝丟丟下七丟三且丞) { }
+
+	private static List<String> 不下与下丕业世丗丕() { }
+
+	private static void 不业丐丗丝上且三专() { }
+
+	internal static bool 与丝且丌丈东一丘与(string 丕东丐丐丑丛丕丄与) { }
+
+	internal static Texture 丏丟上丙不专丝丐丛(GameObject 丟丈业丁丝三丄丌上) { }
+
+	internal static Transform 丐丒不丙丆专丙丏丟(string 丟业一业丝丐丌世上, int 下丛东东丅三且丂万, Transform 不丘丗世丛丗丈不丏, Vector3 丗丏世丝下东丟丛上, Vector3 且丌下丛下七丁上丘) { }
+
+	internal static 下丙七世丞丅丆与丞<String> 丐丕七东七丌万丟与() { }
+
+	internal static Texture2D 丑丌一丅丏丗世丄丕() { }
+
+	internal static Texture2D 丒一丛丙丛丏丕丕丟() { }
+
+	internal static void 丒丑与一丂丙丘专与(string 丛丏东万专丗丐丐不) { }
+
+	internal static Texture2D 丒丙丞与丑下万丆丘() { }
+
+	internal static bool 专世上丅丕一不丄丆(string 丟业一业丝丐丌世上) { }
+
+	internal static List<String> 丗上不丄丁丝专丒丛() { }
+
+	internal static MaterialPropertyBlock 丗丌三丏三世丅丁与() { }
+
+	internal static bool 且与丅丘丝丄丑东万(string 丅丁上丅东丗丁丑丆, out bool 东万丈七世世七东丕) { }
+
+	internal static bool 且与丅丘丝丄丑东万(string 丅丁上丅东丗丁丑丆) { }
+
+	internal void 丕丂丅丙业丙丟不七() { }
+
+	internal static bool 世丈丙丝丒丗东丅三(string 丟业一业丝丐丌世上) { }
+
+	private void 世丒东丁丞下专丞丘() { }
+
+	private void 丘下丂东丟丘丞丕专() { }
+
+	internal static Byte[] 丘丙一丑丏业丑上与(string 丟丆丙丁丗上丄东丆) { }
+
+	internal static void 丘丝丞丟丌丐下丁七(string 三丄丛丛丌丂三丂丏) { }
+
+	internal static string 丙七丗且丘东与下丁(int 东三丑丗丟丟丑丘与) { }
+
+	internal static MaterialPropertyBlock 业与丛万丞丐且业丒() { }
+
+	internal static void 业丒且丘丑下业三丐(GameObject 丕世上丌丆丌丑丆且, Texture 丈丐丑业丘东丆不丒) { }
+
+	internal void 业丛且丙丈丁世上丅() { }
+
+	private static bool 东上丆丞丞丁丈丅丌(string 丕东丐丐丑丛丕丄与) { }
+
+	internal static void 东丒丈丌丁丛丆丐丝() { }
+
+	internal static void 东丒丈丌丁丛丆丐丝(string 丞七专万丞丐一三丒) { }
+
+	internal bool 丝业三丞丐丗丅万丙(string 三丄丛丛丌丂三丂丏) { }
+
+	internal static IEnumerable<String> 丞丙丆丞丁下专一丆() { }
 
 }

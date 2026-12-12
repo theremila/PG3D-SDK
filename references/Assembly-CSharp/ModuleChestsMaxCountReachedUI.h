@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ModuleChestsMaxCountReachedUI.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ModuleChestsMaxCountReachedUI"sv, "internal class ModuleChestsMaxCountReachedUI : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "不世丌专与丆丈丏七"sv, "internal static bool 不世丌专与丆丈丏七; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "七丗丌上七三业七丂"sv, "internal static bool 七丗丌上七三业七丂; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
-    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "东万丁丒丛丄一七丟"sv, "private Action 东万丁丒丛丄一七丟; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "丄丙专丏丄东世丛东"sv, "private Action 丄丙专丏丄东世丛东; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "ModuleChestsMaxCountReachedUI"sv, "public ModuleChestsMaxCountReachedUI() { }"sv, ""sv, 11, -1},
     {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 13, -1},
     {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "ToBattle"sv, "public void ToBattle() { }"sv, ""sv, 15, -1},
     {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "ToChests"sv, "public void ToChests() { }"sv, ""sv, 17, -1},
-    {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(Action 东万丁丒丛丄一七丟) { }"sv, ""sv, 19, -1},
+    {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(Action 丄丙专丏丄东世丛东) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -3,11 +3,11 @@
 internal class GMHCustomViewBase : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<GMHCustomViewBase> 丐与万上与与丝丆丙; //Field offset: 0x0
-	protected 丄丑丄丂丞下丄丅不 且丈且与丈业丅丈丅; //Field offset: 0x50
-	private IDisposable 丁业丙丗七专世丝丏; //Field offset: 0x78
+	private static Action<GMHCustomViewBase> 丗下丙东丕丟与丕丁; //Field offset: 0x0
+	protected 丐下丐丒专丘丄丁丒 世丆一丒丈丌丑丐上; //Field offset: 0x50
+	private IDisposable 丒丅丗丑丄东丈东丂; //Field offset: 0x78
 
-	internal static event Action<GMHCustomViewBase> 丐与万上与与丝丆丙
+	internal static event Action<GMHCustomViewBase> 丗下丙东丕丟与丕丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -15,7 +15,7 @@ internal class GMHCustomViewBase : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal IDisposable 且丞万丆丕丌丆丛丂
+	internal IDisposable 丅业丒专一丆丙丙丅
 	{
 		internal get { } //Length: 5
 	}
@@ -30,14 +30,14 @@ internal class GMHCustomViewBase : PGBehaviour
 
 	public override void U_ToBattle() { }
 
-	[CompilerGenerated]
-	internal static void 上丅丌七世万丙丑丄(Action<GMHCustomViewBase> 丞丟丟上七丗不下丐) { }
+	internal IDisposable 一丕丅三丅丙不丒业() { }
 
 	[CompilerGenerated]
-	internal static void 上丗丒丕丞万丂丕上(Action<GMHCustomViewBase> 丞丟丟上七丗不下丐) { }
+	internal static void 丏且下且一丌丘丌丙(Action<GMHCustomViewBase> 丞丟丙丅下万丒丙七) { }
 
-	internal IDisposable 不一丞丆丑丅丅丗且() { }
+	[CompilerGenerated]
+	internal static void 且丆丈丂丂丗世丒业(Action<GMHCustomViewBase> 丞丟丙丅下万丒丙七) { }
 
-	internal override void 丙一丈丞上万丑业丝(丄丑丄丂丞下丄丅不 丝丏七一丅上与丙丂) { }
+	internal override void 世丅专与且万丌丗七(丐下丐丒专丘丄丁丒 万一丒三东业丕丑丒) { }
 
 }

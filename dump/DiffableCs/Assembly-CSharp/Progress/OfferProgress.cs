@@ -26,35 +26,35 @@ internal class OfferProgress : ICloneable
 
 		public <>c() { }
 
-		internal OfferItem 丈丏丗丂丄丆丗业丝(string i) { }
+		internal OfferItem 丂丄专七丙丑丙丟不(string i) { }
 
-		internal OfferItem 丌丌且丝不不丛丐丂(OfferItem i) { }
+		internal OfferItem 丂丘丛丌丒专专丒专(string i) { }
 
-		internal string 与丁与专与世丛丄下(OfferItem i) { }
+		internal string 丅丂下业丛丌丄丒丒(OfferItem i) { }
 
-		internal OfferItem 与丏丒万丛三东丘丆(OfferItem i) { }
+		internal OfferItem 丈世上下业丒丒不丕(string i) { }
 
-		internal OfferItem 丐不丕丐丑七丟不丄(string i) { }
+		internal OfferItem 丈世不东专丝丌丒丁(OfferItem i) { }
 
-		internal OfferItem 丒专丞丄丕丞丏丞下(string i) { }
+		internal OfferItem 下丐丏与丏且丕一丏(string i) { }
 
-		internal OfferItem 丕万丁丏业万丐丐丏(string i) { }
+		internal OfferItem 不丒丑丑丕丐万丒丟(OfferItem i) { }
 
-		internal string 丘丏丌不万专世七丂(OfferItem i) { }
+		internal string 与丗东丞世丄一业丝(OfferItem i) { }
 
-		internal OfferItem 丘丟丘下丆丅丝丐世(OfferItem i) { }
+		internal string 丑下一下三丌丄且业(OfferItem i) { }
 
-		internal string 丙丞世丐万丏丛丗且(OfferItem i) { }
+		internal OfferItem 丕丂业丅丂与丏且与(string i) { }
 
-		internal OfferItem 丛一丒丆丌丆七丅上(string i) { }
+		internal string 业丅上万丏一丝下丌(OfferItem i) { }
 
-		internal string 丛万丆不丝一万丒世(OfferItem i) { }
+		internal string 业丕丂丈不与一丛七(OfferItem i) { }
 
-		internal string 丛与业丌一丄不丝丆(OfferItem i) { }
+		internal OfferItem 丝丒丑三丆丌丙丞丞(string i) { }
 
-		internal string 丝万丂丆丞丏丒与万(OfferItem i) { }
+		internal string 丝业丞丌一丙丌丞业(OfferItem i) { }
 
-		internal OfferItem 丞下丏丙丏专丈丂丗(string i) { }
+		internal OfferItem 丟世丈丞三丟七与七(OfferItem i) { }
 
 	}
 
@@ -80,18 +80,18 @@ internal class OfferProgress : ICloneable
 
 	internal OfferProgress() { }
 
-	internal OfferProgress(Dictionary<String, Object> 上七丝丑丛丟不东丌) { }
+	internal OfferProgress(Dictionary<String, Object> 与丒三东丅丐丈东丕) { }
 
 	public override object Clone() { }
 
-	internal static Dictionary<String, Object> 一丆丅专一丛与世丌(OfferProgress 下与丟丞丕且丄丏不, OfferProgress 世万一丅丞丑丟丐丂) { }
+	internal static OfferProgress 丆丑丞丄丟丗丏丒东(Dictionary<String, Object> 丘一丅丑丏丗丐万丞) { }
 
-	internal static OfferProgress 丁丑丁七丝丟丏丟专(Dictionary<String, Object> 万上与丗丏丒且丁丐) { }
+	internal void 下丈丗丞丂丂东丅丆(Dictionary<String, Object> 与丒三东丅丐丈东丕) { }
 
-	internal void 丏世一丘一丝丄丐世(Dictionary<String, Object> 上七丝丑丛丟不东丌) { }
+	internal static Dictionary<String, Object> 丕丕下丛万丏丛丆丕(OfferProgress 且上丈不丕丁丟丗一, OfferProgress 丕下丅丞业丝丐七丁) { }
 
-	internal void 丐丏丕丙且丏下一不(Dictionary<String, Object> 上七丝丑丛丟不东丌) { }
+	internal static Dictionary<String, Object> 丘丆丙丐丈七业不丏(OfferProgress 丘一丅丑丏丗丐万丞) { }
 
-	internal static Dictionary<String, Object> 丛丂且丛且与丏七丄(OfferProgress 万上与丗丏丒且丁丐) { }
+	internal void 丟丞丌丈丗丘七丆不(Dictionary<String, Object> 与丒三东丅丐丈东丕) { }
 
 }

@@ -3,7 +3,7 @@
 public class AutoFade : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌业世丙且丁丙一万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业东万丗丄丛一上与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class AutoFade : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌业世丙且丁丙一万(int <>1__state) { }
+		public 业东万丗丄丛一上与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,41 +44,41 @@ public class AutoFade : MonoBehaviour
 
 	}
 
-	private static AutoFade 丈丆七丆丁不不丁丏; //Field offset: 0x0
+	private static AutoFade 丐万丌三丕上丑丝丘; //Field offset: 0x0
 	public Coroutine fadeCoroutine; //Field offset: 0x20
-	private bool 丞丟丝下丏丄丁下丄; //Field offset: 0x28
-	private float 丕丞丗丏丞丕上上丁; //Field offset: 0x2C
-	private bool 丏专东七丙且业丛丕; //Field offset: 0x30
-	private string 丕一丞丗万丑丒不丂; //Field offset: 0x38
-	private Material 丕丁万丄一丄丙丟丏; //Field offset: 0x40
+	private bool 丕丙一丒与丟丂丌丝; //Field offset: 0x28
+	private float 丟丒丆三丑万不专专; //Field offset: 0x2C
+	private bool 三丌丂不下丑七丟丑; //Field offset: 0x30
+	private string 东上丘丗专丁丛且丁; //Field offset: 0x38
+	private Material 丆丗丁上丄不上与业; //Field offset: 0x40
 
-	internal static bool 丒七丆与丏丝丘东万
-	{
-		internal get { } //Length: 30
-	}
-
-	private static AutoFade 丒丘丆丒丟丕万东东
+	private static AutoFade 丑一三丏不丞上丅万
 	{
 		private get { } //Length: 257
+	}
+
+	internal static bool 丒丏丕丗丄丑万与丈
+	{
+		internal get { } //Length: 30
 	}
 
 	public AutoFade() { }
 
 	private void Awake() { }
 
-	private void 一一丟丒丁丈下专下(float 丌丁丛丄丗丒丕丙万, float 丆上丑丅与世丒丛丑, Color 世丘东丞与不七上与, bool 世丂丄丈万丝丑丑世 = false) { }
+	private void 丆丞丐万丌丞丟东专(Color 且丐东丁专丅丞不七, float 丛世三丛丝丈丑业丗) { }
 
-	internal static void 一丏下丝丟万丟丝与(string 三东业丌上丘下丗丟, float 丌丁丛丄丗丒丕丙万, float 丆上丑丅与世丒丛丑, Color 世丘东丞与不七上与) { }
+	private static AutoFade 丌丗丆丌不丑丝世下() { }
 
-	private void 一世丐丞丛下丑业业(Color 世丘东丞与不七上与, float 丒丛丏不丞东丆丂不) { }
+	internal static void 与万丟下下丝丞丙七(string 丅丏丅丂万丗三丘业, float 丕丐专世丌世丗万丞, float 丂丄丑丏丞三丞上三, Color 且丐东丁专丅丞不七) { }
 
-	internal static void 丄丄万三丛丝丞业丕(float 丌丁丛丄丗丒丕丙万, float 丌丙万丘上七一丅丆, float 丆上丑丅与世丒丛丑, Color 世丘东丞与不七上与) { }
+	private void 丑丅丈丒一三七且丁(float 丕丐专世丌世丗万丞, float 丂丄丑丏丞三丞上三, Color 且丐东丁专丅丞不七, bool 专且丂专上丙丟丂专 = false) { }
 
-	[IteratorStateMachine(typeof(丌业世丙且丁丙一万))]
-	private IEnumerator 不丐丑丅丛上丆丂下(float 丌丁丛丄丗丒丕丙万, float 丆上丑丅与世丒丛丑, Color 世丘东丞与不七上与, bool 丒丘不一世丒七七丘) { }
+	internal static void 丑丛万丂丆丌丛丆万(float 丕丐专世丌世丗万丞, float 七丐丏且与丌丅上丝, float 丂丄丑丏丞三丞上三, Color 且丐东丁专丅丞不七) { }
 
-	private static AutoFade 丑下与丕一丈丅丁丛() { }
+	[IteratorStateMachine(typeof(业东万丗丄丛一上与))]
+	private IEnumerator 丑丟丘丂丝丗上一丌(float 丕丐专世丌世丗万丞, float 丂丄丑丏丞三丞上三, Color 且丐东丁专丅丞不七, bool 丅丞丗丄丁且丕丁丞) { }
 
-	internal static bool 丑丟与不丕三与上丌() { }
+	internal static bool 丞丏世丙丅丛丛丈业() { }
 
 }

@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"CampaignParkourSettings.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<ParkourSettingsForLevel, Boolean> <>9__1_0; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"CampaignParkourSettings.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"CampaignParkourSettings.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"CampaignParkourSettings.<>c"sv, "method"sv, "丒丙专丗丑丗丒丐丟"sv, "internal bool 丒丙专丗丑丗丒丐丟(ParkourSettingsForLevel x) { }"sv, ""sv, 16, -1},
+    {"CampaignParkourSettings.<>c"sv, "method"sv, "下万丗丛业丞上丏丌"sv, "internal bool 下万丗丛业丞上丏丌(ParkourSettingsForLevel x) { }"sv, ""sv, 16, -1},
     {"CampaignParkourSettings"sv, "field"sv, "LevelsSettings"sv, "public List<ParkourSettingsForLevel> LevelsSettings; //Field offset: 0x18"sv, ""sv, 20, 24},
     {"CampaignParkourSettings"sv, "method"sv, "CampaignParkourSettings"sv, "public CampaignParkourSettings() { }"sv, ""sv, 22, -1},
-    {"CampaignParkourSettings"sv, "method"sv, "丞不丂丄丌三不丕丞"sv, "public ParkourSettingsForLevel 丞不丂丄丌三不丕丞() { }"sv, ""sv, 24, -1},
+    {"CampaignParkourSettings"sv, "method"sv, "丑丆丈下世丁东三且"sv, "public ParkourSettingsForLevel 丑丆丈下世丁东三且() { }"sv, ""sv, 24, -1},
 }};
 }

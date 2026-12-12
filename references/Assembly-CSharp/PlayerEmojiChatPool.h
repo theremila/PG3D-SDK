@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlayerEmojiChatPool.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "PlayerEmojiChatPool"sv, "internal class PlayerEmojiChatPool : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PlayerEmojiChatPool"sv, "field"sv, "丑丝丈下下下丁丗丒"sv, "internal static PlayerEmojiChatPool 丑丝丈下下下丁丗丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PlayerEmojiChatPool"sv, "field"sv, "丛丗丝丌丒专丘丏丂"sv, "internal static PlayerEmojiChatPool 丛丗丝丌丒专丘丏丂; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PlayerEmojiChatPool"sv, "field"sv, "emojiChatPrefab"sv, "public EmojiChat emojiChatPrefab; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"PlayerEmojiChatPool"sv, "property"sv, "丒丘丆丒丟丕万东东"sv, "internal static PlayerEmojiChatPool 丒丘丆丒丟丕万东东"sv, ""sv, 8, -1},
-    {"PlayerEmojiChatPool.丒丘丆丒丟丕万东东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 217"sv, ""sv, 10, -1},
+    {"PlayerEmojiChatPool"sv, "property"sv, "丑一三丏不丞上丅万"sv, "internal static PlayerEmojiChatPool 丑一三丏不丞上丅万"sv, ""sv, 8, -1},
+    {"PlayerEmojiChatPool.丑一三丏不丞上丅万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 217"sv, ""sv, 10, -1},
     {"PlayerEmojiChatPool"sv, "method"sv, "PlayerEmojiChatPool"sv, "public PlayerEmojiChatPool() { }"sv, ""sv, 13, -1},
     {"PlayerEmojiChatPool"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
-    {"PlayerEmojiChatPool"sv, "method"sv, "丑下与丕一丈丅丁丛"sv, "internal static PlayerEmojiChatPool 丑下与丕一丈丅丁丛() { }"sv, ""sv, 17, -1},
+    {"PlayerEmojiChatPool"sv, "method"sv, "丌丗丆丌不丑丝世下"sv, "internal static PlayerEmojiChatPool 丌丗丆丌不丑丝世下() { }"sv, ""sv, 17, -1},
 }};
 }

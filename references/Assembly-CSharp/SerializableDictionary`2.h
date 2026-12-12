@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"SerializableDictionary"sv, "method"sv, "SerializableDictionary`2"sv, "protected SerializableDictionary`2() { }"sv, ""sv, 11, -1},
     {"SerializableDictionary"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 13, -1},
     {"SerializableDictionary"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 15, -1},
-    {"SerializableDictionary"sv, "method"sv, "东丘丅丂丁丛下丌丗"sv, "public static T 东丘丅丂丁丛下丌丗() { }"sv, ""sv, 17, -1},
+    {"SerializableDictionary"sv, "method"sv, "丅丙业七丅与丈上与"sv, "public static T 丅丙业七丅与丈上与() { }"sv, ""sv, 17, -1},
 }};
 }

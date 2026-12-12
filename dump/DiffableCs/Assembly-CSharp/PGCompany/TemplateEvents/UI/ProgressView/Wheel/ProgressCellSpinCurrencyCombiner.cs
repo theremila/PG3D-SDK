@@ -10,7 +10,7 @@ public class ProgressCellSpinCurrencyCombiner : PGBehaviour
 	private List<GameObject> enableIfHasSpins; //Field offset: 0x60
 	[SerializeField]
 	private List<GameObject> disableIfHasSpins; //Field offset: 0x68
-	private 七世丒丂不万上丅东 业三丁丘七丒专丘专; //Field offset: 0x70
+	private 与丙丐丄丟万丏专东 业丙七丙丌丝丐七世; //Field offset: 0x70
 
 	public ProgressCellSpinCurrencyCombiner() { }
 
@@ -18,18 +18,18 @@ public class ProgressCellSpinCurrencyCombiner : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丆业丗丛丗丅丌丟丄() { }
+	private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 上丏丈丒丄丆且丐丕) { }
 
-	private void 万七丝东丅七专世丌(专三业七丟下丟丗丐 一丅下丄丟丌丙专专) { }
+	private void 丆丟丛丅东丘一丁丅() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 不丞丄三丅丙丛丌丁() { }
 
-	private void 上丗万世不与丒东丏(丏丗且丟三丏丐不一 丞丐丆丟上丂不万丘) { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	private void 丗专世丟万丞丅一丆(丂七丙丟丛东丄丑丑 丒丝上丞业丐与丒七) { }
+	private void 且且丏不丌丏丅丅七(与一丁丛丆且丁不专 且东与丁三丑丂丝与) { }
 
-	internal void 丙一丈丞上万丑业丝(丑丈东专丙丑丈丑丙 丐下丝丁丁丏丆万丁) { }
+	private void 丕业丌且丛且丆与丟(上丕丂业丈丐七丆上 上上且东丕丟专一丞) { }
 
-	private void 丟丅丂丑丏一丄一丈() { }
+	internal void 世丅专与且万丌丗七(丑丁业七丒丏丛上万 丗丞丏与万业丘专业) { }
 
 }

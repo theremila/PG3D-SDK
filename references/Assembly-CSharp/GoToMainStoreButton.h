@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"GoToMainStoreButton"sv, "method"sv, "GoToMainStoreButton"sv, "public GoToMainStoreButton() { }"sv, ""sv, 10, -1},
     {"GoToMainStoreButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
     {"GoToMainStoreButton"sv, "method"sv, "U_GoToSore"sv, "public void U_GoToSore() { }"sv, ""sv, 14, -1},
-    {"GoToMainStoreButton"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(string 业不丙上万丕三东丅) { }"sv, ""sv, 16, -1},
+    {"GoToMainStoreButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(string 七丌丝丂丁丁丄丄丌) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/M
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "Hider"sv, "internal sealed class Hider : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.Misc.Hider"sv, "method"sv, "Hider"sv, "public Hider() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Samustai.Misc.Hider"sv, "method"sv, "Hide"sv, "public void Hide(Transform 下丑丞丛丛丏世丐丆) { }"sv, "[UsedImplicitly]"sv, 9, -1},
+    {"PGCompany.Samustai.Misc.Hider"sv, "method"sv, "Hide"sv, "public void Hide(Transform 上世业且丁丝且丆丘) { }"sv, "[UsedImplicitly]"sv, 9, -1},
 }};
 }

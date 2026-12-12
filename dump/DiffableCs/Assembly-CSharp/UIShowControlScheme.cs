@@ -13,6 +13,6 @@ public class UIShowControlScheme : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丈不丈且丞丐丝丕与() { }
+	private void 丗丗万且丞万丄世与() { }
 
 }

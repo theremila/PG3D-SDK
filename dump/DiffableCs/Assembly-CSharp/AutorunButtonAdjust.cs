@@ -2,11 +2,11 @@
 
 internal sealed class AutorunButtonAdjust : ButtonJoystickAdjust
 {
-	internal static readonly int 丝丞丑世上与丈丏丒; //Field offset: 0x0
+	internal static readonly int 世万丟丛丗专丌丑丁; //Field offset: 0x0
 	[SerializeField]
 	private MoveJoystickAdjust joystick; //Field offset: 0x90
 
-	internal virtual bool 丆丝丒与丕世丕丈丙
+	internal virtual bool 不一万丁丄上丌丄丛
 	{
 		internal get { } //Length: 3
 	}
@@ -17,14 +17,14 @@ internal sealed class AutorunButtonAdjust : ButtonJoystickAdjust
 
 	private void OnEnable() { }
 
-	internal void 丂七不丌业七丟下丆(float 丝上丏一与丘丅丞丈) { }
+	internal void 丑且丘丞万上上丟丞(Vector3 一丏上丌丈丈丘万丁) { }
 
-	protected virtual Nullable<Vector3> 丆丝丑丒丆丈丅一丙(Vector2 丏丟七东上上且丑且) { }
+	internal void 专世东世丕丅业丂丌(float 丗丑丝丛不丄业丁万) { }
 
-	internal virtual void 上丝丕专丐丕业丏专(float 丝上丏一与丘丅丞丈) { }
+	internal virtual void 丕且丞丙丗下万丏丕(float 丗丑丝丛不丄业丁万) { }
 
-	internal virtual bool 下与丄丂上丑一丂下() { }
+	internal virtual bool 丙丁业丄万下丁下东() { }
 
-	internal void 丘业一专七丂上丙丛(Vector3 丏丟七东上上且丑且) { }
+	protected virtual Nullable<Vector3> 丛丆丝丞专下不丁七(Vector2 一丏上丌丈丈丘万丁) { }
 
 }

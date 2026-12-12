@@ -1,10 +1,10 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(AudioSource))]
-internal class SpleefBlockItem : MonoBehaviour, 东与一丈丄丅丒丟丁
+internal class SpleefBlockItem : MonoBehaviour, 世一世丝三丅丗东丏
 {
 	[CompilerGenerated]
-	private sealed class 专丐丗丌万丄且专丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丑丆业丂且丂丏丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class SpleefBlockItem : MonoBehaviour, 东与一丈丄丅丒丟丁
 		}
 
 		[DebuggerHidden]
-		public 专丐丗丌万丄且专丏(int <>1__state) { }
+		public 丏丑丆业丂且丂丏丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal class SpleefBlockItem : MonoBehaviour, 东与一丈丄丅丒丟丁
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙七丘一一丏业丅一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丘丁丏业丟丈丐与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -62,7 +62,7 @@ internal class SpleefBlockItem : MonoBehaviour, 东与一丈丄丅丒丟丁
 		}
 
 		[DebuggerHidden]
-		public 丙七丘一一丏业丅一(int <>1__state) { }
+		public 丏丘丁丏业丟丈丐与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -86,26 +86,21 @@ internal class SpleefBlockItem : MonoBehaviour, 东与一丈丄丅丒丟丁
 	public Material disolveMaterial; //Field offset: 0x30
 	public bool isDamageble; //Field offset: 0x38
 	public bool isKilled; //Field offset: 0x39
-	private Material 且业丌业丙业丑丈丙; //Field offset: 0x40
-	private AudioSource 不一上业丕专丕丅丏; //Field offset: 0x48
-	private Renderer 且上万丁丙丌丘且一; //Field offset: 0x50
-	private float 丞丘丘丄一丂丞丟不; //Field offset: 0x58
+	private Material 下丙丛丈丈丆丄丅丒; //Field offset: 0x40
+	private AudioSource 不万七丞上丝东丅丟; //Field offset: 0x48
+	private Renderer 东万丄丐与下丈丅丁; //Field offset: 0x50
+	private float 丙丞专业丗丗丙丕丞; //Field offset: 0x58
 	[CompilerGenerated]
-	private int <丝上下丈丝丞丁丑丄>k__BackingField; //Field offset: 0x5C
-	private bool 丙丙万丘丌丌丂丌丅; //Field offset: 0x60
-	private bool 上丂丑丙且七丌丈与; //Field offset: 0x61
+	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x5C
+	private bool 丂东丛业丞万丞丑丙; //Field offset: 0x60
+	private bool 业世且丆丄业丝丆丌; //Field offset: 0x61
 
-	public override float 七丘世丙丗丑丟东丛
-	{
-		 get { } //Length: 9
-	}
-
-	public override Transform 丑丛万专丌丙丘世丂
+	public override Transform 丂专丗丏丁丑丁东下
 	{
 		 get { } //Length: 35
 	}
 
-	public override int 业丑东东丌业丅丅丒
+	public override int 丐丏专专三丂丄且万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -113,14 +108,19 @@ internal class SpleefBlockItem : MonoBehaviour, 东与一丈丄丅丒丟丁
 		 set { } //Length: 4
 	}
 
-	public override bool 东世丈丙且上丝丂丞
+	public override bool 业下不业丏丐专丂业
 	{
 		 get { } //Length: 3
 	}
 
+	public override float 丟丂丞业业下丅东不
+	{
+		 get { } //Length: 9
+	}
+
 	public SpleefBlockItem() { }
 
-	public override void ApplyDamage(float 丙世上丂业万丅丝丛, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, Collider 上丆与万丕丐丌丌丕, Vector3 丁丞丗丕丞下丒丌三, 且业丏与七丘东丝丞 丙七丘专上丑丄丆丌, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙 = 0, string 丄万上丆与丘且一丆 = "", int 丐丙上丄东世丐七丘 = 0, 丑丁七丟东丙三一专 丐丐丐三专业专与丑 = null) { }
+	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
 
 	public override bool get_isLivingTarget() { }
 
@@ -131,35 +131,35 @@ internal class SpleefBlockItem : MonoBehaviour, 东与一丈丄丅丒丟丁
 
 	public override Transform get_transform() { }
 
-	public void GetDamage(float 丙世上丂业万丅丝丛) { }
+	public void GetDamage(float 丛东丁业丅一东七丐) { }
 
-	public void GetDamageRPC(float 与丘丞丑下丂丕丄丏) { }
+	public void GetDamageRPC(float 丞丘丒丕专业丅丒丅) { }
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
 
 	public void KilledChest() { }
 
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丟上七丗不下丐) { }
+	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private int 一丞东丗下丟业丆丛() { }
+	private Material 丂专丆丘东一世丄丛(int 丆不丂丂不三丙丅一) { }
 
-	[IteratorStateMachine(typeof(专丐丗丌万丄且专丏))]
-	private IEnumerator 三业世一丁一丙丘业() { }
+	private int 下丄丗丗不丁且丛丆() { }
 
-	private void 丕丌丛一丆下丝且丌() { }
+	[IteratorStateMachine(typeof(丏丑丆业丂且丂丏丈))]
+	private IEnumerator 丌丈丝不丐丛上丝丞() { }
 
-	[IteratorStateMachine(typeof(丙七丘一一丏业丅一))]
-	private IEnumerator 丘丏丕丌丙不丁万东() { }
+	[IteratorStateMachine(typeof(丏丘丁丏业丟丈丐与))]
+	private IEnumerator 丙丏丁丞不丆丁与七() { }
 
-	private Material 丞且东且丛丗丅丑且(int 丘业丟丐下东丏丕下) { }
+	private void 丝丛万丐东三与丌与() { }
 
 }

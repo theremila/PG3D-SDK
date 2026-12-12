@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.ItemTypeIndicesScriptableObject_GENERATED"sv, "field"sv, "offerItemType"sv, "public OfferItemType offerItemType; //Field offset: 0x18"sv, "[SerializeField]"sv, 6, 24},
     {"PGCompany.ItemTypeIndicesScriptableObject_GENERATED"sv, "field"sv, "indices"sv, "public List<IdIndexSerializableStruct> indices; //Field offset: 0x20"sv, "[SerializeField]"sv, 8, 32},
     {"PGCompany.ItemTypeIndicesScriptableObject_GENERATED"sv, "method"sv, "ItemTypeIndicesScriptableObject_GENERATED"sv, "public ItemTypeIndicesScriptableObject_GENERATED() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ItemTypeIndicesScriptableObject_GENERATED"sv, "method"sv, "丄丞专一丗上万丏丐"sv, "public List<不丑万专一与三丒专> 丄丞专一丗上万丏丐() { }"sv, ""sv, 12, -1},
+    {"PGCompany.ItemTypeIndicesScriptableObject_GENERATED"sv, "method"sv, "丑丏丁一不丏丕下丐"sv, "public List<业上不丆丕丕丑丘丑> 丑丏丁一不丏丕下丐() { }"sv, ""sv, 12, -1},
 }};
 }

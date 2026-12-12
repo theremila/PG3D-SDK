@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/_5Chapter/CampaignBuildingData.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.Campaign._5Chapter"sv, "class"sv, "CampaignBuildingData"sv, "public class CampaignBuildingData"sv, ""sv, 3, -1},
-    {"PGCompany.Campaign._5Chapter.CampaignBuildingData"sv, "field"sv, "BuildType"sv, "public 丗丂丝丛丕七丐不上 BuildType; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"PGCompany.Campaign._5Chapter.CampaignBuildingData"sv, "field"sv, "BuildType"sv, "public 上下丘业且丙丛丟丂 BuildType; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"PGCompany.Campaign._5Chapter.CampaignBuildingData"sv, "field"sv, "Level"sv, "public int Level; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"PGCompany.Campaign._5Chapter.CampaignBuildingData"sv, "field"sv, "Price"sv, "public int Price; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"PGCompany.Campaign._5Chapter.CampaignBuildingData"sv, "field"sv, "Health"sv, "public int Health; //Field offset: 0x1C"sv, ""sv, 8, 28},

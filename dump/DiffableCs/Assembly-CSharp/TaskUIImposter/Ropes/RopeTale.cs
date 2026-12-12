@@ -3,25 +3,17 @@ namespace TaskUIImposter.Ropes;
 public class RopeTale : UIDragDropItem
 {
 	[CompilerGenerated]
-	private static Action<RopeTale> 世丐专丒丘丗丘丌丂; //Field offset: 0x0
+	private static Action<RopeTale> 丘一丂丟专丐上业七; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<RopeTale> 业丞丕业丟七与三丕; //Field offset: 0x8
+	private static Action<RopeTale> 丕三丏丏丞丕与一丙; //Field offset: 0x8
 	[SerializeField]
 	private List<UIBasicSprite> _colorSprites; //Field offset: 0x98
 	[CompilerGenerated]
-	private string <丞丞丞丑丂上上万丞>k__BackingField; //Field offset: 0xA0
-	internal RopeSocket 万丄一上三东丏丌业; //Field offset: 0xA8
-	private Vector3 下丑丄丒丑一丛万不; //Field offset: 0xB0
+	private string <不且丛丗一丂丄丘下>k__BackingField; //Field offset: 0xA0
+	internal RopeSocket 业下专专三丑丙丙丌; //Field offset: 0xA8
+	private Vector3 下丐丛一与业丈丄丐; //Field offset: 0xB0
 
-	internal static event Action<RopeTale> 世丐专丒丘丗丘丌丂
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 215
-		[CompilerGenerated]
-		internal remove { } //Length: 215
-	}
-
-	internal static event Action<RopeTale> 业丞丕业丟七与三丕
+	internal static event Action<RopeTale> 丕三丏丏丞丕与一丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -29,7 +21,15 @@ public class RopeTale : UIDragDropItem
 		internal remove { } //Length: 223
 	}
 
-	internal string 丙丈世丙丁丒丘丐专
+	internal static event Action<RopeTale> 丘一丂丟专丐上业七
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 215
+		[CompilerGenerated]
+		internal remove { } //Length: 215
+	}
+
+	internal string 丐东丁丏丐丝且丟丐
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -42,29 +42,29 @@ public class RopeTale : UIDragDropItem
 	protected virtual void Start() { }
 
 	[CompilerGenerated]
-	internal static void 丆丅上丘丂丞丁丁丝(Action<RopeTale> 丞丟丟上七丗不下丐) { }
+	private void 一三丒下丄万丈丘世(string 丞丟丙丅下万丒丙七) { }
+
+	protected virtual void 丄业七丁万丈丐丙丞() { }
 
 	[CompilerGenerated]
-	internal static void 三丁丌丝上东业专不(Action<RopeTale> 丞丟丟上七丗不下丐) { }
-
-	protected virtual void 与下丒业丟专业丒万() { }
+	internal string 丒万丝丝与丑与丅上() { }
 
 	[CompilerGenerated]
-	private void 与丏且丙丌七七万丗(string 丞丟丟上七丗不下丐) { }
+	internal static void 专丄丈丅业丆东下丌(Action<RopeTale> 丞丟丙丅下万丒丙七) { }
+
+	internal void 丘丄世专三丗丑丒丁() { }
 
 	[CompilerGenerated]
-	internal static void 丏上丟业不丒丒丌丄(Action<RopeTale> 丞丟丟上七丗不下丐) { }
+	internal static void 丘丗丗下丆丞丗丆世(Action<RopeTale> 丞丟丙丅下万丒丙七) { }
+
+	protected virtual void 丙丄丗丙上业丐丐丝() { }
+
+	internal void 业下丆丈下专丟丞丑(Color 丘东专丑七丗丌业世) { }
 
 	[CompilerGenerated]
-	internal string 丒丁丆东业丝一一东() { }
-
-	internal void 世丘丅丁丂丝丌丟丙() { }
-
-	internal void 业丆丗丒三丌七万丏(Color 下三东上丆三丘丟丈) { }
+	internal static void 业丒丑业下丝三丌与(Action<RopeTale> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丝丄上东丈与丒东丆(Action<RopeTale> 丞丟丟上七丗不下丐) { }
-
-	protected virtual void 丝且丗丞丝丏丝且不() { }
+	internal static void 业丘丅丕专上不东丙(Action<RopeTale> 丞丟丙丅下万丒丙七) { }
 
 }

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"SiegeEmojiController"sv, "field"sv, "panel"sv, "private UIPanel panel; //Field offset: 0x38"sv, "[SerializeField]"sv, 6, 56},
     {"SiegeEmojiController"sv, "method"sv, "SiegeEmojiController"sv, "public SiegeEmojiController() { }"sv, ""sv, 8, -1},
     {"SiegeEmojiController"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 10, -1},
-    {"SiegeEmojiController"sv, "method"sv, "丄丂东一丝万丆丞丝"sv, "internal virtual bool 丄丂东一丝万丆丞丝(NetworkStartTable 上不丝三丟丟上丟业) { }"sv, ""sv, 12, -1},
-    {"SiegeEmojiController"sv, "method"sv, "业且丂业丁丈丗下丞"sv, "protected virtual void 业且丂业丁丈丗下丞(EmojiChat 与东丅丑丈丟丅丛丝) { }"sv, ""sv, 14, -1},
+    {"SiegeEmojiController"sv, "method"sv, "下丏七丏一丁丆专丞"sv, "protected virtual void 下丏七丏一丁丆专丞(EmojiChat 世与丑丑丐下丕下与) { }"sv, ""sv, 12, -1},
+    {"SiegeEmojiController"sv, "method"sv, "丏丛丆丈丌丆丁丗业"sv, "internal virtual bool 丏丛丆丈丌丆丁丗业(NetworkStartTable 丅丙丅丑上丂东丑丝) { }"sv, ""sv, 14, -1},
 }};
 }

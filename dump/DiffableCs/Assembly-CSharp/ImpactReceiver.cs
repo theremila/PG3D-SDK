@@ -9,34 +9,34 @@ public class ImpactReceiver : MonoBehaviour
 	[Range(10, 150)]
 	[SerializeField]
 	internal float maxImpactMagnitude; //Field offset: 0x24
-	private bool 三上不丁丅丞丒丂不; //Field offset: 0x28
+	private bool 丙丅一下丈上丏丑丛; //Field offset: 0x28
 	[Range(0.2, 1)]
 	[SerializeField]
 	internal float impulsePerFrameMultiplier; //Field offset: 0x2C
-	private CharacterController 丗丈丕丈万丌丒丏三; //Field offset: 0x30
-	private Vector3 丝丝东丗七丒丘丛丂; //Field offset: 0x38
-	private float 万丝七丈丌丆七三丄; //Field offset: 0x44
-	private float 丑丒丈一丐丕丌专专; //Field offset: 0x48
-	private float 专丘东丌专万丈丌丕; //Field offset: 0x4C
-	private Vector3 丌丒丂丟丅丝业业丅; //Field offset: 0x50
+	private CharacterController 丁丟世三丒且东丛世; //Field offset: 0x30
+	private Vector3 丐东专丙丐丄丝世丏; //Field offset: 0x38
+	private float 专丑丐不丕丟丕上丘; //Field offset: 0x44
+	private float 丅丐丘下丛一七丐丒; //Field offset: 0x48
+	private float 丙业丟不一丆丗世丝; //Field offset: 0x4C
+	private Vector3 丅一丅与丗丒业丞丕; //Field offset: 0x50
 	[CompilerGenerated]
-	private 专下丕万丙丘下丘丙 <与丏一丞且丄丟丅丙>k__BackingField; //Field offset: 0x5C
-	private Transform 丌丙下丆业丒且一丄; //Field offset: 0x60
-	private FirstPersonControlSharp 世一东丆丁丈丛丄下; //Field offset: 0x68
-	private Vector3 七丝丕丆丄丈丂一丟; //Field offset: 0x70
-	private Func<WeaponSounds, Collider, Vector3, Boolean> 丁丐丁丐业丄丐世万; //Field offset: 0x80
-	private WeaponSounds 丒丙三丂丑丌与丝丛; //Field offset: 0x88
-	private Vector3 丐万三东丄丞丑丅专; //Field offset: 0x90
-	private HashSet<Collider> 且丌丗与丞业且丒业; //Field offset: 0xA0
+	private 丝一丝丂丒丞丏丁一 <丆与一世丏丞与业万>k__BackingField; //Field offset: 0x5C
+	private Transform 上专七万丂丅丑七丙; //Field offset: 0x60
+	private FirstPersonControlSharp 七丈一丐丟丏业丛丕; //Field offset: 0x68
+	private Vector3 三丑丆丘丛丂丙七东; //Field offset: 0x70
+	private Func<WeaponSounds, Collider, Vector3, Boolean> 上专一世丟丐丈丄世; //Field offset: 0x80
+	private WeaponSounds 万丛丗七丂万丘丞下; //Field offset: 0x88
+	private Vector3 东丐丙丌七丄丝世丄; //Field offset: 0x90
+	private HashSet<Collider> 世丁丞三丘丆三丅丗; //Field offset: 0xA0
 	[CompilerGenerated]
-	private Action 丂丟丒三丂丈丅丐世; //Field offset: 0xA8
+	private Action 三丗世且丏且丌世丆; //Field offset: 0xA8
 	[CompilerGenerated]
-	private Action 不丗下丙专不丌丄丟; //Field offset: 0xB0
-	private float 丈丟世业丅七丏七专; //Field offset: 0xB8
-	private bool 丁上下丑丙专丗丐丅; //Field offset: 0xBC
-	private bool 专丑万下七世丞且丛; //Field offset: 0xBD
+	private Action 世丞丞七丙丘下丈专; //Field offset: 0xB0
+	private float 丂与三世丏丞丈丞丒; //Field offset: 0xB8
+	private bool 丕专东丈丏与丂一丞; //Field offset: 0xBC
+	private bool 丕丐丑丝且世东丑世; //Field offset: 0xBD
 
-	public event Action 丂丟丒三丂丈丅丐世
+	public event Action 三丗世且丏且丌世丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -44,7 +44,7 @@ public class ImpactReceiver : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	public event Action 不丗下丙专不丌丄丟
+	public event Action 世丞丞七丙丘下丈专
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -52,12 +52,12 @@ public class ImpactReceiver : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	internal bool 丈业丑丙丗七不丕丝
+	internal bool 丂丒丏丕丛丆丑丅下
 	{
 		internal get { } //Length: 450
 	}
 
-	internal 专下丕万丙丘下丘丙 丘丏丅丐丝下不丙丛
+	internal 丝一丝丂丒丞丏丁一 上且七万东上丁丌丕
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -65,7 +65,7 @@ public class ImpactReceiver : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	private bool 丝丄丑七丛丆丝不丘
+	private bool 丌七不丟丞丈丝世一
 	{
 		private get { } //Length: 126
 	}
@@ -73,51 +73,51 @@ public class ImpactReceiver : MonoBehaviour
 	public ImpactReceiver() { }
 
 	[CompilerGenerated]
-	public void add_OnImpactEndedAction(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnImpactEndedAction(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_OnImpactFinishedAction(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnImpactFinishedAction(Action 丞丟丙丅下万丒丙七) { }
 
-	public void AddImpact(专下丕万丙丘下丘丙 丙丐丒且丈不万不丗, Vector3 业丝丁世丒丒七一丂, float 丈丌丞丂上不丌丐下, float 丐与丆三一丕丞下与 = 5, float 七丑且丕七丏上万东 = 0.2, WeaponSounds 世世丈下丆丟丆业下 = null, Func<WeaponSounds, Collider, Vector3, Boolean> 丂丄丐丑三丐下万丒 = null) { }
+	public void AddImpact(丝一丝丂丒丞丏丁一 且世丆丞丕丕丘不丘, Vector3 丐丒丕丟丞业丘丝七, float 丛丝丄丄丅万一不与, float 丆丙丙丗丛丈丏丏丂 = 5, float 丈世丏丞丐丘丙专专 = 0.2, WeaponSounds 丙一下丒丗万一三丐 = null, Func<WeaponSounds, Collider, Vector3, Boolean> 上三且丛东丞业丅丂 = null) { }
 
 	private void Awake() { }
 
 	[CompilerGenerated]
-	public void remove_OnImpactEndedAction(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnImpactEndedAction(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OnImpactFinishedAction(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnImpactFinishedAction(Action 丞丟丙丅下万丒丙七) { }
 
 	private void Update() { }
 
-	internal bool 丂丅丘丁七丆业业且() { }
+	private void 丁业丁上丐丏丅丆上() { }
 
 	[CompilerGenerated]
-	internal 专下丕万丙丘下丘丙 丂丏且丁东七丗不丗() { }
+	private void 七三世丞丒丘丂且三(丝一丝丂丒丞丏丁一 丞丟丙丅下万丒丙七) { }
 
-	internal void 七丈丌一丌专丏上丁() { }
+	internal void 七丐丂下丄丛丅丝丅() { }
+
+	internal void 万丗丆丂丒一丂丗且() { }
+
+	internal void 丌万丂一丁下一丝不(Vector3 不丌万丟业丕丆丂丅) { }
+
+	private void 丑专丅三一下丛丁上() { }
+
+	private void 丒丆丘丄不一万且东() { }
 
 	[CompilerGenerated]
-	private void 丄丏丘丁三丂丅丛丛(专下丕万丙丘下丘丙 丞丟丟上七丗不下丐) { }
+	internal 丝一丝丂丒丞丏丁一 丒万丏上业丝丄丟丁() { }
 
-	private bool 丅丟丄且世一专丈丐() { }
+	private void 专丂丅世三与与专丒() { }
 
-	private void 丆与丞东丐丅丐一丒() { }
+	private void 专丞专丘不一丁丏与() { }
 
-	private void 上丘丈丙万与丄下丟() { }
+	internal void 丕上万三不丘不丛丛() { }
 
-	internal void 与丁丅丑丁世一丞业() { }
+	private bool 丙丕七丏丐业丘丄丌() { }
 
-	private void 与丞丙一丕与丏丂丆() { }
+	private void 业丆东一与丒丝丕丗() { }
 
-	internal void 专七丛丅丘专上七丁() { }
-
-	private void 且丆丛丕丛上丗丝丕() { }
-
-	private void 丛专丝丏丑不万丑七() { }
-
-	internal void 丞丒且丆丒专丐丕丒(Vector3 丞一丒万且业丈上万) { }
-
-	private void 丞丝丏丟三下与三三() { }
+	internal bool 丝不丛丆丛丄丌与业() { }
 
 }

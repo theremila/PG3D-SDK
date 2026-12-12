@@ -3,13 +3,13 @@ namespace PGCompany;
 internal class ModuleSlotView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万七上丂丝丑丄丂下
+	private sealed class 丐万专丄东丁下三丆
 	{
 		public bool mode; //Field offset: 0x10
 
-		public 万七上丂丝丑丄丂下() { }
+		public 丐万专丄东丁下三丆() { }
 
-		internal void 丙丅丌丈丞丆三业东(GameObject x) { }
+		internal void 世与丐丕丑专丅专丏(GameObject x) { }
 
 	}
 
@@ -30,9 +30,9 @@ internal class ModuleSlotView : MonoBehaviour
 	[SerializeField]
 	private List<UIBasicSprite> _coloredObjetcs; //Field offset: 0x58
 	[CompilerGenerated]
-	private 且丑一丄丄丁丌丆丕 <上丏丕丟丁一丏丞丟>k__BackingField; //Field offset: 0x60
+	private 丞丙丄不东丘下丕丆 <丂丗上业丞与丞丛业>k__BackingField; //Field offset: 0x60
 
-	internal 且丑一丄丄丁丌丆丕 且丑一丄丄丁丌丆丕
+	internal 丞丙丄不东丘下丕丆 丞丙丄不东丘下丕丆
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -42,16 +42,16 @@ internal class ModuleSlotView : MonoBehaviour
 
 	public ModuleSlotView() { }
 
-	internal void 丁丌丘丂丞万丈且上(bool 丝丁业丂与丏丅丙丝) { }
+	[CompilerGenerated]
+	private void 一上丈丕丛丈业三丘(丞丙丄不东丘下丕丆 丞丟丙丅下万丒丙七) { }
+
+	internal void 丅与不万丞丕丒丞丅() { }
 
 	[CompilerGenerated]
-	private void 丗与七丑一丘丁丂且(且丑一丄丄丁丌丆丕 丞丟丟上七丗不下丐) { }
+	internal 丞丙丄不东丘下丕丆 下业丆丕万丆且丁丝() { }
 
-	[CompilerGenerated]
-	internal 且丑一丄丄丁丌丆丕 丕万业丛且万三丌丈() { }
+	internal void 丐丒专丄丝丝丁万丙(bool 丞东三丈丏不与丟丛) { }
 
-	internal void 丙一丈丞上万丑业丝(且丑一丄丄丁丌丆丕 世丂丛丂世上丂丂丂) { }
-
-	internal void 丟丝丘丌东丒丂丑三() { }
+	internal void 世丅专与且万丌丗七(丞丙丄不东丘下丕丆 下三丄丐丁与业丝丐) { }
 
 }

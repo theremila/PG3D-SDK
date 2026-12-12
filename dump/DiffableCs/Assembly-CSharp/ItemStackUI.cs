@@ -14,12 +14,12 @@ internal sealed class ItemStackUI : PGBehaviour
 	internal int maxItemCount; //Field offset: 0x70
 	[SerializeField]
 	internal bool showLast; //Field offset: 0x74
-	private List<UIWidget> 东丑东业业丗丄丅丗; //Field offset: 0x78
+	private List<UIWidget> 丘丒万业丟丌与丄上; //Field offset: 0x78
 
 	public ItemStackUI() { }
 
-	private void 专丛与丝七东丛不一() { }
+	private void 专丞丁东与专不丄丏() { }
 
-	internal void 丙一丈丞上万丑业丝(List<丂七丙丟丛东丄丑丑> 丗丞丟业丑丗上丞丛) { }
+	internal void 世丅专与且万丌丗七(List<上丕丂业丈丐七丆上> 丗下一东丒丟丙七东) { }
 
 }

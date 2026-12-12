@@ -3,11 +3,11 @@ namespace PGCompany;
 internal class ClanCommonData
 {
 	[JsonProperty("p")]
-	internal List<世丂丂丁上丅丘与丝> Products; //Field offset: 0x10
+	internal List<且一丕万世丄丘下专> Products; //Field offset: 0x10
 	[JsonProperty("tsi")]
 	internal Dictionary<ClanStoreTab, List`1<StoreItemSettings>> TabStoreItems; //Field offset: 0x18
 	[JsonProperty("o")]
-	internal 丗丘与三七万丈下与 Offers; //Field offset: 0x20
+	internal 七业丙东不与丞上丏 Offers; //Field offset: 0x20
 	[JsonProperty("cs")]
 	internal ClanStoreData ClanStoreData; //Field offset: 0x28
 	[JsonProperty("tsp")]

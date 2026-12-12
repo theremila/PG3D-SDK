@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"TapOnTankPointGesture.<>c__2"sv, "field"sv, "<>9__2_0"sv, "public static Func<RaycastHit, Single> <>9__2_0; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"TapOnTankPointGesture.<>c__2"sv, "method"sv, "<>c__2`1"sv, "private static <>c__2`1() { }"sv, ""sv, 11, -1},
     {"TapOnTankPointGesture.<>c__2"sv, "method"sv, "<>c__2`1"sv, "public <>c__2`1() { }"sv, ""sv, 13, -1},
-    {"TapOnTankPointGesture.<>c__2"sv, "method"sv, "丏业且且丝与丛不不"sv, "internal float 丏业且且丝与丛不不(RaycastHit h) { }"sv, ""sv, 15, -1},
+    {"TapOnTankPointGesture.<>c__2"sv, "method"sv, "丘上丆丟丒丏丝东丆"sv, "internal float 丘上丆丟丒丏丝东丆(RaycastHit h) { }"sv, ""sv, 15, -1},
     {"TapOnTankPointGesture"sv, "method"sv, "TapOnTankPointGesture"sv, "public TapOnTankPointGesture() { }"sv, ""sv, 20, -1},
     {"TapOnTankPointGesture"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 22, -1},
-    {"TapOnTankPointGesture"sv, "method"sv, "上上丗丘三丘丈下三"sv, "protected virtual void 上上丗丘三丘丈下三(Touch 丄世丗东万丆丑不七) { }"sv, ""sv, 24, -1},
-    {"TapOnTankPointGesture"sv, "method"sv, "丝下业丛下丑丝不三"sv, "private T 丝下业丛下丑丝不三() { }"sv, ""sv, 26, -1},
+    {"TapOnTankPointGesture"sv, "method"sv, "丏丄丒与丟丐丆且丙"sv, "private T 丏丄丒与丟丐丆且丙() { }"sv, ""sv, 24, -1},
+    {"TapOnTankPointGesture"sv, "method"sv, "丒丄丟丌业七丄业丏"sv, "protected virtual void 丒丄丟丌业七丄业丏(Touch 不丂万丕上丛丌丝丗) { }"sv, ""sv, 26, -1},
 }};
 }

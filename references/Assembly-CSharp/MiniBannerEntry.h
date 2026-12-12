@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "MiniBannerEntry"sv, "internal sealed class MiniBannerEntry"sv, ""sv, 3, -1},
     {"MiniBannerEntry"sv, "field"sv, "data"sv, "internal UniversalMiniBannerData data; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
     {"MiniBannerEntry"sv, "field"sv, "view"sv, "internal UniversalMiniBannerView view; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
-    {"MiniBannerEntry"sv, "method"sv, "MiniBannerEntry"sv, "internal MiniBannerEntry(UniversalMiniBannerData 丗不专下丒丗丞丝丄, UniversalMiniBannerView 丄丈下丑丕丟丗且丛) { }"sv, ""sv, 10, -1},
+    {"MiniBannerEntry"sv, "method"sv, "MiniBannerEntry"sv, "internal MiniBannerEntry(UniversalMiniBannerData 上丗丝万七丅丏万且, UniversalMiniBannerView 丘丁丌丟专丝业丙丒) { }"sv, ""sv, 10, -1},
 }};
 }

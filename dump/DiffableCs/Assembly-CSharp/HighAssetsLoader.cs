@@ -12,13 +12,13 @@ public sealed class HighAssetsLoader : MonoBehaviour
 
 		public <>c() { }
 
-		internal int 不下丏丁丁万丑一丅(Texture2D lightmap1, Texture2D lightmap2) { }
+		internal int 上东丝一丛三丞万丏(Texture2D lightmap1, Texture2D lightmap2) { }
 
 	}
 
-	internal static readonly string 不专丝丘丌丅丝丛七; //Field offset: 0x0
-	internal static readonly string 世丗丄东丟且丐丆丛; //Field offset: 0x8
-	internal static readonly string 三丐世业丕丝丁丐丞; //Field offset: 0x10
+	internal static readonly string 业丑三丞丂上丘丒丙; //Field offset: 0x0
+	internal static readonly string 丐世丕丙丐丈丝丆丆; //Field offset: 0x8
+	internal static readonly string 三丘丈丕丛丞丒丂丄; //Field offset: 0x10
 
 	private static HighAssetsLoader() { }
 
@@ -26,7 +26,7 @@ public sealed class HighAssetsLoader : MonoBehaviour
 
 	public static void LoadHighLightmap() { }
 
-	public static void SetCurrentLightmap(Texture2D 下东业丗不丈东丆丏) { }
+	public static void SetCurrentLightmap(Texture2D 丟世专丁丁上丟七丐) { }
 
 	private void Start() { }
 

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PolygonModeController.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "PolygonModeController"sv, "public class PolygonModeController : GameModeController"sv, ""sv, 3, -1},
-    {"PolygonModeController"sv, "field"sv, "三丛丂上不不与丄丒"sv, "internal Action 三丛丂上不不与丄丒; //Field offset: 0x270"sv, ""sv, 5, 624},
+    {"PolygonModeController"sv, "field"sv, "东世丁丆丄丕万丌三"sv, "internal Action 东世丁丆丄丕万丌三; //Field offset: 0x270"sv, ""sv, 5, 624},
     {"PolygonModeController"sv, "method"sv, "PolygonModeController"sv, "public PolygonModeController() { }"sv, ""sv, 7, -1},
-    {"PolygonModeController"sv, "method"sv, "丁丒万上丘丅丐丟东"sv, "internal void 丁丒万上丘丅丐丟东(GameObject 丝丆丈丌丟丄丑下丌) { }"sv, ""sv, 9, -1},
-    {"PolygonModeController"sv, "method"sv, "丂丐丂丒不上与丌丗"sv, "protected virtual void 丂丐丂丒不上与丌丗() { }"sv, ""sv, 11, -1},
-    {"PolygonModeController"sv, "method"sv, "七七一丝丄丕世下万"sv, "internal void 七七一丝丄丕世下万() { }"sv, ""sv, 13, -1},
-    {"PolygonModeController"sv, "method"sv, "丑丙且丏丐丘丟三七"sv, "protected virtual void 丑丙且丏丐丘丟三七() { }"sv, ""sv, 15, -1},
-    {"PolygonModeController"sv, "method"sv, "世丝万一丘专丁丒丗"sv, "internal void 世丝万一丘专丁丒丗() { }"sv, ""sv, 17, -1},
+    {"PolygonModeController"sv, "method"sv, "丄丌丅丅上丙丙丑丝"sv, "internal void 丄丌丅丅上丙丙丑丝(GameObject 一丐丈世丐世丙丙一) { }"sv, ""sv, 9, -1},
+    {"PolygonModeController"sv, "method"sv, "丗丝丙丘业丌丙一不"sv, "protected virtual void 丗丝丙丘业丌丙一不() { }"sv, ""sv, 11, -1},
+    {"PolygonModeController"sv, "method"sv, "丕丝丒七丝丗东业专"sv, "protected virtual void 丕丝丒七丝丗东业专() { }"sv, ""sv, 13, -1},
+    {"PolygonModeController"sv, "method"sv, "世丐三上丗与丗丙丝"sv, "internal void 世丐三上丗与丗丙丝() { }"sv, ""sv, 15, -1},
+    {"PolygonModeController"sv, "method"sv, "丝下丑业丕丅丏丕万"sv, "internal void 丝下丑业丕丅丏丕万() { }"sv, ""sv, 17, -1},
 }};
 }

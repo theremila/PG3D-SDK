@@ -3,7 +3,18 @@ namespace Rilisoft;
 internal sealed class DoubleRewardLabelMainMenu : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁丂丂一丟下丝且上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万不世丏业不丆丕上
+	{
+		public Nullable<DateTime> serverTime; //Field offset: 0x10
+
+		public 万不世丏业不丆丕上() { }
+
+		internal bool 丏三专一与万且且丅(与丁东一丛丕不丄丞 g) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丛三不丒丙丂丘丕七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +35,7 @@ internal sealed class DoubleRewardLabelMainMenu : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁丂丂一丟下丝且上(int <>1__state) { }
+		public 丛三不丒丙丂丘丕七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,23 +53,12 @@ internal sealed class DoubleRewardLabelMainMenu : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 与丄丅丑下七不丐丞
-	{
-		public Nullable<DateTime> serverTime; //Field offset: 0x10
-
-		public 与丄丅丑下七不丐丞() { }
-
-		internal bool 且丆丅丒丘丘七上丝(业与东丞七丛万且丝 g) { }
-
-	}
-
 	[SerializeField]
 	private TextGroup _doubleRewardLabel; //Field offset: 0x20
-	private NewDayWatcher 万丏丟丅丙丒与丐与; //Field offset: 0x28
-	private Coroutine 丁丙不业下丆万东丕; //Field offset: 0x30
+	private NewDayWatcher 丕丕丕丁万七丛丕世; //Field offset: 0x28
+	private Coroutine 丗且丙世丘丈丁丒不; //Field offset: 0x30
 
-	private NewDayWatcher 且丘业丅丕丒丂丈世
+	private NewDayWatcher 丘万上下与一丒且且
 	{
 		private get { } //Length: 208
 	}
@@ -69,15 +69,15 @@ internal sealed class DoubleRewardLabelMainMenu : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 一且丙丅七丟丞丁丈() { }
+	private void 丁丌业与丄且不丞丕(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 一且丙丅七丟丞丁丈(Nullable<DateTime> 世丆与世丌丆专丈东) { }
+	[IteratorStateMachine(typeof(丛三不丒丙丂丘丕七))]
+	private IEnumerator 丂丕专专丟业丒丅丛() { }
 
-	private NewDayWatcher 三丘丂丅丘丑且丛三() { }
+	private void 不七且且丌丄丘丞丌() { }
 
-	private void 丕丂业与丈丕丝上不(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 不七且且丌丄丘丞丌(Nullable<DateTime> 丒上丅丌丛上不一丏) { }
 
-	[IteratorStateMachine(typeof(丁丂丂一丟下丝且上))]
-	private IEnumerator 丝丗丅丄下上丝丛东() { }
+	private NewDayWatcher 丗世下万丄丈丄上丅() { }
 
 }

@@ -2,10 +2,10 @@
 
 public class PlayerDeadStackController : MonoBehaviour
 {
-	internal static PlayerDeadStackController 业丅业万世丐万三上; //Field offset: 0x0
+	internal static PlayerDeadStackController 丘下一丐丕丑与东丝; //Field offset: 0x0
 	public PlayerDeadStackItem[] playerDeads; //Field offset: 0x20
 	public GameObject playerDeadObject; //Field offset: 0x28
-	private int 丝丗丛丙丛丒与丙七; //Field offset: 0x30
+	private int 一丕专业丅七下丄丝; //Field offset: 0x30
 	public int stackSize; //Field offset: 0x34
 
 	public PlayerDeadStackController() { }
@@ -16,10 +16,10 @@ public class PlayerDeadStackController : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 丅丗丐丏万三专三丈() { }
+	internal PlayerDeadStackItem 下丂丅丞一万丅丛丆(Vector3 上丁丄东专丅丂丏下, float 丛业丑丘万丐七且丌) { }
 
-	internal PlayerDeadStackItem 世丏丆丐丏业丑三丘(Vector3 三三丟丝丕丝上丕专, float 上与丏东丒丆丟丅丕) { }
+	internal void 丌一丏丗丐丂上且丆() { }
 
-	private void 东丄丏专东丁丂丁三(GameObject 丑丅且丌不丒丂丑一) { }
+	private void 东丌丗上丙丝与专业(GameObject 东下丂丄丝丟丝丞一) { }
 
 }

@@ -3,13 +3,13 @@
 internal sealed class TemplateEventTailPrizeCardView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗丌下上丅丟世丒丛
+	private sealed class 不丁丟上专丄与丈丞
 	{
-		public 丂七丙丟丛东丄丑丑 reward; //Field offset: 0x10
+		public 上丕丂业丈丐七丆上 reward; //Field offset: 0x10
 
-		public 丗丌下上丅丟世丒丛() { }
+		public 不丁丟上专丄与丈丞() { }
 
-		internal void 一丂丐丝业丛业丄丁(UILabel label) { }
+		internal void 与丗且丆东丈丏下三(UILabel label) { }
 
 	}
 
@@ -38,6 +38,6 @@ internal sealed class TemplateEventTailPrizeCardView : MonoBehaviour
 
 	public TemplateEventTailPrizeCardView() { }
 
-	internal void 丙一丈丞上万丑业丝(东丗不丒不东丞与且 丅丐不丛丂丟丐一下, int 且丄东丛一专丆丘业) { }
+	internal void 世丅专与且万丌丗七(丛与丁丁世一专丕且 且下丗丟丅丐丘丐万, int 丄丗丅下丈丘三丛丏) { }
 
 }

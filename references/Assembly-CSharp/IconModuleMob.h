@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"IconModuleMob"sv, "field"sv, "_magicModuleIcon"sv, "private GameObject _magicModuleIcon; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"IconModuleMob"sv, "field"sv, "_kinetickModuleIcon"sv, "private GameObject _kinetickModuleIcon; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"IconModuleMob"sv, "method"sv, "IconModuleMob"sv, "public IconModuleMob() { }"sv, ""sv, 12, -1},
-    {"IconModuleMob"sv, "method"sv, "七丅且不万丟丗三不"sv, "internal void 七丅且不万丟丗三不(丞三三世丗丒丈丕且 丏上丏不丏专丛三丄) { }"sv, ""sv, 14, -1},
+    {"IconModuleMob"sv, "method"sv, "丕业不七三万丄丞丈"sv, "internal void 丕业不七三万丄丞丈(丛七丘丁丕且丕丁丘 丄丛丕丆丕七上丏丂) { }"sv, ""sv, 14, -1},
 }};
 }

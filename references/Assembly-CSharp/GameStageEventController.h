@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/GameStageEventContro
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "GameStageEventController"sv, "public class GameStageEventController : MonoBehaviour"sv, ""sv, 3, -1},
     {"GameStageEventController"sv, "field"sv, "eventLabel"sv, "private UILabel eventLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"GameStageEventController"sv, "field"sv, "丂三且专丝与下东丘"sv, "private float 丂三且专丝与下东丘; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"GameStageEventController"sv, "field"sv, "丛丈丅丝丐世丘丆下"sv, "private float 丛丈丅丝丐世丘丆下; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"GameStageEventController"sv, "method"sv, "GameStageEventController"sv, "public GameStageEventController() { }"sv, ""sv, 9, -1},
     {"GameStageEventController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"GameStageEventController"sv, "method"sv, "Show"sv, "public void Show(string 三上上丒东丘丝一丅, float 与丒丘一丌不万万丘, bool 丆且丕丏三丕万三三 = true) { }"sv, ""sv, 13, -1},
+    {"GameStageEventController"sv, "method"sv, "Show"sv, "public void Show(string 丘业丑丕丕丅丙与不, float 丏一丒上丛丝丏三丌, bool 丛丘丐三七丑丕丘丅 = true) { }"sv, ""sv, 13, -1},
     {"GameStageEventController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -3,7 +3,7 @@
 public class SquadGamemodeSelect : MonoBehaviour
 {
 	[SerializeField]
-	internal 业与东丞七丛万且丝 gameMode; //Field offset: 0x20
+	internal 与丁东一丛丕不丄丞 gameMode; //Field offset: 0x20
 
 	public SquadGamemodeSelect() { }
 

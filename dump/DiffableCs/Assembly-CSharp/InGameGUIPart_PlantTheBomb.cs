@@ -2,17 +2,17 @@
 
 internal sealed class InGameGUIPart_PlantTheBomb : InGameGUIPartContainer
 {
-	private enum 上丌丝一东丗丝丟丏 : int
-	{
-		Bomb = 0,
-		Cutters = 1,
-	}
-
-	private enum 丕与丄丘世丕不丞万 : int
+	private enum 三丙七丑七丟丕丄与 : int
 	{
 		NotVisible = 0,
 		Plant = 1,
 		Defuse = 2,
+	}
+
+	private enum 丘丙丝且丄丕与一万 : int
+	{
+		Bomb = 0,
+		Cutters = 1,
 	}
 
 	[Header("Buttons")]
@@ -39,8 +39,8 @@ internal sealed class InGameGUIPart_PlantTheBomb : InGameGUIPartContainer
 	[SerializeField]
 	public GameObject enableOnSuccessfulCompletion; //Field offset: 0xA0
 	public bool needShowBombTween; //Field offset: 0xA8
-	private 丕与丄丘世丕不丞万 业东丄丛丏上三丅七; //Field offset: 0xAC
-	private float 丂丝丌东丑上七丛三; //Field offset: 0xB0
+	private 三丙七丑七丟丕丄与 丕不丌三业丐一丌丞; //Field offset: 0xAC
+	private float 丅丄丕丛丈下上不丏; //Field offset: 0xB0
 
 	public InGameGUIPart_PlantTheBomb() { }
 
@@ -52,30 +52,30 @@ internal sealed class InGameGUIPart_PlantTheBomb : InGameGUIPartContainer
 
 	private void Update() { }
 
-	internal void 一与丁世丘丏丑丛丟(PlantedBomb 万不且专一丝业丙一) { }
+	internal void 丂七丟丟丄丅且丌丏(bool 丞丟丙丅下万丒丙七, bool 丞丁世不丙丗且丐丑 = false) { }
 
-	private void 丄丙与丏丌丟不丂下(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 丆丁丘丈上一业下丒(PlantingZone 丈业东丞丑且一丆丗) { }
 
-	internal void 丄丝丟丅丆丕丕丏一(bool 且三丆丈丙丏东丏业, bool 万不且专一丝业丙一 = true) { }
+	internal void 丆丛七业丛丄丄丝丁() { }
 
-	private void 三丅上上一丟丕丙丘(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	internal void 三丆与丟丌七丈丝丌(PlantedBomb 下万丒丘下丘与丆且) { }
 
-	internal void 三丝丗丏丏丏丐万不() { }
+	internal void 三丟丆丟丝丅七东丅() { }
 
-	internal void 上万上且上万上万丙(bool 丞丟丟上七丗不下丐) { }
+	private void 丏丙东且丅丆一丅丒() { }
 
-	internal void 与丆不与一下丙不丐() { }
+	private void 丒东丏三丄东丈万专() { }
 
-	internal void 专业丆丙七不丂丝丑(bool 丞丟丟上七丗不下丐, bool 上丛东一三专丟不丈 = false) { }
+	internal void 专丂且七专丐上丞丙(bool 丞丟丙丅下万丒丙七) { }
 
-	internal void 丗丘丐东丈丙东丙丛(PlantingZone 丒丁丞万丅丏万且丘) { }
+	private void 丘丙丌专丒丝丛业上(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
-	internal void 世丑丘丐丝一下丝丞() { }
+	private void 业专且一丁上万一丂(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丛丞上专丈万丟丄丈() { }
+	internal void 丛不专丞一丆丌丕七(bool 专丙丏丒不三三三与, bool 下万丒丘下丘与丆且 = true) { }
 
-	private void 丟一丝三东丙上丂七(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 东丟业丏丄丕丟下丐() { }
 
-	private void 丟丏一世不丑一丛丅() { }
+	private void 丝丟丛万丈丛丏丘世(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

@@ -3,18 +3,7 @@
 internal sealed class ArmRaceLoadoutsController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一下一三世丞东丘丁
-	{
-		public string preset; //Field offset: 0x10
-
-		public 一下一三世丞东丘丁() { }
-
-		internal bool 专丅丝不业丘且丗丒(丆丕且三丈丗丘一丌 l) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丝一丂丟丟丕丕世丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丝世丅上与业丞世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -33,7 +22,7 @@ internal sealed class ArmRaceLoadoutsController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝一丂丟丟丕丕世丝(int <>1__state) { }
+		public 丑丝世丅上与业丞世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,53 +40,64 @@ internal sealed class ArmRaceLoadoutsController : PGBehaviour
 
 	}
 
+	[CompilerGenerated]
+	private sealed class 丕丞丛丙世丝丁丈丑
+	{
+		public string preset; //Field offset: 0x10
+
+		public 丕丞丛丙世丝丁丈丑() { }
+
+		internal bool 丐与世丏不世丌丑一(丏丟下世丄不丄业上 l) { }
+
+	}
+
 	public int weaponId; //Field offset: 0x50
 	public int killCountOnCurrentLevel; //Field offset: 0x54
 	public float timeBetweenLoadouts; //Field offset: 0x58
-	public 丁不上丒丝丏东丈丅 curWeapon; //Field offset: 0x60
-	public 丆丕且三丈丗丘一丌 selectedLoadout; //Field offset: 0x68
-	private string 丏丐丗丌丒业且下丘; //Field offset: 0x70
-	private int 丁丄丙丁丘丆一丕专; //Field offset: 0x78
-	private WeaponContainer 丈东丂丅丈丌丟丈丙; //Field offset: 0x80
-	internal float 丙丝丕丟丛丏丄东丘; //Field offset: 0x88
-	internal float 丞三丂丂专丟丙丐丆; //Field offset: 0x8C
+	public 三东不丁丟丛专一丝 curWeapon; //Field offset: 0x60
+	public 丏丟下世丄不丄业上 selectedLoadout; //Field offset: 0x68
+	private string 下业专东丛七丗丑丌; //Field offset: 0x70
+	private int 七丅丂专下丛世业与; //Field offset: 0x78
+	private WeaponContainer 丐丛丟丟世丑世业且; //Field offset: 0x80
+	internal float 下世丌丑丑丘丒丈业; //Field offset: 0x88
+	internal float 丝东丐东与专七万丈; //Field offset: 0x8C
 	public Action movedToNextLevel; //Field offset: 0x90
 	public Action addedKill; //Field offset: 0x98
 
-	public 丁丙丄万一丑万丘上 丂与丂下丛丌下丗与
+	public int 丁丞业丅丙丞丙丒丗
 	{
-		 get { } //Length: 116
+		 get { } //Length: 6
 	}
 
-	public int 下丂一丛万不丌不丑
-	{
-		 get { } //Length: 79
-	}
-
-	public bool 丑丆丑东三且东丟专
+	public bool 丄丕丄丗丐丈丏且丌
 	{
 		 get { } //Length: 106
 	}
 
-	public bool 世丘业且丕丗丛七丞
+	public 且专业丆东丝专丈专 丐下且业丐下丅丅不
 	{
-		 get { } //Length: 77
+		 get { } //Length: 116
 	}
 
-	public int 东丈专丕丝丘万丛七
+	public int 且丝丙万丞专东专东
 	{
-		 get { } //Length: 6
+		 get { } //Length: 79
+	}
+
+	public bool 业丁丑丅丄丄丅一丘
+	{
+		 get { } //Length: 77
 	}
 
 	public ArmRaceLoadoutsController() { }
 
 	private void Awake() { }
 
-	public void CheckKillWithWeapon(string 丄万上丆与丘且一丆) { }
+	public void CheckKillWithWeapon(string 一丐丅世丑丑丙丞且) { }
 
 	public int get_CurrentLevel() { }
 
-	public 丁丙丄万一丑万丘上 get_CurrentWeapon() { }
+	public 且专业丆东丝专丈专 get_CurrentWeapon() { }
 
 	public bool get_HasWinnerLevel() { }
 
@@ -105,41 +105,41 @@ internal sealed class ArmRaceLoadoutsController : PGBehaviour
 
 	public int get_MaxLevel() { }
 
-	public int GetLevelOfWeapon(string 丄万上丆与丘且一丆) { }
+	public int GetLevelOfWeapon(string 一丐丅世丑丑丙丞且) { }
 
-	public void GiveLoadoutWeapon(int 丟丝万丏丟丑丈丗业) { }
+	public void GiveLoadoutWeapon(int 三丄丛丛丌丂三丂丏) { }
 
-	public int LoadoutNumberInList(丁丙丄万一丑万丘上 丅丛丝不且丛丞丄丑) { }
+	public int LoadoutNumberInList(且专业丆东丝专丈专 且专丂与下丑丆丅专) { }
 
 	private void Start() { }
 
 	public void StartActions() { }
 
-	internal static bool 七丏丆万丞不丝业丅(string 三丏丝丗丅一丏丄与, string 万丞丟丙丛丒丏世世, int 三与三丅下丐丂且丁, string 丏下专丏丅丗三丌丂, int 丑丄不丝丛七丏专丝) { }
+	private static string 丁丆三丞丟七丟丛丌(string 丈专丘丄丈丛东丛丞) { }
 
-	private void 丄丄业上丝与丝专东() { }
+	private static string 丈七丙一万丗丈业丑(string 丟丆丙丁丗上丄东丆) { }
 
-	private static string 三世丘丟七丈丏丕世(string 丟丅上丕丟丌世丛丐) { }
+	private void 上一且上丞丏且丄丈(int 且专丂与下丑丆丅专) { }
 
-	internal bool 与不丕三丞不丌丄丘() { }
+	private void 丌丟一丟丐东丆丐万() { }
 
-	[IteratorStateMachine(typeof(丝一丂丟丟丕丕世丝))]
-	private IEnumerator 丏丝丙丁丑业七万丏() { }
+	private int 与丟丛丈丕一上丈丌(int 东丛三丌丆丈不丏丑) { }
 
-	private void 丑与丌丁万业下七上() { }
+	private void 丑丄丅丕丛丗丈丂丂() { }
 
-	private string 丑丛东一丆丑丏丝丐() { }
+	internal static string 丑丐一丒丞丂一上丗(string 东且丌丈丈且上与丘, string 丗丏且东丏且丑丐丘) { }
 
-	internal static 丆丕且三丈丗丘一丌 且丏三上丐万丗丒上(string 丏丘丒丕丌丅与丒丙) { }
+	internal static 丏丟下世丄不丄业上 丑东丏丛丒丅世丑丗(string 丘丈三丑丆不业丅丒) { }
 
-	internal static string 世丄且下丏丕七一丟(string 与东丙三丟丐丛丌丌, string 丙丂丟丆三丑东丐丄) { }
+	internal static string 丕三丘丁业丞丞丝丌() { }
 
-	private static string 世丑不且丐且丕且丟(string 丄上业丆丑七且丞不) { }
+	internal bool 丕丛世丅丛丐丁专丞() { }
 
-	internal static string 丘万丁丏下丒丄且上() { }
+	internal static bool 丘上专丏丐丁七七丐(string 万丆丅东丞丝丁丟上, string 丙丄丂不丙不东三丝, int 丅丙不丞不三丙丗不, string 丞丕与丏三丈专丆七, int 丘一不与丑专专丛丅) { }
 
-	private int 丘世七丄上七丂下丌(int 丘丗上下丙丝丄且丕) { }
+	private string 丝三丑丒丘丐业丌丁() { }
 
-	private void 业业专上丈丁丅业丅(int 丅丛丝不且丛丞丄丑) { }
+	[IteratorStateMachine(typeof(丑丝世丅上与业丞世))]
+	private IEnumerator 丞丏丈世丐丅世丕丌() { }
 
 }

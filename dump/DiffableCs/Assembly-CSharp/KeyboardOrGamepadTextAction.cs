@@ -21,6 +21,6 @@ public class KeyboardOrGamepadTextAction : PGBehaviour
 
 	public void UpdateText() { }
 
-	private void 丁丒与不丑丁上业与(bool 丞丟丟上七丗不下丐) { }
+	private void 七与丙丕丕丅丌专丟(bool 丞丟丙丅下万丒丙七) { }
 
 }

@@ -18,19 +18,19 @@ public class ChangeStateOnTrigger : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丁世丅七业丑丗丆丘(GameObject x) { }
+		internal void 丅与丆丞丈丐丞丕专(GameObject x) { }
 
-		internal void 丄丑丕世丐丌丆丁万(GameObject x) { }
+		internal void 丐丒丙世与东丐三丁(Behaviour x) { }
 
-		internal void 上丑丏丝万丆不丁丘(Behaviour x) { }
+		internal void 世三一丗不丄丟专三(Behaviour x) { }
 
-		internal void 下丘且丑丛丏丏上业(GameObject x) { }
+		internal void 丘丁世丝丕与丛丅业(GameObject x) { }
 
-		internal void 不丐丟丏丛丝丙丏丙(Behaviour x) { }
+		internal void 丘业丒上丐一丛丑丘(GameObject x) { }
 
-		internal void 丒下东丝丑丒丙上丐(Behaviour x) { }
+		internal void 丘丝丑丐东丐世丐丐(Behaviour x) { }
 
-		internal void 丛丒丄东一丈万专丕(Behaviour x) { }
+		internal void 业丕不丒丂三上丘不(Behaviour x) { }
 
 	}
 
@@ -54,8 +54,8 @@ public class ChangeStateOnTrigger : MonoBehaviour
 
 	public ChangeStateOnTrigger() { }
 
-	private void OnTriggerEnter(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }
 
-	private void OnTriggerExit(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerExit(Collider 丌丝丅丈丛丑下丕丐) { }
 
 }

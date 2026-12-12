@@ -6,9 +6,9 @@ public class SquadPlayerPreview : MonoBehaviour
 	private Transform _portraitPrefabParent; //Field offset: 0x20
 	[SerializeField]
 	private Transform _frameParent; //Field offset: 0x28
-	internal 丂世东且上丝丆一不 世丐丗丙丙丒丒丏丄; //Field offset: 0x30
-	private bool 专与丄且丁与丒丗一; //Field offset: 0x38
-	private bool 上丗万丌丈业丗丒丗; //Field offset: 0x39
+	internal 业丒丕一丝丐丄丝丆 丄丞专且世丞丗丘万; //Field offset: 0x30
+	private bool 丏丕丑丑丐丞一丘丅; //Field offset: 0x38
+	private bool 专专丟丕七丁丛丄上; //Field offset: 0x39
 	public GameObject playerContainer; //Field offset: 0x40
 	public GameObject emptyContainer; //Field offset: 0x48
 	public GameObject isMineFrame; //Field offset: 0x50
@@ -28,16 +28,16 @@ public class SquadPlayerPreview : MonoBehaviour
 
 	private void Awake() { }
 
-	public void Clear(bool 七不丌丕丞七丝万丑) { }
+	public void Clear(bool 丌丝丂专丁三丕东丗) { }
 
-	public void Fill(丂世东且上丝丆一不 世丐丗丙丙丒丒丏丄, bool 上丂与丞丏丄丝一丐) { }
+	public void Fill(业丒丕一丝丐丄丝丆 丄丞专且世丞丗丘万, bool 丌丝业丛丒业丒且丛) { }
 
 	public void OnClick() { }
 
-	public void SetAvaliable(bool 丁丈上丘丆专且东东) { }
+	public void SetAvaliable(bool 丄丙丄专丒丄世丅下) { }
 
-	public void SetNoTickets(bool 丐业丏专东丈专丙万) { }
+	public void SetNoTickets(bool 丗丙丌且丈丅丈丟丈) { }
 
-	private void 丄万丈丅万上丝专丈(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丗三不丈丙丑丗一与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

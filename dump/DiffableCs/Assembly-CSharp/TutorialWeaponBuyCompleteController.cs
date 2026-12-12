@@ -3,10 +3,10 @@
 public class TutorialWeaponBuyCompleteController : BannerWindow
 {
 	[CompilerGenerated]
-	private static Action 丑且丂丆万世世丄丅; //Field offset: 0x0
-	private bool 一丏丝东七下不一丝; //Field offset: 0x1A0
+	private static Action 丅三丏丂且丘丒丁丘; //Field offset: 0x0
+	private bool 丟三丛丟丆丒丝丟丅; //Field offset: 0x1A0
 
-	internal static event Action 丑且丂丆万世世丄丅
+	internal static event Action 丅三丏丂且丘丒丁丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -14,7 +14,7 @@ public class TutorialWeaponBuyCompleteController : BannerWindow
 		internal remove { } //Length: 180
 	}
 
-	internal virtual bool 一丒丅丛业万丅万丑
+	internal virtual bool 丏丑丕上上丟专七丕
 	{
 		internal get { } //Length: 3
 	}
@@ -23,12 +23,12 @@ public class TutorialWeaponBuyCompleteController : BannerWindow
 
 	public virtual void HideSelf() { }
 
-	internal virtual bool 丘丗丘丕丛丄丙丈丌() { }
+	[CompilerGenerated]
+	internal static void 一丌丕上丆丕一丘不(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丙丘七专一上丂丒丛(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丏丙三丕七一丁东丌(Action 丞丟丙丅下万丒丙七) { }
 
-	[CompilerGenerated]
-	internal static void 丙丘不世丕丗丁丐与(Action 丞丟丟上七丗不下丐) { }
+	internal virtual bool 丑丕丗丕丐七丕上丅() { }
 
 }

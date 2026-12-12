@@ -14,17 +14,17 @@ internal sealed class ClanWarV2TabsView : SelectableButtonController
 
 		public <>c() { }
 
-		internal bool 丄东丙丂丌丂丕与丆(SelectableButton x) { }
+		internal bool 下丒丌不丐丐专专丑(SelectableButton x) { }
 
-		internal bool 万万丘东丝丞七且业(SelectableButton x) { }
+		internal bool 丗专丛丈三丂万丕一(SelectableButton x) { }
 
-		internal bool 下与丄丄世丄丒丈专(SelectableButton x) { }
+		internal bool 丛丈与万万丟丙且丞(SelectableButton x) { }
 
 	}
 
-	private const string 丁丁丂上一丘一且七; //Field offset: 0x0
-	private const string 专专专丙上丁丅业三; //Field offset: 0x0
-	private const string 一丂丅丈一七丅丆丛; //Field offset: 0x0
+	private const string 丝一丙万上三丑丕丏; //Field offset: 0x0
+	private const string 丟丟丐丛七丑丁丗东; //Field offset: 0x0
+	private const string 丆一丙丙世万丗丐三; //Field offset: 0x0
 	[Header("Tabs GUI")]
 	[SerializeField]
 	private ClanWarV2TaskListView taskListView; //Field offset: 0x68
@@ -44,18 +44,18 @@ internal sealed class ClanWarV2TabsView : SelectableButtonController
 
 	public ClanWarV2TabsView() { }
 
-	public virtual bool SelectButton(SelectableButton 丞丌丑丕业丕丑丁三) { }
+	public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
 
 	public void U_ShowInfoBanner() { }
 
-	internal void 丂丕丘丅丕丝丛丆丐() { }
+	internal void 万丂世上丄丗丅世丘() { }
 
-	internal void 上丝下丘丁丁一一丝() { }
+	internal void 三世万专丛与丗且丑() { }
 
-	internal void 丙一丈丞上万丑业丝() { }
+	internal void 丌且丐丐下东丂丝丌() { }
 
-	private void 东万丆丁丑下丅一世() { }
+	private void 丕万且业丆丛三丟丗() { }
 
-	internal void 丟业丞丈万丘东丅丅() { }
+	internal void 世丅专与且万丌丗七() { }
 
 }

@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/GameCurrencyUpdater.
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "GameCurrencyUpdater"sv, "public class GameCurrencyUpdater : CurrencyUpdater"sv, ""sv, 3, -1},
     {"GameCurrencyUpdater"sv, "field"sv, "_gems"sv, "private bool _gems; //Field offset: 0x80"sv, "[SerializeField]"sv, 6, 128},
-    {"GameCurrencyUpdater"sv, "property"sv, "丕丌上万上丄七丈万"sv, "protected virtual string 丕丌上万上丄七丈万"sv, ""sv, 8, -1},
-    {"GameCurrencyUpdater.丕丌上万上丄七丈万"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 10, -1},
+    {"GameCurrencyUpdater"sv, "property"sv, "东三丕业丈丂业丗丄"sv, "protected virtual string 东三丕业丈丂业丗丄"sv, ""sv, 8, -1},
+    {"GameCurrencyUpdater.东三丕业丈丂业丗丄"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 10, -1},
     {"GameCurrencyUpdater"sv, "method"sv, "GameCurrencyUpdater"sv, "public GameCurrencyUpdater() { }"sv, ""sv, 13, -1},
-    {"GameCurrencyUpdater"sv, "method"sv, "丈丄下世丈丆丟丈丒"sv, "protected virtual int 丈丄下世丈丆丟丈丒() { }"sv, ""sv, 15, -1},
-    {"GameCurrencyUpdater"sv, "method"sv, "丑不且丛丑丟万万不"sv, "protected virtual string 丑不且丛丑丟万万不() { }"sv, ""sv, 17, -1},
+    {"GameCurrencyUpdater"sv, "method"sv, "不下东丒丟东专丗丅"sv, "protected virtual int 不下东丒丟东专丗丅() { }"sv, ""sv, 15, -1},
+    {"GameCurrencyUpdater"sv, "method"sv, "业丕丞丛七下三丂丐"sv, "protected virtual string 业丕丞丛七下三丂丐() { }"sv, ""sv, 17, -1},
 }};
 }

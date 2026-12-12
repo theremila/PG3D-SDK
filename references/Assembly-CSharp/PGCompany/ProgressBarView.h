@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ProgressBarView.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany"sv, "class"sv, "ProgressBarView"sv, "internal class ProgressBarView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.ProgressBarView"sv, "field"sv, "丘丐世且三丙丗三丅"sv, "private Nullable<Color> 丘丐世且三丙丗三丅; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.ProgressBarView"sv, "field"sv, "丐丑七丕业丁且下丒"sv, "private Nullable<Color> 丐丑七丕业丁且下丒; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PGCompany.ProgressBarView"sv, "field"sv, "_progressLabel"sv, "private UILabel _progressLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 7, 56},
     {"PGCompany.ProgressBarView"sv, "field"sv, "_progressFill"sv, "private UIBasicSprite _progressFill; //Field offset: 0x40"sv, "[SerializeField]"sv, 9, 64},
     {"PGCompany.ProgressBarView"sv, "field"sv, "_additionalProgressFill"sv, "private UIBasicSprite[] _additionalProgressFill; //Field offset: 0x48"sv, "[SerializeField]"sv, 11, 72},
     {"PGCompany.ProgressBarView"sv, "method"sv, "ProgressBarView"sv, "public ProgressBarView() { }"sv, ""sv, 13, -1},
-    {"PGCompany.ProgressBarView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal void 三丄丕丟丕三业丞丝(float 万与七丕丟丝万丒世, float 丄与丄丅丕世丝丆七, Nullable<Color> 丏专东丅丟丕丝丑丂 = null, string 丒下丈业世丟丑万上 = null) { }"sv, ""sv, 15, -1},
-    {"PGCompany.ProgressBarView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal void 三丄丕丟丕三业丞丝(float 万与七丕丟丝万丒世, float 丄与丄丅丕世丝丆七, string 丒下丈业世丟丑万上) { }"sv, ""sv, 17, -1},
+    {"PGCompany.ProgressBarView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆(float 丑世丌丛丐丝丈且七, float 丛丆丗专丗一世丙专, Nullable<Color> 与丑丗丐丗丁丆丑丕 = null, string 丆丒丒丞丞下七七且 = null) { }"sv, ""sv, 15, -1},
+    {"PGCompany.ProgressBarView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆(float 丑世丌丛丐丝丈且七, float 丛丆丗专丗一世丙专, string 丆丒丒丞丞下七七且) { }"sv, ""sv, 17, -1},
 }};
 }

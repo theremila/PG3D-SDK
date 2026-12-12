@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FolderCleaner.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "FolderCleaner"sv, "public static class FolderCleaner"sv, ""sv, 3, -1},
-    {"FolderCleaner"sv, "field"sv, "三上丙上丕不丟丅丒"sv, "private const string 三上丙上丕不丟丅丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"FolderCleaner"sv, "field"sv, "丐七丅丞丙丞丁丆三"sv, "private const string 丐七丅丞丙丞丁丆三; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"FolderCleaner"sv, "method"sv, "Run"sv, "private static void Run() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]"sv, 8, -1},
 }};
 }

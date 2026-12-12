@@ -2,6 +2,14 @@ namespace PGCompany.GameModeHub;
 
 internal sealed class GMHCategoryTournamentComponent : ViewComponentGMHEntityBase
 {
+	public enum 与丗且万与丅丆丙世 : int
+	{
+		ActiveFirstEnter = 0,
+		ActiveDefault = 1,
+		ActiveCollectReward = 2,
+		EndedCollectReward = 3,
+	}
+
 	[SerializeField]
 	private GameObject enabledState; //Field offset: 0x58
 	[SerializeField]
@@ -26,7 +34,7 @@ internal sealed class GMHCategoryTournamentComponent : ViewComponentGMHEntityBas
 	private GameObject toTopContainer; //Field offset: 0xA8
 	[SerializeField]
 	private UILabel toTopLabel; //Field offset: 0xB0
-	private 丁丕世丗丏一丞上丌 丛丕丏丗与丗下世与; //Field offset: 0xB8
+	private 上下丏丁且丏且丆丅 丂与丏丙东丈一丛丗; //Field offset: 0xB8
 
 	public GMHCategoryTournamentComponent() { }
 
@@ -34,21 +42,23 @@ internal sealed class GMHCategoryTournamentComponent : ViewComponentGMHEntityBas
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }
+	public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }
 
-	private void 一丙专且专丏丘与丐() { }
+	private void 一丏世世丏与丆丒上(丅一下三三三丈丄丝 丐丂丑丁且上一三丟) { }
 
-	private void 丅专丂不丅丐丟不丝(东丞不丄丅丞丄丒丏 丌丗与丈丂下丂丛七) { }
+	private void 七丛丁丒丛与丅丏万() { }
+
+	private void 丄丗丌且世丘丝丗丈() { }
+
+	private void 丐丂丕丟丑丘丕东丈() { }
+
+	private void 丒丁万丄与丕一专丆() { }
+
+	internal static 与丗且万与丅丆丙世 丒丈丏丕一丏业丆且(bool 下丄丁业丞丁业与专, bool 业丞业丈丄丈丆七丗, bool 万万丄世丙丙丅丁丗, bool 世丏一不三七且三万) { }
+
+	private void 世丑七丟与业丞下不() { }
 
 	[CompilerGenerated]
-	private void 丆且世下且丙丑七丒() { }
-
-	private void 三一下上丝丏东丅丂() { }
-
-	private void 三丄丕丟丕三业丞丝() { }
-
-	private void 不丈专世下丐丝上专() { }
-
-	private void 丕三丏丙万专丕万丐() { }
+	private void 丞与丝丆丑丐丞与世() { }
 
 }

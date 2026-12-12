@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"GadgetRecipeView"sv, "field"sv, "gadgetLocked"sv, "private GameObject gadgetLocked; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"GadgetRecipeView"sv, "field"sv, "gadgetUnlocked"sv, "private GameObject gadgetUnlocked; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
     {"GadgetRecipeView"sv, "method"sv, "GadgetRecipeView"sv, "public GadgetRecipeView() { }"sv, ""sv, 16, -1},
-    {"GadgetRecipeView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(ModuleGadgetRecord 不下丁丆丑与上丘丘, string 丒专专丗丁丘丁丙丄, List<且丑一丄丄丁丌丆丕> 丝专东丂丟丕丞丂丆) { }"sv, ""sv, 18, -1},
+    {"GadgetRecipeView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(ModuleGadgetRecord 丌丒丟一丗丐丑丞丙, string 丕丐不丆三业丟丒丐, List<丞丙丄不东丘下丕丆> 丌丁丕七专丙丏丝丒) { }"sv, ""sv, 18, -1},
 }};
 }

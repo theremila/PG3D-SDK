@@ -2,7 +2,7 @@
 
 internal sealed class CompetitionConnectWindow : MonoBehaviour
 {
-	private enum 丌三丞世丂丈不丌专 : int
+	private enum 丏丏丁不下专且丆东 : int
 	{
 		Undefined = 0,
 		ConnectingToServer = 1,
@@ -20,16 +20,16 @@ internal sealed class CompetitionConnectWindow : MonoBehaviour
 		ConfirmPenalty = 13,
 	}
 
-	private enum 与丅一丁丛丄三丁且 : byte
+	private enum 丞丑丌丕丏丐上七世 : byte
 	{
 		completed = 0,
 		dialog = 1,
 		waiting = 2,
 	}
 
-	private static bool 丐专且不丌且专丏丂; //Field offset: 0x0
-	private static 与丅一丁丛丄三丁且 丐丆丝丙丏丌丙丆丅; //Field offset: 0x1
-	private static string 专丅丐丘三丏丁丗丌; //Field offset: 0x8
+	private static bool 下世丙丛丟丂下业丑; //Field offset: 0x0
+	private static 丞丑丌丕丏丐上七世 七丈不丒丅丂丆丈下; //Field offset: 0x1
+	private static string 世业与不丞丒丝丑世; //Field offset: 0x8
 	[SerializeField]
 	private GameObject sharedBackground; //Field offset: 0x20
 	[SerializeField]
@@ -94,30 +94,30 @@ internal sealed class CompetitionConnectWindow : MonoBehaviour
 	[Header("Penalty Confirmation")]
 	[SerializeField]
 	private PenaltyConfirmDialog confirmDialog; //Field offset: 0xF0
-	private 丌三丞世丂丈不丌专 丑上万东业丐丅三丏; //Field offset: 0xF8
-	private 丌三丞世丂丈不丌专 丁丙三丁丑三七丆且; //Field offset: 0xFC
-	private 丌三丞世丂丈不丌专 丑丗东丑丑下万丆专; //Field offset: 0x100
-	private float 与与丏丟不丞专丁专; //Field offset: 0x104
-	private bool 丌丅下一丏不丈丗丞; //Field offset: 0x108
-	private int 丟丟不上丑丐丙丂专; //Field offset: 0x10C
-	private Action 上丕专丞上上万万且; //Field offset: 0x110
-	private bool 万与丌业丁东丌丐七; //Field offset: 0x118
-	private bool 丂丏丙丂东业丂万丕; //Field offset: 0x119
-	private IDisposable 一丏丑丛且丙丄丒丝; //Field offset: 0x120
-	private 不世且丛与丕丏与七 丙丘东世丙丛不一东; //Field offset: 0x128
-	private 丌丝七不业业丈万七 业丄丆丌丝且下丂丌; //Field offset: 0x130
-	private 丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏; //Field offset: 0x138
-	private int 丗七丄丈丌丁万丒七; //Field offset: 0x140
-	private 业与东丞七丛万且丝 与下丝专丒上丅业丙; //Field offset: 0x144
+	private 丏丏丁不下专且丆东 丟丛丁丄一丗东七丁; //Field offset: 0xF8
+	private 丏丏丁不下专且丆东 丌丒丟丛丑三丞丐丂; //Field offset: 0xFC
+	private 丏丏丁不下专且丆东 丄且丌不一丅东丗丟; //Field offset: 0x100
+	private float 丛东业且上专上七且; //Field offset: 0x104
+	private bool 丛丞东一丝丗东丌业; //Field offset: 0x108
+	private int 不丁七三与不不专不; //Field offset: 0x10C
+	private Action 丞丂丑丙与丞丅东且; //Field offset: 0x110
+	private bool 万一丐丒丟丐专丝丗; //Field offset: 0x118
+	private bool 与与丘丆七丕丄丞丅; //Field offset: 0x119
+	private IDisposable 丕三丁丗上丁万万丕; //Field offset: 0x120
+	private 丆丟一世专丝丒丕丂 丟丒丌丘与丄丈且上; //Field offset: 0x128
+	private 丆丒且丆丕且与丝世 三丆丄与三丄世丘与; //Field offset: 0x130
+	private 世不上丒丈丅三丄丛 丝下丕丕上丌上七七; //Field offset: 0x138
+	private int 丁丆不丛下丘丑三与; //Field offset: 0x140
+	private 与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑; //Field offset: 0x144
 
-	internal static bool 与丞丂丑东丛一三丈
-	{
-		internal get { } //Length: 82
-	}
-
-	internal static bool 丘丈丑丂丄且丛世丅
+	internal static bool 丁丞业丝丛丟专丆丐
 	{
 		internal get { } //Length: 78
+	}
+
+	internal static bool 丞丌业丐丑丏与且丘
+	{
+		internal get { } //Length: 82
 	}
 
 	private static CompetitionConnectWindow() { }
@@ -130,110 +130,110 @@ internal sealed class CompetitionConnectWindow : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void OnFailedToConnect(int 丑丆专丗丝丙一丝业) { }
+	private void OnFailedToConnect(int 万丈且不世业不丌丕) { }
 
 	private void Update() { }
 
-	private void 一丒与丅丌世丌丄世(string 丏业万丙丝丕丈丙下) { }
+	private void 一丛丞丁丅丂丘业丞(bool 业且业且三丕丝丁丛) { }
 
-	internal static bool 一丟丁丗丂上一下与() { }
+	private void 丁专丆丆丞一丛丞丏(string 上专丞丟丈世世下专) { }
 
-	private void 丁丒且丞丈下丟丗丗() { }
+	private void 丁丙丕丁丗业东丂丑() { }
 
-	private void 丁丕丄一丞一一丏丘(string 世丟一且丈丁不丄丈) { }
+	private void 丂丆一丝东世丏丒专() { }
 
-	private void 丁丘丄丛丙丛三与上() { }
+	private void 丂丛下丌与丕丈丁丝(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丁业丒丌下且丅丂丅() { }
+	private void 七七丒东丞丌下与丈() { }
 
-	private void 七丝丘丆丗丏且世七() { }
+	private void 七七丘丐丄丘不不世() { }
 
-	private void 丄丂丐世丄丈丙丄丟() { }
+	private void 丄丕下丗东与丄丐丕() { }
 
-	private void 丄丕丈丅丒下丗七东() { }
+	private void 丄丕丒且丅丏三且世() { }
 
-	private void 丄业丂世丅且上丝丅() { }
+	private void 丄丙丅且丗丗丌七丏(object 丑丝东不且丂七且丞, EventArgs 丁上一与一业丑丗不) { }
 
-	private void 丅七丞世丂丆三丞丁() { }
+	private void 丅三丄丐丆丘丌七丞(string 丙丟丆丕丅丐丛七丈) { }
 
-	private void 丆丑丗世丝丆专丄一() { }
+	internal void 丅三丏丂且丘丒丁丘() { }
 
-	private void 丆丗丂上世丈丝丙世(string 东丛丟丒丐专丁丕丒) { }
+	internal bool 丅丏丛丆丁丗万丆万() { }
 
-	private void 万丆丝丗业丗丅三丞(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丆下丄丈丅丂且一丟() { }
 
-	private void 万丏丙丝万东万丅丗() { }
+	private void 丆专丌丅专上上不丒() { }
 
-	private void 丈丐世不东丗丞丘丅() { }
+	internal static bool 丆丝业专业丈丐三东() { }
 
-	private void 三一丙丒丝丄丗丞丌(bool 万丁丝丝丄且丆不业 = false) { }
+	private void 万七丙丂业丄丄丘万() { }
 
-	private void 三丐丈丘丑下世丙丂() { }
+	private void 丈丄业专丗世丝且丗() { }
 
-	private void 上丑丏丗丄丕与七且(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丈丄丝与丒丒丗丝丂() { }
 
-	private void 下丟丙丝丆上丑丞丙() { }
+	private void 丈与专不丁丙万一丛(object 丑丝东不且丂七且丞, EventArgs 丁上一与一业丑丗不) { }
 
-	private void 丌丂丈一丌丂万丗丄(int 且丌丑丟丟一世不丙) { }
+	private void 丈专上丌丏专东东丐(string 丑丒丌下不丙丟丅不) { }
 
-	private void 丌丙丄丏丙不一丝丈() { }
+	private void 三丅丁东丄与丘万世() { }
 
-	private void 不丅上丞上东丛丒与(int 东丄上且丙丟东专丟) { }
+	private void 下下丛丟丕丕丟丑丌() { }
 
-	internal void 不丑世业丌丅丆丂丌(丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏, 业与东丞七丛万且丝 下丂丟丛不丅丆三丏, int 丗七丄丈丌丁万丒七) { }
+	private void 丌丂下丙丄丄丒专丈(object 丑丝东不且丂七且丞, EventArgs 丁上一与一业丑丗不) { }
 
-	private void 与丂一丏丟丌世万丏(object 丂且一丙丅丄丆丕下, EventArgs 丗丈丅丛丛丙丒丆与) { }
+	internal void 丌丅丏万三丂业专一(Action 丐东丞丛且丕不业丈) { }
 
-	private void 丐七丄丄三丂丏丞丘(object 丂且一丙丅丄丆丕下, EventArgs 丗丈丅丛丛丙丒丆与) { }
+	private void 丌丏丁三与一万丑上(int 丗丟世下不不丂丄丁) { }
 
-	private void 丐上丝丄丒丝三不丝(object 丂且一丙丅丄丆丕下, EventArgs 丗丈丅丛丛丙丒丆与) { }
+	private void 丌丛不丒丝丏丄丂丙(丏丏丁不下专且丆东 上丕丆世丁三世丘丙) { }
 
-	internal static bool 丐丏东丌上丄七丁丟() { }
+	private void 不一丒丐专丐丏丟丒() { }
 
-	internal void 丑且丂丆万世世丄丅() { }
+	internal void 不丒丙丘不丌丕丒丗(bool 丝业丘上丑丁丘丅丛) { }
 
-	private void 丒与丕不与丑丄丒业() { }
+	private void 不丞丁丈丌丈丕东丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 专丁丌丒丌丏丝丆丄() { }
+	private void 与与东东丆业丁万专() { }
 
-	private void 专丅丛丂不丑专丂丑(object 丂且一丙丅丄丆丕下, EventArgs 丗丈丅丛丛丙丒丆与) { }
+	private void 丏业世丏丌丐与丁万() { }
 
-	private void 专丙丄世丑不且丏一() { }
+	private void 丑丝丗丛丈且丄三丟() { }
 
-	private void 专丝丗丘丈七丝七丞() { }
+	private void 丒丏一丛万丌三丐丁() { }
 
-	private void 专丞且丆三丘东七丞(bool 丙丄丁专丏丕丏与东) { }
+	internal static void 专世丟三丄丙世下三() { }
 
-	private void 且丘丒丟丅不丞丙东(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丗与丌丝下丕丙丒丕(int 与丘不丟丅丈丅丆一) { }
 
-	private void 丕丁丝东且丒万丙丑() { }
+	private void 丗丐且万丑丑丗丄一() { }
 
-	private void 丕丆专丏且丑丗丞丑() { }
+	private void 丗世丅一丈东丟丞世(object 丑丝东不且丂七且丞, EventArgs 丁上一与一业丑丗不) { }
 
-	private void 世万世丗丝丂丘世与() { }
+	private void 且丙丏丄世丝丞丝七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 丘丄丕丅丄丌丈上上(Action 丅丛丝世丙世丙万丒) { }
+	private void 丕丒丈丆丐丁丞世上() { }
 
-	private void 丘不丝万丄丆丛下业() { }
+	internal void 丕丒丙丆不七丒丟丑(世不上丒丈丅三丄丛 丝下丕丕上丌上七七, 与丁东一丛丕不丄丞 丛丑丄丑丞丆丕丛丂, int 丁丆不丛下丘丑三与) { }
 
-	private void 丙丆上丟丌专丞丒丗(object 丂且一丙丅丄丆丕下, EventArgs 丗丈丅丛丛丙丒丆与) { }
+	private void 世专丐丏丁丂丁丑丑() { }
 
-	private void 丙下业丞丒万丑丟丆(bool 万一下丟丛丄一一业 = false) { }
+	internal static bool 丘丈丙丌丁丘且丈丛() { }
 
-	private void 丙丌一丟丛与丄丛丙() { }
+	private void 丙三上下丕一一丈丛(object 丑丝东不且丂七且丞, EventArgs 丁上一与一业丑丗不) { }
 
-	private void 丙丕丂丐丒丞丆东下(丌三丞世丂丈不丌专 三丌丌丗丅万与万且) { }
+	private void 业丁丂丄丘丛且不丄(bool 七丗不丑丈丘丞丅丄 = false) { }
 
-	internal void 东丑丏下上东丟七且(bool 丏业丈专丐丙一丂七) { }
+	private void 业不专丕丏丗业丐丙() { }
 
-	private void 东丙丄一丝丙丏丐丕() { }
+	private void 业丏丙丟东丝专业上() { }
 
-	internal static void 丝七丂丏丂丘丑丕丒() { }
+	private void 丛丑丝一东丘丕下东() { }
 
-	private void 丝丐丂丛丘丘丂丅丕() { }
+	private void 丛且丅东下上不与丟() { }
 
-	internal bool 丝丟一丒丒丞丝丐一() { }
+	private void 东丗丏与世上丅丈丏(bool 东东丟且丝丁不专丆 = false) { }
 
-	private void 丟上丕与万七一丈丛() { }
+	private void 丟且专丏丄丌丘世丂() { }
 
 }

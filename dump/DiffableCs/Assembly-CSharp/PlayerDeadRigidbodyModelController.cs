@@ -7,33 +7,33 @@ internal class PlayerDeadRigidbodyModelController : PlayerDeadModelController
 	[SerializeField]
 	protected Rigidbody rootRigidbody; //Field offset: 0x80
 	[SerializeField]
-	[不丏丈丂丘丌不丒三("Generate array")]
+	[下丞东丗一丈丏业丈("Generate array")]
 	protected Rigidbody[] allRigidbodies; //Field offset: 0x88
 	[SerializeField]
 	protected Vector3[] bonePositions; //Field offset: 0x90
 	[SerializeField]
 	protected Quaternion[] boneRotation; //Field offset: 0x98
 	[SerializeField]
-	[世万业丒丝丌丑一世]
+	[且丏且丘七丟丟上七]
 	protected Transform[] rigidbodyTransforms; //Field offset: 0xA0
-	protected Transform 且丂七丕丁丅丞三丛; //Field offset: 0xA8
+	protected Transform 丑下丏丆丟丄不世丕; //Field offset: 0xA8
 
 	public PlayerDeadRigidbodyModelController() { }
 
-	protected override void 丑丁丏丆且丗丏不专(bool 丂东七一且丗与业丆) { }
+	internal override void 七一丒且丂丏丗业与() { }
 
-	protected override void 世一丈丒丟丗丆丏一() { }
+	protected override void 上丙东丕与丞下丒丏() { }
 
-	protected virtual void 丙七丗丁丌七丘业丅() { }
+	protected virtual void 不与下丁且与丛丗万() { }
 
-	internal override void 丙丆与丈且丕丗专丗() { }
+	internal virtual void 与丅丝下丟丏一丈丄(DeadTypeSetting 丒丛丙丁丘七丞万丘, 丟丟丝丑丙丌丏丏丒 丅丁世丈丏丅丑丞丕) { }
 
-	protected override void 丙丒七丝三东七与丂() { }
+	protected override void 丕三丟一丕专丑世东(bool 丞丂丆丌丗丟与丒丄) { }
 
-	protected virtual void 东不丞东丂不丄不丕() { }
+	protected override void 世丏丒专不丟上丌七() { }
 
-	protected override void 东专丑万七三与丟一(bool 丂且业世丑七丂世丁) { }
+	protected virtual void 丝丞丄下丝且丞丙丒() { }
 
-	internal virtual void 丞丝丌不专一丒专七(DeadTypeSetting 业业丏丏丙丕丟七丏, 下且丐丑丗不万丙丙 业丑丆丁七丂丙丒专) { }
+	protected override void 丞下丌丞丝丅丗与东(bool 且东丒且丌丈且丛东) { }
 
 }

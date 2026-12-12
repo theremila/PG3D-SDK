@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"EventCenterEntryViewComponentRouletteAds"sv, "field"sv, "adsRouletteView"sv, "private RouletteAdsInstanceUI adsRouletteView; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
     {"EventCenterEntryViewComponentRouletteAds"sv, "field"sv, "enableIfNoAds"sv, "private List<GameObject> enableIfNoAds; //Field offset: 0x70"sv, "[SerializeField]"sv, 10, 112},
     {"EventCenterEntryViewComponentRouletteAds"sv, "field"sv, "disableIfNoAds"sv, "private List<GameObject> disableIfNoAds; //Field offset: 0x78"sv, "[SerializeField]"sv, 12, 120},
-    {"EventCenterEntryViewComponentRouletteAds"sv, "field"sv, "丗丄且丝世下丐东上"sv, "private 丛万且一丌七丒丅下 丗丄且丝世下丐东上; //Field offset: 0x80"sv, ""sv, 13, 128},
-    {"EventCenterEntryViewComponentRouletteAds"sv, "field"sv, "丛业专与一丕丌丙与"sv, "private 与东丕丆丅业丛丂丁 丛业专与一丕丌丙与; //Field offset: 0x88"sv, ""sv, 14, 136},
+    {"EventCenterEntryViewComponentRouletteAds"sv, "field"sv, "丁一万上业丗丈世下"sv, "private 丝三专东丘丆业丟丆 丁一万上业丗丈世下; //Field offset: 0x80"sv, ""sv, 13, 128},
+    {"EventCenterEntryViewComponentRouletteAds"sv, "field"sv, "专七丂丅一丏丗七东"sv, "private 丙丟丛丂三上丂丕丐 专七丂丅一丏丗七东; //Field offset: 0x88"sv, ""sv, 14, 136},
     {"EventCenterEntryViewComponentRouletteAds"sv, "method"sv, "EventCenterEntryViewComponentRouletteAds"sv, "public EventCenterEntryViewComponentRouletteAds() { }"sv, ""sv, 16, -1},
     {"EventCenterEntryViewComponentRouletteAds"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"EventCenterEntryViewComponentRouletteAds"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
-    {"EventCenterEntryViewComponentRouletteAds"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 22, -1},
+    {"EventCenterEntryViewComponentRouletteAds"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 22, -1},
 }};
 }

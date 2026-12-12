@@ -13,14 +13,14 @@ public class AccountsMenuItem : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丂丂丐丟世丂丆丟丟() { }
+		internal bool 丄七七丞丙专不世丘() { }
 
-		internal void 丙丈丙丂丂业上丄七(UIButton x) { }
+		internal void 丆三世丟且丌且丛丒(UIButton x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 一东不丑丞下丟丆下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丅与且丕丌一丕丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ public class AccountsMenuItem : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一东不丑丞下丟丆下(int <>1__state) { }
+		public 上丅与且丕丌一丕丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -57,18 +57,18 @@ public class AccountsMenuItem : MonoBehaviour
 
 	}
 
-	private const string 丅与丆丘东丝丌万上; //Field offset: 0x0
-	private const string 丗丅万专丞七与不三; //Field offset: 0x0
-	private const string 且丟丂丙丒下丏丛丗; //Field offset: 0x0
-	private const string 与丞东三专专丁一丝; //Field offset: 0x0
-	private const string 丗丘丒上七上丘下丄; //Field offset: 0x0
-	private const string 丝丗丄丛丆丈丏专且; //Field offset: 0x0
-	private ProgressInfoWindow 不丞丈丅上丏丑不与; //Field offset: 0x20
-	private UpdateIdBindingWindow 丑丌上丈三丘丝丏上; //Field offset: 0x28
-	private StartNewGameWindow 丏且三一一丑丂丂丐; //Field offset: 0x30
-	private DeleteAccountWindow 七丘上丘丑丐丂且丅; //Field offset: 0x38
-	private GameObject 丑不与下一丏丈世与; //Field offset: 0x40
-	private GameObject 丝丒丁上丞丗七东丐; //Field offset: 0x48
+	private const string 丐与丐丐丗业业不丘; //Field offset: 0x0
+	private const string 世丙丙七丄一丈七业; //Field offset: 0x0
+	private const string 上下丘丗下丁且丒丈; //Field offset: 0x0
+	private const string 丑丄专丆丒丁丑东与; //Field offset: 0x0
+	private const string 下与丕丙万专丛丙丕; //Field offset: 0x0
+	private const string 世丘丁且丟丄丐三丏; //Field offset: 0x0
+	private ProgressInfoWindow 丂上且东丛丌丂上丒; //Field offset: 0x20
+	private UpdateIdBindingWindow 丗丛丙与丙上丂一丗; //Field offset: 0x28
+	private StartNewGameWindow 丁丙丁七东丆丘万丕; //Field offset: 0x30
+	private DeleteAccountWindow 丑七不丑丒丝七丁与; //Field offset: 0x38
+	private GameObject 丛丈丏丏丂下与丘丌; //Field offset: 0x40
+	private GameObject 丈丐丂与丏三万下三; //Field offset: 0x48
 	[SerializeField]
 	private GameObject _notLoggedNoIdBinding; //Field offset: 0x50
 	[SerializeField]
@@ -86,7 +86,7 @@ public class AccountsMenuItem : MonoBehaviour
 
 	public AccountsMenuItem() { }
 
-	private void OnApplicationPause(bool 且丞且丄丂东一且丏) { }
+	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
 
 	private void OnDisable() { }
 
@@ -104,37 +104,37 @@ public class AccountsMenuItem : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁一丕丅丐专七丙丒() { }
+	private void 七丐丙丕下业丗与东() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丆一与下丕业七丌且() { }
 
-	private void 三业万丟丈丑丌丆不() { }
+	private void 与丞七丞下世丐东上() { }
 
-	private void 上七丝丞丙丐业丙丄() { }
+	private void 丏丘丒丅七三上且丈() { }
 
-	private void 丌丏丗丑丐世丒丒万() { }
+	private void 丐万丛丆丐丁丗丄丐() { }
 
-	[IteratorStateMachine(typeof(一东不丑丞下丟丆下))]
-	private IEnumerator 不万一三且丅丒不丘() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 与业丄丅丄世与丌丈() { }
+	private void 丒下一丏丛一丂东一() { }
 
-	private void 丐一下且不丆丟丑丛() { }
+	[IteratorStateMachine(typeof(上丅与且丕丌一丕丒))]
+	private IEnumerator 专一三丒丌上丝丛东() { }
 
-	internal static string 丗丑丐万丙万丏丑万() { }
+	internal static string 专下业丛丞丌东上丝() { }
 
-	private static void 丘丟丄丕丛丞丘上与() { }
+	private void 丗一上丂丐丁七丗丙() { }
 
-	private void 丙下丗丝一与丆丆丄() { }
+	private void 丗丆丑丒丏上丘丛与() { }
 
-	private void 丙且丕一下世丘丆丙() { }
+	private void 丕丞丟丞上上且丕丆() { }
 
-	private void 业丛丌丒七三与丟且() { }
+	private static void 世丙与丑世与丝三丗() { }
 
-	private void 丛世丅丐上与丆七丑(bool 且丞且丄丂东一且丏) { }
+	private void 丘三世丌一丛一下丄(bool 丐丂上丁丂万且且不) { }
 
-	private void 丟丐专七丕与下丅七() { }
+	private void 丙丞丗丌丟万一世丙() { }
 
-	private void 丟且丑丟七丙上丑丅() { }
+	private void 丟丛东世丒丁七丞丅() { }
 
 }

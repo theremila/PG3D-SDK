@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/TutorialDarkenArmoryInfoScreenModels.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "TutorialDarkenArmoryInfoScreenModels"sv, "internal sealed class TutorialDarkenArmoryInfoScreenModels : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "field"sv, "万三丌丐丂丗丗丅东"sv, "private float 万三丌丐丂丗丗丅东; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "field"sv, "丗东丐丛三丆三丐丐"sv, "private ArmoryInfoScreenController 丗东丐丛三丆三丐丐; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "field"sv, "丌三且丌丞且丗万七"sv, "private float 丌三且丌丞且丗万七; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "field"sv, "且丅业丌不丞世丝丕"sv, "private ArmoryInfoScreenController 且丅业丌不丞世丝丕; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "method"sv, "TutorialDarkenArmoryInfoScreenModels"sv, "public TutorialDarkenArmoryInfoScreenModels() { }"sv, ""sv, 8, -1},
     {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 10, -1},
     {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "method"sv, "丑丂丙专且丆且丅丆"sv, "internal void 丑丂丙专且丆且丅丆(float 丘丑东丛丒丘丗东丘) { }"sv, ""sv, 16, -1},
-    {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "method"sv, "世业七丟丙下三丑丂"sv, "private void 世业七丟丙下三丑丂() { }"sv, ""sv, 18, -1},
+    {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "method"sv, "丂丐丄丒丌丆丒与东"sv, "private void 丂丐丄丒丌丆丒与东() { }"sv, ""sv, 16, -1},
+    {"PGCompany.TutorialDarkenArmoryInfoScreenModels"sv, "method"sv, "丘丝七不且丛丟丄丄"sv, "internal void 丘丝七不且丛丟丄丄(float 丆丟丌不丐丁丌业丗) { }"sv, ""sv, 18, -1},
 }};
 }

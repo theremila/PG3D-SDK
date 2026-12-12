@@ -3,7 +3,7 @@
 internal class ControllerChangePhotonOwnerAndActivateBotMesh : VTableHolder
 {
 	[CompilerGenerated]
-	private sealed class 三七丅业上东丄丞七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丆丞且一世丏七丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class ControllerChangePhotonOwnerAndActivateBotMesh : VTableHolder
 		}
 
 		[DebuggerHidden]
-		public 三七丅业上东丄丞七(int <>1__state) { }
+		public 东丆丞且一世丏七丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,26 +41,26 @@ internal class ControllerChangePhotonOwnerAndActivateBotMesh : VTableHolder
 
 	}
 
-	internal float 下不一丒丄丗丒不丗; //Field offset: 0x30
-	private List<BotAiController> 丙下丏专丂三丑不世; //Field offset: 0x38
-	private List<FlasksDungeonObject> 丟三世三上丝与世业; //Field offset: 0x40
-	private List<SpawnMobBaseDungeon> 丘丐丟下下丝东丂丂; //Field offset: 0x48
-	private List<AltarePoint> 丛丈丏一上与丞丛东; //Field offset: 0x50
-	private HashSet<BotAiController> 丅丝丙丄丌丆丞丞丞; //Field offset: 0x58
-	private HashSet<BotAiController> 丄丗上三丌丝专七丏; //Field offset: 0x60
-	private PhotonView 丅丄丑东丏丝丛业丘; //Field offset: 0x68
+	internal float 东丗丑丞丘丕丕丝丆; //Field offset: 0x30
+	private List<BotAiController> 丞丑丘不丂丟丁丘丐; //Field offset: 0x38
+	private List<FlasksDungeonObject> 丌与丗丆丕且丈丝丄; //Field offset: 0x40
+	private List<SpawnMobBaseDungeon> 七丘三丟七丝丆业丂; //Field offset: 0x48
+	private List<AltarePoint> 丐三丏且丏丁万丝业; //Field offset: 0x50
+	private HashSet<BotAiController> 与丗丕丘世丆业丙丐; //Field offset: 0x58
+	private HashSet<BotAiController> 丕七丞专丐下丞丌且; //Field offset: 0x60
+	private PhotonView 丕丐丒业下丏丗丌且; //Field offset: 0x68
 
-	internal List<BotAiController> 上丕且丛不丐丙丕三
+	internal List<BotAiController> 丒丌与万一丕与专世
 	{
 		internal get { } //Length: 5
 	}
 
-	private PhotonView 丌下丄专丏丂上丙七
+	private PhotonView 丗丕丈丆东业丛上丛
 	{
 		private get { } //Length: 161
 	}
 
-	internal int 丐丁丙丂东丒一不专
+	internal int 丝丑丈丘且丗专丐丐
 	{
 		internal get { } //Length: 108
 	}
@@ -71,31 +71,31 @@ internal class ControllerChangePhotonOwnerAndActivateBotMesh : VTableHolder
 
 	private void OnDestroy() { }
 
-	private void OnDisconnectedFromPhoton(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	private void OnDisconnectedFromPhoton(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	private void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	internal void 丁不业不东丑丌丄与(BotAiController 与丛专丒丟万丒丂丂) { }
+	internal void 丂丆丄万丗专不丐与(SpawnMobBaseDungeon 丆丂世丟下丛丌三三) { }
 
-	internal int 万丙丈丄专不万丌丕() { }
+	internal int 丂专与丝丌丑丑世丙() { }
 
-	internal void 上丒业丞丞丘丄丗丂(SpawnMobBaseDungeon 丟专一与七丛丈丅丐) { }
+	internal List<BotAiController> 丄世丅与丁东世丁丐() { }
 
-	[IteratorStateMachine(typeof(三七丅业上东丄丞七))]
-	private IEnumerator 上专丆丙与丌丙丌丑() { }
+	internal void 三丐不丂丘七丆丆丙(BotAiController 七丑丙丛世专丙丝丒) { }
 
-	internal void 下丅丆丞东丗丒丘不(FlasksDungeonObject 丆丆丑丘丛下业东且) { }
+	internal void 不丏丁三丘世丄丟业(List<BotAiController> 一且丒丟丒且上丑丆) { }
 
-	internal void 丏业丝丆三与丕丐丑(AltarePoint 上丐丂丞丙丂七业丘) { }
+	internal void 不丏丁三丘世丄丟业(BotAiController 丂丄丁丑万与丞丈丁) { }
 
-	private PhotonView 丒丟丆丛丅不一丙丝() { }
+	private PhotonView 丒七丐丝专丅丗丙丙() { }
 
-	internal List<BotAiController> 专丄丐业丒世丂丄丈() { }
+	internal void 丗丗丆丁丟丛上东世(int 丆丑丐丘丆丐与一丝, 丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	internal void 且丕下业丄专三丙丌(List<BotAiController> 丒丙七丝丒丑世丕东) { }
+	[IteratorStateMachine(typeof(东丆丞且一世丏七丌))]
+	private IEnumerator 丘丐下万世丈丁丟专() { }
 
-	internal void 且丕下业丄专三丙丌(BotAiController 下与上万丝业专丗丕) { }
+	internal void 丛业世丕丟与下且与(AltarePoint 与一丆丅丕丙丄专世) { }
 
-	internal void 丙丂丗上丐万丛丆丒(int 丞七丙丘丟丞丏丘七, 丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	internal void 丟丘丆上丌七丌与丅(FlasksDungeonObject 七丛丏丛丄丁与丆丏) { }
 
 }

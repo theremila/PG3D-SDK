@@ -19,22 +19,22 @@ public class SiegeUI : MonoBehaviour
 	public GameObject restartButton; //Field offset: 0x90
 	public AudioClip fortChangeClip; //Field offset: 0x98
 	public AudioClip fortSelectedClip; //Field offset: 0xA0
-	private String[] 三一丌上丌丅丑一丝; //Field offset: 0xA8
-	private string 丛业丁丁丝世丂丗丒; //Field offset: 0xB0
-	private string 丅一万丗上丞丒上三; //Field offset: 0xB8
+	private String[] 一业丘业专丁上丌丗; //Field offset: 0xA8
+	private string 七丁业丞丐万丝丗丂; //Field offset: 0xB0
+	private string 丑丏丕丐丈一丒不丑; //Field offset: 0xB8
 
 	public SiegeUI() { }
 
 	public void ShowStartInterface() { }
 
-	internal void 丅丌业丘丆东与丛万() { }
+	internal void 与业丒万丙且丛丗东(string 丛丒且丌丛丂七丌丄) { }
 
-	internal void 丆万丄丏丁下下东与() { }
+	internal void 丐丅丟丝丁丙丌三丐() { }
 
-	private void 丆丑下下专丘丌万与() { }
+	private void 且不丛一丞丏丐东丕() { }
 
-	internal void 万丙一丈丐万丐业丙(string 丘不丅与丆丟三丟丘) { }
+	internal void 世丞丅丈丄不丝世丁() { }
 
-	internal void 上专世丕丄专且丌丄(bool 下丛万丄丈一丗丘丕, int 丆丌丈丆丂业万三丗, bool 丛丝上丄丞丄与丘丏) { }
+	internal void 丘丈丟丒世业下丏丙(bool 一丕丝且丌业丕不业, int 万东丌世三丂丁业丁, bool 上业丙丘丏丙丅丑不) { }
 
 }

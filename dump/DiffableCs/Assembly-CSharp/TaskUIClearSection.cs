@@ -3,7 +3,7 @@
 internal class TaskUIClearSection : TaskUIImposterModeAbstract
 {
 	[CompilerGenerated]
-	private sealed class 万下东丌下丅丛上且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅不丅丛世丐丅专七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class TaskUIClearSection : TaskUIImposterModeAbstract
 		}
 
 		[DebuggerHidden]
-		public 万下东丌下丅丛上且(int <>1__state) { }
+		public 丅不丅丛世丐丅专七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -48,17 +48,17 @@ internal class TaskUIClearSection : TaskUIImposterModeAbstract
 	public AnimationClip shakeAnim; //Field offset: 0x90
 	public AnimationClip trashDrop; //Field offset: 0x98
 	public AnimationClip idleAnim; //Field offset: 0xA0
-	private Coroutine 专丟丞丈上丗七丝丁; //Field offset: 0xA8
+	private Coroutine 丕专专丛不不东丕丝; //Field offset: 0xA8
 
 	public TaskUIClearSection() { }
 
 	private void Update() { }
 
-	protected virtual void 丑万丙丈与丒丆丘七() { }
+	protected virtual void 一丅世丏丛丆丌丈且() { }
 
-	protected virtual void 丕丙七万丛业丑万万() { }
+	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
 
-	[IteratorStateMachine(typeof(万下东丌下丅丛上且))]
-	private IEnumerator 丙丌上丆丛丅三丟东() { }
+	[IteratorStateMachine(typeof(丅不丅丛世丐丅专七))]
+	private IEnumerator 专丐专三丝七丑不与() { }
 
 }

@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyBundle
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyBundleRewardData"sv, "public class LobbyBundleRewardData"sv, ""sv, 3, -1},
     {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "BundleId"sv, "public string BundleId; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
-    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "CoinsRewardBase"sv, "internal 丁丕三丟业丟七专不 CoinsRewardBase; //Field offset: 0x18"sv, ""sv, 7, 24},
-    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "GemsRewardBase"sv, "internal 丁丕三丟业丟七专不 GemsRewardBase; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "CoinsRewardBase"sv, "internal 丑丑丗丂丝丗丕三专 CoinsRewardBase; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "GemsRewardBase"sv, "internal 丑丑丗丂丝丗丕三专 GemsRewardBase; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "ItemsIds"sv, "public List<String> ItemsIds; //Field offset: 0x28"sv, "[SerializeField]"sv, 10, 40},
-    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "Real"sv, "internal 七丈丂专丐丒丄专东 Real; //Field offset: 0x30"sv, ""sv, 11, 48},
+    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "Real"sv, "internal 丘丒七万丁丅下且丆 Real; //Field offset: 0x30"sv, ""sv, 11, 48},
     {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "WeaponPrefabNames"sv, "public List<String> WeaponPrefabNames; //Field offset: 0x38"sv, "[SerializeField]"sv, 13, 56},
     {"Rilisoft.LobbyBundleRewardData"sv, "method"sv, "LobbyBundleRewardData"sv, "public LobbyBundleRewardData() { }"sv, ""sv, 15, -1},
 }};

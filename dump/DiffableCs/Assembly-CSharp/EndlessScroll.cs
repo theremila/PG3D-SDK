@@ -2,37 +2,37 @@
 
 public class EndlessScroll : MonoBehaviour
 {
+	internal sealed class 丂丆丌下丐与丙丒专 : MulticastDelegate
+	{
+
+		public 丂丆丌下丐与丙丒专(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(EndlessScrollCell 丗丞丏与万业丘专业, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override bool EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override bool Invoke(EndlessScrollCell 丗丞丏与万业丘专业) { }
+
+	}
+
 	[CompilerGenerated]
-	private sealed class 不丅丁丒丁丘不下与
+	private sealed class 丒万丁丐三万七丒丌
 	{
 		public int index; //Field offset: 0x10
 		public EndlessScroll <>4__this; //Field offset: 0x18
 
-		public 不丅丁丒丁丘不下与() { }
+		public 丒万丁丐三万七丒丌() { }
 
-		internal bool 丁世丈丘万丙丏丟东(EndlessScrollCell x) { }
+		internal bool 七下丅丕业丑丈与丗(EndlessScrollCell x) { }
 
-		internal bool 丗丅丐丘丕丘丌丝丝(EndlessScrollCell x) { }
-
-	}
-
-	internal sealed class 东专丒丑上丂三三上 : MulticastDelegate
-	{
-
-		public 东专丒丑上丂三三上(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(EndlessScrollCell 丐下丝丁丁丏丆万丁, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override bool EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override bool Invoke(EndlessScrollCell 丐下丝丁丁丏丆万丁) { }
+		internal bool 与丛丞丄丝世丅上世(EndlessScrollCell x) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action<EndlessScrollCell> 丈丅东世业丗丙丒不; //Field offset: 0x20
+	private Action<EndlessScrollCell> 丞一丏丒世一七丕丑; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<Int32> 丆丕丘丕丌丆丂专七; //Field offset: 0x28
+	private Action<Int32> 东丟下一丙丆丞丂丌; //Field offset: 0x28
 	public MiniPoolMonoBehaviour miniPool; //Field offset: 0x30
 	public EndlessScrollBar endlessScrollBar; //Field offset: 0x38
 	public EndlessScrollCell cellExample; //Field offset: 0x40
@@ -45,16 +45,16 @@ public class EndlessScroll : MonoBehaviour
 	public float scrollOnLastRowValue; //Field offset: 0x70
 	public float boundsOffsetFactor; //Field offset: 0x74
 	public int additionalRows; //Field offset: 0x78
-	private int 不丈上丗东丏一三丐; //Field offset: 0x7C
-	private int 丁丒丂丞万世下丄世; //Field offset: 0x80
-	private int 丞专丗丝上丞七三丗; //Field offset: 0x84
-	private int 丈丙丌丝丗与丄丌丐; //Field offset: 0x88
+	private int 丅且丗丞丅丈东丕丈; //Field offset: 0x7C
+	private int 业上丆丂丈丞丄丂东; //Field offset: 0x80
+	private int 丅丛丑丛世丄一七丟; //Field offset: 0x84
+	private int 专且丌丟丞丗丂丘丒; //Field offset: 0x88
 	public List<EndlessScrollCell> cellsList; //Field offset: 0x90
 	public Dictionary<Transform, EndlessScrollCell> cellsDictinary; //Field offset: 0x98
-	private int 与丗丕一一丆丕七三; //Field offset: 0xA0
-	public 东专丒丑上丂三三上 canSelectDelegate; //Field offset: 0xA8
+	private int 丏丒丘丑丕丈丟业丞; //Field offset: 0xA0
+	public 丂丆丌下丐与丙丒专 canSelectDelegate; //Field offset: 0xA8
 
-	public event Action<Int32> 丆丕丘丕丌丆丂专七
+	public event Action<Int32> 东丟下一丙丆丞丂丌
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -62,7 +62,7 @@ public class EndlessScroll : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public event Action<EndlessScrollCell> 丈丅东世业丗丙丒不
+	public event Action<EndlessScrollCell> 丞一丏丒世一七丕丑
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -70,22 +70,22 @@ public class EndlessScroll : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public int 丈丙一丐上七上丛丐
+	public int 丄丅丅不一丘丌丑丄
+	{
+		 get { } //Length: 7
+	}
+
+	public int 世七不丝与丟丈东丛
 	{
 		 get { } //Length: 171
 	}
 
-	public int 丕丙丞丄世丈丘丟丄
+	public int 东丁丐东七专与丒丛
 	{
 		 get { } //Length: 7
 	}
 
-	public int 丙七丟丈专丕且丂且
-	{
-		 get { } //Length: 7
-	}
-
-	public int 东丙丛丟丞丘一丛业
+	public int 丝东三丏三七丄与丅
 	{
 		 get { } //Length: 7
 	}
@@ -93,10 +93,10 @@ public class EndlessScroll : MonoBehaviour
 	public EndlessScroll() { }
 
 	[CompilerGenerated]
-	public void add_onSelectCell(Action<Int32> 丞丟丟上七丗不下丐) { }
+	public void add_onSelectCell(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onUpdateCell(Action<EndlessScrollCell> 丞丟丟上七丗不下丐) { }
+	public void add_onUpdateCell(Action<EndlessScrollCell> 丞丟丙丅下万丒丙七) { }
 
 	public void Clear() { }
 
@@ -112,19 +112,19 @@ public class EndlessScroll : MonoBehaviour
 
 	public int GetSelectedIndex() { }
 
-	public void Init(int 丏与丘丞专万一不丌, int 七丅丐三丙七丗丐丅 = 0, bool 丗东丐上一上丐丗丙 = true) { }
+	public void Init(int 丕丈丑丄丂丐丑上丏, int 丁丞七丆丙丈且一万 = 0, bool 丌丛且丄东丟丐丌东 = true) { }
 
 	[CompilerGenerated]
-	public void remove_onSelectCell(Action<Int32> 丞丟丟上七丗不下丐) { }
+	public void remove_onSelectCell(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onUpdateCell(Action<EndlessScrollCell> 丞丟丟上七丗不下丐) { }
+	public void remove_onUpdateCell(Action<EndlessScrollCell> 丞丟丙丅下万丒丙七) { }
 
-	public void SetBounds(float 丐万东且不上上下丆) { }
+	public void SetBounds(float 丝丞丄丄业丟丌丁一) { }
 
-	public void SetSelected(int 丏丛七专三丕丆世一) { }
+	public void SetSelected(int 东三丑丗丟丟丑丘与) { }
 
-	public void ToCell(int 丏丛七专三丕丆世一) { }
+	public void ToCell(int 东三丑丗丟丟丑丘与) { }
 
 	public void ToEnd() { }
 
@@ -132,33 +132,33 @@ public class EndlessScroll : MonoBehaviour
 
 	public void UpdateCells() { }
 
-	private void 丂万丌丒三丐业世与(EndlessScrollCell 丐下丝丁丁丏丆万丁) { }
+	internal void 丂世丕七丆丞东与上() { }
 
-	private int 七三丅丆专丆丗世丑(bool 丄丒丒丂丙丗一东丆) { }
+	private int 三丒丕丑丗七丆上丏(bool 丌下丕专丆一丂丒丘) { }
 
-	private void 丅丒东丛下一七丅下(int 七丅丐三丙七丗丐丅 = 0, bool 一业万上丝丟三东下 = true) { }
+	private int 三且三丁丙丈上丗丝(int 东三丑丗丟丟丑丘与) { }
 
-	private void 万丘丟一且下丄一七() { }
+	private void 下丒丝下丛丄世且东() { }
 
-	private void 万业丑上丘丕丘丝业(int 万业丝不丈且丒三与, int 丌专丄丏丄丝丁丐七) { }
+	private EndlessScrollCell 与丅七丝上丄万丌丘() { }
 
 	[CompilerGenerated]
-	private bool 三丏东丂丘业丘丅七(EndlessScrollCell 丈丞丗丞丞丂世丆丒) { }
+	private bool 与丆丆七丈丈丙且专(EndlessScrollCell 丛丟丆丅丆丞丟丗丁) { }
 
-	private void 丑东丅丟丐丑专不丆(UIPanel 三丄上丁丛七丝丄丛) { }
+	private void 丏丘丞丗与七七下丟(UIPanel 与丛丆丌与丞丂丗丐) { }
 
-	private int 丒一东丒下世丈东丑(int 丏丛七专三丕丆世一) { }
+	private void 丐与丄七业万万丄丞(EndlessScrollCell 丗丞丏与万业丘专业, int 丌与下丁丛三丒业一) { }
 
-	private int 丒丅专丌不业丝丂丆(int 丏丛七专三丕丆世一) { }
+	private int 丒丁丁丁丂七丘丞万(int 东三丑丗丟丟丑丘与) { }
 
-	private void 丒与与丌三世与丞七() { }
+	private void 世七且丈万下东丐丟(int 丁丞七丆丙丈且一万 = 0, bool 七与且丆专丗东下且 = true) { }
 
-	private void 丒世丕丑丄丄万丐丅(EndlessScrollCell 丐下丝丁丁丏丆万丁) { }
+	private void 业万不丁世丟下丕东(EndlessScrollCell 丗丞丏与万业丘专业) { }
 
-	private void 业丐丗丄业且丛七丒(EndlessScrollCell 丐下丝丁丁丏丆万丁, int 专上不丞丕丝丄丄不) { }
+	private void 东一丟丆丌丒七丅丕(EndlessScrollCell 丗丞丏与万业丘专业) { }
 
-	private EndlessScrollCell 业丛与丅七上东下世() { }
+	private void 丟丒丈丁七丞万丁万(int 丕东丙丑丅业丄且不, int 丒丝一专与七丛且丝) { }
 
-	internal void 丝业丝丘三丗丏丂一() { }
+	private void 丟世业七丒丌丙不丕() { }
 
 }

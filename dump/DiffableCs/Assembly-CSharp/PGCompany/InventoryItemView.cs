@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<丆东丛万七一丗与七>
+internal class InventoryItemView : MonoBehaviour, 丕世丆丐万丆三业丒<丟七世丄一世一丘上>
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,118 +12,118 @@ internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 
 		public <>c() { }
 
-		internal void 丌世丏丕七丏丌不丒(UISprite x) { }
+		internal void 丂丁上专丆丆东东三(UISprite x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丘上丙丑且下丆一
+	private sealed class 丁三七万丘丂丌下七
 	{
-		public 且丑一丄丄丁丌丆丕 module; //Field offset: 0x10
+		public 七丆丅东丟丅丛丈丒 lootBoxItem; //Field offset: 0x10
 
-		public 丂丘上丙丑且下丆一() { }
+		public 丁三七万丘丂丌下七() { }
 
-		internal bool 丌专专不三上丐三与(丆东丛万七一丗与七 x) { }
+		internal void 世业下丄丐丙丝丗丗(UILabel x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丅专丗且业下丄丑
+	private sealed class 丂丟丛与丅丅一且丝
 	{
-		public string text; //Field offset: 0x10
+		public 丞丙丄不东丘下丕丆 module; //Field offset: 0x10
 
-		public 上丅专丗且业下丄丑() { }
+		public 丂丟丛与丅丅一且丝() { }
 
-		internal void 丐东丆业且东上丞丞(UILabel x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下世万丌一丈丒丗丒
-	{
-		public OfferItem offerItem; //Field offset: 0x10
-
-		public 下世万丌一丈丒丗丒() { }
-
-		internal void 世丐丘一七一丌丛丟(UILabel x) { }
+		internal bool 丙丆丒丈丌不丝丗下(丟七世丄一世一丘上 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丄丞丙七一丞丂丝
+	private sealed class 丐丑丛业丑且丐七丟
 	{
 		public string textCount; //Field offset: 0x10
 
-		public 丗丄丞丙七一丞丂丝() { }
+		public 丐丑丛业丑且丐七丟() { }
 
-		internal void 三东丛丕丟且七万丈(UILabel x) { }
+		internal void 丂万丟丕丐东丝丘丘(UILabel x) { }
 
-		internal void 丟丗丂丁丛丝丟丌东(UILabel x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 世丁丌丝丂七丒丐下
-	{
-		public string textCount; //Field offset: 0x10
-
-		public 世丁丌丝丂七丒丐下() { }
-
-		internal void 丙下一专丈上丕丕下(UILabel x) { }
+		internal void 上丒与丐丆下丄东一(UILabel x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丝七七丝世丛东一
-	{
-		public 丁丏丙丑万丌丑三七 lootBoxItem; //Field offset: 0x10
-
-		public 世丝七七丝世丛东一() { }
-
-		internal void 七丝世万丙丒丗上丞(UILabel x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘万丅上下丙一专世
-	{
-		public 且丑一丄丄丁丌丆丕 inventoryItem; //Field offset: 0x10
-		public InventoryItemView <>4__this; //Field offset: 0x18
-
-		public 丘万丅上下丙一专世() { }
-
-		internal void 一一与专丑丞专丞下(UILabel x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘丐丟丄丆万丑丈丅
+	private sealed class 丑丈丄丐丒丕丙且丒
 	{
 		public InventoryItemView <>4__this; //Field offset: 0x10
 		public UIBasicSprite target; //Field offset: 0x18
-		public 丆东丛万七一丗与七 context; //Field offset: 0x20
+		public 丟七世丄一世一丘上 context; //Field offset: 0x20
 
-		public 丘丐丟丄丆万丑丈丅() { }
+		public 丑丈丄丐丒丕丙且丒() { }
 
-		internal void 东丄万丘丐丄丌丑丙(Texture texture) { }
+		internal void 丌丐且下丛丏且一丛(Texture texture) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙专丕东丐丝世丑丅
+	private sealed class 丑丏专丁丛丈丕一万
+	{
+		public string textCount; //Field offset: 0x10
+
+		public 丑丏专丁丛丈丕一万() { }
+
+		internal void 丁丁丛丑三七七丞业(UILabel x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丕不下世上丆七丗丆
+	{
+		public string text; //Field offset: 0x10
+
+		public 丕不下世上丆七丗丆() { }
+
+		internal void 丄丐丟丙丂丁丁下丈(UILabel x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 世丙七专丙丗丗丙丆
+	{
+		public OfferItem offerItem; //Field offset: 0x10
+
+		public 世丙七专丙丗丗丙丆() { }
+
+		internal void 丁专七上丛不上丌万(UILabel x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙一丟丄丕万丒且万
+	{
+		public 丞丙丄不东丘下丕丆 inventoryItem; //Field offset: 0x10
+		public InventoryItemView <>4__this; //Field offset: 0x18
+
+		public 丙一丟丄丕万丒且万() { }
+
+		internal void 丒一一业丛三丑丆东(UILabel x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 业丈丒丏且丅与与东
 	{
 		public string name; //Field offset: 0x10
 
-		public 丙专丕东丐丝世丑丅() { }
+		public 业丈丒丏且丅与与东() { }
 
-		internal void 一丂丐丝业丛业丄丁(UILabel x) { }
+		internal void 与丗且丆东丈丏下三(UILabel x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<InventoryItemView> 丕世丐丁丟丛东丙不; //Field offset: 0x0
+	private static Action<InventoryItemView> 东东丙东一丛世丗丝; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<InventoryItemView> 丐丏丞丟丐丆丁世丙; //Field offset: 0x20
+	private Action<InventoryItemView> 下与丗专与丏丂不下; //Field offset: 0x20
 	[Header("common")]
 	public UIWidget Widget; //Field offset: 0x28
 	[SerializeField]
@@ -253,7 +253,7 @@ internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 	private ItemCoolnessView itemCoolnessView; //Field offset: 0x200
 	[SerializeField]
 	internal RewardParticlesSource rewardParticlesSource; //Field offset: 0x208
-	private List<ItemViewComponent> 不丄丞丁一丆丂不丌; //Field offset: 0x210
+	private List<ItemViewComponent> 丐丅丗丌丂丏东上专; //Field offset: 0x210
 	[SerializeField]
 	internal SimpleTweenePlayer simpleTweenePlayer; //Field offset: 0x218
 	[Header("pet")]
@@ -272,18 +272,18 @@ internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 	[SerializeField]
 	private string _oneLabelPriceText; //Field offset: 0x248
 	[CompilerGenerated]
-	private 丆东丛万七一丗与七 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x250
+	private 丟七世丄一世一丘上 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x250
 	[CompilerGenerated]
-	private 丂七丙丟丛东丄丑丑 <丆世专丞不丗上丞万>k__BackingField; //Field offset: 0x258
+	private 上丕丂业丈丐七丆上 <七与万丛业丑专丛丞>k__BackingField; //Field offset: 0x258
 	[CompilerGenerated]
-	private int <丙且万丕丘丐丆上丛>k__BackingField; //Field offset: 0x298
+	private int <丐不丘丅丙丕丁丑三>k__BackingField; //Field offset: 0x298
 	[CompilerGenerated]
-	private ItemRarity <丂丟丞七万业丟丛丁>k__BackingField; //Field offset: 0x29C
+	private ItemRarity <下丑东东丁丞丛丙丞>k__BackingField; //Field offset: 0x29C
 	[CompilerGenerated]
-	private bool <丗不丟世丐丅与丆丆>k__BackingField; //Field offset: 0x2A0
-	private List<UISprite> 丙下三丐丁丘丂丆丆; //Field offset: 0x2A8
+	private bool <三丈与丟丒不丈丏专>k__BackingField; //Field offset: 0x2A0
+	private List<UISprite> 专丞丑丁丁丅不万且; //Field offset: 0x2A8
 
-	internal event Action<InventoryItemView> 丐丏丞丟丐丆丁世丙
+	internal event Action<InventoryItemView> 下与丗专与丏丂不下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -291,7 +291,7 @@ internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 		internal remove { } //Length: 172
 	}
 
-	internal static event Action<InventoryItemView> 丕世丐丁丟丛东丙不
+	internal static event Action<InventoryItemView> 东东丙东一丛世丗丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -299,20 +299,12 @@ internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 		internal remove { } //Length: 215
 	}
 
-	public private 丂七丙丟丛东丄丑丑 丂七丙丟丛东丄丑丑
+	internal WidgetLayout 七丛世上丞丐丌上不
 	{
-		[CompilerGenerated]
-		 get { } //Length: 47
-		[CompilerGenerated]
-		private set { } //Length: 57
+		internal get { } //Length: 8
 	}
 
-	internal UIBasicSprite 丆下丐丗不丑丂丆丆
-	{
-		internal get { } //Length: 5
-	}
-
-	internal int 丌丕丌丗下万上万业
+	internal int 丄与丕东丝且上丞不
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -320,43 +312,7 @@ internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 		private set { } //Length: 7
 	}
 
-	public List<UILabel> 不一丗万丟万丐下业
-	{
-		 get { } //Length: 5
-	}
-
-	public private override 丆东丛万七一丗与七 与丐七与下丞丘丘丐
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 19
-	}
-
-	internal WidgetLayout 丕三丘东不丝丌丞丐
-	{
-		internal get { } //Length: 8
-	}
-
-	internal UIBasicSprite 世丟东丗三丐丄三丛
-	{
-		internal get { } //Length: 5
-	}
-
-	internal bool 丘与业与丌丁丛丟东
-	{
-		internal get { } //Length: 8
-	}
-
-	internal ItemRarity 东丂丄丗下丞丄下丗
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 7
-		[CompilerGenerated]
-		private set { } //Length: 7
-	}
-
-	internal bool 丟丘下业不一业世万
+	internal bool 万七丝丄万丙七丗丗
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -364,13 +320,57 @@ internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 		internal set { } //Length: 7
 	}
 
+	public private 上丕丂业丈丐七丆上 上丕丂业丈丐七丆上
+	{
+		[CompilerGenerated]
+		 get { } //Length: 47
+		[CompilerGenerated]
+		private set { } //Length: 57
+	}
+
+	internal bool 下丁七丕世丈与丗丝
+	{
+		internal get { } //Length: 8
+	}
+
+	internal UIBasicSprite 丌丕丅丄且丙下且一
+	{
+		internal get { } //Length: 5
+	}
+
+	internal UIBasicSprite 丒且丏丑七丂丒丗丐
+	{
+		internal get { } //Length: 5
+	}
+
+	internal ItemRarity 东一且不丕丝丄丌专
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 7
+		[CompilerGenerated]
+		private set { } //Length: 7
+	}
+
+	public private override 丟七世丄一世一丘上 东三丕东丟万世专丆
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 19
+	}
+
+	public List<UILabel> 丞与七三七上东与丁
+	{
+		 get { } //Length: 5
+	}
+
 	public InventoryItemView() { }
 
 	[CompilerGenerated]
-	public override 丆东丛万七一丗与七 get_Context() { }
+	public override 丟七世丄一世一丘上 get_Context() { }
 
 	[CompilerGenerated]
-	public 丂七丙丟丛东丄丑丑 get_ItemParams() { }
+	public 上丕丂业丈丐七丆上 get_ItemParams() { }
 
 	public List<UILabel> get_NameLabels() { }
 
@@ -380,112 +380,112 @@ internal class InventoryItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 
 	private void OnEnable() { }
 
-	public void Setup(OfferItem 七丙丑且三业丙业丁) { }
+	public void Setup(OfferItem 丏丅丙丐丐丗业上丐) { }
 
-	public void Setup(丌专丅下丅丄业丞丄 丁与丆丞且丄七下与) { }
+	public override void Setup(丟七世丄一世一丘上 丁丝七丟丅丑丁丛丌) { }
 
-	public void Setup(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	public void Setup(不丟丄三丞丑丛丏丘 三丕丝丈丞丟丞丂与) { }
 
-	public void Setup(丆东丛万七一丗与七 世丅丐丆丘业丂丒丂, 丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	public void Setup(丁东七丁七丘丌三丛 丁丝七丟丅丑丁丛丌) { }
 
-	public void Setup(丁丁专丙丐东与丛丅 丌世丏一世丁不丏丐) { }
+	public void Setup(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	public override void Setup(丆东丛万七一丗与七 丁与丆丞且丄七下与) { }
+	public void Setup(丟七世丄一世一丘上 万丙且丕丑丛丕下下, 上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 	public void U_ShowItemInfo() { }
 
-	private void 一万七一丑三丂丏与() { }
+	[CompilerGenerated]
+	internal int 一上丕丙丏丅七世丟() { }
 
-	internal void 一下丑丈与下丂丛东(ItemRarity 丟不世丕丗七丟丘丕) { }
-
-	private void 一丒丐丟丟丆丅丑下(ItemRarity 丟不世丕丗七丟丘丕) { }
+	private void 一专丟丝上世专业万(丂丕丌丞丏一专丂上 丛世万世丅不丝三上) { }
 
 	[CompilerGenerated]
-	internal void 一丒丟丛丞丈丛一丅(Action<InventoryItemView> 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }
+
+	private void 丁丞丅丞丗与丙丟丆(ItemRarity 下丐丆且丆与丝丁上) { }
+
+	private void 丂三且不业丝一丗且(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+
+	private string 丂丐丒专专丛不东丐(bool 丁世丙业丁丛与世丅) { }
+
+	private void 丂丝丕丐丐万丙丘丝(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+
+	internal bool 七万丂丁万上丘丙下() { }
 
 	[CompilerGenerated]
-	private void 丁上不业丑上丗丆万(int 丞丟丟上七丗不下丐) { }
+	internal bool 七专丂三与丗丝丄与() { }
+
+	private void 丄上丘世丑不与丐丝() { }
+
+	internal static Texture 丄丟丅东丈世万丑丌(ItemRarity 丒且与丛丝丈一丐丛) { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(丆东丛万七一丗与七 丞丟丟上七丗不下丐) { }
+	private void 丅上丝一丝丛丁不不(UILabel 丛丟丆丅丆丞丟丗丁) { }
 
 	[CompilerGenerated]
-	internal static void 七三丑丌上丘丈丆丐(Action<InventoryItemView> 丞丟丟上七丗不下丐) { }
-
-	internal UIBasicSprite 丄丆丕下丆丌业丝丏() { }
+	internal void 丅东丏七丈丘世丙丐(Action<InventoryItemView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal int 丄丘专东一丝丞丙丞() { }
+	internal static void 丆丌上丞丑万丄专丐(Action<InventoryItemView> 丞丟丙丅下万丒丙七) { }
 
-	private void 丅三丝世万一东与丄(int 且丌丑丟丟一世不丙, int 万丅三且丏丗丘业与) { }
-
-	private void 丅丒丞丌万万业丏丝() { }
+	private bool 三七丕且丐丞东丅丟(丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
 
 	[CompilerGenerated]
-	internal ItemRarity 丆丕丞且专丈上丂丞() { }
+	internal void 下且三丝丗业万东丒(bool 丞丟丙丅下万丒丙七) { }
+
+	private void 丌丕专丈一一业丆丕() { }
 
 	[CompilerGenerated]
-	private void 三丏七丝一丁丕丈与(UILabel 丈丞丗丞丞丂世丆丒) { }
+	internal ItemRarity 不三与且丌专丕丐业() { }
 
-	internal UIBasicSprite 上丁丝三丗且三下上() { }
+	internal WidgetLayout 不丝丅丗一丆不上上() { }
 
-	private void 丌丆丙三丞上丈丅丄(丕丙丏丏下丘不丝丆 且丂丆上丞丒万丂丂) { }
+	private void 与丄万丌三三不三丐(int 下丛下丗世丘丆三丗, int 专七丆丟丌丅业业且) { }
 
-	private void 丌与丆丝丑丛专一丒(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private void 与专丒丌丛下一上丁(int 丗丟世下不不丂丄丁, int 世丂东上一三丈与不) { }
 
-	[CompilerGenerated]
-	internal void 不一丙丏万丑丞丆丟(bool 丞丟丟上七丗不下丐) { }
+	private void 丏世丟丐七丌世丏万(与丟专丟丑丘丂上丆 丗丏丏丛丈丞东丅万) { }
 
-	private Texture 不丁丙三专一丁丟丐(丆东丛万七一丗与七 丁与丆丞且丄七下与) { }
+	internal UIBasicSprite 丑丁丒专且丐丐三专() { }
 
-	[CompilerGenerated]
-	private void 不丘丒丞丄丐一丝丐(丂七丙丟丛东丄丑丑 丞丟丟上七丗不下丐) { }
-
-	internal WidgetLayout 丏丗丞丝丂丁丞丘三() { }
+	private void 丑世且丘丒丅丐下丄(int 丝三丘丂丛丙专丛丏) { }
 
 	[CompilerGenerated]
-	private void 丐世丂丛一丑丄丝上(UILabel 丈丞丗丞丞丂世丆丒) { }
+	private void 专丆丒上丕且万丄上(UILabel 丛丟丆丅丆丞丟丗丁) { }
 
-	private void 丒丅丁丟丄丂丛业丅(int 不丒下丌丐丘不与东, int 丅上世且丈丂丒丈丏) { }
+	private void 丗丙丗且丑与丌东丞() { }
 
-	private void 专三丌丁上丒丄丕与() { }
-
-	internal static Texture 专业万上丝丟专专不(ItemRarity 丒不一七一世丈下与) { }
-
-	private bool 丕与三丈与丂丅丟专(丆东丛万七一丗与七 上丒丝丌丐与丌三丂) { }
+	internal void 丗业且丐上丆与丟丏(ItemRarity 下丐丆且丆与丝丁上) { }
 
 	[CompilerGenerated]
-	internal static void 世上三丞与丟万上丐(Action<InventoryItemView> 丞丟丟上七丗不下丐) { }
+	private void 且上专三丛丌丗丙丄(上丕丂业丈丐七丆上 丞丟丙丅下万丒丙七) { }
+
+	private void 且丗世丏丗丘业丞丝() { }
+
+	private void 且丛丏专七东丙丄一() { }
+
+	private void 且丟世世世丙三世丞(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 	[CompilerGenerated]
-	private void 世专丞丟丂上丑丝丘(ItemRarity 丞丟丟上七丗不下丐) { }
+	internal static void 丕与三丁七丕丅丄且(Action<InventoryItemView> 丞丟丙丅下万丒丙七) { }
 
-	private void 世丟丗丂丑丕七丆丛(丛专丛丐丒丝丛三一 专丈不丝一专丐丈丑) { }
+	private void 世丟丒一上丛丁丐丐(七丌丆一丒上一丏丕 丞丆东丆与丐丅丑丈) { }
 
-	private string 丘七丗与七丑丗与丈(bool 万丒丛不东丆丒三丐) { }
+	private Texture 丙丑丐丟丆专丝不丛(丟七世丄一世一丘上 丁丝七丟丅丑丁丛丌) { }
 
-	internal bool 丘且世丆丘丒三世丘() { }
+	private void 丙丒丙丗丘不丑且丏() { }
 
-	[CompilerGenerated]
-	internal bool 丘业专丌丗丝东业且() { }
+	private void 丛七丏丁丒丝丗丒丆() { }
 
-	private void 丛丆丈丞丐丅丞万丈(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
-
-	private void 丛丈丈丈丌丈丂丝一(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
-
-	private void 丝丒丅下三专丂丗万() { }
-
-	private void 丝专丗专丒丕丌三丌(int 丘三丘万丐与丐丂丗) { }
-
-	private void 丝专丛丐丌世业一三() { }
-
-	private void 丞业下专丞丄丄世丌() { }
-
-	private void 丞丟丂与与不丙丝丅(业丆一不上丏丌丞丈 专丆丏丄上七丄一上) { }
-
-	private void 丟下丁丈不丌丕专丈() { }
+	internal UIBasicSprite 东三且上丕丞丅东丅() { }
 
 	[CompilerGenerated]
-	internal void 丟丘且丆世丟丛丌丞(Action<InventoryItemView> 丞丟丟上七丗不下丐) { }
+	private void 东丐业业三丕不丁丐(ItemRarity 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 丞且丅下一且丌万不(Action<InventoryItemView> 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	private void 丟丅丞业上业丌且三(int 丞丟丙丅下万丒丙七) { }
 
 }

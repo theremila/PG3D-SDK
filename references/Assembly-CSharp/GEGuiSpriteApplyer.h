@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GEGuiSpriteApplyer.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "GEGuiSpriteApplyer"sv, "public class GEGuiSpriteApplyer : GEGuiApplyer"sv, ""sv, 3, -1},
-    {"GEGuiSpriteApplyer"sv, "class"sv, "七丛专业丗丝一三且"sv, "private sealed class 七丛专业丗丝一三且"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"GEGuiSpriteApplyer.七丛专业丗丝一三且"sv, "field"sv, "newSpriteName"sv, "public string newSpriteName; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"GEGuiSpriteApplyer.七丛专业丗丝一三且"sv, "method"sv, "七丛专业丗丝一三且"sv, "public 七丛专业丗丝一三且() { }"sv, ""sv, 10, -1},
-    {"GEGuiSpriteApplyer.七丛专业丗丝一三且"sv, "method"sv, "丒上丁丐且不丞丑丌"sv, "internal bool 丒上丁丐且不丞丑丌(UISpriteData x) { }"sv, ""sv, 12, -1},
+    {"GEGuiSpriteApplyer"sv, "class"sv, "丆世丂丒东丙丙上丄"sv, "private sealed class 丆世丂丒东丙丙上丄"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"GEGuiSpriteApplyer.丆世丂丒东丙丙上丄"sv, "field"sv, "newSpriteName"sv, "public string newSpriteName; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"GEGuiSpriteApplyer.丆世丂丒东丙丙上丄"sv, "method"sv, "丆世丂丒东丙丙上丄"sv, "public 丆世丂丒东丙丙上丄() { }"sv, ""sv, 10, -1},
+    {"GEGuiSpriteApplyer.丆世丂丒东丙丙上丄"sv, "method"sv, "丐七丒丂丐丘万丌且"sv, "internal bool 丐七丒丂丐丘万丌且(UISpriteData x) { }"sv, ""sv, 12, -1},
     {"GEGuiSpriteApplyer"sv, "field"sv, "ressiver"sv, "private UISprite ressiver; //Field offset: 0x68"sv, "[HideInInspector] [SerializeField]"sv, 18, 104},
-    {"GEGuiSpriteApplyer"sv, "field"sv, "与业下丅丟丒丏一丌"sv, "private string 与业下丅丟丒丏一丌; //Field offset: 0x70"sv, ""sv, 19, 112},
-    {"GEGuiSpriteApplyer"sv, "field"sv, "丗万丆丅丄与丛一丈"sv, "private bool 丗万丆丅丄与丛一丈; //Field offset: 0x78"sv, ""sv, 20, 120},
+    {"GEGuiSpriteApplyer"sv, "field"sv, "不丏一世七一丂丐丁"sv, "private string 不丏一世七一丂丐丁; //Field offset: 0x70"sv, ""sv, 19, 112},
+    {"GEGuiSpriteApplyer"sv, "field"sv, "不丘丂丏丑丅丒丌一"sv, "private bool 不丘丂丏丑丅丒丌一; //Field offset: 0x78"sv, ""sv, 20, 120},
     {"GEGuiSpriteApplyer"sv, "method"sv, "GEGuiSpriteApplyer"sv, "public GEGuiSpriteApplyer() { }"sv, ""sv, 22, -1},
-    {"GEGuiSpriteApplyer"sv, "method"sv, "丄丝丏下丕丅丁丝丝"sv, "internal virtual bool 丄丝丏下丕丅丁丝丝() { }"sv, ""sv, 24, -1},
-    {"GEGuiSpriteApplyer"sv, "method"sv, "丘七丈丁一丝丛丕丐"sv, "internal virtual bool 丘七丈丁一丝丛丕丐() { }"sv, ""sv, 26, -1},
-    {"GEGuiSpriteApplyer"sv, "method"sv, "东不丞东丂不丄不丕"sv, "internal virtual void 东不丞东丂不丄不丕() { }"sv, ""sv, 28, -1},
-    {"GEGuiSpriteApplyer"sv, "method"sv, "东丐丙丘东一丐丆丁"sv, "internal string 东丐丙丘东一丐丆丁(string 上三丗业丟上丆三丌) { }"sv, ""sv, 30, -1},
+    {"GEGuiSpriteApplyer"sv, "method"sv, "丆且丐丑丛丙丏丏专"sv, "internal string 丆且丐丑丛丙丏丏专(string 丙丝不一且一七下丈) { }"sv, ""sv, 24, -1},
+    {"GEGuiSpriteApplyer"sv, "method"sv, "丗丆丅且不下东丛丞"sv, "internal virtual bool 丗丆丅且不下东丛丞() { }"sv, ""sv, 26, -1},
+    {"GEGuiSpriteApplyer"sv, "method"sv, "世且不丕丟万世丐三"sv, "internal virtual bool 世且不丕丟万世丐三() { }"sv, ""sv, 28, -1},
+    {"GEGuiSpriteApplyer"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "internal virtual void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 30, -1},
 }};
 }

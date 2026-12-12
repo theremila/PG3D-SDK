@@ -2,10 +2,10 @@
 
 internal sealed class MyMobsCurrentAiState : CurrentAiState
 {
-	internal bool 下世丅丄丈丞三丅丒; //Field offset: 0x60
+	internal bool 丂万七丅丒丆下丄丙; //Field offset: 0x60
 
 	public MyMobsCurrentAiState() { }
 
-	internal virtual 丈东丁三与丕丘三丅 丛丄一世丆七丆东丛(丈东丁三与丕丘三丅 与万丙丕丕丆丞上丆) { }
+	internal virtual 与丐东七丂丅丈丆下 丙丁与专且丙丂上丏(与丐东七丂丅丈丆下 不不丅丟丅不东丒不) { }
 
 }

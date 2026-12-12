@@ -4,8 +4,8 @@ public class TurretGunFlash : MonoBehaviour
 {
 	[SerializeField]
 	private float activeTime; //Field offset: 0x20
-	private float 世丙下丛业且丌下丞; //Field offset: 0x24
-	private ParticleSystem 且丗丄东不丏丆丒世; //Field offset: 0x28
+	private float 业七丑丘丗丕丏三丛; //Field offset: 0x24
+	private ParticleSystem 丅丛丛专丘丗丘不万; //Field offset: 0x28
 
 	public TurretGunFlash() { }
 
@@ -13,6 +13,6 @@ public class TurretGunFlash : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁丐上丌丈丅下丁丁() { }
+	private void 丑且业丗下丕丄丒丕() { }
 
 }

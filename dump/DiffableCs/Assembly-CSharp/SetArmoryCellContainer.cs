@@ -13,9 +13,9 @@ internal sealed class SetArmoryCellContainer : MonoBehaviour
 
 		public <>c() { }
 
-		internal CategoryNames 专丝丆七丕丕与上丘(KeyValuePair<CategoryNames, String> kvp) { }
+		internal CategoryNames 丛丅不丂专丐丂七丌(KeyValuePair<CategoryNames, String> kvp) { }
 
-		internal CategoryNames 丛丗丝丏丝万丒丞业(KeyValuePair<CategoryNames, String> kvp) { }
+		internal CategoryNames 丝丞与东丈不丑丅丘(KeyValuePair<CategoryNames, String> kvp) { }
 
 	}
 
@@ -40,27 +40,27 @@ internal sealed class SetArmoryCellContainer : MonoBehaviour
 	public GameObject craftedBg4; //Field offset: 0x88
 	public GameObject craftedBg5; //Field offset: 0x90
 
-	private UIBasicSprite 三丂世丑三三丈专万
+	private UIBasicSprite 丂下上万业丐丅丂丂
 	{
 		private get { } //Length: 107
 	}
 
-	private UIBasicSprite 三丂丞丙丟丅丘业一
+	private UIBasicSprite 下与丁丈且不万丙世
 	{
 		private get { } //Length: 107
 	}
 
-	private UIBasicSprite 丌丑丝丐七丒丌一丟
+	private UIBasicSprite 丘丝丑丑丐丟丞丅不
 	{
 		private get { } //Length: 107
 	}
 
-	private UIBasicSprite 丏丁不且丅专丑丐专
+	private UIBasicSprite 丙丙东丛上世丑丒丌
 	{
 		private get { } //Length: 107
 	}
 
-	private UIBasicSprite 且丟丛丐丞丟丁丏世
+	private UIBasicSprite 丝丘世七丛丅丞丐上
 	{
 		private get { } //Length: 107
 	}
@@ -69,18 +69,18 @@ internal sealed class SetArmoryCellContainer : MonoBehaviour
 
 	public void ResetContainer() { }
 
-	private UIBasicSprite 丅与丙业丝丒丗丒专() { }
+	private UIBasicSprite 丁丝丑专丄丁丈业丝() { }
 
-	private UIBasicSprite 丈下丛丂丐丕丈丝丈() { }
+	private UIBasicSprite 丂丌专丈与丂业下丒() { }
 
-	private UIBasicSprite 丑不丝东丁一丝三专() { }
+	private UIBasicSprite 丂丘且丟且丅丙丝丅() { }
 
-	internal void 丗丅业一丄丒丄丁世(丞与世丑丄丟专丞万 丂丞丁丛且不丛专不) { }
+	internal void 世丅专与且万丌丗七(丂丌丁丏七丒丁丆世 丁上业丅七不丈一业) { }
 
-	private UIBasicSprite 丗丗丂业丏丐丈丁丞() { }
+	private UIBasicSprite 业丞丕丁不丞世丆丁() { }
 
-	private UIBasicSprite 丕七丗丛丅东丂业丗() { }
+	internal void 丛东丘丘与东丕丏东(丂丌丁丏七丒丁丆世 丁上业丅七不丈一业) { }
 
-	internal void 丙一丈丞上万丑业丝(丞与世丑丄丟专丞万 丂丞丁丛且不丛专不) { }
+	private UIBasicSprite 丝丏丗丟丌丑东不丆() { }
 
 }

@@ -2,7 +2,7 @@ namespace PGCompany.TrophyRoad;
 
 internal class TrophyRoadCell : EndlessScrollCellDynamic
 {
-	private enum 丝与不丂不丙丝专丆 : int
+	private enum 业上丘丛七丌丆丆丕 : int
 	{
 		None = 0,
 		Small = 1,
@@ -11,7 +11,7 @@ internal class TrophyRoadCell : EndlessScrollCellDynamic
 	}
 
 	[CompilerGenerated]
-	private static Action<三丏丟丏丄丗下七万> 丂丗专七丐丂丞东丒; //Field offset: 0x0
+	private static Action<丗丏丗且丝世丕丁东> 丙业丈丕业世不丅丏; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x48
 	[SerializeField]
@@ -46,13 +46,13 @@ internal class TrophyRoadCell : EndlessScrollCellDynamic
 	private RewardView _generalRewardViewBig; //Field offset: 0xC0
 	[SerializeField]
 	private RewardView _additionalRewardView; //Field offset: 0xC8
-	private 丒丐丄三丘丅不三七 丘丁万丞三丕且丕一; //Field offset: 0xD0
-	private int 不与丗丑丆丐丑专且; //Field offset: 0xD8
-	private int 丗丞一丗丞丈专丆七; //Field offset: 0xDC
-	private TrophyRoadWindow 丝且七丕丈丁世丘与; //Field offset: 0xE0
-	private 丝与不丂不丙丝专丆 丕丟丝丏丂万丙业世; //Field offset: 0xE8
+	private 丑丑丛丒专丑不丗且 丕丄丑下七丕丒丅不; //Field offset: 0xD0
+	private int 丏丈丑丘丅上不不丝; //Field offset: 0xD8
+	private int 且丒丟丅丞丘业下丘; //Field offset: 0xDC
+	private TrophyRoadWindow 丅丈丕一东丐丏丅丂; //Field offset: 0xE0
+	private 业上丘丛七丌丆丆丕 丅且且一丛丄下丒丝; //Field offset: 0xE8
 
-	internal static event Action<三丏丟丏丄丗下七万> 丂丗专七丐丂丞东丒
+	internal static event Action<丗丏丗且丝世丕丁东> 丙业丈丕业世不丅丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -64,34 +64,34 @@ internal class TrophyRoadCell : EndlessScrollCellDynamic
 
 	private void OnDisable() { }
 
-	private void 一丄一丌丘丆丙丄丁() { }
+	internal int 丄下七世丏世丆与丕() { }
 
-	private void 上丆丙万丘丒丂丙丞() { }
+	private void 丅万丕丛万三丌业专() { }
 
-	private void 上丈丑下丌不丅丘丞() { }
+	private void 三上世丁丑丟东丝丗() { }
+
+	private void 三丐东东世一丌丑丅(RewardView 丅专丗专万下丆万丄) { }
+
+	private void 上丈丈丄丆丐丝丕丅() { }
+
+	private void 丏丒丌丈丒专丛丐七(int 丈下下万不丌世万不) { }
 
 	[CompilerGenerated]
-	internal static void 丐一丌丘丆丝丕丈世(Action<三丏丟丏丄丗下七万> 丞丟丟上七丗不下丐) { }
+	internal static void 丐丙丈万丘下上丂丏(Action<丗丏丗且丝世丕丁东> 丞丟丙丅下万丒丙七) { }
 
-	private void 丒万丒丄下丗下丙上() { }
+	internal void 世丅专与且万丌丗七(TrophyRoadWindow 丑丒丆丐丕专下与丂, 丑丑丛丒专丑不丗且 万丈且不世业不丌丕) { }
+
+	private void 丘东丛世且不丕丕丙() { }
+
+	private void 业丂且且世丄丕与丌(int 丈下下万不丌世万不) { }
+
+	private void 业丟不丅万丘丝丁丕() { }
+
+	internal void 丛丄丗丌一丄万丒一() { }
+
+	private void 丛不丛一丙下丂丕丑(int 丈下下万不丌世万不) { }
 
 	[CompilerGenerated]
-	internal static void 专丈丈上丛与丌丐七(Action<三丏丟丏丄丗下七万> 丞丟丟上七丗不下丐) { }
-
-	private void 且丆与丒东丞下丟万(RewardView 与专丈丙丘丕世下下) { }
-
-	private void 丘上丟丐世丂三丙丈(int 丅上丁丞丘丑丄上丛) { }
-
-	internal void 丙一丈丞上万丑业丝(TrophyRoadWindow 万丆丐丌一与下万丏, 丒丐丄三丘丅不三七 丑丆专丗丝丙一丝业) { }
-
-	private void 丙丛与与上丄丆丗丄(int 丅上丁丞丘丑丄上丛) { }
-
-	private void 丛丟丗三世三万上丟() { }
-
-	private void 东丗丒专丁与三丑丝(int 丅上丁丞丘丑丄上丛) { }
-
-	internal int 东丝不万万丕丟专七() { }
-
-	internal void 丟丟丁丝丘丐丅丐丈() { }
+	internal static void 丝专业业丑丙一丛丂(Action<丗丏丗且丝世丕丁东> 丞丟丙丅下万丒丙七) { }
 
 }

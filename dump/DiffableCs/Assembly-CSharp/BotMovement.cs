@@ -2,26 +2,13 @@
 
 public sealed class BotMovement : PGBehaviour
 {
-	internal sealed class 一丘丄丗万丒丞丐且 : MulticastDelegate
-	{
-
-		public 一丘丄丗万丒丞丐且(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke() { }
-
-	}
-
 	[CompilerGenerated]
-	private sealed class 万丈三与东三丅丐丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七万丐丅丈丆丑上丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float time; //Field offset: 0x20
-		public 一丘丄丗万丒丞丐且 callback; //Field offset: 0x28
+		public 丅丒丝丑丂丈丂丈丑 callback; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -36,7 +23,7 @@ public sealed class BotMovement : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丈三与东三丅丐丐(int <>1__state) { }
+		public 七万丐丅丈丆丑上丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,8 +41,21 @@ public sealed class BotMovement : PGBehaviour
 
 	}
 
+	internal sealed class 丅丒丝丑丂丈丂丈丑 : MulticastDelegate
+	{
+
+		public 丅丒丝丑丂丈丂丈丑(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke() { }
+
+	}
+
 	[CompilerGenerated]
-	private sealed class 下丙丂丞七丙丙丄丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐下丁丐七丗丈东丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -74,7 +74,7 @@ public sealed class BotMovement : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丙丂丞七丙丙丄丟(int <>1__state) { }
+		public 丐下丁丐七丗丈东丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -92,34 +92,34 @@ public sealed class BotMovement : PGBehaviour
 
 	}
 
-	internal static bool 丛丅与丆丗丗丏丞万; //Field offset: 0x0
+	internal static bool 东丈丄下一丂不丟东; //Field offset: 0x0
 	public ZombieCreator _gameController; //Field offset: 0x50
-	private GameObject 丏丄丟丑专丄与下丄; //Field offset: 0x58
-	private BoxCollider 一不丒丗与丆丐且丌; //Field offset: 0x60
-	private NavMeshAgent 丂丙且丗与上上丆丒; //Field offset: 0x68
-	private Sounds 丟上丟不下丒丌下下; //Field offset: 0x70
-	private bool 专丟丅三丐一丁丟七; //Field offset: 0x78
-	private float 丐丘丙丅七七且丙万; //Field offset: 0x7C
-	private bool 丛丝丑丑七丅且世世; //Field offset: 0x80
-	private bool 丄丐丕丅丘丛东丄丐; //Field offset: 0x81
-	private Player_move_c 丛且丅世业丑丒丐丙; //Field offset: 0x88
-	private string 丗丈丈丆丅丆世丞三; //Field offset: 0x90
-	private string 丕不丄丙丙丒丐东不; //Field offset: 0x98
-	private string 丄与丞丙丈丙不丟丘; //Field offset: 0xA0
-	private string 丘丏丙丆丈七世业丁; //Field offset: 0xA8
-	private string 一丝丙业丅丟丁丌三; //Field offset: 0xB0
-	private string 丆丙丑世丞丆丄丁丆; //Field offset: 0xB8
-	private Transform 上万业丄业丝万丐丈; //Field offset: 0xC0
-	private GameObject 丝丆丈丌丟丄丑下丌; //Field offset: 0xC8
-	private Transform 下丑丞丛丛丏世丐丆; //Field offset: 0xD0
-	private float 丝丟不七丏丝丕丂丞; //Field offset: 0xD8
-	private AudioSource 业丗东丂丁丂丙一丂; //Field offset: 0xE0
+	private GameObject 丂丄专丈丗丆丘丒上; //Field offset: 0x58
+	private BoxCollider 丙丌丙丁丈东丆业丑; //Field offset: 0x60
+	private NavMeshAgent 丑丟丏七丂丄东专丟; //Field offset: 0x68
+	private Sounds 丅世丟丟丘丕万丑下; //Field offset: 0x70
+	private bool 丞业丏丕丞丏丟丗丆; //Field offset: 0x78
+	private float 东丝上丁丘丒三世丅; //Field offset: 0x7C
+	private bool 与丈与且丂与丒不丈; //Field offset: 0x80
+	private bool 丘丟丈业丐万丞丘万; //Field offset: 0x81
+	private Player_move_c 丄业一丛东丞丆丗丆; //Field offset: 0x88
+	private string 丂丁上三丈丙丂丞丙; //Field offset: 0x90
+	private string 丞丈丞三丟丘丕丘丗; //Field offset: 0x98
+	private string 丄丟丁且万不丆丟丏; //Field offset: 0xA0
+	private string 世三丅丛丂万世丏丘; //Field offset: 0xA8
+	private string 丞丄不丑万东丄丂一; //Field offset: 0xB0
+	private string 专业丄丐丝丑丟上丝; //Field offset: 0xB8
+	private Transform 丙业丝业专丂且与一; //Field offset: 0xC0
+	private GameObject 一丐丈世丐世丙丙一; //Field offset: 0xC8
+	private Transform 上世业且丁丝且丆丘; //Field offset: 0xD0
+	private float 业不丞下丛丘丙下丂; //Field offset: 0xD8
+	private AudioSource 三上丑丐丝丝丝丁丘; //Field offset: 0xE0
 
 	public BotMovement() { }
 
 	private void Awake() { }
 
-	public void CodeAfterDelay(float 丄专丄世与与丆丏丙, 一丘丄丗万丒丞丐且 丑一丁丒丈丂丕丛丘) { }
+	public void CodeAfterDelay(float 丘丗丙上且三丒丏丛, 丅丒丝丑丂丈丂丈丑 东七下丆且丗东丏丞) { }
 
 	private void Death() { }
 
@@ -129,11 +129,11 @@ public sealed class BotMovement : PGBehaviour
 
 	public void PlayZombieRun() { }
 
-	public bool RequestPlayDeath(float 业丑丈丑专万万丛丕) { }
+	public bool RequestPlayDeath(float 丏一且世不丟三丒东) { }
 
-	public void SetTarget(Transform 东丕与丏丆东万下丌, bool 丄丈丆世与丑丂不丈) { }
+	public void SetTarget(Transform 上丅丌丘丟不一东丈, bool 丗丛下世业丅丈且一) { }
 
-	public void Slowdown(float 三丏丒三七下丈丕专) { }
+	public void Slowdown(float 万丟丟世东专丑丐丘) { }
 
 	private void Start() { }
 
@@ -141,24 +141,24 @@ public sealed class BotMovement : PGBehaviour
 
 	private void Walk() { }
 
-	internal static float 丁丄业丞丐丅丛专七(Vector3 丗七且与丕七丄丘丕, Vector3 丈丅丁丁丗一丂且丁, Vector3 世与丘丛丛丐万丑与) { }
+	private void 一七世下专且专丕丝() { }
 
-	private void 丂万万丝丕丟丘丂丌() { }
+	private void 一丞三丞丘丅丆丐丂() { }
 
-	[IteratorStateMachine(typeof(下丙丂丞七丙丙丄丟))]
-	private IEnumerator 七丅丆且丁与三东丏(float 业丑丈丑专万万丛丕) { }
+	private void 丁与下上东丛丑东丐() { }
 
-	[IteratorStateMachine(typeof(万丈三与东三丅丐丐))]
-	private IEnumerator 丄上丗丐丛且世三三(float 与丒丘一丌不万万丘, 一丘丄丗万丒丞丐且 丑一丁丒丈丂丕丛丘) { }
+	[IteratorStateMachine(typeof(丐下丁丐七丗丈东丝))]
+	private IEnumerator 上丝一丘丗业丐丂丆(float 丏一且世不丟三丒东) { }
 
-	private void 丏万丛丄丗丄与专上() { }
+	[IteratorStateMachine(typeof(七万丐丅丈丆丑上丏))]
+	private IEnumerator 丕丙丐丒万丐万丁三(float 丏一丒上丛丝丏三丌, 丅丒丝丑丂丈丂丈丑 东七下丆且丗东丏丞) { }
 
-	private void 丏丛一丘三专丅丙东() { }
+	private void 业丌丝丕一丙丗丙丁() { }
 
-	private void 且下丁丙且丟万三世() { }
+	private void 丛七下东丁丗丅一丅() { }
 
-	private void 且业丅丝丞丏丅且万() { }
+	private void 东不丗丘不专丌一丆() { }
 
-	private void 世丈专丒世丏丐业丐() { }
+	internal static float 丞东上丛丝与丗三业(Vector3 丘专丂世丗丙丛丘丗, Vector3 业丟丙丙万三丒专专, Vector3 上业丕丞世专三丌丌) { }
 
 }

@@ -2,10 +2,10 @@
 
 internal sealed class BlinkReloadButton : MonoBehaviour
 {
-	internal static bool 且丒丄丂丄丞丛丛丞; //Field offset: 0x0
-	internal static bool 上丈下丟丘下丄丗业; //Field offset: 0x1
-	private bool 丏丙丏丙丑一丘丏丞; //Field offset: 0x20
-	private float 丕丌丄东丐下下丌且; //Field offset: 0x24
+	internal static bool 丄丕丐且不与与世丄; //Field offset: 0x0
+	internal static bool 丞丁且一丗三万七丆; //Field offset: 0x1
+	private bool 下丙丒丟万不丏丕丞; //Field offset: 0x20
+	private float 丆丛丈丆丐丛三万丆; //Field offset: 0x24
 	public float maxTimerBlink; //Field offset: 0x28
 	public Color blinkColor; //Field offset: 0x2C
 	public Color unBlinkColor; //Field offset: 0x3C

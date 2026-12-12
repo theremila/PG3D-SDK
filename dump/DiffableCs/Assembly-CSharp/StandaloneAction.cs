@@ -9,7 +9,7 @@ public class StandaloneAction : PGBehaviour
 	[SerializeField]
 	private bool executeOnAwake; //Field offset: 0x60
 
-	private bool 且七下丏与与丈一下
+	private bool 丂丞七不丝丘丞丌丝
 	{
 		private get { } //Length: 3
 	}
@@ -21,6 +21,6 @@ public class StandaloneAction : PGBehaviour
 	[UsedImplicitly]
 	public void Execute() { }
 
-	private bool 丁且三丏世丅不东丗() { }
+	private bool 丟丒丆丆丅一东下业() { }
 
 }

@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"HFMCharacterHolder"sv, "field"sv, "avatar"sv, "private HFMMatchEndAvatar avatar; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"HFMCharacterHolder"sv, "field"sv, "crossLine"sv, "private GameObject crossLine; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"HFMCharacterHolder"sv, "method"sv, "HFMCharacterHolder"sv, "public HFMCharacterHolder() { }"sv, ""sv, 14, -1},
-    {"HFMCharacterHolder"sv, "method"sv, "业丁丞上丅丕专三丄"sv, "internal void 业丁丞上丅丕专三丄(丟一丌业丒三东七业 丝丆丈丌丟丄丑下丌, int 丆一不七丂丝东丗丐) { }"sv, ""sv, 16, -1},
+    {"HFMCharacterHolder"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(丆不一专万丒下上丅 一丐丈世丐世丙丙一, int 一丈丐丄丞丙丁丒且) { }"sv, ""sv, 16, -1},
 }};
 }

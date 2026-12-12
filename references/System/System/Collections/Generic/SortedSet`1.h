@@ -64,7 +64,7 @@ inline constexpr std::array<Declaration, 197> declarations{{
     {"System.Collections.Generic.SortedSet.Node.IsRed"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 120, -1},
     {"System.Collections.Generic.SortedSet.Node"sv, "property"sv, "Item"sv, "public T Item"sv, ""sv, 123, -1},
     {"System.Collections.Generic.SortedSet.Node.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, "[CompilerGenerated]"sv, 126, -1},
-    {"System.Collections.Generic.SortedSet.Node.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 18"sv, "[CompilerGenerated]"sv, 128, -1},
+    {"System.Collections.Generic.SortedSet.Node.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 317"sv, "[CompilerGenerated]"sv, 128, -1},
     {"System.Collections.Generic.SortedSet.Node"sv, "property"sv, "Left"sv, "public Node<T> Left"sv, ""sv, 131, -1},
     {"System.Collections.Generic.SortedSet.Node.Left"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 134, -1},
     {"System.Collections.Generic.SortedSet.Node.Left"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 136, -1},

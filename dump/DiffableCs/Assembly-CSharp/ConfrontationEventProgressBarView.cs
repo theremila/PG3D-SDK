@@ -30,7 +30,7 @@ internal sealed class ConfrontationEventProgressBarView : PGBehaviour
 	private List<GameObject> disableIfFull; //Field offset: 0xB0
 	[SerializeField]
 	private List<GameObject> enableIfFull; //Field offset: 0xB8
-	private int 丏专上丟丈丆丆丘与; //Field offset: 0xC0
+	private int 丛一与丅七万丘下世; //Field offset: 0xC0
 
 	public ConfrontationEventProgressBarView() { }
 
@@ -38,10 +38,10 @@ internal sealed class ConfrontationEventProgressBarView : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 上丄三七丛丘丐丄丌(bool 下丟且世丘下丆丅丗) { }
 
-	private void 丑专丙丕丅丐七丅丝(bool 下丘丑三丈丑下丝一) { }
+	private void 丏不丐丏丟丙与丛丛() { }
 
-	private void 东丟丌且与丗丐东专() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
 }

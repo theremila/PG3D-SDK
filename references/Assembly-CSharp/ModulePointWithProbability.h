@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/ModulePointWithProba
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ModulePointWithProbability"sv, "internal class ModulePointWithProbability"sv, ""sv, 3, -1},
     {"ModulePointWithProbability"sv, "field"sv, "probability"sv, "internal float probability; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
-    {"ModulePointWithProbability"sv, "field"sv, "itemParams"sv, "internal 丂七丙丟丛东丄丑丑 itemParams; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
+    {"ModulePointWithProbability"sv, "field"sv, "itemParams"sv, "internal 上丕丂业丈丐七丆上 itemParams; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
     {"ModulePointWithProbability"sv, "method"sv, "ModulePointWithProbability"sv, "public ModulePointWithProbability() { }"sv, ""sv, 10, -1},
     {"ModulePointWithProbability"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 12, -1},
 }};

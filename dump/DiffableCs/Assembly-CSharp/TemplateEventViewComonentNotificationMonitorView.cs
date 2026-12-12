@@ -4,7 +4,7 @@ internal sealed class TemplateEventViewComonentNotificationMonitorView : Templat
 {
 	[SerializeField]
 	private NotificationMonitorView notificationMonitorView; //Field offset: 0x70
-	private 专不且三丘丅丂丈不 上丕丒丌丗上丗丄丄; //Field offset: 0x78
+	private 丑丛丏三丏丅丁丏丑 业专丙丄丘且丒丗不; //Field offset: 0x78
 
 	public TemplateEventViewComonentNotificationMonitorView() { }
 
@@ -12,14 +12,14 @@ internal sealed class TemplateEventViewComonentNotificationMonitorView : Templat
 
 	protected virtual void OnEnable() { }
 
-	private void 丁丒专不丛且丒丏三() { }
+	private void 丂下一丆丗且丁业丛() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	private void 丒丌丕与业丘上且不() { }
+	private void 且丄丑丝丙丒一不丙() { }
 
-	private void 丗丒丛三业丏丆下丁() { }
+	internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, 与丗且七丌一丐丗丅 上世丆一丞丘丛丏丆) { }
+	private void 东不且万丄丟东世丛() { }
 
 }

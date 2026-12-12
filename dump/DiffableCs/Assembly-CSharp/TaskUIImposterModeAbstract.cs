@@ -3,21 +3,21 @@
 internal abstract class TaskUIImposterModeAbstract : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丗东与丅与丗三业
+	private sealed class 丁上丁丆不世丌且丄
 	{
 		public TaskUIImposterModeAbstract <>4__this; //Field offset: 0x10
 		public Action callback; //Field offset: 0x18
 
-		public 丏丗东与丅与丗三业() { }
+		public 丁上丁丆不世丌且丄() { }
 
-		internal void 丏丌丕丒丒业丛一七() { }
+		internal void 七丏专东东丒且下丙() { }
 
 	}
 
 	[SerializeField]
 	private UIButton leaveButton; //Field offset: 0x50
-	protected PlayerTaskImposterMode 丝不丌业东三且丏丕; //Field offset: 0x58
-	protected bool 与一丅丝业丝丗丄丙; //Field offset: 0x60
+	protected PlayerTaskImposterMode 丒丙丁世丈一不世专; //Field offset: 0x58
+	protected bool 丆三丐丐丏丂一业丌; //Field offset: 0x60
 
 	protected TaskUIImposterModeAbstract() { }
 
@@ -29,18 +29,18 @@ internal abstract class TaskUIImposterModeAbstract : PGBehaviour
 
 	protected override void OnEnable() { }
 
-	protected void 丂万与丁丄七丗丑丞() { }
+	protected abstract void 一丅世丏丛丆丌丈且() { }
 
-	protected abstract void 丑万丙丈与丒丆丘七() { }
+	protected void 丁丒丒不万丟专下下() { }
 
-	internal void 丒丈丞丞不丕丟一丂(PlayerTaskImposterMode 一专丂丏丝丞与不丐) { }
+	protected abstract void 丈丕丆丏丁丈丛丕丈() { }
 
-	protected void 且丐丏丙丄丆业世丘(float 不丒三丁丟丆专丗上 = 0, Action 丑一丁丒丈丂丕丛丘 = null) { }
+	internal void 上业世丂丟丂丘丝上(PlayerTaskImposterMode 丒丘丙丘丏丒丕丒丐) { }
 
-	protected abstract void 丕丙七万丛业丑万万() { }
+	protected void 专丙万丌丂丑丕丒丝(AudioClip 世丁专一万丐不丛丈) { }
 
-	protected void 丘丕丟丗丏丏下丈丈(AudioClip 丞丌专丝万丟丄丁丂) { }
+	protected void 丛丂丟丁万丞丌下丟(float 丝丅丁丏丞丏丙东专 = 0, Action 东七下丆且丗东丏丞 = null) { }
 
-	private void 丟丕丆丑与专七丌丝(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
 }

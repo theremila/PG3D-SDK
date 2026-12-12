@@ -4,21 +4,21 @@
 [ExecuteInEditMode]
 public class UIMiniMap : UIMiniMapBase
 {
-	private static UIMiniMap 丐不丂丘丂丝丕丒丆; //Field offset: 0x0
+	private static UIMiniMap 丕丘丅且丙一万丞东; //Field offset: 0x0
 	public static Action<Vector3> onMapDoubleClick; //Field offset: 0x8
 	public UIWidget miniMapWidget; //Field offset: 0x408
-	private UIPanel 且丆丗一丒丒七丗业; //Field offset: 0x410
-	protected int 且丅丌丈丂丄丙且丂; //Field offset: 0x418
-	private Vector3 丈与丟丆丒丐专丆专; //Field offset: 0x41C
+	private UIPanel 丘丂东且丘丝上不下; //Field offset: 0x410
+	protected int 丑世丘丑下丆丂丛丝; //Field offset: 0x418
+	private Vector3 丆丙专世丈不三下丑; //Field offset: 0x41C
 
-	private UIPanel 一万丛东业丘丙丟丕
-	{
-		private get { } //Length: 153
-	}
-
-	public static UIMiniMap 下万丝丛业丁一丕丁
+	public static UIMiniMap 上业三三专丝世业世
 	{
 		 get { } //Length: 391
+	}
+
+	private UIPanel 丐专丗专丝丞丕一丟
+	{
+		private get { } //Length: 153
 	}
 
 	public UIMiniMap() { }
@@ -27,7 +27,7 @@ public class UIMiniMap : UIMiniMapBase
 
 	public static UIMiniMap get_instance() { }
 
-	public virtual UIMapIconBase GetEntry(NJGMapItem 世丅丐丆丘业丂丒丂) { }
+	public virtual UIMapIconBase GetEntry(NJGMapItem 万丙且丕丑丛丕下下) { }
 
 	public void OnDoubleClick() { }
 
@@ -41,8 +41,8 @@ public class UIMiniMap : UIMiniMapBase
 
 	public virtual void UpdateAlignment() { }
 
-	private UIPanel 上下下丟与丙丅丕专() { }
+	private UIPanel 丒丄丄丏与丝下且丝() { }
 
-	protected virtual UIMapArrow 且丑丏世丝东丑下与(object 丌东丐丄丄世下世万) { }
+	protected virtual UIMapArrow 丙丕丗东丏东丅万不(object 丈业丑丏丟丝丞世丕) { }
 
 }

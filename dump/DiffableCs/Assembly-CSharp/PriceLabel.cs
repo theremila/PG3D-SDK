@@ -9,8 +9,8 @@ public class PriceLabel : MonoBehaviour
 
 	public PriceLabel() { }
 
-	internal void 万丘丆专业不丝丕丗(Color 下三东上丆三丘丟丈) { }
+	internal void 世丑丆丁业专丈丘世(丘丒七万丁丅下且丆 丟下七不三丂七丛丐) { }
 
-	internal void 丐丝丒丛与丑丙丟丑(七丈丂专丐丒丄专东 七三丆丂丈丆丐上丐) { }
+	internal void 丘丐丞丙丙业丘世丟(Color 丘东专丑七丗丌业世) { }
 
 }

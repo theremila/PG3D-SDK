@@ -33,8 +33,8 @@ internal sealed class PlantTheBombScoresPanel : PGBehaviour
 
 	private void Update() { }
 
-	private void 与丂东丘专丏丑丏丒() { }
+	private void 与东丂世丛丁丙丂丁() { }
 
-	private void 丏下一一丝丒丕丐丟() { }
+	private void 丘丁不丅上丙丆三东() { }
 
 }

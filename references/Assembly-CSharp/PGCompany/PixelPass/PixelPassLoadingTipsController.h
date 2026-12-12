@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PixelPass/PixelPassLoadingTipsController.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.PixelPass"sv, "class"sv, "PixelPassLoadingTipsController"sv, "internal sealed class PixelPassLoadingTipsController : Singleton<PixelPassLoadingTipsController>"sv, ""sv, 3, -1},
-    {"PGCompany.PixelPass.PixelPassLoadingTipsController"sv, "field"sv, "七丙丞丘丅丕不丅下"sv, "private 丐丝丐丂一不丌丐丏 七丙丞丘丅丕不丅下; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.PixelPass.PixelPassLoadingTipsController"sv, "field"sv, "丅丅七丏一一三上与"sv, "private 丞丁丙专东丌丟丕业 丅丅七丏一一三上与; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PGCompany.PixelPass.PixelPassLoadingTipsController"sv, "method"sv, "PixelPassLoadingTipsController"sv, "public PixelPassLoadingTipsController() { }"sv, ""sv, 7, -1},
-    {"PGCompany.PixelPass.PixelPassLoadingTipsController"sv, "method"sv, "丕丙且万丛七万丁丒"sv, "internal void 丕丙且万丛七万丁丒(LoadingTipsView 万丟三上专世七丆丐, List<丐丝丐丂一不丌丐丏> 丂万丈丘一东东万不, bool 丏上世丆丁且丂三丟 = false) { }"sv, ""sv, 9, -1},
+    {"PGCompany.PixelPass.PixelPassLoadingTipsController"sv, "method"sv, "丘与下丄丘丁不上下"sv, "internal void 丘与下丄丘丁不上下(LoadingTipsView 丁东丝丏东丁丐上丑, List<丞丁丙专东丌丟丕业> 下丒丝与丝不三丐丝, bool 丘丟三丂与丛丟丂丕 = false) { }"sv, ""sv, 9, -1},
 }};
 }

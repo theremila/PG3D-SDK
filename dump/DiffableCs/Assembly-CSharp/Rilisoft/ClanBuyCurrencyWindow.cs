@@ -3,14 +3,14 @@ namespace Rilisoft;
 public class ClanBuyCurrencyWindow : BuySpecialCurrenciesWindowBase
 {
 	[CompilerGenerated]
-	private sealed class 丆下丛业丐业东丑丐
+	private sealed class 丞丟且丑与丂丐丈丅
 	{
 		public ClanBuyCurrencyWindow <>4__this; //Field offset: 0x10
 		public ClanCurrencyView view; //Field offset: 0x18
 
-		public 丆下丛业丐业东丑丐() { }
+		public 丞丟且丑与丂丐丈丅() { }
 
-		internal void 下丆一丂丛丐丄丝丐() { }
+		internal void 不丒上丆丆上丂世丙() { }
 
 	}
 
@@ -22,8 +22,8 @@ public class ClanBuyCurrencyWindow : BuySpecialCurrenciesWindowBase
 	[ContextMenu("Setup and swow")]
 	public void Show() { }
 
-	private void 与业丄丛丏与世丙丌(ClanCurrencyView 丄丈下丑丕丟丗且丛) { }
+	private void 丅专业且业下上丟丞(GameCurrencyData 丙丌丟丙且丙下丟丆) { }
 
-	private void 丏不丗丏丟丟丁东丅(GameCurrencyData 三丘下三丕丐七东丆) { }
+	private void 东丄丌丝丏万世业东(ClanCurrencyView 丘丁丌丟专丝业丙丒) { }
 
 }

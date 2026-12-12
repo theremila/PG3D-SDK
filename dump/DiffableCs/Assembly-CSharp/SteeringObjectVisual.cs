@@ -7,6 +7,6 @@ internal class SteeringObjectVisual : MonoBehaviour
 
 	public SteeringObjectVisual() { }
 
-	internal void 丕丘东万丑丆七丙丅(Vector3 七三丝丌且丈丆丑丒) { }
+	internal void 东丂丈丅且专丐丂万(Vector3 丆丁世一一三与上丄) { }
 
 }

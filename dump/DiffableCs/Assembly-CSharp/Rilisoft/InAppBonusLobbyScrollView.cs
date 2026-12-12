@@ -3,24 +3,24 @@ namespace Rilisoft;
 public class InAppBonusLobbyScrollView : InAppBonusLobbyViewBase
 {
 	[CompilerGenerated]
-	private sealed class 与丌下丕丈丙丅丛上
+	private sealed class 丛丂上丗丕丐丝丑与
 	{
 		public string g; //Field offset: 0x10
 
-		public 与丌下丕丈丙丅丛上() { }
+		public 丛丂上丗丕丐丝丑与() { }
 
-		internal bool 丁七东不与丗丑下丌(string pg) { }
+		internal bool 东丘丂业世业七丘丌(string pg) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业世丒万丏专万丂丐
+	private sealed class 丟一丂下专万专丕丑
 	{
 		public string g; //Field offset: 0x10
 
-		public 业世丒万丏专万丂丐() { }
+		public 丟一丂下专万专丕丑() { }
 
-		internal bool 业丐丁丙世万世万业(string pg) { }
+		internal bool 丁丁丐丏世七丂上丄(string pg) { }
 
 	}
 
@@ -36,10 +36,10 @@ public class InAppBonusLobbyScrollView : InAppBonusLobbyViewBase
 	private GameObject _gadgetsObj; //Field offset: 0x48
 	[SerializeField]
 	private List<UIBasicSprite> _gadgetsTextures; //Field offset: 0x50
-	private bool 东三丕丑丄丑丂东丑; //Field offset: 0x58
+	private bool 七且丙丝丞丟七一丒; //Field offset: 0x58
 	[SerializeField]
 	private Transform _gameEventSpecificObjParent; //Field offset: 0x60
-	private InAppBonusLobbyButtonDependingObject 丆三丈专东丂丏丁丞; //Field offset: 0x68
+	private InAppBonusLobbyButtonDependingObject 丏下丂下三专丞丁一; //Field offset: 0x68
 	[SerializeField]
 	private UILabel _headerLabel; //Field offset: 0x70
 	[SerializeField]
@@ -73,62 +73,62 @@ public class InAppBonusLobbyScrollView : InAppBonusLobbyViewBase
 	[SerializeField]
 	private UIBasicSprite _weaponTexture; //Field offset: 0xE0
 
-	private UIBasicSprite 丆丄世丏丞七丕上一
+	private UIBasicSprite 七丌丁世专丏丐丞丄
 	{
 		private get { } //Length: 119
 	}
 
-	internal UILabel 丈与与与丕丑七上丒
+	private UIBasicSprite 丄丅丕丘丐丐七丈万
+	{
+		private get { } //Length: 119
+	}
+
+	internal UILabel 上一专丘上丐丂世业
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UILabel 与一丟丟专丛丘与丂
+	internal UILabel 不专丏丕七丌丁丂东
 	{
 		internal get { } //Length: 8
 	}
 
-	private UIBasicSprite 丏七丐丂丅业丂丒且
+	private UIBasicSprite 世丝世丏三丆丙丛丈
 	{
 		private get { } //Length: 119
 	}
 
-	private UIBasicSprite 丒丑世丟丒丐丑世一
-	{
-		private get { } //Length: 119
-	}
-
-	private List<UIBasicSprite> 丗丞七丟丄七丐且上
+	private List<UIBasicSprite> 世丟万丁与一丆丂丞
 	{
 		private get { } //Length: 244
 	}
 
 	public InAppBonusLobbyScrollView() { }
 
-	public virtual void UpdateView(bool 丈丌丞丂上不丌丐下 = false) { }
+	public virtual void UpdateView(bool 丛丝丄丄丅万一不与 = false) { }
 
-	protected virtual void 丁业专丗丐且丌丆丙() { }
+	private UIBasicSprite 丄下丘丑东一三一丞() { }
 
-	internal UILabel 七丆丗丏万东丌与万() { }
-
-	private UIBasicSprite 上丂丂丈丅下丛且与() { }
+	private List<UIBasicSprite> 丄丟丞丆丞丂丁丙丈() { }
 
 	[CompilerGenerated]
-	private bool 与丗丅业丐丟丙丅丙(string 丕丆万业丗丛七专且) { }
+	private bool 万万丅丕丌丅丗上丙(string 丏丘东丗万东丕丗丑) { }
 
-	private void 丐丏丂丗丝丝下丕丂(string 上三丗业丟上丆三丌) { }
+	internal UILabel 三丕丟下业丄丘丄丕() { }
 
-	private void 丑三丂丄且三丕丆丆() { }
+	private UIBasicSprite 上丘上一丗丄三丄三() { }
 
-	private List<UIBasicSprite> 丗专丁下丄一世与丌() { }
+	protected virtual void 世业丗丅丙丒与专丕() { }
 
-	private UIBasicSprite 丕专丂业世丞东世丈() { }
+	private UIBasicSprite 丘丁丁丐丞丄丄上丟() { }
 
 	[CompilerGenerated]
-	private bool 丘七三丏世丙丑丅丟(string 丕丆万业丗丛七专且) { }
+	private bool 丘丐丝丝丆不且三丐(string 丏丘东丗万东丕丗丑) { }
 
-	internal UILabel 丙丈丂七丆丞丁丑东() { }
+	private void 丘专丟丈丂一丏丐万() { }
 
-	private UIBasicSprite 丙丟丏东世丗丁丌丞() { }
+	internal UILabel 丝丆专丞丌与业丂丙() { }
+
+	private void 丟丗丗丁丅东丛丘七(string 丙丝不一且一七下丈) { }
 
 }

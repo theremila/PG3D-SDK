@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UILabelWorldName.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "UILabelWorldName"sv, "public class UILabelWorldName : MonoBehaviour"sv, "[AddComponentMenu(\"NJG MiniMap/NGUI/Interaction/Label World Name\")] [RequireComponent(typeof(UILabel))]"sv, 5, -1},
-    {"UILabelWorldName"sv, "field"sv, "下丈丒世丐上且丄丙"sv, "private UILabel 下丈丒世丐上且丄丙; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"UILabelWorldName"sv, "field"sv, "丏丂与下一丏上丑丒"sv, "private UILabel 丏丂与下一丏上丑丒; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UILabelWorldName"sv, "method"sv, "UILabelWorldName"sv, "public UILabelWorldName() { }"sv, ""sv, 9, -1},
     {"UILabelWorldName"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"UILabelWorldName"sv, "method"sv, "三丈下丗上丑丟丝丟"sv, "private void 三丈下丗上丑丟丝丟(string 不丄丙丒丄三丟丑东) { }"sv, ""sv, 13, -1},
+    {"UILabelWorldName"sv, "method"sv, "丛专丒丆一与丞丁与"sv, "private void 丛专丒丆一与丞丁与(string 丗且且丏与丘与一丗) { }"sv, ""sv, 13, -1},
 }};
 }

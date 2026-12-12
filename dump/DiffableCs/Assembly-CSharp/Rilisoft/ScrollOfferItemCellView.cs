@@ -13,24 +13,24 @@ public class ScrollOfferItemCellView : BaseOfferItemCellView
 	[SerializeField]
 	private UIBasicSprite _texture; //Field offset: 0x58
 
-	protected virtual ButtonHandler 万丞丐丕丑三丙丈丌
+	protected virtual ButtonHandler 三一丑丗丁丞丞丛丐
 	{
 		 get { } //Length: 171
 	}
 
-	private UIBasicSprite 世丟东丗三丐丄三丛
+	private UIBasicSprite 丌丕丅丄且丙下且一
 	{
 		private get { } //Length: 107
 	}
 
 	public ScrollOfferItemCellView() { }
 
-	public virtual void Set(OfferItem 世丅丐丆丘业丂丒丂, Action<BaseOfferItemCellView> 丆一丗丏与上丐业一) { }
+	public virtual void Set(OfferItem 万丙且丕丑丛丕下下, Action<BaseOfferItemCellView> 丈上丌不丑且上丞丗) { }
 
-	public virtual void SetSelected(bool 丄且丝丘丑丏丝丈丅) { }
+	public virtual void SetSelected(bool 丅丌丌丈万业丆且七) { }
 
-	private UIBasicSprite 上丁丝三丗且三下上() { }
+	private UIBasicSprite 丑丁丒专且丐丐三专() { }
 
-	protected virtual ButtonHandler 世万上丞丒丘丅丒专() { }
+	protected virtual ButtonHandler 东丒东三丐世丙丌且() { }
 
 }

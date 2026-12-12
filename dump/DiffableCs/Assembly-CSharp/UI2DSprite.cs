@@ -23,50 +23,50 @@ public class UI2DSprite : UIBasicSprite
 	[SerializeField]
 	private float mPixelSize; //Field offset: 0x1F4
 	public Sprite nextSprite; //Field offset: 0x1F8
-	private int 丞万万丅丕与下与丁; //Field offset: 0x200
+	private int 丗丙不世东世万丈一; //Field offset: 0x200
 
-	public virtual float 与且与丟丘丄丙与世
-	{
-		 get { } //Length: 9
-	}
-
-	public virtual Material 丒丐丘丞七丅丁丙丛
-	{
-		 get { } //Length: 8
-		 set { } //Length: 175
-	}
-
-	public virtual Vector4 丒且万下且丏三丆丅
-	{
-		 get { } //Length: 1505
-	}
-
-	public virtual Vector4 丕丒不七丛丆丛丆三
-	{
-		 get { } //Length: 14
-		 set { } //Length: 144
-	}
-
-	public virtual bool 业丈与丅专不与下丝
+	public virtual bool 一丏丞下丛丒丐一丅
 	{
 		 get { } //Length: 209
 	}
 
-	public Sprite 业丒丂丅丙丗丟丘三
+	public virtual Vector4 丄业丕万上丙专丗丘
+	{
+		 get { } //Length: 1505
+	}
+
+	public virtual float 丅万丛丟专丕丘丐丐
+	{
+		 get { } //Length: 9
+	}
+
+	public Sprite 丅且丙一丑丏丟丕丂
 	{
 		 get { } //Length: 8
 		 set { } //Length: 178
 	}
 
-	public virtual Shader 丛三丂一丄丕丙三丙
+	public virtual Texture 丆东专丁丅丈丛丐专
+	{
+		 get { } //Length: 207
+	}
+
+	public virtual Shader 万专丝丌丙东丅专丌
 	{
 		 get { } //Length: 231
 		 set { } //Length: 220
 	}
 
-	public virtual Texture 丛丐丝丁丏丆且丌不
+	public virtual Material 丑业三丛丞丝丑丈三
 	{
-		 get { } //Length: 207
+		 get { } //Length: 8
+		 set { } //Length: 175
+	}
+
+	public virtual Vector4 业万丗三三万丒不一
+	{
+		 get { } //Length: 14
+		 set { } //Length: 144
 	}
 
 	public UI2DSprite() { }
@@ -89,16 +89,16 @@ public class UI2DSprite : UIBasicSprite
 
 	public virtual void MakePixelPerfect() { }
 
-	public virtual void OnFill(丞丛与丝丒丆上丘不<Vector3> 三丒东专上丌上丌丌, 丞丛与丝丒丆上丘不<Vector2> 业丛与丛丕世丗上丑, 丞丛与丝丒丆上丘不<Color32> 丏丌丞上丆且丂下丁) { }
+	public virtual void OnFill(专丒三丂丘丞三三丂<Vector3> 丌丝不丞丌一丛且世, 专丒三丂丘丞三三丂<Vector2> 丒丕丐丗丞丗东丙丛, 专丒三丂丘丞三三丂<Color32> 丂东丕七七且丅业丐) { }
 
-	public virtual void set_border(Vector4 丞丟丟上七丗不下丐) { }
+	public virtual void set_border(Vector4 丞丟丙丅下万丒丙七) { }
 
-	public virtual void set_material(Material 丞丟丟上七丗不下丐) { }
+	public virtual void set_material(Material 丞丟丙丅下万丒丙七) { }
 
-	public virtual void set_shader(Shader 丞丟丟上七丗不下丐) { }
+	public virtual void set_shader(Shader 丞丟丙丅下万丒丙七) { }
 
-	public void set_sprite2D(Sprite 丞丟丟上七丗不下丐) { }
+	public void set_sprite2D(Sprite 丞丟丙丅下万丒丙七) { }
 
-	protected virtual void 丌丅丆丘万丈七丞三() { }
+	protected virtual void 世丆丑丛丗丒丅丁三() { }
 
 }

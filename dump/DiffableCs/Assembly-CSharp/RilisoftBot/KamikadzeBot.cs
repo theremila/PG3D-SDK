@@ -13,9 +13,9 @@ internal class KamikadzeBot : BaseBot
 
 		public <>c() { }
 
-		internal Transform 丏丝丆丘丌下丕丂且(GameObject damageableObject) { }
+		internal Transform 丅不丄丟且丂丂丈丛(GameObject pet) { }
 
-		internal Transform 丕丗丘东丐丐东丗丞(GameObject pet) { }
+		internal Transform 丐丌丙与丝一且且七(GameObject damageableObject) { }
 
 	}
 
@@ -24,13 +24,13 @@ internal class KamikadzeBot : BaseBot
 	public float detonationRadius; //Field offset: 0x32C
 	public string detonationExplosionName; //Field offset: 0x330
 	[CompilerGenerated]
-	private bool <下丂丒不万丑丛丆与>k__BackingField; //Field offset: 0x338
-	private float 丒东丅丄丌丈七丁丄; //Field offset: 0x33C
-	private float 万七万丒丄一丟万丏; //Field offset: 0x340
-	private float 丄一丏丞丞不丄丕丞; //Field offset: 0x344
-	private bool 丂丞丄丅丂不与专丘; //Field offset: 0x348
+	private bool <丙丆丁丑丘上上丙丏>k__BackingField; //Field offset: 0x338
+	private float 下丈丑业上丞专丏业; //Field offset: 0x33C
+	private float 一丞丌不丂丙丑丗丁; //Field offset: 0x340
+	private float 丙与万与且丈上一丑; //Field offset: 0x344
+	private bool 丙丒丕与与业丕三丐; //Field offset: 0x348
 
-	internal bool 丄七丗丟丛丕专且不
+	internal bool 七下丐丞东东丗丘东
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -40,28 +40,28 @@ internal class KamikadzeBot : BaseBot
 
 	public KamikadzeBot() { }
 
-	public virtual bool CheckEnemyInAttackZone(float 世丒丑丗丐三世丐丞) { }
+	public virtual bool CheckEnemyInAttackZone(float 丑丙丝专丏丏世七三) { }
 
 	protected virtual void Update() { }
 
-	[CompilerGenerated]
-	private void 一世万丞专不专丈丒(bool 丞丟丟上七丗不下丐) { }
+	internal void 一丄专业丑丅业丄丂() { }
 
-	internal void 丁丅丘丐丌丈与丑丘() { }
-
-	internal static bool 丄丄丞丏不丌丈丆丑(Player_move_c 丅丂万丁业业丒且丑, Transform 上万业丄业丝万丐丈, float 丂丘丟丂丁丐三不丕) { }
-
-	internal static bool 丄丄丞丏不丌丈丆丑(Transform 下丑丞丛丛丏世丐丆, Transform 上万业丄业丝万丐丈, float 丂丘丟丂丁丐三不丕) { }
-
-	protected virtual void 丈丂丅专丄业业丆丆() { }
-
-	protected virtual void 丈丂丗丙丆丘万下三() { }
+	private void 丅丟丁专与丌丞丟不() { }
 
 	[CompilerGenerated]
-	internal bool 与万丝丛丒丏丂丕不() { }
+	private void 丆丏东丕丙丈丈上丆(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 且丏世丒丗业丙丂丁() { }
+	protected virtual void 上上与丛专丏丒丆业() { }
 
-	internal static void 丝丆丆且与丆丛丁丈(string 下丙丒万丅业丌丅不, Vector3 三三丟丝丕丝上丕专) { }
+	[CompilerGenerated]
+	internal bool 丌丗丘且丐丕业丗七() { }
+
+	internal static bool 丌丝丗丝丁丏丂上下(Player_move_c 三丁与世东上丗丗丕, Transform 丙业丝业专丂且与一, float 万丘三一丕万业丂不) { }
+
+	internal static bool 丌丝丗丝丁丏丂上下(Transform 上世业且丁丝且丆丘, Transform 丙业丝业专丂且与一, float 万丘三一丕万业丂不) { }
+
+	internal static void 丙丛丁七丞丁万七丆(string 丞丌丁丄丟丌不丏丝, Vector3 上丁丄东专丅丂丏下) { }
+
+	protected virtual void 业下一丑一七专丝丞() { }
 
 }

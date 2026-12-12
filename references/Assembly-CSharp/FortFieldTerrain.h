@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortFieldTerrain.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "FortFieldTerrain"sv, "internal sealed class FortFieldTerrain : PGBehaviour"sv, ""sv, 3, -1},
-    {"FortFieldTerrain"sv, "field"sv, "七丛丏业丐丗下丒丁"sv, "private bool 七丛丏业丐丗下丒丁; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"FortFieldTerrain"sv, "field"sv, "丟一丘丏丌与丒三丘"sv, "private bool 丟一丘丏丌与丒三丘; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"FortFieldTerrain"sv, "field"sv, "terrainRenderer"sv, "private Renderer terrainRenderer; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"FortFieldTerrain"sv, "field"sv, "zoomDelta"sv, "private float zoomDelta; //Field offset: 0x60"sv, "[Range(0, 1)] [SerializeField]"sv, 10, 96},
-    {"FortFieldTerrain"sv, "field"sv, "丘世不丌丙丞丆丂不"sv, "private string 丘世不丌丙丞丆丂不; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"FortFieldTerrain"sv, "field"sv, "丗专丒丟丌丑丅专丝"sv, "private string 丗专丒丟丌丑丅专丝; //Field offset: 0x70"sv, ""sv, 12, 112},
+    {"FortFieldTerrain"sv, "field"sv, "世上不东丅丘丝丏万"sv, "private string 世上不东丅丘丝丏万; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"FortFieldTerrain"sv, "field"sv, "七丄专丌专丁丌与丈"sv, "private string 七丄专丌专丁丌与丈; //Field offset: 0x70"sv, ""sv, 12, 112},
     {"FortFieldTerrain"sv, "method"sv, "FortFieldTerrain"sv, "public FortFieldTerrain() { }"sv, ""sv, 14, -1},
     {"FortFieldTerrain"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"FortFieldTerrain"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
-    {"FortFieldTerrain"sv, "method"sv, "丛万与丆丆三丁丛且"sv, "private void 丛万与丆丆三丁丛且() { }"sv, ""sv, 20, -1},
-    {"FortFieldTerrain"sv, "method"sv, "丝丐丝七不一丏丅丒"sv, "private void 丝丐丝七不一丏丅丒() { }"sv, ""sv, 22, -1},
+    {"FortFieldTerrain"sv, "method"sv, "丌东专东下丟不业丄"sv, "private void 丌东专东下丟不业丄() { }"sv, ""sv, 20, -1},
+    {"FortFieldTerrain"sv, "method"sv, "丙丂丕不丈万丟世上"sv, "private void 丙丂丕不丈万丟世上() { }"sv, ""sv, 22, -1},
 }};
 }

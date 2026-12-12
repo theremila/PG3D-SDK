@@ -13,8 +13,8 @@ public sealed class NeedSquadLevelConnectScene : MonoBehaviour
 
 	public void RefreshNeedSquadLevelLabel() { }
 
-	private void 丁与丛万业一东丑东() { }
+	private void 丛丝七丄专丟专丞丛() { }
 
-	private void 不丞下且一不世丑丞() { }
+	private void 丝丗丐万丐丘七丘丕() { }
 
 }

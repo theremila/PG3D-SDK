@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"TemplateEventBoosterView"sv, "method"sv, "TemplateEventBoosterView"sv, "public TemplateEventBoosterView() { }"sv, ""sv, 10, -1},
     {"TemplateEventBoosterView"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
     {"TemplateEventBoosterView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
-    {"TemplateEventBoosterView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 16, -1},
-    {"TemplateEventBoosterView"sv, "method"sv, "丌丅丙丕丕丏丞丈专"sv, "private void 丌丅丙丕丕丏丞丈专(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三) { }"sv, ""sv, 18, -1},
+    {"TemplateEventBoosterView"sv, "method"sv, "丂东丗丟丅丐丑七丟"sv, "private void 丂东丗丟丅丐丑七丟(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }"sv, ""sv, 16, -1},
+    {"TemplateEventBoosterView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
 }};
 }

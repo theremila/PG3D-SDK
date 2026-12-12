@@ -2,7 +2,7 @@
 
 internal sealed class MerchMainStorePromotionInfoUI : StorePromotionInfoUIAbstract
 {
-	private IDisposable 丗丟丐七下不丆丅丕; //Field offset: 0x88
+	private IDisposable 下丞专一业丙世丝丂; //Field offset: 0x88
 
 	public MerchMainStorePromotionInfoUI() { }
 
@@ -14,6 +14,6 @@ internal sealed class MerchMainStorePromotionInfoUI : StorePromotionInfoUIAbstra
 
 	public void U_GoToWebStore() { }
 
-	protected virtual void 三丄丕丟丕三业丞丝() { }
+	protected virtual void 丒丁万丄与丕一专丆() { }
 
 }

@@ -3,12 +3,12 @@
 public class LoadingInAfterGame : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专丞丏上丂东丒丒丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丞万业丅丝三丕丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LoadingInAfterGame <>4__this; //Field offset: 0x20
-		private IEnumerator<专丒丂丝业丅丐丝丟> <load>5__2; //Field offset: 0x28
+		private IEnumerator<丙丛七丙丛丒且丁且> <load>5__2; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -23,7 +23,7 @@ public class LoadingInAfterGame : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丞丏上丂东丒丒丗(int <>1__state) { }
+		public 丅丞万业丅丝三丕丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,13 +41,13 @@ public class LoadingInAfterGame : MonoBehaviour
 
 	}
 
-	internal static Texture 丅不丈且专上丆丝丛; //Field offset: 0x0
-	private const string 且丕世丅丞七一丅丆; //Field offset: 0x0
-	internal static LoadingInAfterGame 下万丝丛业丁一丕丁; //Field offset: 0x8
-	internal static bool 丏上丄七不七专丂丆; //Field offset: 0x10
-	private LoadingNGUIController 且丄丅丄丛丄且且下; //Field offset: 0x20
+	internal static Texture 丞万丑万丆东丄丈丂; //Field offset: 0x0
+	private const string 丌丁世丐丐一丞丑丁; //Field offset: 0x0
+	internal static LoadingInAfterGame 上业三三专丝世业世; //Field offset: 0x8
+	internal static bool 不世且一丝丙三丆丞; //Field offset: 0x10
+	private LoadingNGUIController 丏丛万与丈丈丗专丄; //Field offset: 0x20
 
-	private bool 丂上万上世丑丛丟丗
+	private bool 丌丘丈三不丆丒丄丅
 	{
 		private get { } //Length: 216
 	}
@@ -58,13 +58,13 @@ public class LoadingInAfterGame : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal void 丂与世丗丏与三三与() { }
+	private bool 七丆丟与丕丂不七丘() { }
 
-	[IteratorStateMachine(typeof(专丞丏上丂东丒丒丗))]
-	private IEnumerator 丄丝丐专丐丞业丅丆() { }
+	private void 丑东丅下一丐丑且丄(GameObject 丄业丑业丂丕下丈与) { }
 
-	private void 丐东丒丆丑丛七丈丕(GameObject 丐丗丟丌丌丘丐丅丄) { }
+	internal void 丛一上丝丛丘丅专且() { }
 
-	private bool 世三与丁丐世丙专不() { }
+	[IteratorStateMachine(typeof(丅丞万业丅丝三丕丌))]
+	private IEnumerator 丝丕丕上丆丝丑世万() { }
 
 }

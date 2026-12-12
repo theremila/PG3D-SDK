@@ -3,7 +3,7 @@ namespace TaskUIImposter.Calibrate;
 internal class ControlGroup : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<ControlGroup> 一业万东丒下丌丝与; //Field offset: 0x0
+	private static Action<ControlGroup> 丏丛万丗丕三丝丞且; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _rotationObject; //Field offset: 0x20
 	[SerializeField]
@@ -14,13 +14,13 @@ internal class ControlGroup : MonoBehaviour
 	private float _minFillAngle; //Field offset: 0x34
 	public AudioClip fillingClip; //Field offset: 0x38
 	public AudioSource audioSource; //Field offset: 0x40
-	private Quaternion 丗丝一一且丐丆东丘; //Field offset: 0x48
-	private float 三丐丄万丞丏丘丝且; //Field offset: 0x58
-	private bool 丆丕丅丑丏丈丁丘丌; //Field offset: 0x5C
+	private Quaternion 且丐丟丛丆丝万丅且; //Field offset: 0x48
+	private float 丄丈丏东丗专丟世丂; //Field offset: 0x58
+	private bool 三一万丟丕业丞丐丟; //Field offset: 0x5C
 	[CompilerGenerated]
-	private bool <不万与丞一万丈万一>k__BackingField; //Field offset: 0x5D
+	private bool <丝业丕丝丅丌下专业>k__BackingField; //Field offset: 0x5D
 
-	internal static event Action<ControlGroup> 一业万东丒下丌丝与
+	internal static event Action<ControlGroup> 丏丛万丗丕三丝丞且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -28,17 +28,17 @@ internal class ControlGroup : MonoBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal bool 上上丞丈丂业世万丛
+	internal float 丌三丟且丏丈丌丛专
+	{
+		internal get { } //Length: 6
+	}
+
+	internal bool 东世丗世东丈丘丘丂
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
-	}
-
-	internal float 且上丌丒丌丒丞丏丛
-	{
-		internal get { } //Length: 6
 	}
 
 	public ControlGroup() { }
@@ -49,28 +49,28 @@ internal class ControlGroup : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 丁丁业下丒七丐丑丟(Action<ControlGroup> 丞丟丟上七丗不下丐) { }
-
-	internal float 丄丙三丅丕丙七丄丝() { }
+	internal void 一丄丈且丐东不丅专(bool 一丕丝且丌业丕不业) { }
 
 	[CompilerGenerated]
-	private void 丅七丁丌三世专丁三(bool 丞丟丟上七丗不下丐) { }
+	internal static void 七丝专丈下丆丕三上(Action<ControlGroup> 丞丟丙丅下万丒丙七) { }
 
-	internal void 万丘丌丟不丛丛丑丂(bool 下丛万丄丈一丗丘丕) { }
+	internal bool 万上不丞上丅丌丟世() { }
 
-	internal bool 上丐七世丟丁丛东丟() { }
+	internal void 丈丕丆丏丁丈丛丕丈(float 丝丄且丕丈丁丝专丞) { }
 
-	private void 不专东丒丕丈一与丅() { }
+	internal void 世丝七丕丁万丌万下() { }
 
-	internal void 丒丟万下一业丈丗丛() { }
-
-	internal void 丕丙七万丛业丑万万(float 世丄丄丒丐丕丅丄丕) { }
+	private void 世丞丈丁丛七丘上丅() { }
 
 	[CompilerGenerated]
-	internal static void 丝专丏丒丈三世丂丙(Action<ControlGroup> 丞丟丟上七丗不下丐) { }
+	internal bool 丘下丒七丙下东丝丄() { }
 
 	[CompilerGenerated]
-	internal bool 丞丏丘丆不丈丏三丟() { }
+	private void 业下丑丞东专一三丕(bool 丞丟丙丅下万丒丙七) { }
+
+	internal float 丟丄业世丒丏丆一丗() { }
+
+	[CompilerGenerated]
+	internal static void 丟丌丏业丒丄世丅丁(Action<ControlGroup> 丞丟丙丅下万丒丙七) { }
 
 }

@@ -6,18 +6,18 @@ internal class WebSocketManager : Singleton<WebSocketManager>
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<KeyValuePair`2<Int32, TaskCompletionSource`1<上丟丏丝丛丕业丅上>>> <>9__34_0; //Field offset: 0x8
+		public static Action<KeyValuePair`2<Int32, TaskCompletionSource`1<丙业七万丙与与丏一>>> <>9__34_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 业丒且丗上东丄三丝(KeyValuePair<Int32, TaskCompletionSource`1<上丟丏丝丛丕业丅上>> x) { }
+		internal void 丁东一丞且丗丒三丌(KeyValuePair<Int32, TaskCompletionSource`1<丙业七万丙与与丏一>> x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上一丅丌三丟丝东丈 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丟丘上业丙丅万丈 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -38,7 +38,7 @@ internal class WebSocketManager : Singleton<WebSocketManager>
 		}
 
 		[DebuggerHidden]
-		public 上一丅丌三丟丝东丈(int <>1__state) { }
+		public 丘丟丘上业丙丅万丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -62,44 +62,23 @@ internal class WebSocketManager : Singleton<WebSocketManager>
 
 	}
 
-	private static float 丙丝下专丐丒丑丂丟; //Field offset: 0x0
-	private Dictionary<String, Object> 丌丁丗万一万一丟丈; //Field offset: 0x20
-	private Dictionary<Int32, 丗七丕万丗七丅万七> 丒丘丆丁业丏三丞丁; //Field offset: 0x28
-	private 与丅三万丕丂与丛丌 丗万丛丌万丞不下丌; //Field offset: 0x30
-	private Dictionary<Int32, TaskCompletionSource`1<上丟丏丝丛丕业丅上>> 丆丈丑丝业专丈丐丆; //Field offset: 0x38
-	private int 丁丟且丝三七丏丆丒; //Field offset: 0x40
-	private Coroutine 丗丁业且上丁丟丈东; //Field offset: 0x48
-	private string 丌丅不业丑丛一丂万; //Field offset: 0x50
-	private 七丆丑万东丘万丝丆 专丆丌东丙一丁业不; //Field offset: 0x58
-	private bool 丗丒丄下丐丏丘一丗; //Field offset: 0x60
-	private bool 三专丗三丛下一丞丈; //Field offset: 0x61
+	private static float 东万丞与东专与且丁; //Field offset: 0x0
+	private Dictionary<String, Object> 丌丕丏三东丆上三下; //Field offset: 0x20
+	private Dictionary<Int32, 丐丕世专丈东丏丛丕> 丆万东丙丞丑丟万三; //Field offset: 0x28
+	private 丅丝不丗下丂与东下 丄七上丙万丕丝丘七; //Field offset: 0x30
+	private Dictionary<Int32, TaskCompletionSource`1<丙业七万丙与与丏一>> 三丟丛丐且不万丁下; //Field offset: 0x38
+	private int 三三丈丅丑丟万专丝; //Field offset: 0x40
+	private Coroutine 丌丅三世专丄专丛万; //Field offset: 0x48
+	private string 七丂专丁一七丙丙丂; //Field offset: 0x50
+	private 专且东丂丗丙专万丄 丈丆丂且东丌丟丑东; //Field offset: 0x58
+	private bool 丒东一一丂一丞丟丂; //Field offset: 0x60
+	private bool 不丏丌东东丙丕专三; //Field offset: 0x61
 	[CompilerGenerated]
-	private SocketManager <七三不丘七丏丁下且>k__BackingField; //Field offset: 0x68
+	private SocketManager <丙与一丌丕丒七与业>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private float <丁丛丘丟丙丒丙丅丌>k__BackingField; //Field offset: 0x70
+	private float <万专丕丝丗丑丈与不>k__BackingField; //Field offset: 0x70
 
-	internal string 丁丌下世专世丕丏业
-	{
-		internal get { } //Length: 5
-		internal set { } //Length: 67
-	}
-
-	private bool 七丁丈丝丌丏丐丐万
-	{
-		private get { } //Length: 17
-	}
-
-	internal bool 七且东不专七业丁且
-	{
-		internal get { } //Length: 31
-	}
-
-	internal bool 丅丒一业丞丞与且七
-	{
-		internal get { } //Length: 224
-	}
-
-	internal float 三丐丂丗丈七丑与专
+	internal float 丂丟业丅丒下丞丝万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 6
@@ -107,12 +86,32 @@ internal class WebSocketManager : Singleton<WebSocketManager>
 		private set { } //Length: 6
 	}
 
-	internal bool 丌丆万七丂丌丌丟丌
+	private Socket 七丐上丗丙上上万不
+	{
+		private get { } //Length: 74
+	}
+
+	internal bool 三丏丘世与东丗丐丗
 	{
 		internal get { } //Length: 22
 	}
 
-	internal SocketManager 丌丐丆业丝丆业与且
+	internal bool 下七万丙七七业业与
+	{
+		internal get { } //Length: 224
+	}
+
+	private bool 下丆与丙三丕丄上且
+	{
+		private get { } //Length: 17
+	}
+
+	internal bool 下丏丐东丕丟丑丆丘
+	{
+		internal get { } //Length: 31
+	}
+
+	internal SocketManager 丌且丅丙一丗丞丈丟
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -120,24 +119,25 @@ internal class WebSocketManager : Singleton<WebSocketManager>
 		private set { } //Length: 13
 	}
 
-	internal float 丐三丝丂丞丞丙丙丏
-	{
-		internal get { } //Length: 300
-	}
-
-	internal bool 专丐下专丟万一七一
-	{
-		internal get { } //Length: 110
-	}
-
-	internal bool 东丙丅丌丄业丌丕上
+	internal bool 丑与丘丐丂七万丛丏
 	{
 		internal get { } //Length: 80
 	}
 
-	private Socket 丞丐三丝丗丁丕丞丞
+	internal bool 丒丛丗不丘万丕丝丈
 	{
-		private get { } //Length: 74
+		internal get { } //Length: 110
+	}
+
+	internal float 且下丁三丒丝世丗一
+	{
+		internal get { } //Length: 300
+	}
+
+	internal string 丞下丅业一丟专丗与
+	{
+		internal get { } //Length: 5
+		internal set { } //Length: 67
 	}
 
 	private static WebSocketManager() { }
@@ -146,97 +146,97 @@ internal class WebSocketManager : Singleton<WebSocketManager>
 
 	protected virtual void Awake() { }
 
-	private void OnApplicationFocus(bool 丐丆丅丕丛世丏丆上) { }
+	private void OnApplicationFocus(bool 万世丏专丆丟三不丌) { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal bool 一万丞丆丂世丅丑不() { }
+	private void 一万丌且上丆丘丅丞(Socket 一丘且丑丁丌万丂丒, Packet 丂丐丙三丄丏丝丞下, Object[] 丐丂丑丁且上一三丟) { }
 
-	private ValueTuple<Int32, Task`1<上丟丏丝丛丕业丅上>> 一三丟且丌不万丑业(string 业上与下上七上丝不, Dictionary<Object, Object> 丗不专下丒丗丞丝丄, float 丆与丐七一丑东东丘, 丗七丕万丗七丅万七 丑一丁丒丈丂丕丛丘, Byte[] 丙上丆世丄且丅且丘) { }
+	private object 一丑丐下丁丛丗丕丌(object 且丟丒丑丂丂与万业) { }
 
-	private void 一不丘业上丌专下万(string 且与丆丐业丗丒丟丝) { }
+	private void 丂丌丄丒不一业丒丝(object 上丗丝万七丅丏万且) { }
 
-	internal bool 一丐丏下七业三丞丌() { }
+	private void 丅丁丕东专专丗且丘(Dictionary<String, Object> 丂丂业丏丆且万丛丞, Dictionary<Object, Object> 丁专七世丈一丐丌丙, List<Byte[]> 丗丐丘丕丏上下丈丙) { }
 
-	internal void 一丝丌且万丂东丌一(string 丂丝丝丒丁丐丙丑业) { }
+	internal Task<丙业七万丙与与丏一> 丆丈丂丐上丆丒丆丕(string 丑丕丕下丌丞丒丘一) { }
 
-	internal Task<上丟丏丝丛丕业丅上> 一丝丌且万丂东丌一(string 丂丝丝丒丁丐丙丑业, Dictionary<Object, Object> 丗不专下丒丗丞丝丄) { }
+	internal Task<丙业七万丙与与丏一> 丆丈丂丐上丆丒丆丕(string 丑丕丕下丌丞丒丘一, Dictionary<Object, Object> 上丗丝万七丅丏万且) { }
 
-	[CompilerGenerated]
-	private void 丂丟丁三丕丄丌三三(SocketManager 丞丟丟上七丗不下丐) { }
+	internal bool 丆不下三丂丁丟丒专() { }
 
-	private void 万一三丏丁东丕与不(Dictionary<String, Object> 丛丗一七下业上丄丞, Dictionary<Object, Object> 业七丟丛丏丞专丒丂, List<Byte[]> 世万丄丟东丐丘丂丙) { }
+	internal bool 丆丒丘东世与与丙丗() { }
 
-	internal void 万丆与丙万不不不丆(string 丂丝丝丒丁丐丙丑业) { }
+	internal void 丈一丙与丂丟丛丟不(string 且上丆世丈丘东丗丏) { }
 
-	internal Task<上丟丏丝丛丕业丅上> 万丆与丙万不不不丆(string 丂丝丝丒丁丐丙丑业, Dictionary<Object, Object> 丗不专下丒丗丞丝丄) { }
+	internal Task<丙业七万丙与与丏一> 丈一丙与丂丟丛丟不(string 且上丆世丈丘东丗丏, Dictionary<Object, Object> 上丗丝万七丅丏万且) { }
 
-	private bool 丈世且丁上万丐丝与() { }
-
-	internal bool 三丒丒丑东三丑三业() { }
-
-	internal void 上丏丐丛丗丏丅上丐(string 丞丟丟上七丗不下丐) { }
+	internal void 丈不丆不丑东不丕丁() { }
 
 	[CompilerGenerated]
-	internal float 上业万丐与丄丗丆不() { }
+	private void 丈东一七七丅且世丕(float 丞丟丙丅下万丒丙七) { }
 
-	internal float 下丁丑丐世上三与丐() { }
-
-	private object 下专丐丅丆丒专万丑(object 丁丂七丘丞丌丘业不) { }
-
-	private void 下丕专世丝丐丅东不(object 丗不专下丒丗丞丝丄) { }
-
-	private void 不不业东丕丝下丑与(Object[] 丌丗与丈丂下丂丛七) { }
-
-	private void 与丈与下丛丘专东下(Dictionary<String, Object> 丛丗一七下业上丄丞, Dictionary<Object, Object> 业七丟丛丏丞专丒丂, List<Byte[]> 世万丄丟东丐丘丂丙) { }
-
-	internal int 与丌丙下丞丙丁一与(string 业上与下上七上丝不, Dictionary<Object, Object> 丗不专下丒丗丞丝丄) { }
-
-	internal int 与丌丙下丞丙丁一与(string 业上与下上七上丝不, Dictionary<Object, Object> 丗不专下丒丗丞丝丄, float 丆与丐七一丑东东丘) { }
-
-	internal int 与丌丙下丞丙丁一与(string 业上与下上七上丝不, Dictionary<Object, Object> 丗不专下丒丗丞丝丄, 丗七丕万丗七丅万七 丑一丁丒丈丂丕丛丘) { }
-
-	internal int 与丌丙下丞丙丁一与(string 业上与下上七上丝不) { }
-
-	internal int 与丌丙下丞丙丁一与(string 业上与下上七上丝不, 丗七丕万丗七丅万七 丑一丁丒丈丂丕丛丘) { }
-
-	internal Task<上丟丏丝丛丕业丅上> 与丟丟下上丙丕丒且(string 业上与下上七上丝不, Dictionary<Object, Object> 丗不专下丒丗丞丝丄) { }
-
-	internal Task<上丟丏丝丛丕业丅上> 与丟丟下上丙丕丒且(string 业上与下上七上丝不) { }
-
-	internal void 丏丅丈万一七且丙东() { }
+	internal string 上东丅与万丝下三丞() { }
 
 	[CompilerGenerated]
-	internal SocketManager 丏丝东丈丕下不不丛() { }
+	internal float 下上丌丐丐丘丒丕丑() { }
 
-	private void 丐下丟丂丟丙丂三专(Socket 下丌三三东丛丙丂世, Packet 专丕丐东丏且且东丕, Object[] 丌丗与丈丂下丂丛七) { }
+	private void 丌不七丈丞丐丈丞三() { }
 
-	[IteratorStateMachine(typeof(上一丅丌三丟丝东丈))]
-	private IEnumerable 丐丐上一七业丌丁丈() { }
+	internal bool 丌丘七业下丆丙下丈() { }
 
-	private void 丑丐七专丐丏丛丒丛(Socket 下丌三三东丛丙丂世, Packet 专丕丐东丏且且东丕, Object[] 丌丗与丈丂下丂丛七) { }
+	internal bool 丏丄不专丑丄丕丌业() { }
 
-	internal string 丗上丘丕丅东丛上七() { }
+	private void 丐不万丙专丘业丑丄(WebSocketTransport 丌丕丁丞丙东下丂丕) { }
 
-	private void 世丄丅丄七三不丅且() { }
+	[IteratorStateMachine(typeof(丘丟丘上业丙丅万丈))]
+	private IEnumerable 丗丈丞丂东且丝丈三() { }
+
+	internal void 丗且丂七三丟一丙丁(string 丞丟丙丅下万丒丙七) { }
+
+	private void 丗丙丆丌丅丈世且丁(Socket 一丘且丑丁丌万丂丒, Packet 丂丐丙三丄丏丝丞下, Object[] 丐丂丑丁且上一三丟) { }
+
+	internal float 且与丑丏与丛一丑一() { }
+
+	internal Task<丙业七万丙与与丏一> 丕丌丙丟与丁丆丙丅(string 且上丆世丈丘东丗丏, Dictionary<Object, Object> 上丗丝万七丅丏万且) { }
+
+	internal void 丕丌丙丟与丁丆丙丅(string 且上丆世丈丘东丗丏) { }
+
+	private void 世不下丝上丞丛丝丐(Dictionary<String, Object> 丂丂业丏丆且万丛丞, Dictionary<Object, Object> 丁专七世丈一丐丌丙, List<Byte[]> 丗丐丘丕丏上下丈丙) { }
+
+	private bool 世丝世丆业丛丕丌三(string 丑丕丕下丌丞丒丘一, object 上丗丝万七丅丏万且, Byte[] 丒丘丝专丏专丆丐下) { }
+
+	private Socket 丘三丙丆丌东与丐丅() { }
+
+	internal bool 业丅东丄丂丏一丅世() { }
+
+	internal void 业丏丅七丟一丅世丝() { }
 
 	[CompilerGenerated]
-	private void 丙七丅丘丅丆三丛三(float 丞丟丟上七丗不下丐) { }
+	private void 丛丐与丏丟万丗七丟(SocketManager 丞丟丙丅下万丒丙七) { }
 
-	private Socket 业丝丐丈丝丗丈丞专() { }
+	private void 东业丞丑世丘丘丁丏(Object[] 丐丂丑丁且上一三丟) { }
 
-	internal bool 丛东丕丛业丞丐丘丘() { }
+	private void 丞丁万丒丐丛业不丞(string 丁丗丄丂一丗万三一) { }
 
-	internal void 东丈世丐丐万下丑丞() { }
+	private bool 丞三丕丐与丟丁丙丏() { }
 
-	private void 东不与专东丞丘不专(WebSocketTransport 丗丏专丏丅丐丌丝与) { }
+	[CompilerGenerated]
+	internal SocketManager 丞专丑东丈丗丌丐丕() { }
 
-	internal bool 丞丌不丄东丘丕丝且() { }
+	private ValueTuple<Int32, Task`1<丙业七万丙与与丏一>> 丟丄下丂丌丝丐丛丟(string 丑丕丕下丌丞丒丘一, Dictionary<Object, Object> 上丗丝万七丅丏万且, float 下业丒一丁下丕丝丛, 丐丕世专丈东丏丛丕 东七下丆且丗东丏丞, Byte[] 丒丘丝专丏专丆丐下) { }
 
-	private bool 丟丟丐丕丂丆丗丒专(string 业上与下上七上丝不, object 丗不专下丒丗丞丝丄, Byte[] 丙上丆世丄且丅且丘) { }
+	internal int 丟上丘与七丟丂业丁(string 丑丕丕下丌丞丒丘一, Dictionary<Object, Object> 上丗丝万七丅丏万且, float 下业丒一丁下丕丝丛) { }
+
+	internal int 丟上丘与七丟丂业丁(string 丑丕丕下丌丞丒丘一, Dictionary<Object, Object> 上丗丝万七丅丏万且, 丐丕世专丈东丏丛丕 东七下丆且丗东丏丞) { }
+
+	internal int 丟上丘与七丟丂业丁(string 丑丕丕下丌丞丒丘一, 丐丕世专丈东丏丛丕 东七下丆且丗东丏丞) { }
+
+	internal int 丟上丘与七丟丂业丁(string 丑丕丕下丌丞丒丘一, Dictionary<Object, Object> 上丗丝万七丅丏万且) { }
+
+	internal int 丟上丘与七丟丂业丁(string 丑丕丕下丌丞丒丘一) { }
 
 }

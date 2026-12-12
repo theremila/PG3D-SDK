@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "NewGameBalancePageGetFreeGems"sv, "internal class NewGameBalancePageGetFreeGems : NewGameBalancePage"sv, ""sv, 3, -1},
     {"NewGameBalancePageGetFreeGems"sv, "field"sv, "_getGemsButton"sv, "private UIButton _getGemsButton; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"NewGameBalancePageGetFreeGems"sv, "field"sv, "_rewardCountLabel"sv, "private UILabel _rewardCountLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
-    {"NewGameBalancePageGetFreeGems"sv, "property"sv, "与丒丅丐丝丟不专专"sv, "public virtual bool 与丒丅丐丝丟不专专"sv, ""sv, 10, -1},
-    {"NewGameBalancePageGetFreeGems.与丒丅丐丝丟不专专"sv, "accessor"sv, "get"sv, "get { } //Length: 67"sv, ""sv, 12, -1},
+    {"NewGameBalancePageGetFreeGems"sv, "property"sv, "丄丑三丄丌丐丝丌且"sv, "public virtual bool 丄丑三丄丌丐丝丌且"sv, ""sv, 10, -1},
+    {"NewGameBalancePageGetFreeGems.丄丑三丄丌丐丝丌且"sv, "accessor"sv, "get"sv, "get { } //Length: 67"sv, ""sv, 12, -1},
     {"NewGameBalancePageGetFreeGems"sv, "method"sv, "NewGameBalancePageGetFreeGems"sv, "public NewGameBalancePageGetFreeGems() { }"sv, ""sv, 15, -1},
     {"NewGameBalancePageGetFreeGems"sv, "method"sv, "get_CanShow"sv, "public virtual bool get_CanShow() { }"sv, ""sv, 17, -1},
     {"NewGameBalancePageGetFreeGems"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 19, -1},
     {"NewGameBalancePageGetFreeGems"sv, "method"sv, "U_GetGems"sv, "public void U_GetGems() { }"sv, ""sv, 21, -1},
     {"NewGameBalancePageGetFreeGems"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 23, -1},
-    {"NewGameBalancePageGetFreeGems"sv, "method"sv, "丑且丕丁业万丑丝丏"sv, "protected virtual void 丑且丕丁业万丑丝丏() { }"sv, ""sv, 25, -1},
+    {"NewGameBalancePageGetFreeGems"sv, "method"sv, "东丌丏丄丐专丕丛丗"sv, "protected virtual void 东丌丏丄丐专丕丛丗() { }"sv, ""sv, 25, -1},
 }};
 }

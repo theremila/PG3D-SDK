@@ -1,6 +1,6 @@
 namespace Modes.PumpkinHunting;
 
-internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
 
 	public PumpkinHuntingTutorialBanner() { }
@@ -23,6 +23,6 @@ internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 三�
 
 	public override void TurnOn() { }
 
-	internal static void 不丅三丘一不丏丏不() { }
+	internal static void 丁丄丟丅世丂丄七丛() { }
 
 }

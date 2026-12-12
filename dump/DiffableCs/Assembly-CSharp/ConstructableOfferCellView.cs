@@ -12,19 +12,19 @@ internal sealed class ConstructableOfferCellView : PGBehaviour
 	private GameObject cantSeletItem; //Field offset: 0x68
 	[SerializeField]
 	private GameObject selectionHighlight; //Field offset: 0x70
-	private ConstructableOfferView 丅丈三丌丏丅丏下丙; //Field offset: 0x78
-	private 业丛丂丝三丄东丌丐 业三丁丘七丒专丘专; //Field offset: 0x80
+	private ConstructableOfferView 且丁丝七丒万不丞丒; //Field offset: 0x78
+	private 丂丒七与丑丑丏丂东 业丙七丙丌丝丐七世; //Field offset: 0x80
 
 	public ConstructableOfferCellView() { }
 
 	public void U_GoToSelection() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丆上丄丐丂丂丞丝丟(bool 丌一丄丅与丁丂丝丏) { }
 
-	internal void 丏丟三丄丒丌且丐丞(bool 丑上七丁万丙不丈丟) { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 世丘业丑丘丈丟丟丙(bool 万万丏丂业丒东丝丛) { }
+	internal void 丒丗丌丗业丄丗丁世(bool 不业业丏不丅下丌七) { }
 
-	internal void 丙一丈丞上万丑业丝(ConstructableOfferView 丏与丙业七丒丙丞与, 业丛丂丝三丄东丌丐 丐下丝丁丁丏丆万丁) { }
+	internal void 世丅专与且万丌丗七(ConstructableOfferView 丂一三丌丌专丟丙丘, 丂丒七与丑丑丏丂东 丗丞丏与万业丘专业) { }
 
 }

@@ -13,15 +13,15 @@ internal class BaseDebugWindow : PGBehaviour
 
 		public <>c() { }
 
-		internal SocketManager 丈丐丟丘丑丑丘丛与(WebSocketManager x) { }
+		internal SocketManager 丅丟世下丐东丟丟丒(WebSocketManager x) { }
 
-		internal States 丝丒丂丙世三丘七七(SocketManager x) { }
+		internal States 丐丑专不万丁丐丈万(SocketManager x) { }
 
 	}
 
 
 	public BaseDebugWindow() { }
 
-	internal void 丂且丒一丑世与一三(Action<States> 七一丑丞丞丑丛与丑) { }
+	internal void 一丙丄丗丞丒七七三(Action<States> 丙丄世世丌丌丟丝万) { }
 
 }

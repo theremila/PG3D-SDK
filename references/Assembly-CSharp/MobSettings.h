@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/MobSettings.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "struct"sv, "MobSettings"sv, "public struct MobSettings"sv, ""sv, 3, -1},
     {"MobSettings"sv, "field"sv, "nameBot"sv, "public string nameBot; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"MobSettings"sv, "field"sv, "targetType"sv, "public 世丄丂三下且丁丑丞 targetType; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"MobSettings"sv, "field"sv, "targetType"sv, "public 丝丐不丈下丂且专丑 targetType; //Field offset: 0x8"sv, ""sv, 6, 8},
 }};
 }

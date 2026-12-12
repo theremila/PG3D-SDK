@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"InGameGUIPart_Siege"sv, "field"sv, "siegeEventLabel"sv, "private UILabel siegeEventLabel; //Field offset: 0x28"sv, "[SerializeField]"sv, 6, 40},
     {"InGameGUIPart_Siege"sv, "field"sv, "siegeEventEndLabel"sv, "private UILabel siegeEventEndLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 8, 48},
     {"InGameGUIPart_Siege"sv, "field"sv, "containerUI"sv, "internal SiegeContainerGUI containerUI; //Field offset: 0x38"sv, "[SerializeField]"sv, 10, 56},
-    {"InGameGUIPart_Siege"sv, "field"sv, "丙丈不世业丑丕万丈"sv, "private float 丙丈不世业丑丕万丈; //Field offset: 0x40"sv, ""sv, 11, 64},
+    {"InGameGUIPart_Siege"sv, "field"sv, "且下三一且七下丏丐"sv, "private float 且下三一且七下丏丐; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"InGameGUIPart_Siege"sv, "method"sv, "InGameGUIPart_Siege"sv, "public InGameGUIPart_Siege() { }"sv, ""sv, 13, -1},
     {"InGameGUIPart_Siege"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"InGameGUIPart_Siege"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},
-    {"InGameGUIPart_Siege"sv, "method"sv, "专不下下丝丏丕丌丙"sv, "internal void 专不下下丝丏丕丌丙(string 三上上丒东丘丝一丅, float 与丒丘一丌不万万丘, bool 丅丒东业业丆七丏不) { }"sv, ""sv, 19, -1},
+    {"InGameGUIPart_Siege"sv, "method"sv, "不专万七丟业与丆丅"sv, "internal void 不专万七丟业与丆丅(string 丘业丑丕丕丅丙与不, float 丏一丒上丛丝丏三丌, bool 丕丒丛七丕下丞丅丞) { }"sv, ""sv, 19, -1},
 }};
 }

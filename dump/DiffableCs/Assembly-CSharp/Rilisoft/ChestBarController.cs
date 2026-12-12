@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class ChestBarController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世丏丅七与丁丐丏丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐世下丗且丝丌七丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class ChestBarController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世丏丅七与丁丐丏丐(int <>1__state) { }
+		public 丐世下丗且丝丌七丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,7 +47,7 @@ public class ChestBarController : MonoBehaviour
 	private List<Transform> _3dChestsPlacePoints; //Field offset: 0x28
 	[SerializeField]
 	private AudioClip _openChestSound; //Field offset: 0x30
-	private List<Animator> 丆丄丞丞东丞丁丏丑; //Field offset: 0x38
+	private List<Animator> 丞丗丏专下丏丝与丛; //Field offset: 0x38
 
 	public ChestBarController() { }
 
@@ -57,17 +57,17 @@ public class ChestBarController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(世丏丅七与丁丐丏丐))]
-	private IEnumerator 万七丑丌下丞丒丏下() { }
+	private void 丆丁丙下万丛且丟一() { }
 
-	private void 丈丞丒丒丄丙万丗不() { }
+	private void 丗且丂东下丒丏上业() { }
 
-	private void 丑丕丄一丝丝丕丛丐() { }
+	private void 世与丘丝不万与专丈() { }
 
-	private void 丑丕丄一丝丝丕丛丐(int 七丞丌东上丅上三丞) { }
+	[IteratorStateMachine(typeof(丐世下丗且丝丌七丄))]
+	private IEnumerator 丘丘丙与丗万三丅业() { }
 
-	private void 丒一丅三丒不不下丆() { }
+	private void 东下丟丝丌一万丘万() { }
 
-	private void 业丕丗世与世专与丞() { }
+	private void 东下丟丝丌一万丘万(int 丐业业上丆上丂丑丑) { }
 
 }

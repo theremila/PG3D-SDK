@@ -2,7 +2,7 @@
 
 internal sealed class AvardPanelOkBtn : MonoBehaviour
 {
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
 
 	public AvardPanelOkBtn() { }
 

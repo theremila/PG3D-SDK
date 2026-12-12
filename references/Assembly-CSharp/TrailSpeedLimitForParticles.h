@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TrailSpeedLimitForParticles.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TrailSpeedLimitForParticles"sv, "public class TrailSpeedLimitForParticles : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TrailSpeedLimitForParticles"sv, "field"sv, "丑下丌三专七世上与"sv, "private float 丑下丌三专七世上与; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"TrailSpeedLimitForParticles"sv, "field"sv, "丟万东与专东与丂丕"sv, "private float 丟万东与专东与丂丕; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"TrailSpeedLimitForParticles"sv, "field"sv, "丑丞且不丛与且丂下"sv, "private float 丑丞且不丛与且丂下; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"TrailSpeedLimitForParticles"sv, "field"sv, "丒丐丌丙丐丆丝丌东"sv, "private Vector3 丒丐丌丙丐丆丝丌东; //Field offset: 0x2C"sv, ""sv, 8, 44},
+    {"TrailSpeedLimitForParticles"sv, "field"sv, "不业丅与丂丕一业丗"sv, "private float 不业丅与丂丕一业丗; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"TrailSpeedLimitForParticles"sv, "field"sv, "丑一丄世丐丂丈丗丘"sv, "private float 丑一丄世丐丂丈丗丘; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"TrailSpeedLimitForParticles"sv, "field"sv, "丅万丑丏丂上丘丒一"sv, "private float 丅万丑丏丂上丘丒一; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"TrailSpeedLimitForParticles"sv, "field"sv, "且七丒丏丛三业丘专"sv, "private Vector3 且七丒丏丛三业丘专; //Field offset: 0x2C"sv, ""sv, 8, 44},
     {"TrailSpeedLimitForParticles"sv, "field"sv, "max_speed"sv, "public float max_speed; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"TrailSpeedLimitForParticles"sv, "field"sv, "lifetime"sv, "public float lifetime; //Field offset: 0x3C"sv, ""sv, 10, 60},
     {"TrailSpeedLimitForParticles"sv, "field"sv, "ps"sv, "public ParticleSystem ps; //Field offset: 0x40"sv, ""sv, 11, 64},

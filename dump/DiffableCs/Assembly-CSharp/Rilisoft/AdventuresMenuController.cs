@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 internal sealed class AdventuresMenuController : MonoBehaviour
 {
-	private float 丛丐丆东与东专丟丝; //Field offset: 0x20
+	private float 且万丝丁丑丒万上与; //Field offset: 0x20
 	[SerializeField]
 	private UIButton sandboxButton; //Field offset: 0x28
 	[SerializeField]
@@ -14,8 +14,8 @@ internal sealed class AdventuresMenuController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private bool 七丟丘丙世东丐上丕() { }
+	private void 七专丕丝丅下一丟丆() { }
 
-	private void 丄一下丙丆丂专丛丕() { }
+	private bool 丌丑丈不丑丞业与丑() { }
 
 }

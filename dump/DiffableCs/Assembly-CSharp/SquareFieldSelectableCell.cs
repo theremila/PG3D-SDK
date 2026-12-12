@@ -3,7 +3,7 @@
 internal class SquareFieldSelectableCell : SquareFieldPhysicsCell
 {
 	[CompilerGenerated]
-	private sealed class 上丌丗下丙七与丁丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东不丁下丑下东丕世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class SquareFieldSelectableCell : SquareFieldPhysicsCell
 		}
 
 		[DebuggerHidden]
-		public 上丌丗下丙七与丁丕(int <>1__state) { }
+		public 东不丁下丑下东丕世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +40,7 @@ internal class SquareFieldSelectableCell : SquareFieldPhysicsCell
 
 	}
 
-	private bool 丄且丝丘丑丏丝丈丅; //Field offset: 0xB8
+	private bool 丅丌丌丈万业丆且七; //Field offset: 0xB8
 	[SerializeField]
 	private GameObject _triggeredMarker; //Field offset: 0xC0
 	[SerializeField]
@@ -57,17 +57,17 @@ internal class SquareFieldSelectableCell : SquareFieldPhysicsCell
 	private Color cannotPlaceColor; //Field offset: 0xF8
 	[SerializeField]
 	private Texture glossTexture; //Field offset: 0x108
-	private string 丐丙丗上丞丙不丙丈; //Field offset: 0x110
-	private string 丁一丗丂丝丂丙丂东; //Field offset: 0x118
-	private Coroutine 不丄丌丂丁专七丈与; //Field offset: 0x120
-	private List<Renderer> 七丝丆丌丅丐丌丑丈; //Field offset: 0x128
+	private string 万丅一专东丄东丂丅; //Field offset: 0x110
+	private string 丐与丁丁丕丘东丆丕; //Field offset: 0x118
+	private Coroutine 七丑丒三上丐不丗七; //Field offset: 0x120
+	private List<Renderer> 东丟七业丆丕丛丙丂; //Field offset: 0x128
 	[SerializeField]
 	private float scrollSpeed; //Field offset: 0x130
-	private float 丏丘一且丛七下三下; //Field offset: 0x134
-	internal Vector3 万丄丁丂丅世上丒东; //Field offset: 0x138
+	private float 丕丙丝万丘丞丞丄丑; //Field offset: 0x134
+	internal Vector3 与丒丝丕丏丂丆丐丘; //Field offset: 0x138
 	[SerializeField]
 	internal Transform placeForTurretInfo; //Field offset: 0x148
-	private Vector3 东丏不丝世丆东丗业; //Field offset: 0x150
+	private Vector3 且上丝丘东丛丒丙丁; //Field offset: 0x150
 	[SerializeField]
 	private Renderer rarityColor; //Field offset: 0x160
 
@@ -77,25 +77,25 @@ internal class SquareFieldSelectableCell : SquareFieldPhysicsCell
 
 	internal void Update() { }
 
-	private void 丁丈丁丙丐丈专万一() { }
+	private void 丏丅丗东上丂丒丏一() { }
 
-	internal virtual void 丈丞业万丐丑万丙丗() { }
+	private Color 丒丄丑丁丏丌丝且丟() { }
 
-	private void 与下万与丕且丆丝丕() { }
+	private void 丒丘丂一丞业世丙丗() { }
 
-	internal void 丏丏丏万业丗丝丒丒(bool 丄且丝丘丑丏丝丈丅) { }
+	internal void 且丞丅上丂一丞上丑(bool 丅丌丌丈万业丆且七) { }
 
-	private Color 丏丗丅一丗丁世七业() { }
+	internal void 丕丐世专且丑丏业丂(Transform 世丞丟一下丕丕丌丏, Vector3 丈专丅与丝丟丅丘丗) { }
 
-	internal void 丐丌丘丐与东不七丆(Vector3 丐万三东丄丞丑丅专) { }
+	[IteratorStateMachine(typeof(东不丁下丑下东丕世))]
+	private IEnumerator 丕世丑业丐丟丄丗丆() { }
 
-	[IteratorStateMachine(typeof(上丌丗下丙七与丁丕))]
-	private IEnumerator 丙丁一三丁丟丘且丅() { }
+	internal void 丘丟丐业丕不不丝万(Vector3 东丐丙丌七丄丝世丄) { }
 
-	internal void 业丟且业丁专丄丑业() { }
+	internal virtual void 业丆丘专丝丝丛丕丛() { }
 
-	internal void 东丕丅专丌丅丒且业(Transform 丑丌且丕丁丈丘不不, Vector3 丗万业丂丄丁丘丗丞) { }
+	internal void 东丂丁丏丒丒不丂丗() { }
 
-	internal void 丞丛丅丞与三丝丈上() { }
+	internal void 丟丈丌丄丁丕与丘三() { }
 
 }

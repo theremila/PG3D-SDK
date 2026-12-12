@@ -13,22 +13,22 @@ public class FortItemEffectFreeCoins : FortItemEffectPerInterval
 
 		public <>c() { }
 
-		internal bool 丄丟丅丒丁世丑丂丅(FortItemBuff b) { }
+		internal float 丁万丅丟业丏丕世丕(FortItemBuff m) { }
 
-		internal float 专丗下上丟丕丌三丈(FortItemBuff m) { }
+		internal bool 丗丗丞丒下丙丁不丄(FortItemBuff b) { }
 
 	}
 
 
-	protected virtual long 丙七丛丗丙世丘世丙
+	protected virtual long 丐丗专东七且丈三丝
 	{
 		 get { } //Length: 6
 	}
 
 	public FortItemEffectFreeCoins() { }
 
-	protected virtual bool 上丞世丏丌丑丏丞且(int 世丐与三且丘丄且下) { }
+	protected virtual bool 七下丘专丐丕上丒上(int 丄上丄丄三丛丕三丗) { }
 
-	protected virtual long 丐业东一不丘世丁丝() { }
+	protected virtual long 三丘东丛与丁三不丕() { }
 
 }

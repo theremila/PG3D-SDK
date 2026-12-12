@@ -20,8 +20,8 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Competition.CompetitionCell"sv, "method"sv, "SetAsPlayer"sv, "public void SetAsPlayer() { }"sv, ""sv, 16, -1},
     {"Competition.CompetitionCell"sv, "method"sv, "SetUpdatingData"sv, "public void SetUpdatingData() { }"sv, ""sv, 18, -1},
     {"Competition.CompetitionCell"sv, "method"sv, "U_OnClick"sv, "public void U_OnClick() { }"sv, ""sv, 20, -1},
-    {"Competition.CompetitionCell"sv, "method"sv, "一丞丈丂丐丄丟丕丆"sv, "private void 一丞丈丂丐丄丟丕丆() { }"sv, ""sv, 22, -1},
-    {"Competition.CompetitionCell"sv, "method"sv, "丅与一且上丟七丘丒"sv, "private void 丅与一且上丟七丘丒() { }"sv, ""sv, 24, -1},
-    {"Competition.CompetitionCell"sv, "method"sv, "丏丅丑丆上丛且丑万"sv, "internal static void 丏丅丑丆上丛且丑万(bool 不丁丒三与万丆丑专) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"Competition.CompetitionCell"sv, "method"sv, "丒丒丄丆世丂专丂丆"sv, "private void 丒丒丄丆世丂专丂丆() { }"sv, ""sv, 22, -1},
+    {"Competition.CompetitionCell"sv, "method"sv, "丛下丟丐丘且万上业"sv, "internal static void 丛下丟丐丘且万上业(bool 一东丏不丗下丛专世) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"Competition.CompetitionCell"sv, "method"sv, "丞丘丟一一与三丟万"sv, "private void 丞丘丟一一与三丟万() { }"sv, ""sv, 27, -1},
 }};
 }

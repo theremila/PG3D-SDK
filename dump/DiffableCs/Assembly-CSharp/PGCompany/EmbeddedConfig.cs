@@ -3,10 +3,12 @@ namespace PGCompany;
 public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiver
 {
 	[CompilerGenerated]
-	private sealed class 丄丒丕丐不丆丑专丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丅丘不且丐与下丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
+		public WWW request; //Field offset: 0x20
+		public string prefabName; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -21,7 +23,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 		}
 
 		[DebuggerHidden]
-		public 丄丒丕丐不丆丑专丘(int <>1__state) { }
+		public 丁丅丘不且丐与下丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +42,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌下丏三与丝丙丗丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂下下丁丟丝丟丗与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -58,7 +60,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 		}
 
 		[DebuggerHidden]
-		public 丌下丏三与丝丙丗丑(int <>1__state) { }
+		public 丂下下丁丟丝丟丗与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -77,44 +79,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丕丞丅丏丕丝丐且 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丌丕丞丅丏丕丝丐且(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丏万丁丌丏七专三丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丈下丈万丆世不业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -134,7 +99,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 		}
 
 		[DebuggerHidden]
-		public 丏万丁丌丏七专三丙(int <>1__state) { }
+		public 万丈下丈万丆世不业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -153,7 +118,44 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丞丌丝丙万丂丝丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丒丏不丕且与丄丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 与丒丏不丕且与丄丕(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 与丕专上下专三丌丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -173,7 +175,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 		}
 
 		[DebuggerHidden]
-		public 且丞丌丝丙万丂丝丒(int <>1__state) { }
+		public 与丕专上下专三丌丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -192,12 +194,10 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丁丈七不丘上丁一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东万丁丅丝丅下上三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public WWW request; //Field offset: 0x20
-		public string prefabName; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -212,7 +212,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 		}
 
 		[DebuggerHidden]
-		public 丝丁丈七不丘上丁一(int <>1__state) { }
+		public 东万丁丅丝丅下上三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -230,21 +230,21 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 
 	}
 
-	private static float 丈丟丌丞丕丛东丛丄; //Field offset: 0x0
-	private static float 三与三丅下丐丂且丁; //Field offset: 0x4
-	private static string 三丅一下业丆丙不上; //Field offset: 0x8
-	private static readonly UTF8Encoding 且不丑丘与下东丄万; //Field offset: 0x10
+	private static float 丈丞上万丈丁东专丐; //Field offset: 0x0
+	private static float 丅丙不丞不三丙丗不; //Field offset: 0x4
+	private static string 丅丁不丒上丆丘丆丝; //Field offset: 0x8
+	private static readonly UTF8Encoding 东七丙不下且丘丁一; //Field offset: 0x10
 	[CompilerGenerated]
-	private EventHandler 丈丐丏七丑丕丌丅专; //Field offset: 0x20
+	private EventHandler 丒与丁丑丐三丈丒一; //Field offset: 0x20
 	[SerializeField]
 	internal List<EmbeddedConfigEntry> Configs; //Field offset: 0x28
-	internal Dictionary<ConfigId, EmbeddedConfigEntry> 七丌丛丘丙下万下丌; //Field offset: 0x30
+	internal Dictionary<ConfigId, EmbeddedConfigEntry> 丁丄与丌丐丙丐丏丗; //Field offset: 0x30
 	[SerializeField]
-	private 七丟且丂三丘丑下丂 _configPlatform; //Field offset: 0x38
-	private DateTime 丛丙丝万三丛丈丆万; //Field offset: 0x40
-	private CancellationTokenSource 丒丁一丑七丒专丆丌; //Field offset: 0x48
+	private 丒三丝丆万与且丄且 _configPlatform; //Field offset: 0x38
+	private DateTime 丗万丝丝三一上业丑; //Field offset: 0x40
+	private CancellationTokenSource 丆丐世业丒东不东专; //Field offset: 0x48
 
-	public event EventHandler 丈丐丏七丑丕丌丅专
+	public event EventHandler 丒与丁丑丐三丈丒一
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -252,25 +252,25 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 		 remove { } //Length: 158
 	}
 
-	public bool 丄不丞且世丅东丄业
-	{
-		 get { } //Length: 99
-		 set { } //Length: 146
-	}
-
-	public 七丟且丂三丘丑下丂 万丕丈万业七丟上七
+	public 丒三丝丆万与且丄且 丅丐业丟丒下丑不丙
 	{
 		 get { } //Length: 4
 	}
 
-	public static List<ConfigId> 与与一且丕一与上且
+	public static List<ConfigId> 丆业丅丕丒丏不三丘
 	{
 		 get { } //Length: 82
 	}
 
-	public DateTime 丑丄丕下丟万丆万丟
+	public DateTime 丌丄不且丄丁世丑专
 	{
 		 get { } //Length: 5
+	}
+
+	public bool 丙丘不丑丕且丆世丌
+	{
+		 get { } //Length: 99
+		 set { } //Length: 146
 	}
 
 	private static EmbeddedConfig() { }
@@ -278,7 +278,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 	public EmbeddedConfig() { }
 
 	[CompilerGenerated]
-	public void add_SaveRequired(EventHandler 丞丟丟上七丗不下丐) { }
+	public void add_SaveRequired(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	public static List<ConfigId> get_BalanceConfigs() { }
 
@@ -286,7 +286,7 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 
 	public DateTime get_LastUpdated() { }
 
-	public 七丟且丂三丘丑下丂 get_Platform() { }
+	public 丒三丝丆万与且丄且 get_Platform() { }
 
 	public override void OnAfterDeserialize() { }
 
@@ -295,88 +295,88 @@ public sealed class EmbeddedConfig : MonoBehaviour, ISerializationCallbackReceiv
 	private void OnValidate() { }
 
 	[CompilerGenerated]
-	public void remove_SaveRequired(EventHandler 丞丟丟上七丗不下丐) { }
+	public void remove_SaveRequired(EventHandler 丞丟丙丅下万丒丙七) { }
 
-	public void set_IsDirty(bool 丞丟丟上七丗不下丐) { }
-
-	private void 丂丄丈东一业丑丌丙() { }
-
-	private void 丂丒丁丗丙丞与下丝() { }
-
-	private static bool 丂丗七一丆下丙丒且(七丟且丂三丘丑下丂 上丐丅丂三丞丝丝丈) { }
-
-	private static string 丂丛丁丄上东下丗三(七丟且丂三丘丑下丂 上丐丅丂三丞丝丝丈) { }
-
-	private static void 七世丕万丄一丄丆丌(七丟且丂三丘丑下丂 上丐丅丂三丞丝丝丈, string 丟丅上丕丟丌世丛丐) { }
-
-	[IteratorStateMachine(typeof(丌丕丞丅丏丕丝丐且))]
-	private static IEnumerator<Object> 七丞丛丘一丘与丄上(string 丟丅上丕丟丌世丛丐, string 丈丙丌丘丘与丞丕三, string 东丗丌丒丒一下丟丟, Action<String> 七丟业丅世不业业丏) { }
+	public void set_IsDirty(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丄不丟丞丗丐丏丝下(string 三上上丒东丘丝一丅) { }
+	private void 一丑不丐万专丕与丄(string 丘业丑丕丕丅丙与不) { }
 
-	private void 丄丗丛丘一丘丌专业() { }
+	private void 丁丙且丛丞一丙丏一() { }
 
-	private void 丅与东丈丅与丕上专() { }
+	private static void 丁丝丒丈与丞丈上丒(丒三丝丆万与且丄且 丁丁丙且丁业丂丆丛, string 丈专丘丄丈丛东丛丞) { }
 
-	[IteratorStateMachine(typeof(丏万丁丌丏七专三丙))]
-	private IEnumerator<Object> 丅且丂丙丕业丏东丁(CancellationToken 丛丝丙七丑丅丆丞三) { }
+	[IteratorStateMachine(typeof(与丕专上下专三丌丆))]
+	private static IEnumerator<Object> 七丝与世丝与丑七丝(WWW 丁专七世丈一丐丌丙, string 丈专丘丄丈丛东丛丞) { }
 
-	private void 丆丈专不丐丛上丄丑() { }
+	private void 丄丒七七世丛丐丌丆(string 与丁丙万丂丄丄一丅, string 丙丘东丗丄三丁且丟, Action<String> 不上丒业丑不丅丆与) { }
 
-	[IteratorStateMachine(typeof(丄丒丕丐不丆丑专丘))]
-	private static IEnumerator<Object> 丈丏东与丝七丙丅丞(ConfigId 丙丐丟丗丁万丟丛丛, string 丟丅上丕丟丌世丛丐) { }
+	private void 丅丘丞丕丗丗世丕七() { }
 
-	private void 下丆下万丏专丑不丗() { }
+	private void 丆丄业丞上丁丄三丗() { }
 
-	private void 下上丟万丂世三下丆() { }
+	private static bool 丆丒且丛丐一且丛上(丒三丝丆万与且丄且 丁丁丙且丁业丂丆丛) { }
 
-	private void 丏三不丙丌丘三丞丕(List<ConfigId> 三丅丑一上与丑丈丆) { }
+	private void 丆丗丛与丞丄丈专丂() { }
 
-	private void 丏丌专丈且丕专丒丘() { }
+	private static string 丈丑下丒丐丗一世丞(丒三丝丆万与且丄且 丁丁丙且丁业丂丆丛) { }
 
-	private void 丏丟七丏丅丒丂不丙() { }
+	private void 三丏丞丂丕一丘丆业() { }
 
-	private void 丐七丑丝丅丅丟丈七(string 丈丙丌丘丘与丞丕三, string 东丗丌丒丒一下丟丟, Action<String> 七丟业丅世不业业丏) { }
+	private void 上丈丙世丞丘丄一下() { }
 
-	private void 丐丙丘丐三三且不丒() { }
+	private static void 上丏丅丈万丛丝三三(丒三丝丆万与且丄且 丁丁丙且丁业丂丆丛, string 丈专丘丄丈丛东丛丞) { }
+
+	private static void 下丁下一世丄且七丅(ConfigId 丐丄丈业丆七丆不丕, string 丌丑丛与不丙丟不与, string 丈专丘丄丈丛东丛丞, bool 且丒丁丅丄丒丝不丛 = true) { }
+
+	private void 下丞丐丐专丘丆丘丕() { }
+
+	private void 不世上东丂丟一丐万() { }
+
+	[IteratorStateMachine(typeof(与丒丏不丕且与丄丕))]
+	private static IEnumerator<Object> 与丏丕丈丝且丗下丙(ConfigId 下三上万丛丛丄丝丟, string 丈专丘丄丈丛东丛丞) { }
+
+	private void 丏上丛丈丁丂丂且丆() { }
+
+	private static string 丏丘丐丒丟东七丕专(丒三丝丆万与且丄且 丁丁丙且丁业丂丆丛) { }
+
+	[IteratorStateMachine(typeof(丂下下丁丟丝丟丗与))]
+	private static IEnumerator<Object> 丐丙业下丆丂业丐丐(ConfigId 下三上万丛丛丄丝丟, string 丈专丘丄丈丛东丛丞, 丒三丝丆万与且丄且 丁丌丒丅丁丐丐不丑) { }
+
+	private void 丒丄业专七丂丗万三() { }
+
+	private static string 丒丟丄一丘丞下丈丌(丒三丝丆万与且丄且 丁丁丙且丁业丂丆丛) { }
+
+	[IteratorStateMachine(typeof(万丈下丈万丆世不业))]
+	private IEnumerator<Object> 丗丐丈业上世世丛一(CancellationToken 丌一丘丈丆世丒下丕) { }
+
+	private void 丗且三丅三丙七丞与() { }
+
+	private void 丗丞丐丗丏丒世丄丗() { }
+
+	[IteratorStateMachine(typeof(丁丅丘不且丐与下丒))]
+	private static IEnumerator<Object> 且三丕世东世丂丕丆(WWW 丁专七世丈一丐丌丙, string 丈专丘丄丈丛东丛丞) { }
+
+	private void 且与丌丄丕丆丁丛丕() { }
 
 	[CompilerGenerated]
-	private void 丑丑一丏丁丛丛丁七(string 三上上丒东丘丝一丅) { }
+	private void 丕丗三东丌丂业丕万(string 丘业丑丕丕丅丙与不) { }
 
-	[IteratorStateMachine(typeof(且丞丌丝丙万丂丝丒))]
-	private static IEnumerator<Object> 丗丛与丕一与一丌丒(WWW 业七丟丛丏丞专丒丂, string 丟丅上丕丟丌世丛丐) { }
+	private static string 丘丅专与与丞上东丟(丒三丝丆万与且丄且 丁丁丙且丁业丂丆丛) { }
 
-	private void 丕三丕一丂丝丆丈万() { }
+	private void 丘与丒丒丂丁且丂丗(List<ConfigId> 专万丁丟一丌与且万) { }
 
-	private static string 丕且三且丑丛世且丌(七丟且丂三丘丑下丂 上丐丅丂三丞丝丝丈) { }
+	[IteratorStateMachine(typeof(东万丁丅丝丅下上三))]
+	private static IEnumerator<Object> 业七丙业世不不丄专(string 丈专丘丄丈丛东丛丞, string 与丁丙万丂丄丄一丅, string 丙丘东丗丄三丁且丟, Action<String> 不上丒业丑不丅丆与) { }
 
-	[IteratorStateMachine(typeof(丝丁丈七不丘上丁一))]
-	private static IEnumerator<Object> 世丂丆三丂丏东丂东(WWW 业七丟丛丏丞专丒丂, string 丟丅上丕丟丌世丛丐) { }
+	private void 丝与丘一丛且丗丙一() { }
 
-	private void 丙丛丟丙七与丛万丐() { }
+	private void 丝专丘丏下业丂万不() { }
 
-	private static void 业七丘业丗丌丗且丞(ConfigId 专万丁丌且丌万丟丘, string 丟丘丂丝丐万一丛丗, string 丟丅上丕丟丌世丛丐, bool 且丆东七丕业丏丐丅 = true) { }
+	private void 丞丈丈与丘专丅业丕(List<ConfigId> 专万丁丟一丌与且万) { }
 
-	private void 丛丁丆丁丂下丕丘丟() { }
+	private void 丟丅丘万不丌丕且丕() { }
 
-	private void 丛丝丁世丁丏世丂丐(List<ConfigId> 三丅丑一上与丑丈丆) { }
-
-	private void 东丗专业丕丗丟丌三() { }
-
-	[IteratorStateMachine(typeof(丌下丏三与丝丙丗丑))]
-	private static IEnumerator<Object> 丝丘丛上丌丘丘专万(ConfigId 丙丐丟丗丁万丟丛丛, string 丟丅上丕丟丌世丛丐, 七丟且丂三丘丑下丂 丗与丐丛丘万下且三) { }
-
-	private void 丞丈上丂丟东专东且() { }
-
-	private static string 丞上上一丝三上丟丂(七丟且丂三丘丑下丂 上丐丅丂三丞丝丝丈) { }
-
-	private void 丞丝丁丒三丗上丁丈() { }
-
-	private static string 丞丞丐丁丈丞丏丛万(七丟且丂三丘丑下丂 上丐丅丂三丞丝丝丈) { }
-
-	private static void 丟下与丏丛丌上世丗(七丟且丂三丘丑下丂 上丐丅丂三丞丝丝丈, string 丟丅上丕丟丌世丛丐) { }
-
-	private void 丟业与丂一业丑东丁() { }
+	private void 丟业丄丟丏丟业丙丗() { }
 
 }

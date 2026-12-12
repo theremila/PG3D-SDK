@@ -3,58 +3,7 @@
 public class RubickCubeController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丐业丒丝丅丞丄丑 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public RubickCubeController <>4__this; //Field offset: 0x20
-		public 丏不且丄丌丝丁七世 face; //Field offset: 0x28
-		private Transform <targetTransform>5__2; //Field offset: 0x30
-		private float <duration>5__3; //Field offset: 0x38
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丆丐业丒丝丅丞丄丑(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal enum 丏不且丄丌丝丁七世 : int
-	{
-		Blue = 0,
-		Red = 1,
-		Orange = 2,
-		Green = 3,
-		Violet = 4,
-		White = 5,
-	}
-
-	[CompilerGenerated]
-	private sealed class 丐世丘丕丛丘三丙丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丕上且丁丟丗丗丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -75,7 +24,58 @@ public class RubickCubeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丐世丘丕丛丘三丙丈(int <>1__state) { }
+		public 万丕上且丁丟丗丗丅(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	internal enum 丑丙万丝业下丞世三 : int
+	{
+		Blue = 0,
+		Red = 1,
+		Orange = 2,
+		Green = 3,
+		Violet = 4,
+		White = 5,
+	}
+
+	[CompilerGenerated]
+	private sealed class 业下丅丏丏上丑且丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public RubickCubeController <>4__this; //Field offset: 0x20
+		public 丑丙万丝业下丞世三 face; //Field offset: 0x28
+		private Transform <targetTransform>5__2; //Field offset: 0x30
+		private float <duration>5__3; //Field offset: 0x38
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 业下丅丏丏上丑且丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -109,22 +109,22 @@ public class RubickCubeController : MonoBehaviour
 	[Header("Random behaviour settings")]
 	public bool enableRandom; //Field offset: 0x80
 	public float intervalBetweenConstructions; //Field offset: 0x84
-	private IEnumerator 一丁丞丕丄丕丛且三; //Field offset: 0x88
+	private IEnumerator 丕丆与不一丐且一丛; //Field offset: 0x88
 	public Transform Center; //Field offset: 0x90
 	public float rotationDuration; //Field offset: 0x98
 
 	public RubickCubeController() { }
 
-	public void ConstructFace(丏不且丄丌丝丁七世 业丒丞丙且丟丁业丕) { }
+	public void ConstructFace(丑丙万丝业下丞世三 丝与丅一专与丌上丘) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丐世丘丕丛丘三丙丈))]
+	[IteratorStateMachine(typeof(万丕上且丁丟丗丗丅))]
 	public IEnumerator RandomRoutine() { }
 
-	[IteratorStateMachine(typeof(丆丐业丒丝丅丞丄丑))]
-	private IEnumerator 丁丕丑丘丗专万专下(丏不且丄丌丝丁七世 业丒丞丙且丟丁业丕) { }
+	[IteratorStateMachine(typeof(业下丅丏丏上丑且丅))]
+	private IEnumerator 且丄丘三丆丌丗下一(丑丙万丝业下丞世三 丝与丅一专与丌上丘) { }
 
 }

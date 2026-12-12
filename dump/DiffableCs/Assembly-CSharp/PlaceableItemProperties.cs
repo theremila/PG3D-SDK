@@ -4,22 +4,22 @@ internal class PlaceableItemProperties
 {
 	public class Upgrade
 	{
-		[JsonConverter(typeof(丅世丂丁万丁万丟丘))]
+		[JsonConverter(typeof(世七丟丘丙丞丒丞丝))]
 		[JsonProperty("rp")]
 		[SerializeField]
-		internal 丁丕三丟业丟七专不 rewardPoints; //Field offset: 0x10
-		[JsonConverter(typeof(丅世丂丁万丁万丟丘))]
+		internal 丑丑丗丂丝丗丕三专 rewardPoints; //Field offset: 0x10
+		[JsonConverter(typeof(世七丟丘丙丞丒丞丝))]
 		[JsonProperty("u")]
 		[SerializeField]
-		internal 丁丕三丟业丟七专不 upgradeCards; //Field offset: 0x18
-		[JsonConverter(typeof(丅世丂丁万丁万丟丘))]
+		internal 丑丑丗丂丝丗丕三专 upgradeCards; //Field offset: 0x18
+		[JsonConverter(typeof(世七丟丘丙丞丒丞丝))]
 		[JsonProperty("t")]
 		[SerializeField]
-		internal 丁丕三丟业丟七专不 upgradeTime; //Field offset: 0x20
-		[JsonConverter(typeof(丅世丂丁万丁万丟丘))]
+		internal 丑丑丗丂丝丗丕三专 upgradeTime; //Field offset: 0x20
+		[JsonConverter(typeof(世七丟丘丙丞丒丞丝))]
 		[JsonProperty("p")]
 		[SerializeField]
-		internal 丁丕三丟业丟七专不 Power; //Field offset: 0x28
+		internal 丑丑丗丂丝丗丕三专 Power; //Field offset: 0x28
 
 		public Upgrade() { }
 
@@ -33,18 +33,18 @@ internal class PlaceableItemProperties
 	internal float sortingWeight; //Field offset: 0x18
 	[JsonProperty("cd")]
 	[SerializeField]
-	internal 丛专丛丐丒丝丛三一 clanDivision; //Field offset: 0x1C
+	internal 与丟专丟丑丘丂上丆 clanDivision; //Field offset: 0x1C
 	[JsonProperty("ir")]
 	[SerializeField]
 	internal ItemRarity ItemRarity; //Field offset: 0x20
-	[JsonConverter(typeof(与丁丄丕丘上丁业丏))]
+	[JsonConverter(typeof(丑丗与且丞丄丌业丞))]
 	[JsonProperty("p")]
 	[SerializeField]
-	internal 丂七丙丟丛东丄丑丑 price; //Field offset: 0x28
-	[JsonConverter(typeof(丅世丂丁万丁万丟丘))]
+	internal 上丕丂业丈丐七丆上 price; //Field offset: 0x28
+	[JsonConverter(typeof(世七丟丘丙丞丒丞丝))]
 	[JsonProperty("e")]
 	[SerializeField]
-	internal 丁丕三丟业丟七专不 energy; //Field offset: 0x68
+	internal 丑丑丗丂丝丗丕三专 energy; //Field offset: 0x68
 	[JsonProperty("u")]
 	[SerializeField]
 	internal List<Upgrade> Upgrades; //Field offset: 0x70

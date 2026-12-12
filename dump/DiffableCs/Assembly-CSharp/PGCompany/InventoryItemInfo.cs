@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-internal class InventoryItemInfo : MonoBehaviour, 丞业丐不丙丙丒丏东<丆东丛万七一丗与七>
+internal class InventoryItemInfo : MonoBehaviour, 丕世丆丐万丆三业丒<丟七世丄一世一丘上>
 {
 	[SerializeField]
 	protected UIBasicSprite _texture; //Field offset: 0x20
@@ -13,9 +13,9 @@ internal class InventoryItemInfo : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 	[SerializeField]
 	protected List<UILabel> _itemCountLabels; //Field offset: 0x40
 	[CompilerGenerated]
-	private 丆东丛万七一丗与七 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x48
+	private 丟七世丄一世一丘上 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x48
 
-	public private override 丆东丛万七一丗与七 与丐七与下丞丘丘丐
+	public private override 丟七世丄一世一丘上 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,21 +26,21 @@ internal class InventoryItemInfo : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 	public InventoryItemInfo() { }
 
 	[CompilerGenerated]
-	public override 丆东丛万七一丗与七 get_Context() { }
+	public override 丟七世丄一世一丘上 get_Context() { }
 
-	public override void SetCount(string 三上上丒东丘丝一丅) { }
+	public override void SetCount(string 丘业丑丕丕丅丙与不) { }
 
-	public override void SetDescription(string 三上上丒东丘丝一丅) { }
+	public override void SetDescription(string 丘业丑丕丕丅丙与不) { }
 
-	public override void SetName(string 三上上丒东丘丝一丅) { }
+	public override void SetName(string 丘业丑丕丕丅丙与不) { }
 
-	public override void SetTexture(Texture 丅东不丄与丕丗一丌) { }
+	public override void SetTexture(Texture 丈丐丑业丘东丆不丒) { }
 
-	public override void Setup(丆东丛万七一丗与七 丁与丆丞且丄七下与) { }
+	public override void Setup(丟七世丄一世一丘上 丁丝七丟丅丑丁丛丌) { }
 
 	protected override void UpdateView() { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(丆东丛万七一丗与七 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }
 
 }

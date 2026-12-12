@@ -2,10 +2,10 @@
 
 internal sealed class MyMobIgnorIDamageable : IgnorIDamageable
 {
-	private List<Type> 丈上世丝七不上七三; //Field offset: 0x50
+	private List<Type> 丌下与丕丆与不七丅; //Field offset: 0x50
 
 	public MyMobIgnorIDamageable() { }
 
-	internal virtual bool 万丗一丕丗七三东与(Object[] 一万丒下丑丕丗丙丙) { }
+	internal virtual bool 万丘丈丏丑丙丛丐丂(Object[] 丏丏丄世丂东专丘世) { }
 
 }

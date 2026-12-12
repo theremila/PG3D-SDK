@@ -3,7 +3,7 @@
 internal class DelayAttackBotComponent : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁下丂丂丂东丁丕丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世与丟丄丄丑丗丑丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class DelayAttackBotComponent : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁下丂丂丂东丁丕丏(int <>1__state) { }
+		public 世与丟丄丄丑丗丑丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,17 +41,17 @@ internal class DelayAttackBotComponent : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private bool <丛业丟丄丏与丂丅丕>k__BackingField; //Field offset: 0x50
+	private bool <丂且丐不东不下丟丏>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private bool <丗世下丘丁东丂丙万>k__BackingField; //Field offset: 0x51
-	protected Transform 丘专丕上七丘丄一一; //Field offset: 0x58
+	private bool <业下三丞专专丙专丅>k__BackingField; //Field offset: 0x51
+	protected Transform 丈丏丄丂丐丙丏不业; //Field offset: 0x58
 	[SerializeField]
 	protected Animation animations; //Field offset: 0x60
 	[SerializeField]
 	protected BaseBot baseBot; //Field offset: 0x68
-	protected Coroutine 上丟丄与下丗万丂专; //Field offset: 0x70
+	protected Coroutine 且一丈且丗且上丟世; //Field offset: 0x70
 
-	public bool 丘三丘丗不丛丝丑丟
+	public bool 丆世丞丛专业丘三丈
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -59,7 +59,7 @@ internal class DelayAttackBotComponent : PGBehaviour
 		 set { } //Length: 4
 	}
 
-	public bool 丙丅丛东七丑丆东丛
+	public bool 专丅万专专丁不丗丑
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -75,29 +75,29 @@ internal class DelayAttackBotComponent : PGBehaviour
 	[CompilerGenerated]
 	public bool get_CanStartAttack() { }
 
-	internal override void SetTarget(Transform 下丑丞丛丛丏世丐丆) { }
-
-	internal override void 丁业三丟丂丗丗丟与() { }
-
-	internal override void 丆七下丑世丏丈不东() { }
-
-	internal override void 丈丂丗丙丆丘万下三() { }
-
-	internal override void 丌丁丞丂丅不丈丁七() { }
+	internal override void SetTarget(Transform 上世业且丁丝且丆丘) { }
 
 	[CompilerGenerated]
-	protected void 丏上下丙丑丌丕东东(bool 丞丟丟上七丗不下丐) { }
+	protected void 七丅丘丏丘世东东丑(bool 丞丟丙丅下万丒丙七) { }
+
+	internal override void 丅丙一上丘且七丞丘() { }
+
+	internal override void 三且上丅下一下三丂() { }
+
+	[IteratorStateMachine(typeof(世与丟丄丄丑丗丑丄))]
+	internal override IEnumerator 上丆丒下万不丆七不() { }
+
+	internal override void 上上与丛专丏丒丆业() { }
+
+	internal override void 下丏丝专下丈丒业丁() { }
+
+	internal override void 与丅丈东不丕万上丏() { }
 
 	[CompilerGenerated]
-	protected void 丏与东世丟下不丘万(bool 丞丟丟上七丗不下丐) { }
+	protected void 丑丁丁三且丐丝丁丐(bool 丞丟丙丅下万丒丙七) { }
 
-	internal override void 丏丟丟不丂下丐万丘() { }
+	internal override void 丗丌丈丝丈一丌丘丗() { }
 
-	internal override void 丙下上下丄一下七丕() { }
-
-	[IteratorStateMachine(typeof(丁下丂丂丂东丁丕丏))]
-	internal override IEnumerator 丝丁世丈丏丈丗且丁() { }
-
-	internal override void 丞丗下丑业丗丟丐丁() { }
+	internal override void 丕且丐丆且丛不东丙() { }
 
 }

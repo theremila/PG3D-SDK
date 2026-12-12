@@ -6,13 +6,13 @@ internal sealed class MyLittleScroller : PGBehaviour
 	private UIScrollView scrollView; //Field offset: 0x50
 	[SerializeField]
 	private float smoothScrollParam; //Field offset: 0x58
-	private Transform 东丕与丏丆东万下丌; //Field offset: 0x60
-	private Vector3 东丆上丂丛丞丅丘世; //Field offset: 0x68
-	private Vector2 不丌世东丅丛丞业不; //Field offset: 0x74
-	private bool 丞丛丞万一东丛专丌; //Field offset: 0x7C
-	private bool 丞丘东下丄丗与丏丗; //Field offset: 0x7D
+	private Transform 上丅丌丘丟不一东丈; //Field offset: 0x60
+	private Vector3 上丑丛世丁业上上不; //Field offset: 0x68
+	private Vector2 丞丆丞上丝丆丗东丆; //Field offset: 0x74
+	private bool 丟丝丏丛丝丒专丛世; //Field offset: 0x7C
+	private bool 丏专万七丌且丈业丏; //Field offset: 0x7D
 
-	internal Transform 上丟丐且丛丕不丁东
+	internal Transform 丙丒丒丗与万且万丌
 	{
 		internal get { } //Length: 5
 	}
@@ -21,8 +21,8 @@ internal sealed class MyLittleScroller : PGBehaviour
 
 	private void Update() { }
 
-	internal void 丁丗丘丛三且丁丟丅(Transform 下丑丞丛丛丏世丐丆, bool 万丑丘丂与丄丝丐丛 = true) { }
+	internal void 丐上丕万上丆丈丝与(Transform 上世业且丁丝且丆丘, bool 七且丞丂丁丑丙丝丘 = true) { }
 
-	internal Transform 下丕丆丂丁丄与丟专() { }
+	internal Transform 丗丐丙东丑业丕东丒() { }
 
 }

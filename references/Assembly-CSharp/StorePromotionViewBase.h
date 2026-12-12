@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/StorePromotionViewBase.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "StorePromotionViewBase"sv, "internal class StorePromotionViewBase : PromotionViewAbstract"sv, ""sv, 3, -1},
-    {"StorePromotionViewBase"sv, "field"sv, "不丄丞丁一丆丂不丌"sv, "private readonly List<丟丒且下丄七丌下东> 不丄丞丁一丆丂不丌; //Field offset: 0x60"sv, ""sv, 5, 96},
-    {"StorePromotionViewBase"sv, "field"sv, "丞丛万与东且丑丏丅"sv, "private readonly List<丈三专丈东万丄丁且> 丞丛万与东且丑丏丅; //Field offset: 0x68"sv, ""sv, 6, 104},
+    {"StorePromotionViewBase"sv, "field"sv, "丐丅丗丌丂丏东上专"sv, "private readonly List<下不丌万东上一丘丐> 丐丅丗丌丂丏东上专; //Field offset: 0x60"sv, ""sv, 5, 96},
+    {"StorePromotionViewBase"sv, "field"sv, "丐下丈业世丈丆丌专"sv, "private readonly List<万上东专丆且丘丒丂> 丐下丈业世丈丆丌专; //Field offset: 0x68"sv, ""sv, 6, 104},
     {"StorePromotionViewBase"sv, "method"sv, "StorePromotionViewBase"sv, "public StorePromotionViewBase() { }"sv, ""sv, 8, -1},
-    {"StorePromotionViewBase"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 10, -1},
-    {"StorePromotionViewBase"sv, "method"sv, "丆丄丟世丑东丑且业"sv, "internal virtual void 丆丄丟世丑东丑且业() { }"sv, ""sv, 12, -1},
-    {"StorePromotionViewBase"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual bool 三丄丕丟丕三业丞丝() { }"sv, ""sv, 14, -1},
-    {"StorePromotionViewBase"sv, "method"sv, "丑万丝业丐不东与丄"sv, "private void 丑万丝业丐不东与丄() { }"sv, ""sv, 16, -1},
-    {"StorePromotionViewBase"sv, "method"sv, "丒丂丕丂丛丁丝丙丒"sv, "private void 丒丂丕丂丛丁丝丙丒() { }"sv, ""sv, 18, -1},
-    {"StorePromotionViewBase"sv, "method"sv, "丗专丘丈丆且三世丘"sv, "internal virtual void 丗专丘丈丆且三世丘() { }"sv, ""sv, 20, -1},
-    {"StorePromotionViewBase"sv, "method"sv, "丞丐丅丐丟丄丘丌三"sv, "internal virtual void 丞丐丅丐丟丄丘丌三() { }"sv, ""sv, 22, -1},
+    {"StorePromotionViewBase"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 10, -1},
+    {"StorePromotionViewBase"sv, "method"sv, "丄专三上世丗丐丞丟"sv, "internal virtual void 丄专三上世丗丐丞丟() { }"sv, ""sv, 12, -1},
+    {"StorePromotionViewBase"sv, "method"sv, "三丕万丕万丛三专万"sv, "private void 三丕万丕万丛三专万() { }"sv, ""sv, 14, -1},
+    {"StorePromotionViewBase"sv, "method"sv, "下丘丑三且丐丅丒丙"sv, "internal virtual void 下丘丑三且丐丅丒丙() { }"sv, ""sv, 16, -1},
+    {"StorePromotionViewBase"sv, "method"sv, "丌丛一丅丁一丛丅丐"sv, "private void 丌丛一丅丁一丛丅丐() { }"sv, ""sv, 18, -1},
+    {"StorePromotionViewBase"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual bool 丒丁万丄与丕一专丆() { }"sv, ""sv, 20, -1},
+    {"StorePromotionViewBase"sv, "method"sv, "丕丈丛世世东丏丑七"sv, "internal virtual void 丕丈丛世世东丏丑七() { }"sv, ""sv, 22, -1},
 }};
 }

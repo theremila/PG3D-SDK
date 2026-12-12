@@ -20,14 +20,14 @@ internal sealed class LotteryPityCountersView : LotteryPityViewBase
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丏丑丙丞下丆丌丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丏丕丗与丛三七丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 丘丌丑专七专七世丈 gameEvent; //Field offset: 0x20
-		public 丐三世三丄丞丛丘万 show; //Field offset: 0x28
+		public 丝丒七不丟丄丕下丄 gameEvent; //Field offset: 0x20
+		public 与丑万丙丒丟丑丒丟 show; //Field offset: 0x28
 		public LotteryPityCountersView <>4__this; //Field offset: 0x30
-		private 上上世丏丟丁丝一三 <chest>5__2; //Field offset: 0x38
+		private 丙丁丁丗丌丗丁丘丝 <chest>5__2; //Field offset: 0x38
 		private ChestCounter <counter>5__3; //Field offset: 0x40
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -43,7 +43,7 @@ internal sealed class LotteryPityCountersView : LotteryPityViewBase
 		}
 
 		[DebuggerHidden]
-		public 丟丏丑丙丞下丆丌丐(int <>1__state) { }
+		public 三丏丕丗与丛三七丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -74,13 +74,13 @@ internal sealed class LotteryPityCountersView : LotteryPityViewBase
 
 	private void Awake() { }
 
-	protected virtual void 丄一下丙丆丂专丛丕(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丗丐丝丘丄丗丂丅丘 丗丁丈丒丕三丗东丅) { }
+	protected virtual void 七专丕丝丅下一丟丆(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
 
-	private static void 三上丕丌丛丈七丟丑(ChestCounter 与东丑丅丕丏东下丝, int 丅丙丕丝丝丈下业丂, int 丕丙上丁丂世丒七不, bool 丙不丁七上丁不且丏) { }
+	private static void 丄丛东丁业下下丄七(ChestCounter 丐丆业丁业丏上丕丕, int 丏丕丗业业七东一专, int 丁丞丆丟与丏丌丄丌, bool 不丆丁丏丘不丛丄业) { }
 
-	private static void 丑丞丞上且万丝丆东(UIWidget 丑一业丈东七丈三不, float 丈丟丌丞丕丛东丛丄) { }
+	private static void 丄丞三丞丕丐丁丟丙(UIWidget 丒与丕丆丝与下丘丂, float 丈丞上万丈丁东专丐) { }
 
-	[IteratorStateMachine(typeof(丟丏丑丙丞下丆丌丐))]
-	protected virtual IEnumerator 丟丒丙一丞丛与丘丏(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丐三世三丄丞丛丘万 且三丆丈丙丏东丏业) { }
+	[IteratorStateMachine(typeof(三丏丕丗与丛三七丕))]
+	protected virtual IEnumerator 专下上东丒丘丕丘业(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 与丑万丙丒丟丑丒丟 专丙丏丒不三三三与) { }
 
 }

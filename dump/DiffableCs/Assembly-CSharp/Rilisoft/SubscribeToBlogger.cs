@@ -1,28 +1,20 @@
 namespace Rilisoft;
 
-internal class SubscribeToBlogger : MonoBehaviour, 丞业丐不丙丙丒丏东<丘丌丑专七专七世丈>
+internal class SubscribeToBlogger : MonoBehaviour, 丕世丆丐万丆三业丒<丝丒七不丟丄丕下丄>
 {
 	[CompilerGenerated]
-	private static SubscribeToBlogger <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
+	private static SubscribeToBlogger <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private string bName; //Field offset: 0x20
 	[SerializeField]
 	private string bUrl; //Field offset: 0x28
-	private SubscribeToBloggerBanner 世专丐七丛业丟丁丗; //Field offset: 0x30
+	private SubscribeToBloggerBanner 三丛上东丐丞丞丘丄; //Field offset: 0x30
 	[SerializeField]
 	private PriceView _reward; //Field offset: 0x38
 	[CompilerGenerated]
-	private 丘丌丑专七专七世丈 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x40
+	private 丝丒七不丟丄丕下丄 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x40
 
-	public private override 丘丌丑专七专七世丈 与丐七与下丞丘丘丐
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	internal static SubscribeToBlogger 丒丘丆丒丟丕万东东
+	internal static SubscribeToBlogger 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -30,10 +22,18 @@ internal class SubscribeToBlogger : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 		private set { } //Length: 81
 	}
 
+	public private override 丝丒七不丟丄丕下丄 东三丕东丟万世专丆
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
 	public SubscribeToBlogger() { }
 
 	[CompilerGenerated]
-	public override 丘丌丑专七专七世丈 get_Context() { }
+	public override 丝丒七不丟丄丕下丄 get_Context() { }
 
 	private void OnDestroy() { }
 
@@ -41,21 +41,21 @@ internal class SubscribeToBlogger : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 
 	private void OnEnable() { }
 
-	public override void Setup(丘丌丑专七专七世丈 丁与丆丞且丄七下与) { }
+	public override void Setup(丝丒七不丟丄丕下丄 丁丝七丟丅丑丁丛丌) { }
 
-	public void Setup(丘丌丑专七专七世丈 丁与丆丞且丄七下与, SubscribeToBloggerBanner 丌丅万万与专丌丝丗) { }
+	public void Setup(丝丒七不丟丄丕下丄 丁丝七丟丅丑丁丛丌, SubscribeToBloggerBanner 七丄三专丙丘七且与) { }
 
 	public void Subscribe() { }
 
 	public void SubscribeButtonClick() { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(丘丌丑专七专七世丈 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static SubscribeToBlogger 丑下与丕一丈丅丁丛() { }
+	internal static SubscribeToBlogger 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(SubscribeToBlogger 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(SubscribeToBlogger 丞丟丙丅下万丒丙七) { }
 
 }

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GuiNotific
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "GuiNotificationSettingsUpdater"sv, "internal abstract class GuiNotificationSettingsUpdater : ScriptableObject"sv, ""sv, 3, -1},
     {"PGCompany.GuiNotificationSettingsUpdater"sv, "method"sv, "GuiNotificationSettingsUpdater"sv, "protected GuiNotificationSettingsUpdater() { }"sv, ""sv, 6, -1},
-    {"PGCompany.GuiNotificationSettingsUpdater"sv, "method"sv, "不不上丌下专丗业下"sv, "internal abstract 丘丌丟丁丂丗丏且不 不不上丌下专丗业下(丘丌丟丁丂丗丏且不 丂三上丅丛丁丂且丏) { }"sv, ""sv, 8, -1},
+    {"PGCompany.GuiNotificationSettingsUpdater"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "internal abstract 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 8, -1},
 }};
 }

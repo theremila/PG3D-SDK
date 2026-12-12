@@ -4,10 +4,10 @@ namespace Rilisoft;
 internal sealed class FreePolygonAlmanachController : AdsRewardWatchController
 {
 	[CompilerGenerated]
-	private static Action 丅丟丝丘丄丗不丞丟; //Field offset: 0x0
-	private static FreePolygonAlmanachController 丑丝丈下下下丁丗丒; //Field offset: 0x8
+	private static Action 且丆丐丄丙丟丄且丟; //Field offset: 0x0
+	private static FreePolygonAlmanachController 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
 
-	internal static event Action 丅丟丝丘丄丗不丞丟
+	internal static event Action 且丆丐丄丙丟丄且丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -15,12 +15,12 @@ internal sealed class FreePolygonAlmanachController : AdsRewardWatchController
 		internal remove { } //Length: 238
 	}
 
-	internal static FreePolygonAlmanachController 丒丘丆丒丟丕万东东
+	internal static FreePolygonAlmanachController 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 79
 	}
 
-	protected virtual string 丝与丝丏上丝丗专丞
+	protected virtual string 且丙丐丙丞丗丞七丕
 	{
 		 get { } //Length: 44
 	}
@@ -29,29 +29,29 @@ internal sealed class FreePolygonAlmanachController : AdsRewardWatchController
 
 	private FreePolygonAlmanachController() { }
 
-	public virtual void AccrueReward(int 丐丄丗丑丗丁丆万丁) { }
+	public virtual void AccrueReward(int 与丟丒下上世丒丗上) { }
 
 	private void Awake() { }
 
-	public virtual void OnAdWatchedSuccessfully(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	public virtual void OnAdWatchedSuccessfully(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	internal bool TryShowAdcInterface() { }
 
-	[CompilerGenerated]
-	private void 丆世一下三丛丏一丈(object 丂且一丙丅丄丆丕下, 丛东丙下丏丂丑丁下 三丆专丒丆丙丗丕上) { }
+	internal bool 丁一丂业丁世丄且丝() { }
 
 	[CompilerGenerated]
-	internal static void 丈丞七丗丑丄丘丏丘(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丄丟业丞三业丗丆丞(Action 丞丟丙丅下万丒丙七) { }
+
+	protected virtual string 丌丂上丘丟丌丗东丒() { }
+
+	internal static FreePolygonAlmanachController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	internal static void 丑一与丛与万丛一三(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丐丙丙丞丗一丙丙丘(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static FreePolygonAlmanachController 丑下与丕一丈丅丁丛() { }
+	[CompilerGenerated]
+	private void 且丒丈丟世丅丈与丂(object 丑丝东不且丂七且丞, 丒业丌丏丒丌三七丘 丝一丒丙丕丄一丙丙) { }
 
-	internal double 丗丅业丐丝丗丌丘丘() { }
-
-	internal bool 丝丝丈下丌丄丈专与() { }
-
-	protected virtual string 丟且丆世上上万丗丒() { }
+	internal double 且专丕丗业三万丂丒() { }
 
 }

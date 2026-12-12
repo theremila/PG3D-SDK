@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventRewardData.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventRewardData"sv, "public class GameEventRewardData"sv, ""sv, 3, -1},
-    {"Rilisoft.GameEventRewardData"sv, "field"sv, "GameMode"sv, "internal 业与东丞七丛万且丝 GameMode; //Field offset: 0x10"sv, "[JsonConverter(typeof(StringEnumConverter))] [JsonProperty(\"m\")]"sv, 7, 16},
+    {"Rilisoft.GameEventRewardData"sv, "field"sv, "GameMode"sv, "internal 与丁东一丛丕不丄丞 GameMode; //Field offset: 0x10"sv, "[JsonConverter(typeof(StringEnumConverter))] [JsonProperty(\"m\")]"sv, 7, 16},
     {"Rilisoft.GameEventRewardData"sv, "field"sv, "_isMiniGame"sv, "private Nullable<Boolean> _isMiniGame; //Field offset: 0x14"sv, "[JsonIgnore]"sv, 9, 20},
     {"Rilisoft.GameEventRewardData"sv, "field"sv, "MinimumPoints"sv, "public int MinimumPoints; //Field offset: 0x18"sv, "[JsonProperty(PropertyName = \"Sc\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 11, 24},
     {"Rilisoft.GameEventRewardData"sv, "field"sv, "RankRewards"sv, "public Dictionary<Int32, Int32> RankRewards; //Field offset: 0x20"sv, "[JsonProperty(PropertyName = \"rr\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 13, 32},
@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.GameEventRewardData.IsMiniGame"sv, "accessor"sv, "set"sv, "set { } //Length: 91"sv, ""sv, 21, -1},
     {"Rilisoft.GameEventRewardData"sv, "method"sv, "GameEventRewardData"sv, "public GameEventRewardData() { }"sv, ""sv, 24, -1},
     {"Rilisoft.GameEventRewardData"sv, "method"sv, "get_IsMiniGame"sv, "public bool get_IsMiniGame() { }"sv, ""sv, 26, -1},
-    {"Rilisoft.GameEventRewardData"sv, "method"sv, "set_IsMiniGame"sv, "public void set_IsMiniGame(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 28, -1},
+    {"Rilisoft.GameEventRewardData"sv, "method"sv, "set_IsMiniGame"sv, "public void set_IsMiniGame(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 28, -1},
 }};
 }

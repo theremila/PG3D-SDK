@@ -6,9 +6,9 @@ internal sealed class FreeStuffBanner : BannerWindowWithBack
 	private MiniPoolGroup poolGroup; //Field offset: 0x1A8
 	[SerializeField]
 	private Transform viewHolder; //Field offset: 0x1B0
-	private List<丑专上丐丈专下下七> 与业一丒专一丅丅丐; //Field offset: 0x1B8
-	private 丑专上丐丈专下下七 不丞万丈丝丕下万三; //Field offset: 0x1C0
-	private FreeStuffOfferView 丑专七专丕丄且丐丁; //Field offset: 0x1C8
+	private List<丄丗且丘三丄上丏丗> 丑丂丘丏且三丞丗世; //Field offset: 0x1B8
+	private 丄丗且丘三丄上丏丗 不丈一上丁业丗业万; //Field offset: 0x1C0
+	private FreeStuffOfferView 与世丌丗丞不上丘一; //Field offset: 0x1C8
 
 	public FreeStuffBanner() { }
 
@@ -20,10 +20,10 @@ internal sealed class FreeStuffBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	private void 丕丝丐且下一丛丝丑(FreeStuffOfferView 丏与丙业七丒丙丞与) { }
+	private void 丒世业东丂且与丕业(FreeStuffOfferView 丂一三丌丌专丟丙丘) { }
 
-	internal void 丙一丈丞上万丑业丝(List<丑专上丐丈专下下七> 丅丝东丏丁三丘七丛) { }
+	private void 丗丝丞与不七万丒且() { }
 
-	private void 业丙一丗丙丒与不且() { }
+	internal void 世丅专与且万丌丗七(List<丄丗且丘三丄上丏丗> 丏丌与专丒丙丐丈丝) { }
 
 }

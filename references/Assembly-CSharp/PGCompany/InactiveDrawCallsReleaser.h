@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/InactiveDr
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "InactiveDrawCallsReleaser"sv, "internal static class InactiveDrawCallsReleaser"sv, ""sv, 3, -1},
     {"PGCompany.InactiveDrawCallsReleaser"sv, "method"sv, "Initialize"sv, "private static void Initialize() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]"sv, 7, -1},
-    {"PGCompany.InactiveDrawCallsReleaser"sv, "method"sv, "下丒丒上万与丐丝丟"sv, "private static void 下丒丒上万与丐丝丟() { }"sv, ""sv, 9, -1},
+    {"PGCompany.InactiveDrawCallsReleaser"sv, "method"sv, "丞丞丌世世丕世七与"sv, "private static void 丞丞丌世世丕世七与() { }"sv, ""sv, 9, -1},
 }};
 }

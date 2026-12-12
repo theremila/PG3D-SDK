@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"AlmanachCollectWeaponsStep"sv, "method"sv, "AlmanachCollectWeaponsStep"sv, "public AlmanachCollectWeaponsStep() { }"sv, ""sv, 20, -1},
     {"AlmanachCollectWeaponsStep"sv, "method"sv, "get_collectedCount"sv, "public int get_collectedCount() { }"sv, ""sv, 22, -1},
     {"AlmanachCollectWeaponsStep"sv, "method"sv, "get_IsCompleted"sv, "internal bool get_IsCompleted() { }"sv, ""sv, 24, -1},
-    {"AlmanachCollectWeaponsStep"sv, "method"sv, "set_collectedCount"sv, "public void set_collectedCount(int 丞丟丟上七丗不下丐) { }"sv, ""sv, 26, -1},
+    {"AlmanachCollectWeaponsStep"sv, "method"sv, "set_collectedCount"sv, "public void set_collectedCount(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 26, -1},
 }};
 }

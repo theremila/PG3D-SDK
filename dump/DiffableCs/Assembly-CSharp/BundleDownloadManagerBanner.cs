@@ -3,7 +3,7 @@
 internal sealed class BundleDownloadManagerBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private sealed class 业下丙丒丆丄丞专丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丐与丗与丛丟丛丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class BundleDownloadManagerBanner : BannerWindowWithBack
 		}
 
 		[DebuggerHidden]
-		public 业下丙丒丆丄丞专丈(int <>1__state) { }
+		public 丆丐与丗与丛丟丛丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +40,7 @@ internal sealed class BundleDownloadManagerBanner : BannerWindowWithBack
 
 	}
 
-	private readonly WaitForSeconds 丆七丟丄一丈丕丝丏; //Field offset: 0x1A8
+	private readonly WaitForSeconds 七丕不不与丞且丑丘; //Field offset: 0x1A8
 	[SerializeField]
 	private BundleDownloadManagerView _downloadManagerView; //Field offset: 0x1B0
 	[SerializeField]
@@ -60,7 +60,7 @@ internal sealed class BundleDownloadManagerBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	[IteratorStateMachine(typeof(业下丙丒丆丄丞专丈))]
-	private IEnumerator 丅丌不丕丁专与丝三() { }
+	[IteratorStateMachine(typeof(丆丐与丗与丛丟丛丕))]
+	private IEnumerator 丌世上丆丝丐七丙与() { }
 
 }

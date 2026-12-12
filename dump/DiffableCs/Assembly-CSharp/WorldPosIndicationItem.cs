@@ -3,7 +3,7 @@
 internal class WorldPosIndicationItem : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专丙丑丂一丂丑丅丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一专丞丐丛三上万丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -28,7 +28,7 @@ internal class WorldPosIndicationItem : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丙丑丂一丂丑丅丞(int <>1__state) { }
+		public 一专丞丐丛三上万丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,11 +60,11 @@ internal class WorldPosIndicationItem : MonoBehaviour
 	private GameObject visualizePoint; //Field offset: 0x40
 	[SerializeField]
 	private PGTweenerAlpha _tweenerAlpha; //Field offset: 0x48
-	protected Transform 丁与不丌丈丌丒不且; //Field offset: 0x50
-	private bool 丈丕与丝下丏丝专丄; //Field offset: 0x58
-	private Vector3 东万不丕丝丈丝下丐; //Field offset: 0x5C
+	protected Transform 丞丘万丙丆丕东丌专; //Field offset: 0x50
+	private bool 丄东丑丕世丆丟一丏; //Field offset: 0x58
+	private Vector3 丁丕丘丝专丒且丗丒; //Field offset: 0x5C
 	public bool clampOnScreen; //Field offset: 0x68
-	private Transform 上万业丄业丝万丐丈; //Field offset: 0x70
+	private Transform 丙业丝业专丂且与一; //Field offset: 0x70
 
 	public WorldPosIndicationItem() { }
 
@@ -72,23 +72,23 @@ internal class WorldPosIndicationItem : MonoBehaviour
 
 	protected override void LateUpdate() { }
 
-	[IteratorStateMachine(typeof(专丙丑丂一丂丑丅丞))]
-	private IEnumerator 一万万丕丅丕万丒不(float 七丆业专丒丌丌丏丄, float 丄丗丈万丆丅丅丏不, float 与丒丘一丌不万万丘, float 丂三丘专且不上丌丂) { }
+	internal void 丁丄专丁丗丘丄万上(Texture 丈丐丑业丘东丆不丒, Color 丘东专丑七丗丌业世) { }
 
-	internal void 丐丟丘丟丌丈丆丕东(Transform 下丑丞丛丛丏世丐丆, float 丁东七丗丑丁专万丒 = 0) { }
+	internal void 丁丄专丁丗丘丄万上(Texture 丈丐丑业丘东丆不丒) { }
 
-	internal void 丑丝丁与丒丆丑丆丟(Texture 丅东不丄与丕丗一丌, Color 下三东上丆三丘丟丈) { }
+	[IteratorStateMachine(typeof(一专丞丐丛三上万丒))]
+	private IEnumerator 丆丞专万七丛下一东(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且, float 丏一丒上丛丝丏三丌, float 丛丙且丅丘一丈丘丞) { }
 
-	internal void 丑丝丁与丒丆丑丆丟(Texture 丅东不丄与丕丗一丌) { }
+	internal void 丌丑丈且专丙且下一() { }
 
-	internal void 丒丒专世丞丈丈丁丛() { }
+	internal void 丐三一丄丌一下丟丟(Vector3 上丁丄东专丅丂丏下) { }
 
-	internal void 丕丁丄丏上东丅丘丅(bool 且三丆丈丙丏东丏业) { }
+	internal void 丗丂丗不丘东专专丂(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且, float 丏一丒上丛丝丏三丌, float 丛丙且丅丘一丈丘丞) { }
 
-	internal void 丘丈丑七丞丒东丏丒(float 七丆业专丒丌丌丏丄, float 丄丗丈万丆丅丅丏不, float 与丒丘一丌不万万丘, float 丂三丘专且不上丌丂) { }
+	internal override void 业下丆丈下专丟丞丑(Color 丘东专丑七丗丌业世) { }
 
-	internal override void 业丆丗丒三丌七万丏(Color 下三东上丆三丘丟丈) { }
+	internal void 业且与丁世与丐世业(Transform 上世业且丁丝且丆丘, float 丕上丄丏万丕丑丝下 = 0) { }
 
-	internal void 丝业丑世三丙且万丂(Vector3 三三丟丝丕丝上丕专) { }
+	internal void 丟东丆丌丛丄七丁丗(bool 专丙丏丒不三三三与) { }
 
 }

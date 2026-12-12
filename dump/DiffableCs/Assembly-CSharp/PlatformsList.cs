@@ -3,10 +3,10 @@
 [ExecuteInEditMode]
 public class PlatformsList : MonoBehaviour
 {
-	internal static PlatformsList 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static PlatformsList 上业三三专丝世业世; //Field offset: 0x0
 	[Header("Этот скрипт должен быть один на сцену!")]
 	[Space]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	public PlatformController[] platforms; //Field offset: 0x20
 	public bool predicted; //Field offset: 0x28
 	public PlatformController[] predictedPlatforms; //Field offset: 0x30
@@ -17,8 +17,8 @@ public class PlatformsList : MonoBehaviour
 
 	private void Start() { }
 
-	private void 七东丐丑丆丟丝丁丒() { }
+	private void 下丞丁不三一丌东业() { }
 
-	private void 与丟丗丂三丐丟丂丁() { }
+	private void 丙且丗丂丗且业业七() { }
 
 }

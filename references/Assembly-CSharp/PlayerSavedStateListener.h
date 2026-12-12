@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_af5a36a2c57988631809 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlayerSavedStateListener.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {""sv, "class"sv, "PlayerSavedStateListener"sv, "public sealed class PlayerSavedStateListener : MonoBehaviour, 三上丏丆东丙下丂丐"sv, ""sv, 3, -1},
-    {"PlayerSavedStateListener"sv, "field"sv, "丆且专丞丝七丈丆东"sv, "internal 丗丙下业丄与丄专丈 丆且专丞丝七丈丆东; //Field offset: 0x28"sv, ""sv, 5, 40},
-    {"PlayerSavedStateListener"sv, "field"sv, "<丈丂丁丏一丕丏丙七>k__BackingField"sv, "private bool <丈丂丁丏一丕丏丙七>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 7, 48},
-    {"PlayerSavedStateListener"sv, "property"sv, "业丄业与业下丞东上"sv, "internal bool 业丄业与业下丞东上"sv, ""sv, 9, -1},
-    {"PlayerSavedStateListener.业丄业与业下丞东上"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"PlayerSavedStateListener.业丄业与业下丞东上"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
+    {""sv, "class"sv, "PlayerSavedStateListener"sv, "public sealed class PlayerSavedStateListener : MonoBehaviour, 丌三业丗丞与丕下丅"sv, ""sv, 3, -1},
+    {"PlayerSavedStateListener"sv, "field"sv, "丅上丏丗丏丗丗不丄"sv, "internal 丂七丗下与丌丌万丌 丅上丏丗丏丗丗不丄; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"PlayerSavedStateListener"sv, "field"sv, "<与丗七丅丘业丘丄与>k__BackingField"sv, "private bool <与丗七丅丘业丘丄与>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 7, 48},
+    {"PlayerSavedStateListener"sv, "property"sv, "丘丑丌丕丞丝上与丕"sv, "internal bool 丘丑丌丕丞丝上与丕"sv, ""sv, 9, -1},
+    {"PlayerSavedStateListener.丘丑丌丕丞丝上与丕"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"PlayerSavedStateListener.丘丑丌丕丞丝上与丕"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
     {"PlayerSavedStateListener"sv, "method"sv, "PlayerSavedStateListener"sv, "public PlayerSavedStateListener() { }"sv, ""sv, 17, -1},
-    {"PlayerSavedStateListener"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }"sv, ""sv, 19, -1},
-    {"PlayerSavedStateListener"sv, "method"sv, "万下丝丐丑丘丁丒不"sv, "internal bool 万下丝丐丑丘丁丒不() { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"PlayerSavedStateListener"sv, "method"sv, "丛丅丏丄七专与三上"sv, "private void 丛丅丏丄七专与三上(bool 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"PlayerSavedStateListener"sv, "method"sv, "丟三丕丟丐丒下一丐"sv, "private void 丟三丕丟丐丒下一丐(Object[] 丌丗与丈丂下丂丛七) { }"sv, ""sv, 27, -1},
+    {"PlayerSavedStateListener"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 19, -1},
+    {"PlayerSavedStateListener"sv, "method"sv, "下丗丗丈丙上丌丏丑"sv, "private void 下丗丗丈丙上丌丏丑(bool 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"PlayerSavedStateListener"sv, "method"sv, "不丏下丟丟丘丏丛一"sv, "internal bool 不丏下丟丟丘丏丛一() { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"PlayerSavedStateListener"sv, "method"sv, "东丟丒丕丌丕丒且丗"sv, "private void 东丟丒丕丌丕丒且丗(Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 27, -1},
 }};
 }

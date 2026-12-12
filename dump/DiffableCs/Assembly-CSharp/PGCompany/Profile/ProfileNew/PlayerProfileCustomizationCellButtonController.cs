@@ -3,9 +3,9 @@ namespace PGCompany.Profile.ProfileNew;
 public class PlayerProfileCustomizationCellButtonController : SelectableButtonController
 {
 	[CompilerGenerated]
-	private Action<PlayerProfileCell> 丘丏丐丈丟三且不丙; //Field offset: 0x68
+	private Action<PlayerProfileCell> 丂丆丗丗丈丂丘上东; //Field offset: 0x68
 
-	internal event Action<PlayerProfileCell> 丘丏丐丈丟三且不丙
+	internal event Action<PlayerProfileCell> 丂丆丗丗丈丂丘上东
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -15,12 +15,12 @@ public class PlayerProfileCustomizationCellButtonController : SelectableButtonCo
 
 	public PlayerProfileCustomizationCellButtonController() { }
 
-	public virtual bool SelectButton(SelectableButton 丞丌丑丕业丕丑丁三) { }
+	public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
 
 	[CompilerGenerated]
-	internal void 丂丗丐专一丘丏丕不(Action<PlayerProfileCell> 丞丟丟上七丗不下丐) { }
+	internal void 下东三丁丏丗丂丑下(Action<PlayerProfileCell> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 东丐且不丙丛丌丘丝(Action<PlayerProfileCell> 丞丟丟上七丗不下丐) { }
+	internal void 不丛东丏业丕丌丁上(Action<PlayerProfileCell> 丞丟丙丅下万丒丙七) { }
 
 }

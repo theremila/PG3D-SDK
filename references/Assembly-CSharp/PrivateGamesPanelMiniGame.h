@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PrivateGamesPanelMiniGame.cs"sv;
 inline constexpr std::array<Declaration, 41> declarations{{
     {""sv, "class"sv, "PrivateGamesPanelMiniGame"sv, "public class PrivateGamesPanelMiniGame : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PrivateGamesPanelMiniGame"sv, "field"sv, "丑丝丈下下下丁丗丒"sv, "private static PrivateGamesPanelMiniGame 丑丝丈下下下丁丗丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PrivateGamesPanelMiniGame"sv, "field"sv, "丛丗丝丌丒专丘丏丂"sv, "private static PrivateGamesPanelMiniGame 丛丗丝丌丒专丘丏丂; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PrivateGamesPanelMiniGame"sv, "field"sv, "customPanel"sv, "public GameObject customPanel; //Field offset: 0x20"sv, "[Header(\"Custom panel\")]"sv, 7, 32},
     {"PrivateGamesPanelMiniGame"sv, "field"sv, "headCustomPanel"sv, "public SetHeadLabelText headCustomPanel; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"PrivateGamesPanelMiniGame"sv, "field"sv, "scrollGames"sv, "public UIScrollView scrollGames; //Field offset: 0x30"sv, ""sv, 9, 48},
@@ -38,16 +38,16 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"PrivateGamesPanelMiniGame"sv, "field"sv, "enterPasswordPanel"sv, "public GameObject enterPasswordPanel; //Field offset: 0xE8"sv, "[Header(\"Enter password\")]"sv, 35, 232},
     {"PrivateGamesPanelMiniGame"sv, "field"sv, "enterPasswordInput"sv, "public UIInput enterPasswordInput; //Field offset: 0xF0"sv, ""sv, 36, 240},
     {"PrivateGamesPanelMiniGame"sv, "field"sv, "joinRoomFromEnterPasswordBtn"sv, "public GameObject joinRoomFromEnterPasswordBtn; //Field offset: 0xF8"sv, ""sv, 37, 248},
-    {"PrivateGamesPanelMiniGame"sv, "property"sv, "丒丘丆丒丟丕万东东"sv, "internal static PrivateGamesPanelMiniGame 丒丘丆丒丟丕万东东"sv, ""sv, 39, -1},
-    {"PrivateGamesPanelMiniGame.丒丘丆丒丟丕万东东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 813"sv, ""sv, 41, -1},
+    {"PrivateGamesPanelMiniGame"sv, "property"sv, "丑一三丏不丞上丅万"sv, "internal static PrivateGamesPanelMiniGame 丑一三丏不丞上丅万"sv, ""sv, 39, -1},
+    {"PrivateGamesPanelMiniGame.丑一三丏不丞上丅万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 813"sv, ""sv, 41, -1},
     {"PrivateGamesPanelMiniGame"sv, "method"sv, "PrivateGamesPanelMiniGame"sv, "public PrivateGamesPanelMiniGame() { }"sv, ""sv, 44, -1},
     {"PrivateGamesPanelMiniGame"sv, "method"sv, "CopyRoomNameAndPassword"sv, "public void CopyRoomNameAndPassword() { }"sv, ""sv, 46, -1},
     {"PrivateGamesPanelMiniGame"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 48, -1},
     {"PrivateGamesPanelMiniGame"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 50, -1},
     {"PrivateGamesPanelMiniGame"sv, "method"sv, "SetRandomRoomName"sv, "public void SetRandomRoomName() { }"sv, ""sv, 52, -1},
     {"PrivateGamesPanelMiniGame"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 54, -1},
-    {"PrivateGamesPanelMiniGame"sv, "method"sv, "下与业上与丄丏丕上"sv, "private void 下与业上与丄丏丕上() { }"sv, ""sv, 56, -1},
-    {"PrivateGamesPanelMiniGame"sv, "method"sv, "丑下与丕一丈丅丁丛"sv, "internal static PrivateGamesPanelMiniGame 丑下与丕一丈丅丁丛() { }"sv, ""sv, 58, -1},
-    {"PrivateGamesPanelMiniGame"sv, "method"sv, "丝东丅东专万专与丁"sv, "private bool 丝东丅东专万专与丁() { }"sv, ""sv, 60, -1},
+    {"PrivateGamesPanelMiniGame"sv, "method"sv, "丁上丙七不丈丁七丗"sv, "private void 丁上丙七不丈丁七丗() { }"sv, ""sv, 56, -1},
+    {"PrivateGamesPanelMiniGame"sv, "method"sv, "丌丗丆丌不丑丝世下"sv, "internal static PrivateGamesPanelMiniGame 丌丗丆丌不丑丝世下() { }"sv, ""sv, 58, -1},
+    {"PrivateGamesPanelMiniGame"sv, "method"sv, "丏丆丞不且丄不丝丏"sv, "private bool 丏丆丞不且丄不丝丏() { }"sv, ""sv, 60, -1},
 }};
 }

@@ -3,18 +3,7 @@
 public class CategoryButtonsController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一下一三世丞东丘丁
-	{
-		public string btnName; //Field offset: 0x10
-
-		public 一下一三世丞东丘丁() { }
-
-		internal void 世东丒丗丕丄丂丟业(BtnCategory b) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丞与丄业丕业丛丁一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丑丙丘下下丝业丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -35,7 +24,7 @@ public class CategoryButtonsController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞与丄业丕业丛丁一(int <>1__state) { }
+		public 一丑丙丘下下丝业丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,6 +42,17 @@ public class CategoryButtonsController : MonoBehaviour
 
 	}
 
+	[CompilerGenerated]
+	private sealed class 丕丞丛丙世丝丁丈丑
+	{
+		public string btnName; //Field offset: 0x10
+
+		public 丕丞丛丙世丝丁丈丑() { }
+
+		internal void 业三不业一丌丈丟与(BtnCategory b) { }
+
+	}
+
 	public bool isConnectScene; //Field offset: 0x20
 	public BtnCategory[] buttons; //Field offset: 0x28
 	public float scaleMultypler; //Field offset: 0x30
@@ -60,28 +60,28 @@ public class CategoryButtonsController : MonoBehaviour
 	public UITable buttonsTable; //Field offset: 0x38
 	public UITable buttonsTableSecond; //Field offset: 0x40
 	public string currentBtnName; //Field offset: 0x48
-	internal Action 丟专东不丏丕丞一丙; //Field offset: 0x50
-	private List<Action`1<BtnCategory>> 不丞丌三丘一丞丐丟; //Field offset: 0x58
+	internal Action 丝上不且丘上丅丑丗; //Field offset: 0x50
+	private List<Action`1<BtnCategory>> 丐丆丁东丂丕丙万丟; //Field offset: 0x58
 
-	public List<Action`1<BtnCategory>> 上丕上丒丌丘丞丏丌
+	public List<Action`1<BtnCategory>> 丐丐丝且丅不丐丒且
 	{
 		 get { } //Length: 122
 	}
 
 	public CategoryButtonsController() { }
 
-	public void BtnClicked(string 丞丏丁世丑专东上一, bool 丒丝上丌丌东丞万万 = false) { }
+	public void BtnClicked(string 丑丙丕三七下三丛下, bool 丐丆丗下丙世东业丅 = false) { }
 
 	public List<Action`1<BtnCategory>> get_actions() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丞与丄业丕业丛丁一))]
-	private IEnumerator 丆上专万丗丒七与丕() { }
+	[IteratorStateMachine(typeof(一丑丙丘下下丝业丐))]
+	private IEnumerator 一丒不世丗丘东丟万() { }
 
-	internal void 丌丆丂七且丕丌上丑(string 丞丏丁世丑专东上一) { }
+	internal void 且丌丐丞丌丆丒丄业(string 丑丙丕三七下三丛下) { }
 
 	[CompilerGenerated]
-	private bool 丑丌专丂与丆丙下丛(BtnCategory 七一世且丘三专一丒) { }
+	private bool 丛丗丂下丒丘丏丗丙(BtnCategory 下下丝丐丘丛一且万) { }
 
 }

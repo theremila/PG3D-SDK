@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"AllScenesForMode"sv, "field"sv, "mapsForVote"sv, "public readonly List<SceneInfo> mapsForVote; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"AllScenesForMode"sv, "field"sv, "unlockedAtLevel"sv, "public readonly Dictionary<SceneInfo, Int32> unlockedAtLevel; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"AllScenesForMode"sv, "field"sv, "lockedByLevel"sv, "public readonly List<SceneInfo> lockedByLevel; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"AllScenesForMode"sv, "field"sv, "mode"sv, "internal 业与东丞七丛万且丝 mode; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"AllScenesForMode"sv, "field"sv, "mode"sv, "internal 与丁东一丛丕不丄丞 mode; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"AllScenesForMode"sv, "method"sv, "AllScenesForMode"sv, "public AllScenesForMode() { }"sv, ""sv, 11, -1},
-    {"AllScenesForMode"sv, "method"sv, "一丙丝丆一业丗丄丆"sv, "internal void 一丙丝丆一业丗丄丆(SceneInfo 且不一万丛业丈万丕) { }"sv, ""sv, 13, -1},
-    {"AllScenesForMode"sv, "method"sv, "下丐下丕业丒业一丙"sv, "internal void 下丐下丕业丒业一丙(SceneInfo 且不一万丛业丈万丕) { }"sv, ""sv, 15, -1},
-    {"AllScenesForMode"sv, "method"sv, "不且与丝丝三与丐丛"sv, "internal void 不且与丝丝三与丐丛(SceneInfo 且不一万丛业丈万丕) { }"sv, ""sv, 17, -1},
-    {"AllScenesForMode"sv, "method"sv, "丘丌丗丑丘丄丈万且"sv, "internal void 丘丌丗丑丘丄丈万且(SceneInfo 且不一万丛业丈万丕, int 丞丂专不丞业且丞丒) { }"sv, ""sv, 19, -1},
+    {"AllScenesForMode"sv, "method"sv, "专专丂世万丂万丑业"sv, "internal void 专专丂世万丂万丑业(SceneInfo 丆与丗丆丅丂上丒下) { }"sv, ""sv, 13, -1},
+    {"AllScenesForMode"sv, "method"sv, "丕丝万业丅七丁丁下"sv, "internal void 丕丝万业丅七丁丁下(SceneInfo 丆与丗丆丅丂上丒下) { }"sv, ""sv, 15, -1},
+    {"AllScenesForMode"sv, "method"sv, "业丈上丂丐丘东丞与"sv, "internal void 业丈上丂丐丘东丞与(SceneInfo 丆与丗丆丅丂上丒下) { }"sv, ""sv, 17, -1},
+    {"AllScenesForMode"sv, "method"sv, "业丗业丕下专丕下丑"sv, "internal void 业丗业丕下专丕下丑(SceneInfo 丆与丗丆丅丂上丒下, int 丅上丂丐丁专世不丑) { }"sv, ""sv, 19, -1},
 }};
 }

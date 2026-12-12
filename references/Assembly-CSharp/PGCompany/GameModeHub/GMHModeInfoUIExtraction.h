@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeHub/GMHModeInfoUIExtraction.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GMHModeInfoUIExtraction"sv, "internal sealed class GMHModeInfoUIExtraction : GMHModeInfoUI"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "field"sv, "<不万丝丑七丏丘与丏>k__BackingField"sv, "private static bool <不万丝丑七丏丘与丏>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "field"sv, "<三专丞丑业丒三三七>k__BackingField"sv, "private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "field"sv, "_confrontationEventV2View"sv, "private ConfrontationEventV2View _confrontationEventV2View; //Field offset: 0x98"sv, "[SerializeField]"sv, 8, 152},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "property"sv, "万世业下丑世下业东"sv, "internal static bool 万世业下丑世下业东"sv, ""sv, 10, -1},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction.万世业下丑世下业东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction.万世业下丑世下业东"sv, "accessor"sv, "set"sv, "private set { } //Length: 59"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "property"sv, "丁不七且丞世一三与"sv, "internal static bool 丁不七且丞世一三与"sv, ""sv, 10, -1},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction.丁不七且丞世一三与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction.丁不七且丞世一三与"sv, "accessor"sv, "set"sv, "private set { } //Length: 59"sv, "[CompilerGenerated]"sv, 15, -1},
     {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "GMHModeInfoUIExtraction"sv, "public GMHModeInfoUIExtraction() { }"sv, ""sv, 18, -1},
     {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 20, -1},
     {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 22, -1},
     {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "U_ToBattle"sv, "public void U_ToBattle() { }"sv, ""sv, 24, -1},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "丁与丕丑上万一丗丌"sv, "private static void 丁与丕丑上万一丗丌(bool 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 29, -1},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "丌丈七丁七不丟上上"sv, "private void 丌丈七丁七不丟上上() { }"sv, ""sv, 31, -1},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "与与三丞丄丅上丏丏"sv, "private void 与与三丞丄丅上丏丏() { }"sv, ""sv, 33, -1},
-    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "丐丕且丞丅与丄上万"sv, "internal static bool 丐丕且丞丅与丄上万() { }"sv, "[CompilerGenerated]"sv, 36, -1},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "丂丌专七丘三不丐丂"sv, "private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 29, -1},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "丒万下上丕丒三丙专"sv, "private void 丒万下上丕丒三丙专() { }"sv, ""sv, 31, -1},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "且丕丕丈一下业下丅"sv, "internal static bool 且丕丕丈一下业下丅() { }"sv, "[CompilerGenerated]"sv, 34, -1},
+    {"PGCompany.GameModeHub.GMHModeInfoUIExtraction"sv, "method"sv, "东丏丒丄七世丁丌业"sv, "private void 东丏丒丄七世丁丌业() { }"sv, ""sv, 36, -1},
 }};
 }

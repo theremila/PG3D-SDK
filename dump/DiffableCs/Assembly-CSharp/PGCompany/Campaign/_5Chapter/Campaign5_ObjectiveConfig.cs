@@ -8,7 +8,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 		[SerializeField]
 		private string _lvlTitle; //Field offset: 0x10
 		[SerializeField]
-		private 丐丝丒丘七丆专丙七 _stageId; //Field offset: 0x18
+		private 丈丙专丞丙丁东丕东 _stageId; //Field offset: 0x18
 		[SerializeField]
 		private StarRule _firstStarRule; //Field offset: 0x20
 		[SerializeField]
@@ -36,7 +36,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 			 get { } //Length: 5
 		}
 
-		public 丐丝丒丘七丆专丙七 StageId
+		public 丈丙专丞丙丁东丕东 StageId
 		{
 			 get { } //Length: 4
 		}
@@ -56,7 +56,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 
 		public StarRule get_SecondStarRule() { }
 
-		public 丐丝丒丘七丆专丙七 get_StageId() { }
+		public 丈丙专丞丙丁东丕东 get_StageId() { }
 
 		public StarRule get_ThirdStarRule() { }
 
@@ -65,13 +65,13 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 	internal class StarRule
 	{
 		[SerializeField]
-		private 丐世世丙业三与丟丘 _conditionType; //Field offset: 0x10
+		private 万丒丐丆丄丟丒三不 _conditionType; //Field offset: 0x10
 		[SerializeField]
 		private string _starLocalizeKey; //Field offset: 0x18
 		[SerializeField]
 		private float _floatValue; //Field offset: 0x20
 
-		public 丐世世丙业三与丟丘 ConditionType
+		public 万丒丐丆丄丟丒三不 ConditionType
 		{
 			 get { } //Length: 4
 		}
@@ -88,7 +88,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 
 		public StarRule() { }
 
-		public 丐世世丙业三与丟丘 get_ConditionType() { }
+		public 万丒丐丆丄丟丒三不 get_ConditionType() { }
 
 		public float get_FloatValue() { }
 
@@ -96,7 +96,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 
 	}
 
-	internal enum 丐世世丙业三与丟丘 : int
+	internal enum 万丒丐丆丄丟丒三不 : int
 	{
 		LegacyDefault = 0,
 		Win = 1,
@@ -117,7 +117,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 		MaxDifficultyOrWithoutHits = 16,
 	}
 
-	internal enum 丐丝丒丘七丆专丙七 : int
+	internal enum 丈丙专丞丙丁东丕东 : int
 	{
 		None = 0,
 		Level1_Campaign5 = 1,
@@ -139,10 +139,10 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 
 	public Campaign5_ObjectiveConfig() { }
 
-	private void 丐下一丁丙丈丟丟丈() { }
+	public static string 三七丁丏丂丄丑丆丌(丈丙专丞丙丁东丕东 丆丂丞三丏丑丘专丄) { }
 
-	public bool 丕丁万世东丗丏丅丘(string 丕丙丐丈丄万专丄丞, out Campaign5Objective 丅丐不丛丂丟丐一下) { }
+	public bool 专下不三东丞丂一丁(string 三一丑丕丑丌丈丒三, out Campaign5Objective 且下丗丟丅丐丘丐万) { }
 
-	public static string 业丑丂丆丂且丐丌下(丐丝丒丘七丆专丙七 丘丌世丛万上丌七丏) { }
+	private void 丟丄丒三丞业丄丄下() { }
 
 }

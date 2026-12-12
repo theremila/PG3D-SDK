@@ -5,7 +5,7 @@ internal class FreePlayTaskConfig
 	public class TaskConfig
 	{
 		[JsonProperty("id")]
-		private 丁丕三丟业丟七专不 _idContainer; //Field offset: 0x10
+		private 丑丑丗丂丝丗丕三专 _idContainer; //Field offset: 0x10
 		[JsonProperty("d")]
 		internal string Description; //Field offset: 0x18
 		[JsonProperty("h")]
@@ -29,7 +29,7 @@ internal class FreePlayTaskConfig
 
 		internal int get_Id() { }
 
-		internal void set_Id(int 丞丟丟上七丗不下丐) { }
+		internal void set_Id(int 丞丟丙丅下万丒丙七) { }
 
 	}
 

@@ -20,6 +20,6 @@ internal class FortGuardMob_RocketsLauncher : FortGuardMob
 
 	public virtual void Shot() { }
 
-	private bool 丘丒丒丘丏不下丂七() { }
+	private bool 万一丘与丏丗丕业七() { }
 
 }

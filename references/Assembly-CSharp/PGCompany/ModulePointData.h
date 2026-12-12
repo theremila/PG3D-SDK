@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ModulePoin
 inline constexpr std::array<Declaration, 15> declarations{{
     {"PGCompany"sv, "class"sv, "ModulePointData"sv, "public class ModulePointData"sv, ""sv, 3, -1},
     {"PGCompany.ModulePointData"sv, "field"sv, "Id"sv, "internal string Id; //Field offset: 0x10"sv, "[JsonProperty(\"id\")]"sv, 6, 16},
-    {"PGCompany.ModulePointData"sv, "field"sv, "_indexContainer"sv, "private 丁丕三丟业丟七专不 _indexContainer; //Field offset: 0x18"sv, "[JsonProperty(\"s\")]"sv, 8, 24},
-    {"PGCompany.ModulePointData"sv, "field"sv, "_indexItemModuleContainer"sv, "private 丁丕三丟业丟七专不 _indexItemModuleContainer; //Field offset: 0x20"sv, "[JsonProperty(\"m\")]"sv, 10, 32},
+    {"PGCompany.ModulePointData"sv, "field"sv, "_indexContainer"sv, "private 丑丑丗丂丝丗丕三专 _indexContainer; //Field offset: 0x18"sv, "[JsonProperty(\"s\")]"sv, 8, 24},
+    {"PGCompany.ModulePointData"sv, "field"sv, "_indexItemModuleContainer"sv, "private 丑丑丗丂丝丗丕三专 _indexItemModuleContainer; //Field offset: 0x20"sv, "[JsonProperty(\"m\")]"sv, 10, 32},
     {"PGCompany.ModulePointData"sv, "property"sv, "Index"sv, "internal int Index"sv, ""sv, 12, -1},
     {"PGCompany.ModulePointData.Index"sv, "accessor"sv, "get"sv, "internal get { } //Length: 11"sv, ""sv, 14, -1},
     {"PGCompany.ModulePointData.Index"sv, "accessor"sv, "set"sv, "internal set { } //Length: 30"sv, ""sv, 15, -1},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"PGCompany.ModulePointData"sv, "method"sv, "ModulePointData"sv, "public ModulePointData() { }"sv, ""sv, 24, -1},
     {"PGCompany.ModulePointData"sv, "method"sv, "get_Index"sv, "internal int get_Index() { }"sv, ""sv, 26, -1},
     {"PGCompany.ModulePointData"sv, "method"sv, "get_IndexItemModule"sv, "internal int get_IndexItemModule() { }"sv, ""sv, 28, -1},
-    {"PGCompany.ModulePointData"sv, "method"sv, "set_Index"sv, "internal void set_Index(int 丞丟丟上七丗不下丐) { }"sv, ""sv, 30, -1},
-    {"PGCompany.ModulePointData"sv, "method"sv, "set_IndexItemModule"sv, "internal void set_IndexItemModule(int 丞丟丟上七丗不下丐) { }"sv, ""sv, 32, -1},
+    {"PGCompany.ModulePointData"sv, "method"sv, "set_Index"sv, "internal void set_Index(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 30, -1},
+    {"PGCompany.ModulePointData"sv, "method"sv, "set_IndexItemModule"sv, "internal void set_IndexItemModule(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 32, -1},
 }};
 }

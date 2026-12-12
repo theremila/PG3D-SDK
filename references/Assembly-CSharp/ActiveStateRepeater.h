@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/ActiveStateRepeater.
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "ActiveStateRepeater"sv, "public class ActiveStateRepeater : PGBehaviour"sv, ""sv, 3, -1},
     {"ActiveStateRepeater"sv, "field"sv, "_target"sv, "private GameObject _target; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"ActiveStateRepeater"sv, "field"sv, "上丒丝上一且丏下丒"sv, "private List<GameObject> 上丒丝上一且丏下丒; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"ActiveStateRepeater"sv, "property"sv, "上丟丐且丛丕不丁东"sv, "public GameObject 上丟丐且丛丕不丁东"sv, ""sv, 9, -1},
-    {"ActiveStateRepeater.上丟丐且丛丕不丁东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
-    {"ActiveStateRepeater.上丟丐且丛丕不丁东"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 12, -1},
+    {"ActiveStateRepeater"sv, "field"sv, "且与丄丁七且世与下"sv, "private List<GameObject> 且与丄丁七且世与下; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"ActiveStateRepeater"sv, "property"sv, "丙丒丒丗与万且万丌"sv, "public GameObject 丙丒丒丗与万且万丌"sv, ""sv, 9, -1},
+    {"ActiveStateRepeater.丙丒丒丗与万且万丌"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
+    {"ActiveStateRepeater.丙丒丒丗与万且万丌"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 12, -1},
     {"ActiveStateRepeater"sv, "method"sv, "ActiveStateRepeater"sv, "public ActiveStateRepeater() { }"sv, ""sv, 15, -1},
     {"ActiveStateRepeater"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"ActiveStateRepeater"sv, "method"sv, "get_Target"sv, "public GameObject get_Target() { }"sv, ""sv, 19, -1},
-    {"ActiveStateRepeater"sv, "method"sv, "set_Target"sv, "public void set_Target(GameObject 丞丟丟上七丗不下丐) { }"sv, ""sv, 21, -1},
+    {"ActiveStateRepeater"sv, "method"sv, "set_Target"sv, "public void set_Target(GameObject 丞丟丙丅下万丒丙七) { }"sv, ""sv, 21, -1},
     {"ActiveStateRepeater"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 23, -1},
 }};
 }

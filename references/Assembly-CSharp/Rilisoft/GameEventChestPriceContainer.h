@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft.GameEventChestPriceContainer"sv, "field"sv, "Price"sv, "public int Price; //Field offset: 0x18"sv, "[JsonIgnore]"sv, 8, 24},
     {"Rilisoft.GameEventChestPriceContainer"sv, "method"sv, "GameEventChestPriceContainer"sv, "public GameEventChestPriceContainer() { }"sv, ""sv, 10, -1},
     {"Rilisoft.GameEventChestPriceContainer"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 12, -1},
-    {"Rilisoft.GameEventChestPriceContainer"sv, "method"sv, "三业丕下丞丕业业丁"sv, "internal static GameEventChestPriceContainer 三业丕下丞丕业业丁(string 丛丁且不丏丑七丛丁) { }"sv, ""sv, 14, -1},
+    {"Rilisoft.GameEventChestPriceContainer"sv, "method"sv, "一丐丛一下丑丝下专"sv, "internal static GameEventChestPriceContainer 一丐丛一下丑丝下专(string 丁丅七专东上丗丁与) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PressController"sv, "public class PressController : MonoBehaviour"sv, ""sv, 3, -1},
     {"PressController"sv, "field"sv, "isPrimary"sv, "public bool isPrimary; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PressController"sv, "field"sv, "primaryPress"sv, "public PressController primaryPress; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"PressController"sv, "field"sv, "丏丄世丞丄丛丄东丗"sv, "private GameObject 丏丄世丞丄丛丄东丗; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"PressController"sv, "field"sv, "丒丐丗丑丞丒丁专丘"sv, "private GameObject 丒丐丗丑丞丒丁专丘; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PressController"sv, "field"sv, "secondCollision"sv, "public GameObject secondCollision; //Field offset: 0x38"sv, "[HideInInspector]"sv, 9, 56},
     {"PressController"sv, "method"sv, "PressController"sv, "public PressController() { }"sv, ""sv, 11, -1},
     {"PressController"sv, "method"sv, "CheckSmash"sv, "public void CheckSmash() { }"sv, ""sv, 13, -1},
-    {"PressController"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 一东上上丐与丘丐东) { }"sv, ""sv, 15, -1},
-    {"PressController"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 一东上上丐与丘丐东) { }"sv, ""sv, 17, -1},
+    {"PressController"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }"sv, ""sv, 15, -1},
+    {"PressController"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丌丝丅丈丛丑下丕丐) { }"sv, ""sv, 17, -1},
     {"PressController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GestureInstance.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany"sv, "class"sv, "GestureInstance"sv, "internal class GestureInstance : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.GestureInstance"sv, "field"sv, "不丁上丈一丂三专丞"sv, "internal static GestureInstance 不丁上丈一丂三专丞; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.GestureInstance"sv, "field"sv, "丈与上丕丗丆下业三"sv, "internal static GestureInstance 丈与上丕丗丆下业三; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.GestureInstance"sv, "method"sv, "GestureInstance"sv, "public GestureInstance() { }"sv, ""sv, 7, -1},
     {"PGCompany.GestureInstance"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"PGCompany.GestureInstance"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 11, -1},

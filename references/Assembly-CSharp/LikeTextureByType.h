@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LikeTextureByType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "struct"sv, "LikeTextureByType"sv, "internal struct LikeTextureByType"sv, ""sv, 3, -1},
-    {"LikeTextureByType"sv, "field"sv, "likePlayerType"sv, "public 下东下东丌丆世一丄 likePlayerType; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"LikeTextureByType"sv, "field"sv, "likePlayerType"sv, "public 丙下且东万下与且万 likePlayerType; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"LikeTextureByType"sv, "field"sv, "likeObject"sv, "public GameObject likeObject; //Field offset: 0x8"sv, ""sv, 6, 8},
 }};
 }

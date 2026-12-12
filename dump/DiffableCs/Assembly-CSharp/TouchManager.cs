@@ -3,16 +3,16 @@
 public class TouchManager : Singleton<TouchManager>
 {
 	[CompilerGenerated]
-	private Action<Touch> 万东丂丒专下一丟七; //Field offset: 0x20
+	private Action<Touch> 丌丆世丕丐下丕不丁; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<Touch> 上业丑专下东一丒丄; //Field offset: 0x28
+	private Action<Touch> 七丗与丗万丒一丞三; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<Touch> 丟丘丌丛丘丌丑丁七; //Field offset: 0x30
+	private Action<Touch> 且与丒丕丂丅丘专丐; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<Touch> 专不丘一东业丒且上; //Field offset: 0x38
-	private Dictionary<Int32, Touch> 万丟丟丆丕丕丂丐丐; //Field offset: 0x40
+	private Action<Touch> 丗丌丁丑丘三丄丕丝; //Field offset: 0x38
+	private Dictionary<Int32, Touch> 三专丂丈下丂万丅丒; //Field offset: 0x40
 
-	public event Action<Touch> 万东丂丒专下一丟七
+	public event Action<Touch> 七丗与丗万丒一丞三
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -20,7 +20,7 @@ public class TouchManager : Singleton<TouchManager>
 		 remove { } //Length: 172
 	}
 
-	public event Action<Touch> 上业丑专下东一丒丄
+	public event Action<Touch> 丌丆世丕丐下丕不丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -28,7 +28,7 @@ public class TouchManager : Singleton<TouchManager>
 		 remove { } //Length: 172
 	}
 
-	public event Action<Touch> 专不丘一东业丒且上
+	public event Action<Touch> 丗丌丁丑丘三丄丕丝
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -36,7 +36,7 @@ public class TouchManager : Singleton<TouchManager>
 		 remove { } //Length: 172
 	}
 
-	public event Action<Touch> 丟丘丌丛丘丌丑丁七
+	public event Action<Touch> 且与丒丕丂丅丘专丐
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -44,7 +44,7 @@ public class TouchManager : Singleton<TouchManager>
 		 remove { } //Length: 172
 	}
 
-	public Dictionary<Int32, Touch> 丗丕万丁丞丗三专丟
+	public Dictionary<Int32, Touch> 东丘丄专三专丛且丒
 	{
 		 get { } //Length: 5
 	}
@@ -52,37 +52,37 @@ public class TouchManager : Singleton<TouchManager>
 	public TouchManager() { }
 
 	[CompilerGenerated]
-	public void add_onTouchBegan(Action<Touch> 丞丟丟上七丗不下丐) { }
+	public void add_onTouchBegan(Action<Touch> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onTouchCanceled(Action<Touch> 丞丟丟上七丗不下丐) { }
+	public void add_onTouchCanceled(Action<Touch> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onTouchEnded(Action<Touch> 丞丟丟上七丗不下丐) { }
+	public void add_onTouchEnded(Action<Touch> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onTouchEndedOrCanceled(Action<Touch> 丞丟丟上七丗不下丐) { }
+	public void add_onTouchEndedOrCanceled(Action<Touch> 丞丟丙丅下万丒丙七) { }
 
 	public Dictionary<Int32, Touch> get_CurrentTouches() { }
 
-	private void OnApplicationFocus(bool 且丟丂丂专丗丆丄丕) { }
+	private void OnApplicationFocus(bool 丞丐丘丟丙三丞丛专) { }
 
-	private void OnApplicationPause(bool 丈丆丄丛上且丌丁丞) { }
-
-	[CompilerGenerated]
-	public void remove_onTouchBegan(Action<Touch> 丞丟丟上七丗不下丐) { }
+	private void OnApplicationPause(bool 三丄丁丞丗丛上丁业) { }
 
 	[CompilerGenerated]
-	public void remove_onTouchCanceled(Action<Touch> 丞丟丟上七丗不下丐) { }
+	public void remove_onTouchBegan(Action<Touch> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onTouchEnded(Action<Touch> 丞丟丟上七丗不下丐) { }
+	public void remove_onTouchCanceled(Action<Touch> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onTouchEndedOrCanceled(Action<Touch> 丞丟丟上七丗不下丐) { }
+	public void remove_onTouchEnded(Action<Touch> 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	public void remove_onTouchEndedOrCanceled(Action<Touch> 丞丟丙丅下万丒丙七) { }
 
 	private void Update() { }
 
-	private void 三七丏丑丝丄丄东丕() { }
+	private void 丟丑丘上七万东丘专() { }
 
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SelectAutoShootMode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "SelectAutoShootMode"sv, "public class SelectAutoShootMode : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SelectAutoShootMode"sv, "field"sv, "三丗专世丐东丙丈丏"sv, "internal static Action 三丗专世丐东丙丈丏; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"SelectAutoShootMode"sv, "field"sv, "东丝丌且万与丁丁丒"sv, "internal static Action 东丝丌且万与丁丁丒; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"SelectAutoShootMode"sv, "field"sv, "onButton"sv, "public UIToggle onButton; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"SelectAutoShootMode"sv, "field"sv, "offButton"sv, "public UIToggle offButton; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"SelectAutoShootMode"sv, "method"sv, "SelectAutoShootMode"sv, "public SelectAutoShootMode() { }"sv, ""sv, 9, -1},
     {"SelectAutoShootMode"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
-    {"SelectAutoShootMode"sv, "method"sv, "且丁丁七上丌丂万丁"sv, "private void 且丁丁七上丌丂万丁(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 13, -1},
-    {"SelectAutoShootMode"sv, "method"sv, "丕不丞丐七丒七专东"sv, "private void 丕不丞丐七丒七专东(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 15, -1},
+    {"SelectAutoShootMode"sv, "method"sv, "丝丏丌丕专丂世且丑"sv, "private void 丝丏丌丕专丂世且丑(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 13, -1},
+    {"SelectAutoShootMode"sv, "method"sv, "丝丘丏三丙丐不丛上"sv, "private void 丝丘丏三丙丐不丛上(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 15, -1},
 }};
 }

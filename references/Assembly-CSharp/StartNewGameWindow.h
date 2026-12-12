@@ -15,13 +15,13 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"StartNewGameWindow"sv, "field"sv, "_gemsLabel"sv, "private UILabel _gemsLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"StartNewGameWindow"sv, "field"sv, "_idLabel"sv, "private UILabel _idLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"StartNewGameWindow"sv, "field"sv, "_skinTexture"sv, "private UITexture _skinTexture; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
-    {"StartNewGameWindow"sv, "field"sv, "丗丙七丁丆下丄万丅"sv, "private IDisposable 丗丙七丁丆下丄万丅; //Field offset: 0x80"sv, ""sv, 17, 128},
+    {"StartNewGameWindow"sv, "field"sv, "丅丑业万丈业丆下丏"sv, "private IDisposable 丅丑业万丈业丆下丏; //Field offset: 0x80"sv, ""sv, 17, 128},
     {"StartNewGameWindow"sv, "method"sv, "StartNewGameWindow"sv, "public StartNewGameWindow() { }"sv, ""sv, 19, -1},
-    {"StartNewGameWindow"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool 且丞且丄丂东一且丏) { }"sv, ""sv, 21, -1},
+    {"StartNewGameWindow"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }"sv, ""sv, 21, -1},
     {"StartNewGameWindow"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 23, -1},
     {"StartNewGameWindow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 25, -1},
     {"StartNewGameWindow"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 27, -1},
     {"StartNewGameWindow"sv, "method"sv, "U_NewGame"sv, "public void U_NewGame() { }"sv, ""sv, 29, -1},
-    {"StartNewGameWindow"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 31, -1},
+    {"StartNewGameWindow"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 31, -1},
 }};
 }

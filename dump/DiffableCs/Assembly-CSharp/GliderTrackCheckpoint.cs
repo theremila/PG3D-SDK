@@ -8,9 +8,9 @@ public class GliderTrackCheckpoint : MonoBehaviour
 	public GameObject passedEffect; //Field offset: 0x38
 	public PlayerSpawnPoint spawnPoint; //Field offset: 0x40
 	public AudioSource effectSound; //Field offset: 0x48
-	internal bool 七丈丁丗丐丈丌专丛; //Field offset: 0x50
-	internal bool 七不丏丑丂丄且一七; //Field offset: 0x51
-	internal bool 丑丏丝业丈丂一丙上; //Field offset: 0x52
+	internal bool 下丆丏丈三丝且上丟; //Field offset: 0x50
+	internal bool 与丄丟且万七丟丆世; //Field offset: 0x51
+	internal bool 三丂丆丐丌丛东丆与; //Field offset: 0x52
 
 	public GliderTrackCheckpoint() { }
 
@@ -18,10 +18,10 @@ public class GliderTrackCheckpoint : MonoBehaviour
 
 	internal void Reset() { }
 
-	internal void 一丘不一丏丝丘万世(bool 丑丏丝业丈丂一丙上) { }
+	internal void 丁丒业丈丂丆上丂东(bool 丐与上七三上丈七下) { }
 
-	internal void 专上丄与与不丈丞丐(bool 不丁丗丈丁下丞丘丗) { }
+	internal void 下丁丑丟世且三上万(bool 三丂丆丐丌丛东丆与) { }
 
-	internal void 丝三东丈与丂丒一专() { }
+	internal void 丘丒丒业丅丌丂丟丈() { }
 
 }

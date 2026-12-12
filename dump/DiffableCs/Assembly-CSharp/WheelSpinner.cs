@@ -3,7 +3,7 @@
 internal sealed class WheelSpinner : WheelSpinnerBase
 {
 	[CompilerGenerated]
-	private sealed class 丗万丐丒三东下专七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丙丌丏一专万且丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -29,7 +29,7 @@ internal sealed class WheelSpinner : WheelSpinnerBase
 		}
 
 		[DebuggerHidden]
-		public 丗万丐丒三东下专七(int <>1__state) { }
+		public 专丙丌丏一专万且丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -63,23 +63,23 @@ internal sealed class WheelSpinner : WheelSpinnerBase
 	private float randomOffPercent; //Field offset: 0x84
 	[SerializeField]
 	private AnimationCurve animationCurve; //Field offset: 0x88
-	private WheelProgressCellView 丗专丅丅丈丞业万丛; //Field offset: 0x90
-	private Coroutine 丞与三不东丄丙丄世; //Field offset: 0x98
+	private WheelProgressCellView 丗不丁丙丟下丐丆丈; //Field offset: 0x90
+	private Coroutine 丆丞东万丕丆丛上丝; //Field offset: 0x98
 
-	internal WheelProgressCellView 上丈丟丗且万且丝丑
+	internal WheelProgressCellView 下丟不丂与丛丛丞丒
 	{
 		internal get { } //Length: 8
 	}
 
 	public WheelSpinner() { }
 
-	private void 丑丗业丏丈丂万三专() { }
+	internal virtual void 丄业丅一一丙丝丘丗(WheelProgressCellView 丗丞丏与万业丘专业) { }
 
-	[IteratorStateMachine(typeof(丗万丐丒三东下专七))]
-	private IEnumerator 世丄世丆丒专丝丛丅(float 上与丞丁丐丂丗世丗, int 上丆且不一一世丟丟, float 上丆丗丙丐丘丅丄丈) { }
+	[IteratorStateMachine(typeof(专丙丌丏一专万且丈))]
+	private IEnumerator 下丂丕丁丁下不专丏(float 丈丘丛与丗三丏七东, int 东丅丅丝丈丝丂业丌, float 丆丒丂上丌万丟丗丗) { }
 
-	internal WheelProgressCellView 丝丒丈不且丕丗丄丏() { }
+	private void 丒丙丙丑下丛丏东万() { }
 
-	internal virtual void 丟七丆丘东丝东丘与(WheelProgressCellView 丐下丝丁丁丏丆万丁) { }
+	internal WheelProgressCellView 丞上丙丟与下丟与丂() { }
 
 }

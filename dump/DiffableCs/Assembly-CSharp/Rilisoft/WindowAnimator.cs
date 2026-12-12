@@ -2,65 +2,14 @@ namespace Rilisoft;
 
 public class WindowAnimator : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class 丅丗丏丙业丅万丁丛
-	{
-		public bool isPlaying; //Field offset: 0x10
-
-		public 丅丗丏丙业丅万丁丛() { }
-
-		internal void 丞丈丌不丅丁丒丄与(GameObject o) { }
-
-	}
-
-	internal enum 丌万专上丅丛丑东丝 : int
+	internal enum 一下下下与丈丅业七 : int
 	{
 		Forward = 0,
 		Backward = 1,
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐东丟丁丟丟下丒丙 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public WindowAnimator <>4__this; //Field offset: 0x20
-		public bool playForward; //Field offset: 0x28
-		private float <tick>5__2; //Field offset: 0x2C
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丐东丟丁丟丟下丒丙(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 且丏不丑世丙丗东丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丆七丙丙世上与三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -81,7 +30,7 @@ public class WindowAnimator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丏不丑世丙丗东丛(int <>1__state) { }
+		public 丁丆七丙丙世上与三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -99,22 +48,73 @@ public class WindowAnimator : MonoBehaviour
 
 	}
 
-	private Coroutine 丐三三丏万丟丅丑东; //Field offset: 0x20
-	private Coroutine 丐丅丐且丈丐一业且; //Field offset: 0x28
-	private 丕丘一丅丄且丕下丟[] 七丁一万丏丗专丒万; //Field offset: 0x30
 	[CompilerGenerated]
-	private 丌万专上丅丛丑东丝 <丐丞下不丞上丈丑丞>k__BackingField; //Field offset: 0x38
+	private sealed class 丆丅下丒三丌不七丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public WindowAnimator <>4__this; //Field offset: 0x20
+		public bool playForward; //Field offset: 0x28
+		private float <tick>5__2; //Field offset: 0x2C
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丆丅下丒三丌不七丅(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
 	[CompilerGenerated]
-	private float <一丞业业丂且与三丈>k__BackingField; //Field offset: 0x3C
+	private sealed class 丌丙丌丌丄业丛丞丕
+	{
+		public bool isPlaying; //Field offset: 0x10
+
+		public 丌丙丌丌丄业丛丞丕() { }
+
+		internal void 丏丛下丐东丒丛丘丝(GameObject o) { }
+
+	}
+
+	private Coroutine 丐丂丄丙七且下丒丌; //Field offset: 0x20
+	private Coroutine 丒七丒丘东丈丄三一; //Field offset: 0x28
+	private 丛七上专丄七丁与丈[] 丝丕丆三且丘丅东与; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<Boolean, 丌万专上丅丛丑东丝> 丟与东丈丆丏丏东三; //Field offset: 0x40
+	private 一下下下与丈丅业七 <丟丙不丙专丙丁丁且>k__BackingField; //Field offset: 0x38
+	[CompilerGenerated]
+	private float <丑且丑上一丁丝七丗>k__BackingField; //Field offset: 0x3C
+	[CompilerGenerated]
+	private Action<Boolean, 一下下下与丈丅业七> 下丙丒丒丏丒丄丒业; //Field offset: 0x40
 	[SerializeField]
 	private float _animationTime; //Field offset: 0x48
 	[SerializeField]
 	private AnimationCurve _scaleCurve; //Field offset: 0x50
-	private GameObject[] 丅丒丄一丅丟丁丐万; //Field offset: 0x58
+	private GameObject[] 丐丗且业丙丅丙专丝; //Field offset: 0x58
 
-	public event Action<Boolean, 丌万专上丅丛丑东丝> 丟与东丈丆丏丏东三
+	public event Action<Boolean, 一下下下与丈丅业七> 下丙丒丒丏丒丄丒业
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -122,7 +122,12 @@ public class WindowAnimator : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public private 丌万专上丅丛丑东丝 且上丕东丟万东丁业
+	public bool 丈丘且丘丏七丗丅与
+	{
+		 get { } //Length: 9
+	}
+
+	public private 一下下下与丈丅业七 上七七丑丂丌下丛丌
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -130,7 +135,7 @@ public class WindowAnimator : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	public private float 丕且七丆丞丄东丒世
+	public private float 丗万丄不丞丙专丈丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -138,24 +143,19 @@ public class WindowAnimator : MonoBehaviour
 		private set { } //Length: 6
 	}
 
-	public bool 丟丟丄丟上丘丕七与
-	{
-		 get { } //Length: 9
-	}
-
 	public WindowAnimator() { }
 
 	[CompilerGenerated]
-	public void add_OnAnimationStateChanged(Action<Boolean, 丌万专上丅丛丑东丝> 丞丟丟上七丗不下丐) { }
+	public void add_OnAnimationStateChanged(Action<Boolean, 一下下下与丈丅业七> 丞丟丙丅下万丒丙七) { }
 
-	public void Animate(Vector3 丄丗丈万丆丅丅丏不, 丌万专上丅丛丑东丝 丗丏万丝丟丝丄下丑, bool 丈丝上丁世丒丒东丘 = false) { }
+	public void Animate(Vector3 丌丆丆丘丞丁一丘且, 一下下下与丈丅业七 下上专丟专丐丅丅丐, bool 丄丁丏上七丅丕丒丂 = false) { }
 
-	public void Animate(Vector3 七丆业专丒丌丌丏丄, Vector3 丄丗丈万丆丅丅丏不, 丌万专上丅丛丑东丝 丗丏万丝丟丝丄下丑, bool 丈丝上丁世丒丒东丘 = false) { }
+	public void Animate(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且, 一下下下与丈丅业七 下上专丟专丐丅丅丐, bool 丄丁丏上七丅丕丒丂 = false) { }
 
 	public bool get_AnimationPlaying() { }
 
 	[CompilerGenerated]
-	public 丌万专上丅丛丑东丝 get_Direction() { }
+	public 一下下下与丈丅业七 get_Direction() { }
 
 	[CompilerGenerated]
 	public float get_PlayProgress() { }
@@ -163,20 +163,20 @@ public class WindowAnimator : MonoBehaviour
 	private void OnDisable() { }
 
 	[CompilerGenerated]
-	public void remove_OnAnimationStateChanged(Action<Boolean, 丌万专上丅丛丑东丝> 丞丟丟上七丗不下丐) { }
-
-	[IteratorStateMachine(typeof(且丏不丑世丙丗东丛))]
-	private IEnumerator 丄东七丘与丝丁丂一(Vector3 七丆业专丒丌丌丏丄, Vector3 丄丗丈万丆丅丅丏不) { }
-
-	[IteratorStateMachine(typeof(丐东丟丁丟丟下丒丙))]
-	private IEnumerator 丅丏丂丐丘丆丘丂丘(bool 与丞丙丌丟七丕一且) { }
+	public void remove_OnAnimationStateChanged(Action<Boolean, 一下下下与丈丅业七> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丌世丞丝丛丈一丞丒(float 丞丟丟上七丗不下丐) { }
+	private void 一丟一丄七丐丗丙丕(一下下下与丈丅业七 丞丟丙丅下万丒丙七) { }
 
-	private void 丝丟丛丗丙丙一丐下(bool 丏丕与七丅丕万丒万) { }
+	[IteratorStateMachine(typeof(丁丆七丙丙世上与三))]
+	private IEnumerator 丄丁丒丁丂上丏丈丌(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且) { }
+
+	[IteratorStateMachine(typeof(丆丅下丒三丌不七丅))]
+	private IEnumerator 下七丅丛一与七丝丂(bool 丗丌不丛丅丄丝丈丝) { }
 
 	[CompilerGenerated]
-	private void 丞上七丒丈一丑东丘(丌万专上丅丛丑东丝 丞丟丟上七丗不下丐) { }
+	private void 与丂世丂丈丕丅专丏(float 丞丟丙丅下万丒丙七) { }
+
+	private void 丐丑丝七丟七丞丂七(bool 丕下丈上丁下丁七丟) { }
 
 }

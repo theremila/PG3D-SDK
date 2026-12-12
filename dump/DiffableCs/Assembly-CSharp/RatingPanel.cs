@@ -15,8 +15,8 @@ public class RatingPanel : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丆万丄丏丁下下东与() { }
+	private void 丅丄丕七丗东丝丒不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丙丙丙世一不丐丝业(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 世丞丅丈丄不丝世丁() { }
 
 }

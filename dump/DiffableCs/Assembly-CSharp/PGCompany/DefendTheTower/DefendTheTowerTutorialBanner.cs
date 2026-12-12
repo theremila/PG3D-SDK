@@ -1,6 +1,6 @@
 namespace PGCompany.DefendTheTower;
 
-internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
 
 	public DefendTheTowerTutorialBanner() { }
@@ -23,8 +23,8 @@ internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 三�
 
 	public override void TurnOn() { }
 
-	internal static void 不丅三丘一不丏丏不() { }
+	internal static void 丁丄丟丅世丂丄七丛() { }
 
-	internal static void 专世三丐三上一七丘() { }
+	internal static void 丟三丛三丗业业丅不() { }
 
 }

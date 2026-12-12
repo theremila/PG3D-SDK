@@ -14,8 +14,8 @@ public class UIColorMap : ScriptableObject
 
 	public UIColorMap() { }
 
-	public Color 丟与丙不丄丞丛丄与(int 丏丛七专三丕丆世一) { }
+	public Color 不业专丆世丄世七七(int 东三丑丗丟丟丑丘与) { }
 
-	public Color 丟与丙不丄丞丛丄与(string 丗丁丈丒丕三丗东丅) { }
+	public Color 不业专丆世丄世七七(string 丒丕三丗七且丑丄且) { }
 
 }

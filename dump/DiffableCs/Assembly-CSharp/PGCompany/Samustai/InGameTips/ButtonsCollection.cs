@@ -4,13 +4,13 @@ namespace PGCompany.Samustai.InGameTips;
 public class ButtonsCollection : ScriptableObject
 {
 	[CompilerGenerated]
-	private sealed class 丗丏与丂丝与丗三东
+	private sealed class 不一丏丅丗上丐丐丏
 	{
-		public 丈丘一东万一专丕丆 type; //Field offset: 0x10
+		public 丂丏丘丞丁东丄专专 type; //Field offset: 0x10
 
-		public 丗丏与丂丝与丗三东() { }
+		public 不一丏丅丗上丐丐丏() { }
 
-		internal bool 丏不丏丕丐三丐丂丁(ButtonData x) { }
+		internal bool 丆业丌丐万与世丏上(ButtonData x) { }
 
 	}
 
@@ -18,6 +18,6 @@ public class ButtonsCollection : ScriptableObject
 
 	public ButtonsCollection() { }
 
-	public ButtonData 丕上且东专丅三丗丟(丈丘一东万一专丕丆 专万丁丌且丌万丟丘) { }
+	public ButtonData 东不丆丁业丂不世上(丂丏丘丞丁东丄专专 丐丄丈业丆七丆不丕) { }
 
 }

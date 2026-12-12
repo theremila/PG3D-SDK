@@ -2,7 +2,7 @@
 
 internal sealed class HideOnGamemode : PGBehaviour
 {
-	public 业与东丞七丛万且丝 mode; //Field offset: 0x50
+	public 与丁东一丛丕不丄丞 mode; //Field offset: 0x50
 
 	public HideOnGamemode() { }
 

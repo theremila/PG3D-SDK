@@ -18,8 +18,8 @@ internal class SceneDownloadAssetBundlesLoadingUi : PGBehaviour
 	private GameObject _downloadContainer; //Field offset: 0x80
 	[SerializeField]
 	private GameObject _validationContainer; //Field offset: 0x88
-	private float 与丗丙丟丈业丛丙东; //Field offset: 0x90
-	private long 丗不东专业丟丑东丄; //Field offset: 0x98
+	private float 上丝一丌丈丏一丏丒; //Field offset: 0x90
+	private long 与丞七丑丌丅丐三丁; //Field offset: 0x98
 
 	public SceneDownloadAssetBundlesLoadingUi() { }
 
@@ -27,8 +27,8 @@ internal class SceneDownloadAssetBundlesLoadingUi : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 下七上业业业丌丌丁(float 丗丄丙丘丏丞丂上与, long 丁业丅丅丕万丛丏丆) { }
+	private void 丂丒三一丏丁丒上丅() { }
 
-	private void 丘专丑万丅丙上下上() { }
+	private void 丘丈丁丂丝丏丏丟一(float 万专三丐与丈丐丄上, long 丆丑与丅丌丁丛丂丏) { }
 
 }

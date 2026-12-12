@@ -2,10 +2,10 @@
 
 public class TournamentLooserBannerWindow : BannerWindow
 {
-	private static readonly 且丁丁丐不下万丑一 丘丅丂业丏业丌丕丐; //Field offset: 0x0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A0
+	private static readonly 丒万专丁丛丈丕丟丈 世丌与丕丞七丂不丈; //Field offset: 0x0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0
 
-	internal static bool 与丒丅丐丝丟不专专
+	internal static bool 丄丑三丄丌丐丝丌且
 	{
 		internal get { } //Length: 111
 		internal set { } //Length: 120
@@ -23,8 +23,8 @@ public class TournamentLooserBannerWindow : BannerWindow
 
 	protected virtual void OnEnable() { }
 
-	internal static bool 丏丗不丘丒丕丒专丛() { }
+	internal static bool 丈丙丘万丌东丑丛丝() { }
 
-	internal static void 丕丄丑丟上世丛丞丗(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丕丛与且万丌丘一世(bool 丞丟丙丅下万丒丙七) { }
 
 }

@@ -9,7 +9,7 @@ internal class ConstructableOfferMainStorePromotionView : MainStorePromotionView
 	private GameObject state_CantBuy; //Field offset: 0xF0
 	[SerializeField]
 	private ItemListUI itemListUI; //Field offset: 0xF8
-	private 丕丗世丘丕不丅丂世 三丟下丑专丗上业且; //Field offset: 0x100
+	private 东丈丕丕一下丐丕三 一东不业一万丐万下; //Field offset: 0x100
 
 	public ConstructableOfferMainStorePromotionView() { }
 
@@ -17,10 +17,10 @@ internal class ConstructableOfferMainStorePromotionView : MainStorePromotionView
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private void 丂丙万丆丙丙东丁专(业丛丂丝三丄东丌丐 丐下丝丁丁丏丆万丁, 丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	internal virtual bool 丒丁万丄与丕一专丆() { }
 
-	internal virtual bool 三丄丕丟丕三业丞丝() { }
+	private void 业丂丝丑丕业丑东一(丂丒七与丑丑丏丂东 丗丞丏与万业丘专业, 上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 }

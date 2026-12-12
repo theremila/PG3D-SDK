@@ -15,6 +15,6 @@ internal class ClanRankSimpleView : MonoBehaviour
 
 	public void U_OnClicked() { }
 
-	internal void 丈丕专一丏丗不丝丙(int 丞不丟丛丁世业丒与) { }
+	internal void 业七丞下丗丏七丟专(int 世丌业丘且万丐丛丗) { }
 
 }

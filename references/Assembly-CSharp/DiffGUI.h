@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"DiffGUI"sv, "field"sv, "buttons"sv, "public GUIStyle buttons; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DiffGUI"sv, "field"sv, "fon"sv, "public Texture fon; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"DiffGUI"sv, "field"sv, "instr"sv, "public Texture[] instr; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"DiffGUI"sv, "field"sv, "丟一丙东丅丛丅丁丛"sv, "private int 丟一丙东丅丛丅丁丛; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"DiffGUI"sv, "field"sv, "丞不丘丕丒丙一三丝"sv, "private int 丞不丘丕丒丙一三丝; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"DiffGUI"sv, "method"sv, "DiffGUI"sv, "public DiffGUI() { }"sv, ""sv, 10, -1},
     {"DiffGUI"sv, "method"sv, "OnGUI"sv, "private void OnGUI() { }"sv, ""sv, 12, -1},
     {"DiffGUI"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 14, -1},

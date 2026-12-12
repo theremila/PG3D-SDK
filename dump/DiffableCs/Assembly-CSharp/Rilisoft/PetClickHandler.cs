@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class PetClickHandler : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆万丝丘丆丁丞丐丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛世三丂丞丑不上丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class PetClickHandler : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆万丝丘丆丁丞丐丝(int <>1__state) { }
+		public 丛世三丂丞丑不上丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,15 +42,15 @@ public class PetClickHandler : MonoBehaviour
 
 	}
 
-	internal const string 丄东专丏丁业七丑不; //Field offset: 0x0
-	private Camera 丂上东丗下丏丐丑丝; //Field offset: 0x20
-	private Nullable<Vector3> 丌丕东丕丛丑丘丝不; //Field offset: 0x28
-	private PetEngine 丞丛业不丌丁一丑三; //Field offset: 0x38
-	private bool 丙丒丅丌业丄丟丐丄; //Field offset: 0x40
+	internal const string 丈丑业丄丌上丂丏一; //Field offset: 0x0
+	private Camera 丗丐世且七丘丒且世; //Field offset: 0x20
+	private Nullable<Vector3> 丟上上丑丄七丞丑业; //Field offset: 0x28
+	private PetEngine 七东上丗丙且丈丙丆; //Field offset: 0x38
+	private bool 业丐丌丕丞丌专七丝; //Field offset: 0x40
 	[SerializeField]
 	private float _threshold; //Field offset: 0x44
 
-	private static bool 丁东世万下且丒丗丂
+	private static bool 万丕丘上上丌丑与三
 	{
 		private get { } //Length: 2230
 	}
@@ -63,19 +63,19 @@ public class PetClickHandler : MonoBehaviour
 
 	private void Update() { }
 
-	private static bool 七丈丄丑丛丅丝丟丗() { }
+	private static bool 一丗丛专丁丙下丑丂() { }
 
-	private static bool 不丈万业万不不丂丞() { }
+	private static bool 丆一丑三丕丈丐三丝() { }
 
-	private float 与丘丘丅专丗丅丝丏() { }
+	private PetEngine 丈丘业丏不与与七与(GameObject 丌丝丟丅丈丒丞丐丝) { }
 
-	[IteratorStateMachine(typeof(丆万丝丘丆丁丞丐丝))]
-	private IEnumerator 丑丞丞丒三丘下不丒() { }
+	private bool 丗丐丙上丁丗丅丄与(out GameObject 不丅丏万且丟下七丈) { }
 
-	private PetEngine 丘上七丁丗世丄丏一(GameObject 丏一专七万七丕丝与) { }
+	private Camera 东业万业丌丞丑七丘() { }
 
-	private Camera 东丆下专丏丄丝不丒() { }
+	[IteratorStateMachine(typeof(丛世三丂丞丑不上丗))]
+	private IEnumerator 丞一丌丘丒不丈丌且() { }
 
-	private bool 丞丙丑一丗丄丞不丁(out GameObject 业丏世丕丈业业丟丆) { }
+	private float 丞丑丆丈专七万三丆() { }
 
 }

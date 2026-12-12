@@ -4,16 +4,16 @@ internal class RewardParticle : PGBehaviour
 {
 	[SerializeField]
 	private InventoryItemView itemView; //Field offset: 0x50
-	private 丂七丙丟丛东丄丑丑 丆丁丞丟丏上不丟下; //Field offset: 0x58
-	private RewardParticlesReceiver 专且丟丁东丝上丛丐; //Field offset: 0x98
-	private Settings 上丁专丞丆丛七丝专; //Field offset: 0xA0
-	private Vector3 丕丛丙东丒与丙三世; //Field offset: 0xA8
-	private float 世丒丑丌上不不丞与; //Field offset: 0xB4
+	private 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0x58
+	private RewardParticlesReceiver 与丗丁丞世丗丈丞丂; //Field offset: 0x98
+	private Settings 下不丒三与丑丙万丒; //Field offset: 0xA0
+	private Vector3 丄三万专丝丒丐业下; //Field offset: 0xA8
+	private float 丛丒万业丅丕专下丈; //Field offset: 0xB4
 
 	public RewardParticle() { }
 
 	private void Update() { }
 
-	internal void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛, RewardParticlesReceiver 丑丆东东丗丗东丁丏, Settings 丂三上丅丛丁丂且丏) { }
+	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东, RewardParticlesReceiver 丒丅丘丂丕丝下上丁, Settings 丘上世丟万且丙丝万) { }
 
 }

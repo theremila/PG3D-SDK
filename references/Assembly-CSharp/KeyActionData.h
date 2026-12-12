@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"KeyActionData"sv, "field"sv, "locKey"sv, "internal string locKey; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
     {"KeyActionData"sv, "field"sv, "cantChangeOnKeyboard"sv, "internal bool cantChangeOnKeyboard; //Field offset: 0x20"sv, "[SerializeField]"sv, 10, 32},
     {"KeyActionData"sv, "field"sv, "cantChangeOnGamepad"sv, "internal bool cantChangeOnGamepad; //Field offset: 0x21"sv, "[SerializeField]"sv, 12, 33},
-    {"KeyActionData"sv, "field"sv, "action"sv, "internal 七丐世下丑丆丁丛丕 action; //Field offset: 0x24"sv, "[SerializeField]"sv, 14, 36},
+    {"KeyActionData"sv, "field"sv, "action"sv, "internal 与万世下丒丙业丝丌 action; //Field offset: 0x24"sv, "[SerializeField]"sv, 14, 36},
     {"KeyActionData"sv, "method"sv, "KeyActionData"sv, "public KeyActionData() { }"sv, ""sv, 16, -1},
 }};
 }

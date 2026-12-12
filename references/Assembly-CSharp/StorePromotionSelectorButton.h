@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/StorePromotionSelectorButton.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "StorePromotionSelectorButton"sv, "internal sealed class StorePromotionSelectorButton : SelectableButton"sv, ""sv, 3, -1},
-    {"StorePromotionSelectorButton"sv, "field"sv, "丙丐丝丒丑三丅不丅"sv, "private 丌与丁丆丞丂下一丙 丙丐丝丒丑三丅不丅; //Field offset: 0x80"sv, ""sv, 5, 128},
+    {"StorePromotionSelectorButton"sv, "field"sv, "丘丁丁与丟丟丞下三"sv, "private 丁万丟丒丒丕一丂丝 丘丁丁与丟丟丞下三; //Field offset: 0x80"sv, ""sv, 5, 128},
     {"StorePromotionSelectorButton"sv, "field"sv, "storePromotionView"sv, "private StorePromotionView storePromotionView; //Field offset: 0x88"sv, "[SerializeField]"sv, 7, 136},
-    {"StorePromotionSelectorButton"sv, "property"sv, "丐丁丘七万丒七丌且"sv, "internal 丌与丁丆丞丂下一丙 丐丁丘七万丒七丌且"sv, ""sv, 9, -1},
-    {"StorePromotionSelectorButton.丐丁丘七万丒七丌且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 11, -1},
+    {"StorePromotionSelectorButton"sv, "property"sv, "丅丐丘不世上三丌不"sv, "internal 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不"sv, ""sv, 9, -1},
+    {"StorePromotionSelectorButton.丅丐丘不世上三丌不"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 11, -1},
     {"StorePromotionSelectorButton"sv, "method"sv, "StorePromotionSelectorButton"sv, "public StorePromotionSelectorButton() { }"sv, ""sv, 14, -1},
-    {"StorePromotionSelectorButton"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 16, -1},
-    {"StorePromotionSelectorButton"sv, "method"sv, "丌丈丝三丅上丐丟上"sv, "internal 丌与丁丆丞丂下一丙 丌丈丝三丅上丐丟上() { }"sv, ""sv, 18, -1},
-    {"StorePromotionSelectorButton"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 20, -1},
+    {"StorePromotionSelectorButton"sv, "method"sv, "不丑丐丝丂丞丈丘业"sv, "internal 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }"sv, ""sv, 16, -1},
+    {"StorePromotionSelectorButton"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
+    {"StorePromotionSelectorButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 20, -1},
 }};
 }

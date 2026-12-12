@@ -24,23 +24,23 @@ public class TryGunScreenController : MonoBehaviour
 	public GameObject headExpired; //Field offset: 0x90
 	public List<UILabel> numberOfMatchesLabels; //Field offset: 0x98
 	public List<UILabel> discountLabels; //Field offset: 0xA0
-	internal Action 万丆业与丈丑不丙丙; //Field offset: 0xA8
-	internal Action 下一丒不丟七不丙三; //Field offset: 0xB0
-	private string 丒丁丅且丌丆世下丕; //Field offset: 0xB8
-	private CategoryNames 丛丄丏丛丟丐不丞丐; //Field offset: 0xC0
-	private 七丈丂专丐丒丄专东 丑与世丈专不丕丛丞; //Field offset: 0xC8
-	private 七丈丂专丐丒丄专东 丅一与丛丟与丈与丄; //Field offset: 0xD0
-	private bool 一丙专与专丛丟业业; //Field offset: 0xD8
-	private IDisposable 上与不一三丐上丆丟; //Field offset: 0xE0
+	internal Action 丞不不丄且三丅上丙; //Field offset: 0xA8
+	internal Action 丁丏丌丂上丐丐丅专; //Field offset: 0xB0
+	private string 丑与丘东世三丂不丐; //Field offset: 0xB8
+	private CategoryNames 丗一专丁不丘下丞东; //Field offset: 0xC0
+	private 丘丒七万丁丅下且丆 丈丁不丟丅丙丌丄业; //Field offset: 0xC8
+	private 丘丒七万丁丅下且丆 丗丞丏上丘丞三丝丏; //Field offset: 0xD0
+	private bool 且丑丏上丏丐丒丒三; //Field offset: 0xD8
+	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0xE0
 
-	internal string 丕万丗业丝丌万丁丅
-	{
-		internal get { } //Length: 8
-	}
-
-	internal UIBasicSprite 丟丙丞丏丙丅丏东业
+	internal UIBasicSprite 专丐不万丞专丐上专
 	{
 		internal get { } //Length: 107
+	}
+
+	internal string 业丘与丌丒上万丗丐
+	{
+		internal get { } //Length: 8
 	}
 
 	public TryGunScreenController() { }
@@ -65,26 +65,26 @@ public class TryGunScreenController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丆丘下丙丛世丘丑丛() { }
+	internal string 丂丘丙丛万与丝丕丕() { }
 
-	internal void 下上下丄丟丌丙丑下(string 丕丅七丏专丏丌丗丄, bool 世丌七不丕上丙丆东) { }
-
-	[CompilerGenerated]
-	private void 不万丆一丙与不丐丐(string 世丅丐丆丘业丂丒丂) { }
+	private void 万丞丐丗丛丄丑上丛() { }
 
 	[CompilerGenerated]
-	private void 不丐与上丁三丅丐三() { }
+	private void 三丟上丟丙丌且三丒() { }
 
 	[CompilerGenerated]
-	private void 丏一丂且万丅一三专() { }
+	private void 下专丐丅丟丗丑三丑(string 万丙且丕丑丛丕下下) { }
 
-	internal UIBasicSprite 丐且丘丟丒丂丟丐丏() { }
+	internal void 丌上与丕丕丅丈丞上(string 且丌丏丒世丏丞专丝, bool 丐下业不丒丁万丛七) { }
+
+	private void 丏世丟不丏专丗丟丘() { }
 
 	[CompilerGenerated]
-	private void 丑丒专丒丞且业专且() { }
+	private void 且不丂丑一丐丌丛一() { }
 
-	internal string 世上不丒丐不丞下丝() { }
+	internal UIBasicSprite 丘丅丒丌丟三丟上一() { }
 
-	private void 东丅丄与丂世世丂世() { }
+	[CompilerGenerated]
+	private void 丛丈丗不丆丒上丑不() { }
 
 }

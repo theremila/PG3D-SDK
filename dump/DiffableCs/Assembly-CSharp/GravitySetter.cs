@@ -2,9 +2,9 @@
 
 internal sealed class GravitySetter : MonoBehaviour
 {
-	internal static readonly float 丌与丛业专业丕上丞; //Field offset: 0x0
-	internal static readonly float 东与下丙专丞七丐且; //Field offset: 0x4
-	internal static readonly float 上三丏丄下万业且丏; //Field offset: 0x8
+	internal static readonly float 丝专丆东三丟丕丗万; //Field offset: 0x0
+	internal static readonly float 七丄丈一七万丝上丟; //Field offset: 0x4
+	internal static readonly float 丞与丕下专世丐丅三; //Field offset: 0x8
 
 	private static GravitySetter() { }
 
@@ -16,14 +16,14 @@ internal sealed class GravitySetter : MonoBehaviour
 
 	public static void SetNormalGravity() { }
 
-	private float 丌丏世丕丈专丄丄七(float 丌丅丑三上丟丗丑专) { }
+	internal static float 丅世丝丏丙丑业丕不(float 专三世一上丅丐丑与) { }
 
-	private float 与丐世丘东丅丙不丂(float 上丗三专业丙丒且七) { }
+	private void 丆丌丗下下丑丕不一(Scene 丐东丕且东丑万丑丆, LoadSceneMode 丗东万丌业东丞丌丌) { }
 
-	internal static float 与专与丁丗丂且丁丂(float 丌丅丑三上丟丗丑专) { }
+	private float 世七上丐业丏丅丂丗(float 丁丏丂丝丟丒业东世) { }
 
-	private void 业丑丂丄丌丑丙丛丄(Scene 与丙丄丄万专丈丄丅, LoadSceneMode 与丘东丑丛上不丌丏) { }
+	private float 丘丆专七丂下下丆三(float 专三世一上丅丐丑与) { }
 
-	internal static float 丞七三且丗丂丒丆丟(float 上丗三专业丙丒且七) { }
+	internal static float 丘上业丂丒丕丅丆丗(float 丁丏丂丝丟丒业东世) { }
 
 }

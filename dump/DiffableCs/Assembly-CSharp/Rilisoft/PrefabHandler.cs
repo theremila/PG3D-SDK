@@ -30,8 +30,8 @@ public class PrefabHandler
 
 	public string get_ResourcePath() { }
 
-	public void set_PrefabIsLoaded(bool 丞丟丟上七丗不下丐) { }
+	public void set_PrefabIsLoaded(bool 丞丟丙丅下万丒丙七) { }
 
-	internal static string 丟丞一丄且丛业丟丗(string 丟丛丐丏丘三业丘丐) { }
+	internal static string 丌丝丆丙不丄丆丅不(string 与业丈不丙丐丞业不) { }
 
 }

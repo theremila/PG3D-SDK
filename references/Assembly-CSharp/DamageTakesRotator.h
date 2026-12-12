@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DamageTakesRotator.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "DamageTakesRotator"sv, "public sealed class DamageTakesRotator : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DamageTakesRotator"sv, "field"sv, "三上丁丗丒上七丏丗"sv, "private Transform 三上丁丗丒上七丏丗; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"DamageTakesRotator"sv, "field"sv, "丐世上丕万丝上丐世"sv, "private Transform 丐世上丕万丝上丐世; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DamageTakesRotator"sv, "field"sv, "inGameGUI"sv, "public InGameGUI inGameGUI; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"DamageTakesRotator"sv, "field"sv, "丑丂七东三三丛丕丆"sv, "private bool 丑丂七东三三丛丕丆; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"DamageTakesRotator"sv, "field"sv, "丗丏丐丁丏丟丈东万"sv, "private GameObject 丗丏丐丁丏丟丈东万; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"DamageTakesRotator"sv, "property"sv, "业下丁一不东丙丈丛"sv, "private GameObject 业下丁一不东丙丈丛"sv, ""sv, 10, -1},
-    {"DamageTakesRotator.业下丁一不东丙丈丛"sv, "accessor"sv, "get"sv, "private get { } //Length: 238"sv, ""sv, 12, -1},
+    {"DamageTakesRotator"sv, "field"sv, "丟丙丂丈丒丗下上丟"sv, "private bool 丟丙丂丈丒丗下上丟; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"DamageTakesRotator"sv, "field"sv, "丛丘丄一丄专东三下"sv, "private GameObject 丛丘丄一丄专东三下; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"DamageTakesRotator"sv, "property"sv, "丗丄万丄丐丙丐丙丟"sv, "private GameObject 丗丄万丄丐丙丐丙丟"sv, ""sv, 10, -1},
+    {"DamageTakesRotator.丗丄万丄丐丙丐丙丟"sv, "accessor"sv, "get"sv, "private get { } //Length: 238"sv, ""sv, 12, -1},
     {"DamageTakesRotator"sv, "method"sv, "DamageTakesRotator"sv, "public DamageTakesRotator() { }"sv, ""sv, 15, -1},
     {"DamageTakesRotator"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
     {"DamageTakesRotator"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"DamageTakesRotator"sv, "method"sv, "三丛业一不丐且专七"sv, "private void 三丛业一不丐且专七() { }"sv, ""sv, 21, -1},
-    {"DamageTakesRotator"sv, "method"sv, "丙与七不七丅三丐丌"sv, "private GameObject 丙与七不七丅三丐丌() { }"sv, ""sv, 23, -1},
+    {"DamageTakesRotator"sv, "method"sv, "七丌丗丘丞丝丕丑世"sv, "private void 七丌丗丘丞丝丕丑世() { }"sv, ""sv, 21, -1},
+    {"DamageTakesRotator"sv, "method"sv, "上丄专丞东丙丑丌丑"sv, "private GameObject 上丄专丞东丙丑丌丑() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"SwitchStateOnDisableAndDestroy"sv, "method"sv, "SwitchStateOnDisableAndDestroy"sv, "public SwitchStateOnDisableAndDestroy() { }"sv, ""sv, 23, -1},
     {"SwitchStateOnDisableAndDestroy"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 25, -1},
     {"SwitchStateOnDisableAndDestroy"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 27, -1},
-    {"SwitchStateOnDisableAndDestroy"sv, "method"sv, "丂丒丛且不丘世丕丛"sv, "private void 丂丒丛且不丘世丕丛(List<GameObject> 与丌丗丁丈一丝丝不, bool 丗丁丈丒丕三丗东丅) { }"sv, ""sv, 29, -1},
-    {"SwitchStateOnDisableAndDestroy"sv, "method"sv, "业万丘丟一下丂丞万"sv, "private void 业万丘丟一下丂丞万(List<Behaviour> 丈丌丟丙丈七丈七丏, bool 丗丁丈丒丕三丗东丅) { }"sv, ""sv, 31, -1},
+    {"SwitchStateOnDisableAndDestroy"sv, "method"sv, "与丐丆丙丙丁东三丛"sv, "private void 与丐丆丙丙丁东三丛(List<Behaviour> 丑上丈专七丝丑丆丗, bool 丒丕三丗七且丑丄且) { }"sv, ""sv, 29, -1},
+    {"SwitchStateOnDisableAndDestroy"sv, "method"sv, "丒丒不万丌东丞丅丕"sv, "private void 丒丒不万丌东丞丅丕(List<GameObject> 丟丗且三丘丏业丂丞, bool 丒丕三丗七且丑丄且) { }"sv, ""sv, 31, -1},
 }};
 }

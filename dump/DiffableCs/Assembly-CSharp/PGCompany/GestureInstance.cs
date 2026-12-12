@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal class GestureInstance : MonoBehaviour
 {
-	internal static GestureInstance 不丁上丈一丂三专丞; //Field offset: 0x0
+	internal static GestureInstance 丈与上丕丗丆下业三; //Field offset: 0x0
 
 	public GestureInstance() { }
 

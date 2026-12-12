@@ -38,7 +38,7 @@ inline constexpr std::array<Declaration, 72> declarations{{
     {"BestHTTP.WebSocket.WebSocket"sv, "property"sv, "IsOpen"sv, "public bool IsOpen"sv, ""sv, 56, -1},
     {"BestHTTP.WebSocket.WebSocket.IsOpen"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, ""sv, 58, -1},
     {"BestHTTP.WebSocket.WebSocket"sv, "property"sv, "Latency"sv, "public int Latency"sv, ""sv, 61, -1},
-    {"BestHTTP.WebSocket.WebSocket.Latency"sv, "accessor"sv, "get"sv, "get { } //Length: 196"sv, ""sv, 63, -1},
+    {"BestHTTP.WebSocket.WebSocket.Latency"sv, "accessor"sv, "get"sv, "get { } //Length: 194"sv, ""sv, 63, -1},
     {"BestHTTP.WebSocket.WebSocket"sv, "property"sv, "PingFrequency"sv, "public int PingFrequency"sv, ""sv, 66, -1},
     {"BestHTTP.WebSocket.WebSocket.PingFrequency"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 69, -1},
     {"BestHTTP.WebSocket.WebSocket.PingFrequency"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 71, -1},

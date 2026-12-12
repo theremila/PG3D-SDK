@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LeaderboardsCraftersWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "LeaderboardsCraftersWrapGridItem"sv, "public class LeaderboardsCraftersWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
-    {"LeaderboardsCraftersWrapGridItem"sv, "field"sv, "丂丟世与七三丐丘丑"sv, "private ButtonHandler 丂丟世与七三丐丘丑; //Field offset: 0x30"sv, ""sv, 5, 48},
-    {"LeaderboardsCraftersWrapGridItem"sv, "field"sv, "不丂丘丁丗丕七与丐"sv, "private 丛专且丈一丛丘上丈 不丂丘丁丗丕七与丐; //Field offset: 0x38"sv, ""sv, 6, 56},
+    {"LeaderboardsCraftersWrapGridItem"sv, "field"sv, "丙丁丗万丄专丒丌上"sv, "private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"LeaderboardsCraftersWrapGridItem"sv, "field"sv, "丞一丐七丘丟丄世丄"sv, "private 万一东丈一世丌三丂 丞一丐七丘丟丄世丄; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"LeaderboardsCraftersWrapGridItem"sv, "field"sv, "firstPlaceObj"sv, "private GameObject firstPlaceObj; //Field offset: 0x40"sv, "[SerializeField]"sv, 8, 64},
     {"LeaderboardsCraftersWrapGridItem"sv, "field"sv, "likesLabel"sv, "private UILabel likesLabel; //Field offset: 0x48"sv, "[SerializeField]"sv, 10, 72},
     {"LeaderboardsCraftersWrapGridItem"sv, "field"sv, "myPlayerHightlightObj"sv, "private GameObject myPlayerHightlightObj; //Field offset: 0x50"sv, "[SerializeField]"sv, 12, 80},
@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"LeaderboardsCraftersWrapGridItem"sv, "method"sv, "LeaderboardsCraftersWrapGridItem"sv, "public LeaderboardsCraftersWrapGridItem() { }"sv, ""sv, 24, -1},
     {"LeaderboardsCraftersWrapGridItem"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 26, -1},
     {"LeaderboardsCraftersWrapGridItem"sv, "method"sv, "U_SelfClick"sv, "public void U_SelfClick() { }"sv, ""sv, 28, -1},
-    {"LeaderboardsCraftersWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且丒丒且丛丐丈丘不) { }"sv, ""sv, 30, -1},
-    {"LeaderboardsCraftersWrapGridItem"sv, "method"sv, "且丅丅丌丄丄七上丟"sv, "private void 且丅丅丌丄丄七上丟(bool 不丁丒三与万丆丑专) { }"sv, "[CompilerGenerated]"sv, 33, -1},
+    {"LeaderboardsCraftersWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }"sv, ""sv, 30, -1},
+    {"LeaderboardsCraftersWrapGridItem"sv, "method"sv, "业丛丒七丂且丈不丛"sv, "private void 业丛丒七丂且丈不丛(bool 一东丏不丗下丛专世) { }"sv, "[CompilerGenerated]"sv, 33, -1},
 }};
 }

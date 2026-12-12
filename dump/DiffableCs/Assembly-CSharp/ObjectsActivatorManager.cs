@@ -3,7 +3,7 @@
 internal sealed class ObjectsActivatorManager : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丂一且不丌上不万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丗万上丆且万丘丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class ObjectsActivatorManager : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丂一且不丌上不万(int <>1__state) { }
+		public 丘丗万上丆且万丘丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -45,9 +45,9 @@ internal sealed class ObjectsActivatorManager : PGBehaviour
 
 	public ObjectsActivatorManager() { }
 
-	[IteratorStateMachine(typeof(丕丂一且不丌上不万))]
-	private IEnumerator 丈丛七丛丐不三三不(ObjectWithDelay 丘丄且丌丁丐丝丂丅) { }
+	[IteratorStateMachine(typeof(丘丗万上丆且万丘丏))]
+	private IEnumerator 丒一世丅业且丗丅丟(ObjectWithDelay 七不与丅丛丌下东三) { }
 
-	internal void 丟丕丏丟丏丗丈丗丏() { }
+	internal void 丛丁一三一与一且一() { }
 
 }

@@ -3,7 +3,7 @@ namespace Modes;
 internal class MinimapIconSetter : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛下且且丆丙丏与丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三万与与上不世下丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class MinimapIconSetter : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛下且且丆丙丏与丒(int <>1__state) { }
+		public 三万与与上不世下丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,16 +42,16 @@ internal class MinimapIconSetter : MonoBehaviour
 
 	[SerializeField]
 	private int _iconIndex; //Field offset: 0x20
-	private bool 万丂丘丙丐丅丞丂丝; //Field offset: 0x24
-	private Coroutine 丂专丝下丙丙丘与下; //Field offset: 0x28
+	private bool 上丗丄东上万丐下丗; //Field offset: 0x24
+	private Coroutine 丈不丘丘且丐丕丈万; //Field offset: 0x28
 
 	public MinimapIconSetter() { }
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丛下且且丆丙丏与丒))]
-	private IEnumerator 七七世丏丙丞业丂丒() { }
+	internal void 丈一丘丑专丐丁丞且(int 世丕业丘七丙丏丂七) { }
 
-	internal void 丝丈万丅不丅丞万七(int 丏三丂丘丘东东专丒) { }
+	[IteratorStateMachine(typeof(三万与与上不世下丒))]
+	private IEnumerator 丌丕丏丁世专三丑东() { }
 
 }

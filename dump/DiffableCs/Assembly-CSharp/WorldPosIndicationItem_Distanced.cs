@@ -4,15 +4,15 @@ internal class WorldPosIndicationItem_Distanced : WorldPosIndicationItem
 {
 	[SerializeField]
 	private UILabel distanceLabel; //Field offset: 0x78
-	private Transform 七业丆丑丙丛丌丌东; //Field offset: 0x80
-	private Transform 丄丅丅且丄丁丅丟丞; //Field offset: 0x88
+	private Transform 一丞一与丂上丗丗丆; //Field offset: 0x80
+	private Transform 与丗专丘与丒上丒丅; //Field offset: 0x88
 
 	public WorldPosIndicationItem_Distanced() { }
 
 	private void Update() { }
 
-	internal virtual void 业丆丗丒三丌七万丏(Color 下三东上丆三丘丟丈) { }
+	internal void 丌世一丂专世丈世丛(Transform 丕万世丒专丄业不丝, Transform 丆丝业七丂丂丄丌一) { }
 
-	internal void 丛世丒丅上专丅世丌(Transform 与七万丘且上丅丘丌, Transform 丗业丁丌世业专一与) { }
+	internal virtual void 业下丆丈下专丟丞丑(Color 丘东专丑七丗丌业世) { }
 
 }

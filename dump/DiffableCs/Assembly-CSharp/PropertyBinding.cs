@@ -4,14 +4,14 @@
 [ExecuteInEditMode]
 public class PropertyBinding : MonoBehaviour
 {
-	internal enum 且上丕东丟万东丁业 : int
+	internal enum 上七七丑丂丌下丛丌 : int
 	{
 		SourceUpdatesTarget = 0,
 		TargetUpdatesSource = 1,
 		BiDirectional = 2,
 	}
 
-	internal enum 丕丈七丞世丘丏丑丟 : int
+	internal enum 世丁丁丈丈世下东丘 : int
 	{
 		OnStart = 0,
 		OnUpdate = 1,
@@ -21,10 +21,10 @@ public class PropertyBinding : MonoBehaviour
 
 	public PropertyReference source; //Field offset: 0x20
 	public PropertyReference target; //Field offset: 0x28
-	public 且上丕东丟万东丁业 direction; //Field offset: 0x30
-	public 丕丈七丞世丘丏丑丟 update; //Field offset: 0x34
+	public 上七七丑丂丌下丛丌 direction; //Field offset: 0x30
+	public 世丁丁丈丈世下东丘 update; //Field offset: 0x34
 	public bool editMode; //Field offset: 0x38
-	private object 丅且上世下且业世丌; //Field offset: 0x40
+	private object 丂丛丞丁业上丕丆丆; //Field offset: 0x40
 
 	public PropertyBinding() { }
 

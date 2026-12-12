@@ -3,7 +3,7 @@
 public class WeaponUltimateAbility : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛丆与丂丞与丙万东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丝东丏丛三丗丛丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class WeaponUltimateAbility : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛丆与丂丞与丙万东(int <>1__state) { }
+		public 丝丝东丏丛三丗丛丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -86,10 +86,10 @@ public class WeaponUltimateAbility : MonoBehaviour
 	internal float delayShoot; //Field offset: 0x94
 	[SerializeField]
 	internal bool saveFullChargeIfMissed; //Field offset: 0x98
-	private WeaponUltimateAbilityProgressUpdaterWorldSpace[] 丐丄丈丕丗丞丐下不; //Field offset: 0xA0
-	private bool 下丁万丂丝丄世丁一; //Field offset: 0xA8
+	private WeaponUltimateAbilityProgressUpdaterWorldSpace[] 一世七世丘丙丁丗万; //Field offset: 0xA0
+	private bool 万丐丞丒下丂丒丆与; //Field offset: 0xA8
 
-	internal int 与丐丐丒且与丆与不
+	internal int 丄七丂丁丁万七专丅
 	{
 		internal get { } //Length: 163
 	}
@@ -98,23 +98,23 @@ public class WeaponUltimateAbility : MonoBehaviour
 
 	protected override void Awake() { }
 
-	internal void 丅丙下业丑丆与丆万(WeaponSounds 丐万丂丁不不与丏上) { }
+	internal void 丁世丙丌丞丘世世丁() { }
 
-	internal void 丈万丏丆七丌东万上() { }
+	internal void 丂丁且丁丞丕且丈丂(WeaponSounds 丈丘丌丕丄丈七丈丙) { }
 
-	internal void 丌三丅且丙丐三丁丒() { }
+	[IteratorStateMachine(typeof(丝丝东丏丛三丗丛丕))]
+	private IEnumerator 丅业丌丛专丘丑丗业() { }
 
-	internal void 丕丅丐丄丝丙万丑业() { }
+	internal bool 三上三丝一丟七上丄() { }
 
-	internal override void 丕丙丐丒丙丑业丟且(WeaponSounds 世世丈下丆丟丆业下) { }
+	internal override void 专丌丑丞丑丒东且上(WeaponSounds 丙一下丒丗万一三丐) { }
 
-	internal void 世不与丘丄丌七丐丅(WeaponSounds 丐万丂丁不不与丏上) { }
+	internal void 丕丂丛万东七丗丕丌() { }
 
-	internal int 丙一万丝丄业丂丐丂() { }
+	internal int 世不丟丈东东丈丏三() { }
 
-	internal bool 业丂丏七万世丞上丞() { }
+	internal void 世丏丏丒上不万丁下() { }
 
-	[IteratorStateMachine(typeof(丛丆与丂丞与丙万东))]
-	private IEnumerator 丝三一丆下世与万专() { }
+	internal void 丛丙丑丙七丛丄世专(WeaponSounds 丈丘丌丕丄丈七丈丙) { }
 
 }

@@ -3,7 +3,7 @@
 internal sealed class PumpkinHuntingModeController : OnlineModeController
 {
 	[CompilerGenerated]
-	private sealed class 丒东不且丅丂丝丞丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丕不丙丂丒且丂一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class PumpkinHuntingModeController : OnlineModeController
 		}
 
 		[DebuggerHidden]
-		public 丒东不且丅丂丝丞丙(int <>1__state) { }
+		public 上丕不丙丂丒且丂一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class PumpkinHuntingModeController : OnlineModeController
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丕丏丕丈丟专丁与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丈丄与丙丗上专专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -61,7 +61,7 @@ internal sealed class PumpkinHuntingModeController : OnlineModeController
 		}
 
 		[DebuggerHidden]
-		public 丙丕丏丕丈丟专丁与(int <>1__state) { }
+		public 丗丈丄与丙丗上专专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -80,26 +80,26 @@ internal sealed class PumpkinHuntingModeController : OnlineModeController
 	}
 
 	[CompilerGenerated]
-	private static Action<Int32, Int32> 丌丞三丙丈七与上丁; //Field offset: 0x0
+	private static Action<Int32, Int32> 丞丆丆丝丟丌与丙丄; //Field offset: 0x0
 	[SerializeField]
 	private AudioSourcesManager audioManager; //Field offset: 0x320
-	private 东万丈丟丁丑东业丄 七且万丘丈专万丕丂; //Field offset: 0x328
-	private 专业丞丛一丁丞丑丙 与且丑丟且一丑专丟; //Field offset: 0x330
-	private 万丙丞丑不丗丑三丂 上丁专丞丆丛七丝专; //Field offset: 0x338
-	private 且丑丏专丁丈与丏丌 丒世世丑丕丕丕丕丆; //Field offset: 0x340
-	private TeamMatchScores 丗丈丌万不且丄丄业; //Field offset: 0x348
-	private byte 丟丙业不一丌丌丑丄; //Field offset: 0x350
-	private byte 丙丙东丁丁丄丛下不; //Field offset: 0x351
-	private byte 丌且丂丐世丒丅丗七; //Field offset: 0x352
-	private bool 七三丕东与世丁三万; //Field offset: 0x353
-	private bool 三七丞丄丛三丗业丈; //Field offset: 0x354
-	private bool 且丂下丄丁丞七丟业; //Field offset: 0x355
-	private bool 丞丆丗一专丆丛丏丏; //Field offset: 0x356
-	private bool 且七丕丒丏下丅三上; //Field offset: 0x357
-	private int 丕与丕丘丈丙丘业丄; //Field offset: 0x358
-	private Coroutine 下丂与万丈三下三与; //Field offset: 0x360
+	private 不丑丛业丏丁丛丝丄 七丑丂丄丏丝丈丐一; //Field offset: 0x328
+	private 东丛丏丑丟专丙丕丛 万三七丑丕丏丆下丕; //Field offset: 0x330
+	private 丘业万且万与上丑东 下不丒三与丑丙万丒; //Field offset: 0x338
+	private 丐丟与丙业丟丐丕丗 丂世丘丒万丄东丏专; //Field offset: 0x340
+	private TeamMatchScores 东专丞丂业丏业丅丂; //Field offset: 0x348
+	private byte 丝丁丂丌丑专丏万丝; //Field offset: 0x350
+	private byte 丅丌专丗丕丈丞不万; //Field offset: 0x351
+	private byte 不世丄世三下下丆丂; //Field offset: 0x352
+	private bool 丈丟丈丑丌丌不七丟; //Field offset: 0x353
+	private bool 丐丑下丟三七丙且丙; //Field offset: 0x354
+	private bool 丅丆万三丏丐丌丑世; //Field offset: 0x355
+	private bool 上丘东丝专丝丒丁丘; //Field offset: 0x356
+	private bool 丗丐丟丒与与丙丐下; //Field offset: 0x357
+	private int 丗丘丑丆丘丕与丈业; //Field offset: 0x358
+	private Coroutine 丛下一丞丗丏丅丒世; //Field offset: 0x360
 
-	internal static event Action<Int32, Int32> 丌丞三丙丈七与上丁
+	internal static event Action<Int32, Int32> 丞丆丆丝丟丌与丙丄
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -107,44 +107,44 @@ internal sealed class PumpkinHuntingModeController : OnlineModeController
 		internal remove { } //Length: 215
 	}
 
-	internal MatchScores 三丏丁且不万东丛丌
+	internal virtual bool 丁世丁丁丐丁丂丙丑
+	{
+		internal get { } //Length: 3
+	}
+
+	internal bool 丂上业丌一丌丛丟丒
+	{
+		internal get { } //Length: 31
+	}
+
+	internal 丘业万且万与上丑东 丂丕丙丝丏三丙世且
 	{
 		internal get { } //Length: 8
 	}
 
-	internal bool 三丙丆丈丘丛丒一业
+	internal bool 三与与丌世上万丆丗
+	{
+		internal get { } //Length: 31
+	}
+
+	internal bool 下丗丈丁业丝一丈丞
+	{
+		internal get { } //Length: 31
+	}
+
+	internal MatchScores 丕与丌丝丞业丘丑丄
+	{
+		internal get { } //Length: 8
+	}
+
+	internal bool 业丟与且丑世丅丁与
 	{
 		internal get { } //Length: 25
 	}
 
-	internal bool 丌且丝与丘丑丘三丝
-	{
-		internal get { } //Length: 31
-	}
-
-	internal float 不丂万丏万不丄三业
+	internal float 东丐丁七七丝丕丑丞
 	{
 		internal get { } //Length: 23
-	}
-
-	internal 万丙丞丑不丗丑三丂 丐丟丝丝一丗丝丗丐
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 且世且丐丌丄丌丅丒
-	{
-		internal get { } //Length: 31
-	}
-
-	internal bool 且丞丌丗世业东七丞
-	{
-		internal get { } //Length: 31
-	}
-
-	internal virtual bool 丝不丝世东丒且丝丆
-	{
-		internal get { } //Length: 3
 	}
 
 	public PumpkinHuntingModeController() { }
@@ -155,80 +155,80 @@ internal sealed class PumpkinHuntingModeController : OnlineModeController
 
 	public virtual void Initialize() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丏一丁丆丗丁丝与丈) { }
+	public virtual void LocalEndMode(BaseConditionEndRound 丛丅专丌丐丕丄东丕) { }
 
-	private void 一上丘丏世丅一丝丄() { }
+	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
 
-	protected virtual 业丒丐且不丏且一万 一丑丅与不世一丘丞(丁七丁丌丛丒丛丑丒 丐丈丗丗丟丟三丅丌) { }
+	private void 七世丌丏且万专丞且() { }
 
-	internal virtual bool 一专七不丆丗丒丈丅() { }
+	private void 七东丞万七丒丅丐丐(bool 七丗不丑丈丘丞丅丄 = false) { }
 
-	internal MatchScores 丂丐东不东丕上丝丏() { }
+	internal 丘业万且万与上丑东 丄不丁丅与丗丟丁丘() { }
 
-	internal virtual void 七专丈丕丘丞丄下与(AudioSourseOnOff 与七万丘且上丅丘丌) { }
+	private void 丄业丙业东丑七丗丘(bool 七丗不丑丈丘丞丅丄 = false) { }
 
-	private void 丄丒丅丏丙东丝三丒() { }
+	private void 丅丑且丂丕丂且丂且() { }
 
-	protected virtual void 丄丛丁万万丙丌万丒(丁七丁丌丛丒丛丑丒 丐丈丗丗丟丟三丅丌) { }
+	internal virtual bool 丅丗七七丏东万且丕(AudioSourseOnOff 丕万世丒专丄业不丝) { }
 
-	protected virtual void 丅丘丑丙丐丌七丄且(Hashtable 世上丅且且一世丄上) { }
+	private void 丅东丁丏上丗丂丈与(bool 七丗不丑丈丘丞丅丄 = false) { }
 
-	[CompilerGenerated]
-	internal static void 丆丙专丝七与丗与丘(Action<Int32, Int32> 丞丟丟上七丗不下丐) { }
+	private void 丆丏世丘丘丙万七丞(int 上三丐一丙丙上丞丙, int 丛东丌丒且且丟丙丗) { }
 
-	internal bool 万丂下三与且丁丏丘() { }
+	internal bool 万丌丐丒丞丕丘丞世() { }
 
-	private void 万丟丐丐丈七丐丆七() { }
+	internal virtual void 三上三丛丂丛丂专丟() { }
 
-	internal float 丈丁丒丏七七丕丞丛() { }
-
-	private void 丈东丄上七七丐三丝(bool 万丁丝丝丄且丆不业 = false) { }
-
-	internal virtual void 三丄丐下丑丒三业丂() { }
-
-	private void 上丒丙丘丒丅丏专万() { }
-
-	internal bool 下丙专丘丄丐丒不丑() { }
-
-	[IteratorStateMachine(typeof(丙丕丏丕丈丟专丁与))]
-	private IEnumerator 丌世丙上丒丞丞丄一(float 上丅一丁世丟不丗丐 = 2) { }
-
-	private void 丌丛三东丟丅丈东专() { }
-
-	private void 不一不与丌丞丗不专(bool 万丁丝丝丄且丆不业 = false) { }
-
-	protected virtual void 不丏丐业丄丈专丏丌(bool 万丁丝丝丄且丆不业) { }
-
-	private void 与丂丄丏丂丒上东业(string 丞且丗万丞专丂丟丁, int 丆丂丂七与丂专丈专) { }
-
-	private void 与三丅世东与丟丗丒() { }
-
-	internal virtual bool 丐不丄丅七万东三丆() { }
-
-	private void 丐不丑丏丅一东三下(bool 万丁丝丝丄且丆不业 = false) { }
-
-	protected virtual void 丑丙且丏丐丘丟三七() { }
+	protected virtual void 三丝一上专且丗丞丝(Hashtable 专丌世世一丝丙丁丂) { }
 
 	[CompilerGenerated]
-	internal static void 丒专丐上上丝一丏丑(Action<Int32, Int32> 丞丟丟上七丗不下丐) { }
+	internal static void 上上专业丈不丒业业(Action<Int32, Int32> 丞丟丙丅下万丒丙七) { }
 
-	[IteratorStateMachine(typeof(丒东不且丅丂丝丞丙))]
-	private IEnumerator 丗丆业丛丟东丄丗一() { }
+	internal bool 上且丙丞东万丆丐丆() { }
 
-	internal virtual bool 且三万丗东丑丄丙丆(AudioSourseOnOff 与七万丘且上丅丘丌) { }
+	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
 
-	private void 且不丆专业与丕专业() { }
+	[CompilerGenerated]
+	internal static void 下与一下丙丕下丒上(Action<Int32, Int32> 丞丟丙丅下万丒丙七) { }
 
-	internal bool 且且与一与丒七与下() { }
+	private void 不东丐丁丕东丏丄丅(string 丘专丝丄一三不丁丂, int 丄与三丟丙丄三丝丕) { }
 
-	internal 万丙丞丑不丗丑三丂 丘丗与业丙且万丒丘() { }
+	private void 与七丐业丆上专丂丆(bool 七丗不丑丈丘丞丅丄 = false) { }
 
-	internal bool 丙丄丏丕且丄丏丛丌() { }
+	private void 与丒上一专丘与不丑() { }
 
-	private void 业丆丞丟丝丟丌丏不(int 丌业丄丅丑丘丙三丛, int 丞世丁丌东专丑丈与) { }
+	[IteratorStateMachine(typeof(上丕不丙丂丒且丂一))]
+	private IEnumerator 与丒丟与一丝丄下丅() { }
 
-	private void 业丈丌丅与三丈丌丂(bool 万丁丝丝丄且丆不业 = false) { }
+	[IteratorStateMachine(typeof(丗丈丄与丙丗上专专))]
+	private IEnumerator 与丞万丑丟丈一丏丙(float 丕丟丝不丏一丕丈三 = 2) { }
 
-	private void 丝丅与丞丄丗丛一东(bool 万丁丝丝丄且丆不业 = false) { }
+	internal virtual bool 丐丛丈万丙丅七丏丝() { }
+
+	private void 丑丟丏万上万世丂丐() { }
+
+	private void 丗业丗专世丕丒东丗(bool 七丗不丑丈丘丞丅丄 = false) { }
+
+	protected virtual void 丗丛不三专专与丟东(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
+
+	internal float 且且万丝丆丏丗业万() { }
+
+	protected virtual void 丕丝丒七丝丗东业专() { }
+
+	internal virtual bool 世丌三业丟七丕丄下() { }
+
+	internal bool 丙丐丁丞丈丑丄丁三() { }
+
+	internal bool 业七丄万丏业世丆丘() { }
+
+	private void 业七丄东丄世万丌下() { }
+
+	internal virtual void 丛丌专丗丌丁丞专世(AudioSourseOnOff 丕万世丒专丄业不丝) { }
+
+	private void 丞一丅上世丁丁丞丑() { }
+
+	private void 丞丘丅业丅万丁丏与() { }
+
+	internal MatchScores 丟丅丞丘丐万丆三丗() { }
 
 }

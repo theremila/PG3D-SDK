@@ -3,23 +3,23 @@ namespace PGCompany;
 internal sealed class PixelPassLobbyView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄且丒且丗业丁东丘
+	private sealed class 丛丟且丁万丟上丒丞
 	{
-		public 丒丏专下一丅丆上丐 pixelPass; //Field offset: 0x10
+		public 丕丞丙丆专七且丁丝 pixelPass; //Field offset: 0x10
 
-		public 丄且丒且丗业丁东丘() { }
+		public 丛丟且丁万丟上丒丞() { }
 
-		internal void 丟丆丏丗丄丕丙丞与() { }
+		internal void 上下丑丅下七专一业() { }
 
 	}
 
-	private const string 丛丞丙上业丈丙丁丂; //Field offset: 0x0
+	private const string 下丘丁丐东世丂丟世; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x50
 	[SerializeField]
 	private PixelPassProgressView _pixelPassProgressView; //Field offset: 0x58
 	[SerializeField]
-	private 下东丞丒下丆丕丛不 _lobbyButtonPlace; //Field offset: 0x60
+	private 丑一丕丞丆丑丆丆七 _lobbyButtonPlace; //Field offset: 0x60
 	[SerializeField]
 	private GameObject _rewardHintGO; //Field offset: 0x68
 	[SerializeField]
@@ -62,11 +62,11 @@ internal sealed class PixelPassLobbyView : PGBehaviour
 	private AssetBundlesStateMonitorView _resourcesMonitorView; //Field offset: 0x100
 	[SerializeField]
 	private GameObject downloadedState; //Field offset: 0x108
-	private 不丄丌丑专丟丏丄世 丑丟丏东专七丈丝一; //Field offset: 0x110
-	private 丒丏专下一丅丆上丐 丗丄丅丛与下丑丛丆; //Field offset: 0x118
-	private 专丟丝且丅东丈一丂 丑三丅丆丂万专与下; //Field offset: 0x120
+	private 丂丒丟东丂丐世七一 三万丐丞丅上丆下与; //Field offset: 0x110
+	private 丕丞丙丆专七且丁丝 丈丂丞业丑上丞丑丒; //Field offset: 0x118
+	private 丝丁丐世上丟下丁丙 业三上一世丐丙丈丒; //Field offset: 0x120
 
-	private 不丄丌丑专丟丏丄世 丛丞丂丂丅七丘专丛
+	private 丂丒丟东丂丐世七一 丛丙上丑业丏丑东丟
 	{
 		private get { } //Length: 316
 	}
@@ -87,16 +87,16 @@ internal sealed class PixelPassLobbyView : PGBehaviour
 
 	public void U_OpenPixelPassFromConnectScene() { }
 
-	private void 丂丏丁七丞丂七丈丝() { }
+	private void 不一世丗万与丗一万() { }
 
-	private 不丄丌丑专丟丏丄世 丆不与丐三丞丑东丅() { }
+	private void 丒世丒且丞万丌与丑() { }
 
-	private void 丌丞丙丞丌丛丌丝丌() { }
+	private void 专专丕丕丕丏丛不丈() { }
 
-	private void 丙一丈丞上万丑业丝() { }
+	private void 世丅专与且万丌丗七() { }
 
-	private void 丙不三不丛万丂七上() { }
+	private 丂丒丟东丂丐世七一 丘与世丕上且丛不丙() { }
 
-	private void 东丅丛丒业丙丒丆丝() { }
+	private void 东丟与丛丕不丞且专() { }
 
 }

@@ -7,13 +7,21 @@ public sealed class ButtonHandler : PGBehaviour
 	[SerializeField]
 	private AudioClip customSound; //Field offset: 0x58
 	[CompilerGenerated]
-	private EventHandler 丁丝丟下丐丅丐上丕; //Field offset: 0x60
+	private EventHandler 丑丌七丅丝上万下东; //Field offset: 0x60
 	[CompilerGenerated]
-	private EventHandler 七丘丘丅丕丆丌丟三; //Field offset: 0x68
+	private EventHandler 丟不丛一丛专丌且丁; //Field offset: 0x68
 	[CompilerGenerated]
-	private Action<Boolean> 丁丁丒且万丕丒一丞; //Field offset: 0x70
+	private Action<Boolean> 丞丄专丑业丆丙不丌; //Field offset: 0x70
 
-	public event Action<Boolean> 丁丁丒且万丕丒一丞
+	public event EventHandler 丑丌七丅丝上万下东
+	{
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
+	}
+
+	public event Action<Boolean> 丞丄专丑业丆丙不丌
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -21,7 +29,7 @@ public sealed class ButtonHandler : PGBehaviour
 		 remove { } //Length: 172
 	}
 
-	public event EventHandler 丁丝丟下丐丅丐上丕
+	public event EventHandler 丟不丛一丛专丌且丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -29,15 +37,7 @@ public sealed class ButtonHandler : PGBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event EventHandler 七丘丘丅丕丆丌丟三
-	{
-		[CompilerGenerated]
-		 add { } //Length: 158
-		[CompilerGenerated]
-		 remove { } //Length: 158
-	}
-
-	public bool 丂丝丁东丒三丆上丕
+	public bool 丐丑丐三丝丐丙丝一
 	{
 		 get { } //Length: 9
 	}
@@ -45,13 +45,13 @@ public sealed class ButtonHandler : PGBehaviour
 	public ButtonHandler() { }
 
 	[CompilerGenerated]
-	public void add_Clicked(EventHandler 丞丟丟上七丗不下丐) { }
+	public void add_Clicked(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_OnPressed(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	public void add_OnPressed(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_OutUnPress(EventHandler 丞丟丟上七丗不下丐) { }
+	public void add_OutUnPress(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	public void ClearEvents() { }
 
@@ -63,17 +63,17 @@ public sealed class ButtonHandler : PGBehaviour
 
 	private void OnClick() { }
 
-	private void OnPress(bool 丅丅丏丟七丐下丘丘) { }
+	private void OnPress(bool 丁丟丗丏丑丙七丑不) { }
 
 	[CompilerGenerated]
-	public void remove_Clicked(EventHandler 丞丟丟上七丗不下丐) { }
+	public void remove_Clicked(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OnPressed(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	public void remove_OnPressed(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OutUnPress(EventHandler 丞丟丟上七丗不下丐) { }
+	public void remove_OutUnPress(EventHandler 丞丟丙丅下万丒丙七) { }
 
-	internal void 丑丆一与丏东业丏一(bool 丄丌万一专丁丆丕丄) { }
+	internal void 丆丌不丗丙丆且且业(bool 丗三丛丄与丁丆丗丆) { }
 
 }

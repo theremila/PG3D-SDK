@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GiftSpringPanelForSound.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "GiftSpringPanelForSound"sv, "public class GiftSpringPanelForSound : SpringPanel"sv, "[RequireComponent(typeof(UIPanel))]"sv, 4, -1},
-    {"GiftSpringPanelForSound"sv, "field"sv, "丄丏世丏与且东上下"sv, "internal AudioClip 丄丏世丏与且东上下; //Field offset: 0x68"sv, ""sv, 6, 104},
-    {"GiftSpringPanelForSound"sv, "field"sv, "万丗世丐万丂丟上丂"sv, "internal int 万丗世丐万丂丟上丂; //Field offset: 0x70"sv, ""sv, 7, 112},
-    {"GiftSpringPanelForSound"sv, "field"sv, "且东七丏丞丑丏丘下"sv, "internal UIWrapContent 且东七丏丞丑丏丘下; //Field offset: 0x78"sv, ""sv, 8, 120},
-    {"GiftSpringPanelForSound"sv, "field"sv, "东不丐一与七丗丟丆"sv, "internal Vector3 东不丐一与七丗丟丆; //Field offset: 0x80"sv, ""sv, 9, 128},
+    {"GiftSpringPanelForSound"sv, "field"sv, "丅丄一一丆且上专丟"sv, "internal AudioClip 丅丄一一丆且上专丟; //Field offset: 0x68"sv, ""sv, 6, 104},
+    {"GiftSpringPanelForSound"sv, "field"sv, "丙丒且专世上丅丌三"sv, "internal int 丙丒且专世上丅丌三; //Field offset: 0x70"sv, ""sv, 7, 112},
+    {"GiftSpringPanelForSound"sv, "field"sv, "与丅一丛丏丗丄业丗"sv, "internal UIWrapContent 与丅一丛丏丗丄业丗; //Field offset: 0x78"sv, ""sv, 8, 120},
+    {"GiftSpringPanelForSound"sv, "field"sv, "丝与丕丈三万不三上"sv, "internal Vector3 丝与丕丈三万不三上; //Field offset: 0x80"sv, ""sv, 9, 128},
     {"GiftSpringPanelForSound"sv, "method"sv, "GiftSpringPanelForSound"sv, "public GiftSpringPanelForSound() { }"sv, ""sv, 11, -1},
-    {"GiftSpringPanelForSound"sv, "method"sv, "Begin"sv, "public static GiftSpringPanelForSound Begin(GameObject 上且不丌万丒丛一丆, Vector3 丝不丗丙丏丌万丌丂, float 丈丞世业三丕丒丘三) { }"sv, ""sv, 13, -1},
-    {"GiftSpringPanelForSound"sv, "method"sv, "BeginWithSound"sv, "public static GiftSpringPanelForSound BeginWithSound(GameObject 上且不丌万丒丛一丆, Vector3 丝不丗丙丏丌万丌丂, float 丈丞世业三丕丒丘三, AudioClip 丞丌专丝万丟丄丁丂) { }"sv, ""sv, 15, -1},
-    {"GiftSpringPanelForSound"sv, "method"sv, "BeginWithSound"sv, "public static GiftSpringPanelForSound BeginWithSound(GameObject 上且不丌万丒丛一丆, Vector3 丝不丗丙丏丌万丌丂, float 丈丞世业三丕丒丘三, AudioClip 丞丌专丝万丟丄丁丂, UIWrapContent 丐丏下丛丛丈丑丏与) { }"sv, ""sv, 17, -1},
-    {"GiftSpringPanelForSound"sv, "method"sv, "上专丏丂业东丈万丗"sv, "protected virtual void 上专丏丂业东丈万丗() { }"sv, ""sv, 19, -1},
+    {"GiftSpringPanelForSound"sv, "method"sv, "Begin"sv, "public static GiftSpringPanelForSound Begin(GameObject 丂丄丝丂业一丝丆丟, Vector3 丌丅与丙丈三丟不三, float 专且下业丞丟丝且丛) { }"sv, ""sv, 13, -1},
+    {"GiftSpringPanelForSound"sv, "method"sv, "BeginWithSound"sv, "public static GiftSpringPanelForSound BeginWithSound(GameObject 丂丄丝丂业一丝丆丟, Vector3 丌丅与丙丈三丟不三, float 专且下业丞丟丝且丛, AudioClip 世丁专一万丐不丛丈) { }"sv, ""sv, 15, -1},
+    {"GiftSpringPanelForSound"sv, "method"sv, "BeginWithSound"sv, "public static GiftSpringPanelForSound BeginWithSound(GameObject 丂丄丝丂业一丝丆丟, Vector3 丌丅与丙丈三丟不三, float 专且下业丞丟丝且丛, AudioClip 世丁专一万丐不丛丈, UIWrapContent 且丙丂专业丅七丞上) { }"sv, ""sv, 17, -1},
+    {"GiftSpringPanelForSound"sv, "method"sv, "丈丕丌丅上与世三丂"sv, "protected virtual void 丈丕丌丅上与世三丂() { }"sv, ""sv, 19, -1},
 }};
 }

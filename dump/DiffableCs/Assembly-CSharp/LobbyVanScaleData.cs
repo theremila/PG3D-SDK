@@ -25,7 +25,7 @@ internal sealed class LobbyVanScaleData : ScriptableObject
 
 		internal Dictionary<String, VanDataEntry> get_VanOverridesDict() { }
 
-		internal void 东不丞东丂不丄不丕() { }
+		internal void 丝丞丄下丝且丞丙丒() { }
 
 	}
 
@@ -69,14 +69,14 @@ internal sealed class LobbyVanScaleData : ScriptableObject
 
 	internal Dictionary<String, LobbyDataEntry> get_ScaleDataDict() { }
 
-	internal static Vector3 七丒万丘不万东丂丌(string 三丈丛丒且上丈一丂, string 丗丂世丟下丄一丙世) { }
+	internal static Vector3 丆丅丕不丆业专丏丌(string 丑丏上万七丈丆丁不, string 丑东世世下丟且世丙) { }
 
-	internal static Vector3 万且万东丕丈专丈三(string 三丈丛丒且上丈一丂, string 丗丂世丟下丄一丙世) { }
+	internal static Vector3 上丟且东丈七专业丈(string 丑丏上万七丈丆丁不, string 丑东世世下丟且世丙) { }
 
-	internal static Vector3 与丕丗下专下一世丑(string 三丈丛丒且上丈一丂, string 丗丂世丟下丄一丙世) { }
+	internal static Vector3 丑丈丅丙上丒丈丌丈(string 丑丏上万七丈丆丁不, string 丑东世世下丟且世丙) { }
 
-	internal static Vector3 丏丟下丅丞一丐且丈(string 三丈丛丒且上丈一丂, string 丗丂世丟下丄一丙世) { }
+	internal static Vector3 专上不丄一丐万专三(string 丑丏上万七丈丆丁不, string 丑东世世下丟且世丙) { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
 }

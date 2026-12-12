@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "TemplateEventCellViewComonentCanBuy"sv, "public TemplateEventCellViewComonentCanBuy() { }"sv, ""sv, 8, -1},
     {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "万七丝东丅七专世丌"sv, "private void 万七丝东丅七专世丌(专三业七丟下丟丗丐 三丘世丂七丞业丐丆) { }"sv, ""sv, 14, -1},
-    {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 16, -1},
-    {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "丗专世丟万丞丅一丆"sv, "private void 丗专世丟万丞丅一丆(丂七丙丟丛东丄丑丑 世丅丐丆丘业丂丒丂) { }"sv, ""sv, 18, -1},
-    {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝) { }"sv, ""sv, 20, -1},
+    {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "七三丂丛一万丕丁丆"sv, "private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }"sv, ""sv, 14, -1},
+    {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 16, -1},
+    {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "丕业丌且丛且丆与丟"sv, "private void 丕业丌且丛且丆与丟(上丕丂业丈丐七丆上 万丙且丕丑丛丕下下) { }"sv, ""sv, 18, -1},
+    {"TemplateEventCellViewComonentCanBuy"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }"sv, ""sv, 20, -1},
 }};
 }

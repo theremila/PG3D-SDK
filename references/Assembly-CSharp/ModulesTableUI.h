@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"ModulesTableUI"sv, "field"sv, "monsterTypes"sv, "public UITexture[] monsterTypes; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ModulesTableUI"sv, "field"sv, "monsterTypesLevels"sv, "public UILabel[] monsterTypesLevels; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ModulesTableUI"sv, "field"sv, "mobModuleTypeIcons"sv, "public Texture[] mobModuleTypeIcons; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"ModulesTableUI"sv, "field"sv, "丂丝丞丈上丒丙丟上"sv, "private bool 丂丝丞丈上丒丙丟上; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"ModulesTableUI"sv, "field"sv, "丐丙丅专下丁丄丟丒"sv, "private bool 丐丙丅专下丁丄丟丒; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"ModulesTableUI"sv, "method"sv, "ModulesTableUI"sv, "public ModulesTableUI() { }"sv, ""sv, 11, -1},
     {"ModulesTableUI"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 13, -1},
-    {"ModulesTableUI"sv, "method"sv, "UpdateModules"sv, "public void UpdateModules(上业七东一丘丞丄丄 七丘七上丌三七丆丈, int 丗七丄丈丌丁万丒七) { }"sv, ""sv, 15, -1},
-    {"ModulesTableUI"sv, "method"sv, "三上一丑丐三丌丅丞"sv, "internal void 三上一丑丐三丌丅丞(bool 与下丙丘丁丘不丐与) { }"sv, ""sv, 17, -1},
+    {"ModulesTableUI"sv, "method"sv, "UpdateModules"sv, "public void UpdateModules(丙东三丙丁七丂专丏 七且万万丙七且丗丗, int 丁丆不丛下丘丑三与) { }"sv, ""sv, 15, -1},
+    {"ModulesTableUI"sv, "method"sv, "万万丟下丏且丙丛上"sv, "internal void 万万丟下丏且丙丛上(bool 丒丄丑丌丙与丝丑丛) { }"sv, ""sv, 17, -1},
 }};
 }

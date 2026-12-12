@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/FitToScreen.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "FitToScreen"sv, "public class FitToScreen : MonoBehaviour"sv, ""sv, 3, -1},
     {"FitToScreen"sv, "field"sv, "ps"sv, "public ParticleSystem ps; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"FitToScreen"sv, "field"sv, "丏丘专三丌万上上丕"sv, "private Camera 丏丘专三丌万上上丕; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"FitToScreen"sv, "field"sv, "不丞丁七丆丞世万丞"sv, "private Camera 不丞丁七丆丞世万丞; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"FitToScreen"sv, "method"sv, "FitToScreen"sv, "public FitToScreen() { }"sv, ""sv, 8, -1},
     {"FitToScreen"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"FitToScreen"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},

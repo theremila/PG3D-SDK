@@ -1,17 +1,17 @@
 //Type is in global namespace
 
-[RequireComponent(typeof(UISprite))]
 [RequireComponent(typeof(UICenterOnPanelComponent))]
+[RequireComponent(typeof(UISprite))]
 public class ProfileCup : MonoBehaviour
 {
-	private UISprite 与丕一三丏丒丘丏丒; //Field offset: 0x20
+	private UISprite 与且下丌丅与丆上丕; //Field offset: 0x20
 	public RatingLeague League; //Field offset: 0x28
 	public GameObject Outline; //Field offset: 0x30
 	public GameObject LockedObject; //Field offset: 0x38
-	private LeaguesGUIController 丕业业丝丝丏丆东丄; //Field offset: 0x40
-	private UICenterOnPanelComponent 丄丐丝丗业丈下不下; //Field offset: 0x48
+	private LeaguesGUIController 丏丈丆丘丁丒不丕万; //Field offset: 0x40
+	private UICenterOnPanelComponent 专丂一丑专丌业三丕; //Field offset: 0x48
 
-	public UISprite 业下且丆丙与东业丐
+	public UISprite 七且丑丑丟三七丞丘
 	{
 		 get { } //Length: 99
 	}
@@ -24,6 +24,6 @@ public class ProfileCup : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丞世一丘丗丙万丝丒() { }
+	private void 丙丌丛丘丟丛且七丏() { }
 
 }

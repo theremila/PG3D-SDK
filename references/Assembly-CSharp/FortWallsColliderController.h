@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortWallsColliderController.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "FortWallsColliderController"sv, "public class FortWallsColliderController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"FortWallsColliderController"sv, "field"sv, "下万丝丛业丁一丕丁"sv, "internal static FortWallsColliderController 下万丝丛业丁一丕丁; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"FortWallsColliderController"sv, "field"sv, "上业三三专丝世业世"sv, "internal static FortWallsColliderController 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"FortWallsColliderController"sv, "field"sv, "colliderObject"sv, "public Collider colliderObject; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"FortWallsColliderController"sv, "method"sv, "FortWallsColliderController"sv, "public FortWallsColliderController() { }"sv, ""sv, 8, -1},
     {"FortWallsColliderController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 10, -1},

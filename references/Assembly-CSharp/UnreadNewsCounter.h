@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnreadNewsCounter"sv, "field"sv, "UnreadNewsCounterLabel"sv, "public UILabel UnreadNewsCounterLabel; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"UnreadNewsCounter"sv, "field"sv, "UnreadNewsNotif"sv, "public GameObject UnreadNewsNotif; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"UnreadNewsCounter"sv, "method"sv, "UnreadNewsCounter"sv, "public UnreadNewsCounter() { }"sv, ""sv, 8, -1},
-    {"UnreadNewsCounter"sv, "method"sv, "UpdateUnreadNewsCount"sv, "public void UpdateUnreadNewsCount(int 且丌丑丟丟一世不丙) { }"sv, ""sv, 10, -1},
+    {"UnreadNewsCounter"sv, "method"sv, "UpdateUnreadNewsCount"sv, "public void UpdateUnreadNewsCount(int 丗丟世下不不丂丄丁) { }"sv, ""sv, 10, -1},
 }};
 }

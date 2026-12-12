@@ -22,8 +22,8 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PGCompany.Weapons.OpticalDamageSettings"sv, "field"sv, "PrimaryDamageMultiplier"sv, "public float PrimaryDamageMultiplier; //Field offset: 0x48"sv, "[Header(\"Damage\")]"sv, 24, 72},
     {"PGCompany.Weapons.OpticalDamageSettings"sv, "field"sv, "ChainDamageMultiplier"sv, "public float ChainDamageMultiplier; //Field offset: 0x4C"sv, ""sv, 25, 76},
     {"PGCompany.Weapons.OpticalDamageSettings"sv, "field"sv, "HitVfxName"sv, "public string HitVfxName; //Field offset: 0x50"sv, "[Header(\"VFX\")]"sv, 27, 80},
-    {"PGCompany.Weapons.OpticalDamageSettings"sv, "property"sv, "万丄丁丞丘丐丙下丅"sv, "public Rect 万丄丁丞丘丐丙下丅"sv, ""sv, 29, -1},
-    {"PGCompany.Weapons.OpticalDamageSettings.万丄丁丞丘丐丙下丅"sv, "accessor"sv, "get"sv, "get { } //Length: 212"sv, ""sv, 31, -1},
+    {"PGCompany.Weapons.OpticalDamageSettings"sv, "property"sv, "丙丝业与三丆丘丒一"sv, "public Rect 丙丝业与三丆丘丒一"sv, ""sv, 29, -1},
+    {"PGCompany.Weapons.OpticalDamageSettings.丙丝业与三丆丘丒一"sv, "accessor"sv, "get"sv, "get { } //Length: 212"sv, ""sv, 31, -1},
     {"PGCompany.Weapons.OpticalDamageSettings"sv, "method"sv, "OpticalDamageSettings"sv, "public OpticalDamageSettings() { }"sv, ""sv, 34, -1},
     {"PGCompany.Weapons.OpticalDamageSettings"sv, "method"sv, "get_TargetingViewportRect"sv, "public Rect get_TargetingViewportRect() { }"sv, ""sv, 36, -1},
 }};

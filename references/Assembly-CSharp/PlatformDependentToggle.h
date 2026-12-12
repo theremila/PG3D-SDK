@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PlatformDependentTog
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "PlatformDependentToggle"sv, "public class PlatformDependentToggle : PlatformDependent"sv, ""sv, 3, -1},
     {"PlatformDependentToggle"sv, "method"sv, "PlatformDependentToggle"sv, "public PlatformDependentToggle() { }"sv, ""sv, 6, -1},
-    {"PlatformDependentToggle"sv, "method"sv, "Apply"sv, "public virtual void Apply(bool 丆一万东丆丝专专世) { }"sv, ""sv, 8, -1},
+    {"PlatformDependentToggle"sv, "method"sv, "Apply"sv, "public virtual void Apply(bool 丟不丌七丏丟世丕丕) { }"sv, ""sv, 8, -1},
 }};
 }

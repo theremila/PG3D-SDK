@@ -13,13 +13,13 @@ internal sealed class SocialRewardCellView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丁万一丏下丐丛丈
+	private sealed class 丕与东世丒丆丑一丄
 	{
-		public 丈七丐且丞万丐丝丘 cell; //Field offset: 0x10
+		public 丟东不与丆丆丈三丆 cell; //Field offset: 0x10
 
-		public 业丁万一丏下丐丛丈() { }
+		public 丕与东世丒丆丑一丄() { }
 
-		internal bool 东丙丘三丕专丟丄一(SocialNetSettings x) { }
+		internal bool 丒丛丏一丟丅专丁丗(SocialNetSettings x) { }
 
 	}
 
@@ -35,9 +35,9 @@ internal sealed class SocialRewardCellView : PGBehaviour
 	private List<GameObject> allIcons; //Field offset: 0x70
 	[SerializeField]
 	private List<SocialNetSettings> socialNetSettings; //Field offset: 0x78
-	private 丈七丐且丞万丐丝丘 业三丁丘七丒专丘专; //Field offset: 0x80
+	private 丟东不与丆丆丈三丆 业丙七丙丌丝丐七世; //Field offset: 0x80
 
-	internal 丈七丐且丞万丐丝丘 丗专丕世七丞丘丙丐
+	internal 丟东不与丆丆丈三丆 丘丞丞丐万丙东丅丙
 	{
 		internal get { } //Length: 8
 	}
@@ -50,14 +50,14 @@ internal sealed class SocialRewardCellView : PGBehaviour
 
 	public void U_GoToSocialNetwork() { }
 
-	internal 丈七丐且丞万丐丝丘 万丕业三丂东七丂丑() { }
+	private void 丑丈丂丁丐丞丑专丒(丟东不与丆丆丈三丆 丗丞丏与万业丘专业) { }
 
-	private void 丈丐丙业丒丛丒丁丑(丈七丐且丞万丐丝丘 丐下丝丁丁丏丆万丁) { }
+	internal 丟东不与丆丆丈三丆 丑丐丙丙一丟丌丁专() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	private SocialNetSettings 丒丛业丘丑丞丁丅七(丈七丐且丞万丐丝丘 丐下丝丁丁丏丆万丁) { }
+	internal void 世丅专与且万丌丗七(丟东不与丆丆丈三丆 丗丞丏与万业丘专业) { }
 
-	internal void 丙一丈丞上万丑业丝(丈七丐且丞万丐丝丘 丐下丝丁丁丏丆万丁) { }
+	private SocialNetSettings 世东丛一丞与专三且(丟东不与丆丆丈三丆 丗丞丏与万业丘专业) { }
 
 }

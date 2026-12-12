@@ -3,7 +3,7 @@ namespace PGCompany.PixelPass;
 internal sealed class PixelPassTasksInGameUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丞丒丝业丛丘丟丅丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丏丄丙丟丈与丟丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class PixelPassTasksInGameUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丒丝业丛丘丟丅丙(int <>1__state) { }
+		public 丂丏丄丙丟丈与丟丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,11 +47,11 @@ internal sealed class PixelPassTasksInGameUI : PGBehaviour
 	private float _seconds; //Field offset: 0x58
 	[SerializeField]
 	private GuiApplyersGroup _guiApplyersGroup; //Field offset: 0x60
-	private 丒丏专下一丅丆上丐 丗丄丅丛与下丑丛丆; //Field offset: 0x68
-	private Coroutine 丂丂丅丈专专万专丘; //Field offset: 0x70
-	private List<丐丝丐丂一不丌丐丏> 世丂丂与丒丌丕丏丗; //Field offset: 0x78
-	private 丐丝丐丂一不丌丐丏 且丈与三丐丌三丛且; //Field offset: 0x80
-	private int 不且丘丕万丏万丄丙; //Field offset: 0x88
+	private 丕丞丙丆专七且丁丝 丈丂丞业丑上丞丑丒; //Field offset: 0x68
+	private Coroutine 一丅丛丘丝丁丈丘丈; //Field offset: 0x70
+	private List<丞丁丙专东丌丟丕业> 丙丝丗丟丈丅丌七与; //Field offset: 0x78
+	private 丞丁丙专东丌丟丕业 下下世丅万丁七丄万; //Field offset: 0x80
+	private int 且丕一专丟丏丛上丘; //Field offset: 0x88
 
 	public PixelPassTasksInGameUI() { }
 
@@ -61,13 +61,13 @@ internal sealed class PixelPassTasksInGameUI : PGBehaviour
 
 	public void U_ShowNextTask() { }
 
-	private void 万且一专丂丟世三与() { }
+	private void 丆且丐丏丑丟丒不丒() { }
 
-	private void 下上丟丞丆一三东与() { }
+	private void 不不丁丄丗丙丒丁丂() { }
 
-	private void 丐且一丒丁丁丐丅业() { }
+	private void 与上丒丐丏丟丆且且() { }
 
-	[IteratorStateMachine(typeof(丞丒丝业丛丘丟丅丙))]
-	private IEnumerator 丟专丄丒丝丈且下丑() { }
+	[IteratorStateMachine(typeof(丂丏丄丙丟丈与丟丘))]
+	private IEnumerator 丗东上丂丝丘丑丒且() { }
 
 }

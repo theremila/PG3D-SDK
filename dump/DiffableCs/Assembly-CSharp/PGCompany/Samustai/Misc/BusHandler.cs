@@ -13,6 +13,6 @@ public class BusHandler : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丈东丞丑丗丅东东丆(string 丞丟丟上七丗不下丐) { }
+	private void 丒且丑下七丑丙一丏(string 丞丟丙丅下万丒丙七) { }
 
 }

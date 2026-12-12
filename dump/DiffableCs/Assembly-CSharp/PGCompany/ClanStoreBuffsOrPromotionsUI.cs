@@ -8,8 +8,8 @@ internal sealed class ClanStoreBuffsOrPromotionsUI : PGBehaviour
 	private UILabel _itemTimerLabel; //Field offset: 0x58
 	[SerializeField]
 	private UILabel _promotionBuyLabel; //Field offset: 0x60
-	private 丌与丁丆丞丂下一丙 丙丐丝丒丑三丅不丅; //Field offset: 0x68
-	private 丆东丛万七一丗与七 业丟且丌丅七丟专不; //Field offset: 0x70
+	private 丁万丟丒丒丕一丂丝 丘丁丁与丟丟丞下三; //Field offset: 0x68
+	private 丟七世丄一世一丘上 丁丟丟丟丌丗上丞且; //Field offset: 0x70
 
 	public ClanStoreBuffsOrPromotionsUI() { }
 
@@ -17,10 +17,10 @@ internal sealed class ClanStoreBuffsOrPromotionsUI : PGBehaviour
 
 	public void U_GoToClanStore() { }
 
-	internal void 上业万丘丆业丑丝丝(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	internal void 丂三丁丗丘丛与下丁(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	internal void 上业万丘丆业丑丝丝(丆东丛万七一丗与七 丛丁专丑丞三丕丂丕) { }
+	internal void 丂三丁丗丘丛与下丁(丟七世丄一世一丘上 上丞上丕与丈丆丐专) { }
 
-	private void 不下丏一三一一丌东() { }
+	private void 丒与丙丄三丒三丅丕() { }
 
 }

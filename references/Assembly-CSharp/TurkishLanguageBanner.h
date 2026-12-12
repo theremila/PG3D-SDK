@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TurkishLanguageBanner.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "TurkishLanguageBanner"sv, "internal sealed class TurkishLanguageBanner : BannerWindow"sv, ""sv, 3, -1},
-    {"TurkishLanguageBanner"sv, "field"sv, "丌上丅下丞丛三丛丙"sv, "internal static bool 丌上丅下丞丛三丛丙; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"TurkishLanguageBanner"sv, "property"sv, "丅且丝丆丈与丘东下"sv, "internal static bool 丅且丝丆丈与丘东下"sv, ""sv, 7, -1},
-    {"TurkishLanguageBanner.丅且丝丆丈与丘东下"sv, "accessor"sv, "get"sv, "internal get { } //Length: 831"sv, ""sv, 9, -1},
-    {"TurkishLanguageBanner"sv, "property"sv, "丟丝世丞丒丒业丈丗"sv, "private static bool 丟丝世丞丒丒业丈丗"sv, ""sv, 12, -1},
-    {"TurkishLanguageBanner.丟丝世丞丒丒业丈丗"sv, "accessor"sv, "get"sv, "private get { } //Length: 90"sv, ""sv, 14, -1},
+    {"TurkishLanguageBanner"sv, "field"sv, "专丘业一丒一丟丁丛"sv, "internal static bool 专丘业一丒一丟丁丛; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TurkishLanguageBanner"sv, "property"sv, "七丘丟丝丈世与七丙"sv, "private static bool 七丘丟丝丈世与七丙"sv, ""sv, 7, -1},
+    {"TurkishLanguageBanner.七丘丟丝丈世与七丙"sv, "accessor"sv, "get"sv, "private get { } //Length: 90"sv, ""sv, 9, -1},
+    {"TurkishLanguageBanner"sv, "property"sv, "丆不丕丄七丕专下丗"sv, "internal static bool 丆不丕丄七丕专下丗"sv, ""sv, 12, -1},
+    {"TurkishLanguageBanner.丆不丕丄七丕专下丗"sv, "accessor"sv, "get"sv, "internal get { } //Length: 831"sv, ""sv, 14, -1},
     {"TurkishLanguageBanner"sv, "method"sv, "TurkishLanguageBanner"sv, "public TurkishLanguageBanner() { }"sv, ""sv, 17, -1},
     {"TurkishLanguageBanner"sv, "method"sv, "OnCancelClicked"sv, "public void OnCancelClicked() { }"sv, ""sv, 19, -1},
     {"TurkishLanguageBanner"sv, "method"sv, "OnOkClicked"sv, "public void OnOkClicked() { }"sv, ""sv, 21, -1},
-    {"TurkishLanguageBanner"sv, "method"sv, "一上丐不且丞丞万三"sv, "private static void 一上丐不且丞丞万三() { }"sv, ""sv, 23, -1},
-    {"TurkishLanguageBanner"sv, "method"sv, "一丌丌丝丏丞丞丒丂"sv, "private static bool 一丌丌丝丏丞丞丒丂() { }"sv, ""sv, 25, -1},
-    {"TurkishLanguageBanner"sv, "method"sv, "东丈且专万万丞丛丏"sv, "internal static bool 东丈且专万万丞丛丏() { }"sv, ""sv, 27, -1},
+    {"TurkishLanguageBanner"sv, "method"sv, "丌上丁不丗丁丑上丅"sv, "private static bool 丌上丁不丗丁丑上丅() { }"sv, ""sv, 23, -1},
+    {"TurkishLanguageBanner"sv, "method"sv, "丘不丂与三丕丅业与"sv, "internal static bool 丘不丂与三丕丅业与() { }"sv, ""sv, 25, -1},
+    {"TurkishLanguageBanner"sv, "method"sv, "丛专丌丂上且专丅丑"sv, "private static void 丛专丌丂上且专丅丑() { }"sv, ""sv, 27, -1},
 }};
 }

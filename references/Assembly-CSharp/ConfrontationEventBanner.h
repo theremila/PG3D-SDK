@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_86542abbdb931af12213 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ConfrontationEventBanner.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {""sv, "class"sv, "ConfrontationEventBanner"sv, "internal sealed class ConfrontationEventBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
-    {"ConfrontationEventBanner"sv, "field"sv, "<不万丝丑七丏丘与丏>k__BackingField"sv, "private static bool <不万丝丑七丏丘与丏>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {""sv, "class"sv, "ConfrontationEventBanner"sv, "internal sealed class ConfrontationEventBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
+    {"ConfrontationEventBanner"sv, "field"sv, "<三专丞丑业丒三三七>k__BackingField"sv, "private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"ConfrontationEventBanner"sv, "field"sv, "eventView"sv, "private ConfrontationEventView eventView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 8, 424},
-    {"ConfrontationEventBanner"sv, "property"sv, "万世业下丑世下业东"sv, "internal static bool 万世业下丑世下业东"sv, ""sv, 10, -1},
-    {"ConfrontationEventBanner.万世业下丑世下业东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"ConfrontationEventBanner.万世业下丑世下业东"sv, "accessor"sv, "set"sv, "private set { } //Length: 59"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"ConfrontationEventBanner"sv, "property"sv, "丁不七且丞世一三与"sv, "internal static bool 丁不七且丞世一三与"sv, ""sv, 10, -1},
+    {"ConfrontationEventBanner.丁不七且丞世一三与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"ConfrontationEventBanner.丁不七且丞世一三与"sv, "accessor"sv, "set"sv, "private set { } //Length: 59"sv, "[CompilerGenerated]"sv, 15, -1},
     {"ConfrontationEventBanner"sv, "method"sv, "ConfrontationEventBanner"sv, "public ConfrontationEventBanner() { }"sv, ""sv, 18, -1},
     {"ConfrontationEventBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 20, -1},
     {"ConfrontationEventBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 22, -1},
@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"ConfrontationEventBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 32, -1},
     {"ConfrontationEventBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 34, -1},
     {"ConfrontationEventBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 36, -1},
-    {"ConfrontationEventBanner"sv, "method"sv, "丁与丕丑上万一丗丌"sv, "private static void 丁与丕丑上万一丗丌(bool 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 39, -1},
-    {"ConfrontationEventBanner"sv, "method"sv, "丐丕且丞丅与丄上万"sv, "internal static bool 丐丕且丞丅与丄上万() { }"sv, "[CompilerGenerated]"sv, 42, -1},
+    {"ConfrontationEventBanner"sv, "method"sv, "丂丌专七丘三不丐丂"sv, "private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 39, -1},
+    {"ConfrontationEventBanner"sv, "method"sv, "且丕丕丈一下业下丅"sv, "internal static bool 且丕丕丈一下业下丅() { }"sv, "[CompilerGenerated]"sv, 42, -1},
 }};
 }

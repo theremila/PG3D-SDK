@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class InAppBonusLobbyViewBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗且丒丕丁丞下丄专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丑丞丗且丘丟万丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class InAppBonusLobbyViewBase : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗且丒丕丁丞下丄专(int <>1__state) { }
+		public 万丑丞丗且丘丟万丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,20 +42,20 @@ public class InAppBonusLobbyViewBase : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丁万一丏下丐丛丈
+	private sealed class 丕与东世丒丆丑一丄
 	{
-		public 上丐丞丌丘丒丞丗丞 identificator; //Field offset: 0x10
+		public 业丛且丑东业上上业 identificator; //Field offset: 0x10
 
-		public 业丁万一丏下丐丛丈() { }
+		public 丕与东世丒丆丑一丄() { }
 
-		internal bool 丕丒丝丂丘丏丒与一(丘丕丟丑丏丟业丝丞 pr) { }
+		internal bool 三丒下三丕丗丏丁丒(上丈丏丁丗三丑世丑 pr) { }
 
 	}
 
-	private BonusData 丄丞丂丕三丕丅东丞; //Field offset: 0x20
-	protected BonusData 丝丏丏丛丟丞业丌丝; //Field offset: 0x28
+	private BonusData 丅丅丏丆丁与丝上丕; //Field offset: 0x20
+	protected BonusData 丙三一不丂世不东一; //Field offset: 0x28
 
-	public BonusData 丒丑三一丗专丒丗与
+	public BonusData 丈丄丐业一下丝一且
 	{
 		 get { } //Length: 5
 	}
@@ -76,21 +76,21 @@ public class InAppBonusLobbyViewBase : MonoBehaviour
 
 	protected override void OnEnable() { }
 
-	public void SetData(Dictionary<String, Object> 丂丘丙丏世丟丂丅丕) { }
+	public void SetData(Dictionary<String, Object> 丄丝丁业且丙丛丈丐) { }
 
-	public override void UpdateView(bool 丈丌丞丂上不丌丐下 = false) { }
+	public override void UpdateView(bool 丛丝丄丄丅万一不与 = false) { }
 
-	private void 一丂丂三专丒不丞丁() { }
+	protected bool 万丁专丆丈东世丘丆() { }
 
-	protected static Texture 丁丂世且不上不丅业(丘丌丑专七专七世丈 丘下丘丘一上丌且丕) { }
+	protected static Texture 三丏三丞丟丏丘丈丞(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
 
-	protected override void 丁业专丗丐且丌丆丙() { }
+	[IteratorStateMachine(typeof(万丑丞丗且丘丟万丆))]
+	private IEnumerator 下丐东下不丅丛丁世() { }
 
-	[IteratorStateMachine(typeof(丗且丒丕丁丞下丄专))]
-	private IEnumerator 丂丝下丐丕丆丌不业() { }
+	private void 丒丏三丂丄丆丄丈丙() { }
 
-	private void 下专丗东世丗不下下(string 丛丆丈丙丞丁丏业不, CategoryNames 不七一一与丗丈丕丗) { }
+	private void 且丈丟丞丂丁丈丟丐(string 且与上丘丈丛丌丅一, CategoryNames 东东丒丟丄丗丁丁丑) { }
 
-	protected bool 丕丅丟丙丐三丘丄三() { }
+	protected override void 世业丗丅丙丒与专丕() { }
 
 }

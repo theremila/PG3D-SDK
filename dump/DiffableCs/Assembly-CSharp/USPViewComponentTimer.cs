@@ -9,11 +9,11 @@ internal sealed class USPViewComponentTimer : SPViewComponentBase
 
 	public USPViewComponentTimer() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+
+	private void 丘丈丟丒世业下丏丙() { }
 
 	[CompilerGenerated]
-	private void 丈万丅丅与丐丟东丐() { }
-
-	private void 上专世丕丄专且丌丄() { }
+	private void 丟丏与丞丙三专丈东() { }
 
 }

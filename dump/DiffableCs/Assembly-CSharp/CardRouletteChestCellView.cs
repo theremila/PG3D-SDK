@@ -3,12 +3,12 @@
 internal sealed class CardRouletteChestCellView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝与丐世业丛专丕世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丒丝三丏丆丞七三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CardRouletteChestCellView <>4__this; //Field offset: 0x20
-		public 与万业下七世七万丗 reward; //Field offset: 0x28
+		public 丗丛东丒丝丌一七丛 reward; //Field offset: 0x28
 		private int <i>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -24,7 +24,7 @@ internal sealed class CardRouletteChestCellView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝与丐世业丛专丕世(int <>1__state) { }
+		public 七丒丝三丏丆丞七三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,10 +43,10 @@ internal sealed class CardRouletteChestCellView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action<CardRouletteChestCellView> 丟与丐丙不丙丝下世; //Field offset: 0x0
+	private static Action<CardRouletteChestCellView> 丟下东东专丌七丐七; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<CardRouletteChestCellView> 丑丑丕万与丆丁丗丐; //Field offset: 0x8
-	private 丞丆丝丄且与丘上丑 业丗业与丏丒世丗丑; //Field offset: 0x50
+	private static Action<CardRouletteChestCellView> 下丈且丟丄丌丛上三; //Field offset: 0x8
+	private 丁上不丐一丆丆丆且 七且丅丟丁世丌丟丌; //Field offset: 0x50
 	[SerializeField]
 	internal Transform contentHolder; //Field offset: 0x58
 	[SerializeField]
@@ -82,14 +82,14 @@ internal sealed class CardRouletteChestCellView : PGBehaviour
 	internal List<AudioClip> shuffleFlyInSounds; //Field offset: 0xD0
 	[SerializeField]
 	internal List<AudioClip> shuffleFlyOutSounds; //Field offset: 0xD8
-	private 七丌丙七丘世丝丗丛 丙丆丛东三丏丗丐三; //Field offset: 0xE0
-	private int 东丁丝与丂东丅万与; //Field offset: 0xE8
-	private 与万业下七世七万丗 一丅丝丕丛丘世丙丂; //Field offset: 0xF0
-	private int 丕丑下一与丐丗丅丞; //Field offset: 0xF8
-	private int 三七丒世丛丄丈与七; //Field offset: 0xFC
-	private Coroutine 丒丈丐东一丆世与丕; //Field offset: 0x100
+	private 业丗丙丝丛丐七丕丌 世丛上丛丙丝丛上丙; //Field offset: 0xE0
+	private int 上丏丄丙丏丏丈与丝; //Field offset: 0xE8
+	private 丗丛东丒丝丌一七丛 不万丆世丆丕丐世丘; //Field offset: 0xF0
+	private int 三丂一丛丘丘丗丌业; //Field offset: 0xF8
+	private int 不丁丕丛丞丕七一万; //Field offset: 0xFC
+	private Coroutine 丕丕不与上丘丄丅丛; //Field offset: 0x100
 
-	internal static event Action<CardRouletteChestCellView> 丑丑丕万与丆丁丗丐
+	internal static event Action<CardRouletteChestCellView> 下丈且丟丄丌丛上三
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -97,7 +97,7 @@ internal sealed class CardRouletteChestCellView : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<CardRouletteChestCellView> 丟与丐丙不丙丝下世
+	internal static event Action<CardRouletteChestCellView> 丟下东东专丌七丐七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -105,27 +105,27 @@ internal sealed class CardRouletteChestCellView : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal int 丁且东丐七不东丌丌
+	internal int 丂与世丌丑上东丆丁
 	{
 		internal get { } //Length: 7
 	}
 
-	private int 丂丏丄丙丙一丄丆丅
+	internal 丗丛东丒丝丌一七丛 下丘丕业且丅且下丏
+	{
+		internal get { } //Length: 8
+	}
+
+	internal 业丗丙丝丛丐七丕丌 丏且丏丟丝丟万一丆
+	{
+		internal get { } //Length: 8
+	}
+
+	private int 丑七业丏丂丙丏丅丗
 	{
 		private get { } //Length: 50
 	}
 
-	internal 七丌丙七丘世丝丗丛 三丁万不丞丄丆上丛
-	{
-		internal get { } //Length: 8
-	}
-
-	internal 与万业下七世七万丗 上七上丌世丑丐东丕
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 丘丙丅与且丐七不丗
+	internal bool 丛与丝业丈丈丅丛下
 	{
 		internal get { } //Length: 27
 	}
@@ -138,39 +138,39 @@ internal sealed class CardRouletteChestCellView : PGBehaviour
 
 	public void U_Open() { }
 
-	[CompilerGenerated]
-	internal static void 丂专丈不不丌丗丞下(Action<CardRouletteChestCellView> 丞丟丟上七丗不下丐) { }
-
-	[IteratorStateMachine(typeof(丝与丐世业丛专丕世))]
-	private IEnumerator 丅丕万丂丅专丂丐丈(与万业下七世七万丗 丐丄丗丑丗丁丆万丁) { }
+	private void 丅七丏不不专不万丟() { }
 
 	[CompilerGenerated]
-	internal static void 万与丅丘丂丗业丗丗(Action<CardRouletteChestCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 万且东业丅上丕丝东(Action<CardRouletteChestCellView> 丞丟丙丅下万丒丙七) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal 丗丛东丒丝丌一七丛 三不丐丝与七万世丘() { }
+
+	internal bool 丌丙上丝丕丁丆东丒() { }
+
+	internal 业丗丙丝丛丐七丕丌 丐业不丙上丒丕丙丕() { }
+
+	internal int 丑丝丛丝丟丑丅丏三() { }
+
+	private void 丒丁万丄与丕一专丆() { }
+
+	internal void 专且不业丘丄且丌不(int 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 上丕丏三丐三丑丘专(Action<CardRouletteChestCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 且丆丝丂万丌丌丅丗(Action<CardRouletteChestCellView> 丞丟丙丅下万丒丙七) { }
 
-	internal 七丌丙七丘世丝丗丛 丌一与丕丈七丂丝东() { }
-
-	internal bool 不万丂丟东丏万丛与() { }
-
-	private int 与丝丛丗业丛丁且下() { }
+	internal void 世丅专与且万丌丗七(业丗丙丝丛丐七丕丌 丑且丁世丙下七丏丝, int 业与专丁丙丝专万丏, int 东三丑丗丟丟丑丘与) { }
 
 	[CompilerGenerated]
-	internal static void 丏丟丏丂不丝丙东丌(Action<CardRouletteChestCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 世丘专丞丒丕丕丐世(Action<CardRouletteChestCellView> 丞丟丙丅下万丒丙七) { }
 
-	internal int 专业丅不丗丕丒丂丈() { }
+	[CompilerGenerated]
+	internal static void 丘一丝丝万丟不东一(Action<CardRouletteChestCellView> 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙一丈丞上万丑业丝(七丌丙七丘世丝丗丛 丏丆一丌专丁丙东丞, int 丕丘丌丝丝七且万丘, int 丏丛七专三丕丆世一) { }
+	private int 东丑丞丄下不丄丛一() { }
 
-	private void 丙丄丌丈丁三丛丟丘() { }
+	private void 东丙与丅七丕丑七丏(丗丛东丒丝丌一七丛 与丟丒下上世丒丗上) { }
 
-	internal 与万业下七世七万丗 东专丌三丁丗丒丈业() { }
-
-	private void 丟七东世丌丈丘丒丄(与万业下七世七万丗 丐丄丗丑丗丁丆万丁) { }
-
-	internal void 丟丘万丗丘丏万世丝(int 丞丟丟上七丗不下丐) { }
+	[IteratorStateMachine(typeof(七丒丝三丏丆丞七三))]
+	private IEnumerator 丟七万丄丏丈丘丗丛(丗丛东丒丝丌一七丛 与丟丒下上世丒丗上) { }
 
 }

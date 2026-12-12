@@ -3,7 +3,7 @@
 public class MyUIInput : UIInput
 {
 	[CompilerGenerated]
-	private sealed class 七丏丗丞丌丁丈与丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆下且丈丛丌与丐丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class MyUIInput : UIInput
 		}
 
 		[DebuggerHidden]
-		public 七丏丗丞丌丁丈与丘(int <>1__state) { }
+		public 丆下且丈丛丌与丐丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,14 +40,21 @@ public class MyUIInput : UIInput
 
 	}
 
+	public enum 丗与东丑丟丐三丏丂 : int
+	{
+		None = 0,
+		Reselect = 1,
+		ReopenKeyboard = 2,
+	}
+
 	public float heightKeyboard; //Field offset: 0x130
 	public Action onKeyboardInter; //Field offset: 0x138
 	public Action onKeyboardCancel; //Field offset: 0x140
 	public Action onKeyboardVisible; //Field offset: 0x148
 	public Action onKeyboardHide; //Field offset: 0x150
-	private bool 东七丟丅丝丝丏一丝; //Field offset: 0x158
-	private UIInputOnGUI 一丅丟与下丈丗丙丗; //Field offset: 0x160
-	private bool 下上丄上丙三丏下丗; //Field offset: 0x168
+	private bool 三与丈丁不三丑丈不; //Field offset: 0x158
+	private UIInputOnGUI 丘丗七丛上丅丆不且; //Field offset: 0x160
+	private bool 丒万一丂业七世丈丌; //Field offset: 0x168
 
 	public MyUIInput() { }
 
@@ -57,7 +64,7 @@ public class MyUIInput : UIInput
 
 	public float GetKeyboardHeight() { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	private void OnDestroy() { }
 
@@ -65,17 +72,25 @@ public class MyUIInput : UIInput
 
 	private void OnEnable() { }
 
-	protected virtual void OnSelect(bool 丄且丝丘丑丏丝丈丅) { }
+	protected virtual void OnPress(bool 丁丟丗丏丑丙七丑不) { }
+
+	protected virtual void OnSelect(bool 丅丌丌丈万业丆且七) { }
 
 	private void Update() { }
 
-	protected void 丈丙丝丐东且丘丟丆() { }
+	[IteratorStateMachine(typeof(丆下且丈丛丌与丐丂))]
+	private IEnumerator 七三东七丅世丌上丒() { }
 
-	[IteratorStateMachine(typeof(七丏丗丞丌丁丈与丘))]
-	private IEnumerator 丐丁且丟万且下丂丘() { }
+	private void 丅上丝专丘不丛上丌() { }
 
-	private void 世东上东东万业丏丄(DeviceOrientation 下丞丒丈丈丟专七丂) { }
+	internal static bool 丅业丈世丆世丐丞丝(UIInput 丂丑丄专丁丌丟丝上, UIInput 丌丌丒丂业丗丑上丛) { }
 
-	private void 丘东专丑丛丒丄丄丏() { }
+	internal static 丗与东丑丟丐三丏丂 丈丒丐与丕丞业上丅(bool 上丝上丏丟丑万丘丂, bool 不与东丌与丅丅业一, bool 丏三丌丗丘七丗丒丘, bool 万不丑丝丗丞不一不, bool 丄下七丐丆不丄丑万) { }
+
+	private void 丏一丂丟丈丅丛不一() { }
+
+	private void 丕丐丕丄上丅丐三丈(DeviceOrientation 丝七丕且丆丗丂丆丗) { }
+
+	protected void 丞丌东且丄丕七丁下() { }
 
 }

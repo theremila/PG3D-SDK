@@ -6,20 +6,20 @@ internal sealed class PackagedItemViewVeteranAwards : PackagedItemView
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丁丁专丙丐东与丛丅> <>9__14_0; //Field offset: 0x8
-		public static Predicate<丁丁专丙丐东与丛丅> <>9__15_0; //Field offset: 0x10
+		public static Predicate<不丟丄三丞丑丛丏丘> <>9__14_0; //Field offset: 0x8
+		public static Predicate<不丟丄三丞丑丛丏丘> <>9__15_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丕丝丟丞东丕丟东丐(丁丁专丙丐东与丛丅 x) { }
+		internal bool 一丁世丈业丌丞丑丅(不丟丄三丞丑丛丏丘 x) { }
 
-		internal bool 丙丕丙且不丝丑上下(丁丁专丙丐东与丛丅 x) { }
+		internal bool 丁丑东业丐一且丞丙(不丟丄三丞丑丛丏丘 x) { }
 
 	}
 
-	internal static bool 世丒丒东丈丄丆丘丆; //Field offset: 0x0
+	internal static bool 专三与丄丘丝三丅专; //Field offset: 0x0
 	[SerializeField]
 	private InventoryItemView badgeItemView; //Field offset: 0x70
 	[SerializeField]
@@ -47,10 +47,10 @@ internal sealed class PackagedItemViewVeteranAwards : PackagedItemView
 
 	public virtual void U_Open() { }
 
-	protected virtual void 三丄丕丟丕三业丞丝() { }
+	private void 丄丗丅丘不不丞丆丞() { }
 
-	private void 丐丝丞不上万下三一() { }
+	protected virtual void 丒丁万丄与丕一专丆() { }
 
-	private void 丒丝丘丂丞不丆上丁() { }
+	private void 世丝世丆丕上丞丂丒() { }
 
 }

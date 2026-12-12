@@ -5,8 +5,8 @@ public abstract class StandaloneBehaviourActivatorBase : StandaloneActivatorBase
 
 	protected StandaloneBehaviourActivatorBase() { }
 
-	protected virtual void 万丘丌丟不丛丛丑丂(bool 下丛万丄丈一丗丘丕) { }
+	protected virtual void 一丄丈且丐东不丅专(bool 一丕丝且丌业丕不业) { }
 
-	protected abstract IEnumerable<Type> 上丟一丘万丅丗下丑() { }
+	protected abstract IEnumerable<Type> 与丝丂丒东丝丐丞丆() { }
 
 }

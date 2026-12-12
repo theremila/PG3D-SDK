@@ -3,39 +3,39 @@ namespace PGCompany;
 internal abstract class RewardedVideoView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丛专业丗丝一三且
+	private sealed class 丆世丂丒东丙丙上丄
 	{
 		public RewardedVideoView <>4__this; //Field offset: 0x10
 		public EventHandler onEnterWatching; //Field offset: 0x18
 		public EventHandler onExitWatching; //Field offset: 0x20
 		public Action callback; //Field offset: 0x28
-		public EventHandler<丛东丙下丏丂丑丁下> onEnterIdle; //Field offset: 0x30
+		public EventHandler<丒业丌丏丒丌三七丘> onEnterIdle; //Field offset: 0x30
 
-		public 七丛专业丗丝一三且() { }
+		public 丆世丂丒东丙丙上丄() { }
 
-		internal void 丆丏丐东东丞世丗丕(object sender, EventArgs e) { }
+		internal void 且丟下丏丝世丏下丗(object sender, EventArgs e) { }
 
-		internal void 丆业世丐丁七丘七丈(object sender, EventArgs e) { }
+		internal void 东丞丕丅七且下丐丏(object sender, 丒业丌丏丒丌三七丘 e) { }
 
-		internal void 丙下不丐三专丄丘丈(object sender, 丛东丙下丏丂丑丁下 e) { }
+		internal void 丝与丂不与与丏丑丏(object sender, EventArgs e) { }
 
 	}
 
-	private ReusableRewardedVideo 世上丆万丕丝且万丌; //Field offset: 0x50
+	private ReusableRewardedVideo 一丛专不丐丘专上丄; //Field offset: 0x50
 
-	internal ReusableRewardedVideo 丑不上丅丑丆一不三
+	internal ReusableRewardedVideo 丙丆上丝东丙丕丆东
 	{
 		internal get { } //Length: 359
 	}
 
 	protected RewardedVideoView() { }
 
-	internal abstract string 下不丙专丙丝上丁丂() { }
+	internal bool 丁与业业丄不丑丙丞(DateTime 世且七与丗丆不与且, Action 东七下丆且丗东丏丞) { }
 
-	internal bool 不丞丘丘丞丐丁丐且(DateTime 丅世丕丛丝不且丒丝, Action 丑一丁丒丈丂丕丛丘) { }
+	private ReusableRewardedVideo 丌丒下万三不三丈丗() { }
 
-	private ReusableRewardedVideo 专上丅与丗丁万丘丘() { }
+	internal ReusableRewardedVideo 丛且七丄丛丞丝丌丐() { }
 
-	internal ReusableRewardedVideo 业世七下丄三丑专丒() { }
+	internal abstract string 丟丕丟万丑丑丐三丌() { }
 
 }

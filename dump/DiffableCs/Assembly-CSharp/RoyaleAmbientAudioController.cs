@@ -9,8 +9,8 @@ public class RoyaleAmbientAudioController : MonoBehaviour
 	private Vector2[] sourcesPoints; //Field offset: 0x30
 	[SerializeField]
 	private List<AudioSource> sources; //Field offset: 0x38
-	private bool 丘万丁丗七丘丈专不; //Field offset: 0x40
-	private bool 上一不一丘一东七丝; //Field offset: 0x41
+	private bool 丕下丞丞七丅下三丅; //Field offset: 0x40
+	private bool 丂且且与丂丗丟丗下; //Field offset: 0x41
 	public bool isForLow; //Field offset: 0x42
 	public TerrainController terrainController; //Field offset: 0x48
 
@@ -20,12 +20,12 @@ public class RoyaleAmbientAudioController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丞丈丂丐丄丟丕丆() { }
+	private void 下与丂丄丅丝丝专丛() { }
 
-	private void 万万丟丂丞业且世丑() { }
+	private void 不丌丗三丌丘丐三专() { }
 
-	private void 下丂丗丅丟丑丈丌丑() { }
+	private void 丒下丐丐业丗一与上() { }
 
-	private void 丒丁丒世丝丏且业丅() { }
+	private void 丒丒丄丆世丂专丂丆() { }
 
 }

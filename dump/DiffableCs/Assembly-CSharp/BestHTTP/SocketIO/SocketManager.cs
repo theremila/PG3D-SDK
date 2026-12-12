@@ -59,7 +59,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 	private DateTime ConnectionStarted; //Field offset: 0x90
 	private bool closing; //Field offset: 0x98
 	private bool IsWaitingPong; //Field offset: 0x99
-	private 丙一丁丆七下丑丘丐 _extras; //Field offset: 0xA0
+	private 丟丆不丙丏东丅七丙 _extras; //Field offset: 0xA0
 
 	public IJsonEncoder Encoder
 	{
@@ -69,7 +69,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 		 set { } //Length: 13
 	}
 
-	internal 丙一丁丆七下丑丘丐 Extras
+	internal 丟丆不丙丏东丅七丙 Extras
 	{
 		internal get { } //Length: 139
 	}
@@ -211,7 +211,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 	[CompilerGenerated]
 	public IJsonEncoder get_Encoder() { }
 
-	internal 丙一丁丆七下丑丘丐 get_Extras() { }
+	internal 丟丆不丙丏东丅七丙 get_Extras() { }
 
 	[CompilerGenerated]
 	public HandshakeData get_Handshake() { }

@@ -10,12 +10,12 @@ public class GameEventMultyDrop : MonoBehaviour
 	public UILabel[] countLabels; //Field offset: 0x48
 	public Transform[] drops; //Field offset: 0x50
 	public Transform[] slots; //Field offset: 0x58
-	private Single[] 万丏上丕丛丕丒且东; //Field offset: 0x60
-	private Single[] 丂万丙丄丞丛万万丈; //Field offset: 0x68
+	private Single[] 丛丟丙丗七七丑三丏; //Field offset: 0x60
+	private Single[] 万东七丏专且七丆业; //Field offset: 0x68
 	public bool _Test; //Field offset: 0x70
 	public AnimationCurve curva; //Field offset: 0x78
 	public UIWidget[][] widgets; //Field offset: 0x80
-	private bool 世丘一丝业丅万丟三; //Field offset: 0x88
+	private bool 丆东一丑丄丕三丐丌; //Field offset: 0x88
 
 	public GameEventMultyDrop() { }
 
@@ -23,22 +23,22 @@ public class GameEventMultyDrop : MonoBehaviour
 
 	private void OnDisable() { }
 
-	public void Show(GameEventItemData 世丅丐丆丘业丂丒丂) { }
+	public void Show(GameEventItemData 万丙且丕丑丛丕下下) { }
 
-	public void Show(ClanItem 世丅丐丆丘业丂丒丂) { }
+	public void Show(ClanItem 万丙且丕丑丛丕下下) { }
 
 	private void Update() { }
 
-	private UIBasicSprite 万一丂三丞丝与且丐(int 丟丝万丏丟丑丈丗业) { }
+	private void 下不丈丟万世丅世丌() { }
 
-	private void 三丒世且丂丂丑丟世() { }
+	private UIBasicSprite 丌丕丅丄且丙下且一(int 三丄丛丛丌丂三丂丏) { }
 
-	private void 不丏丟丏下与丘一上(Transform 丈丐丌丒丟丞丙一业, ref float 下丆与不丞丈丙一丌, int 丟丝万丏丟丑丈丗业) { }
+	private void 丐丗丁上丆丞丅丁丄(Transform 丂丑丕专丐丄丟上丙, ref float 下万东丛丌丐七上丆, int 三丄丛丛丌丂三丂丏) { }
 
-	private void 与业三丟丟丈丕业三(UIWidget 丒丙一丐丛丂丈丘且, ref float 与丒丘一丌不万万丘, int 丟丝万丏丟丑丈丗业) { }
+	private void 丑丛与业且丘丘丞丆(UIWidget 三丏丌丑业丐丛丗丈, ref float 丏一丒上丛丝丏三丌, int 三丄丛丛丌丂三丂丏) { }
 
-	private void 丒世丐丙与下丅业丐(int 丟丝万丏丟丑丈丗业) { }
+	private void 业丈丌丒七世七丛丁(int 三丄丛丛丌丂三丂丏) { }
 
-	private UIBasicSprite 世丟东丗三丐丄三丛(int 丟丝万丏丟丑丈丗业) { }
+	private UIBasicSprite 丞万丆丄丗世七上丈(int 三丄丛丛丌丂三丂丏) { }
 
 }

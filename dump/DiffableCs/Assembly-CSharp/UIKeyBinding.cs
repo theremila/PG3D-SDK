@@ -3,14 +3,7 @@
 [AddComponentMenu("NGUI/Interaction/Key Binding")]
 public class UIKeyBinding : MonoBehaviour
 {
-	internal enum 丁且丏上东丝专上丗 : int
-	{
-		PressAndClick = 0,
-		Select = 1,
-		All = 2,
-	}
-
-	internal enum 丟丌丑丛丆丌不丏丝 : int
+	internal enum 丂下下一不丏东丐丒 : int
 	{
 		Any = 0,
 		Shift = 1,
@@ -19,19 +12,26 @@ public class UIKeyBinding : MonoBehaviour
 		None = 4,
 	}
 
-	private static List<UIKeyBinding> 丑丑万丈丑万丏丒万; //Field offset: 0x0
+	internal enum 丅丟业丌三不丕丒不 : int
+	{
+		PressAndClick = 0,
+		Select = 1,
+		All = 2,
+	}
+
+	private static List<UIKeyBinding> 业丕丄丈丐上三丏丆; //Field offset: 0x0
 	public KeyCode keyCode; //Field offset: 0x20
-	public 丟丌丑丛丆丌不丏丝 modifier; //Field offset: 0x24
-	public 丁且丏上东丝专上丗 action; //Field offset: 0x28
-	private bool 三丞丛东与万丈与丄; //Field offset: 0x2C
-	private bool 三丟世丗丘丙丝万业; //Field offset: 0x2D
-	private bool 丟丘丐丏丌丂与丌不; //Field offset: 0x2E
+	public 丂下下一不丏东丐丒 modifier; //Field offset: 0x24
+	public 丅丟业丌三不丕丒不 action; //Field offset: 0x28
+	private bool 丘丗丈世万三丟下三; //Field offset: 0x2C
+	private bool 上世且丘丒且三上丝; //Field offset: 0x2D
+	private bool 专世丘丘丅丙下丌且; //Field offset: 0x2E
 
 	private static UIKeyBinding() { }
 
 	public UIKeyBinding() { }
 
-	public static bool IsBound(KeyCode 丞丝丒万丄上丒丅丑) { }
+	public static bool IsBound(KeyCode 丁丑上丌下专丈一丆) { }
 
 	protected override void OnDisable() { }
 
@@ -43,10 +43,10 @@ public class UIKeyBinding : MonoBehaviour
 
 	protected override void Update() { }
 
-	protected override bool 丒世专丅丅丙丅丈业() { }
+	protected override void 一东丐专七丂业丄丒() { }
 
-	protected override void 且丕且丒丝且丌丂上(bool 丏不七丁丑丞东丁下) { }
+	protected override bool 下丒三丗丅丙丈丒三() { }
 
-	protected override void 世不且与丅丅东不丅() { }
+	protected override void 业东丛丙三丆丘丏丕(bool 上丝上丏丟丑万丘丂) { }
 
 }

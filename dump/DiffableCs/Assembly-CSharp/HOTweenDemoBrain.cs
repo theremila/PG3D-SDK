@@ -14,6 +14,6 @@ public class HOTweenDemoBrain : MonoBehaviour
 
 	private void Start() { }
 
-	private void 不丏丒东三丑上七丑() { }
+	private void 丗世丕丘丈与丄且不() { }
 
 }

@@ -2,21 +2,21 @@
 
 internal sealed class PotionsController : MonoBehaviour
 {
-	internal const string 东丄与一丏丄丂业三; //Field offset: 0x0
-	internal static int 丗下下万上丂丄一一; //Field offset: 0x0
-	internal static PotionsController 业丅业万世丐万三上; //Field offset: 0x8
-	internal static Dictionary<String, KeyValuePair`2<Action`2<Player_move_c, Dictionary`2<String, Object>>, Action`2<Player_move_c, Dictionary`2<String, Object>>>> 下丕专丛世丗丅丛丅; //Field offset: 0x10
-	internal static Dictionary<String, Single> 丏丈万不丌世丌且丕; //Field offset: 0x18
+	internal const string 丘三专丗专丁世专三; //Field offset: 0x0
+	internal static int 丒丒丗世丌不丅丄专; //Field offset: 0x0
+	internal static PotionsController 丘下一丐丕丑与东丝; //Field offset: 0x8
+	internal static Dictionary<String, KeyValuePair`2<Action`2<Player_move_c, Dictionary`2<String, Object>>, Action`2<Player_move_c, Dictionary`2<String, Object>>>> 丆丛三丁万不丕专丝; //Field offset: 0x10
+	internal static Dictionary<String, Single> 丑上业七七丒丞业与; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<String> 东丂且丘世专丐丛丑; //Field offset: 0x20
+	private static Action<String> 七丈丗且丛丑专丄丁; //Field offset: 0x20
 	[CompilerGenerated]
-	private static Action<String> 丅丈丅且丗丈丏与丆; //Field offset: 0x28
-	private List<String> 下丑七业丒丁丗与丞; //Field offset: 0x20
-	private List<String> 丟丟丒专丑下丝丒丅; //Field offset: 0x28
+	private static Action<String> 丛一三不丅丝不丝丈; //Field offset: 0x28
+	private List<String> 业丞丂丝与丏且丞与; //Field offset: 0x20
+	private List<String> 丗丐丁丟丗世七丕丌; //Field offset: 0x28
 	public Dictionary<String, Single> activePotions; //Field offset: 0x30
 	public List<String> activePotionsList; //Field offset: 0x38
 
-	internal static event Action<String> 丅丈丅且丗丈丏与丆
+	internal static event Action<String> 七丈丗且丛丑专丄丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -24,7 +24,7 @@ internal sealed class PotionsController : MonoBehaviour
 		internal remove { } //Length: 261
 	}
 
-	internal static event Action<String> 东丂且丘世专丐丛丑
+	internal static event Action<String> 丛一三不丅丝不丝丈
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -32,7 +32,7 @@ internal sealed class PotionsController : MonoBehaviour
 		internal remove { } //Length: 261
 	}
 
-	internal static float 丂丒丛丆三专东下丞
+	internal static float 万丆丁下专七七丒丞
 	{
 		internal get { } //Length: 9
 	}
@@ -45,64 +45,64 @@ internal sealed class PotionsController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public bool PotionIsActive(string 上丐丗三七丛丆丈丕) { }
+	public bool PotionIsActive(string 丅世丟丄丅一丁世丘) { }
 
-	public float RemainDuratioForPotion(string 万丂上丁不且丘丕丑) { }
+	public float RemainDuratioForPotion(string 一丙不不丝丅丄丆东) { }
 
 	private void Start() { }
 
-	[CompilerGenerated]
-	internal static void 一万不丄东上东丕丄(Action<String> 丞丟丟上七丗不下丐) { }
+	internal static void 丁下丈三丘丌丑丕丕(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
 
-	internal static float 一东七丗丘上不丂丕() { }
+	private static void 丄与丕丟丁丈丂丞丘(Player_move_c 且与上丘丈丛丌丅一, Dictionary<String, Object> 东东丒丟丄丗丁丁丑) { }
 
-	internal void 七丞不专业丟丙丝丅(string 万丂上丁不且丘丕丑, Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕, bool 丄业一丈丐丄丏丞东 = false) { }
+	private static void 丄丐万丑丈上丛丏丐(Player_move_c 且与上丘丈丛丌丅一, Dictionary<String, Object> 东东丒丟丄丗丁丁丑) { }
 
-	internal static void 丄七东丕丄丕上上七(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
+	internal static void 丈丄且丄丞世上专丆(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
 
-	internal static void 丅一丌业且丐且丈业(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
-
-	internal void 丅丅丑丝丂上丑一丘(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
-
-	internal static void 丅不业丅万丒与丌丒(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
-
-	internal static void 丆丕业且业丏丏丕业(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
-
-	internal static void 万丈丞丒上丑不丆万(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
-
-	internal static void 丈丏丈丝丂丒丏丑丛(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
+	internal static void 上丆与丄世七丌且丕(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
 
 	[CompilerGenerated]
-	internal static void 三丁丟丁丞上一世世(Action<String> 丞丟丟上七丗不下丐) { }
+	internal static void 上上东上丞东丞丝丞(Action<String> 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丏丆丁丂丆丕丑世丆(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
+	internal static float 上丛丝七丘丕丗丅业() { }
 
-	internal static void 丐丁不七东万丛业丅(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
+	private void 不万上业三丐丂丕丐(Scene 丐东丕且东丑万丑丆, LoadSceneMode 丗东万丌业东丞丌丌) { }
 
-	internal static void 丐丈下东丞七七上丂(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
+	internal static void 不不丛丑丂丕与丆一(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
 
-	private static void 且一专丑丗不丐丅东(Player_move_c 丛丆丈丙丞丁丏业不, Dictionary<String, Object> 不七一一与丗丈丕丗) { }
+	internal static void 不丐丞专丅丆丐丟七(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
 
-	internal static void 丕下丝丟丞丈丒一丕(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
+	internal void 丑丄下丙丑丏丐三丂(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
 
-	internal static void 丕丘东丆专丄丐丐丐(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
-
-	[CompilerGenerated]
-	internal static void 丘丘丂丛丌丛七下丁(Action<String> 丞丟丟上七丗不下丐) { }
-
-	internal void 丙万丞丝丑专丏世丛(float 业丑丈丑专万万丛丕, Player_move_c 万上与丗丏丒且丁丐) { }
-
-	internal static void 丛丐丂三丂丙七三丒(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
-
-	private static void 东丐上丅丂东丗且丛(Player_move_c 丛丆丈丙丞丁丏业不, Dictionary<String, Object> 不七一一与丗丈丕丗) { }
-
-	internal static void 丝丌世世丕与世三丟(Player_move_c 丈世丐丏且丅丙丑丐, Dictionary<String, Object> 一丘丂丙丝东丟丌丕) { }
-
-	internal void 丟万丞专丙专上丈丒(string 丄一丗丑东丛丗万万, Player_move_c 万上与丗丏丒且丁丐, bool 不丕上一丗丑丑丗丐 = true) { }
+	internal static void 丑丆丝丂丈丅与丞与(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
 
 	[CompilerGenerated]
-	internal static void 丟下丌丘世上专世一(Action<String> 丞丟丟上七丗不下丐) { }
+	internal static void 丒七丑丙丘专丑业丐(Action<String> 丞丟丙丅下万丒丙七) { }
 
-	private void 丟丘东丑丞三丗上丙(Scene 与丙丄丄万专丈丄丅, LoadSceneMode 与丘东丑丛上不丌丏) { }
+	internal static void 专丁丈丆丁业一丟丌(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
+
+	internal static void 专丅专一丒丌不丟丐(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
+
+	internal static void 专东丁七丑上丆丌上(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
+
+	internal void 丗丞业世下丈业且丟(string 专丘世丏上东丄七三, Player_move_c 丘一丅丑丏丗丐万丞, bool 丟丆丄丕且丕专三丟 = true) { }
+
+	internal static void 且不七丁专不专丑丝(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
+
+	internal static void 丙上下丌丕三丞丆丙(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
+
+	internal void 业丑下丂丐东丑上上(string 一丙不不丝丅丄丆东, Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁, bool 丆丁不与丐丂丟东丌 = false) { }
+
+	[CompilerGenerated]
+	internal static void 业丝专丏丅世专业下(Action<String> 丞丟丙丅下万丒丙七) { }
+
+	internal static void 丛三丌丝丕三丕丁丑(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
+
+	internal void 丝丘专丗且三丄东丗(float 丏一且世不丟三丒东, Player_move_c 丘一丅丑丏丗丐万丞) { }
+
+	internal static void 丝业丁东丏丝丄丆下(Player_move_c 专不下丁丗专丐丙丁, Dictionary<String, Object> 七丂丒丄世丘七丆丁) { }
+
+	[CompilerGenerated]
+	internal static void 丞丟一业丝丄三业一(Action<String> 丞丟丙丅下万丒丙七) { }
 
 }

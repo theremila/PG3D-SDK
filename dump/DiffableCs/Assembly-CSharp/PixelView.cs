@@ -2,10 +2,10 @@
 
 internal sealed class PixelView : MonoBehaviour
 {
-	private PhotonView 丞万下且丄与上且丙; //Field offset: 0x20
-	private int 三丝丞业丂丑七丗与; //Field offset: 0x28
+	private PhotonView 世丄与丛丌丑且世业; //Field offset: 0x20
+	private int 七丟丏上丗三业丙丁; //Field offset: 0x28
 
-	public int 丈万丞世丏丝东丅业
+	public int 七丛丆且丙丟丈丁东
 	{
 		 get { } //Length: 158
 	}
@@ -16,6 +16,6 @@ internal sealed class PixelView : MonoBehaviour
 
 	public int get_viewID() { }
 
-	private void 专丒丙丛丂丗丞丁丄(int 丟丝万丏丟丑丈丗业) { }
+	private void 丟丏丒丟丄丅丘丒丗(int 三丄丛丛丌丂三丂丏) { }
 
 }

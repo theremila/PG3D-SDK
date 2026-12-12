@@ -12,29 +12,29 @@ public class InAppBonusLobbyButtonView : InAppBonusLobbyViewBase
 
 		public <>c() { }
 
-		internal void 丘七三丏世丙丑丅丟(KeyValuePair<String, MiniBannerViewPromotion> pair) { }
+		internal void 万万丅丕丌丅丗上丙(KeyValuePair<String, MiniBannerViewPromotion> pair) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 与丌下丕丈丙丅丛上
+	private sealed class 丛丂上丗丕丐丝丑与
+	{
+		public 业丛且丑东业上上业 identificator; //Field offset: 0x10
+
+		public 丛丂上丗丕丐丝丑与() { }
+
+		internal bool 东丘丂业世业七丘丌(上丈丏丁丗三丑世丑 pr) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟一丂下专万专丕丑
 	{
 		public string g; //Field offset: 0x10
 
-		public 与丌下丕丈丙丅丛上() { }
+		public 丟一丂下专万专丕丑() { }
 
-		internal bool 丁七东不与丗丑下丌(string pg) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业世丒万丏专万丂丐
-	{
-		public 上丐丞丌丘丒丞丗丞 identificator; //Field offset: 0x10
-
-		public 业世丒万丏专万丂丐() { }
-
-		internal bool 业丐丁丙世万世万业(丘丕丟丑丏丟业丝丞 pr) { }
+		internal bool 丁丁丐丏世七丂上丄(string pg) { }
 
 	}
 
@@ -79,14 +79,14 @@ public class InAppBonusLobbyButtonView : InAppBonusLobbyViewBase
 	[SerializeField]
 	public GameObject BadgeObject; //Field offset: 0xB8
 	public UIBasicSprite OverlaySprite; //Field offset: 0xC0
-	private MiniBannerConstructablePromotionView 丘丏不丝下丑三丘丑; //Field offset: 0xC8
-	private DoubleOfferMiniBanner 专上丏丝丆丘七世丂; //Field offset: 0xD0
-	private NoviceDoubleOfferMiniBanner 丝丐丄上丆丘不丑丛; //Field offset: 0xD8
-	private Dictionary<String, MiniBannerViewPromotion> 业丐丛丞丒且东丆三; //Field offset: 0xE0
-	private ChangeLogView 丂世丈丑丅且丅丒不; //Field offset: 0xE8
-	private TimerUI 丝丅丝且专丑丄七丛; //Field offset: 0xF0
-	private string 与丌丘与丅丌丁丐上; //Field offset: 0xF8
-	private GameObject 下丟丒与下上东丝下; //Field offset: 0x100
+	private MiniBannerConstructablePromotionView 丄万丒丙丑世丈专丌; //Field offset: 0xC8
+	private DoubleOfferMiniBanner 一丅丈丛与七丌丅上; //Field offset: 0xD0
+	private NoviceDoubleOfferMiniBanner 三业专丈丒下专丝世; //Field offset: 0xD8
+	private Dictionary<String, MiniBannerViewPromotion> 丈丘三丙丂丗丌一世; //Field offset: 0xE0
+	private ChangeLogView 七丂专与一下业丕丑; //Field offset: 0xE8
+	private TimerUI 丗且丑丈东丈丏丌与; //Field offset: 0xF0
+	private string 丐世丁丞下上丈丛业; //Field offset: 0xF8
+	private GameObject 业下丘三丂七丂与丆; //Field offset: 0x100
 	[SerializeField]
 	private GameObject commonHolder; //Field offset: 0x108
 	[SerializeField]
@@ -100,69 +100,69 @@ public class InAppBonusLobbyButtonView : InAppBonusLobbyViewBase
 
 	private void OnClick() { }
 
-	public virtual void UpdateView(bool 丈丌丞丂上不丌丐下 = false) { }
+	public virtual void UpdateView(bool 丛丝丄丄丅万一不与 = false) { }
 
-	private void 丁丝丘一丗丑不与丛() { }
+	private void 一丈三丕丈且万丏丌() { }
 
-	private void 丄丒一不下丞丘丟东() { }
+	private InAppBonusLobbyButtonAbstractIconsGrid 丁丐七七丟丏丕丕丙(int 丕丕一专丕丈丘七丈) { }
 
-	private void 丄丞丈丁丟丁万丛上() { }
+	private void 七丘下上丑七丄丆丄() { }
 
-	private string 丅七丁专丞不丏丆世() { }
+	private void 丄万世业一丞业丟丐(int 丕丕一专丕丈丘七丈) { }
 
-	private DoubleOfferMiniBanner 丆丐丁丗上专丁丏丐() { }
+	private void 丄丈丙世丆东丏且丛() { }
 
-	private void 丈七丘东丝三专专业() { }
+	private string 丅不七丛七一不丙下(BonusData 丂丑下丌丌专东下三) { }
 
-	private void 三丞丘丝东东三专业(InAppBonusLobbyButtonDependingObject 丂丐丆丆丏东丐丄三) { }
+	private void 丅与丐丏三丈丞丕丕() { }
+
+	private TimerUI 万丑丛丘万丒丙丟上() { }
+
+	private void 丈不丄丆不不丟丌丕() { }
+
+	private DoubleOfferMiniBanner 三不世丁一不丈丘一() { }
+
+	private void 上丐世东丄丞丆丂且() { }
+
+	private void 上丗丅不东丛丁东丝() { }
+
+	private NoviceDoubleOfferMiniBanner 下丞丑万世丌丗三三() { }
+
+	private void 丌上专且业丕丘丒东(BonusData 丂丑下丌丌专东下三) { }
+
+	private void 不世丒丂上下丅丌丛() { }
+
+	private void 与万下丝与不丘丏且() { }
+
+	private void 丏且丒丆与丘且丑三() { }
+
+	private void 丐三丘丅世丑丝丙世() { }
+
+	private MiniBannerViewPromotion 丑丆万丁丁且丆丑且(上丈丏丁丗三丑世丑 丙丁丝丛且丄世丑不) { }
+
+	private void 丒万一丂丗丁丆业丂() { }
+
+	private void 丒丛丈丁丏丑下丘三() { }
+
+	private void 丗丅丄丗丑三世丟万() { }
+
+	private MiniBannerConstructablePromotionView 丗丝丐丆东丟上丕丗() { }
+
+	private string 世丟世专丘丒丁世丅() { }
 
 	[CompilerGenerated]
-	private bool 与丗丅业丐丟丙丅丙(string 丕丆万业丗丛七专且) { }
+	private bool 丘丐丝丝丆不且三丐(string 丏丘东丗万东丕丗丑) { }
 
-	private void 与丗东丂丂丟业丄七() { }
+	private void 业丁丂丟业上丄丟丈() { }
 
-	private void 丏且东丘且东丅三丄() { }
+	private void 业丏下东万且丝且不(InAppBonusLobbyButtonDependingObject 丈丘丛丛丆丁万丑丟) { }
 
-	private void 丐下丘下丂丑下丞丙() { }
+	private void 业丑丐丒且东丘丙与() { }
 
-	private void 丑三丙丐且下丈丄丐() { }
+	private ChangeLogView 东丈万一上丐三东下() { }
 
-	private ChangeLogView 丑世上丒七不丑世下() { }
+	private void 丝不世丘三丅丙丌且() { }
 
-	private void 丑丘丞丗一丗丗丄丌() { }
-
-	private void 丒不丈万业丆与丙世() { }
-
-	private void 丒丐专下丘三丁专专(BonusData 丈丏丁万世与上丁丁) { }
-
-	private void 专与与且丒上丙丂丑() { }
-
-	private MiniBannerConstructablePromotionView 丗万三一丐丄且丘丞() { }
-
-	private void 且丄丞丆丟东丝丆且() { }
-
-	private void 且上丗丈一丆丟丁丅() { }
-
-	private void 且业不万丆与丟上丟() { }
-
-	private InAppBonusLobbyButtonAbstractIconsGrid 丕上丄丆丈丟丐丛丐(int 东丝世丅丏丛丒不七) { }
-
-	private TimerUI 丙且丆一丈下万丘七() { }
-
-	private void 业丙上丄业专三丕万() { }
-
-	private NoviceDoubleOfferMiniBanner 东一丄丆丐三丝丙丄() { }
-
-	private void 东丂七丑丆三丄丁丘() { }
-
-	private void 东丂丘丁丝一丛丑丄() { }
-
-	private string 东丅丏下万业与三丂(BonusData 丈丏丁万世与上丁丁) { }
-
-	private MiniBannerViewPromotion 东下丈万一丗丂丄不(丘丕丟丑丏丟业丝丞 三丏丌丁上丟且丁丈) { }
-
-	private void 丞下丏万丑丟丄丑三(int 东丝世丅丏丛丒不七) { }
-
-	private void 丟丝且专世丅丑丄丒() { }
+	private void 丟一丆丁丞丅丅一下() { }
 
 }

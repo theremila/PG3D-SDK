@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SendSmileButtonHundler.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "SendSmileButtonHundler"sv, "public class SendSmileButtonHundler : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SendSmileButtonHundler"sv, "field"sv, "丈与万上七丂世丞丕"sv, "private string 丈与万上七丂世丞丕; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"SendSmileButtonHundler"sv, "field"sv, "丄世东丝丁丑世三业"sv, "private string 丄世东丝丁丑世三业; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"SendSmileButtonHundler"sv, "field"sv, "smilesPanelUi"sv, "public SmilesPanelUi smilesPanelUi; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"SendSmileButtonHundler"sv, "method"sv, "SendSmileButtonHundler"sv, "public SendSmileButtonHundler() { }"sv, ""sv, 8, -1},
     {"SendSmileButtonHundler"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},

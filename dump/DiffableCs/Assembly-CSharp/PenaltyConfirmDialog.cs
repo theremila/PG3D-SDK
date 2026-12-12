@@ -8,10 +8,10 @@ internal sealed class PenaltyConfirmDialog : MonoBehaviour
 	private UIButton _btnDialogNo; //Field offset: 0x28
 	[SerializeField]
 	private UILabel _btnDialogText; //Field offset: 0x30
-	internal Action 东业专且上丙且七丅; //Field offset: 0x38
-	internal Action 与上且丆上东丘与丛; //Field offset: 0x40
+	internal Action 万丐丁丝丅世一丗丅; //Field offset: 0x38
+	internal Action 专丒丑不专丗万丐丐; //Field offset: 0x40
 
-	internal UIButton 丘丝丑一业丌不丕丘
+	internal UIButton 业丅丁专丄上丘丞不
 	{
 		internal get { } //Length: 5
 	}
@@ -20,18 +20,18 @@ internal sealed class PenaltyConfirmDialog : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 丂丌一丁与丛且丛与() { }
-
-	internal void 丄丒丘丏丁万丗丑丏() { }
+	[CompilerGenerated]
+	private void 一丆一与东上丞上丈(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	private void 丑丆东不丌世三丌丌(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丂丕世丑丐丌丆丙七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	[CompilerGenerated]
-	private void 丙专丄丛丛业东丞丈(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 七三业万一且七一丒() { }
 
-	internal UIButton 业丑丝下三且丒丂业() { }
+	internal void 七下丙丈丙不丙三丕() { }
 
-	private void 东丆业万丅与专不丕(string 三上上丒东丘丝一丅) { }
+	private void 与下上丐丁上七不三(string 丘业丑丕丕丅丙与不) { }
+
+	internal UIButton 丞丞东东丘丆世丛丛() { }
 
 }

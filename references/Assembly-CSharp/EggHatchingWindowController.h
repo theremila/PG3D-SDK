@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"EggHatchingWindowController"sv, "field"sv, "newUpgradeIndicator"sv, "public UISprite newUpgradeIndicator; //Field offset: 0x80"sv, ""sv, 15, 128},
     {"EggHatchingWindowController"sv, "field"sv, "petsNameInput"sv, "public UIInput petsNameInput; //Field offset: 0x88"sv, ""sv, 16, 136},
     {"EggHatchingWindowController"sv, "field"sv, "darkenSprite"sv, "public UISprite darkenSprite; //Field offset: 0x90"sv, ""sv, 17, 144},
-    {"EggHatchingWindowController"sv, "field"sv, "东丞世丘丞业七一丞"sv, "private bool 东丞世丘丞业七一丞; //Field offset: 0x98"sv, ""sv, 18, 152},
+    {"EggHatchingWindowController"sv, "field"sv, "丄丞丒不业丛丒丁东"sv, "private bool 丄丞丒不业丛丒丁东; //Field offset: 0x98"sv, ""sv, 18, 152},
     {"EggHatchingWindowController"sv, "field"sv, "petProfileAnimationRunner"sv, "public AnimationCoroutineRunner petProfileAnimationRunner; //Field offset: 0xA0"sv, ""sv, 19, 160},
     {"EggHatchingWindowController"sv, "field"sv, "btnClose"sv, "public GameObject btnClose; //Field offset: 0xA8"sv, "[Header(\"panel upgrade settings\")]"sv, 21, 168},
     {"EggHatchingWindowController"sv, "method"sv, "EggHatchingWindowController"sv, "public EggHatchingWindowController() { }"sv, ""sv, 23, -1},
@@ -31,10 +31,10 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"EggHatchingWindowController"sv, "method"sv, "HandleHatchButton"sv, "public override void HandleHatchButton() { }"sv, ""sv, 29, -1},
     {"EggHatchingWindowController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 31, -1},
     {"EggHatchingWindowController"sv, "method"sv, "SavePetsName"sv, "public void SavePetsName() { }"sv, ""sv, 33, -1},
-    {"EggHatchingWindowController"sv, "method"sv, "SetPetsNameToInput"sv, "public void SetPetsNameToInput(string 七丏七丒一丆七丁丂) { }"sv, ""sv, 35, -1},
+    {"EggHatchingWindowController"sv, "method"sv, "SetPetsNameToInput"sv, "public void SetPetsNameToInput(string 上丆丒业丐丕丘丏丙) { }"sv, ""sv, 35, -1},
     {"EggHatchingWindowController"sv, "method"sv, "SetRenameMode"sv, "public void SetRenameMode() { }"sv, ""sv, 37, -1},
     {"EggHatchingWindowController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 39, -1},
-    {"EggHatchingWindowController"sv, "method"sv, "下丙与丄丄一丈三丕"sv, "private void 下丙与丄丄一丈三丕() { }"sv, ""sv, 41, -1},
-    {"EggHatchingWindowController"sv, "method"sv, "丞丗丙丆七丂一一丙"sv, "protected virtual void 丞丗丙丆七丂一一丙() { }"sv, ""sv, 43, -1},
+    {"EggHatchingWindowController"sv, "method"sv, "上万丄世上丝丐且丝"sv, "private void 上万丄世上丝丐且丝() { }"sv, ""sv, 41, -1},
+    {"EggHatchingWindowController"sv, "method"sv, "丗丄不丏丌丙与丗丆"sv, "protected virtual void 丗丄不丏丌丙与丗丆() { }"sv, ""sv, 43, -1},
 }};
 }

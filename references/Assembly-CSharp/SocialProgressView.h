@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"SocialProgressView"sv, "field"sv, "_skin"sv, "private UITexture _skin; //Field offset: 0x50"sv, "[SerializeField]"sv, 16, 80},
     {"SocialProgressView"sv, "field"sv, "_clanLogoFrame"sv, "private GameObject _clanLogoFrame; //Field offset: 0x58"sv, "[SerializeField]"sv, 18, 88},
     {"SocialProgressView"sv, "method"sv, "SocialProgressView"sv, "public SocialProgressView() { }"sv, ""sv, 20, -1},
-    {"SocialProgressView"sv, "method"sv, "丝丆业万不丆丗丟专"sv, "protected virtual void 丝丆业万不丆丗丟专(丐丌丌丄不丄丏且丌 丗不专下丒丗丞丝丄) { }"sv, ""sv, 22, -1},
+    {"SocialProgressView"sv, "method"sv, "三丐丅丘丅七丝丅丟"sv, "protected virtual void 三丐丅丘丅七丝丅丟(丘丆业上丟上业三万 上丗丝万七丅丏万且) { }"sv, ""sv, 22, -1},
 }};
 }

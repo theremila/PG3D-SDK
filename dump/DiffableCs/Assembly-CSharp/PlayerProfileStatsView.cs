@@ -39,7 +39,7 @@ internal sealed class PlayerProfileStatsView : PGBehaviour
 	[SerializeField]
 	private WidgetLayoutConstrained gridWidgetLayoutConstrained; //Field offset: 0xD8
 
-	private string 丒下与不一丄与丑丑
+	private string 丁与下丂丑三丘丏丝
 	{
 		private get { } //Length: 167
 	}
@@ -48,10 +48,10 @@ internal sealed class PlayerProfileStatsView : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丂丛专上丐丐丟丗丄() { }
+	private string 丅丏丗丒丘丘丛不专() { }
 
-	private string 丘且丈一丒丑东丌上() { }
+	internal void 世丅专与且万丌丗七(PlayerData 丐丏丅上丟丂丘丏业) { }
 
-	internal void 丙一丈丞上万丑业丝(PlayerData 丙丄丄丏万丏丑业丘) { }
+	internal void 丙七丂丌专世与丈上() { }
 
 }

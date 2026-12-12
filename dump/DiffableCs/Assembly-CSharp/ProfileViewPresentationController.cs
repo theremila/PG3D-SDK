@@ -2,9 +2,9 @@
 
 internal sealed class ProfileViewPresentationController : PGBehaviour
 {
-	private const int 丙与丝业东不丛丅丌; //Field offset: 0x0
-	private const int 丒丏丞丄丙丞三丒丆; //Field offset: 0x0
-	private const int 丄丑丞下丑不丙与丘; //Field offset: 0x0
+	private const int 丂下三丙业与不丞丞; //Field offset: 0x0
+	private const int 丏丒世丛丝丕丘三丑; //Field offset: 0x0
+	private const int 丑世万业一丏丙世七; //Field offset: 0x0
 	[SerializeField]
 	private PlayerProfileGeneralView playerGeneralView; //Field offset: 0x50
 	[SerializeField]
@@ -15,7 +15,7 @@ internal sealed class ProfileViewPresentationController : PGBehaviour
 	private Transform _sectionOtherTransform; //Field offset: 0x68
 	[SerializeField]
 	private ScrollViewHelper _scrollViewHelper; //Field offset: 0x70
-	protected IDisposable 丁丌业丌万丌丗丗丑; //Field offset: 0x78
+	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x78
 
 	public ProfileViewPresentationController() { }
 
@@ -25,8 +25,8 @@ internal sealed class ProfileViewPresentationController : PGBehaviour
 
 	private void Start() { }
 
-	private bool 丘丆东丙丏丐丝丏一() { }
+	private bool 专丄业且丐丙且丅丗() { }
 
-	private void 丙一丈丞上万丑业丝(PlayerData 丙丄丄丏万丏丑业丘) { }
+	private void 世丅专与且万丌丗七(PlayerData 丐丏丅上丟丂丘丏业) { }
 
 }

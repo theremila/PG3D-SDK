@@ -23,8 +23,8 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PGCompany.ClanWarEndUIContainer"sv, "field"sv, "_warGiftChestContainer"sv, "private GameObject _warGiftChestContainer; //Field offset: 0xA8"sv, "[SerializeField]"sv, 28, 168},
     {"PGCompany.ClanWarEndUIContainer"sv, "field"sv, "currencyRewardUi"sv, "private ItemCurrencyUI currencyRewardUi; //Field offset: 0xB0"sv, "[SerializeField]"sv, 30, 176},
     {"PGCompany.ClanWarEndUIContainer"sv, "method"sv, "ClanWarEndUIContainer"sv, "public ClanWarEndUIContainer() { }"sv, ""sv, 32, -1},
-    {"PGCompany.ClanWarEndUIContainer"sv, "method"sv, "丅丟丁丂丘下三专东"sv, "internal void 丅丟丁丂丘下三专东(丛专丛丐丒丝丛三一 一丒丞丑丐下三丄丟, 丛专丛丐丒丝丛三一 三三世丆丞丕丝丒业, IEnumerable<丆东丛万七一丗与七> 三下丈业丁丗丌业不, 丆东丛万七一丗与七 丏丆一丌专丁丙东丞, 丂七丙丟丛东丄丑丑 不一丑丑下专丂丁丂, string 三丌业丐下丌且东丆, 丂七丙丟丛东丄丑丑 七丑丙丂丐七下丁且) { }"sv, ""sv, 34, -1},
-    {"PGCompany.ClanWarEndUIContainer"sv, "method"sv, "丑丂且丛丂且丗丛丟"sv, "internal void 丑丂且丛丂且丗丛丟(丛专丛丐丒丝丛三一 一丒丞丑丐下三丄丟, 丛专丛丐丒丝丛三一 三三世丆丞丕丝丒业, 丆东丛万七一丗与七 丏丆一丌专丁丙东丞, string 世一丏不丝下丆丏丐, 丂七丙丟丛东丄丑丑 不一丑丑下专丂丁丂, 丂七丙丟丛东丄丑丑 七丑丙丂丐七下丁且) { }"sv, ""sv, 36, -1},
-    {"PGCompany.ClanWarEndUIContainer"sv, "method"sv, "丟丙一丂且丟世丆丒"sv, "internal void 丟丙一丂且丟世丆丒(丛专丛丐丒丝丛三一 专丈不丝一专丐丈丑, 丆东丛万七一丗与七 丏丆一丌专丁丙东丞, string 业丈一丛一丆丞三丛, 丂七丙丟丛东丄丑丑 不一丑丑下专丂丁丂, 丂七丙丟丛东丄丑丑 七丑丙丂丐七下丁且) { }"sv, ""sv, 38, -1},
+    {"PGCompany.ClanWarEndUIContainer"sv, "method"sv, "不丝丘丒与丒下丄丟"sv, "internal void 不丝丘丒与丒下丄丟(与丟专丟丑丘丂上丆 丆且专丗丏万丙丁丗, 与丟专丟丑丘丂上丆 丂丗丘丕下丂下丘业, 丟七世丄一世一丘上 丑且丁世丙下七丏丝, string 丑丈丗且丙丒丐七与, 上丕丂业丈丐七丆上 丅丐不三上丛丁万丄, 上丕丂业丈丐七丆上 丛丆东丘丌万丝丛不) { }"sv, ""sv, 34, -1},
+    {"PGCompany.ClanWarEndUIContainer"sv, "method"sv, "丙专丄丆丆丝丑七丘"sv, "internal void 丙专丄丆丆丝丑七丘(与丟专丟丑丘丂上丆 丆且专丗丏万丙丁丗, 与丟专丟丑丘丂上丆 丂丗丘丕下丂下丘业, IEnumerable<丟七世丄一世一丘上> 丆丕丁丟与七世东丒, 丟七世丄一世一丘上 丑且丁世丙下七丏丝, 上丕丂业丈丐七丆上 丅丐不三上丛丁万丄, string 世丌丏丌三东业丄专, 上丕丂业丈丐七丆上 丛丆东丘丌万丝丛不) { }"sv, ""sv, 36, -1},
+    {"PGCompany.ClanWarEndUIContainer"sv, "method"sv, "丛丈丒丕专丟丙丑丁"sv, "internal void 丛丈丒丕专丟丙丑丁(与丟专丟丑丘丂上丆 丗丏丏丛丈丞东丅万, 丟七世丄一世一丘上 丑且丁世丙下七丏丝, string 丙丐丙与上丐丙丝世, 上丕丂业丈丐七丆上 丅丐不三上丛丁万丄, 上丕丂业丈丐七丆上 丛丆东丘丌万丝丛不) { }"sv, ""sv, 38, -1},
 }};
 }

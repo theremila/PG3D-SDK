@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Rilisoft.FortItemEffectFreeSpins.<>c"sv, "field"sv, "<>9__2_1"sv, "public static Func<FortItemBuff, Single> <>9__2_1; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"Rilisoft.FortItemEffectFreeSpins.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"Rilisoft.FortItemEffectFreeSpins.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"Rilisoft.FortItemEffectFreeSpins.<>c"sv, "method"sv, "丄丟丅丒丁世丑丂丅"sv, "internal bool 丄丟丅丒丁世丑丂丅(FortItemBuff b) { }"sv, ""sv, 16, -1},
-    {"Rilisoft.FortItemEffectFreeSpins.<>c"sv, "method"sv, "专丗下上丟丕丌三丈"sv, "internal float 专丗下上丟丕丌三丈(FortItemBuff m) { }"sv, ""sv, 18, -1},
-    {"Rilisoft.FortItemEffectFreeSpins"sv, "property"sv, "丙七丛丗丙世丘世丙"sv, "protected virtual long 丙七丛丗丙世丘世丙"sv, ""sv, 23, -1},
-    {"Rilisoft.FortItemEffectFreeSpins.丙七丛丗丙世丘世丙"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 25, -1},
+    {"Rilisoft.FortItemEffectFreeSpins.<>c"sv, "method"sv, "丁万丅丟业丏丕世丕"sv, "internal float 丁万丅丟业丏丕世丕(FortItemBuff m) { }"sv, ""sv, 16, -1},
+    {"Rilisoft.FortItemEffectFreeSpins.<>c"sv, "method"sv, "丗丗丞丒下丙丁不丄"sv, "internal bool 丗丗丞丒下丙丁不丄(FortItemBuff b) { }"sv, ""sv, 18, -1},
+    {"Rilisoft.FortItemEffectFreeSpins"sv, "property"sv, "丐丗专东七且丈三丝"sv, "protected virtual long 丐丗专东七且丈三丝"sv, ""sv, 23, -1},
+    {"Rilisoft.FortItemEffectFreeSpins.丐丗专东七且丈三丝"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 25, -1},
     {"Rilisoft.FortItemEffectFreeSpins"sv, "method"sv, "FortItemEffectFreeSpins"sv, "public FortItemEffectFreeSpins() { }"sv, ""sv, 28, -1},
-    {"Rilisoft.FortItemEffectFreeSpins"sv, "method"sv, "上丞世丏丌丑丏丞且"sv, "protected virtual bool 上丞世丏丌丑丏丞且(int 世丐与三且丘丄且下) { }"sv, ""sv, 30, -1},
-    {"Rilisoft.FortItemEffectFreeSpins"sv, "method"sv, "丐业东一不丘世丁丝"sv, "protected virtual long 丐业东一不丘世丁丝() { }"sv, ""sv, 32, -1},
+    {"Rilisoft.FortItemEffectFreeSpins"sv, "method"sv, "七下丘专丐丕上丒上"sv, "protected virtual bool 七下丘专丐丕上丒上(int 丄上丄丄三丛丕三丗) { }"sv, ""sv, 30, -1},
+    {"Rilisoft.FortItemEffectFreeSpins"sv, "method"sv, "三丘东丛与丁三不丕"sv, "protected virtual long 三丘东丛与丁三不丕() { }"sv, ""sv, 32, -1},
 }};
 }

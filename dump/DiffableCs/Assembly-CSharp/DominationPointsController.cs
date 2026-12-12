@@ -3,13 +3,13 @@
 internal sealed class DominationPointsController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 东不丈丒丄丏丗丐丌
+	private sealed class 丗且丕业丒丕不丈东
 	{
 		public List<Int32> exeptPoints; //Field offset: 0x10
 
-		public 东不丈丒丄丏丗丐丌() { }
+		public 丗且丕业丒丕不丈东() { }
 
-		internal bool 不丂丐丐与丗丈万下(DominationPoint point) { }
+		internal bool 专丟丐不不丐不丄专(DominationPoint point) { }
 
 	}
 
@@ -28,85 +28,85 @@ internal sealed class DominationPointsController : PGBehaviour
 	private int pointCycles; //Field offset: 0x70
 	[SerializeField]
 	private int _newestPointCreateOrder; //Field offset: 0x74
-	private List<DominationPoint> 东专七且业七丌丛丟; //Field offset: 0x78
-	private List<Int32> 丘上丘万世丐丁丅不; //Field offset: 0x80
-	private DominationController 丆东不丁丁丐丈上丕; //Field offset: 0x88
-	private bool 丆世丐东丙东丟丌一; //Field offset: 0x90
+	private List<DominationPoint> 上丁丅且世丏丌下丑; //Field offset: 0x78
+	private List<Int32> 丙七丛东专丑丈三丈; //Field offset: 0x80
+	private DominationController 一丁丁三七丙丏丂丗; //Field offset: 0x88
+	private bool 丄与丙丞万与下丄丗; //Field offset: 0x90
 	public Action PointsApplied; //Field offset: 0x98
-	private bool 一世丘上万业专上世; //Field offset: 0xA0
-	private List<Int32> 且七丌东一丛与丂且; //Field offset: 0xA8
-	private List<Int32> 丏上三丈下丗丒丞专; //Field offset: 0xB0
-	private bool 且丂丗丐与丙丙丐丄; //Field offset: 0xB8
+	private bool 丏不万万丗丆丌与丈; //Field offset: 0xA0
+	private List<Int32> 丒东下丐下丐丗下丝; //Field offset: 0xA8
+	private List<Int32> 丛丄业东丅与上七丏; //Field offset: 0xB0
+	private bool 丁丑七丑上丈丗专丘; //Field offset: 0xB8
 
-	internal int 丁东丑上丞丂丄丅丙
+	internal int 一七万丄丁七丟丏三
+	{
+		internal get { } //Length: 123
+	}
+
+	internal int 丅专不世丘丙世丗七
 	{
 		internal get { } //Length: 136
 	}
 
-	internal int 丂丆专丒业万丘丐丅
+	internal int 丈三业丝业七世丈丁
 	{
 		internal get { } //Length: 123
 	}
 
-	internal float 丅丂且业丄丝丄丄丝
+	internal int 三万三七丕丆且不丞
 	{
-		internal get { } //Length: 123
+		internal get { } //Length: 101
 	}
 
-	internal int 丆世不丅丑且丁世丞
-	{
-		internal get { } //Length: 136
-	}
-
-	internal int 上与丈丄且丏丅丗丞
-	{
-		internal get { } //Length: 123
-	}
-
-	private int 丏下丗三丂丈业丁丕
-	{
-		private get { } //Length: 291
-	}
-
-	internal bool 专丕世丐且专万三上
+	internal bool 下丞丄下一与丙丘世
 	{
 		internal get { } //Length: 112
 	}
 
-	internal float 专丟丘丅丙丆丕且丏
+	internal bool 丌与丅丒丅丗丝一专
 	{
-		internal get { } //Length: 136
+		internal get { } //Length: 127
 	}
 
-	private int 丗丙丐东丕丑东丅丕
+	internal float 丌丏且不三专丛丏丁
+	{
+		internal get { } //Length: 123
+	}
+
+	internal int 丐世业丙不三三业丝
+	{
+		internal get { } //Length: 123
+	}
+
+	private int 丑一丏丕东丟丆丐丆
 	{
 		private get { } //Length: 4
 		private set { } //Length: 4
 	}
 
-	internal DominationPoint 且丈丆东丄七且业丝
-	{
-		internal get { } //Length: 298
-	}
-
-	internal int 世丟丗丞丒丕东丆丈
-	{
-		internal get { } //Length: 101
-	}
-
-	internal int 丘丐丑丞万下丞一丏
-	{
-		internal get { } //Length: 123
-	}
-
-	internal DominationPoint[] 东丗不上丐丘下不世
+	internal DominationPoint[] 丒丁不专丕丁且丝丞
 	{
 		internal get { } //Length: 5
 	}
 
-	internal bool 丞丛世七不专丐丅丛
+	internal DominationPoint 专丌丘丗丑世丑且丕
 	{
-		internal get { } //Length: 127
+		internal get { } //Length: 298
+	}
+
+	private int 丗业上世丒丟丄与丈
+	{
+		private get { } //Length: 291
+	}
+
+	internal float 世丆丐不丞丙丙三丈
+	{
+		internal get { } //Length: 136
+	}
+
+	internal int 业丑丝专一与一丑丘
+	{
+		internal get { } //Length: 136
 	}
 
 	private static DominationPointsController() { }
@@ -125,96 +125,96 @@ internal sealed class DominationPointsController : PGBehaviour
 
 	private void Update() { }
 
-	internal int 丁一丌世丌世丈不丌(int 丝丑丞下丅世丞丛不) { }
+	internal DominationPoint 丂万下三丅专丁丗上() { }
 
-	internal int 丁不丄丂万专丘不丗() { }
+	internal int 丂丈三东丏丛专东丆() { }
 
-	internal int 七上且丞丕业七丛丗() { }
+	internal DominationPoint 丄不业丑丁丑三丟丟(int 东三丑丗丟丟丑丘与) { }
 
-	private void 丄丁与专丏万丘万丟() { }
+	internal int 丄丗上丙下丗万丝丑(int 丐丑丛丙丛万丁丑不) { }
 
-	internal DominationPoint 丄丗丄丂业丈丕丆丘() { }
+	private void 丅丄丗丄丞丈丑丗上(int 且丏丛丟丛且专丈丁) { }
 
-	private void 丄东一丗丏丌丄业不() { }
+	internal bool 丅丆业丄下上丛丁七() { }
 
-	private void 丄东一丗丏丌丄业不(DominationPoint[] 丌万东万丕与丞丂一) { }
+	internal bool 丅上丁丁不丐丆东丅() { }
 
-	internal int 丄丞业丛丆丂丝世丝(int 丌业丄丅丑丘丙三丛) { }
+	private void 丅丑专丘下丟七丄丗() { }
 
-	private void 丅东且丒丞丆丄东丈() { }
+	internal int 丆丕丕丕且丐丘七业() { }
 
-	internal float 丅丞三丘东丑丅丕丘() { }
+	private void 丆业丞丒与丄下丐丕() { }
 
-	private void 丆下丆专上三专专丝(List<Int32> 且七丌东一丛与丂且) { }
+	private void 丆丝上东上丒世一东(int 丞丟丙丅下万丒丙七) { }
 
-	internal int 万丌丕业丒业丄七丑(int 丝丑丞下丅世丞丛不) { }
+	private void 万七丙丂业丄丄丘万() { }
 
-	private void 丈丟丝万丗一七三丑() { }
+	internal int 万丙丌丟且世上万一(DominationPoint 丘一丅丑丏丗丐万丞) { }
 
-	internal int 三丒下丏丙丌丐一丕() { }
+	private string 三万丅丄上丕丟丘丕() { }
 
-	private void 上丞东上丁专丕丟丕() { }
+	internal int 上丑丁世丆上下丂三() { }
 
-	private void 下且三丗丅丄三上一(int 世丅丑丄三三丛与丄) { }
+	private void 下万丄丕与丟丒下丁() { }
 
-	private int 丌不丗三丏丘丑丆丟() { }
+	private void 丌丒丁世丕丁东丙丈() { }
 
-	private void 丌丒丈丄丒丗丂丞丑(int 世丅丑丄三三丛与丄) { }
+	private void 不与丐丌下丑三丅丑() { }
 
-	private void 丌世世与与业专三业() { }
+	internal int 不与丝丂丒丝且与与(int 丐丑丛丙丛万丁丑不) { }
 
-	internal DominationPoint[] 不丏丂东丌业丂丒与() { }
+	private void 不丐三丙丂丒三世万() { }
 
-	private void 不丗丗丈丒丐丄下与() { }
+	internal int 与丑三且且丗一丈丕() { }
 
-	private int 丏下丂丏丂上七与专() { }
+	internal float 丐丂丅丒丁一上丏丌() { }
 
-	private void 丏丕丄丐丁丈丟下丌(int 丞丟丟上七丗不下丐) { }
+	private void 丐丅万丞丕丛丄丘丏() { }
 
-	private void 丑丑不业万丕七业东(Hashtable 世上丅且且一世丄上) { }
+	private void 丐丅专丂丁丏丗业东() { }
 
-	internal float 丗万专世丝万丑丗丞(int 丌业丄丅丑丘丙三丛) { }
+	private void 丐丅专丂丁丏丗业东(DominationPoint[] 丂丒丒与丏丕丗丙丁) { }
 
-	private void 丗丑丄丌丈丌专专丑(List<Int32> 丁下丟丄丑丘专东专) { }
+	internal float 丐不丙丙不丕丂业丐(int 上三丐一丙丙上丞丙) { }
 
-	internal DominationPoint 且不上万不丄丗丝三(int 丏丛七专三丕丆世一) { }
+	private void 丐世丛丞东世业丏丘() { }
 
-	private void 且与丘丛丞丈下东丛() { }
+	internal int 丑丟丝丝丂下丞丐丗() { }
 
-	internal int 丕丆业丛丅一丌丞东() { }
+	private void 丒七下丁丛万丐丑丅(Hashtable 专丌世世一丝丙丁丂) { }
 
-	private void 丕丐与丗不三丕且丂() { }
+	private void 丒与丘世且世丞丛丗() { }
 
-	internal int 丕业业丐丈丛丝丅丟() { }
+	internal DominationPoint[] 丒丑丗丑丄业丑丑丒() { }
 
-	internal int 世丕丆丂丑丙丅丆丗(int 丝丑丞下丅世丞丛不) { }
+	private void 丒丕丞上丘不丈七丁(int 且丏丛丟丛且专丈丁) { }
 
-	private void 世业丗七丆丏三丈世() { }
+	internal List<DominationPoint> 专丑三丈丕与下丌丘() { }
 
-	private void 丘丂丂丁世专专丒丑() { }
+	private void 专世丟丌世不丑丐东(List<Int32> 丒东下丐下丐丗下丝) { }
 
-	private void 丛丞三东丈丝丅丟万() { }
+	private void 丗丆丏上丄丝不万一() { }
 
-	private void 东丁东七七丐丕丞丆(List<Int32> 上丛专业业丝丌丘丄 = null) { }
+	private int 丗专丅丅七丄丁下丕() { }
 
-	internal float 东七丐丙丅丁丁下丕() { }
+	internal int 丕七丂丕丁专丗丈丂(int 上三丐一丙丙上丞丙) { }
 
-	private void 东丅丌七且一丂丏丌() { }
+	private void 世不专三丘丌丌丑万(List<Int32> 丆不专不丅丕丈上丑 = null) { }
 
-	private void 东丐专丄丗丁一下业() { }
+	internal float 世丕七丗丆业丅丗丑() { }
 
-	internal bool 东丗且丗丕世丁丐专() { }
+	private void 东丁世丝丆丁丏丅一() { }
 
-	internal int 丝且丁不七一丗七丌(DominationPoint 万上与丗丏丒且丁丐) { }
+	private void 东丂丛丗东丏七丌丐(List<Int32> 与丒丒万丁丆与丕与) { }
 
-	internal int 丞丌丕专丈丆万上丞() { }
+	private void 东丟丙丈丅丘丌丗上() { }
 
-	private string 丞世世丑丞一丑丘且() { }
+	internal int 丝万不丅业万丒丐丟() { }
 
-	internal bool 丞业丏上丙丑且万下() { }
+	private int 丝东一丄丝丛丁丙丆() { }
 
-	internal List<DominationPoint> 丞丝丝丞与丅上丌不() { }
+	private void 丞七专丛丈丟专专丒() { }
 
-	private void 丟上丕与万七一丈丛() { }
+	internal int 丞丙世丈丕丒丗丝丏(int 丐丑丛丙丛万丁丑不) { }
 
 }

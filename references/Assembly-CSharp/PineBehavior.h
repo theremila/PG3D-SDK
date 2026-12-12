@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PineBehavior"sv, "field"sv, "highlightObject"sv, "private GameObject highlightObject; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"PineBehavior"sv, "field"sv, "isUseHighlight"sv, "private bool isUseHighlight; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"PineBehavior"sv, "method"sv, "PineBehavior"sv, "public PineBehavior() { }"sv, ""sv, 11, -1},
-    {"PineBehavior"sv, "method"sv, "SetHighlight"sv, "public void SetHighlight(bool 丗丁丈丒丕三丗东丅) { }"sv, ""sv, 13, -1},
+    {"PineBehavior"sv, "method"sv, "SetHighlight"sv, "public void SetHighlight(bool 丒丕三丗七且丑丄且) { }"sv, ""sv, 13, -1},
 }};
 }

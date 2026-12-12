@@ -12,8 +12,8 @@ public sealed class StarReview : MonoBehaviour
 
 	private void OnClick() { }
 
-	private void OnPress(bool 丆世丆丒不丟丝不丌) { }
+	private void OnPress(bool 丘东丌丌丌万丕丗丝) { }
 
-	internal void 与丆丕世丅丐三丈七(bool 世丑业丄东丁世丙丕) { }
+	internal void 下世丂丞下东丏世丏(bool 丟不丏丐三丈丏不业) { }
 
 }

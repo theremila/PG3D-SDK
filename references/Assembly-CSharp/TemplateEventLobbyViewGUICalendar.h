@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "TemplateEventLobbyViewGUICalendar"sv, "internal sealed class TemplateEventLobbyViewGUICalendar : TemplateEventLobbyViewGUIBase"sv, ""sv, 3, -1},
     {"TemplateEventLobbyViewGUICalendar"sv, "field"sv, "timerUntilNext"sv, "private TimerUI timerUntilNext; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
     {"TemplateEventLobbyViewGUICalendar"sv, "field"sv, "notificationMonitorView"sv, "private NotificationMonitorView notificationMonitorView; //Field offset: 0x70"sv, "[SerializeField]"sv, 8, 112},
-    {"TemplateEventLobbyViewGUICalendar"sv, "field"sv, "世专丌专丆上丛丛丈"sv, "private 三丈丅万丝丐下且不 世专丌专丆上丛丛丈; //Field offset: 0x78"sv, ""sv, 9, 120},
+    {"TemplateEventLobbyViewGUICalendar"sv, "field"sv, "丑上七万丙七下丘丁"sv, "private 下七丁丄一丛丗丐丑 丑上七万丙七下丘丁; //Field offset: 0x78"sv, ""sv, 9, 120},
     {"TemplateEventLobbyViewGUICalendar"sv, "method"sv, "TemplateEventLobbyViewGUICalendar"sv, "public TemplateEventLobbyViewGUICalendar() { }"sv, ""sv, 11, -1},
-    {"TemplateEventLobbyViewGUICalendar"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "protected virtual void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三) { }"sv, ""sv, 13, -1},
+    {"TemplateEventLobbyViewGUICalendar"sv, "method"sv, "世丅专与且万丌丗七"sv, "protected virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }"sv, ""sv, 13, -1},
 }};
 }

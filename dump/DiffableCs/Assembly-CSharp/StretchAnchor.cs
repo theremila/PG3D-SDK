@@ -4,13 +4,13 @@
 internal class StretchAnchor : MonoBehaviour
 {
 	[SerializeField]
-	internal 一东丄丁三丕万七丈 ExecuteMode; //Field offset: 0x20
+	internal 丌不丁丘且丅丕丁且 ExecuteMode; //Field offset: 0x20
 	[SerializeField]
 	internal GameObject _leftAnchor; //Field offset: 0x28
 	[SerializeField]
 	internal GameObject _rightAnchor; //Field offset: 0x30
-	private UIWidget 丞丕丏丗不丌丟业丁; //Field offset: 0x38
-	private float 业丟上七丈丒丆丙丄; //Field offset: 0x40
+	private UIWidget 丟丏与丅一上丘丌万; //Field offset: 0x38
+	private float 丂丘丐丈丐丄丁丅丅; //Field offset: 0x40
 	public Vector3 pos1; //Field offset: 0x44
 	public Vector3 pos2; //Field offset: 0x50
 	public float distance; //Field offset: 0x5C
@@ -23,8 +23,8 @@ internal class StretchAnchor : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丁丌丁业与丐与万一() { }
+	private void 丅三一丗业丗丅丞丁() { }
 
-	private void 业丕丗世与世专与丞() { }
+	private void 丆丁丙下万丛且丟一() { }
 
 }

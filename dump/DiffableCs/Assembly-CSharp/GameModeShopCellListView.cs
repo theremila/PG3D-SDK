@@ -3,30 +3,30 @@
 internal sealed class GameModeShopCellListView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丁上丕下丘丕丅七
+	private sealed class 丟丈丐七丈丁丈丛丅
 	{
-		public 丟丁丑丆专丏丌下丄 cellToSelect; //Field offset: 0x10
+		public 世丙业丌丕丙丘下上 cellToSelect; //Field offset: 0x10
 
-		public 丒丁上丕下丘丕丅七() { }
+		public 丟丈丐七丈丁丈丛丅() { }
 
-		internal bool 丝三丑不丝一专丂丟(GameModeShopCellView x) { }
+		internal bool 且丑东且丑丟丝丝且(GameModeShopCellView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 丆丕丘丕丌丆丂专七; //Field offset: 0x50
+	private Action 东丟下一丙丆丞丂丌; //Field offset: 0x50
 	[SerializeField]
 	private MiniPoolMonoBehaviour viewPool; //Field offset: 0x58
 	[SerializeField]
 	private WidgetLayout layout; //Field offset: 0x60
 	[SerializeField]
 	internal SelectableButtonController selectableButtonController; //Field offset: 0x68
-	private List<丟丁丑丆专丏丌下丄> 业丄东丈世丄丈专下; //Field offset: 0x70
-	private 丟丁丑丆专丏丌下丄 七丌与不下丘丕丙丟; //Field offset: 0x78
-	private GameModeShopCellView 一丕丄丐丅一丝丘丐; //Field offset: 0x80
-	private List<GameModeShopCellView> 丝万丄与万一丟世丟; //Field offset: 0x88
+	private List<世丙业丌丕丙丘下上> 丘一丐与业丌一不专; //Field offset: 0x70
+	private 世丙业丌丕丙丘下上 与丁上丛丑丞丅三丁; //Field offset: 0x78
+	private GameModeShopCellView 丑丏丟丗七业丞丒丗; //Field offset: 0x80
+	private List<GameModeShopCellView> 丕一与丅一丛万业东; //Field offset: 0x88
 
-	internal event Action 丆丕丘丕丌丆丂专七
+	internal event Action 东丟下一丙丆丞丂丌
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -34,19 +34,19 @@ internal sealed class GameModeShopCellListView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 丟丁丑丆专丏丌下丄 上丆丐丒且一丏东专
+	internal List<世丙业丌丕丙丘下上> 下丞丟丁万丞东丏丞
 	{
 		internal get { } //Length: 5
 	}
 
-	internal List<丟丁丑丆专丏丌下丄> 世丆丐丒丑丞丞丆丑
-	{
-		internal get { } //Length: 5
-	}
-
-	internal GameModeShopCellView 丘丌丒丘专丂七丝业
+	internal GameModeShopCellView 丐丆丘丟丂丕下丅与
 	{
 		internal get { } //Length: 8
+	}
+
+	internal 世丙业丌丕丙丘下上 业丁业丄丌七与专丂
+	{
+		internal get { } //Length: 5
 	}
 
 	public GameModeShopCellListView() { }
@@ -57,29 +57,29 @@ internal sealed class GameModeShopCellListView : PGBehaviour
 
 	private void OnSelect() { }
 
-	internal void 七世丒丈且丗一丒丞(丟丁丑丆专丏丌下丄 三丅丁丝三丝丒丗下) { }
+	internal GameModeShopCellView 丄丂丑丆不东丗丛丆() { }
 
-	internal List<丟丁丑丆专丏丌下丄> 丄丂且丌且与丆丗丅() { }
-
-	private void 三丄丕丟丕三业丞丝() { }
-
-	internal 丟丁丑丆专丏丌下丄 三丒丈丐专丈丛世与() { }
+	internal List<世丙业丌丕丙丘下上> 丈丈丂上丕丙丑上丆() { }
 
 	[CompilerGenerated]
-	internal void 下丛万世不七三丙东(Action 丞丟丟上七丗不下丐) { }
+	internal void 三丞一丅丗丝丄东专(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 不丆下丘三一七丁丙(Action 丞丟丟上七丗不下丐) { }
+	internal void 下丛丁丘丛丟七与不(Action 丞丟丙丅下万丒丙七) { }
 
-	internal GameModeShopCellView 丐丅丕与与万丒丌上() { }
+	private void 丐且世万丏世丘一丌() { }
 
-	private void 专丛与丝七东丛不一() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(List<丟丁丑丆专丏丌下丄> 丐丆七一一七七丒丐, 丟丁丑丆专丏丌下丄 三丅丁丝三丝丒丗下) { }
+	private void 专丞丁东与专不丄丏() { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	internal void 世丅专与且万丌丗七(List<世丙业丌丕丙丘下上> 丈丛东丟业丘丛丗丕, 世丙业丌丕丙丘下上 丐丂丈下丏丘丆不丏) { }
 
 	[CompilerGenerated]
-	private bool 丟丙丑丞世万业丅七(GameModeShopCellView 丈丞丗丞丞丂世丆丒) { }
+	private bool 世不且与且丑丒丙丁(GameModeShopCellView 丛丟丆丅丆丞丟丗丁) { }
+
+	internal 世丙业丌丕丙丘下上 东丈丆丘东与上丅丐() { }
+
+	internal void 东丌三丛一丗东世下(世丙业丌丕丙丘下上 丐丂丈下丏丘丆不丏) { }
 
 }

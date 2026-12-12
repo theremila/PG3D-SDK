@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"FortGuardMob_RocketsLauncher"sv, "method"sv, "FortGuardMob_RocketsLauncher"sv, "public FortGuardMob_RocketsLauncher() { }"sv, ""sv, 17, -1},
     {"FortGuardMob_RocketsLauncher"sv, "method"sv, "IsCanAttackCurrentTarget"sv, "public virtual bool IsCanAttackCurrentTarget() { }"sv, ""sv, 19, -1},
     {"FortGuardMob_RocketsLauncher"sv, "method"sv, "Shot"sv, "public virtual void Shot() { }"sv, ""sv, 21, -1},
-    {"FortGuardMob_RocketsLauncher"sv, "method"sv, "丘丒丒丘丏不下丂七"sv, "private bool 丘丒丒丘丏不下丂七() { }"sv, ""sv, 23, -1},
+    {"FortGuardMob_RocketsLauncher"sv, "method"sv, "万一丘与丏丗丕业七"sv, "private bool 万一丘与丏丗丕业七() { }"sv, ""sv, 23, -1},
 }};
 }

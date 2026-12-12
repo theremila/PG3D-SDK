@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "HFMRemaningCrewIndicator"sv, "internal sealed class HFMRemaningCrewIndicator : MonoBehaviour"sv, ""sv, 3, -1},
     {"HFMRemaningCrewIndicator"sv, "field"sv, "crewIcons"sv, "private List<HFMCrewIcon> crewIcons; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"HFMRemaningCrewIndicator"sv, "field"sv, "iconsLayout"sv, "private WidgetLayout iconsLayout; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"HFMRemaningCrewIndicator"sv, "field"sv, "丘丙丒三丈下丌丗专"sv, "private int 丘丙丒三丈下丌丗专; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"HFMRemaningCrewIndicator"sv, "field"sv, "上万万丞丘下丝一丕"sv, "private int 上万万丞丘下丝一丕; //Field offset: 0x34"sv, ""sv, 10, 52},
-    {"HFMRemaningCrewIndicator"sv, "field"sv, "上丛且丐丅一丂丑万"sv, "private List<NetworkStartTable> 上丛且丐丅一丂丑万; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"HFMRemaningCrewIndicator"sv, "field"sv, "丗东丞丛丞一丗万东"sv, "private int 丗东丞丛丞一丗万东; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"HFMRemaningCrewIndicator"sv, "field"sv, "万丄世丆上万丌一世"sv, "private int 万丄世丆上万丌一世; //Field offset: 0x34"sv, ""sv, 10, 52},
+    {"HFMRemaningCrewIndicator"sv, "field"sv, "业丕丞丅上丑不丒丝"sv, "private List<NetworkStartTable> 业丕丞丅上丑不丒丝; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"HFMRemaningCrewIndicator"sv, "method"sv, "HFMRemaningCrewIndicator"sv, "public HFMRemaningCrewIndicator() { }"sv, ""sv, 13, -1},
     {"HFMRemaningCrewIndicator"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"HFMRemaningCrewIndicator"sv, "method"sv, "且世丞世丑且三丈丕"sv, "internal void 且世丞世丑且三丈丕(int 万下不下丈丆丈丟丌) { }"sv, ""sv, 17, -1},
-    {"HFMRemaningCrewIndicator"sv, "method"sv, "丛丂且三世丝业丐丙"sv, "private void 丛丂且三世丝业丐丙() { }"sv, ""sv, 19, -1},
+    {"HFMRemaningCrewIndicator"sv, "method"sv, "与丄上丑丆丟与丟七"sv, "private void 与丄上丑丆丟与丟七() { }"sv, ""sv, 17, -1},
+    {"HFMRemaningCrewIndicator"sv, "method"sv, "专丒丏世丁丟丑丁丐"sv, "internal void 专丒丏世丁丟丑丁丐(int 世丞丞丅丕丁丆与丑) { }"sv, ""sv, 19, -1},
 }};
 }

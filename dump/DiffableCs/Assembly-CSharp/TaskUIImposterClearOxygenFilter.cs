@@ -11,8 +11,8 @@ internal class TaskUIImposterClearOxygenFilter : TaskUIImposterModeAbstract
 	public AudioSource audioSource; //Field offset: 0x98
 	[Range(3, 6)]
 	public int maxLeafs; //Field offset: 0xA0
-	internal List<IMDragAndDrop> 丈不且东万丄丛丑丕; //Field offset: 0xA8
-	private bool 丝丈万丙丞丒丁丙与; //Field offset: 0xB0
+	internal List<IMDragAndDrop> 万三东丕丝七丒丄丆; //Field offset: 0xA8
+	private bool 一丝丘业上丌丌丗业; //Field offset: 0xB0
 
 	public TaskUIImposterClearOxygenFilter() { }
 
@@ -20,8 +20,8 @@ internal class TaskUIImposterClearOxygenFilter : TaskUIImposterModeAbstract
 
 	private void Update() { }
 
-	protected virtual void 丑万丙丈与丒丆丘七() { }
+	protected virtual void 一丅世丏丛丆丌丈且() { }
 
-	protected virtual void 丕丙七万丛业丑万万() { }
+	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
 
 }

@@ -3,7 +3,18 @@ namespace Rilisoft;
 public class AchievementsGUIController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丄丝丏三丛丅丙丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁上丁丆不世丌且丄
+	{
+		public 业丑上丛业世丘业丕 ach; //Field offset: 0x10
+
+		public 丁上丁丆不世丌且丄() { }
+
+		internal bool 丒不丄丝与丒丏丂丘(AchievementView v) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 业丁与专丙丛丌上世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +33,7 @@ public class AchievementsGUIController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆丄丝丏三丛丅丙丈(int <>1__state) { }
+		public 业丁与专丙丛丌上世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,17 +51,6 @@ public class AchievementsGUIController : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丏丗东与丅与丗三业
-	{
-		public 丐丞世世下丐丗丈丅 ach; //Field offset: 0x10
-
-		public 丏丗东与丅与丗三业() { }
-
-		internal bool 丞丑丏丝与丐不丘丟(AchievementView v) { }
-
-	}
-
 	[SerializeField]
 	private UIGrid _grid; //Field offset: 0x20
 	[SerializeField]
@@ -60,7 +60,7 @@ public class AchievementsGUIController : MonoBehaviour
 	[SerializeField]
 	private AchievementView _viewPrefab; //Field offset: 0x38
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private List<AchievementView> _views; //Field offset: 0x40
 
 	public AchievementsGUIController() { }
@@ -69,17 +69,17 @@ public class AchievementsGUIController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丁七下下且一丑丒七(int 丝不丗丙丏丌万丌丂, 丐丞世世下丐丗丈丅 丗丙业丝丟东上业丂) { }
+	private void 七业丁丞丑丐且不丏() { }
 
-	private AchievementView 万丑七业三七丘丘丏(丐丞世世下丐丗丈丅 丗丙业丝丟东上业丂) { }
+	private AchievementView 三丈东不与不且上丁(业丑上丛业世丘业丕 丄丝业东丌丁一专丛) { }
 
-	[IteratorStateMachine(typeof(丆丄丝丏三丛丅丙丈))]
-	private IEnumerator 不与丙丌丄且丝一一() { }
+	private void 上丆丟丅丗丏丞不上(AchievementView 丕世上丌丆丌丑丆且) { }
 
-	private void 丒丝下丛下丐丟丆丒(AchievementView 且丄丐丄丒丌东丙万) { }
+	private void 上且丛三丆丁丛丐丒(int 丌丅与丙丈三丟不三, 业丑上丛业世丘业丕 丄丝业东丌丁一专丛) { }
 
-	private void 业丙万丝东与丒丛丐() { }
+	[IteratorStateMachine(typeof(业丁与专丙丛丌上世))]
+	private IEnumerator 专丕丂东丝丏丐丘业() { }
 
-	private void 丝万丈丆丑丘丟丙丏(int 丝不丗丙丏丌万丌丂, 丐丞世世下丐丗丈丅 丗丙业丝丟东上业丂) { }
+	private void 丙一丑丆丒丟三丑丘(int 丌丅与丙丈三丟不三, 业丑上丛业世丘业丕 丄丝业东丌丁一专丛) { }
 
 }

@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"TaskUIImposterClearOxygenFilter"sv, "field"sv, "leafDropClip"sv, "public AudioClip leafDropClip; //Field offset: 0x90"sv, ""sv, 10, 144},
     {"TaskUIImposterClearOxygenFilter"sv, "field"sv, "audioSource"sv, "public AudioSource audioSource; //Field offset: 0x98"sv, ""sv, 11, 152},
     {"TaskUIImposterClearOxygenFilter"sv, "field"sv, "maxLeafs"sv, "public int maxLeafs; //Field offset: 0xA0"sv, "[Range(3, 6)]"sv, 13, 160},
-    {"TaskUIImposterClearOxygenFilter"sv, "field"sv, "丈不且东万丄丛丑丕"sv, "internal List<IMDragAndDrop> 丈不且东万丄丛丑丕; //Field offset: 0xA8"sv, ""sv, 14, 168},
-    {"TaskUIImposterClearOxygenFilter"sv, "field"sv, "丝丈万丙丞丒丁丙与"sv, "private bool 丝丈万丙丞丒丁丙与; //Field offset: 0xB0"sv, ""sv, 15, 176},
+    {"TaskUIImposterClearOxygenFilter"sv, "field"sv, "万三东丕丝七丒丄丆"sv, "internal List<IMDragAndDrop> 万三东丕丝七丒丄丆; //Field offset: 0xA8"sv, ""sv, 14, 168},
+    {"TaskUIImposterClearOxygenFilter"sv, "field"sv, "一丝丘业上丌丌丗业"sv, "private bool 一丝丘业上丌丌丗业; //Field offset: 0xB0"sv, ""sv, 15, 176},
     {"TaskUIImposterClearOxygenFilter"sv, "method"sv, "TaskUIImposterClearOxygenFilter"sv, "public TaskUIImposterClearOxygenFilter() { }"sv, ""sv, 17, -1},
     {"TaskUIImposterClearOxygenFilter"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
     {"TaskUIImposterClearOxygenFilter"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 21, -1},
-    {"TaskUIImposterClearOxygenFilter"sv, "method"sv, "丑万丙丈与丒丆丘七"sv, "protected virtual void 丑万丙丈与丒丆丘七() { }"sv, ""sv, 23, -1},
-    {"TaskUIImposterClearOxygenFilter"sv, "method"sv, "丕丙七万丛业丑万万"sv, "protected virtual void 丕丙七万丛业丑万万() { }"sv, ""sv, 25, -1},
+    {"TaskUIImposterClearOxygenFilter"sv, "method"sv, "一丅世丏丛丆丌丈且"sv, "protected virtual void 一丅世丏丛丆丌丈且() { }"sv, ""sv, 23, -1},
+    {"TaskUIImposterClearOxygenFilter"sv, "method"sv, "丈丕丆丏丁丈丛丕丈"sv, "protected virtual void 丈丕丆丏丁丈丛丕丈() { }"sv, ""sv, 25, -1},
 }};
 }

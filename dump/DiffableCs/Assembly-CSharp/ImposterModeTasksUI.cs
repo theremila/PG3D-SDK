@@ -3,24 +3,24 @@
 public sealed class ImposterModeTasksUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丈且丞丁不丄丟丌
+	private sealed class 丘且万上丂丘万丐丛
 	{
 		public GameObject x; //Field offset: 0x10
 
-		public 丆丈且丞丁不丄丟丌() { }
+		public 丘且万上丂丘万丐丛() { }
 
-		internal bool 丙丅丅丄丄世且丂丗(PlayerTaskUI y) { }
+		internal bool 一世丗丞丌丞与丐东(PlayerTaskUI y) { }
 
-		internal bool 丟丆世世丂上丁丑丛(PlayerTaskUI y) { }
+		internal bool 丛东丐丅丙丁丐丂一(PlayerTaskUI y) { }
 
 	}
 
-	private int 丑丄丁丆丌丒与上丈; //Field offset: 0x50
+	private int 业丕一丂丑专七丐东; //Field offset: 0x50
 	[SerializeField]
 	private List<PlayerTaskUI> taskLabels; //Field offset: 0x58
-	private List<PlayerTaskUI> 丘丅丐丞丅丞丂丏业; //Field offset: 0x60
-	private readonly string 专丑世且丗丞丅丆丙; //Field offset: 0x68
-	private readonly string 丑丁丈丙七丒丝万世; //Field offset: 0x70
+	private List<PlayerTaskUI> 丟丑丏丗一丁世丂丘; //Field offset: 0x60
+	private readonly string 丒世丙三丛世丁东丝; //Field offset: 0x68
+	private readonly string 业东丘丟丂丙且三七; //Field offset: 0x70
 	[SerializeField]
 	private Color imposterColor; //Field offset: 0x78
 	[SerializeField]
@@ -38,25 +38,25 @@ public sealed class ImposterModeTasksUI : PGBehaviour
 
 	public ImposterModeTasksUI() { }
 
-	private void 丄丝上东一丁丛丛世() { }
+	private void 一三丄丒丗专丌丕下() { }
 
-	internal void 丅三丝丛下丗丅丙专() { }
+	internal void 一丐专丕丛丛上丕丛(string 丄业丒丒专不丝丟丑, int 丂东且丅与丁一丗七, int 丙丘且丘不丄丅丘且, int 丛丈丁万丟丟且七丕) { }
+
+	internal void 一丝丟万上不丘一业() { }
+
+	private void 七丅万丈丄世上丟东() { }
+
+	internal void 丈不丘丙丗与东上丁() { }
+
+	internal void 上与上丐丞且世万丝(string 丅丞丁不丒且丂万丒) { }
 
 	[CompilerGenerated]
-	private int 丅不三丝丅丒丝丆丞(GameObject 丈丞丗丞丞丂世丆丒) { }
+	private int 丗丞丈万一丏丗丐且(GameObject 丛丟丆丅丆丞丟丗丁) { }
 
-	private void 丈与丕丒丞上丆丘丐() { }
+	internal void 且不一丕丗丆下业万() { }
 
-	internal void 下丏专专丛丙丆丈丄() { }
+	internal void 世丆丌丂下下丆丘三() { }
 
-	internal void 下丟专丛丌上专丛七(string 丄上七丗丗专一下丅, int 丒丘七丐世专丞下丂, int 七丘丅七丏丗丅业丈, int 与丌丟丗专丝丈丂上) { }
-
-	internal void 不丝丁丞且七丟丄丕() { }
-
-	internal void 丏且业不三上丒丛丏(int 丌丘七七不丒业丝丆) { }
-
-	internal void 丐不上丏丅一丒丕丞() { }
-
-	internal void 业万三丝与且丁丏丐(string 丗下下丁丁与丑丂丆) { }
+	internal void 丝丙丏丗一一丙丆丂(int 七丌一专不丅丐下丁) { }
 
 }

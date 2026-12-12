@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"DynamicWrapThumb"sv, "field"sv, "start"sv, "public Transform start; //Field offset: 0x98"sv, ""sv, 5, 152},
     {"DynamicWrapThumb"sv, "field"sv, "end"sv, "public Transform end; //Field offset: 0xA0"sv, ""sv, 6, 160},
     {"DynamicWrapThumb"sv, "field"sv, "scrollBar"sv, "public DynamicWrapScrollBar scrollBar; //Field offset: 0xA8"sv, ""sv, 7, 168},
-    {"DynamicWrapThumb"sv, "field"sv, "专丌丘丐丌丙七七专"sv, "private bool 专丌丘丐丌丙七七专; //Field offset: 0xB0"sv, ""sv, 8, 176},
+    {"DynamicWrapThumb"sv, "field"sv, "一丒丞丑丒丈丙丐且"sv, "private bool 一丒丞丑丒丈丙丐且; //Field offset: 0xB0"sv, ""sv, 8, 176},
     {"DynamicWrapThumb"sv, "method"sv, "DynamicWrapThumb"sv, "public DynamicWrapThumb() { }"sv, ""sv, 10, -1},
-    {"DynamicWrapThumb"sv, "method"sv, "OnApplicationFocus"sv, "private void OnApplicationFocus(bool 丐丆丅丕丛世丏丆上) { }"sv, ""sv, 12, -1},
+    {"DynamicWrapThumb"sv, "method"sv, "OnApplicationFocus"sv, "private void OnApplicationFocus(bool 万世丏专丆丟三不丌) { }"sv, ""sv, 12, -1},
     {"DynamicWrapThumb"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"DynamicWrapThumb"sv, "method"sv, "七东丏东丏丌上丘丒"sv, "private Vector3 七东丏东丏丌上丘丒(Vector3 三三丟丝丕丝上丕专) { }"sv, ""sv, 16, -1},
-    {"DynamicWrapThumb"sv, "method"sv, "上丞丏丟丐专万丝万"sv, "protected virtual void 上丞丏丟丐专万丝万(Vector2 丏丟七东上上且丑且) { }"sv, ""sv, 18, -1},
-    {"DynamicWrapThumb"sv, "method"sv, "丝且丗丞丝丏丝且不"sv, "protected virtual void 丝且丗丞丝丏丝且不() { }"sv, ""sv, 20, -1},
+    {"DynamicWrapThumb"sv, "method"sv, "与丏世丁下丐丈丕丅"sv, "protected virtual void 与丏世丁下丐丈丕丅(Vector2 一丏上丌丈丈丘万丁) { }"sv, ""sv, 16, -1},
+    {"DynamicWrapThumb"sv, "method"sv, "与丛专丏丙上一业七"sv, "private Vector3 与丛专丏丙上一业七(Vector3 上丁丄东专丅丂丏下) { }"sv, ""sv, 18, -1},
+    {"DynamicWrapThumb"sv, "method"sv, "丙丄丗丙上业丐丐丝"sv, "protected virtual void 丙丄丗丙上业丐丐丝() { }"sv, ""sv, 20, -1},
 }};
 }

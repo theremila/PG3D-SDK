@@ -2,7 +2,7 @@
 
 internal sealed class HoldPositionsPointVisual : MonoBehaviour
 {
-	private enum 丘丐丄丙一七且一丟 : int
+	private enum 万万万且丆丙丌丆丙 : int
 	{
 		NoOwner = 0,
 		RedOwner = 1,
@@ -10,7 +10,7 @@ internal sealed class HoldPositionsPointVisual : MonoBehaviour
 		UnderDispute = 3,
 	}
 
-	private enum 东丘丐丙万丗三丈丒 : int
+	private enum 三丁三不丝业上丅且 : int
 	{
 		NoOwner = 0,
 		RedOwner = 1,
@@ -22,8 +22,8 @@ internal sealed class HoldPositionsPointVisual : MonoBehaviour
 		BlueOwnerEmptySpot = 7,
 	}
 
-	private const float 丁丙丆丘丛丂丕三与; //Field offset: 0x0
-	private const float 上丆丗丙丐丘丅丄丈; //Field offset: 0x0
+	private const float 七丝丕丏丒且丏丘丈; //Field offset: 0x0
+	private const float 丆丒丂上丌万丟丗丗; //Field offset: 0x0
 	[SerializeField]
 	private ParticleSystem GlowColumn; //Field offset: 0x20
 	[SerializeField]
@@ -69,34 +69,34 @@ internal sealed class HoldPositionsPointVisual : MonoBehaviour
 	[Header("condition indicators")]
 	[SerializeField]
 	private TextMesh conditionLabel; //Field offset: 0xB8
-	private string 丁丞业丄丐下丙丑七; //Field offset: 0xC0
-	private string 世万丒丂丗丐丞丆丕; //Field offset: 0xC8
-	private string 丐丑丟丞丕丈丙东丆; //Field offset: 0xD0
-	private string 丄丕丄丆专丐东业七; //Field offset: 0xD8
-	private string 东丅万丐丌七丟丂丁; //Field offset: 0xE0
-	private float 与丒丘一丌不万万丘; //Field offset: 0xE8
-	private 东丘丐丙万丗三丈丒 丅丅且丈万丟丘与一; //Field offset: 0xEC
-	private Renderer 万丙丕丕丟丟丁丘世; //Field offset: 0xF0
-	private bool 丂丕丘丆一丏丑东七; //Field offset: 0xF8
-	private int 丐丄专丑丂丌世三东; //Field offset: 0xFC
-	private float 丗世丈丒丄丈丌丛丂; //Field offset: 0x100
-	private float 业丒丌不与万丈下且; //Field offset: 0x104
+	private string 丏不丘丒下丛上丈丟; //Field offset: 0xC0
+	private string 丑丘东丒东丐与丒一; //Field offset: 0xC8
+	private string 一下丒丅不丞丞丙丌; //Field offset: 0xD0
+	private string 与丝上丅丟丌丞一丙; //Field offset: 0xD8
+	private string 丙丐丟下丐丗丞万丞; //Field offset: 0xE0
+	private float 丏一丒上丛丝丏三丌; //Field offset: 0xE8
+	private 三丁三不丝业上丅且 丌丄专丅丟丄万丕丁; //Field offset: 0xEC
+	private Renderer 丑三七丒丙专世丑丘; //Field offset: 0xF0
+	private bool 世万丂三丕万万丙丏; //Field offset: 0xF8
+	private int 与丗丟丑七世丄丟丅; //Field offset: 0xFC
+	private float 与丆丘丌业丝业且丝; //Field offset: 0x100
+	private float 丌一与与丞丒三专丛; //Field offset: 0x104
 	[SerializeField]
 	private GameObject lockIcon; //Field offset: 0x108
-	private float 丈丑不丆万不业丒丐; //Field offset: 0x110
-	private float 丝丄上世丑专丁业丆; //Field offset: 0x114
-	private float 丅不一丁专业丆丑不; //Field offset: 0x118
+	private float 丅三丒丐且丁专丙丏; //Field offset: 0x110
+	private float 丆丅丗上不丐东东丄; //Field offset: 0x114
+	private float 丟丏下专不丛下丟丅; //Field offset: 0x118
 	public float circleAlphaAdditionalCoeff; //Field offset: 0x11C
-	private string 丑且不世丒丈丏丄丕; //Field offset: 0x120
-	private bool 业东丟下丘与丗丒丞; //Field offset: 0x128
-	private bool 业七世且丗丒专丆丒; //Field offset: 0x129
+	private string 下丟世万世一丞业丐; //Field offset: 0x120
+	private bool 丘且且不一且专丐一; //Field offset: 0x128
+	private bool 三世丑东业专丆东不; //Field offset: 0x129
 	[SerializeField]
 	private List<Renderer> interRenderers; //Field offset: 0x130
 	[SerializeField]
 	private List<TextMeshOutline> interOutlines; //Field offset: 0x138
-	private List<Material> 丙丂东下丒三丞丙三; //Field offset: 0x140
+	private List<Material> 业且世丘丅丏下丏丛; //Field offset: 0x140
 
-	private bool 丂丌专三东丛丟丂丐
+	private bool 丙丐丑世七一丗上下
 	{
 		private get { } //Length: 23
 	}
@@ -105,52 +105,52 @@ internal sealed class HoldPositionsPointVisual : MonoBehaviour
 
 	private void Awake() { }
 
-	public void SetCircleActive(bool 丈丞丗丞丞丂世丆丒) { }
+	public void SetCircleActive(bool 丛丟丆丅丆丞丟丗丁) { }
 
-	public void SetLocked(bool 丅丛丝不且丛丞丄丑) { }
+	public void SetLocked(bool 且专丂与下丑丆丅专) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一丒下与上与丈一专(float 丛一丑三一下丌世与) { }
+	private void 丁丙丗上丏丝丐不且(ParticleSystem 丙丑丐不万丞不万丛, float 丈丞上万丈丁东专丐) { }
 
-	private void 七不丒丈三丆丐一下() { }
+	internal void 七丘丈丏丑丕丕丏丝(float 专丈且七世丐不三丕) { }
 
-	private void 丈丂世东丌丗丗世东(Color 下三东上丆三丘丟丈) { }
+	private bool 丄世下不丆丙丟丟丈() { }
 
-	private void 丈丂世东丌丗丗世东(Color 下三东上丆三丘丟丈, Material 丒丐丘丞七丅丁丙丛) { }
+	internal void 丄丟专业上丙七丄丕(bool 专丗万丄丝世世与丞, bool 丗七三东丆丞丒世下, bool 万业丘丂丝丞与丆七, bool 丆业丁丑丙上丑丑东, bool 丙丗下东丙专万七丙, bool 且丘丝丘丅七丙万丒, float 不业丘丑丝且丆丅丛, bool 丄七上丘东一丕丆上 = false) { }
 
-	private void 丈丙丒丟丘丂丞丛不() { }
+	internal void 丄丟丘丘丛专丟万世() { }
 
-	private bool 丈丛丘丄一且丄东丑() { }
+	private void 上丌丑上七丞丕世丗() { }
 
-	internal void 与不丙丙丁丑东丏丏() { }
+	internal void 与丒丞丄丕且丅丝丕(float 专丈且七世丐不三丕) { }
 
-	internal void 丐丂专丘丆专业七三() { }
+	internal void 丏世丆丂专丘上且丟() { }
 
-	internal void 丐丞丘丗丐丆丑丐丂(bool 丆丝丕丒下丑丒下专, bool 下一丐丐专丈世丟丆, bool 七丕丏东专丑丁丞一, bool 不一七万丁与丙专丗, bool 丆专丐不业七丛丄丆, bool 丞七丐丅丕丈丒丂丄 = false) { }
+	private void 丑丂下一丈三专丝丑(万万万且丆丙丌丆丙 丞丐丅万丌不丝丝丈) { }
 
-	internal void 丑丟世丂丟且业丂丏(float 丛一丑三一下丌世与) { }
+	internal void 丑丐丞丐丆丆与丙三() { }
 
-	internal void 丒不丅上丞丟一上七(float 丛一丑三一下丌世与) { }
+	private void 丒不世丙专丑专专不() { }
 
-	internal void 且三东上丄且一三世(string 丞丟丟上七丗不下丐) { }
+	private void 专丏东上丗业万丏丗() { }
 
-	internal void 且不丆丈丄不丁且丗(bool 专下丄丈上丙丑东丏, bool 万不丂专丛三专丈上, bool 不丙丛与七与丕丐东, bool 丆不丂丗东下与与丐, bool 丐与三丄丏丄丐丗丏, bool 丕下丏丒丈不一世丝, float 丌丏不丕东专一丅丅, bool 丒丛与下丕丆下丄一 = false) { }
+	internal void 且丅丁丘丅与丘丐丗(float 专丈且七世丐不三丕) { }
 
-	internal void 丕下丂不丒丄业丟丘(float 丛一丑三一下丌世与) { }
+	internal void 世丆七丝丂七丞三业(string 丞丟丙丅下万丒丙七) { }
 
-	private void 世丑且丛丞丅东丗丄(ParticleSystem 丕业不丙丄丙业丁一, float 丈丟丌丞丕丛东丛丄) { }
+	private void 丘丌丈万不下三丆丝() { }
 
-	private void 东丞与且七三丑七丁() { }
+	private void 丙七专丏上东世万丕(float 专丈且七世丐不三丕) { }
 
-	internal void 丝丞与丐上且且丆一() { }
+	internal void 东丂丁丏丒丒不丂丗(float 丞丟丙丅下万丒丙七) { }
 
-	private void 丞丕东业东丞丆一丞(丘丐丄丙一七且一丟 丅东专丏三下丐东丄) { }
+	private void 东丐七世丅七丅万万(Color 丘东专丑七丗丌业世) { }
 
-	internal void 丞丛丅丞与三丝丈上(float 丞丟丟上七丗不下丐) { }
+	private void 东丐七世丅七丅万万(Color 丘东专丑七丗丌业世, Material 丑业三丛丞丝丑丈三) { }
 
-	private void 丟丂丁三一丟丌丁丙() { }
+	internal void 丟七丌丌丕丗丌丗上(bool 七业一下丘东三丑万, bool 一丂丐丐三东业下东, bool 丏丝万丐丘丅丛丘丞, bool 丘丑丈下丑业东丙上, bool 丌丛丗丈三丛丐丛东, bool 丒丒丅丂专丌一三下 = false) { }
 
 }

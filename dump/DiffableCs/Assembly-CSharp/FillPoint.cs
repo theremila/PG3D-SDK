@@ -3,7 +3,7 @@
 internal sealed class FillPoint : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不一丟与丏专丅上万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗与丏业丝丒丆丈丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class FillPoint : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不一丟与丏专丅上万(int <>1__state) { }
+		public 丗与丏业丝丒丆丈丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,14 +41,14 @@ internal sealed class FillPoint : PGBehaviour
 	}
 
 	public UIBasicSprite filledSprite; //Field offset: 0x50
-	private Coroutine 不丁业与下万万东丕; //Field offset: 0x58
+	private Coroutine 丙丞丂丑丁丅世丏一; //Field offset: 0x58
 
-	private Vector3 不丄丘丐七丈丞丙世
+	private Vector3 丌丛万丈丒丘丅一下
 	{
 		private get { } //Length: 83
 	}
 
-	private Vector3 丟业丗丒万丏丂丛丝
+	private Vector3 丑丈七与业世丟不丌
 	{
 		private get { } //Length: 83
 	}
@@ -59,15 +59,15 @@ internal sealed class FillPoint : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丌丆丗丒丆丘不且与() { }
+	internal void 万与丏专上且丐丗丁() { }
 
-	internal void 丑丒上丏下一专专丞(float 丞丟丟上七丗不下丐) { }
+	[IteratorStateMachine(typeof(丗与丏业丝丒丆丈丄))]
+	private IEnumerator 丑丙万万丞丌丏丕丏() { }
 
-	[IteratorStateMachine(typeof(不一丟与丏专丅上万))]
-	private IEnumerator 世上一世丑业东丐丟() { }
+	private Vector3 丛万上业且丅丕不丕() { }
 
-	private Vector3 丙上丈丝丐丕与丝丑() { }
+	private Vector3 丛丐东七上专丏丏上() { }
 
-	private Vector3 丝丟丞一不丞丕丐丅() { }
+	internal void 丟丕丟丆丄丂丂丒丅(float 丞丟丙丅下万丒丙七) { }
 
 }

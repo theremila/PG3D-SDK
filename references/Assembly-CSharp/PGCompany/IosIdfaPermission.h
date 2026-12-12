@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/IosIdfaPermission.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "IosIdfaPermission"sv, "public class IosIdfaPermission : BannerWindow"sv, ""sv, 3, -1},
-    {"PGCompany.IosIdfaPermission"sv, "field"sv, "万世业下丑世下业东"sv, "internal static bool 万世业下丑世下业东; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.IosIdfaPermission"sv, "field"sv, "丁不七且丞世一三与"sv, "internal static bool 丁不七且丞世一三与; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.IosIdfaPermission"sv, "field"sv, "bannerTxtLabel"sv, "private UILabel bannerTxtLabel; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 7, 416},
     {"PGCompany.IosIdfaPermission"sv, "method"sv, "IosIdfaPermission"sv, "public IosIdfaPermission() { }"sv, ""sv, 9, -1},
     {"PGCompany.IosIdfaPermission"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 11, -1},

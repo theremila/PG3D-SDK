@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/DirectionVi
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Rilisoft"sv, "class"sv, "DirectionViewerSettings"sv, "public class DirectionViewerSettings"sv, ""sv, 3, -1},
     {"Rilisoft.DirectionViewerSettings"sv, "field"sv, "CircleRadius"sv, "public float CircleRadius; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Rilisoft.DirectionViewerSettings"sv, "field"sv, "ForType"sv, "public 丕丆专丞丐丏丘丏丞 ForType; //Field offset: 0x14"sv, ""sv, 6, 20},
+    {"Rilisoft.DirectionViewerSettings"sv, "field"sv, "ForType"sv, "public 丆三丄三丌下丑世丏 ForType; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"Rilisoft.DirectionViewerSettings"sv, "field"sv, "LookRadius"sv, "public float LookRadius; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"Rilisoft.DirectionViewerSettings"sv, "method"sv, "DirectionViewerSettings"sv, "public DirectionViewerSettings() { }"sv, ""sv, 9, -1},
 }};

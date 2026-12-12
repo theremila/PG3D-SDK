@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FrameStopwatchScript.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "FrameStopwatchScript"sv, "internal sealed class FrameStopwatchScript : MonoBehaviour"sv, ""sv, 3, -1},
-    {"FrameStopwatchScript"sv, "field"sv, "三上丆丝上丌丅业丛"sv, "private readonly Stopwatch 三上丆丝上丌丅业丛; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"FrameStopwatchScript"sv, "field"sv, "丐三专一丐丁丟丅与"sv, "private readonly Stopwatch 丐三专一丐丁丟丅与; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"FrameStopwatchScript"sv, "method"sv, "FrameStopwatchScript"sv, "public FrameStopwatchScript() { }"sv, ""sv, 7, -1},
     {"FrameStopwatchScript"sv, "method"sv, "GetSecondsSinceFrameStarted"sv, "public float GetSecondsSinceFrameStarted() { }"sv, ""sv, 9, -1},
     {"FrameStopwatchScript"sv, "method"sv, "Start"sv, "internal void Start() { }"sv, ""sv, 11, -1},

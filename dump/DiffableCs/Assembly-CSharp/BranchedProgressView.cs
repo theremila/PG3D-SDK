@@ -6,26 +6,26 @@ internal sealed class BranchedProgressView : BaseProgressView
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<业丂一丒七与七上丆, Int32> <>9__17_1; //Field offset: 0x8
+		public static Func<三丘丘不下丟一丟丘, Int32> <>9__17_1; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 上丑七丂丆丒丄丐丂(业丂一丒七与七上丆 x) { }
+		internal int 不一上丌丆丙丞丙丂(三丘丘不下丟一丟丘 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丁丑丈且丛且三专
+	private sealed class 七东东上下下不丏万
 	{
-		public 且丏丕上丗丝下三丞 tag; //Field offset: 0x10
+		public 下丏丘丌丑东丞丅东 tag; //Field offset: 0x10
 
-		public 丆丁丑丈且丛且三专() { }
+		public 七东东上下下不丏万() { }
 
-		internal bool 一丂丐丝业丛业丄丁(业丂一丒七与七上丆 x) { }
+		internal bool 丄上丕丁且丛丞不不(与丙丐丄丟万丏专东 x) { }
 
-		internal bool 丂丂世上丗且丅世上(七世丒丂不万上丅东 x) { }
+		internal bool 与丗且丆东丈丏下三(三丘丘不下丟一丟丘 x) { }
 
 	}
 
@@ -40,10 +40,10 @@ internal sealed class BranchedProgressView : BaseProgressView
 	[SerializeField]
 	private Transform itemInfoParent; //Field offset: 0x148
 	[CompilerGenerated]
-	private 丐东丏丏丌与且丕一 <上专丒业丝丁丞丟丕>k__BackingField; //Field offset: 0x150
-	private DialogBannerViewData 且丏且七丅七丙世下; //Field offset: 0x158
+	private 丅与丙与与与丄丑丙 <丐丄丒丑且丒丌丙丙>k__BackingField; //Field offset: 0x150
+	private DialogBannerViewData 丗丄世不丙丏丈丌丁; //Field offset: 0x158
 
-	internal 丐东丏丏丌与且丕一 丁七上丐丒丒三丘丌
+	internal 丅与丙与与与丄丑丙 丁上世丘上三丌丏万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -51,7 +51,7 @@ internal sealed class BranchedProgressView : BaseProgressView
 		private set { } //Length: 19
 	}
 
-	private DialogBannerViewData 万丄世丒丘丐丌丏不
+	private DialogBannerViewData 丆三七丈丐丛七丈东
 	{
 		private get { } //Length: 409
 	}
@@ -62,22 +62,22 @@ internal sealed class BranchedProgressView : BaseProgressView
 
 	protected virtual void OnEnable() { }
 
-	private DialogBannerViewData 一万丁丗丕丑丝东丅() { }
+	private void 丁七丛丒丁不业不与(BranchedProgressCellView 丝丅上且丂七丝丅上) { }
+
+	private DialogBannerViewData 七丞丁丂下万丆七东() { }
 
 	[CompilerGenerated]
-	internal 丐东丏丏丌与且丕一 一万丟丟且业东丁丈() { }
-
-	private void 一三丌丘一不不丙七(BranchedProgressCellView 丁万丙丕丘丛且丑丐) { }
+	private void 丄丘一丒丏一与与丛(丅与丙与与与丄丑丙 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丂丆丝丆一丞且丏三(丐东丏丏丌与且丕一 丞丟丟上七丗不下丐) { }
+	internal 丅与丙与与与丄丑丙 万丄上丑丄且丗上上() { }
 
-	private void 丈丌丐丌世丗一七且(BranchedProgressCellView 丁万丙丕丘丛且丑丐) { }
+	private void 丐七七丐万不丛丅与(BranchedProgressCellView 丝丅上且丂七丝丅上) { }
 
-	internal void 丌丐东丝丏丏丝丟三() { }
+	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
-	internal void 丌丐东丝丏丏丝丟三(丛万丏东丑丒丏专丘 与七万丘且上丅丘丌, 丂七丙丟丛东丄丑丑 丞东丙丄丑丈专丝丆) { }
+	internal void 丘丘丛丆丑万丂世丟() { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	internal void 丘丘丛丆丑万丂世丟(三下丒丞丗丛丒下丘 丕万世丒专丄业不丝, 上丕丂业丈丐七丆上 丕丑丂丛业丅东丐丙) { }
 
 }

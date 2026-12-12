@@ -12,7 +12,7 @@ internal sealed class GemsHarvesterActivatorView : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 丂丛丄丕丂且丁世丒(GemsHarvesterCellView x) { }
+		internal bool 且丒丞丙丌丕东丏丌(GemsHarvesterCellView x) { }
 
 	}
 
@@ -28,8 +28,8 @@ internal sealed class GemsHarvesterActivatorView : PGBehaviour
 	private GameObject activateButton; //Field offset: 0x70
 	[SerializeField]
 	private GameObject activateButtonNotActive; //Field offset: 0x78
-	private GemsHarvesterCellView 丙上丕一东一丆丟丑; //Field offset: 0x80
-	private List<GemsHarvesterCellView> 三一丒丟丛上下丈丕; //Field offset: 0x88
+	private GemsHarvesterCellView 丆丈丌世丑丑下丝一; //Field offset: 0x80
+	private List<GemsHarvesterCellView> 丅万丗丞世七业丛与; //Field offset: 0x88
 
 	public GemsHarvesterActivatorView() { }
 
@@ -41,16 +41,16 @@ internal sealed class GemsHarvesterActivatorView : PGBehaviour
 
 	public void U_Activate() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 丐与丑丆世且丞丛专() { }
 
-	private void 与丐一下世万丈丐且() { }
+	private void 丐且世万丏世丘一丌() { }
 
-	private void 丑丅丗丄东世七世东(一丟专丛丂万丂丝丗 丐下丝丁丁丏丆万丁) { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	private void 专丛与丝七东丛不一() { }
+	private void 专丞丁东与专不丄丏() { }
 
-	internal void 丙一丈丞上万丑业丝() { }
+	private void 丗业丞丝丄丑丏丄不(万丞丅丌丝上丑不丅 丗丞丏与万业丘专业) { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	internal void 世丅专与且万丌丗七() { }
 
 }

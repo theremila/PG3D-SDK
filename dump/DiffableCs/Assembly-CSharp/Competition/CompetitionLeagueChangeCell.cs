@@ -17,6 +17,6 @@ internal sealed class CompetitionLeagueChangeCell : PGBehaviour
 
 	public CompetitionLeagueChangeCell() { }
 
-	internal void 丙一丈丞上万丑业丝(RatingLeague 丏丅丕与丑三丏三丌, RatingLeague 丘丞丗一丝丁丈丛丌, int 丑丘丑上丝丒丝丐丏) { }
+	internal void 世丅专与且万丌丗七(RatingLeague 丒上七丘一丝丘丏丞, RatingLeague 丅丘丒业丟丂且七丆, int 丆丌专丘专丟丕丙不) { }
 
 }

@@ -4,7 +4,7 @@ public class ScaleForRatio : MonoBehaviour
 {
 	public Transform[] objectsForScale; //Field offset: 0x20
 	public float multipler; //Field offset: 0x28
-	private Vector3[] 且七丄丞不丞万万丄; //Field offset: 0x30
+	private Vector3[] 与丞丒丑且专丐下丝; //Field offset: 0x30
 
 	public ScaleForRatio() { }
 

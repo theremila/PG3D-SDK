@@ -15,29 +15,29 @@ public sealed class RentScreenController : PropertyInfoScreenController
 	public Action onEnterCoinsShopAdditionalAction; //Field offset: 0x88
 	public Action onExitCoinsShopAdditionalAction; //Field offset: 0x90
 	public Action<String> customEquipWearAction; //Field offset: 0x98
-	private string 丒丁丅且丌丆世下丕; //Field offset: 0xA0
-	private CategoryNames 丛丄丏丛丟丐不丞丐; //Field offset: 0xA8
+	private string 丑与丘东世三丂不丐; //Field offset: 0xA0
+	private CategoryNames 丗一专丁不丘下丞东; //Field offset: 0xA8
 
-	public string 丄上万丛丁丆丟丗丗
+	public string 上丛丂业丅丕丞丂丂
 	{
-		 set { } //Length: 3
+		 set { } //Length: 295
 	}
 
-	public string 丙丟与丙专丆丐丂业
+	public string 丏丆业三下七不丑丞
 	{
 		 set { } //Length: 203
 	}
 
-	public string 丟业丅丘业不丂丞丌
+	public string 丒七丌东不丒不上七
 	{
-		 set { } //Length: 295
+		 set { } //Length: 3
 	}
 
 	public RentScreenController() { }
 
 	private void Awake() { }
 
-	public void HandleRentButton(UIButton 丆丅专一丑世丕丞丟) { }
+	public void HandleRentButton(UIButton 丂业上丁七丆丐七且) { }
 
 	public void HandleViewButton() { }
 
@@ -45,14 +45,14 @@ public sealed class RentScreenController : PropertyInfoScreenController
 
 	private void OnDestroy() { }
 
-	public void set_Header(string 丞丟丟上七丗不下丐) { }
+	public void set_Header(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_ItemTag(string 丞丟丟上七丗不下丐) { }
+	public void set_ItemTag(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_RentFor(string 丞丟丟上七丗不下丐) { }
+	public void set_RentFor(string 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
-	internal static void 丘丄丕丅世丗一业丌(int 上丏丟丙丈丘不且丁) { }
+	internal static void 万上专不不丏丂丌且(int 丟丛丝与丕七丕丐三) { }
 
 }

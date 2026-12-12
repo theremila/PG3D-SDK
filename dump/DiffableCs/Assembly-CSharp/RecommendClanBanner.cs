@@ -3,7 +3,7 @@
 public class RecommendClanBanner : ClansSiegeConnectSceneBanner
 {
 	[CompilerGenerated]
-	private sealed class 丁丏专东丆丗专不三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丛丒丈下丙丕不一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class RecommendClanBanner : ClansSiegeConnectSceneBanner
 		}
 
 		[DebuggerHidden]
-		public 丁丏专东丆丗专不三(int <>1__state) { }
+		public 丕丛丒丈下丙丕不一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,7 +43,7 @@ public class RecommendClanBanner : ClansSiegeConnectSceneBanner
 
 	public RecommendClanBanner() { }
 
-	[IteratorStateMachine(typeof(丁丏专东丆丗专不三))]
+	[IteratorStateMachine(typeof(丕丛丒丈下丙丕不一))]
 	private IEnumerator CheckForClan() { }
 
 	private void OnEnable() { }

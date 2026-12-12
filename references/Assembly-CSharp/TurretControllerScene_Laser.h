@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"TurretControllerScene_Laser"sv, "field"sv, "gunFlashes"sv, "private GameObject[] gunFlashes; //Field offset: 0x2B8"sv, "[SerializeField]"sv, 13, 696},
     {"TurretControllerScene_Laser"sv, "field"sv, "rayName"sv, "private string rayName; //Field offset: 0x2C0"sv, "[SerializeField]"sv, 15, 704},
     {"TurretControllerScene_Laser"sv, "method"sv, "TurretControllerScene_Laser"sv, "public TurretControllerScene_Laser() { }"sv, ""sv, 17, -1},
-    {"TurretControllerScene_Laser"sv, "method"sv, "丟丗丁丒丑一丏丟不"sv, "protected virtual void 丟丗丁丒丑一丏丟不() { }"sv, ""sv, 19, -1},
+    {"TurretControllerScene_Laser"sv, "method"sv, "丝丁世丘世上七丙丑"sv, "protected virtual void 丝丁世丘世上七丙丑() { }"sv, ""sv, 19, -1},
 }};
 }

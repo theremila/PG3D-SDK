@@ -5,8 +5,8 @@ public class ClanLogoOnFlag : MonoBehaviour
 	public bool inRoom; //Field offset: 0x20
 	public GameObject flag; //Field offset: 0x28
 	public Renderer logo; //Field offset: 0x30
-	private string 下丐业丙丒丐丐且一; //Field offset: 0x38
-	private Texture2D 丂丘不丏丟丂世丘丕; //Field offset: 0x40
+	private string 丛与丝丏丝丟东东丘; //Field offset: 0x38
+	private Texture2D 且丗丄丏专丞三专丛; //Field offset: 0x40
 
 	public ClanLogoOnFlag() { }
 
@@ -14,6 +14,6 @@ public class ClanLogoOnFlag : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丛丛七丅丐丈世丁世(Texture 三丞万与丑不一丄上) { }
+	private void 专东专世丝丗世丛上(Texture 不丑丛丂丏丂一丁丐) { }
 
 }

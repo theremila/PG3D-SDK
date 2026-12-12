@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"HoleScript"sv, "field"sv, "liveTime"sv, "public float liveTime; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"HoleScript"sv, "field"sv, "maxliveTime"sv, "public float maxliveTime; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"HoleScript"sv, "field"sv, "isUseMine"sv, "public bool isUseMine; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"HoleScript"sv, "field"sv, "上万业丄业丝万丐丈"sv, "private Transform 上万业丄业丝万丐丈; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"HoleScript"sv, "field"sv, "丙业丝业专丂且与一"sv, "private Transform 丙业丝业专丂且与一; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"HoleScript"sv, "field"sv, "fireParticle"sv, "public ParticleSystem fireParticle; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"HoleScript"sv, "method"sv, "HoleScript"sv, "public HoleScript() { }"sv, ""sv, 11, -1},
     {"HoleScript"sv, "method"sv, "Init"sv, "public void Init() { }"sv, ""sv, 13, -1},
-    {"HoleScript"sv, "method"sv, "StartShowHole"sv, "public void StartShowHole(Vector3 丝不丗丙丏丌万丌丂, Quaternion 丒七丂专东丝丄丛与, bool 一东丙丙丛东上丝丗) { }"sv, ""sv, 15, -1},
+    {"HoleScript"sv, "method"sv, "StartShowHole"sv, "public void StartShowHole(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, bool 丏万不丙丕丈不丅三) { }"sv, ""sv, 15, -1},
     {"HoleScript"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},
 }};
 }

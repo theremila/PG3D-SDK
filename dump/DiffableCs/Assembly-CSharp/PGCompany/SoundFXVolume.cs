@@ -2,17 +2,17 @@ namespace PGCompany;
 
 public class SoundFXVolume : MonoBehaviour
 {
-	private static AudioMixerGroup 三丂万丘丞不丑与丐; //Field offset: 0x0
+	private static AudioMixerGroup 丞丂七丆下东丛丆一; //Field offset: 0x0
 	public AudioMixerGroup group; //Field offset: 0x20
-	private float 丏丐下丝丘东丕丆丒; //Field offset: 0x28
+	private float 丟丝丘丞丅丒丕丒丞; //Field offset: 0x28
 
 	public SoundFXVolume() { }
 
 	private void Awake() { }
 
-	public float GetDbValue(float 丒丌七且丂丝不不丗) { }
+	public float GetDbValue(float 上丌世丄东丕丂丆专) { }
 
-	public static void ProcessSoundFX(AudioSource 丂丌与丐七丙丏三世) { }
+	public static void ProcessSoundFX(AudioSource 万丛丛上丑业丟不丕) { }
 
 	public void Update() { }
 

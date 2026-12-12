@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/IosTouchButtonController.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "IosTouchButtonController"sv, "public class IosTouchButtonController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"IosTouchButtonController"sv, "field"sv, "专丈丘上上丑世七下"sv, "private UIToggle 专丈丘上上丑世七下; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"IosTouchButtonController"sv, "field"sv, "丅业丅丑丂丒丕下世"sv, "private UIToggle 丅业丅丑丂丒丕下世; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"IosTouchButtonController"sv, "method"sv, "IosTouchButtonController"sv, "public IosTouchButtonController() { }"sv, ""sv, 7, -1},
     {"IosTouchButtonController"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 9, -1},
     {"IosTouchButtonController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},

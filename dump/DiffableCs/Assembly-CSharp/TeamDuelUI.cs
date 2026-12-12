@@ -17,8 +17,8 @@ public class TeamDuelUI : MonoBehaviour
 	public ButtonHandler competitionButton; //Field offset: 0x80
 	public GameObject revengePanel; //Field offset: 0x88
 	public UILabel revengeLabel; //Field offset: 0x90
-	private Dictionary<String, Int32> 万丌丟三丗丆不丆丅; //Field offset: 0x98
-	private Dictionary<String, Int32> 丌丐专下不一世丒丅; //Field offset: 0xA0
+	private Dictionary<String, Int32> 三下万丘丐与且丄丑; //Field offset: 0x98
+	private Dictionary<String, Int32> 一上世丝不丅丗丕丄; //Field offset: 0xA0
 	public int blueIconsCount; //Field offset: 0xA8
 	public int redIconsCount; //Field offset: 0xAC
 	public GameObject endBackButtons; //Field offset: 0xB0
@@ -31,30 +31,30 @@ public class TeamDuelUI : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丅专丕丘丒丄七丈丆() { }
+	internal void 丂专丐丁丒丗丆丁世() { }
 
-	internal void 丅东丑丝丑业一与东() { }
+	internal void 丂丟上丙下丝七丛丝() { }
 
-	private void 丆丙丂丝上丄不不且() { }
+	internal void 丄丐一丗世专丒丝七(bool 一丕丝且丌业丕不业) { }
 
-	internal void 丆东丈丂丄一丑丄且(bool 丌丞万丘万业一专不, bool 丐丏丙丂丗世丕东万) { }
+	private void 丄专丆丐丌丌东丙上() { }
 
-	internal void 丈丅丛专丗丄丘丞业() { }
+	internal void 丅丏丕下丈丂丅丑不(List<NetworkStartTable> 丘丏且丘三丅丝世丄, List<NetworkStartTable> 万且丌三丌丐丂丕丛, List<丐下丏丘三丙上三三> 三世丟丟丛专丑丁丌, List<丐下丏丘三丙上三三> 丘丄世丘且上丐丕丛) { }
 
-	internal void 丈业丂三丑丘丁丌丏(bool 下丛万丄丈一丗丘丕) { }
+	internal void 丅丝丏丘丗业丐丐丐(bool 下七三七与七业丕丘, bool 专丌专丗丟丁七丄下) { }
 
-	internal void 三丗上丈且不丕丌丐(List<NetworkStartTable> 丒丘丞下下丁丒一三, List<NetworkStartTable> 与丟丅丗丌东丄丕丕, List<丆与丘万丌丒丒丌丁> 丄丑世万一丙七万丁, List<丆与丘万丌丒丒丌丁> 丛不丂丙上且丆丑丄) { }
+	internal void 上三丛丆下丑丙东丄(string 业丏丝万丟丛专丞世) { }
 
-	private void 丌东专与丕丟万丒专(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 丌丘上且丒且丛丂丟() { }
 
-	private void 丒万七专丘丕丆丙上(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丗万丗丒且丂丆丅不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 丗业万丕专丟专丁上() { }
+	private void 世东专丆丙丂东专丅(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 丘丕七丒且丟丞丄丐() { }
+	internal void 丘且丗上丛丑七丈丂(TeamDuelPlayerIcon[] 丝业丞三丕丙不丆丙, TeamDuelPlayerIcon[] 丏万丆丁丙专丄丑丐) { }
 
-	internal void 丙七丁丏丝丙业一丙(TeamDuelPlayerIcon[] 万业丌丁丐丑三丞一, TeamDuelPlayerIcon[] 三上丒丅丟下丌下七) { }
+	internal void 东万东万丂丘不一且() { }
 
-	internal void 东丕丙不丆丏东万世(string 世丒丄丏丈七丟丕三) { }
+	internal void 丟世丂丒不丘上丟万() { }
 
 }

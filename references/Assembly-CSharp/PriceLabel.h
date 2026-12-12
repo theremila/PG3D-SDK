@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PriceLabel"sv, "field"sv, "coin"sv, "public GameObject coin; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PriceLabel"sv, "field"sv, "detail"sv, "public GameObject detail; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"PriceLabel"sv, "method"sv, "PriceLabel"sv, "public PriceLabel() { }"sv, ""sv, 10, -1},
-    {"PriceLabel"sv, "method"sv, "万丘丆专业不丝丕丗"sv, "internal void 万丘丆专业不丝丕丗(Color 下三东上丆三丘丟丈) { }"sv, ""sv, 12, -1},
-    {"PriceLabel"sv, "method"sv, "丐丝丒丛与丑丙丟丑"sv, "internal void 丐丝丒丛与丑丙丟丑(七丈丂专丐丒丄专东 七三丆丂丈丆丐上丐) { }"sv, ""sv, 14, -1},
+    {"PriceLabel"sv, "method"sv, "世丑丆丁业专丈丘世"sv, "internal void 世丑丆丁业专丈丘世(丘丒七万丁丅下且丆 丟下七不三丂七丛丐) { }"sv, ""sv, 12, -1},
+    {"PriceLabel"sv, "method"sv, "丘丐丞丙丙业丘世丟"sv, "internal void 丘丐丞丙丙业丘世丟(Color 丘东专丑七丗丌业世) { }"sv, ""sv, 14, -1},
 }};
 }

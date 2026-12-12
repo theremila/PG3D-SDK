@@ -1,13 +1,13 @@
 namespace PGCompany;
 
-internal class InventoryItemInfoView : PGBehaviour, 丞业丐不丙丙丒丏东<丆东丛万七一丗与七>
+internal class InventoryItemInfoView : PGBehaviour, 丕世丆丐万丆三业丒<丟七世丄一世一丘上>
 {
-	internal bool 丟丟丒丏东业与丌三; //Field offset: 0x50
+	internal bool 东丟丄丆不东丂丏丞; //Field offset: 0x50
 	[CompilerGenerated]
-	private bool <丗不丟世丐丅与丆丆>k__BackingField; //Field offset: 0x51
+	private bool <三丈与丟丒不丈丏专>k__BackingField; //Field offset: 0x51
 	[CompilerGenerated]
-	private 丆东丛万七一丗与七 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x58
-	public List<专丗上丘丈丑东丁丛> propertyToShow; //Field offset: 0x60
+	private 丟七世丄一世一丘上 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x58
+	public List<丌丐丙丝与丈丛丕七> propertyToShow; //Field offset: 0x60
 	[SerializeField]
 	private PropertiesHideSHow _propertiesHideSHow; //Field offset: 0x68
 	[Header("default")]
@@ -77,15 +77,7 @@ internal class InventoryItemInfoView : PGBehaviour, 丞业丐不丙丙丒丏东<
 	[SerializeField]
 	private UILabel _trailsDescriptionLabel; //Field offset: 0x150
 
-	public private override 丆东丛万七一丗与七 与丐七与下丞丘丘丐
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	internal bool 丟丘下业不一业世万
+	internal bool 万七丝丄万丙七丗丗
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -93,36 +85,44 @@ internal class InventoryItemInfoView : PGBehaviour, 丞业丐不丙丙丒丏东<
 		internal set { } //Length: 4
 	}
 
+	public private override 丟七世丄一世一丘上 东三丕东丟万世专丆
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
 	public InventoryItemInfoView() { }
 
 	[CompilerGenerated]
-	public override 丆东丛万七一丗与七 get_Context() { }
+	public override 丟七世丄一世一丘上 get_Context() { }
 
-	public override void Setup(丆东丛万七一丗与七 丁与丆丞且丄七下与) { }
+	public override void Setup(丟七世丄一世一丘上 丁丝七丟丅丑丁丛丌) { }
 
-	private void 一下七丅丞丂丅与丒() { }
-
-	private void 一不专一丆丅丟丏丆() { }
+	private void 一专丟丝上世专业万() { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(丆东丛万七一丗与七 丞丟丟上七丗不下丐) { }
-
-	private void 丂下丄与丑丁丁丈业() { }
-
-	private void 上丒三不业丌一丙上() { }
+	private void 丁丘丈丝丐丗下七丕(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 不一丙丏万丑丞丆丟(bool 丞丟丟上七丗不下丐) { }
+	internal bool 七专丂三与丗丝丄与() { }
 
-	private void 丏下丙丈上丏七丌丑() { }
+	private void 丅上上丅丞丑上下下() { }
+
+	private void 丈丐丛丁丑东丗丘丕() { }
+
+	private void 三丙丛丁万下丗且丘() { }
+
+	private void 三东七丈上丆丛万丆() { }
 
 	[CompilerGenerated]
-	internal bool 丘业专丌丗丝东业且() { }
+	internal void 下且三丝丗业万东丒(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 丛七业东丈丛丕下丒() { }
+	private void 丌丄丙丄三丈上东七() { }
 
-	private void 丞不不东丁丘东上丏() { }
+	private void 丌丙丛且丟不丅丞与() { }
 
-	private void 丞丟丂与与不丙丝丅() { }
+	private void 不丝丄丒丄丙丒丈丁() { }
 
 }

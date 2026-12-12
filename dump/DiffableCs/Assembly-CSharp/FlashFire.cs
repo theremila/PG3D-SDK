@@ -3,7 +3,7 @@
 public class FlashFire : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下三丌万七丁一下丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丆丄丞万与万丒丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class FlashFire : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下三丌万七丁一下丈(int <>1__state) { }
+		public 丈丆丄丞万与万丒丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,7 +46,7 @@ public class FlashFire : MonoBehaviour
 
 	public GameObject gunFlashObj; //Field offset: 0x20
 	public float timeFireAction; //Field offset: 0x28
-	private float 丕不丈丏丏东丄上与; //Field offset: 0x2C
+	private float 丑丗万丐丂丙丑丁一; //Field offset: 0x2C
 	public WeaponSounds ws; //Field offset: 0x30
 
 	public FlashFire() { }
@@ -57,15 +57,15 @@ public class FlashFire : MonoBehaviour
 
 	public void StartGunFlash() { }
 
-	public void StartGunFlashDelayed(float 丄专丄世与与丆丏丙) { }
+	public void StartGunFlashDelayed(float 丘丗丙上且三丒丏丛) { }
 
-	public void StopGunFlash(bool 东丌丞丞世东业丟世 = false) { }
+	public void StopGunFlash(bool 丅万丁丁一不东丌丄 = false) { }
 
 	private void Update() { }
 
-	internal void 三专丅丈丙不丈三丆(Player_move_c 上丑三万丂丞专下丁) { }
+	internal void 丏丗丒万与三丑下丘(Player_move_c 丈上丟丁丟上东下丒) { }
 
-	[IteratorStateMachine(typeof(下三丌万七丁一下丈))]
-	internal IEnumerator 丐下三丅世丙丙一世(Player_move_c 上丑三万丂丞专下丁) { }
+	[IteratorStateMachine(typeof(丈丆丄丞万与万丒丂))]
+	internal IEnumerator 丙东专一世丛丙七丆(Player_move_c 丈上丟丁丟上东下丒) { }
 
 }

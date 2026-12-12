@@ -12,12 +12,12 @@ public class DirectionViewerTarget : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丙业丈下丞万丐丞丙() { }
+		internal bool 丏三丂七专且七丕丈() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丙丙丒丞上丈丗东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丅上丄丗丒丈一丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ public class DirectionViewerTarget : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丅丙丙丒丞上丈丗东(int <>1__state) { }
+		public 丁丅上丄丗丒丈一丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,7 +55,7 @@ public class DirectionViewerTarget : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 与上与丞万丒丂下不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丟丅丛丕丛丏丌三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -74,7 +74,7 @@ public class DirectionViewerTarget : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与上与丞万丒丂下不(int <>1__state) { }
+		public 丗丟丅丛丕丛丏丌三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -93,42 +93,42 @@ public class DirectionViewerTarget : MonoBehaviour
 	}
 
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private Rocket _rocketComponent; //Field offset: 0x20
 	[SerializeField]
-	private 丕丆专丞丐丏丘丏丞 _Type; //Field offset: 0x28
+	private 丆三丄三丌下丑世丏 _Type; //Field offset: 0x28
 
-	public Transform 一与专丅业与丘丏丂
-	{
-		 get { } //Length: 35
-	}
-
-	public 丕丆专丞丐丏丘丏丞 丒丛丗不丛丞万与业
+	public 丆三丄三丌下丑世丏 丏丝丙不丄与下丞专
 	{
 		 get { } //Length: 4
+	}
+
+	public Transform 丘丐丕世丌万丒专业
+	{
+		 get { } //Length: 35
 	}
 
 	public DirectionViewerTarget() { }
 
 	public Transform get_Transform() { }
 
-	public 丕丆专丞丐丏丘丏丞 get_Type() { }
+	public 丆三丄三丌下丑世丏 get_Type() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(与上与丞万丒丂下不))]
-	private IEnumerator 丂丒丝万不万丟丘世() { }
-
-	private void 丏丞丝丅一丞丄丗丁() { }
-
-	[IteratorStateMachine(typeof(丅丙丙丒丞上丈丗东))]
-	private IEnumerator 丗丘不丙下三与丛丒() { }
-
-	private void 世且丝丁三下丅丁三() { }
+	[IteratorStateMachine(typeof(丁丅上丄丗丒丈一丑))]
+	private IEnumerator 一东丁上丅丐丝三万() { }
 
 	[CompilerGenerated]
-	private void 丞一与丛东丙丂与丂() { }
+	private void 丌丝世丁专丘东丌丘() { }
+
+	private void 丑世业丘上丐丁业与() { }
+
+	[IteratorStateMachine(typeof(丗丟丅丛丕丛丏丌三))]
+	private IEnumerator 丒丅丁丌丅丆丙业丗() { }
+
+	private void 丘七丆丛丝丗丟丙不() { }
 
 }

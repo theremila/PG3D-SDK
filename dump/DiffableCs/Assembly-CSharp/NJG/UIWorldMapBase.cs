@@ -2,14 +2,14 @@ namespace NJG;
 
 public abstract class UIWorldMapBase : UIMapBase
 {
-	private static UIWorldMapBase 丐不丂丘丂丝丕丒丆; //Field offset: 0x0
+	private static UIWorldMapBase 丕丘丅且丙一万丞东; //Field offset: 0x0
 	public MapTextManager mapTextManager; //Field offset: 0x338
-	protected bool 丁丛丄万业丌丞丁丆; //Field offset: 0x340
+	protected bool 丈丏丕专业丅业丘丙; //Field offset: 0x340
 	public NJGMapItem destinationPoint; //Field offset: 0x348
 
-	public static UIWorldMapBase 七与丄丘七上专丂且
+	public static UIWorldMapBase 丟丝上且丙丘七丒三
 	{
-		 get { } //Length: 581
+		 get { } //Length: 454
 	}
 
 	protected UIWorldMapBase() { }
@@ -20,10 +20,10 @@ public abstract class UIWorldMapBase : UIMapBase
 
 	public void InitInst() { }
 
-	protected virtual void 不丙丒三丝万丅丁丘() { }
+	protected virtual void 丌丑丒丑丗丗万丘丏() { }
 
-	protected virtual void 与丙下丛丄丏丝丆三(NJGMapItem 世丅丐丆丘业丂丒丂) { }
+	protected virtual void 丘七丌丕丞丂且丌专() { }
 
-	protected virtual void 丝丂一世丛三丘丏万() { }
+	protected virtual void 丝且丝丟丌丄万丏丈(NJGMapItem 万丙且丕丑丛丕下下) { }
 
 }

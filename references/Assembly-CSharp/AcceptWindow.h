@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AcceptWindow.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "AcceptWindow"sv, "internal sealed class AcceptWindow : PGBehaviour"sv, ""sv, 3, -1},
-    {"AcceptWindow"sv, "class"sv, "与丄丅丑下七不丐丞"sv, "private sealed class 与丄丅丑下七不丐丞"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"AcceptWindow.与丄丅丑下七不丐丞"sv, "field"sv, "OnSucces"sv, "public Action OnSucces; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"AcceptWindow.与丄丅丑下七不丐丞"sv, "field"sv, "OnCancle"sv, "public Action OnCancle; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"AcceptWindow.与丄丅丑下七不丐丞"sv, "method"sv, "与丄丅丑下七不丐丞"sv, "public 与丄丅丑下七不丐丞() { }"sv, ""sv, 11, -1},
-    {"AcceptWindow.与丄丅丑下七不丐丞"sv, "method"sv, "一丂丐丝业丛业丄丁"sv, "internal void 一丂丐丝业丛业丄丁(object sender, EventArgs e) { }"sv, ""sv, 13, -1},
-    {"AcceptWindow.与丄丅丑下七不丐丞"sv, "method"sv, "世丐丘一七一丌丛丟"sv, "internal void 世丐丘一七一丌丛丟(object sender, EventArgs e) { }"sv, ""sv, 15, -1},
+    {"AcceptWindow"sv, "class"sv, "万不世丏业不丆丕上"sv, "private sealed class 万不世丏业不丆丕上"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"AcceptWindow.万不世丏业不丆丕上"sv, "field"sv, "OnSucces"sv, "public Action OnSucces; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"AcceptWindow.万不世丏业不丆丕上"sv, "field"sv, "OnCancle"sv, "public Action OnCancle; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"AcceptWindow.万不世丏业不丆丕上"sv, "method"sv, "万不世丏业不丆丕上"sv, "public 万不世丏业不丆丕上() { }"sv, ""sv, 11, -1},
+    {"AcceptWindow.万不世丏业不丆丕上"sv, "method"sv, "丁专七上丛不上丌万"sv, "internal void 丁专七上丛不上丌万(object sender, EventArgs e) { }"sv, ""sv, 13, -1},
+    {"AcceptWindow.万不世丏业不丆丕上"sv, "method"sv, "与丗且丆东丈丏下三"sv, "internal void 与丗且丆东丈丏下三(object sender, EventArgs e) { }"sv, ""sv, 15, -1},
     {"AcceptWindow"sv, "field"sv, "labelForText"sv, "private UILabel labelForText; //Field offset: 0x50"sv, "[SerializeField]"sv, 20, 80},
     {"AcceptWindow"sv, "field"sv, "buttonAcceptLabel"sv, "private UILabel buttonAcceptLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 22, 88},
     {"AcceptWindow"sv, "field"sv, "acceptButton"sv, "private ButtonHandler acceptButton; //Field offset: 0x60"sv, "[SerializeField]"sv, 24, 96},
@@ -23,11 +23,11 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"AcceptWindow"sv, "field"sv, "installBundleKey"sv, "public string installBundleKey; //Field offset: 0x78"sv, ""sv, 28, 120},
     {"AcceptWindow"sv, "field"sv, "btnInstallBundleKey"sv, "public string btnInstallBundleKey; //Field offset: 0x80"sv, ""sv, 29, 128},
     {"AcceptWindow"sv, "field"sv, "btnInstallSeasonKey"sv, "public string btnInstallSeasonKey; //Field offset: 0x88"sv, ""sv, 30, 136},
-    {"AcceptWindow"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x90"sv, ""sv, 31, 144},
+    {"AcceptWindow"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x90"sv, ""sv, 31, 144},
     {"AcceptWindow"sv, "method"sv, "AcceptWindow"sv, "public AcceptWindow() { }"sv, ""sv, 33, -1},
     {"AcceptWindow"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 35, -1},
     {"AcceptWindow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 37, -1},
-    {"AcceptWindow"sv, "method"sv, "Setup"sv, "public void Setup(bool 丟上万三丟丆丏专丙, Action 丁丟且丒丁专上世三, Action 丝丁丑丒业丛且七万) { }"sv, ""sv, 39, -1},
+    {"AcceptWindow"sv, "method"sv, "Setup"sv, "public void Setup(bool 丑丈丏丑丛丐丕且三, Action 专不七万丞不专且一, Action 丘七丑丄丙一不丏丑) { }"sv, ""sv, 39, -1},
     {"AcceptWindow"sv, "method"sv, "U_BackRequest"sv, "public void U_BackRequest() { }"sv, ""sv, 41, -1},
 }};
 }

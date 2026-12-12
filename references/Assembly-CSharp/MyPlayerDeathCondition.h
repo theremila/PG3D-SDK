@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/MyPlayerDeathConditi
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "MyPlayerDeathCondition"sv, "internal sealed class MyPlayerDeathCondition : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"MyPlayerDeathCondition"sv, "method"sv, "MyPlayerDeathCondition"sv, "public MyPlayerDeathCondition() { }"sv, ""sv, 6, -1},
-    {"MyPlayerDeathCondition"sv, "method"sv, "三丄丐下丑丒三业丂"sv, "private void 三丄丐下丑丒三业丂() { }"sv, ""sv, 8, -1},
-    {"MyPlayerDeathCondition"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal virtual void 不丆与丅丟丑七下丝(Object[] 一万丒下丑丕丗丙丙) { }"sv, ""sv, 10, -1},
-    {"MyPlayerDeathCondition"sv, "method"sv, "且不丆丒丑一丑下丞"sv, "internal virtual void 且不丆丒丑一丑下丞() { }"sv, ""sv, 12, -1},
-    {"MyPlayerDeathCondition"sv, "method"sv, "丘且专与丑丐丗业丏"sv, "internal virtual void 丘且专与丑丐丗业丏() { }"sv, ""sv, 14, -1},
+    {"MyPlayerDeathCondition"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }"sv, ""sv, 8, -1},
+    {"MyPlayerDeathCondition"sv, "method"sv, "三上三丛丂丛丂专丟"sv, "private void 三上三丛丂丛丂专丟() { }"sv, ""sv, 10, -1},
+    {"MyPlayerDeathCondition"sv, "method"sv, "三丛丑丈丘世专丈下"sv, "internal virtual void 三丛丑丈丘世专丈下() { }"sv, ""sv, 12, -1},
+    {"MyPlayerDeathCondition"sv, "method"sv, "丝丝丙万一丏丛丁世"sv, "internal virtual void 丝丝丙万一丏丛丁世() { }"sv, ""sv, 14, -1},
 }};
 }

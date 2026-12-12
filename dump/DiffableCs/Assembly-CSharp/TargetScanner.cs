@@ -3,7 +3,7 @@
 public class TargetScanner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙丆丈丈且丁丙丌丈 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丈丗上与下万丞丅 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -27,7 +27,7 @@ public class TargetScanner : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丆丈丈且丁丙丌丈(int <>1__state) { }
+		public 丗丈丗上与下万丞丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,23 +49,23 @@ public class TargetScanner : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
 	public float DetectRadius; //Field offset: 0x20
 	public Transform LookPoint; //Field offset: 0x28
 	public bool SkipCheckVisible; //Field offset: 0x30
-	[七世与丄专丌丁七东]
-	internal GameObject 上丟丐且丛丕不丁东; //Field offset: 0x38
+	[丐丂丅东东丂丂丄丆]
+	internal GameObject 丙丒丒丗与万且万丌; //Field offset: 0x38
 	[Range(0, 2)]
 	public float UpdateFrequency; //Field offset: 0x40
 
 	public TargetScanner() { }
 
-	internal void 下丗丆丙丟丐与三丏() { }
+	internal void 一一丝三丁丞东七丟() { }
 
-	[IteratorStateMachine(typeof(丙丆丈丈且丁丙丌丈))]
-	private IEnumerable 世丅丐丒一上三丑下() { }
+	[IteratorStateMachine(typeof(丗丈丗上与下万丞丅))]
+	private IEnumerable 万丛丌丕一且丗丑一() { }
 
 }

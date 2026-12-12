@@ -3,18 +3,18 @@ namespace Rilisoft;
 internal abstract class LobbyItemEffectPerInterval : LobbyItemEffectHandler
 {
 	[CompilerGenerated]
-	private sealed class 下丅不业丆不丕丑丌
+	private sealed class 不丞丆丗丞丒丂专丟
 	{
 		public string rewardedItemId; //Field offset: 0x10
 
-		public 下丅不业丆不丕丑丌() { }
+		public 不丞丆丗丞丒丂专丟() { }
 
-		internal void 丈丛世不业与一一业(丘三且丁丈丅一东世 _) { }
+		internal void 丕丝丗三丕丐专丂世(上世与与丅丝世丞丛 _) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丞丆东丏丈丏丝丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘不丙丄丑丌丟上丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -34,7 +34,7 @@ internal abstract class LobbyItemEffectPerInterval : LobbyItemEffectHandler
 		}
 
 		[DebuggerHidden]
-		public 丗丞丆东丏丈丏丝丕(int <>1__state) { }
+		public 丘不丙丄丑丌丟上丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -52,10 +52,10 @@ internal abstract class LobbyItemEffectPerInterval : LobbyItemEffectHandler
 
 	}
 
-	internal static readonly 丄丝上与专不万丘丙 丄东丗丑丗七丌专三; //Field offset: 0x0
-	private Coroutine 丆丅三丒丙万丝东丂; //Field offset: 0x30
+	internal static readonly 丄与三丈三丟下丟丞 七丒丑丝丌丒丕一业; //Field offset: 0x0
+	private Coroutine 业丕丟七三不丅丛丘; //Field offset: 0x30
 
-	protected abstract 业丐丙一丏一丝丌东 丙七丛丗丙世丘世丙
+	protected abstract 丟与丌丘与丑丐丒丞 丐丗专东七且丈三丝
 	{
 		 get { } //Length: 0
 	}
@@ -68,15 +68,15 @@ internal abstract class LobbyItemEffectPerInterval : LobbyItemEffectHandler
 
 	public virtual void Remove() { }
 
-	protected abstract bool 上丞世丏丌丑丏丞且(int 世丐与三且丘丄且下) { }
+	protected abstract bool 七下丘专丐丕上丒上(int 丄上丄丄三丛丕三丗) { }
 
-	[IteratorStateMachine(typeof(丗丞丆东丏丈丏丝丕))]
-	private IEnumerator 丏东丏万丞不世丝东() { }
+	[IteratorStateMachine(typeof(丘不丙丄丑丌丟上丂))]
+	private IEnumerator 丅万丞丂东七与丂丌() { }
 
-	protected abstract 业丐丙一丏一丝丌东 丐业东一不丘世丁丝() { }
+	internal void 丆丂业丈丑丌不丗一() { }
 
-	internal void 丘丙丄丘不丒丆丄丐() { }
+	protected abstract 丟与丌丘与丑丐丒丞 三丘东丛与丁三不丕() { }
 
-	protected virtual void 丙一丈丞上万丑业丝() { }
+	protected virtual void 世丅专与且万丌丗七() { }
 
 }

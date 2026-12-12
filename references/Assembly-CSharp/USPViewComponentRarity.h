@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"USPViewComponentRarity"sv, "field"sv, "body"sv, "private GameObject body; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"USPViewComponentRarity"sv, "field"sv, "firstItemRarityLabel"sv, "private UILabel firstItemRarityLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"USPViewComponentRarity"sv, "method"sv, "USPViewComponentRarity"sv, "public USPViewComponentRarity() { }"sv, ""sv, 10, -1},
-    {"USPViewComponentRarity"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 12, -1},
+    {"USPViewComponentRarity"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 12, -1},
 }};
 }

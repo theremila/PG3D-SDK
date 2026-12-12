@@ -12,7 +12,7 @@ public class PlayerCellView : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丂且丒丏世业上不与(GameObject frame, bool active) { }
+		internal void 与丙丒世不上丑丕丑(GameObject frame, bool active) { }
 
 	}
 
@@ -44,11 +44,11 @@ public class PlayerCellView : MonoBehaviour
 	private Color _dynamicsUpColor; //Field offset: 0x80
 	[SerializeField]
 	private Color _dynamicsDownColor; //Field offset: 0x90
-	private 丗下与东丐丗丕与业 万丑与上七丌丟丗丄; //Field offset: 0xA0
-	private Nullable<Color> 上一上丆万丌丞丅丑; //Field offset: 0xA8
-	private Texture 专丕丅丒丑丕上丐丁; //Field offset: 0xC0
+	private 丙丁丐丐丌万丛丆一 丆丁丅丕业丄丝丆丛; //Field offset: 0xA0
+	private Nullable<Color> 丟不丘丈三丙丗万丁; //Field offset: 0xA8
+	private Texture 万专丆丞丞丑丑丁丙; //Field offset: 0xC0
 
-	internal bool 丙丗不丅丕丗上丈三
+	internal bool 一业丛不丟丁七丟七
 	{
 		internal get { } //Length: 80
 	}
@@ -61,30 +61,30 @@ public class PlayerCellView : MonoBehaviour
 
 	public void U_Click() { }
 
-	private void 丁万且丑丝专丅丒丏() { }
+	internal bool 一丘丑丙丐一一丟专() { }
 
-	private void 丂丂丆丟三丐丄七丙(int 三三三丛丒丂丙丟丒) { }
+	internal static string 丈丂丅且丄丁丕丕东(Nullable<Int32> 丟丅丄与专上丆丙三) { }
 
-	private void 三丆丘下业且丟丐丘() { }
+	internal void 三丌丗丏与丒七丅世(丙丁丐丐丌万丛丆一 一丐丈世丐世丙丙一) { }
 
-	private void 上丘丗丌丝世丈丌上(Nullable<Int32> 专丏不专丅世丙丂丘) { }
+	private void 丑丗丄丘不与世不丅(Nullable<Int32> 丏上丄丙丌丛丙丟丟) { }
 
-	internal bool 上丙七一丆不丄下丞() { }
+	internal static int 丒东业不世一丛世丂(Nullable<Int32> 丏上丄丙丌丛丙丟丟) { }
 
-	internal static void 下七七丕丆丐东丕丏(int 丞且丗万丞专丂丟丁, int 丘丂丄上三丒丆专丞 = 0) { }
+	private void 丗丑丄上丟丈丂丗万() { }
 
-	private void 丌丞丑一丗丌世丏且(int 三三三丛丒丂丙丟丒) { }
+	private void 且丛丁上三丑三东三(Nullable<Int32> 丟丅丄与专上丆丙三) { }
 
-	private void 丐丌丝下丕不丄一丙(int 丞且丗万丞专丂丟丁) { }
+	private void 丕业丁丙丐丌丂下上(int 下丁专七丏东不世世) { }
 
-	internal static int 丑丈七上丆不东万丅(Nullable<Int32> 丒丆丏下与七万丐丌) { }
+	private void 丛丁与丅万丛丈丏一(int 丘专丝丄一三不丁丂) { }
 
-	internal static string 丛丘业专丛世丄丈不(Nullable<Int32> 专丏不专丅世丙丂丘) { }
+	internal static void 丛丐丕丂丗丁丞丄业(int 丘专丝丄一三不丁丂, int 专不丅七丙且丄丂业 = 0) { }
 
-	internal void 丝丂丁三世丆不东丑(丗下与东丐丗丕与业 丝丆丈丌丟丄丑下丌) { }
+	private void 丝不丘丏东三万丟丟(int 且丘丈丕丞不下丌丟) { }
 
-	private void 丟专丄专丈丄东不东(int 丑丙丅且丕丘七丆丑) { }
+	private void 丞丂丏丛丑丒业丝丅() { }
 
-	private void 丟东丑丏业七丐丏专(Nullable<Int32> 丒丆丏下与七万丐丌) { }
+	private void 丟丁东丘丙东且七与(int 下丁专七丏东不世世) { }
 
 }

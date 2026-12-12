@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"TaskUIImposterModeRefuelEngine"sv, "field"sv, "audioSource"sv, "public AudioSource audioSource; //Field offset: 0xA8"sv, ""sv, 12, 168},
     {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "TaskUIImposterModeRefuelEngine"sv, "public TaskUIImposterModeRefuelEngine() { }"sv, ""sv, 14, -1},
     {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "丏丕上专丐丂丗丛七"sv, "protected virtual void 丏丕上专丐丂丗丛七() { }"sv, ""sv, 18, -1},
-    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "丕丌丏上丘不下丈七"sv, "protected virtual void 丕丌丏上丘不下丈七(bool 丅丅丏丟七丐下丘丘) { }"sv, ""sv, 20, -1},
-    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "丕丙七万丛业丑万万"sv, "protected virtual void 丕丙七万丛业丑万万() { }"sv, ""sv, 22, -1},
+    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "丈丕丆丏丁丈丛丕丈"sv, "protected virtual void 丈丕丆丏丁丈丛丕丈() { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "三七七上丁与一且东"sv, "protected virtual void 三七七上丁与一且东() { }"sv, ""sv, 20, -1},
+    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "专丘专下下下业世丁"sv, "protected virtual void 专丘专下下下业世丁(bool 丁丟丗丏丑丙七丑不) { }"sv, ""sv, 22, -1},
 }};
 }

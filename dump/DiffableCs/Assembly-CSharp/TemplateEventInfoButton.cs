@@ -3,12 +3,12 @@
 internal sealed class TemplateEventInfoButton : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<TemplateEventInfoButton> 丌业丙东丝三七万丂; //Field offset: 0x0
+	private static Action<TemplateEventInfoButton> 丙不丝世丅三丞上下; //Field offset: 0x0
 	[SerializeField]
 	private GuiApplyersGroup guiApplyersGroup; //Field offset: 0x50
-	private 丛万丏东丑丒丏专丘 丛业专与一丕丌丙与; //Field offset: 0x58
+	private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x58
 
-	internal static event Action<TemplateEventInfoButton> 丌业丙东丝三七万丂
+	internal static event Action<TemplateEventInfoButton> 丙不丝世丅三丞上下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -16,7 +16,7 @@ internal sealed class TemplateEventInfoButton : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal 丛万丏东丑丒丏专丘 丌且不丄丘丌不下上
+	internal 三下丒丞丗丛丒下丘 丏丌下丆专世上丕业
 	{
 		internal get { } //Length: 5
 	}
@@ -25,14 +25,14 @@ internal sealed class TemplateEventInfoButton : PGBehaviour
 
 	public void U_ButtonPressed() { }
 
-	internal 丛万丏东丑丒丏专丘 丗丅丑丏七专业业丆() { }
-
-	internal void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三) { }
+	[CompilerGenerated]
+	internal static void 不丑上丕三丙专世丌(Action<TemplateEventInfoButton> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丙丄丝丄丘丄丑丌万(Action<TemplateEventInfoButton> 丞丟丟上七丗不下丐) { }
+	internal static void 与丝业世丘丒丄且丗(Action<TemplateEventInfoButton> 丞丟丙丅下万丒丙七) { }
 
-	[CompilerGenerated]
-	internal static void 丞丗东丒世七与丈丞(Action<TemplateEventInfoButton> 丞丟丟上七丗不下丐) { }
+	internal 三下丒丞丗丛丒下丘 丗不丐不丝与上专丙() { }
+
+	internal void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
 
 }

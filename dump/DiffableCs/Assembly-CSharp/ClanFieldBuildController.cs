@@ -3,29 +3,21 @@
 internal class ClanFieldBuildController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<Int32> 丅丑一且三丈万三丘; //Field offset: 0x0
+	private static Action<Int32> 丟七丌与丄丙三丌且; //Field offset: 0x0
 	[CompilerGenerated]
-	private static ClanFieldBuildController <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x8
-	internal static float 东与丙专与丈下丏下; //Field offset: 0x10
-	private bool 丈丏东丄专丅丐七丑; //Field offset: 0x20
+	private static ClanFieldBuildController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x8
+	internal static float 丘万丗世上丄丆不三; //Field offset: 0x10
+	private bool 丝业业丁与万上不丞; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 上不业丐与世丛丑丗; //Field offset: 0x28
-	internal Dictionary<GameObject, PlaceableItemSettings> 丏与与与不丐丂丐丅; //Field offset: 0x30
-	private 丁丕三丟业丟七专不 丄不丌丌上业万丏三; //Field offset: 0x38
+	private Action 丄丕专下丏丁七丙丙; //Field offset: 0x28
+	internal Dictionary<GameObject, PlaceableItemSettings> 万丆丝东与东不万丗; //Field offset: 0x30
+	private 丑丑丗丂丝丗丕三专 世业丄丏丈上世丗丛; //Field offset: 0x38
 	[SerializeField]
 	private SquareField _field; //Field offset: 0x40
 	[SerializeField]
 	private SquareFieldTouch _fieldTouch; //Field offset: 0x48
 
-	internal static event Action<Int32> 丅丑一且三丈万三丘
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 257
-		[CompilerGenerated]
-		internal remove { } //Length: 257
-	}
-
-	internal event Action 上不业丐与世丛丑丗
+	internal event Action 丄丕专下丏丁七丙丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -33,29 +25,36 @@ internal class ClanFieldBuildController : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 丞丆丝与丆丑下与业 七丏丆丌丈丝丁丟七
+	internal static event Action<Int32> 丟七丌与丄丙三丌且
 	{
-		internal get { } //Length: 64
+		[CompilerGenerated]
+		internal add { } //Length: 257
+		[CompilerGenerated]
+		internal remove { } //Length: 257
 	}
 
-	internal SquareField 丈丗下丟丗东丙丈专
-	{
-		internal get { } //Length: 5
-	}
-
-	public int 不丙丙丝且万丝专与
-	{
-		 get { } //Length: 100
-		 set { } //Length: 3
-	}
-
-	internal int 与丑丅丞丅七丞丏丄
+	internal int 丆丄东丟丗不下东丅
 	{
 		internal get { } //Length: 11
 		internal set { } //Length: 187
 	}
 
-	internal static ClanFieldBuildController 丒丘丆丒丟丕万东东
+	internal SquareField 丈下丟下丝丝丑丛丘
+	{
+		internal get { } //Length: 5
+	}
+
+	internal GameObject 丈且上丈丈丆丐三七
+	{
+		internal get { } //Length: 27
+	}
+
+	internal SquareFieldTouch 与七上丝丄丙丁且与
+	{
+		internal get { } //Length: 5
+	}
+
+	internal static ClanFieldBuildController 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -63,19 +62,20 @@ internal class ClanFieldBuildController : MonoBehaviour
 		private set { } //Length: 110
 	}
 
-	public int 丗丏丄丄丂丐不一丝
+	public int 丑丝丙丞上丝专丛业
+	{
+		 get { } //Length: 100
+		 set { } //Length: 3
+	}
+
+	internal 丁丗七丛丑万三丙三 东丏东丈丌丏一丆丆
+	{
+		internal get { } //Length: 64
+	}
+
+	public int 丟与丗丂丌与丙丒丘
 	{
 		 get { } //Length: 134
-	}
-
-	internal GameObject 丘丙丒三丒三丒丏丌
-	{
-		internal get { } //Length: 27
-	}
-
-	internal SquareFieldTouch 业专上一丑丙丆丑丒
-	{
-		internal get { } //Length: 5
 	}
 
 	private static ClanFieldBuildController() { }
@@ -94,7 +94,7 @@ internal class ClanFieldBuildController : MonoBehaviour
 
 	public void ReplaceBySelectedItem() { }
 
-	public void set_MaxBuildEnergy(int 丞丟丟上七丗不下丐) { }
+	public void set_MaxBuildEnergy(int 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
@@ -104,74 +104,74 @@ internal class ClanFieldBuildController : MonoBehaviour
 
 	public void U_SaveObjects() { }
 
-	internal void 一一上丕丘东上三专() { }
+	internal 丁丗七丛丑万三丙三 丁丄不丈七丐东丟三() { }
 
-	internal void 一与七下专丟七丆下() { }
+	internal void 丁丄丝专且东丅世丄() { }
 
-	[CompilerGenerated]
-	internal void 一丕且丈专专下丆世(Action 丞丟丟上七丗不下丐) { }
+	internal int 丂丏七丌丞与丁丗业(PlaceableItemSettings 丘上世丟万且丙丝万) { }
 
-	internal void 丂丒丌丑丆丟丒七世() { }
+	internal void 丂丒且七丏丂丒丅丆() { }
 
-	private void 丆东丟丄丐丒丄世七() { }
+	internal void 七丞丛丄且世上一与() { }
 
-	private void 丈且丝七世专丌丙与(GameObject 上世丅业丕东丌不与) { }
+	internal int 丆丏丘丑上丙世丌东() { }
 
-	internal void 上丆万七七丗丛与下() { }
+	internal void 丆专三丕丟丙丄专丗(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	internal int 下上丅丈上丙世一丆(PlaceableItemSettings 丂三上丅丛丁丂且丏) { }
+	internal int 万丝业丞万丘丑丄丗(PlaceableItemSettings 丘上世丟万且丙丝万) { }
 
-	internal void 下且业丄丒丁不丒丐(int 丞丟丟上七丗不下丐) { }
+	internal void 丈与一下丝且与丛上() { }
 
-	[CompilerGenerated]
-	internal static void 丌丕丄一丟丄丒丄丏(Action<Int32> 丞丟丟上七丗不下丐) { }
+	private void 丈丒业丕丕丟丈专专() { }
 
-	internal void 不丄丕丙与丟丒专丒() { }
+	private void 三且丆丝一东丂丛不(GameObject 丂三下丗丝且与丝且) { }
 
-	internal static int 与丏不丐丝丅丗世丈(PlaceableItemSettings 丂三上丅丛丁丂且丏, int 且丌丑丟丟一世不丙) { }
+	internal int 三丘丘丏上七丁丟且(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	internal void 丏丘三丆丄三与丗丞(PlaceableItemSettings 丏丆业业丘东下三丁) { }
-
-	internal 丞丆丝与丆丑下与业 丐与丅专一专万专丟() { }
-
-	internal void 丐丟丘三丟丈丐丌下() { }
+	internal GameObject 丌七丁丁专丗丆一丅() { }
 
 	[CompilerGenerated]
-	internal static ClanFieldBuildController 丑下与丕一丈丅丁丛() { }
-
-	internal SquareField 丑丘丝丒丒丅丝丟丑() { }
-
-	internal bool 丑东丅业一上丅丑上(GameObject 东丞丞丛世丞不丑丌) { }
-
-	internal void 丒不三丞七且丛丑丒() { }
-
-	internal int 丒东三专丌丙丗丒丒() { }
-
-	internal void 专七丆业丑业丒上丞() { }
+	internal static ClanFieldBuildController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(ClanFieldBuildController 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(ClanFieldBuildController 丞丟丙丅下万丒丙七) { }
 
-	internal void 丗丟不一上丙丑丒上() { }
+	private void 丏不不不七下丗丁丗(int 丝下丏丕丆丂万丑上) { }
 
-	internal GameObject 丕世上丈丝一丈丕丗() { }
+	internal void 丏世三东丄丙七丁万() { }
 
-	private void 世丒丅七上丆丞丌丆() { }
-
-	[CompilerGenerated]
-	internal static void 丘下丄丒丒丐专与东(Action<Int32> 丞丟丟上七丗不下丐) { }
-
-	internal int 丙丏丕丈丐丅七世一(PlaceableItemSettings 丏丆业业丘东下三丁) { }
-
-	internal static float 东业丙与七东不丏丒(PlaceableItemSettings 丂三上丅丛丁丂且丏, int 且丌丑丟丟一世不丙) { }
-
-	private void 东丛丐上丌丘丞且专(int 专丗丘一丏丈丌东丌) { }
-
-	internal int 丝丄且一不丆万丌丈(PlaceableItemSettings 丂三上丅丛丁丂且丏) { }
-
-	internal SquareFieldTouch 丝万不丞世丏一万专() { }
+	internal void 丑不丟万丐上丕七业() { }
 
 	[CompilerGenerated]
-	internal void 丞丒丌丛丞专丏丄丟(Action 丞丟丟上七丗不下丐) { }
+	internal void 丒丈丕丛丄丒丌专丆(Action 丞丟丙丅下万丒丙七) { }
+
+	internal static int 专三丂丌丙丟业万丄(PlaceableItemSettings 丘上世丟万且丙丝万, int 丗丟世下不不丂丄丁) { }
+
+	private void 丗业丟丝丗丏与丝丄() { }
+
+	internal void 且丒丈万丁七丂一丞() { }
+
+	internal bool 且丞丟与下万丏丆丂(GameObject 业丘下丅一一丞丄丆) { }
+
+	internal void 丕且业丏下丘丘不丈() { }
+
+	internal SquareFieldTouch 丕丙丂与丒专丄丄一() { }
+
+	internal static float 丘丐专七丒业一上一(PlaceableItemSettings 丘上世丟万且丙丝万, int 丗丟世下不不丂丄丁) { }
+
+	internal void 丘业下丏丕且丌且丟(int 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 丘丞丗下丆丅且万丙(Action 丞丟丙丅下万丒丙七) { }
+
+	internal SquareField 业上三丈三与丛不丈() { }
+
+	[CompilerGenerated]
+	internal static void 丞七丙下丛丑世丅丟(Action<Int32> 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal static void 丟不丁丟业三丘世丂(Action<Int32> 丞丟丙丅下万丒丙七) { }
+
+	internal void 丟丐且丒丗丄丈上三() { }
 
 }

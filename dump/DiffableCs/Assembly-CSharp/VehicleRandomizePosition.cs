@@ -11,6 +11,6 @@ public class VehicleRandomizePosition : MonoBehaviour
 
 	private void Update() { }
 
-	private void 上专丁丈世丁丐丏东() { }
+	private void 丂丗丆世东三七专丟() { }
 
 }

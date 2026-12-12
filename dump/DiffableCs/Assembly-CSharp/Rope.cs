@@ -20,7 +20,7 @@ public class Rope : MonoBehaviour
 	public bool useProjection; //Field offset: 0x50
 	public float projectionDistance; //Field offset: 0x54
 	public float projectionAngle; //Field offset: 0x58
-	private LineRenderer 一下丗丁下东与丌下; //Field offset: 0x60
+	private LineRenderer 丆丘世丄丘一丆丝七; //Field offset: 0x60
 
 	public Rope() { }
 
@@ -30,18 +30,18 @@ public class Rope : MonoBehaviour
 
 	public void CollectImmediateChildren() { }
 
-	public void Init(List<Transform> 丅且与上丕丘丆三丅, Material 丛丗一丝丝丞三世上) { }
+	public void Init(List<Transform> 丝东三万丂丅丒丞丙, Material 丞上丒丏丆上丟丂丟) { }
 
 	private void LateUpdate() { }
 
 	private void OnValidate() { }
 
-	private ConfigurableJoint 丅丐业丞丅丗一世万(Transform 丟不丐三且丒且丙丕, Rigidbody 世下万丌下丗世丞丝) { }
+	private void 万丝丁万上丝丗丟东(bool 七且业上不七一丆丕) { }
 
-	private void 丅丘丞三丏业丁丛七(bool 万专丛丞丈丟丗上且) { }
+	private void 三上丝丈丝丝万丌丗(ConfigurableJoint 丕下丂不丑丘丏丈万, Rigidbody 丕丒丞业丒丄丛丐丑) { }
 
-	private void 与丑世丈丑丘丟丌丙(ConfigurableJoint 丁与丛丈丈三丟丕一, Rigidbody 世下万丌下丗世丞丝) { }
+	private ConfigurableJoint 与丝万丏上三丄丑且(Transform 上丅丟丂丌东丛下丝, Rigidbody 丕丒丞业丒丄丛丐丑) { }
 
-	private void 世丄业丈丆丒丆三丐() { }
+	private void 且丝丌丁丗丘专世丘() { }
 
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/ClanTankEnginePoint.
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "ClanTankEnginePoint"sv, "public class ClanTankEnginePoint : ClanTankPlaceableItemPoint"sv, ""sv, 3, -1},
     {"ClanTankEnginePoint"sv, "method"sv, "ClanTankEnginePoint"sv, "public ClanTankEnginePoint() { }"sv, ""sv, 6, -1},
-    {"ClanTankEnginePoint"sv, "method"sv, "Init"sv, "public virtual void Init(ClanTankBuildBase 丟丅丕专东专丝丈一, int 丏丂丕丙丗世丂业丛) { }"sv, ""sv, 8, -1},
-    {"ClanTankEnginePoint"sv, "method"sv, "Setup"sv, "public virtual bool Setup(PlaceableItemSettings 丏丆业业丘东下三丁) { }"sv, ""sv, 10, -1},
+    {"ClanTankEnginePoint"sv, "method"sv, "Init"sv, "public virtual void Init(ClanTankBuildBase 三东丈丆丌丏专与丂, int 业丂一丛丈不且业丈) { }"sv, ""sv, 8, -1},
+    {"ClanTankEnginePoint"sv, "method"sv, "Setup"sv, "public virtual bool Setup(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }"sv, ""sv, 10, -1},
 }};
 }

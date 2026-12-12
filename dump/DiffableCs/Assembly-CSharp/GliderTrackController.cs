@@ -2,7 +2,7 @@
 
 public class GliderTrackController : MonoBehaviour
 {
-	internal static GliderTrackController 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static GliderTrackController 上业三三专丝世业世; //Field offset: 0x0
 	public static float trackWidth; //Field offset: 0x8
 	public static float trackMinHeight; //Field offset: 0xC
 	public static float trackMaxHeight; //Field offset: 0x10
@@ -15,32 +15,32 @@ public class GliderTrackController : MonoBehaviour
 	public GliderTrackPart[] startParts; //Field offset: 0x30
 	public GliderTrackPart[] parts; //Field offset: 0x38
 	public Transform startTrackPoint; //Field offset: 0x40
-	private List<GliderTrackPart>[] 不业丗万上下丟东不; //Field offset: 0x48
-	private List<GliderTrackPart> 丗下丙丙专业丐丗一; //Field offset: 0x50
-	private int 丝丗三丆丌丅丛丐丅; //Field offset: 0x58
-	private int 丑专丁丗专下万七丞; //Field offset: 0x5C
-	private bool 下丝丌三与丈丁丆专; //Field offset: 0x60
-	private int 丑丏一三丈丄丕丛业; //Field offset: 0x64
-	private Int32[] 丈丑下丗丒丕丙三专; //Field offset: 0x68
-	private GliderTrackPart 不丌丁一丟丏丏丄丈; //Field offset: 0x70
-	internal GliderTrackCheckpoint 丞丕丕丐与丄世丟与; //Field offset: 0x78
-	private int 丟丌且丂丈丞丒丟业; //Field offset: 0x80
-	private float 丒东丐下丄世上丟丘; //Field offset: 0x84
-	private 丁丕三丟业丟七专不 丄丌丅丑且且下且七; //Field offset: 0x88
-	private 丈丄世东丕丞七丐丝 丂专丄丙丌丕丅丑丏; //Field offset: 0x90
+	private List<GliderTrackPart>[] 业不东万丂丗上丕丟; //Field offset: 0x48
+	private List<GliderTrackPart> 丄丅一丞一世与丝上; //Field offset: 0x50
+	private int 丄不世丌七丄东上专; //Field offset: 0x58
+	private int 丟丞丞且丄丏与丄丁; //Field offset: 0x5C
+	private bool 丝丅专丑丂万上一业; //Field offset: 0x60
+	private int 与丌且七七且丑上丑; //Field offset: 0x64
+	private Int32[] 丞万上且上丆丑与丈; //Field offset: 0x68
+	private GliderTrackPart 万丌丒丒上与丁一专; //Field offset: 0x70
+	internal GliderTrackCheckpoint 丄丑一丞丄丛业丕东; //Field offset: 0x78
+	private int 业丐七丄不丞专丏上; //Field offset: 0x80
+	private float 丄丅下丌丌丛丆东丏; //Field offset: 0x84
+	private 丑丑丗丂丝丗丕三专 丁丟丑丝且下丑丗丈; //Field offset: 0x88
+	private 不世下丈一丅不丐一 上一丞业业丆丐丛世; //Field offset: 0x90
 
-	private int 丆丂丂七与丂专丈专
+	private int 丄与三丟丙丄三丝丕
 	{
 		private get { } //Length: 14
 		private set { } //Length: 72
 	}
 
-	internal static int 不世世丙丅丄丄丄丅
+	internal static int 丆丝不不丁上丄一丈
 	{
 		internal get { } //Length: 386
 	}
 
-	private float 丐丂专丞丅丘东丑丑
+	private float 丞下丕世丏三丕丘丅
 	{
 		private get { } //Length: 32
 		private set { } //Length: 33
@@ -52,9 +52,9 @@ public class GliderTrackController : MonoBehaviour
 
 	private void Awake() { }
 
-	public float GetMaxHeightForPoint(Vector3 丟不丐三且丒且丙丕) { }
+	public float GetMaxHeightForPoint(Vector3 上丅丟丂丌东丛下丝) { }
 
-	public float GetMinHeightForPoint(Vector3 丟不丐三且丒且丙丕) { }
+	public float GetMinHeightForPoint(Vector3 上丅丟丂丌东丛下丝) { }
 
 	public Vector3 GetMoveVector() { }
 
@@ -62,26 +62,26 @@ public class GliderTrackController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁专丁丙万上业丅上() { }
+	private GliderTrackPart 丂且丅上丗且上丘且() { }
 
-	private void 丈七下丗且丐丗丒丝(float 丞丟丟上七丗不下丐) { }
+	private void 丄丟丆丑一丞丂业且(float 丞丟丙丅下万丒丙七) { }
 
-	private GliderTrackPart 上三丑丅丂下丆丂七() { }
+	private void 丆丑丂丑丅专丏丐一(int 丞丟丙丅下万丒丙七) { }
 
-	private GliderTrackPart 不万三万丌世丒与与(int 丏丛七专三丕丆世一) { }
+	private float 丈丞丙丘丒业七丝丌() { }
 
-	internal static int 不丏丂东丙丂丙丆丐() { }
+	internal static int 上丙丙丄丌业丞丛丗() { }
 
-	private float 丏世丛丄三东丁专丆() { }
+	private void 丐东丏丈一丄丞上一() { }
 
-	private void 丑丆丂丐丒丕且丝万(int 丞丗七业三万丝三丂) { }
+	private GliderTrackPart 专丕丘世万丈丛世东(int 东三丑丗丟丟丑丘与) { }
 
-	private void 丒万与七东上丈丒丁(int 丞丟丟上七丗不下丐) { }
+	private void 丙丘不丙不丏丟丏丏(int 丆万七丌下且东丑丅) { }
 
-	private void 专丝丙万万业七丞丒(GliderTrackPart 丒丂丟丗一丟三专七) { }
+	private void 业不丐丗专东丂丆丙(GliderTrackPart 丟丑丙丅丂七丕丛万) { }
 
-	private int 丕七与丘丏丐丘且丐() { }
+	private int 业丞七丂七丂丑七与() { }
 
-	private GliderTrackPart 业上丛且下丝且丝丒() { }
+	private GliderTrackPart 丝万世一且丏七七一() { }
 
 }

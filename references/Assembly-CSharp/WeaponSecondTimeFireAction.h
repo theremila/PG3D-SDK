@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WeaponSecondTimeFireAction.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "WeaponSecondTimeFireAction"sv, "public class WeaponSecondTimeFireAction : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WeaponSecondTimeFireAction"sv, "field"sv, "世世丈下丆丟丆业下"sv, "internal WeaponSounds 世世丈下丆丟丆业下; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"WeaponSecondTimeFireAction"sv, "property"sv, "万世业下丑世下业东"sv, "internal override bool 万世业下丑世下业东"sv, ""sv, 7, -1},
-    {"WeaponSecondTimeFireAction.万世业下丑世下业东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 9, -1},
+    {"WeaponSecondTimeFireAction"sv, "field"sv, "丙一下丒丗万一三丐"sv, "internal WeaponSounds 丙一下丒丗万一三丐; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"WeaponSecondTimeFireAction"sv, "property"sv, "丁不七且丞世一三与"sv, "internal override bool 丁不七且丞世一三与"sv, ""sv, 7, -1},
+    {"WeaponSecondTimeFireAction.丁不七且丞世一三与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 9, -1},
     {"WeaponSecondTimeFireAction"sv, "method"sv, "WeaponSecondTimeFireAction"sv, "public WeaponSecondTimeFireAction() { }"sv, ""sv, 12, -1},
-    {"WeaponSecondTimeFireAction"sv, "method"sv, "丐丕且丞丅与丄上万"sv, "internal override bool 丐丕且丞丅与丄上万() { }"sv, ""sv, 14, -1},
-    {"WeaponSecondTimeFireAction"sv, "method"sv, "业万丙丛丆丂上下专"sv, "internal override void 业万丙丛丆丂上下专() { }"sv, ""sv, 16, -1},
+    {"WeaponSecondTimeFireAction"sv, "method"sv, "与东丌下丛且丂丗丁"sv, "internal override void 与东丌下丛且丂丗丁() { }"sv, ""sv, 14, -1},
+    {"WeaponSecondTimeFireAction"sv, "method"sv, "且丕丕丈一下业下丅"sv, "internal override bool 且丕丕丈一下业下丅() { }"sv, ""sv, 16, -1},
 }};
 }

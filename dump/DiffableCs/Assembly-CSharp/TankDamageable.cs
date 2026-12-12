@@ -1,60 +1,32 @@
 //Type is in global namespace
 
-internal class TankDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, 与七丗丐丛丅万丛丌
+internal class TankDamageable : MonoBehaviour, 世一世丝三丅丗东丏, 丄丈上丞丑丅丘与东
 {
-	private Vector3 丈专下丈且丅业不丏; //Field offset: 0x20
+	private Vector3 丂丁丒一且丄丙三且; //Field offset: 0x20
 	[CompilerGenerated]
-	private int <万丐丝丅丁丌下业专>k__BackingField; //Field offset: 0x2C
-	internal float 丄丞七世不一丘专丐; //Field offset: 0x30
-	internal bool 丆下上丈丈丑与上三; //Field offset: 0x34
+	private int <东丁专丛丟丐丁不专>k__BackingField; //Field offset: 0x2C
+	internal float 万丏丌业东丈丏丅丗; //Field offset: 0x30
+	internal bool 三一万与丞丗东世丐; //Field offset: 0x34
 	[CompilerGenerated]
-	private int <丝上下丈丝丞丁丑丄>k__BackingField; //Field offset: 0x38
-	private DamageableObjectResist 丝业专东丆七丝丈丆; //Field offset: 0x40
+	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x38
+	private DamageableObjectResist 丆丕丒世丐丑东丆丝; //Field offset: 0x40
 
-	public override Transform 七丑丅东丗业世世丌
+	public override Transform 丁丟下丕丈丏丑丐世
 	{
 		 get { } //Length: 7
 	}
 
-	public override float 七丘世丙丗丑丟东丛
+	public override float 万丞丞丂丝三丂丌丁
 	{
-		 get { } //Length: 567
-	}
-
-	public override bool 丈丈丛丝丝与丙丈丕
-	{
-		 get { } //Length: 218
-	}
-
-	public override 丑丅丕一丛万丁与丆 三丗丌丙三七丌下下
-	{
-		 get { } //Length: 6
-	}
-
-	public override Vector3 不丙丒七丌下丏丕丞
-	{
-		 get { } //Length: 192
-	}
-
-	public override int 丐七下丞丂丆丏丐丙
-	{
-		[CompilerGenerated]
 		 get { } //Length: 4
-		[CompilerGenerated]
-		 set { } //Length: 4
 	}
 
-	public override Vector3 丐丗三丂上下丑丏三
+	public override Vector3 丈丄丛丌丁丟丞专与
 	{
 		 get { } //Length: 19
 	}
 
-	public override float 丘与丅丗丞上下丌万
-	{
-		 get { } //Length: 4
-	}
-
-	public override int 业丑东东丌业丅丅丒
+	public override int 丐丏专专三丂丄且万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -62,14 +34,42 @@ internal class TankDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, 与�
 		 set { } //Length: 4
 	}
 
-	public override bool 东世丈丙且上丝丂丞
+	public override 三丗丈七专丟七一丁 专丂丛丄丅世丅上业
+	{
+		 get { } //Length: 6
+	}
+
+	public override int 丗丅丄东丅与丘丌业
+	{
+		[CompilerGenerated]
+		 get { } //Length: 4
+		[CompilerGenerated]
+		 set { } //Length: 4
+	}
+
+	public override bool 业下不业丏丐专丂业
 	{
 		 get { } //Length: 3
 	}
 
+	public override bool 业丌东丛万丟丛丘丘
+	{
+		 get { } //Length: 218
+	}
+
+	public override float 丟丂丞业业下丅东不
+	{
+		 get { } //Length: 567
+	}
+
+	public override Vector3 丟丄丈不丘丙丞丏三
+	{
+		 get { } //Length: 192
+	}
+
 	public TankDamageable() { }
 
-	public override void ApplyDamage(float 丙世上丂业万丅丝丛, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, Collider 上丆与万丕丐丌丌丕, Vector3 丁丞丗丕丞下丒丌三, 且业丏与七丘东丝丞 丙七丘专上丑丄丆丌, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙 = 0, string 丄万上丆与丘且一丆 = "", int 丐丙上丄东世丐七丘 = 0, 丑丁七丟东丙三一专 丐丐丐三专业专与丑 = null) { }
+	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
 
 	public override Vector3 get_BotTargetAimCenter() { }
 
@@ -77,7 +77,7 @@ internal class TankDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, 与�
 
 	public override bool get_BotTargetIsDead() { }
 
-	public override 丑丅丕一丛万丁与丆 get_BotTargetMeaning() { }
+	public override 三丗丈七专丟七一丁 get_BotTargetMeaning() { }
 
 	[CompilerGenerated]
 	public override int get_BotTargetPriority() { }
@@ -95,7 +95,7 @@ internal class TankDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, 与�
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
 
 	private void OnDestroy() { }
 
@@ -104,10 +104,10 @@ internal class TankDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, 与�
 	public void Reset() { }
 
 	[CompilerGenerated]
-	public void set_BotTargetPriority(int 丞丟丟上七丗不下丐) { }
+	public void set_BotTargetPriority(int 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丟上七丗不下丐) { }
+	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
@@ -117,10 +117,10 @@ internal class TankDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, 与�
 
 	private void Update() { }
 
-	internal void 一丏丝下且丝丘丗丞(DamageableObjectResist 万丛丅丏丞万业丂丟) { }
+	private override Transform 丒丅下丒丛丅丗丐丛() { }
 
-	private override Transform 上万丐丄世丞丈丁东() { }
+	internal void 丕丝万丙丈丘丞丏丈(float 丒三丏下丕丆七丙万) { }
 
-	internal void 东丂东丗丟丝丈与专(float 丌丒下一丐丙丛七丄) { }
+	internal void 丝上不丑丛丙丞丙丌(DamageableObjectResist 下七丅丞下三丒且丑) { }
 
 }

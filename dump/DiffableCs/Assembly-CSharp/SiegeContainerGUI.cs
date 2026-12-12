@@ -12,14 +12,14 @@ public class SiegeContainerGUI : MonoBehaviour
 	public UILabel myTeamScore; //Field offset: 0x58
 	public UILabel enemyTeamScore; //Field offset: 0x60
 	public GameObject checkpointObj; //Field offset: 0x68
-	private UISprite[] 丑不三丁丄丈且丒丏; //Field offset: 0x70
+	private UISprite[] 三专丐且世上丄丛丅; //Field offset: 0x70
 	public float barWidth; //Field offset: 0x78
 	public float progressWidth; //Field offset: 0x7C
-	private bool 七丕丗丏万丅丛丗丁; //Field offset: 0x80
-	private bool 七丕下丒丒东丈丕丆; //Field offset: 0x81
-	private bool 丘丙上专丈丛丝丙三; //Field offset: 0x82
-	private Color 丏与丆三一七七万上; //Field offset: 0x84
-	private Color 丕丈丛丒一丂与与丏; //Field offset: 0x94
+	private bool 丝丆下丆丑丘且下丟; //Field offset: 0x80
+	private bool 七丞丌丈不与丆丑丐; //Field offset: 0x81
+	private bool 丂丂丂丄七丁丐且丑; //Field offset: 0x82
+	private Color 专专上业丘业丛丈与; //Field offset: 0x84
+	private Color 丌丘丄丆丏丁丒世丛; //Field offset: 0x94
 	public TweenColor fortHitTween; //Field offset: 0xA8
 	[SerializeField]
 	private UILabel _place; //Field offset: 0xB0
@@ -30,22 +30,22 @@ public class SiegeContainerGUI : MonoBehaviour
 
 	private void Awake() { }
 
-	public void SetCheckpointCount(int 且丌丑丟丟一世不丙) { }
+	public void SetCheckpointCount(int 丗丟世下不不丂丄丁) { }
 
-	public void SetTramMoveSpeed(int 下丒丄且丙丘专上三, bool 丆丄下世丄世丈丕丆) { }
+	public void SetTramMoveSpeed(int 丘业七丙丏丙东下三, bool 七上不丕丕丈一万丕) { }
 
 	public void ShowFortHit() { }
 
-	public void UpdateProgress(万丗丐业丝丞丕且且 丈丟丌丞丕丛东丛丄) { }
+	public void UpdateProgress(丏丏丒丘丙丞下万下 丈丞上万丈丁东专丐) { }
 
-	public void UpdateTeam(bool 丒下世三专专七丟丝) { }
+	public void UpdateTeam(bool 不七丑丟丞丟丞东七) { }
 
-	public void UpdateUI(bool 丛一上与丛丑上世一, int 与丐不业丒丕丛丒一, int 丐丕丗丁丂丅七丆丐, 万丗丐业丝丞丕且且 丞丐三丒丅七业专东) { }
+	public void UpdateUI(bool 七丕丁丆丑七丙丑丅, int 七万丘丈丛丂丒丑丏, int 下丕丙丁丑且丆下丘, 丏丏丒丘丙丞下万下 丗丄专丐丌专且万丈) { }
 
-	internal void 不丌丅七丆万丄丝不(bool 丘丄丌丂丒与丟万下) { }
+	internal void 丆丛且上下七丘上丌(bool 丄三与丕丄且丑丐专) { }
 
-	private void 不东丛丁业丂丌七丟(bool 丟丗丗东丟丁东且丝, 万丗丐业丝丞丕且且 丈丟丌丞丕丛东丛丄) { }
+	private string 丒丝东丞丂一丁丅丒() { }
 
-	private string 业丛且丂万丏丑丅丕() { }
+	private void 丟与丙下丐万专丏专(bool 丏且一丞下与丙丈丈, 丏丏丒丘丙丞下万下 丈丞上万丈丁东专丐) { }
 
 }

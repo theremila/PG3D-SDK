@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PetSlotButtonController"sv, "field"sv, "slotNumber"sv, "private int slotNumber; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"PetSlotButtonController"sv, "method"sv, "PetSlotButtonController"sv, "public PetSlotButtonController() { }"sv, ""sv, 14, -1},
     {"PetSlotButtonController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"PetSlotButtonController"sv, "method"sv, "OnSlotClick"sv, "public void OnSlotClick(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 18, -1},
-    {"PetSlotButtonController"sv, "method"sv, "SetPetName"sv, "public void SetPetName(string 丒丘下丛一东七丈与) { }"sv, ""sv, 20, -1},
+    {"PetSlotButtonController"sv, "method"sv, "OnSlotClick"sv, "public void OnSlotClick(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 18, -1},
+    {"PetSlotButtonController"sv, "method"sv, "SetPetName"sv, "public void SetPetName(string 上丑东丙丁丞一世与) { }"sv, ""sv, 20, -1},
 }};
 }

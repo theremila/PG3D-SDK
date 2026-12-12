@@ -22,37 +22,37 @@ public class WeaponTogglesForExtractionController : PGBehaviour
 	private UIButton[] gadgetButtons; //Field offset: 0x90
 	[SerializeField]
 	private UIBasicSprite[] gadgetIcons; //Field offset: 0x98
-	private bool 丌丂丌丝东丘丗丛丝; //Field offset: 0xA0
-	private bool 三丛东下丕丈丑丘丑; //Field offset: 0xA1
-	private int 丄丏东丞丙世东丐三; //Field offset: 0xA4
-	private bool 丟丟丅丐丂不上上一; //Field offset: 0xA8
-	private KeyValuePair<Int32, String>[] 七上不下专上丞丐一; //Field offset: 0xB0
-	private readonly StringBuilder 丒丝业丙七与丝丆一; //Field offset: 0xB8
-	private KeyValuePair<丑丘与丈世丘与业丅, String>[] 且上丘万丒丙七丕丟; //Field offset: 0xC0
+	private bool 丙世丒丒丛不丕丞丂; //Field offset: 0xA0
+	private bool 丘三与丝上丘与丁丕; //Field offset: 0xA1
+	private int 七三世丑东丗丞三丐; //Field offset: 0xA4
+	private bool 且上丅丒丟不丝丙丗; //Field offset: 0xA8
+	private KeyValuePair<Int32, String>[] 丈东丒丙七丂丅丈万; //Field offset: 0xB0
+	private readonly StringBuilder 丆下丘丗丈万丄丌丏; //Field offset: 0xB8
+	private KeyValuePair<下业丑七东丞世与万, String>[] 丂丐万丞业丁一七三; //Field offset: 0xC0
 
-	private UIBasicSprite[] 丄丘丟丁下世丁丗上
+	private bool 丈丙上丝丈三丌丘丏
 	{
-		private get { } //Length: 8
+		private get { } //Length: 64
 	}
 
-	private UIBasicSprite[] 丈七丄丅万丆丞丘丕
-	{
-		private get { } //Length: 5
-	}
-
-	private int 丘七丛丛丒丏丟丁丆
+	private int 丒与丅业世且丕丙上
 	{
 		private get { } //Length: 223
 	}
 
-	private int 丛丘丙丐万丙上丈世
+	private int 专丁且万三下一丙丄
 	{
 		private get { } //Length: 393
 	}
 
-	private bool 丟丛丏业丛丞丅七且
+	private UIBasicSprite[] 丘丑丈丆下丏上上三
 	{
-		private get { } //Length: 64
+		private get { } //Length: 5
+	}
+
+	private UIBasicSprite[] 业且专丙不上丑丙丛
+	{
+		private get { } //Length: 8
 	}
 
 	public WeaponTogglesForExtractionController() { }
@@ -71,54 +71,54 @@ public class WeaponTogglesForExtractionController : PGBehaviour
 
 	public void UpdateIconsForWrap() { }
 
-	internal void 丅丆与丙丞世业丑丝(int 丛丄丏丛丟丐不丞丐, bool 丆丆丛丟一丘丙丏丘 = true, bool 丑丗与七丅上丁且与 = false) { }
+	internal void 一丈七业三丕丑不丘() { }
 
-	private void 丆丒三丕丐丛七七丏(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丂不万与与丛丆丝丅(int 东三丑丗丟丟丑丘与, bool 且不丕一丌世丗业丁 = false, bool 丑丂丈丁世丄且丙丗 = false) { }
 
-	internal void 丈丝且丕丑三业丝丅() { }
+	internal void 丂世丞丂丌丗万丗且(bool 三丂丆丐丌丛东丆与) { }
 
-	private void 三丞丄且丛丕丝七丕() { }
+	private void 丅三丒上丙七不丁丌(int 上丏丄丙丏丏丈与丝, bool 且不丕一丌世丗业丁 = false, bool 丑丂丈丁世丄且丙丗 = false) { }
 
-	internal void 上丕丄万丄丒丙丒丙() { }
+	private void 丆且丟丄东下下丞丈() { }
 
-	private void 上东不与世丕丄丕丘(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 万丈丌丙不丝且丕丂(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丌丅丅三丐丆丏丄与() { }
+	private string 万丝专丂与业丏丛下(int 东三丑丗丟丟丑丘与, int 下一丒专丒丐丟专下, int 丏丌万东丕万与三一, int 业万丑丙丈丏万丅丙) { }
 
-	private void 丌且丏丄丟一丒丄丛(int 丏丛七专三丕丆世一, bool 丅丆丗业下且且不丅 = false, bool 丑丗与七丅上丁且与 = false) { }
+	private UIBasicSprite[] 丈三丗丌丘专丗万丁() { }
 
-	internal void 丌丙与丆七丏丕世丞(int 丞丟丟上七丗不下丐) { }
+	private void 三丐与专丞丁丅丗东(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 不丄丄丙丏三丗且丗(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 下丘不丆专专丂专丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 不丙丗一丈丏丐上专(bool 丑丏丝业丈丂一丙上) { }
+	private int 丌丁丗丘丑丆不丗丄() { }
 
-	private int 丐丑世丁丒东丝丌丘() { }
+	private void 不七丌丌上丂三且丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丑丌丟与丆丘专七丆(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	private void 不不丕丒丁下三丆丝(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private int 专丈丄东七东业丐丐() { }
+	private void 不丏丌丞专与丄丑丟() { }
 
-	private void 丗丆丁丟丂与丞丁丏(int 丞丟丟上七丗不下丐) { }
+	internal void 与万丑与丒丟七丅丙(int 丞丟丙丅下万丒丙七) { }
 
-	private void 丕丆丝丕丑业丒丙丄(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丏丁丝丕一七业丛丗(int 丗一专丁不丘下丞东) { }
 
-	private UIBasicSprite[] 丕丒丕上丗专万专上() { }
+	private void 丏丟与丂丞丞丐丂万(int 丞丟丙丅下万丒丙七) { }
 
-	private void 丕丗丌东丈丆上丑丑(int 丛丄丏丛丟丐不丞丐) { }
+	private void 丐丙丝业丏丄下三丁(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
-	private UIBasicSprite[] 业丂丘丞丒三丘下下() { }
+	private void 且不丞世丆丅世丅丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private bool 业七丘丄丙丄丂丙东() { }
+	private string 世丈丒丕丞丕丞丅丂(int 东三丑丗丟丟丑丘与, int 下一丒专丒丐丟专下, int 丏丌万东丕万与三一) { }
 
-	private string 丝一三丆与丕丘丂丕(int 丏丛七专三丕丆世一, int 丑上丛万丅丂上东丘, int 七且丆丟三丑丑丝下) { }
+	private int 丘丛丏与丐上丐丂七() { }
 
-	private void 丝且丈丌上丈丝丂专(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 业丄丒丏一下与丐专(int 丗一专丁不丘下丞东, bool 丘丕丏万三且丁丝上 = true, bool 丑丂丈丁世丄且丙丗 = false) { }
 
-	private void 丟丈世一上丅丟丗万(int 东丁丝与丂东丅万与, bool 丅丆丗业下且且不丅 = false, bool 丑丗与七丅上丁且与 = false) { }
+	private UIBasicSprite[] 东一丑与东且万丁不() { }
 
-	private string 丟丒丈不丙丄丘丗丗(int 丏丛七专三丕丆世一, int 丑上丛万丅丂上东丘, int 七且丆丟三丑丑丝下, int 丒上上下丙丁专与丕) { }
+	internal void 丞上东业丒丈丒丙万() { }
 
-	private void 丟丗丁丞丟与丁东丌(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private bool 丞丌下业丘丞丑三丞() { }
 
 }

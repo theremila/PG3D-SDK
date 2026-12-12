@@ -2,7 +2,7 @@
 
 public class GunBonesRotatorController : MonoBehaviour
 {
-	private enum 丆七丞专丒下丟丅丛 : int
+	private enum 丄丁丗丂与丟丄七丕 : int
 	{
 		X = 0,
 		Y = 1,
@@ -17,7 +17,7 @@ public class GunBonesRotatorController : MonoBehaviour
 	[SerializeField]
 	private bool invertRotationDouble; //Field offset: 0x29
 	[SerializeField]
-	private 丆七丞专丒下丟丅丛 gunRotationAxis; //Field offset: 0x2C
+	private 丄丁丗丂与丟丄七丕 gunRotationAxis; //Field offset: 0x2C
 	[SerializeField]
 	private bool rotateRight; //Field offset: 0x30
 	[Header("Rotation settings")]
@@ -27,20 +27,20 @@ public class GunBonesRotatorController : MonoBehaviour
 	private float gunSpinUpTime; //Field offset: 0x38
 	[SerializeField]
 	private float gunSpinDownTime; //Field offset: 0x3C
-	private float 丆东世丌一丒丛丟丄; //Field offset: 0x40
-	private float 丒丗上七丏丅丄丌丛; //Field offset: 0x44
-	private int 丕丆不丕业不丙丒丒; //Field offset: 0x48
-	private bool 丐世丟丛丁丒三丑东; //Field offset: 0x4C
-	private WeaponSounds 丞丙丕丁丄丄丛丅丐; //Field offset: 0x50
-	private float 与丑与丕丟丅专三万; //Field offset: 0x58
-	private float 丁七七一丌万东丈东; //Field offset: 0x5C
-	internal float 上丗丁不丂丘世下丛; //Field offset: 0x60
+	private float 丕丄丑丝丒丌不东万; //Field offset: 0x40
+	private float 七丄丘且不丑丄丌一; //Field offset: 0x44
+	private int 丘一业丒丗丅下丙东; //Field offset: 0x48
+	private bool 万丄丆丟下丒丌三丝; //Field offset: 0x4C
+	private WeaponSounds 丙丗丛丟丁万丕东世; //Field offset: 0x50
+	private float 丞七丌一与业丞且丌; //Field offset: 0x58
+	private float 丆业不一丗丏一不专; //Field offset: 0x5C
+	internal float 丆不一下丈丞丅七丈; //Field offset: 0x60
 	[SerializeField]
 	internal bool shouldStopRotationForReloading; //Field offset: 0x64
 	public int currentInstantShoot; //Field offset: 0x68
 	[Header("Затычка для босса кубика")]
 	public bool identityRotation; //Field offset: 0x6C
-	private bool 丟不丗丏丟丅丄万世; //Field offset: 0x6D
+	private bool 丁丏丂丘丁丝丁丗丕; //Field offset: 0x6D
 
 	public GunBonesRotatorController() { }
 
@@ -48,16 +48,16 @@ public class GunBonesRotatorController : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 一世专丏丕万丕专丝() { }
+	internal void 丅专与一丐七丏丒上() { }
 
-	internal void 丁世丟丟丁丙七东世() { }
+	internal void 与丟丘且丐丙丆丏丗() { }
 
-	internal void 丄丛东丏丏三丁一与() { }
+	internal void 丕丒丝丞与东下丏丕() { }
 
-	private void 且丆丕上丕七丈业丆() { }
+	internal void 丘丕与东丂丑丑丕万() { }
 
-	private void 且丆丕上丕七丈业丆(Transform 专一丝下丂一东丐丁, bool 一丒不且不丟七丐丗 = false) { }
+	private void 丝丄七一三三丑与七() { }
 
-	internal void 世业七下且丂东丐丛() { }
+	private void 丝丄七一三三丑与七(Transform 且丏且七丑专三东丏, bool 七丘丑上一且丌世丘 = false) { }
 
 }

@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不三东丕丕丂丆丛丌
+internal class BreakableObject : PGBehaviour, 世一世丝三丅丗东丏, 七业丅业丅丞丘丂丈
 {
 	[CompilerGenerated]
-	private sealed class 世七专丝丈与且丘三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丒专丛丟丄丏上丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不�
 		}
 
 		[DebuggerHidden]
-		public 世七专丝丈与且丘三(int <>1__state) { }
+		public 下丒专丛丟丄丏上丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,7 +43,7 @@ internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不�
 
 	}
 
-	private const string 一丌三丏丏与下丗不; //Field offset: 0x0
+	private const string 下丝丘下下丑丒一丑; //Field offset: 0x0
 	public GameObject breakObject; //Field offset: 0x50
 	public GameObject breakEffect; //Field offset: 0x58
 	public float healthInit; //Field offset: 0x60
@@ -51,14 +51,14 @@ internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不�
 	[SerializeField]
 	private bool isRespawnable; //Field offset: 0x68
 	public float respawnTime; //Field offset: 0x6C
-	private float 上专七丙与丁丁丂业; //Field offset: 0x70
+	private float 与业三丅丌世世东下; //Field offset: 0x70
 	[SerializeField]
 	private bool damageExplosion; //Field offset: 0x74
 	[SerializeField]
 	[Tooltip("При включенном damageExplosion позволяет отключить аим по объекту")]
 	private bool disableAimHelp; //Field offset: 0x75
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	public float health; //Field offset: 0x78
 	[HideInInspector]
 	public short myIndex; //Field offset: 0x7C
@@ -91,16 +91,16 @@ internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不�
 	public float damagePercent; //Field offset: 0xB8
 	[Header("Common Settings")]
 	public GameObject explosionObject; //Field offset: 0xC0
-	protected bool 丛与丏且三七丁且丑; //Field offset: 0xC8
+	protected bool 三丕不丄上丟丌三丕; //Field offset: 0xC8
 	public bool isPoisoning; //Field offset: 0xC9
 	public bool isSlowdown; //Field offset: 0xCA
-	protected PhotonView 丞万下且丄与上且丙; //Field offset: 0xD0
+	protected PhotonView 世丄与丛丌丑且世业; //Field offset: 0xD0
 	public int poisonCount; //Field offset: 0xD8
 	public bool isIgnoreIgnoreDamage; //Field offset: 0xDC
 	public float poisonDamageMultiplier; //Field offset: 0xE0
 	public float poisonTime; //Field offset: 0xE4
 	[SerializeField]
-	internal 丒世丐丟丄且丝丙丛 poisonType; //Field offset: 0xE8
+	internal 丁不丕三丈下上丏丒 poisonType; //Field offset: 0xE8
 	[Header("Common Damage settings")]
 	public float radiusExplosion; //Field offset: 0xEC
 	[Header("Common Damage settings")]
@@ -108,85 +108,65 @@ internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不�
 	[Range(0.01, 10)]
 	public float slowdownCoeff; //Field offset: 0xF4
 	public float slowdownTime; //Field offset: 0xF8
-	private float 七丞丞丞业东七丞丂; //Field offset: 0xFC
-	private bool 丐丞上丝丄丈丂丑与; //Field offset: 0x100
-	private float 三丅丈万不丒丄七东; //Field offset: 0x104
-	private List<Material> 且世丞世丐下丄丐七; //Field offset: 0x108
+	private float 下丌一丕三丐业丈丂; //Field offset: 0xFC
+	private bool 七丟丂丁丑丈丞丐丒; //Field offset: 0x100
+	private float 七七三丛一丈丏丝世; //Field offset: 0x104
+	private List<Material> 丞丟丙丙下丂丏丕东; //Field offset: 0x108
 	[CompilerGenerated]
-	private readonly string <丏上一丁丕与丝下专>k__BackingField; //Field offset: 0x110
+	private readonly string <丛丁丅丟丁丝丝丒下>k__BackingField; //Field offset: 0x110
 	[CompilerGenerated]
-	private readonly string <万丒丝七一丁专丅上>k__BackingField; //Field offset: 0x118
-	private IEnumerator 丝上三丆丒丑丙丅丟; //Field offset: 0x120
-	private float 专丘丂丝东丄七业丞; //Field offset: 0x128
-	private bool 七一万丙丗丆丘丟丑; //Field offset: 0x12C
-	private float 专下丛东丙丆丕与世; //Field offset: 0x130
-	private bool 丞丅与丙三丐丅丗丗; //Field offset: 0x134
-	private Collider 丕丈丞丝丝丞丆丌且; //Field offset: 0x138
-	private 东与一丈丄丅丒丟丁 东丏丂丕三丛丒一丛; //Field offset: 0x140
+	private readonly string <丂万东业丕业丕丟业>k__BackingField; //Field offset: 0x118
+	private IEnumerator 丝丁丞丙世三丄不丈; //Field offset: 0x120
+	private float 丗丐丒丄丑专不一丞; //Field offset: 0x128
+	private bool 丕业丁不上丁东丞三; //Field offset: 0x12C
+	private float 丛丛丈业丘万丁东丂; //Field offset: 0x130
+	private bool 丒且七丈丘丁东七丞; //Field offset: 0x134
+	private Collider 丙丅丝一一丈丝上下; //Field offset: 0x138
+	private 世一世丝三丅丗东丏 丁丘丞丞三东业丘与; //Field offset: 0x140
 	[SerializeField]
 	public string lastDamagerName; //Field offset: 0x148
 	[SerializeField]
 	public int lastDamagerId; //Field offset: 0x150
 	[CompilerGenerated]
-	private int <丝上下丈丝丞丁丑丄>k__BackingField; //Field offset: 0x154
+	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x154
 
-	public override bool 丁下七下丁丐丁丗丛
-	{
-		 get { } //Length: 17
-	}
-
-	public override float 七丘世丙丗丑丟东丛
-	{
-		 get { } //Length: 6
-	}
-
-	public override Transform 丄下丐丆下下丗三丗
-	{
-		 get { } //Length: 7
-	}
-
-	public override Collider 万丅且业一丗业丆丄
-	{
-		 get { } //Length: 8
-	}
-
-	public override Vector3 万业丌丘一七三丝丒
-	{
-		 get { } //Length: 74
-	}
-
-	public override bool 丈丏业丄丕丌七丗丝
-	{
-		 get { } //Length: 5
-	}
-
-	public override Transform 丑丛万专丌丙丘世丂
-	{
-		 get { } //Length: 35
-	}
-
-	protected override string 丒上一一东丞丑丕丁
+	protected override string 一丝三一丙丞丌与丌
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public bool 丒丛与业丅丆业丙丙
+	public override Transform 丂专丗丏丁丑丁东下
+	{
+		 get { } //Length: 35
+	}
+
+	public override bool 七专业丈丗丏丈三丘
+	{
+		 get { } //Length: 17
+	}
+
+	public override Vector3 丄三丏与与丛丏丁丑
+	{
+		 get { } //Length: 74
+	}
+
+	public override Transform 丆丕丞万丁丗东且丝
+	{
+		 get { } //Length: 7
+	}
+
+	public override bool 丆业丁一丌下且丒专
+	{
+		 get { } //Length: 5
+	}
+
+	public bool 上丂丏丘丈丁丞丄丟
 	{
 		 get { } //Length: 13
 	}
 
-	public override Collider 世不丛万丐不丅专丕
-	{
-		 get { } //Length: 8
-	}
-
-	public override Collider 丙丄丑东丝丒专丑丐
-	{
-		 get { } //Length: 8
-	}
-
-	public override int 业丑东东丌业丅丅丒
+	public override int 丐丏专专三丂丄且万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -194,20 +174,40 @@ internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不�
 		 set { } //Length: 7
 	}
 
-	public override bool 东世丈丙且上丝丂丞
-	{
-		 get { } //Length: 3
-	}
-
-	protected override string 丝丛业丕丞丛丕世丙
+	protected override string 丗专丅且丒丅世丏与
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
+	public override Collider 丕丛丟丑丞七丙东丟
+	{
+		 get { } //Length: 8
+	}
+
+	public override Collider 丙丗丆丐丂专丐丟且
+	{
+		 get { } //Length: 8
+	}
+
+	public override bool 业下不业丏丐专丂业
+	{
+		 get { } //Length: 3
+	}
+
+	public override float 丟丂丞业业下丅东不
+	{
+		 get { } //Length: 6
+	}
+
+	public override Collider 丟专专丂三万丛与丏
+	{
+		 get { } //Length: 8
+	}
+
 	public BreakableObject() { }
 
-	public override void ApplyDamage(float 丙世上丂业万丅丝丛, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, Collider 上丆与万丕丐丌丌丕, Vector3 丁丞丗丕丞下丒丌三, 且业丏与七丘东丝丞 丙七丘专上丑丄丆丌, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙 = 0, string 丄万上丆与丘且一丆 = "", int 丐丙上丄东世丐七丘 = 0, 丑丁七丟东丙三一专 丐丐丐三专业专与丑 = null) { }
+	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
 
 	private void Awake() { }
 
@@ -236,7 +236,7 @@ internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不�
 
 	public override Transform get_transform() { }
 
-	public void GetDamageRPC(float 丒东东丙丈且不专丐) { }
+	public void GetDamageRPC(float 七丆丞专东丙丁丁东) { }
 
 	public byte GetSyncHealth() { }
 
@@ -244,75 +244,75 @@ internal class BreakableObject : PGBehaviour, 东与一丈丄丅丒丟丁, 不�
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
 
 	private void OnDestroy() { }
 
-	public bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	public void PrepareObject(short 丏丛七专三丕丆世一, bool 丏丞丒丌丆东七丟丕) { }
+	public void PrepareObject(short 东三丑丗丟丟丑丘与, bool 丅东与丄上丙丆丗丟) { }
 
 	public void ResetState() { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丟上七丗不下丐) { }
+	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
 
-	public void SetSyncHealth(byte 丗丈丕七丘且丏丄与) { }
+	public void SetSyncHealth(byte 下且丂三世不丐丛丟) { }
 
-	public void SetSyncTimeLeftToRespawn(byte 下丁三丙且丒丄丁丛) { }
+	public void SetSyncTimeLeftToRespawn(byte 七丝丌丈世下丝三丈) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一丆丞专丙丌东世丛() { }
+	private void 丁丏丑丑且与丅丆不(世一世丝三丅丗东丏 丁三丒丆不业丒丁业) { }
+
+	private List<Material> 丄世丕丐不丒世丞东(Transform 丝丟丟下七丟三且丞) { }
+
+	private void 丅丁上万丅丁丙万丅() { }
+
+	private void 丅丗不且丈丝不丌丁(世一世丝三丅丗东丏 丁三丒丆不业丒丁业) { }
+
+	private void 丆业三且丕东世丆专(bool 三丂丆丐丌丛东丆与) { }
+
+	private void 丆丛七丙丂丘专丏世(bool 丐丆丗下丙世东业丅 = false) { }
+
+	private void 万七丞丌丛世下丏下(bool 三丂丆丐丌丛东丆与) { }
+
+	[IteratorStateMachine(typeof(下丒专丛丟丄丏上丁))]
+	private IEnumerator 上丟丙一一且丙丞上(int 丂下专丏丝丕东丏丁) { }
+
+	private void 下且丟丕丏丆万专丞() { }
+
+	internal void 丌丄世丏下且丙丞丟() { }
+
+	private void 丑丗丝世丂丄丏丛丈() { }
+
+	private void 专一业且丝丈丟丛不() { }
 
 	[CompilerGenerated]
-	protected override string 一且下丗丏丌与丁丅() { }
+	internal static List<Renderer> 专且丈丄三丌丟丅七(Transform 丘丗丙丞世且丕丁且) { }
+
+	internal void 且一丆丙丐丒丏与丆(bool 三丂丆丐丌丛东丆与) { }
 
 	[CompilerGenerated]
-	internal static List<Renderer> 丁万丘与丒丄丑一万(Transform 丑丒丂不丝丛丗丞丐) { }
+	protected override string 且上上丅丂专丏丝丐() { }
 
-	private void 丂七丏丒七专丆下丑() { }
+	private void 丕丝万丙丈丘丞丏丈(float 七丆丞专东丙丁丁东, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂 = null) { }
 
-	private void 丂丅丌丕丛丟丕一下(int 丘丈下世七丑丘三丗) { }
+	private void 丘万业丝丐丝丄丆丝(bool 丐丆丗下丙世东业丅) { }
 
-	private void 丂丐丒丏世丟丒世丘(东与一丈丄丅丒丟丁 丛三丏一丙丗东且丆) { }
-
-	private void 丄与丐丞丐丈丗丑万(bool 丒丝上丌丌东丞万万) { }
-
-	private void 丌与丛万世不丁东丆(东与一丈丄丅丒丟丁 丛三丏一丙丗东且丆) { }
-
-	private void 与丌丑业上丆专丘不() { }
-
-	internal void 丏丅丂丅业不下丆丞(bool 丑丏丝业丈丂一丙上) { }
+	private void 丙丌丟丒东下丛丑业(世一世丝三丅丗东丏 丘不三丙世丐丄丐丗) { }
 
 	[CompilerGenerated]
-	protected override string 丑丒丌丑丁丆丞丈丐() { }
+	protected override string 丙东丙七东丈丟且丂() { }
 
-	private void 丑丙下丛丂丘丘丄丛(bool 丑丏丝业丈丂一丙上) { }
+	private void 丛丗且丒业丄丒七丕() { }
 
-	private void 丒丙丘与丗丙三且丂(Transform 下丑丞丛丛丏世丐丆, float 与丐丂不万世丌丅丌, float 丛丞丙一丌不下丄丏, float 业丐丙丛丂丕丅三丐, 东与一丈丄丅丒丟丁 丛三丏一丙丗东且丆 = null) { }
+	private void 东专丙丅丙丒东丌万(int 丘丂丒丙上万丌丈丒) { }
 
-	private void 专丌丗下万丅丂专丅() { }
+	protected bool 东且专业丟下丈丕丆(Transform 丆丕丞万丁丗东且丝) { }
 
-	private void 专业专丂业万丂丆丐(东与一丈丄丅丒丟丁 丟丐丒丞丄丅丑丄且) { }
-
-	protected bool 专东丌丁丗三丂丝上(Transform 丄下丐丆下下丗三丗) { }
-
-	private void 专东丛东丗丛且下丁() { }
-
-	internal void 且丅丟丅丞丌丙不丌() { }
-
-	private void 丕丏丘丄下业一丅丂(bool 丒丝上丌丌东丞万万 = false) { }
-
-	private List<Material> 丙且丙丙丐丒业三丘(Transform 丑世万丝与上七丗丗) { }
-
-	private void 业丒东丁丐丞丐丂丐(bool 丑丏丝业丈丂一丙上) { }
-
-	private void 东丂东丗丟丝丈与专(float 丒东东丙丈且不专丐, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐 = null) { }
-
-	[IteratorStateMachine(typeof(世七专丝丈与且丘三))]
-	private IEnumerator 东丟丂丗丟丙东丟丒(int 万丘上丒丌丂丑丕丘) { }
+	private void 丞三万丁丈丄丛丕丄(Transform 上世业且丁丝且丆丘, float 丗专业且下丈丕丈丄, float 丒丟七专丐丘丕丗东, float 丝丟丈七丄丞与丅丒, 世一世丝三丅丗东丏 丁三丒丆不业丒丁业 = null) { }
 
 }

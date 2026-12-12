@@ -6,8 +6,8 @@ internal sealed class USPViewComponentChainOfferReward : SPViewComponentBase
 	private UILabel captionLabel; //Field offset: 0x58
 	[SerializeField]
 	private UILabel goButtonLabel; //Field offset: 0x60
-	private 下专丂丕丏业丟丅丑 丙丐丝丒丑三丅不丅; //Field offset: 0x68
-	private ItemListUI 东丞东世与业专专不; //Field offset: 0x70
+	private 丙丛东专一丄专丌丙 丘丁丁与丟丟丞下三; //Field offset: 0x68
+	private ItemListUI 丄丆丈丘下丘丘世丅; //Field offset: 0x70
 
 	public USPViewComponentChainOfferReward() { }
 
@@ -15,14 +15,14 @@ internal sealed class USPViewComponentChainOfferReward : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 	public void U_ShowChainWindow() { }
 
-	private void 丁丄一丏丟七专且丟() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丟与丄与丄下丅丘丁() { }
 
-	private void 且丈丅七丂丐丌丘丏(下专丂丕丏业丟丅丑 三丏丌丁上丟且丁丈, int 丘丘丛不万不世上三) { }
+	private void 丟丘丂下丝业三东丒(丙丛东专一丄专丌丙 丙丁丝丛且丄世丑不, int 东丘下丄与三丑丁丌) { }
 
 }

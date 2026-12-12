@@ -2,24 +2,24 @@
 
 public class ZombiKillController : MonoBehaviour
 {
-	private static ZombiKillController 丒丏丗丑丈业万丝丕; //Field offset: 0x0
-	internal static string 世万丐专东三丛丟一; //Field offset: 0x8
-	internal static string 与丞丛丌丅丑万丕三; //Field offset: 0x10
-	internal static string 丅丌万丌丑上丘丁丟; //Field offset: 0x18
-	internal static string 业丑丄丛上且东丁丒; //Field offset: 0x20
-	internal static string 丂丌不专丅丑不不丄; //Field offset: 0x28
+	private static ZombiKillController 丐丞丘丝丟丂专丞丟; //Field offset: 0x0
+	internal static string 丆下丝一专丑丐一七; //Field offset: 0x8
+	internal static string 丛丂丈世丛世丛丞业; //Field offset: 0x10
+	internal static string 七下三业与专三丌三; //Field offset: 0x18
+	internal static string 丙与丂丗丝丟丟丁下; //Field offset: 0x20
+	internal static string 丕丒丆丂丐丗丝丗丗; //Field offset: 0x28
 	[CompilerGenerated]
-	private static readonly int <丈丑丘丅丟万三上丟>k__BackingField; //Field offset: 0x30
-	private int 丅万丅东丏丐万业世; //Field offset: 0x20
+	private static readonly int <三不丌丑丐万丞丟与>k__BackingField; //Field offset: 0x30
+	private int 丌丅三业丑丛下丟丞; //Field offset: 0x20
 
-	internal static ZombiKillController 丒丘丆丒丟丕万东东
+	internal static int 七东丘丗与丆一丝一
 	{
+		[CompilerGenerated]
 		internal get { } //Length: 78
 	}
 
-	internal static int 业与下丐不丛业不丌
+	internal static ZombiKillController 丑一三丏不丞上丅万
 	{
-		[CompilerGenerated]
 		internal get { } //Length: 78
 	}
 
@@ -29,9 +29,9 @@ public class ZombiKillController : MonoBehaviour
 
 	private void Awake() { }
 
-	public int GetCurrentDamage(int 下丒不丈东丏丕丄下, int 丄丆三丞丛丏三丌丏) { }
+	public int GetCurrentDamage(int 丝业丛丌下丑丁上下, int 丛与丑不丁丂丝丛下) { }
 
-	public int GetCurrentDamage(Nullable<DateTime> 与丒丘一丌不万万丘) { }
+	public int GetCurrentDamage(Nullable<DateTime> 丏一丒上丛丝丏三丌) { }
 
 	public int GetCurrentZombieHP() { }
 
@@ -43,27 +43,27 @@ public class ZombiKillController : MonoBehaviour
 
 	public int GetZombieLastShownDaysCount() { }
 
-	public void HitZombie(DateTime 与丒丘一丌不万万丘) { }
+	public void HitZombie(DateTime 丏一丒上丛丝丏三丌) { }
 
 	public void ResetEvent() { }
 
-	public void SetCurrentZombieHP(int 丞丟丟上七丗不下丐) { }
+	public void SetCurrentZombieHP(int 丞丟丙丅下万丒丙七) { }
 
-	public void SetOldZombieHP(int 丞丟丟上七丗不下丐) { }
+	public void SetOldZombieHP(int 丞丟丙丅下万丒丙七) { }
 
-	public void SetZombieLastShownCount(int 丞丟丟上七丗不下丐) { }
+	public void SetZombieLastShownCount(int 丞丟丙丅下万丒丙七) { }
 
-	public void SetZombieShownDaysCount(int 丞丟丟上七丗不下丐) { }
+	public void SetZombieShownDaysCount(int 丞丟丙丅下万丒丙七) { }
 
 	public bool ZombieEventEnable() { }
 
-	private static void 丂丈三丐丈一丘与丅(DateTime 丅世丕丛丝不且丒丝) { }
+	internal static Nullable<DateTime> 三丒下与丑与丐丑丕() { }
 
-	internal static Nullable<DateTime> 丅丞不丞丈丒专丅世() { }
-
-	internal static ZombiKillController 丑下与丕一丈丅丁丛() { }
+	internal static ZombiKillController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	internal static int 丞丄丒世丘七丘世丞() { }
+	internal static int 与丏丏世丟一上世丏() { }
+
+	private static void 丑丄丌丝丁下丅丆专(DateTime 世且七与丗丆不与且) { }
 
 }

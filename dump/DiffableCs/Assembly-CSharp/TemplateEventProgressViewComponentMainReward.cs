@@ -21,10 +21,10 @@ internal sealed class TemplateEventProgressViewComponentMainReward : TemplateEve
 
 	public void U_TryGiveMainRewards() { }
 
-	private void 丐丆业丂上丁东丈丈(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, 丏丄上丑丆丏丝丘业 上东丄世丂丁七丈丝) { }
+	private void 七丆丕丈丈丈丒丑丝(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	private void 丆丁丙下万丛且丟一() { }
 
-	private void 业丕丗世与世专与丞() { }
+	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
 }

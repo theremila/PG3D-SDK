@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public class FortItemSceneMaterialView : FortItemSceneViewBase, 丁丞七丌丟丒业七丑
+public class FortItemSceneMaterialView : FortItemSceneViewBase, 丁东丄丁丛丆三与丐
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,13 +12,13 @@ public class FortItemSceneMaterialView : FortItemSceneViewBase, 丁丞七丌丟�
 
 		public <>c() { }
 
-		internal Material 丅东专丛丈一丏丏丌(string m) { }
+		internal Material 丆业丝东东丐世东丆(string m) { }
 
 	}
 
-	private Material[] 世丞且丄丘上万万丆; //Field offset: 0x68
+	private Material[] 万丏丑上丑丄东丈万; //Field offset: 0x68
 
-	protected virtual GameObject 专不东丆丏丘不与丙
+	protected virtual GameObject 三东丄丛丝丕东丄与
 	{
 		 get { } //Length: 83
 	}
@@ -27,14 +27,14 @@ public class FortItemSceneMaterialView : FortItemSceneViewBase, 丁丞七丌丟�
 
 	public virtual void Hide() { }
 
-	public virtual void Kill(bool 专丐丝丟万下一且丞) { }
+	public virtual void Kill(bool 丛且丁丆丟丞上与丟) { }
 
 	public virtual void Kill() { }
 
-	public virtual void Setup(Transform 世丆七丆丐丝丗七丁, FortCraftController 丌丏与丂不丘专不丛, 丐丏丕丕业丁专丙丞 世丅丐丆丘业丂丒丂, 三丆丑与世丐丞丏丆 丛专与东丂一丙丁丘 = 0) { }
+	public virtual void Setup(Transform 下丑丆丘专丙丌与丆, FortCraftController 丘丘丂世丄万丛丏世, 丐与丘世一一不丁丕 万丙且丕丑丛丕下下, 丏一七丁丞丈丈丞业 一世丗丑业丌丟丕丆 = 0) { }
 
 	public virtual void UpdateView() { }
 
-	protected virtual GameObject 丈下丂丞丞丙丗丝东() { }
+	protected virtual GameObject 世丁丝丈七丟三丅丁() { }
 
 }

@@ -2,7 +2,7 @@
 
 internal sealed class GMHRecommendationFirstUpdateNotification : PGBehaviour
 {
-	private GameObject 丁丁世七三丕世丟丂; //Field offset: 0x50
+	private GameObject 丞丆丛丛一丑专丂世; //Field offset: 0x50
 
 	public GMHRecommendationFirstUpdateNotification() { }
 

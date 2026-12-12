@@ -4,14 +4,14 @@ internal class CubeBossAnimationController : MonoBehaviour
 {
 	internal class CubeBossSide
 	{
-		public 丏万丌下万东下三且 cubeColor; //Field offset: 0x10
+		public 七丝与丛丞专丈丌万 cubeColor; //Field offset: 0x10
 		public BaseBot botLogic; //Field offset: 0x18
 
 		public CubeBossSide() { }
 
 	}
 
-	public enum 丏万丌下万东下三且 : int
+	public enum 七丝与丛丞专丈丌万 : int
 	{
 		none = 0,
 		red = 1,
@@ -21,12 +21,12 @@ internal class CubeBossAnimationController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丙下且丆丏丞不丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅业丞丙丁丐丁丆丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CubeBossAnimationController <>4__this; //Field offset: 0x20
-		public 丏万丌下万东下三且 chooseColor; //Field offset: 0x28
+		public 七丝与丛丞专丈丌万 chooseColor; //Field offset: 0x28
 		private bool <speedAnimate>5__2; //Field offset: 0x2C
 		private string <chooseColorString>5__3; //Field offset: 0x30
 		private string <colorString>5__4; //Field offset: 0x38
@@ -45,7 +45,7 @@ internal class CubeBossAnimationController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丙下且丆丏丞不丅(int <>1__state) { }
+		public 丅业丞丙丁丐丁丆丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -63,12 +63,12 @@ internal class CubeBossAnimationController : MonoBehaviour
 
 	}
 
-	private 丏万丌下万东下三且 上下丅世丈不丐丈丗; //Field offset: 0x20
+	private 七丝与丛丞专丈丌万 下丕丘丞丌专专丕丕; //Field offset: 0x20
 	public BotAiController controller; //Field offset: 0x28
 	public SwitchLogicBaseBot baseLogic; //Field offset: 0x30
 	public Animation animation; //Field offset: 0x38
-	private 丏万丌下万东下三且 东东世丕丟丗丟丕丐; //Field offset: 0x40
-	private float 与丒丘一丌不万万丘; //Field offset: 0x44
+	private 七丝与丛丞专丈丌万 专且世与业七上丐丛; //Field offset: 0x40
+	private float 丏一丒上丛丝丏三丌; //Field offset: 0x44
 	public List<CubeBossSide> listBossSide; //Field offset: 0x48
 
 	public CubeBossAnimationController() { }
@@ -77,15 +77,15 @@ internal class CubeBossAnimationController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丄一丒万与一丙下不(BaseBot 丗下丑丒丕丏一东丅) { }
+	internal void 丕专七下丗且丙业世() { }
 
-	internal void 丄一丒万与一丙下不(丏万丌下万东下三且 丑丘丗与世三丘下丆) { }
+	internal void 丛与丘下丗丘丁下丙(BaseBot 上丘世专丒丑丝丑七) { }
 
-	internal void 丘专丂丏万东丌丁且() { }
+	internal void 丛与丘下丗丘丁下丙(七丝与丛丞专丈丌万 七不世丄业丆业丒丏) { }
 
-	private void 业与上丈丝丙丞丟丆() { }
+	private void 丛丙七丛下丅丛丁丈() { }
 
-	[IteratorStateMachine(typeof(丙丙下且丆丏丞不丅))]
-	internal IEnumerator 业与上丈丝丙丞丟丆(丏万丌下万东下三且 东东世丕丟丗丟丕丐) { }
+	[IteratorStateMachine(typeof(丅业丞丙丁丐丁丆丑))]
+	internal IEnumerator 丛丙七丛下丅丛丁丈(七丝与丛丞专丈丌万 专且世与业七上丐丛) { }
 
 }

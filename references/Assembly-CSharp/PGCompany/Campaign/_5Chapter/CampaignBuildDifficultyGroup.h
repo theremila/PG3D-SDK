@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/_5Chapter/CampaignBuildDifficultyGroup.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.Campaign._5Chapter"sv, "class"sv, "CampaignBuildDifficultyGroup"sv, "public class CampaignBuildDifficultyGroup"sv, ""sv, 3, -1},
-    {"PGCompany.Campaign._5Chapter.CampaignBuildDifficultyGroup"sv, "field"sv, "DifficultyIndex"sv, "public 万丟丒丒世丙丂丑东 DifficultyIndex; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"PGCompany.Campaign._5Chapter.CampaignBuildDifficultyGroup"sv, "field"sv, "DifficultyIndex"sv, "public 丄丌东三下世丐万丒 DifficultyIndex; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"PGCompany.Campaign._5Chapter.CampaignBuildDifficultyGroup"sv, "field"sv, "Buildings"sv, "public List<CampaignBuildingData> Buildings; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"PGCompany.Campaign._5Chapter.CampaignBuildDifficultyGroup"sv, "method"sv, "CampaignBuildDifficultyGroup"sv, "public CampaignBuildDifficultyGroup() { }"sv, ""sv, 8, -1},
 }};

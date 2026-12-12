@@ -19,14 +19,14 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"Rilisoft.SkinMemento.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 20, -1},
     {"Rilisoft.SkinMemento"sv, "property"sv, "Skin"sv, "public string Skin"sv, ""sv, 23, -1},
     {"Rilisoft.SkinMemento.Skin"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 25, -1},
-    {"Rilisoft.SkinMemento"sv, "method"sv, "SkinMemento"sv, "public SkinMemento(string 丟丝万丏丟丑丈丗业, string 丐下丄丆丏世丁一一, string 丏专三丂上丞丕丒丕) { }"sv, ""sv, 28, -1},
-    {"Rilisoft.SkinMemento"sv, "method"sv, "Equals"sv, "public override bool Equals(SkinMemento 东丙丘丘万七且专丗) { }"sv, ""sv, 30, -1},
-    {"Rilisoft.SkinMemento"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }"sv, ""sv, 32, -1},
+    {"Rilisoft.SkinMemento"sv, "method"sv, "SkinMemento"sv, "public SkinMemento(string 三丄丛丛丌丂三丂丏, string 丞七专万丞丐一三丒, string 世业丞丌丝丈丆丂丕) { }"sv, ""sv, 28, -1},
+    {"Rilisoft.SkinMemento"sv, "method"sv, "Equals"sv, "public override bool Equals(SkinMemento 丙丁不下下丅东丄三) { }"sv, ""sv, 30, -1},
+    {"Rilisoft.SkinMemento"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }"sv, ""sv, 32, -1},
     {"Rilisoft.SkinMemento"sv, "method"sv, "get_Id"sv, "public string get_Id() { }"sv, ""sv, 34, -1},
     {"Rilisoft.SkinMemento"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, ""sv, 36, -1},
     {"Rilisoft.SkinMemento"sv, "method"sv, "get_Skin"sv, "public string get_Skin() { }"sv, ""sv, 38, -1},
     {"Rilisoft.SkinMemento"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 40, -1},
     {"Rilisoft.SkinMemento"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 42, -1},
-    {"Rilisoft.SkinMemento"sv, "method"sv, "丙丝丘世丆丕丙七丑"sv, "private int 丙丝丘世丆丕丙七丑() { }"sv, ""sv, 44, -1},
+    {"Rilisoft.SkinMemento"sv, "method"sv, "丙丈丅丄丗丂丈世丘"sv, "private int 丙丈丅丄丗丂丈世丘() { }"sv, ""sv, 44, -1},
 }};
 }

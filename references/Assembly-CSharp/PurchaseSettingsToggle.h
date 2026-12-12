@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PurchaseSettingsToggle"sv, "field"sv, "toggle"sv, "public UIToggle toggle; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PurchaseSettingsToggle"sv, "field"sv, "activeIndicator"sv, "public GameObject activeIndicator; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PurchaseSettingsToggle"sv, "method"sv, "PurchaseSettingsToggle"sv, "public PurchaseSettingsToggle() { }"sv, ""sv, 9, -1},
-    {"PurchaseSettingsToggle"sv, "method"sv, "TrySetActive"sv, "public void TrySetActive(string 丟丝万丏丟丑丈丗业) { }"sv, ""sv, 11, -1},
+    {"PurchaseSettingsToggle"sv, "method"sv, "TrySetActive"sv, "public void TrySetActive(string 三丄丛丛丌丂三丂丏) { }"sv, ""sv, 11, -1},
 }};
 }

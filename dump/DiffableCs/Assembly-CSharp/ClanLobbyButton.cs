@@ -12,12 +12,12 @@ public class ClanLobbyButton : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 一丙丕丈丄丝丞丟与(UIButton b) { }
+		internal void 丅上丞丄丛丛丑万丐(UIButton b) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丘丝丝丁丐丏丌与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丛丝丞丂丏业七丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ public class ClanLobbyButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝丘丝丝丁丐丏丌与(int <>1__state) { }
+		public 丆丛丝丞丂丏业七丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -79,8 +79,8 @@ public class ClanLobbyButton : MonoBehaviour
 	private GameObject tutorial; //Field offset: 0x68
 	[SerializeField]
 	private GameObject _newClanCraftItemsContainer; //Field offset: 0x70
-	private Coroutine 丁业丟丈丛不丐与丐; //Field offset: 0x78
-	private readonly 且丁丁丐不下万丑一 丆丘丗丆丕东丌丝一; //Field offset: 0x80
+	private Coroutine 丁丌丏与丌丟丁业丐; //Field offset: 0x78
+	private readonly 丒万专丁丛丈丕丟丈 丅下丕丟且万万下丛; //Field offset: 0x80
 	[SerializeField]
 	private GameObject unlockAnimationObject; //Field offset: 0x88
 
@@ -94,21 +94,21 @@ public class ClanLobbyButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丝丘丝丝丁丐丏丌与))]
-	private IEnumerator 丂丝下丐丕丆丌不业() { }
+	private void 丈且丆丙丑万七丝丄() { }
 
-	private void 丅丁七万世与丄丑下() { }
+	[IteratorStateMachine(typeof(丆丛丝丞丂丏业七丛))]
+	private IEnumerator 下丐东下不丅丛丁世() { }
 
-	private void 丅丆丁丁丗与下丆丕() { }
+	private void 与丝丗业上世丝丙世() { }
 
-	private void 丅世丙东丟丘丛丒世() { }
+	private void 丒丗丁丘丞丂丆且丕() { }
 
-	private void 丈丆丁七丈丆丟丁丑() { }
+	private void 丛丐丂丌丝丐丏且丏() { }
 
-	private void 丈专东丂丛业丐丕丏() { }
+	private void 东一三七丏丙丛丛万() { }
 
-	private void 与丌丞丘专一下丒丞() { }
+	private void 丝丁丛丒业丑丛丘丅() { }
 
-	private void 丑世丆丁丑三业丁上() { }
+	private void 丟东世世丅丄业丑丈() { }
 
 }

@@ -16,13 +16,13 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UIButtonFullscreen"sv, "field"sv, "drag"sv, "public UIDragObject drag; //Field offset: 0x40"sv, ""sv, 10, 64},
     {"UIButtonFullscreen"sv, "field"sv, "resize"sv, "public UIDragResize resize; //Field offset: 0x48"sv, ""sv, 11, 72},
     {"UIButtonFullscreen"sv, "field"sv, "speed"sv, "public float speed; //Field offset: 0x50"sv, ""sv, 12, 80},
-    {"UIButtonFullscreen"sv, "field"sv, "ease"sv, "public 东丕与丗万下丘丅丂 ease; //Field offset: 0x54"sv, ""sv, 13, 84},
+    {"UIButtonFullscreen"sv, "field"sv, "ease"sv, "public 上丕丁丈一丟一丑一 ease; //Field offset: 0x54"sv, ""sv, 13, 84},
     {"UIButtonFullscreen"sv, "field"sv, "defaultWidth"sv, "public int defaultWidth; //Field offset: 0x58"sv, ""sv, 14, 88},
     {"UIButtonFullscreen"sv, "field"sv, "defaultHeight"sv, "public int defaultHeight; //Field offset: 0x5C"sv, ""sv, 15, 92},
-    {"UIButtonFullscreen"sv, "field"sv, "丟与丁不丏丑丁丐丗"sv, "private bool 丟与丁不丏丑丁丐丗; //Field offset: 0x60"sv, ""sv, 16, 96},
+    {"UIButtonFullscreen"sv, "field"sv, "丟丛与三七三东丈一"sv, "private bool 丟丛与三七三东丈一; //Field offset: 0x60"sv, ""sv, 16, 96},
     {"UIButtonFullscreen"sv, "method"sv, "UIButtonFullscreen"sv, "public UIButtonFullscreen() { }"sv, ""sv, 18, -1},
     {"UIButtonFullscreen"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 20, -1},
     {"UIButtonFullscreen"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 22, -1},
-    {"UIButtonFullscreen"sv, "method"sv, "丘丘丂与丞丅丌丘不"sv, "private void 丘丘丂与丞丅丌丘不() { }"sv, ""sv, 24, -1},
+    {"UIButtonFullscreen"sv, "method"sv, "丑一丝专上且丞丅丁"sv, "private void 丑一丝专上且丞丅丁() { }"sv, ""sv, 24, -1},
 }};
 }

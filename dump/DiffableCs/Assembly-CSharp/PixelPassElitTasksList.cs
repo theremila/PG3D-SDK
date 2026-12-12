@@ -20,10 +20,10 @@ internal sealed class PixelPassElitTasksList : PGBehaviour
 	private UILabel descriptionLabel; //Field offset: 0x88
 	[SerializeField]
 	private Transform rewardParticlesParent; //Field offset: 0x90
-	private List<丐丝丐丂一不丌丐丏> 世丂丂与丒丌丕丏丗; //Field offset: 0x98
-	private 丒丏专下一丅丆上丐 丗丄丅丛与下丑丛丆; //Field offset: 0xA0
+	private List<丞丁丙专东丌丟丕业> 丙丝丗丟丈丅丌七与; //Field offset: 0x98
+	private 丕丞丙丆专七且丁丝 丈丂丞业丑上丞丑丒; //Field offset: 0xA0
 
-	internal 丒丏专下一丅丆上丐 丝业一丁丗丆丘丌下
+	internal 丕丞丙丆专七且丁丝 丕丌丗丑丅万丗丗且
 	{
 		internal get { } //Length: 8
 	}
@@ -36,10 +36,10 @@ internal sealed class PixelPassElitTasksList : PGBehaviour
 
 	private void UpdateDescription() { }
 
-	private void 丌上东丝丅丅丑丑丒() { }
+	internal 丕丞丙丆专七且丁丝 下丝丈丂专丗丈丈世() { }
 
-	internal 丒丏专下一丅丆上丐 丕丒专丄且七丁丞丛() { }
+	private void 不专丆丕丄且与七专() { }
 
-	internal void 丙一丈丞上万丑业丝(丒丏专下一丅丆上丐 丞东万业且业丙丂丒) { }
+	internal void 世丅专与且万丌丗七(丕丞丙丆专七且丁丝 丄与丞七丐丗丆丘丂) { }
 
 }

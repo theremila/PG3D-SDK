@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.TutorialHintUiSettings"sv, "field"sv, "offset"sv, "public Vector3 offset; //Field offset: 0x18"sv, "[Header(\"Смещение текстовой подсказки относительно центра элемента, куда она указывает\")]"sv, 6, 24},
     {"PGCompany.TutorialHintUiSettings"sv, "field"sv, "resourceOffset"sv, "public Vector3 resourceOffset; //Field offset: 0x24"sv, "[Header(\"Смещение загруженного ресурса относительно центра элемента\")]"sv, 8, 36},
     {"PGCompany.TutorialHintUiSettings"sv, "field"sv, "arrowOffset"sv, "public Vector2 arrowOffset; //Field offset: 0x30"sv, "[Header(\"Смещение стрелочки относительно её точки привязки\")]"sv, 10, 48},
-    {"PGCompany.TutorialHintUiSettings"sv, "field"sv, "arrowPosition"sv, "public 东不东丟丘丅丌丝丑 arrowPosition; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"PGCompany.TutorialHintUiSettings"sv, "field"sv, "arrowPosition"sv, "public 且且丕丗丟不丈丆丁 arrowPosition; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"PGCompany.TutorialHintUiSettings"sv, "method"sv, "TutorialHintUiSettings"sv, "public TutorialHintUiSettings() { }"sv, ""sv, 13, -1},
 }};
 }

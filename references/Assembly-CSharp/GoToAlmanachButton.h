@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GoToAlmanachButton.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GoToAlmanachButton"sv, "public class GoToAlmanachButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GoToAlmanachButton"sv, "field"sv, "东业丒丌丐上东丝丅"sv, "private int 东业丒丌丐上东丝丅; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GoToAlmanachButton"sv, "field"sv, "丘七三与三丟丈丄专"sv, "internal 丆丛丅业丕丆丛一丁 丘七三与三丟丈丄专; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"GoToAlmanachButton"sv, "field"sv, "且东下不万一丈且下"sv, "internal CategoryNames 且东下不万一丈且下; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"GoToAlmanachButton"sv, "field"sv, "万丕七丟丌丆丝丌丑"sv, "internal FilterMaps 万丕七丟丌丆丝丌丑; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"GoToAlmanachButton"sv, "field"sv, "不丒下丕丑七丈丘下"sv, "private int 不丒下丕丑七丈丘下; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"GoToAlmanachButton"sv, "field"sv, "与丗丈丌丅世丅丙丆"sv, "internal 丄万丈世丄业丂丅与 与丗丈丌丅世丅丙丆; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"GoToAlmanachButton"sv, "field"sv, "丈且丏丙业不丕上七"sv, "internal CategoryNames 丈且丏丙业不丕上七; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"GoToAlmanachButton"sv, "field"sv, "丙丙丌丆丘业丛丟丐"sv, "internal FilterMaps 丙丙丌丆丘业丛丟丐; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"GoToAlmanachButton"sv, "method"sv, "GoToAlmanachButton"sv, "public GoToAlmanachButton() { }"sv, ""sv, 10, -1},
     {"GoToAlmanachButton"sv, "method"sv, "GoToAlmanach"sv, "public void GoToAlmanach() { }"sv, ""sv, 12, -1},
-    {"GoToAlmanachButton"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(int 丏丛七专三丕丆世一) { }"sv, ""sv, 14, -1},
-    {"GoToAlmanachButton"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丆丛丅业丕丆丛一丁 上专专专丗丏不且七, CategoryNames 丞丑丆丐三丑万三丟, FilterMaps 丐丄业一东丌丄丟丈) { }"sv, ""sv, 16, -1},
+    {"GoToAlmanachButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 14, -1},
+    {"GoToAlmanachButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丄万丈世丄业丂丅与 丆万东丈丄丈且丂丕, CategoryNames 丒丟丝一丛丂丄丝丘, FilterMaps 七三丑下丐丆丄丗丘) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PlaceableItemUpgradeUIController"sv, "method"sv, "PlaceableItemUpgradeUIController"sv, "public PlaceableItemUpgradeUIController() { }"sv, ""sv, 12, -1},
     {"PlaceableItemUpgradeUIController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"PlaceableItemUpgradeUIController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"PlaceableItemUpgradeUIController"sv, "method"sv, "丌万一东丁丕丂丅上"sv, "private void 丌万一东丁丕丂丅上() { }"sv, ""sv, 18, -1},
+    {"PlaceableItemUpgradeUIController"sv, "method"sv, "上不丈世丞三下且下"sv, "private void 上不丈世丞三下且下() { }"sv, ""sv, 18, -1},
 }};
 }

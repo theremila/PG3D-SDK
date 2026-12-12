@@ -7,10 +7,10 @@ public class HexPosition
 
 	public HexPosition() { }
 
-	public HexPosition(HexCoords 业丌丈七东丅丒丂世, float 丈丅不丛丁丑丒丅七) { }
+	public HexPosition(HexCoords 丗丟丈丈丟丏不丛三, float 丘丌丆丐丑丒三且丞) { }
 
-	public Vector3 丝丗丅丐下丙丁丟世(float 万一东丒三丄丘丟东) { }
+	public Vector3 丁万丁丑丒丂丐丈丞(float 东丝七上上不丙一丝) { }
 
-	public static Vector3 丝丗丅丐下丙丁丟世(int 丂丞丈丁业丐下三丕, int 丗丕丕丞丂丝丆丐丂, float 丈丅不丛丁丑丒丅七, float 万一东丒三丄丘丟东) { }
+	public static Vector3 丁万丁丑丒丂丐丈丞(int 丌不丈丑七丁丘三丅, int 丏丑丛丙且丝下丂丟, float 丘丌丆丐丑丒三且丞, float 东丝七上上不丙一丝) { }
 
 }

@@ -2,7 +2,7 @@ namespace PGCompany;
 
 public class ClanDivisionPromotionInfoView : PGBehaviour
 {
-	private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x50
+	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x50
 
 	public ClanDivisionPromotionInfoView() { }
 

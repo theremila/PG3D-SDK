@@ -3,8 +3,23 @@ namespace UniqueEffects.Outline;
 [DisallowMultipleComponent]
 public sealed class OutlineRenderEffectManager : MonoBehaviour
 {
+	internal enum 三一丐丑丟丙专万丛 : int
+	{
+		Alpha = 0,
+		Premultiplied = 1,
+		Additive = 2,
+		Multiplicative = 3,
+	}
+
+	internal enum 丒七三丌世丆七丏丅 : int
+	{
+		Kawase = 0,
+		Gaussian = 1,
+		Bilateral = 2,
+	}
+
 	[CompilerGenerated]
-	private sealed class 下丈业丒不丑丁一三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丑且丟业专丛三丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +38,7 @@ public sealed class OutlineRenderEffectManager : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丈业丒不丑丁一三(int <>1__state) { }
+		public 丞丑且丟业专丛三丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,62 +56,47 @@ public sealed class OutlineRenderEffectManager : MonoBehaviour
 
 	}
 
-	internal enum 丒丏丐丛丌不丌与与 : int
-	{
-		Alpha = 0,
-		Premultiplied = 1,
-		Additive = 2,
-		Multiplicative = 3,
-	}
-
-	internal enum 丛丁丞丌丗丕丝丘东 : int
-	{
-		Kawase = 0,
-		Gaussian = 1,
-		Bilateral = 2,
-	}
-
-	private const string 七丐丝丐上丒不世丕; //Field offset: 0x0
-	private static readonly HashSet<OutlineEffectComponent> 丆丒丌专世丙上七丄; //Field offset: 0x0
-	private const string 业丌丂丘丌七丘七世; //Field offset: 0x0
-	private const int 丄丙丈下丐七丙丞万; //Field offset: 0x0
-	private const int 丘丞丟丈丟七丌七丆; //Field offset: 0x0
-	private const int 丐丒丗七业丟丞且丅; //Field offset: 0x0
-	private const int 丛丗丞七丝丕东专一; //Field offset: 0x0
-	private const int 世不万不丞丈东丒丞; //Field offset: 0x0
-	private const int 下丄不上业丏丒丄三; //Field offset: 0x0
-	private const int 丕丟三丟世丂丑丅万; //Field offset: 0x0
-	private const string 世上万东上丄上与一; //Field offset: 0x0
-	private const float 丙专世丄丆丕上丘丝; //Field offset: 0x0
-	private const string 且丐丘丞且丅丑业丌; //Field offset: 0x0
-	private const string 业丗万丛丏业丛丞三; //Field offset: 0x0
-	private const string 且一且万丏不丈丟丌; //Field offset: 0x0
-	private static readonly HashSet<CharacterDepthPrepassComponent> 丅丒世专丁丅丂不业; //Field offset: 0x8
-	private static readonly HashSet<Mesh> 丑上万业业东丙丕东; //Field offset: 0x10
-	private static readonly HashSet<Mesh> 且上丄专丆丞三丘丞; //Field offset: 0x18
-	private static readonly Dictionary<SkinnedMeshRenderer, Mesh> 三业丞丒丆东东东丕; //Field offset: 0x20
-	private static readonly List<SkinnedMeshRenderer> 专世上专丆丘丕万丁; //Field offset: 0x28
-	private static readonly int 丕且上不丗丁三与丗; //Field offset: 0x30
-	private static readonly int 丈七丐丏上丏丐丙一; //Field offset: 0x34
-	private static readonly int 且业丅丅丁丏世丏东; //Field offset: 0x38
-	private static readonly int 丒上丁上丕不上丏丘; //Field offset: 0x3C
-	private static readonly int 丗丂世世丙丟下丁与; //Field offset: 0x40
-	private static readonly int 世丄专且世丒丏丟专; //Field offset: 0x44
-	private static readonly int 丂丘不丁丆不下丛三; //Field offset: 0x48
-	private static readonly int 丙丄世七丈万丐丌不; //Field offset: 0x4C
-	private static readonly int 东丕丌丏万东丞专丕; //Field offset: 0x50
-	private static readonly int 下丘丌三不丙业丕丑; //Field offset: 0x54
-	private static readonly int 上上丒业丑丘丕七万; //Field offset: 0x58
-	private static readonly int 不丌丂丅一与丏丏七; //Field offset: 0x5C
-	private static readonly int 世下丑丗丘丕丝丏丅; //Field offset: 0x60
-	private static readonly int 且丂不上上万丏丕丄; //Field offset: 0x64
-	private static readonly int 丝丄世丒业丅下下不; //Field offset: 0x68
-	private static Camera[] 丈丈丈下与丟丞丈与; //Field offset: 0x70
-	private static int 丌丝丞上丆丕上丐一; //Field offset: 0x78
-	private static OutlineRenderEffectManager 下万丝丛业丁一丕丁; //Field offset: 0x80
-	private static bool 一丝丕七丏丈丒丌丅; //Field offset: 0x88
-	private static bool 且专不丗丞世一丈丘; //Field offset: 0x89
-	private static float 不丛丏丁丏丗一一丕; //Field offset: 0x8C
+	private const string 丘不上下丅丘下丕上; //Field offset: 0x0
+	private static readonly HashSet<OutlineEffectComponent> 丘三七上业三业丝丂; //Field offset: 0x0
+	private const string 丄万丅丐七万丒丐丟; //Field offset: 0x0
+	private const int 丗一万丁丏丅丅三不; //Field offset: 0x0
+	private const int 上丈三三且万丘丏世; //Field offset: 0x0
+	private const int 丗上世丛世丙下世丘; //Field offset: 0x0
+	private const int 丆且丑不丂丅丕丑丏; //Field offset: 0x0
+	private const int 丘丒七丄丅业丄丌与; //Field offset: 0x0
+	private const int 三上丁丄丄七与丕丈; //Field offset: 0x0
+	private const int 丁上丘丏丌世且丒且; //Field offset: 0x0
+	private const string 一世丗丈业东七丗丞; //Field offset: 0x0
+	private const float 丈丕丕丛丑不不七一; //Field offset: 0x0
+	private const string 一业世丄业丂与且专; //Field offset: 0x0
+	private const string 丕丂丟万丁丝丐专下; //Field offset: 0x0
+	private const string 七丅丒且丐丞丈丛世; //Field offset: 0x0
+	private static readonly HashSet<CharacterDepthPrepassComponent> 丝一丒一丈东丕丏丞; //Field offset: 0x8
+	private static readonly HashSet<Mesh> 世专丏东丆一丆世丌; //Field offset: 0x10
+	private static readonly HashSet<Mesh> 三丝丘下丂三与丕专; //Field offset: 0x18
+	private static readonly Dictionary<SkinnedMeshRenderer, Mesh> 专丐丝与丑丁下不丒; //Field offset: 0x20
+	private static readonly List<SkinnedMeshRenderer> 丌丝东丛丌丞丅丄丆; //Field offset: 0x28
+	private static readonly int 下丛上与世丌丈世丛; //Field offset: 0x30
+	private static readonly int 上业业丁丈丛丐专丙; //Field offset: 0x34
+	private static readonly int 丆丏三丟丁上东与丈; //Field offset: 0x38
+	private static readonly int 业下丟丛丄三上丄下; //Field offset: 0x3C
+	private static readonly int 专丒东七七一丟丞三; //Field offset: 0x40
+	private static readonly int 丝丁七丆丌下丄与三; //Field offset: 0x44
+	private static readonly int 丈丈丆丘与业丑丄丆; //Field offset: 0x48
+	private static readonly int 丄世丁丘丕丌丌丒东; //Field offset: 0x4C
+	private static readonly int 一丘丞丁下丕丅与万; //Field offset: 0x50
+	private static readonly int 丆丞丌丈丘世万丟丏; //Field offset: 0x54
+	private static readonly int 丗万业丅丄丛丅丗丁; //Field offset: 0x58
+	private static readonly int 丝丆上下丟丏七丟丁; //Field offset: 0x5C
+	private static readonly int 丕丈丒一丐上专下丂; //Field offset: 0x60
+	private static readonly int 丞丟丗丒丙丄丕丅丐; //Field offset: 0x64
+	private static readonly int 丙丐三丂不丗七世下; //Field offset: 0x68
+	private static Camera[] 下丌丌丙丏上丆丙丁; //Field offset: 0x70
+	private static int 万丒丆丕丈丕七三丝; //Field offset: 0x78
+	private static OutlineRenderEffectManager 上业三三专丝世业世; //Field offset: 0x80
+	private static bool 七世专不丆世丑与丛; //Field offset: 0x88
+	private static bool 七丞丁上丕丅不世上; //Field offset: 0x89
+	private static float 丝丛丂七丐丒丒丈丐; //Field offset: 0x8C
 	[Header("Outline")]
 	[SerializeField]
 	private float minOffset; //Field offset: 0x20
@@ -113,7 +113,7 @@ public sealed class OutlineRenderEffectManager : MonoBehaviour
 	[SerializeField]
 	private int blurIterations; //Field offset: 0x34
 	[SerializeField]
-	private 丛丁丞丌丗丕丝丘东 blurMode; //Field offset: 0x38
+	private 丒七三丌世丆七丏丅 blurMode; //Field offset: 0x38
 	[FormerlySerializedAs("blurOffset")]
 	[SerializeField]
 	private float minBlurOffset; //Field offset: 0x3C
@@ -141,46 +141,46 @@ public sealed class OutlineRenderEffectManager : MonoBehaviour
 	[SerializeField]
 	private float showDistance; //Field offset: 0x64
 	[SerializeField]
-	private 丒丏丐丛丌不丌与与 finalBlendMode; //Field offset: 0x68
+	private 三一丐丑丟丙专万丛 finalBlendMode; //Field offset: 0x68
 	[SerializeField]
 	private bool debugLogging; //Field offset: 0x6C
-	private readonly Dictionary<OutlineEffectComponent, Material> 且世丟丒业丄丆丗与; //Field offset: 0x70
-	private Camera 丙东专且且七业世丞; //Field offset: 0x78
-	private CommandBuffer 业不丆丆丙丈下专七; //Field offset: 0x80
-	private RenderTexture 丞丕业专丛且丑业丄; //Field offset: 0x88
-	private Material 专丁丗丁丑万下丝丕; //Field offset: 0x90
-	private Material 丙万丞丏丐且丌丂丅; //Field offset: 0x98
-	private Material 世下丘下丘下且丁丄; //Field offset: 0xA0
-	private Material 丁业丌丗丆丘世丙丐; //Field offset: 0xA8
-	private OutlineRenderEffectCameraHook 丂丄七三且丕丐丝东; //Field offset: 0xB0
-	private int 专一万丞且世业三一; //Field offset: 0xB8
-	private int 一丒丂三丛丏世丒丑; //Field offset: 0xBC
-	private int 丈丁丂丆业丝丁丕丆; //Field offset: 0xC0
-	private readonly Dictionary<String, String> 且丑丛业丗下业丘业; //Field offset: 0xC8
-	private readonly HashSet<OutlineEffectComponent> 丙世丁东丝世世东且; //Field offset: 0xD0
-	private Coroutine 丕东一专丏丌丗万丁; //Field offset: 0xD8
-	private int 丄丟丒且丙下丙东丝; //Field offset: 0xE0
+	private readonly Dictionary<OutlineEffectComponent, Material> 丛下与丏东丑丄丆丙; //Field offset: 0x70
+	private Camera 与业丏丑三且不丞七; //Field offset: 0x78
+	private CommandBuffer 丝丛丌丐丐丅丈且丟; //Field offset: 0x80
+	private RenderTexture 丈与丙丙上东丄丑七; //Field offset: 0x88
+	private Material 丌丘丛一丄下丞七丂; //Field offset: 0x90
+	private Material 下丞丆七丌业丕丞丙; //Field offset: 0x98
+	private Material 丌丑三下丞业丗万东; //Field offset: 0xA0
+	private Material 且万七丗丌丛丞丝且; //Field offset: 0xA8
+	private OutlineRenderEffectCameraHook 丆丕丙丒丗丁丈丘丝; //Field offset: 0xB0
+	private int 丐丘丛世丏万万丒丐; //Field offset: 0xB8
+	private int 东丂七丞一三丆三丙; //Field offset: 0xBC
+	private int 丒七丈七万丄丑丄三; //Field offset: 0xC0
+	private readonly Dictionary<String, String> 七三丛世丂丒东丞丑; //Field offset: 0xC8
+	private readonly HashSet<OutlineEffectComponent> 业丏丐丁丟丘上世丁; //Field offset: 0xD0
+	private Coroutine 上七丝丂丌丁丁丘丗; //Field offset: 0xD8
+	private int 万东丐丕三且丑七下; //Field offset: 0xE0
 
-	internal static bool 七七丐三丆万且世业
+	internal static bool 丆丝不世一七上东丛
 	{
 		internal get { } //Length: 706
 	}
 
-	private static int 丈丁丛丁丅丕下上世
-	{
-		private get { } //Length: 229
-	}
-
-	public static OutlineRenderEffectManager 丒丘丆丒丟丕万东东
+	public static OutlineRenderEffectManager 丑一三丏不丞上丅万
 	{
 		 get { } //Length: 585
+	}
+
+	private static int 丞丟丅上一七丕万三
+	{
+		private get { } //Length: 229
 	}
 
 	private static OutlineRenderEffectManager() { }
 
 	public OutlineRenderEffectManager() { }
 
-	public static void BindSkinnedMesh(SkinnedMeshRenderer 丂且上丘业上不丌丟, Mesh 且上万丁丙丌丘且一) { }
+	public static void BindSkinnedMesh(SkinnedMeshRenderer 丌业丕丐三丒丙丕丕, Mesh 东万丄丐与下丈丅丁) { }
 
 	public static OutlineRenderEffectManager get_Instance() { }
 
@@ -188,137 +188,137 @@ public sealed class OutlineRenderEffectManager : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public static bool PrepareOutlineNormals(Mesh 且上万丁丙丌丘且一) { }
+	public static bool PrepareOutlineNormals(Mesh 东万丄丐与下丈丅丁) { }
 
-	public static void PrepareOutlineNormals(Renderer 丂且上丘业上不丌丟) { }
+	public static void PrepareOutlineNormals(Renderer 丌业丕丐三丒丙丕丕) { }
 
-	public static void PrepareOutlineNormals(OutlineEffectComponent 丙丙东丅丈丐丆丞与) { }
+	public static void PrepareOutlineNormals(OutlineEffectComponent 丛一丞丏三丌丙丛丞) { }
 
-	public static void Register(OutlineEffectComponent 丙丙东丅丈丐丆丞与) { }
+	public static void Register(OutlineEffectComponent 丛一丞丏三丌丙丛丞) { }
 
-	public static void RegisterDepthPrepass(CharacterDepthPrepassComponent 丙丙东丅丈丐丆丞与) { }
+	public static void RegisterDepthPrepass(CharacterDepthPrepassComponent 丛一丞丏三丌丙丛丞) { }
 
 	public static void SetDirty() { }
 
-	public static void Unregister(OutlineEffectComponent 丙丙东丅丈丐丆丞与) { }
+	public static void Unregister(OutlineEffectComponent 丛一丞丏三丌丙丛丞) { }
 
-	public static void UnregisterDepthPrepass(CharacterDepthPrepassComponent 丙丙东丅丈丐丆丞与) { }
+	public static void UnregisterDepthPrepass(CharacterDepthPrepassComponent 丛一丞丏三丌丙丛丞) { }
 
 	private void Update() { }
 
-	private RenderTexture 丁丂丒丁丙七丂丞丐() { }
+	private void 一七丆东丌丛丅且丕() { }
 
-	private Camera 丁丂丗丐不丆丝丘丐() { }
+	private void 一三万丝不丐与丑七() { }
 
-	private static void 丁丙丄丅丈丆丂丂丒() { }
+	private void 一东丆东丘丈东下一() { }
 
-	private static bool 丂丆东下丘丞丁丛东(Camera 丂与世与丛丁丂三不) { }
+	private void 丂且丆上万丆丑世且() { }
 
-	private static void 丂三七万丌丝丟下丐() { }
+	private RenderTexture 丂且下世丛丘丛专丄(out RenderTexture 且东丛世丛丄丏丘丏) { }
 
-	private bool 丂专业丁上上且丆且(OutlineEffectComponent 丙丙东丅丈丐丆丞与) { }
+	private void 丂丟上业丏丂与下丞() { }
 
-	private void 丂世丗万一丞与万丕() { }
+	private void 七七丘丏丄七丁丝上() { }
 
-	private void 七三丟万丄下丐丕丙() { }
+	private static RenderTextureDescriptor 七丕丞丑下丛丁丈丂(int 丗丅不丝万丝丂丁上, int 丟且丗与丙丛七丗万) { }
 
-	private void 丄丑丅丏丁丌下万丙() { }
+	private void 丅东丂下专丅东世丆() { }
 
-	private void 丄丕东与且丙丝不丞() { }
+	private static float 万与丞且与东丑丕丂(OutlineEffectComponent 丛一丞丏三丌丙丛丞, Vector3 业丅丞丛丄丒丅丆丗) { }
 
-	internal static bool 丄丙与丈丂专下专丄() { }
+	internal void 万世丙丞上丁世上丐(OutlineRenderEffectCameraHook 丗七丗三丗世丞一专, Camera 丙丘丘七一丁丕七丁) { }
 
-	private void 丅丂专丟丑丟与不不() { }
+	private static void 丈七丒世三丗丒与七() { }
 
-	private static void 丅三丅丈丄一丒且丟(out int 丘且丝丘丕三一世上, out int 七丁丗丄丙东丁丂丂) { }
+	private static int 丈上上丛丐丘丗丞丁() { }
 
-	private static bool 丅丌专万丛丝与丐丏(Camera 上丒丕三丛一丐丕东, Camera 丙万丞丒专三丒专丙) { }
+	private void 丈不三丁丑下万一丝() { }
 
-	private void 丅丏丈丘丗三丂七丘() { }
+	private RenderTexture 丈世且丐业与下丞丕(out RenderTexture 且东丛世丛丄丏丘丏) { }
 
-	private static string 丆不丅丁丘三丅一丆(object 且丄丐丄丒丌东丙万) { }
+	private void 三丂丒丐丘世一丆万() { }
 
-	private static int 万与丛东丛丐丝丅丞() { }
+	private void 上上东丄丄丙丞七丑() { }
 
-	[IteratorStateMachine(typeof(下丈业丒不丑丁一三))]
-	private IEnumerator 万专丁三世七东丛丒() { }
+	private void 丌丟丌丂七万丑丝专(OutlineEffectComponent 丛一丞丏三丌丙丛丞) { }
 
-	private void 万丞丂七丐丒丈丂三(string 丗丁丈丒丕三丗东丅) { }
+	private void 不丝丂万丑丌丒丆丈() { }
 
-	private RenderTexture 万丟丞不丙丑业一丁(int 丂丞丆丘丐万业丗业, bool 世丟丆丄且东七不一, out RenderTexture 世下丗丒不丕世丕丂) { }
+	private void 与上丘丆丆丆丁丗丄() { }
 
-	private static bool 丈丙上丙不丗丘丂丅(Camera 丂与世与丛丁丂三不) { }
+	internal static bool 与丌丞丟丁丌丅丑丌() { }
 
-	private void 三丄业万丕丛丞丁丁() { }
+	private void 丏丌专丄丙与丞丒丘(Material 丑业三丛丞丝丑丈三) { }
 
-	private static void 三丐与丂丆丏且万丙(SkinnedMeshRenderer 丂且上丘业上不丌丟, Mesh 且上万丁丙丌丘且一) { }
+	internal void 丏专不且丙丐世丝丂(OutlineRenderEffectCameraHook 丗七丗三丗世丞一专, Camera 丙丘丘七一丁丕七丁, RenderTexture 丕万世丒专丄业不丝, RenderTexture 丁丆丞丒世一丂丐丄) { }
 
-	private void 三丝丂丟业三万下丛() { }
+	private Camera 丏丗丞上丌丌丅丄下() { }
 
-	private void 上东丑下丝与且丟丅(float 丙丏丅一丐世业丒丆) { }
+	private RenderTexture 丐丏丝与东丂丈丟丈() { }
 
-	private static int 下与且专丒丄丒丂与(Camera 丂与世与丛丁丂三不) { }
+	private static bool 丑一世一且东丗一业(Camera 专丅丌专三且专世下) { }
 
-	private static int 下丏三七丗丂丐丝丛(Renderer 丂且上丘业上不丌丟) { }
+	private static bool 丑丁丁七下丑上丛专(Camera 专丅丌专三且专世下) { }
 
-	private void 下丝丈丞丁丕一专丒() { }
+	private void 丑丏专且东丌且丑丆() { }
 
-	private static Mesh 丌七丅丝丁丄业七东(Renderer 丂且上丘业上不丌丟) { }
+	private bool 丑丑与一丙丐一丛丛(OutlineEffectComponent 丛一丞丏三丌丙丛丞) { }
 
-	private Material 丌丈丕丄上东丕万丑(OutlineEffectComponent 丙丙东丅丈丐丆丞与) { }
+	private void 丑世不丅七七不东七() { }
 
-	private RenderTexture 丌与世丘下丞七下丝(out RenderTexture 世下丗丒不丕世丕丂) { }
+	private static bool 丑东七丝下业东世丁(Camera 专丅丌专三且专世下) { }
 
-	private static bool 不三不专丅丞丑世丗() { }
+	private bool 丒丄丟丏丘且丗下丁() { }
 
-	private void 不丙与且丆丑丘丙丄(OutlineEffectComponent 丙丙东丅丈丐丆丞与) { }
+	private static bool 专丞丅丆下东一与丝() { }
 
-	private void 与丟上丌业丝丒三世() { }
+	private static Camera 丗上丁丞业丙丒上丁() { }
 
-	private static Material 丏专丞世丒上一下丈(string 丘七七七丙与一一丂) { }
+	private void 且丌丕丅丅业下丟业(string 丒丕三丗七且丑丄且) { }
 
-	private static bool 丏丟与世丐下丝万万(Camera 丂与世与丛丁丂三不) { }
+	private void 且丑万丅丕业丈丄东(Material 丑业三丛丞丝丑丈三) { }
 
-	private void 丐且丑丏丑丒专丞丌() { }
+	private static string 且丘七业下丐丆三丄(Camera 专丅丌专三且专世下) { }
 
-	private static RenderTextureDescriptor 丑丁丒丒丅丁世丘且(int 丘丒下丛丒丂丅丄丐, int 丂丈丛世丒丟丐一不) { }
+	private RenderTexture 丕丒丝与丘东万丘东(int 专丄丂丁丐不世丛丏, bool 丛丂且上不丄丂丁丌, out RenderTexture 且东丛世丛丄丏丘丏) { }
 
-	private void 丒丄丑丒一七丘三下() { }
+	private void 丕专不丛丝丗世丆丗(Renderer 丌业丕丐三丒丙丕丕, Material 丑业三丛丞丝丑丈三) { }
 
-	private static bool 丒丝丏与丗丈丅一上(OutlineEffectComponent 丙丙东丅丈丐丆丞与) { }
+	private static void 丕丟七丙一丘丂三丐(out int 丟丅丑且业七丛丛专, out int 丑丈三丛丙丅丟丑丛) { }
 
-	private RenderTexture 专下丏丘丁业丆七丕(out RenderTexture 世下丗丒不丕世丕丂) { }
+	private static void 世丐丈丅三丄一万三(object 丕世上丌丆丌丑丆且) { }
 
-	private void 专丏丞且丆不丅丒丐(Material 丒丐丘丞七丅丁丙丛) { }
+	private void 世丙丌下丒丝不东丈(float 三丗丈丐专上东丆丟) { }
 
-	private void 专丟丅七下丈丑东丈(Renderer 丂且上丘业上不丌丟, Material 丒丐丘丞七丅丁丙丛) { }
+	private static Mesh 世业与丅丈万与丟丆(Renderer 丌业丕丐三丒丙丕丕) { }
 
-	private static void 丗丙丑且与上丞一专() { }
+	[IteratorStateMachine(typeof(丞丑且丟业专丛三丏))]
+	private IEnumerator 丘东不丌丁丅与丌不() { }
 
-	internal void 丗丝业丝丅丕丒丄七(OutlineRenderEffectCameraHook 丁丞下丌万丏丝专丕, Camera 丝丆丅丄丆丌丕一丁) { }
+	private static string 丘丝世丁丅下丁丌与(object 丕世上丌丆丌丑丆且) { }
 
-	private void 且丞丘万专丘丒与世(Material 丒丐丘丞七丅丁丙丛) { }
+	private static bool 丙丅与丕丂业丐丏丑(Camera 丐不专丞丗丛丁丘丌, Camera 七丕不丛三丄丅丝七) { }
 
-	private void 丘七上七丌丞丅丌丌() { }
+	private static Material 业丑不丏丗且七丞下(string 丒不丈七东东丑且上) { }
 
-	private static Camera 丙下丄东丆丛丕丐且() { }
+	private static void 业丕东七东丝丅丟三() { }
 
-	private void 丙丗丗丝三丁丂丟世() { }
+	private static int 东丂丙丈丛丗丒丏丆(Renderer 丌业丕丐三丒丙丕丕) { }
 
-	private static string 业七丑丌丄丄与丅且(Camera 丂与世与丛丁丂三不) { }
+	private static void 东丕丘丞丌业丌丒丈() { }
 
-	private static float 丛丑七不丄丘世世三(OutlineEffectComponent 丙丙东丅丈丐丆丞与, Vector3 丞东一万与七丁世丝) { }
+	private RenderTexture 丝丄丐万与丈下丏丌(out RenderTexture 且东丛世丛丄丏丘丏) { }
 
-	private bool 丛丕丘丄丅丞上东丌() { }
+	private static bool 丞上不丘丄业东丄丝(OutlineEffectComponent 丛一丞丏三丌丙丛丞) { }
 
-	private void 东七丙丘丒丞一不丛() { }
+	private static void 丞丌丞世万丟业专丝(SkinnedMeshRenderer 丌业丕丐三丒丙丕丕, Mesh 东万丄丐与下丈丅丁) { }
 
-	internal void 丝丛丅一下丘上三丄(OutlineRenderEffectCameraHook 丁丞下丌万丏丝专丕, Camera 丝丆丅丄丆丌丕一丁, RenderTexture 与七万丘且上丅丘丌, RenderTexture 丛七丘丕三三下丐东) { }
+	private Material 丞专丕不东丘丆丝丐(OutlineEffectComponent 丛一丞丏三丌丙丛丞) { }
 
-	private static void 丝丛丅三丙丝丑世与(object 且丄丐丄丒丌东丙万) { }
+	private void 丟一丙且丌且丙丈丐() { }
 
-	private RenderTexture 丞万丂丘丕丕东丆且(out RenderTexture 世下丗丒不丕世丕丂) { }
+	private void 丟下下丙东东不丗丅() { }
 
-	private void 丟丒且丗业业丕丒丝() { }
+	private static int 丟丏下业且丕与丕丘(Camera 专丅丌专三且专世下) { }
 
 }

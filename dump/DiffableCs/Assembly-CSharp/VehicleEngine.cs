@@ -3,7 +3,7 @@
 public class VehicleEngine : TransportEngineBase
 {
 	[CompilerGenerated]
-	private sealed class 丗丆世上且丐丅丙丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一三丙丐业丐下下丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class VehicleEngine : TransportEngineBase
 		}
 
 		[DebuggerHidden]
-		public 丗丆世上且丐丅丙丌(int <>1__state) { }
+		public 一三丙丐业丐下下丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,12 +40,12 @@ public class VehicleEngine : TransportEngineBase
 
 	}
 
-	private const int 专上丌丗丈丙下丁丘; //Field offset: 0x0
+	private const int 丐丑丘丅世丒丕丁三; //Field offset: 0x0
 	public float carGrip; //Field offset: 0x70
 	public Rigidbody carRigidbody; //Field offset: 0x78
 	public Transform CenterOfMass; //Field offset: 0x80
-	private bool 丟专丆丁丞丗不三丑; //Field offset: 0x88
-	internal int 业上东万丂丛专丑丝; //Field offset: 0x8C
+	private bool 万丒丙丆丗丄丅丁丌; //Field offset: 0x88
+	internal int 丙丄下世下丒不丂丕; //Field offset: 0x8C
 	public float dotProd; //Field offset: 0x90
 	public float gearChangeTime; //Field offset: 0x94
 	public float gearTime; //Field offset: 0x98
@@ -53,7 +53,7 @@ public class VehicleEngine : TransportEngineBase
 	[Header("Input")]
 	public float horizontal; //Field offset: 0xA0
 	public bool isBrake; //Field offset: 0xA4
-	private bool 丛专丈丒丄丞七一专; //Field offset: 0xA5
+	private bool 业丛世丄不丘丘七专; //Field offset: 0xA5
 	public bool isGrounded; //Field offset: 0xA6
 	public float maxSpeed; //Field offset: 0xA8
 	public GameObject[] sideColliders; //Field offset: 0xB0
@@ -63,8 +63,8 @@ public class VehicleEngine : TransportEngineBase
 	private float prewarmAssistTimeAction; //Field offset: 0xC0
 	[SerializeField]
 	private float prewarmAssistTimeGetting; //Field offset: 0xC4
-	internal float 丒丅丆丌且上七丞丆; //Field offset: 0xC8
-	private float 丂丄上万丞丘丄一七; //Field offset: 0xCC
+	internal float 丘丄丝丑不丕丆世上; //Field offset: 0xC8
+	private float 专与丏下下丝下丆不; //Field offset: 0xCC
 	public float torque; //Field offset: 0xD0
 	public GameObject unflipCollider; //Field offset: 0xD8
 	[SerializeField]
@@ -72,33 +72,33 @@ public class VehicleEngine : TransportEngineBase
 	public float vertical; //Field offset: 0xE8
 	[Header("View")]
 	public VehicleView view; //Field offset: 0xF0
-	private WheelHit 丁专东丁一东丁丕东; //Field offset: 0xF8
-	protected float 三丅丞丒且专专丏丙; //Field offset: 0x140
+	private WheelHit 丄与丕且丄下丌丐业; //Field offset: 0xF8
+	protected float 七丞丂丕丐丐丝上且; //Field offset: 0x140
 	[Header("Phisics Paramas")]
 	public float wheelSteerAngle; //Field offset: 0x144
 	public WheelCollider[] wheels; //Field offset: 0x148
-	private float 丆世丞万丞东丁丒丌; //Field offset: 0x150
-	private float 丏专丝专上丑丛世世; //Field offset: 0x154
-	internal float 世丝丒与不丛丆与丂; //Field offset: 0x158
-	internal float 丞专专丗世丛丁丁丒; //Field offset: 0x15C
-	internal float 丛丈丟丞丗丛丑丗丂; //Field offset: 0x160
-	private int 丈丗丘丌丛丂万与丑; //Field offset: 0x164
-	private string 专丈丛世丏丁上丟丁; //Field offset: 0x168
-	private Coroutine 丈丟七世业丈世丑丒; //Field offset: 0x170
+	private float 一丞丑丄专一专一丌; //Field offset: 0x150
+	private float 三丌丆丁丝丞上东丅; //Field offset: 0x154
+	internal float 丘丛丟丏丆上业丙丅; //Field offset: 0x158
+	internal float 三丕业丏七丘丛三丐; //Field offset: 0x15C
+	internal float 丁丝一且丐不世丞业; //Field offset: 0x160
+	private int 东丅丂丒上东世丐不; //Field offset: 0x164
+	private string 且不丞丆丈世丙专世; //Field offset: 0x168
+	private Coroutine 丗丅丙丕丕丘三丛专; //Field offset: 0x170
 
-	 VehicleController 下三与丄丘丛与丄丁
-	{
-		 get { } //Length: 8
-	}
-
-	internal virtual float 丑丂万丆丁丛丑丅丘
+	internal virtual float 丆丑不丝业东丈丄丏
 	{
 		internal get { } //Length: 9
 	}
 
-	protected bool 丞丏丝三专东丑丒丕
+	protected bool 丗业与丈一丟丘且不
 	{
 		 get { } //Length: 12
+	}
+
+	 VehicleController 丞丁丗丙丒下且上下
+	{
+		 get { } //Length: 8
 	}
 
 	public VehicleEngine() { }
@@ -109,37 +109,37 @@ public class VehicleEngine : TransportEngineBase
 
 	private void Update() { }
 
-	internal void 丁万丏丛丑丐丒丙丁(string 一丗丒丕丕七丐丐与, int 万不七丒丛丐丂与丘, bool 与丁丟一下丕一丆万) { }
+	internal override void 丁与下上东丛丑东丐() { }
 
-	protected override void 丄且丝专专丞丛世丘() { }
+	private void 丂丌丕上丟丟丐下一() { }
 
-	protected override void 丄丕丛与丅上丝与丌() { }
+	protected override void 七下不不丝丂丑丌丌() { }
 
-	protected override void 万丙一且丟世丐上丏() { }
+	private void 七丑业丅丛丅丟丏丟() { }
 
-	protected override void 丈世上专上七丞丕丑() { }
+	protected override void 丄丞丂丝业丄丁专丛() { }
 
-	private void 丈业丘万丞丅丛丑东() { }
+	[IteratorStateMachine(typeof(一三丙丐业丐下下丐))]
+	private IEnumerator 丅丗专与丏丛丈不丞() { }
 
-	internal virtual float 下与七丄丈七下丄丅() { }
+	internal void 丅东丈丟万丝专丝丏(float 丕七丗专下丝丝东世, float 与不丐下上丙丅业七, float 不丘下丑世上上丛丈) { }
 
-	protected bool 不专世丂三丑丕三丅() { }
+	private void 三东一下丕丄东丌世() { }
 
-	[IteratorStateMachine(typeof(丗丆世上且丐丅丙丌))]
-	private IEnumerator 不丞丗东不下丑七丄() { }
+	protected override void 丌东丌与且丆丁不与() { }
 
-	internal override void 丏丛一丘三专丅丙东() { }
+	internal virtual float 丏丘东不丞丙丙丅七() { }
 
-	private void 丐丑不丄丞丅丕丈丐() { }
+	protected override void 丏丝下丗不丂丒与且() { }
 
-	internal void 丑且丈七一世丒下丂() { }
+	protected bool 丒丟丈丒丑丁一专不() { }
 
-	internal void 丕七丑丑上丞万丂丝(float 丕丘丟三丞丘丌丈且, float 丒东丒专丘丂丕丝丘, float 丒丁丏丝一丘丐丁丁) { }
+	internal void 专丁丆丄丕上七丅与(string 东一与丂丗丛不丘丘, int 丂丕丏丅专丈万丕业, bool 世丌丌丐世不丗不丗) { }
 
-	 VehicleController 丘专丅丂三丞万丝丛() { }
+	 VehicleController 专丙丌东业东东丙丑() { }
 
-	private void 丘丞丂与丁丆业不丙() { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
-	private void 东不丞东丂不丄不丕() { }
+	internal void 丞万丘丕不且一丞且() { }
 
 }

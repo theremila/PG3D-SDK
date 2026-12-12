@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"FortKilledByUI"sv, "field"sv, "mobModuleTypeIcons"sv, "public Texture[] mobModuleTypeIcons; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"FortKilledByUI"sv, "field"sv, "mobModule"sv, "public UITexture mobModule; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"FortKilledByUI"sv, "method"sv, "FortKilledByUI"sv, "public FortKilledByUI() { }"sv, ""sv, 11, -1},
-    {"FortKilledByUI"sv, "method"sv, "上业万丘丆业丑丝丝"sv, "internal void 上业万丘丆业丑丝丝(string 丄万上丆与丘且一丆) { }"sv, ""sv, 13, -1},
-    {"FortKilledByUI"sv, "method"sv, "丑且丂丆万世世丄丅"sv, "internal void 丑且丂丆万世世丄丅() { }"sv, ""sv, 15, -1},
+    {"FortKilledByUI"sv, "method"sv, "丂三丁丗丘丛与下丁"sv, "internal void 丂三丁丗丘丛与下丁(string 一丐丅世丑丑丙丞且) { }"sv, ""sv, 13, -1},
+    {"FortKilledByUI"sv, "method"sv, "丅三丏丂且丘丒丁丘"sv, "internal void 丅三丏丂且丘丒丁丘() { }"sv, ""sv, 15, -1},
 }};
 }

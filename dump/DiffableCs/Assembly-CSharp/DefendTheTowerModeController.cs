@@ -13,26 +13,26 @@ internal sealed class DefendTheTowerModeController : OnlineModeController
 
 	public virtual void Initialize() { }
 
-	protected virtual 业丒丐且不丏且一万 一丑丅与不世一丘丞(丁七丁丌丛丒丛丑丒 丐丈丗丗丟丟三丅丌) { }
+	internal void 丂不丅一丆丟丕七与() { }
 
-	internal virtual void 一丛业不与丂丛丈专() { }
+	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
 
-	protected virtual void 丄丛丁万万丙丌万丒(丁七丁丌丛丒丛丑丒 丐丈丗丗丟丟三丅丌) { }
+	private void 七世丌丏且万专丞且() { }
 
-	private void 万丁东万上三业丒丑() { }
+	internal virtual void 三上三丛丂丛丂专丟() { }
 
-	private void 万丟丐丐丈七丐丆七() { }
+	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
 
-	internal virtual void 三丄丐下丑丒三业丂() { }
+	internal virtual bool 不丌丗丙下东丗丄丒() { }
 
-	protected virtual void 不丏丐业丄丈专丏丌(bool 万丁丝丝丄且丆不业) { }
+	internal virtual void 不丟丏丒丁丈丈上丒() { }
 
-	protected virtual void 丑丙且丏丐丘丟三七() { }
+	private void 丐丂上丁丂与丘丌东() { }
 
-	internal virtual void 且丈丁丒丕丆丌丏丄() { }
+	protected virtual void 丗丛不三专专与丟东(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
 
-	internal void 丝丐七丑上丑东丑丁() { }
+	internal virtual void 且丁世丗丝一丄丛丛() { }
 
-	internal virtual bool 丟业丒丒丌丗丈且丗() { }
+	protected virtual void 丕丝丒七丝丗东业专() { }
 
 }

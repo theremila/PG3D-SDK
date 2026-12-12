@@ -9,7 +9,7 @@ public abstract class InputControl : InputControl
 
 	internal InputProcessor<TValue>[] processors
 	{
-		internal get { } //Length: 95
+		internal get { } //Length: 30
 	}
 
 	[IsReadOnly]

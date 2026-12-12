@@ -4,7 +4,7 @@ namespace PGCompany.Samustai.Menu;
 public class TabTimeSwitcher : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业专三丛三丂不丝下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丗丞丙上丌世丝丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class TabTimeSwitcher : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业专三丛三丂不丝下(int <>1__state) { }
+		public 不丗丞丙上丌世丝丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -48,7 +48,7 @@ public class TabTimeSwitcher : MonoBehaviour
 
 	private void Awake() { }
 
-	[IteratorStateMachine(typeof(业专三丛三丂不丝下))]
-	private IEnumerator 丆丙东丁丞东不丆丞() { }
+	[IteratorStateMachine(typeof(不丗丞丙上丌世丝丁))]
+	private IEnumerator 丅万丑丕丅丕上丝丕() { }
 
 }

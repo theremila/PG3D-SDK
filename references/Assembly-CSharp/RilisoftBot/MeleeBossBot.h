@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/RilisoftBot/MeleeBos
 inline constexpr std::array<Declaration, 3> declarations{{
     {"RilisoftBot"sv, "class"sv, "MeleeBossBot"sv, "internal class MeleeBossBot : MeleeBot"sv, ""sv, 3, -1},
     {"RilisoftBot.MeleeBossBot"sv, "method"sv, "MeleeBossBot"sv, "public MeleeBossBot() { }"sv, ""sv, 6, -1},
-    {"RilisoftBot.MeleeBossBot"sv, "method"sv, "丈丂丗丙丆丘万下三"sv, "protected virtual void 丈丂丗丙丆丘万下三() { }"sv, ""sv, 8, -1},
+    {"RilisoftBot.MeleeBossBot"sv, "method"sv, "上上与丛专丏丒丆业"sv, "protected virtual void 上上与丛专丏丒丆业() { }"sv, ""sv, 8, -1},
 }};
 }

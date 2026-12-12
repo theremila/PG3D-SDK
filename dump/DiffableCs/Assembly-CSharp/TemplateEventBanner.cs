@@ -1,25 +1,25 @@
 //Type is in global namespace
 
-internal sealed class TemplateEventBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class TemplateEventBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
 	[CompilerGenerated]
-	private sealed class 丏丙丆东丏专丐不不
+	private sealed class 七一万不丁丐与丕三
 	{
 		public float deadline; //Field offset: 0x10
 
-		public 丏丙丆东丏专丐不不() { }
+		public 七一万不丁丐与丕三() { }
 
-		internal bool 东丆丟丘丞与业专丂() { }
+		internal bool 丝东丌丏丌且万丑丈() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丘一丁丑丏丏丈七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丐丞上七一万上丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BannerWindowType windowType; //Field offset: 0x20
-		public 丕丅丅丒丒万丗丏丅 bannerParams; //Field offset: 0x28
+		public 丛专世丗不世且丛专 bannerParams; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -34,7 +34,7 @@ internal sealed class TemplateEventBanner : BannerWindowWithBack, 三一丈七�
 		}
 
 		[DebuggerHidden]
-		public 专丘一丁丑丏丏丈七(int <>1__state) { }
+		public 专丐丞上七一万上丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,27 +53,27 @@ internal sealed class TemplateEventBanner : BannerWindowWithBack, 三一丈七�
 	}
 
 	[CompilerGenerated]
-	private static Action 专业专上万世丏丂丘; //Field offset: 0x0
-	private const float 丕丄下且丟丄丞丗不; //Field offset: 0x0
+	private static Action 丝世丑丝不丝且一丏; //Field offset: 0x0
+	private const float 丅上万专丞丞七业丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<丛万丏东丑丒丏专丘, 丕丅丅丒丒万丗丏丅> 丐丄一东丄丕与下七; //Field offset: 0x8
+	private static Action<三下丒丞丗丛丒下丘, 丛专世丗不世且丛专> 丞与丕丙上专不丗丗; //Field offset: 0x8
 	[SerializeField]
 	private TemplateEventViewLoader viewLoader; //Field offset: 0x1A8
 
-	internal static event Action<丛万丏东丑丒丏专丘, 丕丅丅丒丒万丗丏丅> 丐丄一东丄丕与下七
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 223
-		[CompilerGenerated]
-		internal remove { } //Length: 223
-	}
-
-	internal static event Action 专业专上万世丏丂丘
+	internal static event Action 丝世丑丝不丝且一丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
 		[CompilerGenerated]
 		internal remove { } //Length: 180
+	}
+
+	internal static event Action<三下丒丞丗丛丒下丘, 丛专世丗不世且丛专> 丞与丕丙上专不丗丗
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 223
+		[CompilerGenerated]
+		internal remove { } //Length: 223
 	}
 
 	public TemplateEventBanner() { }
@@ -93,24 +93,24 @@ internal sealed class TemplateEventBanner : BannerWindowWithBack, 三一丈七�
 	public override void TurnOn() { }
 
 	[CompilerGenerated]
-	internal static void 丂丝丟七丄丅丂丐丙(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丆丂丙丌七丆丙丟丄(Action 丞丟丟上七丗不下丐) { }
-
-	[IteratorStateMachine(typeof(专丘一丁丑丏丏丈七))]
-	private static IEnumerator 万丅业丞丆且丈丘丘(BannerWindowType 丙七丘丛丄专丙世三, 丕丅丅丒丒万丗丏丅 丕丄丅专丑下丙丙丁) { }
+	internal static void 万且三专丒丂世三三(Action<三下丒丞丗丛丒下丘, 丛专世丗不世且丛专> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 万丛丑丌丘丞丟丝丘(Action<丛万丏东丑丒丏专丘, 丕丅丅丒丒万丗丏丅> 丞丟丟上七丗不下丐) { }
+	internal static void 不专三丘上万丑东七(Action<三下丒丞丗丛丒下丘, 丛专世丗不世且丛专> 丞丟丙丅下万丒丙七) { }
 
-	protected virtual void 上下下丆丅丞且丁万() { }
+	private void 丒世业东丂且与丕业(TemplateEventView 丄且且丙上丄专丐业) { }
 
-	internal static void 且丏丕万丅东三丗丄(BannerWindowType 丙七丘丛丄专丙世三, 丕丅丅丒丒万丗丏丅 丕丄丅专丑下丙丙丁) { }
-
-	private void 丕丝丐且下一丛丝丑(TemplateEventView 丕下丐万丂业上七七) { }
+	protected virtual void 专丁丟丒丑与专不丌() { }
 
 	[CompilerGenerated]
-	internal static void 世万丛丌东丘丑七丂(Action<丛万丏东丑丒丏专丘, 丕丅丅丒丒万丗丏丅> 丞丟丟上七丗不下丐) { }
+	internal static void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+
+	internal static void 丙丅三丑丞丁丙万丝(BannerWindowType 丞丅丏世丞丞一丌丄, 丛专世丗不世且丛专 丕专丅世丅丟丌丘丞) { }
+
+	[IteratorStateMachine(typeof(专丐丞上七一万上丁))]
+	private static IEnumerator 丞丑上东丕丅与丈上(BannerWindowType 丞丅丏世丞丞一丌丄, 丛专世丗不世且丛专 丕专丅世丅丟丌丘丞) { }
 
 }

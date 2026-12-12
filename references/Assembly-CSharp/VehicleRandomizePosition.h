@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"VehicleRandomizePosition"sv, "method"sv, "VehicleRandomizePosition"sv, "public VehicleRandomizePosition() { }"sv, ""sv, 8, -1},
     {"VehicleRandomizePosition"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 10, -1},
     {"VehicleRandomizePosition"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
-    {"VehicleRandomizePosition"sv, "method"sv, "上专丁丈世丁丐丏东"sv, "private void 上专丁丈世丁丐丏东() { }"sv, ""sv, 14, -1},
+    {"VehicleRandomizePosition"sv, "method"sv, "丂丗丆世东三七专丟"sv, "private void 丂丗丆世东三七专丟() { }"sv, ""sv, 14, -1},
 }};
 }

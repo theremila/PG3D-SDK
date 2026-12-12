@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "RacingTrackPart"sv, "public class RacingTrackPart : MonoBehaviour"sv, ""sv, 3, -1},
     {"RacingTrackPart"sv, "field"sv, "endPoint"sv, "public Transform endPoint; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"RacingTrackPart"sv, "field"sv, "respawnPoint"sv, "public GameObject respawnPoint; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"RacingTrackPart"sv, "field"sv, "业一一下丗七下丘丟"sv, "internal int 业一一下丗七下丘丟; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"RacingTrackPart"sv, "field"sv, "世三丌丅上丞与丝专"sv, "internal int 世三丌丅上丞与丝专; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"RacingTrackPart"sv, "method"sv, "RacingTrackPart"sv, "public RacingTrackPart() { }"sv, ""sv, 9, -1},
 }};
 }

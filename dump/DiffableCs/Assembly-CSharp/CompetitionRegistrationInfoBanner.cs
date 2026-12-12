@@ -13,6 +13,6 @@ public class CompetitionRegistrationInfoBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	private void 七丏丛丆不业七下万() { }
+	private void 丑丒不一七丑与万且() { }
 
 }

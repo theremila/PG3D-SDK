@@ -12,7 +12,7 @@ internal class MiniBannerListContentUpdater : PGBehaviour
 
 		public <>c() { }
 
-		internal float 下丕丂丏丈与不丅丛(MiniBannerEntry entry) { }
+		internal float 丁丕下丆丐且丏万丂(MiniBannerEntry entry) { }
 
 	}
 
@@ -25,6 +25,6 @@ internal class MiniBannerListContentUpdater : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丕东丅世世一丁丝一() { }
+	private void 丁三丆丁丌东丌丁丙() { }
 
 }

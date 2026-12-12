@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventMarkAsV
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "TemplateEventMarkAsViewed"sv, "internal class TemplateEventMarkAsViewed : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventMarkAsViewed"sv, "method"sv, "TemplateEventMarkAsViewed"sv, "public TemplateEventMarkAsViewed() { }"sv, ""sv, 6, -1},
-    {"TemplateEventMarkAsViewed"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 8, -1},
+    {"TemplateEventMarkAsViewed"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 8, -1},
 }};
 }

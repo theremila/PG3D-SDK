@@ -1,10 +1,10 @@
 //Type is in global namespace
 
-internal sealed class PlaceTopRoundInfo : PGBehaviour, 丈丞丏与不丂丌且不
+internal sealed class PlaceTopRoundInfo : PGBehaviour, 世丁上与丂万业东丌
 {
 	[SerializeField]
 	private string _iconName; //Field offset: 0x50
-	private int 东丁丝与丂东丅万与; //Field offset: 0x58
+	private int 上丏丄丙丏丏丈与丝; //Field offset: 0x58
 
 	public PlaceTopRoundInfo() { }
 
@@ -14,6 +14,6 @@ internal sealed class PlaceTopRoundInfo : PGBehaviour, 丈丞丏与不丂丌且�
 
 	public override string GetNameSprite() { }
 
-	public override void SetIndexMiniPool(int 丏丛七专三丕丆世一) { }
+	public override void SetIndexMiniPool(int 东三丑丗丟丟丑丘与) { }
 
 }

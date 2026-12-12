@@ -2,11 +2,11 @@
 
 internal sealed class BlackMarketEmptyCell : PGBehaviour
 {
-	private 专下丛丘三丌丆不与 丈专世丘丂丟丌东丌; //Field offset: 0x50
-	private 专下丛丘三丌丆不与 业专丑丅丒丆与丙一; //Field offset: 0x58
+	private 丟丗七丛不万丟下业 东丝不上丛丆下丁东; //Field offset: 0x50
+	private 丟丗七丛不万丟下业 丙丟丄丄世七与丁丈; //Field offset: 0x58
 
 	public BlackMarketEmptyCell() { }
 
-	internal void 丙一丈丞上万丑业丝(专下丛丘三丌丆不与 丈专世丘丂丟丌东丌, 专下丛丘三丌丆不与 业专丑丅丒丆与丙一) { }
+	internal void 世丅专与且万丌丗七(丟丗七丛不万丟下业 东丝不上丛丆下丁东, 丟丗七丛不万丟下业 丙丟丄丄世七与丁丈) { }
 
 }

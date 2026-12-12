@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"WidgetLayoutConstrainedFixed"sv, "field"sv, "holderWidget"sv, "private UIWidget holderWidget; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"WidgetLayoutConstrainedFixed"sv, "field"sv, "constrainedWidget"sv, "private UIWidget constrainedWidget; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"WidgetLayoutConstrainedFixed"sv, "method"sv, "WidgetLayoutConstrainedFixed"sv, "public WidgetLayoutConstrainedFixed() { }"sv, ""sv, 16, -1},
-    {"WidgetLayoutConstrainedFixed"sv, "method"sv, "与下丁下业一东丈丘"sv, "internal void 与下丁下业一东丈丘() { }"sv, ""sv, 18, -1},
+    {"WidgetLayoutConstrainedFixed"sv, "method"sv, "且丑三丒万不丌上一"sv, "internal void 且丑三丒万不丌上一() { }"sv, ""sv, 18, -1},
 }};
 }

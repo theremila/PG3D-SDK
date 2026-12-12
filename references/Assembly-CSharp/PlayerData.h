@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 81> declarations{{
     {"PlayerData.Accessory"sv, "field"sv, "Name"sv, "internal string Name; //Field offset: 0x18"sv, "[JsonProperty(\"name\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 10, 24},
     {"PlayerData.Accessory"sv, "field"sv, "Skin"sv, "internal string Skin; //Field offset: 0x20"sv, "[CanBeNull] [JsonProperty(\"skin\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 13, 32},
     {"PlayerData.Accessory"sv, "method"sv, "Accessory"sv, "internal Accessory() { }"sv, ""sv, 15, -1},
-    {"PlayerData.Accessory"sv, "method"sv, "Accessory"sv, "internal Accessory(int 专万丁丌且丌万丟丘, string 丐下丄丆丏世丁一一 = null, string 丏专三丂上丞丕丒丕 = null) { }"sv, ""sv, 17, -1},
+    {"PlayerData.Accessory"sv, "method"sv, "Accessory"sv, "internal Accessory(int 丐丄丈业丆七丆不丕, string 丞七专万丞丐一三丒 = null, string 世业丞丌丝丈丆丂丕 = null) { }"sv, ""sv, 17, -1},
     {"PlayerData"sv, "field"sv, "wincount"sv, "internal Dictionary<String, Int32> wincount; //Field offset: 0x10"sv, "[JsonProperty(\"w\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 22, 16},
     {"PlayerData"sv, "field"sv, "online"sv, "internal Dictionary<String, Object> online; //Field offset: 0x18"sv, "[JsonProperty(\"onl\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 24, 24},
     {"PlayerData"sv, "field"sv, "scores"sv, "internal Dictionary<Int32, Int32> scores; //Field offset: 0x20"sv, "[JsonProperty(\"scs\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 26, 32},

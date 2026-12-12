@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventViewCom
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TemplateEventViewComonentNotificationMonitorView"sv, "internal sealed class TemplateEventViewComonentNotificationMonitorView : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventViewComonentNotificationMonitorView"sv, "field"sv, "notificationMonitorView"sv, "private NotificationMonitorView notificationMonitorView; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "field"sv, "上丕丒丌丗上丗丄丄"sv, "private 专不且三丘丅丂丈不 上丕丒丌丗上丗丄丄; //Field offset: 0x78"sv, ""sv, 7, 120},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "field"sv, "业专丙丄丘且丒丗不"sv, "private 丑丛丏三丏丅丁丏丑 业专丙丄丘且丒丗不; //Field offset: 0x78"sv, ""sv, 7, 120},
     {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "TemplateEventViewComonentNotificationMonitorView"sv, "public TemplateEventViewComonentNotificationMonitorView() { }"sv, ""sv, 9, -1},
     {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 11, -1},
     {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 13, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丁丒专不丛且丒丏三"sv, "private void 丁丒专不丛且丒丏三() { }"sv, ""sv, 15, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 17, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丒丌丕与业丘上且不"sv, "private void 丒丌丕与业丘上且不() { }"sv, ""sv, 19, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丗丒丛三业丏丆下丁"sv, "private void 丗丒丛三业丏丆下丁() { }"sv, ""sv, 21, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, 与丗且七丌一丐丗丅 上世丆一丞丘丛丏丆) { }"sv, ""sv, 23, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丂下一丆丗且丁业丛"sv, "private void 丂下一丆丗且丁业丛() { }"sv, ""sv, 15, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 17, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "且丄丑丝丙丒一不丙"sv, "private void 且丄丑丝丙丒一不丙() { }"sv, ""sv, 19, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }"sv, ""sv, 21, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "东不且万丄丟东世丛"sv, "private void 东不且万丄丟东世丛() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"ButtonBannerBase"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 15, -1},
     {"ButtonBannerBase"sv, "method"sv, "OnClickButton"sv, "public override void OnClickButton() { }"sv, ""sv, 17, -1},
     {"ButtonBannerBase"sv, "method"sv, "OnHide"sv, "public override void OnHide() { }"sv, ""sv, 19, -1},
-    {"ButtonBannerBase"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丐丝丝丝丕业不一七) { }"sv, ""sv, 21, -1},
+    {"ButtonBannerBase"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 一万丌东业丒七不丟) { }"sv, ""sv, 21, -1},
     {"ButtonBannerBase"sv, "method"sv, "OnShow"sv, "public override void OnShow() { }"sv, ""sv, 23, -1},
     {"ButtonBannerBase"sv, "method"sv, "OnUpdateParameter"sv, "public override void OnUpdateParameter() { }"sv, ""sv, 25, -1},
 }};

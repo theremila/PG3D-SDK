@@ -13,13 +13,13 @@ public class SentryOptionConfiguration : SentryOptionsConfiguration
 
 		public <>c() { }
 
-		internal SentryEvent 万丟万丏丅丘一丗业(SentryEvent evt) { }
+		internal SentryEvent 专丆业丏业丝丒丘万(SentryEvent evt) { }
 
 	}
 
 
 	public SentryOptionConfiguration() { }
 
-	public virtual void Configure(SentryUnityOptions 与丞万丏万丝丟丟丙) { }
+	public virtual void Configure(SentryUnityOptions 丏专一丆丛丝丈一下) { }
 
 }

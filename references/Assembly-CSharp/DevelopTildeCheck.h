@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DevelopTildeCheck.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "DevelopTildeCheck"sv, "internal sealed class DevelopTildeCheck : PGBehaviour"sv, ""sv, 3, -1},
-    {"DevelopTildeCheck"sv, "field"sv, "下丛丛东丆与丑丗丝"sv, "private GameObject 下丛丛东丆与丑丗丝; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"DevelopTildeCheck"sv, "field"sv, "丟丒丟丆丒丙丘丏万"sv, "private GameObject 丟丒丟丆丒丙丘丏万; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"DevelopTildeCheck"sv, "field"sv, "三万丞丟丕丗与丂丁"sv, "private GameObject 三万丞丟丕丗与丂丁; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"DevelopTildeCheck"sv, "field"sv, "丝丝丆丅丅一丄下丞"sv, "private GameObject 丝丝丆丅丅一丄下丞; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"DevelopTildeCheck"sv, "method"sv, "DevelopTildeCheck"sv, "public DevelopTildeCheck() { }"sv, ""sv, 8, -1},
 }};
 }

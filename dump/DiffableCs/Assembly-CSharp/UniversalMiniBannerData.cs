@@ -6,7 +6,7 @@ internal class UniversalMiniBannerData
 	public int EndTime; //Field offset: 0x18
 	public float SortWeight; //Field offset: 0x1C
 	public float ShowTime; //Field offset: 0x20
-	public 且丏丕上丗丝下三丞 tag; //Field offset: 0x28
+	public 下丏丘丌丑东丞丅东 tag; //Field offset: 0x28
 
 	public UniversalMiniBannerData() { }
 

@@ -3,7 +3,7 @@
 public class FifthEggController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且丛上不丘丒丛东丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丟丈丛一下丟丟丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ public class FifthEggController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丛上不丘丒丛东丄(int <>1__state) { }
+		public 丈丟丈丛一下丟丟丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,13 +60,13 @@ public class FifthEggController : MonoBehaviour
 
 	public void PressFifthEgg() { }
 
-	public void SetState(bool 丅丅丏丟七丐下丘丘) { }
+	public void SetState(bool 丁丟丗丏丑丙七丑不) { }
 
 	private void Update() { }
 
 	public void UpdateEgg() { }
 
-	[IteratorStateMachine(typeof(且丛上不丘丒丛东丄))]
-	private IEnumerator 上专世丕丄专且丌丄() { }
+	[IteratorStateMachine(typeof(丈丟丈丛一下丟丟丕))]
+	private IEnumerator 丘丈丟丒世业下丏丙() { }
 
 }

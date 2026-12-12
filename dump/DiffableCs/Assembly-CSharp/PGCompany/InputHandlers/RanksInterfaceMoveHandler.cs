@@ -4,18 +4,18 @@ internal sealed class RanksInterfaceMoveHandler : MonoBehaviour
 {
 	[SerializeField]
 	private bool _gamePadEnabled; //Field offset: 0x20
-	private 与三丙七丙丏专丗丛 丘丐丆丑且业业丏丘; //Field offset: 0x28
-	private 丌丒丁不丈东业丒丑 丟上专下下丂且丛万; //Field offset: 0x30
-	private Vector2 东丄与丏一东丐丂丕; //Field offset: 0x38
+	private 丞上丝丌丟丞上丐丄 万丏与丅三与丛世丏; //Field offset: 0x28
+	private 丛丑丕丈丘世丏且丆 丞下万丕业下丒上丈; //Field offset: 0x30
+	private Vector2 东世丂丗丐一丐丄丒; //Field offset: 0x38
 
-	internal bool 七丝丛丞与丅与万丅
-	{
-		internal get { } //Length: 15
-	}
-
-	internal Vector2 丕丒丘丈丟三丄丘不
+	internal Vector2 三下下丐丄七丏上下
 	{
 		internal get { } //Length: 19
+	}
+
+	internal bool 下万丂丑一上下丄与
+	{
+		internal get { } //Length: 15
 	}
 
 	public RanksInterfaceMoveHandler() { }
@@ -24,12 +24,12 @@ internal sealed class RanksInterfaceMoveHandler : MonoBehaviour
 
 	private void Update() { }
 
-	private Vector2 一丅丘一丞三专且且(out 丗万丘丝丈丕七一一 丑丕丘且丛丆丛业丙) { }
+	private void 七专专专不万世上丞() { }
 
-	internal Vector2 丄丌世丈丗丝丐丈一() { }
+	internal bool 与丟丅七丅丁丂丏下() { }
 
-	private void 丌丅丕丞丈丒丐丂丛() { }
+	internal Vector2 丕丗不上一丛下丛丙() { }
 
-	internal bool 丒东丛丁三丂丌业与() { }
+	private Vector2 世下丒丗一丐丗上丂(out 与丐东丏上与丟与丞 丁东丌上东且丂下丘) { }
 
 }

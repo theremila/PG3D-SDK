@@ -2,13 +2,13 @@
 
 internal sealed class BossIndicationsFortDefence : PGBehaviour
 {
-	private List<Transform> 万丛丐丂丌丒业与丘; //Field offset: 0x50
-	private List<Single> 三一且丑七东丏东丁; //Field offset: 0x58
-	private int 丏丕丒丌且丏丞丕一; //Field offset: 0x60
-	private float 丈且三丅丘丅上丞丙; //Field offset: 0x64
-	private float 三三不丏丌三丘丅丌; //Field offset: 0x68
+	private List<Transform> 丕丝三七世丈丁丝丁; //Field offset: 0x50
+	private List<Single> 东世丅丑东丌丌丆丅; //Field offset: 0x58
+	private int 丘丁上东丅丙下世丌; //Field offset: 0x60
+	private float 丆丟丄丆丑丐三丟丕; //Field offset: 0x64
+	private float 丑丗丏丛丛丁丌丞丁; //Field offset: 0x68
 
-	public float 丈丆丕万丌东丈丐丝
+	public float 丂东丛丙东丘万丑上
 	{
 		 get { } //Length: 6
 	}
@@ -19,6 +19,6 @@ internal sealed class BossIndicationsFortDefence : PGBehaviour
 
 	private void Update() { }
 
-	internal void 上丒丄七且与丐丛世(List<Transform> 丕丁丘丆丕专且丆丗) { }
+	internal void 万丄丄东不丐丆下丆(List<Transform> 三且丅丂世七丅不七) { }
 
 }

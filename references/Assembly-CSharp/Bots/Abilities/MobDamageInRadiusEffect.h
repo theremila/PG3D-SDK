@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Bots/Abilities/MobDamageInRadiusEffect.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Bots.Abilities"sv, "class"sv, "MobDamageInRadiusEffect"sv, "public class MobDamageInRadiusEffect : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "丝丏丛丄丈专丁丂丆"sv, "private const float 丝丏丛丄丈专丁丂丆; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "丕下与一且七丄丄丑"sv, "private 丆一丄丈丝丂上丕丕 丕下与一且七丄丄丑; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "丏丒与专一万丌与丕"sv, "private float 丏丒与专一万丌与丕; //Field offset: 0x34"sv, ""sv, 7, 52},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "三丝三上丑且丌与丙"sv, "private float 三丝三上丑且丌与丙; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "丐下业丑丘丙丄世丁"sv, "private bool 丐下业丑丘丙丄世丁; //Field offset: 0x3C"sv, ""sv, 9, 60},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "与丛丞专丒上丘丄丛"sv, "private BaseBot 与丛丞专丒上丘丄丛; //Field offset: 0x40"sv, ""sv, 10, 64},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "下与不丄且丑三上丅"sv, "private float 下与不丄且丑三上丅; //Field offset: 0x48"sv, ""sv, 11, 72},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "业丝丐七三丑世丗万"sv, "private const float 业丝丐七三丑世丗万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "七丟一丛丌丌丆专专"sv, "private 丟丘丝三丂丕丐丏丄 七丟一丛丌丌丆专专; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "丞丄丌丌与丝七丟丁"sv, "private float 丞丄丌丌与丝七丟丁; //Field offset: 0x34"sv, ""sv, 7, 52},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "丅丅丛丝丗丏上三丙"sv, "private float 丅丅丛丝丗丏上三丙; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "丕丅丑万三业且丐丟"sv, "private bool 丕丅丑万三业且丐丟; //Field offset: 0x3C"sv, ""sv, 9, 60},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "三世三丅丏丌上专丙"sv, "private BaseBot 三世三丅丏丌上专丙; //Field offset: 0x40"sv, ""sv, 10, 64},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "field"sv, "丘丛丆丈丗丏与且丛"sv, "private float 丘丛丆丈丗丏与且丛; //Field offset: 0x48"sv, ""sv, 11, 72},
     {"Bots.Abilities.MobDamageInRadiusEffect"sv, "method"sv, "MobDamageInRadiusEffect"sv, "public MobDamageInRadiusEffect() { }"sv, ""sv, 13, -1},
     {"Bots.Abilities.MobDamageInRadiusEffect"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "method"sv, "丐丟丐丏丌丑下丂丘"sv, "private void 丐丟丐丏丌丑下丂丘() { }"sv, ""sv, 17, -1},
-    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "method"sv, "丑丗一东丒丞丟丏丝"sv, "internal void 丑丗一东丒丞丟丏丝(丆一丄丈丝丂上丕丕 丐丗丅丐丕业与上一, BaseBot 且丄丁丆专上丑丕丈) { }"sv, ""sv, 19, -1},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "method"sv, "一丒丅且丈世丕业下"sv, "internal void 一丒丅且丈世丕业下(丟丘丝三丂丕丐丏丄 丝丛丗丙上丅丆业上, BaseBot 丄世丄丄丙丁丟丑丅) { }"sv, ""sv, 17, -1},
+    {"Bots.Abilities.MobDamageInRadiusEffect"sv, "method"sv, "丂与一丄下丆丅一业"sv, "private void 丂与一丄下丆丅一业() { }"sv, ""sv, 19, -1},
 }};
 }

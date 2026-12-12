@@ -8,24 +8,24 @@ internal sealed class PixelPassPageDotsList : PGBehaviour
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x58
 	[SerializeField]
 	private WidgetLayout layput; //Field offset: 0x60
-	private List<PixelPassPageDot> 丛丆丁三丟丁业丄不; //Field offset: 0x68
-	private EndlessScrollDynamic 丏丏上丑丘三丂世丆; //Field offset: 0x70
+	private List<PixelPassPageDot> 与丅七丕三东丑且丗; //Field offset: 0x68
+	private EndlessScrollDynamic 丆丘丆丙丙丝万丑世; //Field offset: 0x70
 
-	internal EndlessScrollDynamic 丏万上丏丈丄丞丄丌
+	internal EndlessScrollDynamic 丅丛丒且丟世丑丙丅
 	{
 		internal get { } //Length: 5
 	}
 
 	public PixelPassPageDotsList() { }
 
-	public void SelectDot(PixelPassPageDot 下与七业丈丄且丏上) { }
+	public void SelectDot(PixelPassPageDot 丕丗且丂七与丒七丕) { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	private void 专丛与丝七东丛不一() { }
+	private void 专丞丁东与专不丄丏() { }
 
-	internal void 丙一丈丞上万丑业丝(EndlessScrollDynamic 丂丐丂不丑丏七丌一) { }
+	internal void 世丅专与且万丌丗七(EndlessScrollDynamic 丞丝七世丈七丘世丙) { }
 
-	internal EndlessScrollDynamic 丛上不业上丑丙丟丆() { }
+	internal EndlessScrollDynamic 世三丏丏世万一丈一() { }
 
 }

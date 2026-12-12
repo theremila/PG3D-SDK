@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"DragTrigerer"sv, "method"sv, "OnDragStart"sv, "private void OnDragStart() { }"sv, ""sv, 18, -1},
     {"DragTrigerer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
     {"DragTrigerer"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 22, -1},
-    {"DragTrigerer"sv, "method"sv, "专丝丌丞丐丏上丒丟"sv, "private void 专丝丌丞丐丏上丒丟() { }"sv, ""sv, 24, -1},
+    {"DragTrigerer"sv, "method"sv, "世丛世下丈丐丞丗丙"sv, "private void 世丛世下丈丐丞丗丙() { }"sv, ""sv, 24, -1},
 }};
 }

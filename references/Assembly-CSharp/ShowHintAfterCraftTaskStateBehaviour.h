@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/ShowHintAfterCraftTa
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "ShowHintAfterCraftTaskStateBehaviour"sv, "public class ShowHintAfterCraftTaskStateBehaviour : StateMachineBehaviour"sv, ""sv, 3, -1},
     {"ShowHintAfterCraftTaskStateBehaviour"sv, "method"sv, "ShowHintAfterCraftTaskStateBehaviour"sv, "public ShowHintAfterCraftTaskStateBehaviour() { }"sv, ""sv, 6, -1},
-    {"ShowHintAfterCraftTaskStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 东上丏丗上丗丄丙业, AnimatorStateInfo 丝不丒万丘丅丟下三, int 三丆丒丗东丏上不且) { }"sv, ""sv, 8, -1},
+    {"ShowHintAfterCraftTaskStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 丟一且世丆丕世丟丙, AnimatorStateInfo 丗不丅丑三七丏丅丂, int 丘丁不东丐世世上丁) { }"sv, ""sv, 8, -1},
 }};
 }

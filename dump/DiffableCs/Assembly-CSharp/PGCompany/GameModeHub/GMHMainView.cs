@@ -6,38 +6,38 @@ internal sealed class GMHMainView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上一七丟且丗丟世丗, Boolean> <>9__87_0; //Field offset: 0x8
+		public static Func<下丕丈与丅且东丄丟, Boolean> <>9__87_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 东丒丂丙丈丝丝七丙(上一七丟且丗丟世丗 x) { }
+		internal bool 丝三且七丞丆丟万丄(下丕丈与丅且东丄丟 x) { }
 
 	}
 
-	public struct 丄丑丄丂丞下丄丅不
+	public struct 丐下丐丒专丘丄丁丒
 	{
-		internal string 专丄一丗万上丒业丈; //Field offset: 0x0
-		internal string 丐丅东东丝丆丁丟一; //Field offset: 0x8
-		internal string 上丂丆丛与丏与与万; //Field offset: 0x10
-		internal bool 丁丌东丐与一三下丞; //Field offset: 0x18
-		internal string 三丞丈一丆丙丐丒下; //Field offset: 0x20
+		internal string 丄上东丙七丏与七丅; //Field offset: 0x0
+		internal string 丏丏丞丐丑东丅三与; //Field offset: 0x8
+		internal string 丛丁且丂世丑丌上与; //Field offset: 0x10
+		internal bool 丅世上与且丒世丏丝; //Field offset: 0x18
+		internal string 七丗七丝万世下丗丛; //Field offset: 0x20
 
-		internal bool 世七世与丁丛且与丁() { }
+		internal bool 万丅不丟丄业七东丄() { }
 
 	}
 
-	internal static GMHMainView 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static GMHMainView 上业三三专丝世业世; //Field offset: 0x0
 	[CompilerGenerated]
-	private static bool <丙丅东丒业不丛三丌>k__BackingField; //Field offset: 0x8
+	private static bool <丁丆世丟七丐三丌丄>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action<上一七丟且丗丟世丗> 丏丁万与丁三丆丘丒; //Field offset: 0x10
+	private static Action<下丕丈与丅且东丄丟> 万丏丝丐丕丐丈丅丁; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action<且丟不丝丐业东丘不> 丏丏丞不七七丝一七; //Field offset: 0x18
+	private static Action<三丅丈业丁专丟丟丄> 丛世丑丄不丌一万不; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<上一七丟且丗丟世丗, 且丟不丝丐业东丘不, 不丕丏丞世七东丁丘> 三丏丘丄一丑丒下丑; //Field offset: 0x20
-	private static 丄丑丄丂丞下丄丅不 且丈且与丈业丅丈丅; //Field offset: 0x28
+	private static Action<下丕丈与丅且东丄丟, 三丅丈业丁专丟丟丄, 丒下一世丗丕与丅万> 专丅世丟一丟丅丝丈; //Field offset: 0x20
+	private static 丐下丐丒专丘丄丁丒 世丆一丒丈丌丑丐上; //Field offset: 0x28
 	[SerializeField]
 	private GMHCustomViewLoader customViewLoader; //Field offset: 0x50
 	[SerializeField]
@@ -84,23 +84,23 @@ internal sealed class GMHMainView : PGBehaviour
 	private GMHSetupOnXpChange setupOnXpChange; //Field offset: 0xF8
 	[SerializeField]
 	private float messageTime; //Field offset: 0x100
-	private StartMiniGameGuiController 丁上丝不丌丏丕下一; //Field offset: 0x108
-	internal bool 丌上丂世丅丄丌下七; //Field offset: 0x110
-	internal bool 世丘丛丕丕丈丞业专; //Field offset: 0x111
-	internal ConnectionControl 丑三丄三丘与丗世业; //Field offset: 0x118
-	private List<上一七丟且丗丟世丗> 业丈丅丌丟丄专丐丁; //Field offset: 0x120
-	private 上一七丟且丗丟世丗 丂且丕丟万丕业丟业; //Field offset: 0x128
-	private 且丟不丝丐业东丘不 与不丝丌东三丞丞丅; //Field offset: 0x130
-	private 不丕丏丞世七东丁丘 业东丛丏丐丞丈万丙; //Field offset: 0x138
-	private IDisposable 丁丌业丌万丌丗丗丑; //Field offset: 0x140
+	private StartMiniGameGuiController 丌丕丈一与丌丘丘丙; //Field offset: 0x108
+	internal bool 丗不丐丙丗丂丈丌丒; //Field offset: 0x110
+	internal bool 丟丞丈丕丅丘丘丄丈; //Field offset: 0x111
+	internal ConnectionControl 世东丒丟万丅丑丆丆; //Field offset: 0x118
+	private List<下丕丈与丅且东丄丟> 丘丟与丛七丒丗七东; //Field offset: 0x120
+	private 下丕丈与丅且东丄丟 且丐丅一丞丟丞丕丆; //Field offset: 0x128
+	private 三丅丈业丁专丟丟丄 一业丟世三三丏丟丄; //Field offset: 0x130
+	private 丒下一世丗丕与丅万 丂专七丒丅丅丏上丟; //Field offset: 0x138
+	private IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x140
 	public Transform dungeonWindowParent; //Field offset: 0x148
 	public Transform dungeonNoModulesWindowParent; //Field offset: 0x150
-	internal DungeonWindowUI 丗丛上丕丆下下丌丕; //Field offset: 0x158
-	internal DungeonNoModulesWindowUI 丂世世与一丐上丏丁; //Field offset: 0x160
-	private IDisposable 东丈丏七丅丄且丙三; //Field offset: 0x168
-	private Nullable<Int32> 丟丌业丘丕丌东专丝; //Field offset: 0x170
+	internal DungeonWindowUI 与专丟丁丄万世世丝; //Field offset: 0x158
+	internal DungeonNoModulesWindowUI 下与不下世丈东丕丘; //Field offset: 0x160
+	private IDisposable 丙业一世丛丟且丑东; //Field offset: 0x168
+	private Nullable<Int32> 丒专下东与丛丝丂东; //Field offset: 0x170
 
-	internal static event Action<上一七丟且丗丟世丗, 且丟不丝丐业东丘不, 不丕丏丞世七东丁丘> 三丏丘丄一丑丒下丑
+	internal static event Action<下丕丈与丅且东丄丟> 万丏丝丐丕丐丈丅丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -108,7 +108,7 @@ internal sealed class GMHMainView : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<上一七丟且丗丟世丗> 丏丁万与丁三丆丘丒
+	internal static event Action<下丕丈与丅且东丄丟, 三丅丈业丁专丟丟丄, 丒下一世丗丕与丅万> 专丅世丟一丟丅丝丈
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -116,7 +116,7 @@ internal sealed class GMHMainView : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<且丟不丝丐业东丘不> 丏丏丞不七七丝一七
+	internal static event Action<三丅丈业丁专丟丟丄> 丛世丑丄不丌一万不
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -124,37 +124,17 @@ internal sealed class GMHMainView : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	private static bool 七与丂丄丞丟丘一丑
-	{
-		private get { } //Length: 91
-	}
-
-	internal 且丟不丝丐业东丘不 丆业丐丗丗七丒丝万
+	internal GameObject 一丗世丏且丂世丑且
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 不丕丏丞世七东丁丘 丈丑且丘丐万丂丛下
+	internal GMHCustomViewLoader 丂丐丆丘专丆且丁万
 	{
-		internal get { } //Length: 8
+		internal get { } //Length: 5
 	}
 
-	internal GameObject 三不东丄丞与东世七
-	{
-		internal get { } //Length: 8
-	}
-
-	internal GameObject 丒丌丏业专丄丈不丗
-	{
-		internal get { } //Length: 8
-	}
-
-	internal MiniPoolGroup 专七丝丂下下丒上三
-	{
-		internal get { } //Length: 27
-	}
-
-	internal static bool 丕丆上且上三丈丌丈
+	internal static bool 丂世丅丂丈丕丝丐七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -162,24 +142,44 @@ internal sealed class GMHMainView : PGBehaviour
 		private set { } //Length: 60
 	}
 
-	internal GameObject 世丐丛与三万丆丂世
-	{
-		internal get { } //Length: 5
-	}
-
-	internal 上一七丟且丗丟世丗 业一不丏丁一丕丁丏
+	internal StartMiniGameGuiController 丈丘丟丆丙不丛上万
 	{
 		internal get { } //Length: 8
 	}
 
-	internal StartMiniGameGuiController 丛世丆且丝丌上下丁
+	internal GameObject 三丅东丅不丘丘丗丛
 	{
 		internal get { } //Length: 8
 	}
 
-	internal GMHCustomViewLoader 丛世不丆丘丅丅一东
+	internal MiniPoolGroup 上丕世丞七丞丈万丁
+	{
+		internal get { } //Length: 27
+	}
+
+	internal GameObject 与七下丅丟万丏丄丁
 	{
 		internal get { } //Length: 5
+	}
+
+	private static bool 丑丂丗世丂世世丗万
+	{
+		private get { } //Length: 91
+	}
+
+	internal 丒下一世丗丕与丅万 且丙与丛下专万丒丘
+	{
+		internal get { } //Length: 8
+	}
+
+	internal 三丅丈业丁专丟丟丄 丕丝丕东世丆丛丐丙
+	{
+		internal get { } //Length: 8
+	}
+
+	internal 下丕丈与丅且东丄丟 业丐与丝三与且业专
+	{
+		internal get { } //Length: 8
 	}
 
 	public GMHMainView() { }
@@ -198,7 +198,7 @@ internal sealed class GMHMainView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void ShowMessage(string 七丗不下丒七七业丐) { }
+	public void ShowMessage(string 丟东东丟丗丛丝世丐) { }
 
 	public void U_BackRequest() { }
 
@@ -216,120 +216,120 @@ internal sealed class GMHMainView : PGBehaviour
 
 	public void U_TeamRequest() { }
 
-	private void 丁丒丕下丛丂且丈丕() { }
+	private void 一东丌丆丁丈业万业(万丌丘丂三与丒不丂 丕世上丌丆丌丑丆且) { }
 
-	internal GameObject 丂不丘丞丗丅丕上与() { }
+	private void 一丞丑丘丕丞下丙丞() { }
 
-	[CompilerGenerated]
-	private static void 丂世丞七一丞丘世丈(bool 丞丟丟上七丗不下丐) { }
+	private void 丁业上一丅丟业上丂(世不上丒丈丅三丄丛 丝下丕丕上丌上七七) { }
 
-	private void 丂丘丟东丟七丘丂七(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }
+	private void 丂三且丛丆丅丞丗一() { }
 
-	internal void 丂丟丒丆丂与一丘丁() { }
+	private void 丂下丈上世业丝丟丕(bool 丒丕三丗七且丑丄且) { }
 
-	internal static void 七丁丁丐丟丏丏丏丟(丄丑丄丂丞下丄丅不 丑丆专丗丝丙一丝业) { }
-
-	internal void 七业东丝业与丐丛专(丟上丟丞丈丌丅丗且 丁丟万下上丗丌丈丘) { }
-
-	internal bool 丄丂丝下不丆丘丈丝() { }
-
-	private void 丅丕丑三丕丒丆丐且(bool 丗丁丈丒丕三丗东丅) { }
-
-	internal void 丆丆丐业丂丛业丆与(FilterMaps 丛丘丑丈丅丞丈下丘, 丆丛丅业丕丆丛一丁 不三丑下七与丌一与, CategoryNames 丞丑丆丐三丑万三丟, bool 专不丌万七丈丗丗不 = false) { }
-
-	private void 万丁七且万丙下丆丐() { }
-
-	internal 且丟不丝丐业东丘不 丈丄丞上丑丑丕丒丛() { }
-
-	private void 三丄丕丟丕三业丞丝() { }
-
-	private bool 三丒且丕丙丒丑丌丄() { }
-
-	private static Tuple<上一七丟且丗丟世丗, 且丟不丝丐业东丘不, 不丕丏丞世七东丁丘> 三丙东丕三丏丗不下(丄丑丄丂丞下丄丅不 丝丏七一丅上与丙丂) { }
+	internal void 七丄丙丄丌丑丐丙不() { }
 
 	[CompilerGenerated]
-	internal static void 上世丄丐丆且一不东(Action<上一七丟且丗丟世丗> 丞丟丟上七丗不下丐) { }
+	internal static void 丄丞东一丟专世下丁(Action<三丅丈业丁专丟丟丄> 丞丟丙丅下万丒丙七) { }
 
-	internal void 下丂三下下东下丝万() { }
-
-	internal GameObject 下丏丆丙一下东一三() { }
+	private void 丅丐丌丐丕丆上丙专(丝丁丐世上丟下丁丙 丅丒丅丆上不丄与万) { }
 
 	[CompilerGenerated]
-	internal static void 下丏与丏世丕丘丐丘(Action<上一七丟且丗丟世丗, 且丟不丝丐业东丘不, 不丕丏丞世七东丁丘> 丞丟丟上七丗不下丐) { }
+	private static void 丅丒丌与丏丑上丘一(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 下丗丆专与丏丏丘上(专丟丝且丅东丈一丂 丝丆丒丝丁丕七三专) { }
+	private bool 丆丈丌丟丄丗丗丄丗() { }
 
-	[CompilerGenerated]
-	internal static void 丌丞丂下业丗丏丐七(Action<且丟不丝丐业东丘不> 丞丟丟上七丗不下丐) { }
+	private void 丆丈丏丗丛丙不万丂() { }
 
-	private void 不且丆丞世与世世三(丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏) { }
+	internal void 丆丈丏丗丛丙不万丂(int 丗业丙三专三丘丐丁) { }
 
-	internal void 不且丏丆不丆丄丄东(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丆丗世东丌丞丗丅下() { }
 
-	internal GMHCustomViewLoader 不丛丈丏丌不丕丗上() { }
+	private void 丆且丟不丘万专下丌() { }
 
-	private void 与丐丅丝业丒丕丐丛() { }
+	internal StartMiniGameGuiController 丆丟丌丞丁丆丂丌丒() { }
 
-	internal void 丐丗丅丞丗世丂丝丏(业与东丞七丛万且丝 与丗不丐专丁丏丏丝) { }
+	private void 万丏下一下丛不丏专() { }
 
-	private void 丒丁且丈下丙七不丐() { }
+	internal void 丈丁丗万丝丘丝丟丘(与丁东一丛丕不丄丞 丕丙丞丑丌丑丁且丐) { }
 
-	internal void 丒不三丞七且丛丑丒() { }
-
-	internal void 且丂丗丗丛七一专丆() { }
-
-	internal 上一七丟且丗丟世丗 且丅上丛一丁万不丌() { }
-
-	private void 且丈丄丂三一一世丟() { }
-
-	internal void 且丞上丞丅上丅丂丘() { }
-
-	private static bool 丕丙业万丒世丌上丗() { }
-
-	internal void 丕丟万业下丗丁丟不() { }
-
-	internal GameObject 世丌上丒一丘七丐丂() { }
-
-	private void 丘与世专专万万丒丁(丝丈丑丑丈三丗上三 且丄丐丄丒丌东丙万) { }
-
-	internal void 丙一丈丞上万丑业丝(丄丑丄丂丞下丄丅不 丝丏七一丅上与丙丂, bool 丄丝丝丄丈丂丂丏上 = false) { }
-
-	private void 丙丙丝且丘不丒丗三() { }
-
-	internal void 丙丙丝且丘不丒丗三(int 且丌丝丄万且丂万且) { }
-
-	internal void 丙丛丝七丗丁东下丗(不丕丏丞世七东丁丘 东丂三丑不东一丛丙) { }
-
-	internal MiniPoolGroup 业丈丒丄丌丈且业世() { }
-
-	internal void 业丐丑丛丈丙丆丁且(丗丂与东丘丌丑丞丆 丕丂丗丐东丘不上丕) { }
+	internal static void 上丆丅丅丕一上丗丗(丐下丐丒专丘丄丁丒 万丈且不世业不丌丕) { }
 
 	[CompilerGenerated]
-	internal static void 业丕且丟东东世不丈(Action<上一七丟且丗丟世丗> 丞丟丟上七丗不下丐) { }
+	internal static void 上丒丗丗专丈上丅上(Action<下丕丈与丅且东丄丟> 丞丟丙丅下万丒丙七) { }
 
-	private bool 丛与世丞丗丁丈丞万() { }
+	internal GameObject 上丛东丁东丆丏且一() { }
 
-	private void 丛丙丆丅三业一丈丕() { }
+	private void 丌丗业业丗丘上丒丘() { }
+
+	private static bool 不万丕丘世丙丏丗丘() { }
+
+	internal void 与上东世丘万丈丄不() { }
+
+	internal void 与业丟丌与丈丁业丝(FilterMaps 且丒专万丄丕丙世丈, 丄万丈世丄业丂丅与 下丌丝丙三丝业且丙, CategoryNames 丒丟丝一丛丂丄丝丘, bool 丙一丝丈丘东业丂万 = false) { }
+
+	internal GameObject 丏丅东丆东丗专丐丅() { }
+
+	internal void 丏世三东丄丙七丁万() { }
+
+	internal void 丏丝丙丘丞丆上丁丙(丒下一世丗丕与丅万 丐且丈丑丏丌专丂不) { }
+
+	internal void 丐万丑不丂丈丈丄丏(丝丄丑一且丘丞丕丄 丕业与丁丑丅丛不丘) { }
+
+	internal 丒下一世丗丕与丅万 丑丆东上丏丑与丅专() { }
+
+	internal GameObject 丑丏上不世丘与且三() { }
+
+	private void 丒丁万丄与丕一专丆() { }
+
+	internal void 丒丌丄上丐万东丟丌() { }
+
+	internal void 专丄三一不专丒不不() { }
+
+	internal 下丕丈与丅且东丄丟 专丑专丂不丟丑且丒() { }
+
+	internal void 丗上丒丝不丄东东丕() { }
+
+	internal GMHCustomViewLoader 且丑下业丞丒丄丘丕() { }
+
+	internal void 且丞丁世丐丄东专下(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丕丒专丈丁丟业万万() { }
 
 	[CompilerGenerated]
-	internal static void 东丌世七丙丄丛丛丏(Action<上一七丟且丗丟世丗, 且丟不丝丐业东丘不, 不丕丏丞世七东丁丘> 丞丟丟上七丗不下丐) { }
+	internal static void 丕丞七丝丅丆丏丛且(Action<下丕丈与丅且东丄丟, 三丅丈业丁专丟丟丄, 丒下一世丗丕与丅万> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 东丏丛丏丟不一下丐(Action<且丟不丝丐业东丘不> 丞丟丟上七丗不下丐) { }
+	internal static bool 丕丟与一丗下丅丐丂() { }
 
-	private void 丝丅丌丅世世东丒丛() { }
+	internal void 世丅专与且万丌丗七(丐下丐丒专丘丄丁丒 万一丒三东业丕丑丒, bool 世丆一丈丅丘丙丆丞 = false) { }
 
-	internal StartMiniGameGuiController 丝东丘丟七专丅丈丝() { }
+	private void 丘且丏三丙三丒丗业() { }
 
-	internal 不丕丏丞世七东丁丘 丞丆丙上丐下丏丙丙() { }
+	internal 三丅丈业丁专丟丟丄 丘业上丞专且丌不丟() { }
 
-	internal void 丞万丑丁丗丏且丞丞(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal bool 丘业东上丙且丞丑丈() { }
+
+	private static Tuple<下丕丈与丅且东丄丟, 三丅丈业丁专丟丟丄, 丒下一世丗丕与丅万> 丘丟不万丑丌丟丗丁(丐下丐丒专丘丄丁丒 万一丒三东业丕丑丒) { }
 
 	[CompilerGenerated]
-	internal static bool 丞三丌丆世丘且丆丗() { }
+	internal static void 丙东丑丒丏专七丛业(Action<下丕丈与丅且东丄丟, 三丅丈业丁专丟丟丄, 丒下一世丗丕与丅万> 丞丟丙丅下万丒丙七) { }
 
-	private void 丞丌丗丐上不丙专丁() { }
+	internal MiniPoolGroup 业不丒丛丅丞丘丒世() { }
 
-	private void 丟世丌丈专上丂丟丅() { }
+	private void 业世丗一丆上业业丗(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }
+
+	[CompilerGenerated]
+	internal static void 丛丘丗丟丙丁丛丑上(Action<三丅丈业丁专丟丟丄> 丞丟丙丅下万丒丙七) { }
+
+	internal void 东万三丄丐丘丈丂丗(不丒丌专七丄丄下丗 下丅丕丑三丒丞万丑) { }
+
+	private bool 丝世丅丙七丒丏丘丆() { }
+
+	[CompilerGenerated]
+	internal static void 丞丅丂丐丅丞三丆专(Action<下丕丈与丅且东丄丟> 丞丟丙丅下万丒丙七) { }
+
+	internal void 丞不且丐丈世丁一世(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丞与且丙丛丗丁丏丑() { }
 
 }

@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"TaskUIImposterModeEnergySliders"sv, "field"sv, "slidersLayout"sv, "private WidgetLayout slidersLayout; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
     {"TaskUIImposterModeEnergySliders"sv, "field"sv, "widgetLayoutConstrained"sv, "private WidgetLayoutConstrained widgetLayoutConstrained; //Field offset: 0x70"sv, "[SerializeField]"sv, 8, 112},
     {"TaskUIImposterModeEnergySliders"sv, "field"sv, "pool"sv, "private MiniPoolMonoBehaviour pool; //Field offset: 0x78"sv, "[SerializeField]"sv, 10, 120},
-    {"TaskUIImposterModeEnergySliders"sv, "field"sv, "丐丌丂东丞三丁丑丌"sv, "private List<ImposterModeEnergySlider> 丐丌丂东丞三丁丑丌; //Field offset: 0x80"sv, ""sv, 11, 128},
+    {"TaskUIImposterModeEnergySliders"sv, "field"sv, "丈丙与世丒下丏丑丂"sv, "private List<ImposterModeEnergySlider> 丈丙与世丒下丏丑丂; //Field offset: 0x80"sv, ""sv, 11, 128},
     {"TaskUIImposterModeEnergySliders"sv, "field"sv, "roomLocals"sv, "public List<String> roomLocals; //Field offset: 0x88"sv, ""sv, 12, 136},
     {"TaskUIImposterModeEnergySliders"sv, "method"sv, "TaskUIImposterModeEnergySliders"sv, "public TaskUIImposterModeEnergySliders() { }"sv, ""sv, 14, -1},
-    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "七丆丆丑丗世丘丈万"sv, "private void 七丆丆丑丗世丘丈万(ImposterModeEnergySlider 一专丛三专不丄丞丗) { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "万丅丟丘丌丌丆丕专"sv, "private void 万丅丟丘丌丌丆丕专() { }"sv, ""sv, 18, -1},
-    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丑万丙丈与丒丆丘七"sv, "protected virtual void 丑万丙丈与丒丆丘七() { }"sv, ""sv, 20, -1},
-    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丕丙七万丛业丑万万"sv, "protected virtual void 丕丙七万丛业丑万万() { }"sv, ""sv, 22, -1},
+    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "一丅世丏丛丆丌丈且"sv, "protected virtual void 一丅世丏丛丆丌丈且() { }"sv, ""sv, 16, -1},
+    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丈丕丆丏丁丈丛丕丈"sv, "protected virtual void 丈丕丆丏丁丈丛丕丈() { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丏三丈业业丕丗丛万"sv, "private void 丏三丈业业丕丗丛万(ImposterModeEnergySlider 丌丗丏丗专丑丛丈东) { }"sv, ""sv, 20, -1},
+    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "业七丕丗丞丘一丅与"sv, "private void 业七丕丗丞丘一丅与() { }"sv, ""sv, 22, -1},
 }};
 }

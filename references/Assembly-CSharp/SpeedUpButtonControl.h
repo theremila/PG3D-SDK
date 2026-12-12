@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SpeedUpButtonControl.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "SpeedUpButtonControl"sv, "public class SpeedUpButtonControl : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SpeedUpButtonControl"sv, "field"sv, "shopItem"sv, "public 丆丛丅业丕丆丛一丁 shopItem; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"SpeedUpButtonControl"sv, "field"sv, "shopItem"sv, "public 丄万丈世丄业丂丅与 shopItem; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"SpeedUpButtonControl"sv, "field"sv, "price"sv, "public PriceContainer price; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"SpeedUpButtonControl"sv, "field"sv, "timeToUpl"sv, "public UILabel timeToUpl; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"SpeedUpButtonControl"sv, "field"sv, "speedUpButton"sv, "public UIButton speedUpButton; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"SpeedUpButtonControl"sv, "field"sv, "watchAdvertButton"sv, "public GameObject watchAdvertButton; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"SpeedUpButtonControl"sv, "field"sv, "isWeapon"sv, "public bool isWeapon; //Field offset: 0x48"sv, ""sv, 10, 72},
-    {"SpeedUpButtonControl"sv, "field"sv, "丞丐丞丕丙丟丐专丛"sv, "private float 丞丐丞丕丙丟丐专丛; //Field offset: 0x4C"sv, ""sv, 11, 76},
+    {"SpeedUpButtonControl"sv, "field"sv, "丙世万丟丞丅上与丂"sv, "private float 丙世万丟丞丅上与丂; //Field offset: 0x4C"sv, ""sv, 11, 76},
     {"SpeedUpButtonControl"sv, "method"sv, "SpeedUpButtonControl"sv, "public SpeedUpButtonControl() { }"sv, ""sv, 13, -1},
     {"SpeedUpButtonControl"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"SpeedUpButtonControl"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
     {"SpeedUpButtonControl"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"SpeedUpButtonControl"sv, "method"sv, "业丕丗世与世专与丞"sv, "private void 业丕丗世与世专与丞() { }"sv, ""sv, 21, -1},
+    {"SpeedUpButtonControl"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 21, -1},
 }};
 }

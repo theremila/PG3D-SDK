@@ -2,23 +2,23 @@
 
 public class RotationWeaponGameObject : MonoBehaviour
 {
-	internal enum 东不丌业丝丆丂丞丟 : int
+	internal enum 且丒下七丛下丒与三 : int
 	{
 		X = 0,
 		Y = 1,
 		Z = 2,
 	}
 
-	public 东不丌业丝丆丂丞丟 axis; //Field offset: 0x20
+	public 且丒下七丛下丒与三 axis; //Field offset: 0x20
 	public float min; //Field offset: 0x24
 	public float max; //Field offset: 0x28
 	[SerializeField]
 	private FirstPersonControlSharp firstPersonControlToUpdateRotations; //Field offset: 0x30
-	private Transform 三上丁丗丒上七丏丗; //Field offset: 0x38
-	private Vector3 丘丟三丐丞上不世丄; //Field offset: 0x40
-	private Quaternion 业丝丝东东丝七丘七; //Field offset: 0x4C
-	private Quaternion 与丑世与三丏不丕丁; //Field offset: 0x5C
-	private float 与七七丁丛东东丆丞; //Field offset: 0x6C
+	private Transform 丐世上丕万丝上丐世; //Field offset: 0x38
+	private Vector3 万万一丘丆丁丁丟丝; //Field offset: 0x40
+	private Quaternion 丆东七丐东三一专丘; //Field offset: 0x4C
+	private Quaternion 丄东三丈上丕丒丁丂; //Field offset: 0x5C
+	private float 丌丈丈丑丗三且三丂; //Field offset: 0x6C
 
 	public RotationWeaponGameObject() { }
 

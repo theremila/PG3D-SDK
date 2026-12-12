@@ -2,13 +2,13 @@ namespace PGCompany.Armory;
 
 internal sealed class LoopContentArmoryCell : PGBehaviour
 {
-	private 丂七丙丟丛东丄丑丑 丆丁丞丟丏上不丟下; //Field offset: 0x50
-	private Dictionary<String, LoopGuiBase> 丘丗丘丅丛丂丕专下; //Field offset: 0x90
+	private 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0x50
+	private Dictionary<String, LoopGuiBase> 丁专丅上丝东东丑丏; //Field offset: 0x90
 
 	public LoopContentArmoryCell() { }
 
-	internal void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private LoopGuiBase 丒丙丗丛与丑不下丁(丝东丑丟与丕丝丞东 丌丗丞丗万丕业丑丛) { }
 
-	private LoopGuiBase 丟丛丒丅丛丒丌丙丆(丘丟专丆业丈丆东东 丏七丌三丄丁且丘丁) { }
+	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 }

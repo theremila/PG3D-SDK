@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BossIndicationsFortDefence.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "BossIndicationsFortDefence"sv, "internal sealed class BossIndicationsFortDefence : PGBehaviour"sv, ""sv, 3, -1},
-    {"BossIndicationsFortDefence"sv, "field"sv, "万丛丐丂丌丒业与丘"sv, "private List<Transform> 万丛丐丂丌丒业与丘; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"BossIndicationsFortDefence"sv, "field"sv, "三一且丑七东丏东丁"sv, "private List<Single> 三一且丑七东丏东丁; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"BossIndicationsFortDefence"sv, "field"sv, "丏丕丒丌且丏丞丕一"sv, "private int 丏丕丒丌且丏丞丕一; //Field offset: 0x60"sv, ""sv, 7, 96},
-    {"BossIndicationsFortDefence"sv, "field"sv, "丈且三丅丘丅上丞丙"sv, "private float 丈且三丅丘丅上丞丙; //Field offset: 0x64"sv, ""sv, 8, 100},
-    {"BossIndicationsFortDefence"sv, "field"sv, "三三不丏丌三丘丅丌"sv, "private float 三三不丏丌三丘丅丌; //Field offset: 0x68"sv, ""sv, 9, 104},
-    {"BossIndicationsFortDefence"sv, "property"sv, "丈丆丕万丌东丈丐丝"sv, "public float 丈丆丕万丌东丈丐丝"sv, ""sv, 11, -1},
-    {"BossIndicationsFortDefence.丈丆丕万丌东丈丐丝"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
+    {"BossIndicationsFortDefence"sv, "field"sv, "丕丝三七世丈丁丝丁"sv, "private List<Transform> 丕丝三七世丈丁丝丁; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"BossIndicationsFortDefence"sv, "field"sv, "东世丅丑东丌丌丆丅"sv, "private List<Single> 东世丅丑东丌丌丆丅; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"BossIndicationsFortDefence"sv, "field"sv, "丘丁上东丅丙下世丌"sv, "private int 丘丁上东丅丙下世丌; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"BossIndicationsFortDefence"sv, "field"sv, "丆丟丄丆丑丐三丟丕"sv, "private float 丆丟丄丆丑丐三丟丕; //Field offset: 0x64"sv, ""sv, 8, 100},
+    {"BossIndicationsFortDefence"sv, "field"sv, "丑丗丏丛丛丁丌丞丁"sv, "private float 丑丗丏丛丛丁丌丞丁; //Field offset: 0x68"sv, ""sv, 9, 104},
+    {"BossIndicationsFortDefence"sv, "property"sv, "丂东丛丙东丘万丑上"sv, "public float 丂东丛丙东丘万丑上"sv, ""sv, 11, -1},
+    {"BossIndicationsFortDefence.丂东丛丙东丘万丑上"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"BossIndicationsFortDefence"sv, "method"sv, "BossIndicationsFortDefence"sv, "public BossIndicationsFortDefence() { }"sv, ""sv, 16, -1},
     {"BossIndicationsFortDefence"sv, "method"sv, "get_Percent"sv, "public float get_Percent() { }"sv, ""sv, 18, -1},
     {"BossIndicationsFortDefence"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"BossIndicationsFortDefence"sv, "method"sv, "上丒丄七且与丐丛世"sv, "internal void 上丒丄七且与丐丛世(List<Transform> 丕丁丘丆丕专且丆丗) { }"sv, ""sv, 22, -1},
+    {"BossIndicationsFortDefence"sv, "method"sv, "万丄丄东不丐丆下丆"sv, "internal void 万丄丄东不丐丆下丆(List<Transform> 三且丅丂世七丅不七) { }"sv, ""sv, 22, -1},
 }};
 }

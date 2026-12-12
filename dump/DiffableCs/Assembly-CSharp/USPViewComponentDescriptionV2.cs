@@ -3,13 +3,13 @@
 internal sealed class USPViewComponentDescriptionV2 : SPViewComponentBase
 {
 	[CompilerGenerated]
-	private sealed class 丂世万与丘世上丛丁
+	private sealed class 丒与丟丝丕世丏丕与
 	{
 		public int promotionIndex; //Field offset: 0x10
 
-		public 丂世万与丘世上丛丁() { }
+		public 丒与丟丝丕世丏丕与() { }
 
-		internal bool 一丂丐丝业丛业丄丁(丘丕丟丑丏丟业丝丞 pr) { }
+		internal bool 与丗且丆东丈丏下三(上丈丏丁丗三丑世丑 pr) { }
 
 	}
 
@@ -25,10 +25,10 @@ internal sealed class USPViewComponentDescriptionV2 : SPViewComponentBase
 	private GameObject stickersHolder; //Field offset: 0x78
 	[SerializeField]
 	private List<WidgetLayout> layouts; //Field offset: 0x80
-	private 丘丕丟丑丏丟业丝丞 与丂不丂业三下丕上; //Field offset: 0x88
+	private 上丈丏丁丗三丑世丑 丟上世丒丅七专丏丙; //Field offset: 0x88
 
 	public USPViewComponentDescriptionV2() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 }

@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlmanachMigrationUI.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "AlmanachMigrationUI"sv, "public class AlmanachMigrationUI : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AlmanachMigrationUI"sv, "field"sv, "东丑丟丈丂丕丕丐丑"sv, "private static Action 东丑丟丈丂丕丕丐丑; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"AlmanachMigrationUI"sv, "field"sv, "丕丕丟丌三丁与丟业"sv, "private static Action 丕丕丟丌三丁与丟业; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"AlmanachMigrationUI"sv, "field"sv, "isActive"sv, "public static bool isActive; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"AlmanachMigrationUI"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x20"sv, "[SerializeField]"sv, 9, 32},
     {"AlmanachMigrationUI"sv, "field"sv, "rewardUi"sv, "private OfferItemView rewardUi; //Field offset: 0x28"sv, "[SerializeField]"sv, 11, 40},
-    {"AlmanachMigrationUI"sv, "field"sv, "专丟丅丆七业专丑丏"sv, "private IDisposable 专丟丅丆七业专丑丏; //Field offset: 0x30"sv, ""sv, 12, 48},
-    {"AlmanachMigrationUI"sv, "event"sv, "东丑丟丈丂丕丕丐丑"sv, "public static event Action 东丑丟丈丂丕丕丐丑"sv, ""sv, 14, -1},
-    {"AlmanachMigrationUI.东丑丟丈丂丕丕丐丑"sv, "accessor"sv, "add"sv, "add { } //Length: 180"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"AlmanachMigrationUI.东丑丟丈丂丕丕丐丑"sv, "accessor"sv, "remove"sv, "remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"AlmanachMigrationUI"sv, "field"sv, "一三丂丁专一丄丞丌"sv, "private IDisposable 一三丂丁专一丄丞丌; //Field offset: 0x30"sv, ""sv, 12, 48},
+    {"AlmanachMigrationUI"sv, "event"sv, "丕丕丟丌三丁与丟业"sv, "public static event Action 丕丕丟丌三丁与丟业"sv, ""sv, 14, -1},
+    {"AlmanachMigrationUI.丕丕丟丌三丁与丟业"sv, "accessor"sv, "add"sv, "add { } //Length: 180"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"AlmanachMigrationUI.丕丕丟丌三丁与丟业"sv, "accessor"sv, "remove"sv, "remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 19, -1},
     {"AlmanachMigrationUI"sv, "method"sv, "AlmanachMigrationUI"sv, "public AlmanachMigrationUI() { }"sv, ""sv, 22, -1},
-    {"AlmanachMigrationUI"sv, "method"sv, "add_onGetRewardButtonPressed"sv, "public static void add_onGetRewardButtonPressed(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"AlmanachMigrationUI"sv, "method"sv, "add_onGetRewardButtonPressed"sv, "public static void add_onGetRewardButtonPressed(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 25, -1},
     {"AlmanachMigrationUI"sv, "method"sv, "GetRewardButtonPressed"sv, "public void GetRewardButtonPressed() { }"sv, ""sv, 27, -1},
     {"AlmanachMigrationUI"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 29, -1},
-    {"AlmanachMigrationUI"sv, "method"sv, "remove_onGetRewardButtonPressed"sv, "public static void remove_onGetRewardButtonPressed(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 32, -1},
+    {"AlmanachMigrationUI"sv, "method"sv, "remove_onGetRewardButtonPressed"sv, "public static void remove_onGetRewardButtonPressed(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"AlmanachMigrationUI"sv, "method"sv, "Setup"sv, "public void Setup() { }"sv, ""sv, 34, -1},
 }};
 }

@@ -19,10 +19,10 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany.EggIncubatorProgress"sv, "property"sv, "DataServerId"sv, "public int DataServerId"sv, ""sv, 21, -1},
     {"PGCompany.EggIncubatorProgress.DataServerId"sv, "accessor"sv, "get"sv, "get { } //Length: 94"sv, ""sv, 23, -1},
     {"PGCompany.EggIncubatorProgress"sv, "method"sv, "EggIncubatorProgress"sv, "public EggIncubatorProgress() { }"sv, ""sv, 26, -1},
-    {"PGCompany.EggIncubatorProgress"sv, "method"sv, "EggIncubatorProgress"sv, "public EggIncubatorProgress(string 世丂丁丈一丈丄三三, int 丁丈丛世丆业丞丆丛) { }"sv, ""sv, 28, -1},
+    {"PGCompany.EggIncubatorProgress"sv, "method"sv, "EggIncubatorProgress"sv, "public EggIncubatorProgress(string 丒一丗丏丏业丑丑丟, int 不丅丈业丙丆不丑丂) { }"sv, ""sv, 28, -1},
     {"PGCompany.EggIncubatorProgress"sv, "method"sv, "get_DataServerId"sv, "public int get_DataServerId() { }"sv, ""sv, 30, -1},
     {"PGCompany.EggIncubatorProgress"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 32, -1},
-    {"PGCompany.EggIncubatorProgress"sv, "method"sv, "丆三丅丙七丂丕丌万"sv, "internal static EggIncubatorProgress 丆三丅丙七丂丕丌万(Dictionary<String, Object> 丗不专下丒丗丞丝丄) { }"sv, ""sv, 34, -1},
-    {"PGCompany.EggIncubatorProgress"sv, "method"sv, "业三丒丏丗专丗与丁"sv, "internal static Dictionary<String, Object> 业三丒丏丗专丗与丁(EggIncubatorProgress 丗丂丙丟下且丂丏丝) { }"sv, ""sv, 36, -1},
+    {"PGCompany.EggIncubatorProgress"sv, "method"sv, "丏丑不下丂丂丌不万"sv, "internal static EggIncubatorProgress 丏丑不下丂丂丌不万(Dictionary<String, Object> 上丗丝万七丅丏万且) { }"sv, ""sv, 34, -1},
+    {"PGCompany.EggIncubatorProgress"sv, "method"sv, "丑业七丘丁丅七丑且"sv, "internal static Dictionary<String, Object> 丑业七丘丁丅七丑且(EggIncubatorProgress 丂丆丘万丐丂丘丂丟) { }"sv, ""sv, 36, -1},
 }};
 }

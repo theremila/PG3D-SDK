@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/M
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "Destroyer"sv, "public class Destroyer : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.Misc.Destroyer"sv, "method"sv, "Destroyer"sv, "public Destroyer() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Samustai.Misc.Destroyer"sv, "method"sv, "Destroy"sv, "public void Destroy(object 下丑丞丛丛丏世丐丆) { }"sv, "[UsedImplicitly]"sv, 9, -1},
-    {"PGCompany.Samustai.Misc.Destroyer"sv, "method"sv, "DestroyImmediate"sv, "public void DestroyImmediate(object 下丑丞丛丛丏世丐丆) { }"sv, "[UsedImplicitly]"sv, 12, -1},
+    {"PGCompany.Samustai.Misc.Destroyer"sv, "method"sv, "Destroy"sv, "public void Destroy(object 上世业且丁丝且丆丘) { }"sv, "[UsedImplicitly]"sv, 9, -1},
+    {"PGCompany.Samustai.Misc.Destroyer"sv, "method"sv, "DestroyImmediate"sv, "public void DestroyImmediate(object 上世业且丁丝且丆丘) { }"sv, "[UsedImplicitly]"sv, 12, -1},
 }};
 }

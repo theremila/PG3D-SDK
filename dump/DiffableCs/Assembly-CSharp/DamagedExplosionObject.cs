@@ -1,68 +1,48 @@
 //Type is in global namespace
 
-internal sealed class DamagedExplosionObject : BaseExplosionObject, 东与一丈丄丅丒丟丁, 不三东丕丕丂丆丛丌
+internal sealed class DamagedExplosionObject : BaseExplosionObject, 世一世丝三丅丗东丏, 七业丅业丅丞丘丂丈
 {
-	internal const string 丐下丏丆东丛上丙不; //Field offset: 0x0
-	private float 三丅丈万不丒丄七东; //Field offset: 0x88
+	internal const string 丂丐丈丌丒一万丁丑; //Field offset: 0x0
+	private float 七七三丛一丈丏丝世; //Field offset: 0x88
 	[CompilerGenerated]
-	private int <丝上下丈丝丞丁丑丄>k__BackingField; //Field offset: 0x8C
-	private float 七丞丞丞业东七丞丂; //Field offset: 0x90
-	private bool 丐丞上丝丄丈丂丑与; //Field offset: 0x94
+	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x8C
+	private float 下丌一丕三丐业丈丂; //Field offset: 0x90
+	private bool 七丟丂丁丑丈丞丐丒; //Field offset: 0x94
 	[Header("Damaged Effect settings")]
 	public GameObject fireEffect; //Field offset: 0x98
 	[Header("Damaged Health settings")]
 	public float healthPoints; //Field offset: 0xA0
-	private 东与一丈丄丅丒丟丁 东丏丂丕三丛丒一丛; //Field offset: 0xA8
+	private 世一世丝三丅丗东丏 丁丘丞丞三东业丘与; //Field offset: 0xA8
 	[Range(1, 100)]
 	public float percentHealthForFireEffect; //Field offset: 0xB0
 	public float timeToDestroyByFire; //Field offset: 0xB4
 
-	public override bool 丁下七下丁丐丁丗丛
+	public override Transform 丂专丗丏丁丑丁东下
+	{
+		 get { } //Length: 5
+	}
+
+	public override bool 七专业丈丗丏丈三丘
 	{
 		 get { } //Length: 3
 	}
 
-	public override float 七丘世丙丗丑丟东丛
-	{
-		 get { } //Length: 9
-	}
-
-	public override Transform 丄下丐丆下下丗三丗
-	{
-		 get { } //Length: 5
-	}
-
-	public override Collider 万丅且业一丗业丆丄
-	{
-		 get { } //Length: 8
-	}
-
-	public override Vector3 万业丌丘一七三丝丒
+	public override Vector3 丄三丏与与丛丏丁丑
 	{
 		 get { } //Length: 74
 	}
 
-	public override bool 丈丏业丄丕丌七丗丝
-	{
-		 get { } //Length: 14
-	}
-
-	public override Transform 丑丛万专丌丙丘世丂
+	public override Transform 丆丕丞万丁丗东且丝
 	{
 		 get { } //Length: 5
 	}
 
-	public override Collider 世不丛万丐不丅专丕
+	public override bool 丆业丁一丌下且丒专
 	{
-		 get { } //Length: 8
+		 get { } //Length: 14
 	}
 
-	public override Collider 丙丄丑东丝丒专丑丐
-	{
-		 get { } //Length: 8
-	}
-
-	public override int 业丑东东丌业丅丅丒
+	public override int 丐丏专专三丂丄且万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -70,14 +50,34 @@ internal sealed class DamagedExplosionObject : BaseExplosionObject, 东与一丈
 		 set { } //Length: 7
 	}
 
-	public override bool 东世丈丙且上丝丂丞
+	public override Collider 丕丛丟丑丞七丙东丟
+	{
+		 get { } //Length: 8
+	}
+
+	public override Collider 丙丗丆丐丂专丐丟且
+	{
+		 get { } //Length: 8
+	}
+
+	public override bool 业下不业丏丐专丂业
 	{
 		 get { } //Length: 3
 	}
 
+	public override float 丟丂丞业业下丅东不
+	{
+		 get { } //Length: 9
+	}
+
+	public override Collider 丟专专丂三万丛与丏
+	{
+		 get { } //Length: 8
+	}
+
 	public DamagedExplosionObject() { }
 
-	public override void ApplyDamage(float 丙世上丂业万丅丝丛, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, Collider 上丆与万丕丐丌丌丕, Vector3 丁丞丗丕丞下丒丌三, 且业丏与七丘东丝丞 丙七丘专上丑丄丆丌, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙 = 0, string 丄万上丆与丘且一丆 = "", int 丐丙上丄东世丐七丘 = 0, 丑丁七丟东丙三一专 丐丐丐三专业专与丑 = null) { }
+	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
 
 	public override Collider get_aimCollider() { }
 
@@ -104,21 +104,21 @@ internal sealed class DamagedExplosionObject : BaseExplosionObject, 东与一丈
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	public virtual bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public virtual bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丟上七丗不下丐) { }
+	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
 
 	private void Update() { }
 
-	private void 丏丅丂丅业不下丆丞(bool 丑丏丝业丈丂一丙上) { }
+	private void 丆业三且丕东世丆专(bool 三丂丆丐丌丛东丆与) { }
 
-	private void 丑丙下丛丂丘丘丄丛(bool 丑丏丝业丈丂一丙上) { }
+	private void 且一丆丙丐丒丏与丆(bool 三丂丆丐丌丛东丆与) { }
 
-	protected virtual void 丛丏上且丝东下丕丑() { }
+	internal void 丕丝万丙丈丘丞丏丈(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂 = null) { }
 
-	internal void 东丂东丗丟丝丈与专(float 丙世上丂业万丅丝丛, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐 = null) { }
+	protected virtual void 世丆与世丑丕下万丟() { }
 
 }

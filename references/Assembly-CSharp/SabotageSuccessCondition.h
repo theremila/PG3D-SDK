@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/SabotageSuccessCondi
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "SabotageSuccessCondition"sv, "internal sealed class SabotageSuccessCondition : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"SabotageSuccessCondition"sv, "method"sv, "SabotageSuccessCondition"sv, "public SabotageSuccessCondition() { }"sv, ""sv, 6, -1},
-    {"SabotageSuccessCondition"sv, "method"sv, "七丛丗不一丂业丞丘"sv, "private void 七丛丗不一丂业丞丘() { }"sv, ""sv, 8, -1},
-    {"SabotageSuccessCondition"sv, "method"sv, "且不丆丒丑一丑下丞"sv, "internal virtual void 且不丆丒丑一丑下丞() { }"sv, ""sv, 10, -1},
-    {"SabotageSuccessCondition"sv, "method"sv, "丘且专与丑丐丗业丏"sv, "internal virtual void 丘且专与丑丐丗业丏() { }"sv, ""sv, 12, -1},
+    {"SabotageSuccessCondition"sv, "method"sv, "三丛丑丈丘世专丈下"sv, "internal virtual void 三丛丑丈丘世专丈下() { }"sv, ""sv, 8, -1},
+    {"SabotageSuccessCondition"sv, "method"sv, "东丐丐丄丆丌丄丄丗"sv, "private void 东丐丐丄丆丌丄丄丗() { }"sv, ""sv, 10, -1},
+    {"SabotageSuccessCondition"sv, "method"sv, "丝丝丙万一丏丛丁世"sv, "internal virtual void 丝丝丙万一丏丛丁世() { }"sv, ""sv, 12, -1},
 }};
 }

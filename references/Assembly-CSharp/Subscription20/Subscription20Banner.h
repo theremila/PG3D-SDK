@@ -7,24 +7,26 @@
 namespace pg3d::sdk_reference::file_5cead23da41555f749c2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Subscription20/Subscription20Banner.cs"sv;
-inline constexpr std::array<Declaration, 18> declarations{{
+inline constexpr std::array<Declaration, 20> declarations{{
     {"Subscription20"sv, "class"sv, "Subscription20Banner"sv, "internal sealed class Subscription20Banner : BannerWindowWithBack"sv, ""sv, 3, -1},
-    {"Subscription20.Subscription20Banner"sv, "field"sv, "三丈丞业丌东世万丞"sv, "internal const string 三丈丞业丌东世万丞; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Subscription20.Subscription20Banner"sv, "field"sv, "一丂丁丏丈丌业丑丅"sv, "internal const string 一丂丁丏丈丌业丑丅; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Subscription20.Subscription20Banner"sv, "field"sv, "_subscriptionUI"sv, "private Subscription20UI _subscriptionUI; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 7, 424},
-    {"Subscription20.Subscription20Banner"sv, "field"sv, "丒丏专不上万且丅丏"sv, "private 丙世丈丂三丂丕与一 丒丏专不上万且丅丏; //Field offset: 0x1B0"sv, ""sv, 8, 432},
-    {"Subscription20.Subscription20Banner"sv, "field"sv, "丒丌丘东丄丝与不丛"sv, "private 丁不丏丅业万世丌与 丒丌丘东丄丝与不丛; //Field offset: 0x1B8"sv, ""sv, 9, 440},
+    {"Subscription20.Subscription20Banner"sv, "field"sv, "丅丁上丙业七三丁丆"sv, "private 丞不丈万丞丗丏丐专 丅丁上丙业七三丁丆; //Field offset: 0x1B0"sv, ""sv, 8, 432},
+    {"Subscription20.Subscription20Banner"sv, "field"sv, "不丂丅丈下丏万丈七"sv, "private 东丝丝东丄一丈丆丌 不丂丅丈下丏万丈七; //Field offset: 0x1B8"sv, ""sv, 9, 440},
     {"Subscription20.Subscription20Banner"sv, "method"sv, "Subscription20Banner"sv, "public Subscription20Banner() { }"sv, ""sv, 11, -1},
     {"Subscription20.Subscription20Banner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 13, -1},
     {"Subscription20.Subscription20Banner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 15, -1},
     {"Subscription20.Subscription20Banner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 17, -1},
     {"Subscription20.Subscription20Banner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 19, -1},
-    {"Subscription20.Subscription20Banner"sv, "method"sv, "丂丑业丄丒万丅丁三"sv, "internal static BannerWindowType 丂丑业丄丒万丅丁三(一丁丏不世东丞丏专 万丆丐丌一与下万丏) { }"sv, ""sv, 21, -1},
-    {"Subscription20.Subscription20Banner"sv, "method"sv, "丄丆上丄丁与丁一业"sv, "private void 丄丆上丄丁与丁一业(丙世丈丂三丂丕与一 丕三丗丑一丁丟丒不, string 万丆丐丌一与下万丏, 丁不丏丅业万世丌与 丈丏丅不业三东丄丗, string 与七万丘且上丅丘丌 = null) { }"sv, ""sv, 23, -1},
-    {"Subscription20.Subscription20Banner"sv, "method"sv, "丈丟丛丝丗丆丝丝丑"sv, "internal static 一丁丏不世东丞丏专 丈丟丛丝丗丆丝丝丑(BannerWindowType 丙七丘丛丄专丙世三) { }"sv, ""sv, 25, -1},
-    {"Subscription20.Subscription20Banner"sv, "method"sv, "丐丂丑丏世丈丁丆且"sv, "private bool 丐丂丑丏世丈丁丆且() { }"sv, ""sv, 27, -1},
-    {"Subscription20.Subscription20Banner"sv, "method"sv, "专丒世丙丟丝丒丕丟"sv, "internal static 丕丅丅丒丒万丗丏丅 专丒世丙丟丝丒丕丟() { }"sv, ""sv, 29, -1},
-    {"Subscription20.Subscription20Banner"sv, "method"sv, "专东下丆丒一丅丕丆"sv, "private bool 专东下丆丒一丅丕丆() { }"sv, ""sv, 31, -1},
-    {"Subscription20.Subscription20Banner"sv, "method"sv, "丛丑下丂丟丁丆丗丒"sv, "private bool 丛丑下丂丟丁丆丗丒() { }"sv, ""sv, 33, -1},
-    {"Subscription20.Subscription20Banner"sv, "method"sv, "丛丑下丂丟丁丆丗丒"sv, "private bool 丛丑下丂丟丁丆丗丒(一丁丏不世东丞丏专 万丆丐丌一与下万丏, 丙世丈丂三丂丕与一 丕三丗丑一丁丟丒不) { }"sv, ""sv, 35, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "丂万一丗丕丒三世丝"sv, "private bool 丂万一丗丕丒三世丝() { }"sv, ""sv, 21, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "丂万一丗丕丒三世丝"sv, "private bool 丂万一丗丕丒三世丝(不一下三不三丆丏丏 丑丒丆丐丕专下与丂, 丞不丈万丞丗丏丐专 三丞业丗丟且万东丒) { }"sv, ""sv, 23, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "丄且世丝丈丛与丒业"sv, "internal static 丛专世丗不世且丛专 丄且世丝丈丛与丒业(string 丕万世丒专丄业不丝) { }"sv, ""sv, 25, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "丄丙丛丅东丐东丘丏"sv, "private bool 丄丙丛丅东丐东丘丏() { }"sv, ""sv, 27, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "丅丕丄七不丞专丌七"sv, "private void 丅丕丄七不丞专丌七(丞不丈万丞丗丏丐专 三丞业丗丟且万东丒, string 丑丒丆丐丕专下与丂, 东丝丝东丄一丈丆丌 丘上丟丘下一下下且, string 丕万世丒专丄业不丝 = null) { }"sv, ""sv, 29, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "与万三丛丞丗丝丟丆"sv, "internal static bool 与万三丛丞丗丝丟丆(string 丝丒丕万丟丌丁且丞) { }"sv, ""sv, 31, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "与上一丒三丅丆且丛"sv, "internal static 不一下三不三丆丏丏 与上一丒三丅丆且丛(BannerWindowType 丞丅丏世丞丞一丌丄) { }"sv, ""sv, 33, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "专丂东丐丁与东丘丗"sv, "private bool 专丂东丐丁与东丘丗() { }"sv, ""sv, 35, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "丕业丛丘万丘丑丙三"sv, "internal static 丛专世丗不世且丛专 丕业丛丘万丘丑丙三() { }"sv, ""sv, 37, -1},
+    {"Subscription20.Subscription20Banner"sv, "method"sv, "丕丛丆丌专七丝丆专"sv, "internal static BannerWindowType 丕丛丆丌专七丝丆专(不一下三不三丆丏丏 丑丒丆丐丕专下与丂) { }"sv, ""sv, 39, -1},
 }};
 }

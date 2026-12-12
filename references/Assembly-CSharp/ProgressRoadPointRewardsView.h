@@ -10,17 +10,17 @@ inline constexpr std::string_view source = "Assembly-CSharp/ProgressRoadPointRew
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "ProgressRoadPointRewardsView"sv, "internal sealed class ProgressRoadPointRewardsView : PGBehaviour"sv, ""sv, 3, -1},
     {"ProgressRoadPointRewardsView"sv, "field"sv, "rewrdsListUI"sv, "private ItemListUI rewrdsListUI; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"ProgressRoadPointRewardsView"sv, "field"sv, "丂丁丂丞丈丛丐丝上"sv, "private List<下丕丄丒丄上一丑丒> 丂丁丂丞丈丛丐丝上; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"ProgressRoadPointRewardsView"sv, "field"sv, "丑且东万东丛上专丂"sv, "private List<丕七世丏万丙丅与丐> 丑且东万东丛上专丂; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"ProgressRoadPointRewardsView"sv, "field"sv, "currencyLayout"sv, "private ItemCurrencyLayout currencyLayout; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"ProgressRoadPointRewardsView"sv, "field"sv, "particleSettings"sv, "private Settings particleSettings; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
     {"ProgressRoadPointRewardsView"sv, "field"sv, "sendParticlesDelay"sv, "private float sendParticlesDelay; //Field offset: 0x70"sv, "[SerializeField]"sv, 13, 112},
     {"ProgressRoadPointRewardsView"sv, "field"sv, "showOnlyFirst"sv, "private bool showOnlyFirst; //Field offset: 0x74"sv, "[SerializeField]"sv, 15, 116},
-    {"ProgressRoadPointRewardsView"sv, "property"sv, "丗不丟丐丒丐丞丘世"sv, "internal int 丗不丟丐丒丐丞丘世"sv, ""sv, 17, -1},
-    {"ProgressRoadPointRewardsView.丗不丟丐丒丐丞丘世"sv, "accessor"sv, "get"sv, "internal get { } //Length: 109"sv, ""sv, 19, -1},
+    {"ProgressRoadPointRewardsView"sv, "property"sv, "丟丅丈下丈丈丁丆丝"sv, "internal int 丟丅丈下丈丈丁丆丝"sv, ""sv, 17, -1},
+    {"ProgressRoadPointRewardsView.丟丅丈下丈丈丁丆丝"sv, "accessor"sv, "get"sv, "internal get { } //Length: 109"sv, ""sv, 19, -1},
     {"ProgressRoadPointRewardsView"sv, "method"sv, "ProgressRoadPointRewardsView"sv, "public ProgressRoadPointRewardsView() { }"sv, ""sv, 22, -1},
     {"ProgressRoadPointRewardsView"sv, "method"sv, "SendParticles"sv, "public void SendParticles() { }"sv, ""sv, 24, -1},
-    {"ProgressRoadPointRewardsView"sv, "method"sv, "七下丈丛丈丈丕七丙"sv, "internal int 七下丈丛丈丈丕七丙() { }"sv, ""sv, 26, -1},
-    {"ProgressRoadPointRewardsView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(下丕丄丒丄上一丑丒 丐下业丞丞丏且东万) { }"sv, ""sv, 28, -1},
-    {"ProgressRoadPointRewardsView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(List<下丕丄丒丄上一丑丒> 且丞一丛专丁丟丟丈) { }"sv, ""sv, 30, -1},
+    {"ProgressRoadPointRewardsView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丕七世丏万丙丅与丐 丞丈且一与丌且丝业) { }"sv, ""sv, 26, -1},
+    {"ProgressRoadPointRewardsView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(List<丕七世丏万丙丅与丐> 七丂丆东与丙业上下) { }"sv, ""sv, 28, -1},
+    {"ProgressRoadPointRewardsView"sv, "method"sv, "丘丒下下丛专丛丈丗"sv, "internal int 丘丒下下丛专丛丈丗() { }"sv, ""sv, 30, -1},
 }};
 }

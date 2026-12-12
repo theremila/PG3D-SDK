@@ -3,7 +3,7 @@
 internal sealed class UVCoordinatesSwitcher : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丆丅一不丙丘丏世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丟业丄丗业丗三丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class UVCoordinatesSwitcher : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆丆丅一不丙丘丏世(int <>1__state) { }
+		public 万丟业丄丗业丗三丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,8 +51,8 @@ internal sealed class UVCoordinatesSwitcher : PGBehaviour
 	private bool isCyclic; //Field offset: 0x68
 	[SerializeField]
 	private Renderer rendererToSwitch; //Field offset: 0x70
-	private IEnumerator 丅丟丝三丏与世七上; //Field offset: 0x78
-	private int 三丏东上丕丕丛丑丁; //Field offset: 0x80
+	private IEnumerator 丕丛三丙丏万三丑丙; //Field offset: 0x78
+	private int 丐三丈不丕丌丞丟丅; //Field offset: 0x80
 
 	public UVCoordinatesSwitcher() { }
 
@@ -60,7 +60,7 @@ internal sealed class UVCoordinatesSwitcher : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丆丆丅一不丙丘丏世))]
-	private IEnumerator 丗世丟一丈丏万三丑(int 专丞世三丂专七丞丂) { }
+	[IteratorStateMachine(typeof(万丟业丄丗业丗三丛))]
+	private IEnumerator 上丕与不七万丒丌七(int 丂丑且七丏且丄丆丌) { }
 
 }

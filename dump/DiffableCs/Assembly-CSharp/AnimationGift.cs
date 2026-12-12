@@ -3,7 +3,7 @@
 public class AnimationGift : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业一丛丂丞丆东丅丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不且东与七丐七丘丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class AnimationGift : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业一丛丂丞丆东丅丐(int <>1__state) { }
+		public 不且东与七丐七丘丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,19 +40,19 @@ public class AnimationGift : MonoBehaviour
 
 	}
 
-	internal static AnimationGift 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static AnimationGift 上业三三专丝世业世; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 世丄丗丙七丙丌丞丙; //Field offset: 0x8
-	private Animator 丐丘丕丘丑丂世丟上; //Field offset: 0x20
-	private bool 丅丈专不三不丅丂丛; //Field offset: 0x28
+	private static Action 三且丙上丏专业七丝; //Field offset: 0x8
+	private Animator 丞丒丏万丌丄七万丗; //Field offset: 0x20
+	private bool 丘丙丘与丆且下丛丈; //Field offset: 0x28
 	public GiftLobbyHeader LobbyHeader; //Field offset: 0x30
 	public GameObject objGift; //Field offset: 0x38
 	public AudioClip soundClose; //Field offset: 0x40
 	public AudioClip soundGetGift; //Field offset: 0x48
 	public AudioClip soundOpen; //Field offset: 0x50
-	private float 世万与东丙丒丌丒不; //Field offset: 0x58
+	private float 丅丞丅万丗丂丞与业; //Field offset: 0x58
 
-	internal static event Action 世丄丗丙七丙丌丞丙
+	internal static event Action 三且丙上丏专业七丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -70,7 +70,7 @@ public class AnimationGift : MonoBehaviour
 
 	public void CloseGift() { }
 
-	private void OnApplicationPause(bool 与不丁下丘丑丏丐下) { }
+	private void OnApplicationPause(bool 专丑丗丄丗下业丅七) { }
 
 	private void OnDisable() { }
 
@@ -88,27 +88,27 @@ public class AnimationGift : MonoBehaviour
 
 	private void WaitEndAnimShow() { }
 
-	[IteratorStateMachine(typeof(业一丛丂丞丆东丅丐))]
+	[IteratorStateMachine(typeof(不且东与七丐七丘丐))]
 	private IEnumerator WaitOpenGift() { }
 
-	[CompilerGenerated]
-	internal static void 一丟世下丘专丌东丏(Action 丞丟丟上七丗不下丐) { }
-
-	private void 七且丆丘丐业丐一与(bool 世丑业丄东丁世丙丕) { }
-
-	private void 丅七不丘七丅丙丆一(bool 丈丈丐丏丑丕丑世专) { }
-
-	private void 上万丏丗与世丞东丏() { }
-
-	private bool 下不上专丏丗且上丄() { }
-
-	private void 丌三丘丈下丂且万丙() { }
+	private void 一丒业专专世丙三丟() { }
 
 	[CompilerGenerated]
-	internal static void 与丅丕七丛丙丅丞专(Action 丞丟丟上七丗不下丐) { }
+	internal static void 一丙丅丕业丞丌万丟(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 与丏且丁与丌七丂七(bool 世丑业丄东丁世丙丕) { }
+	private bool 丅万不丝丗丘丛一丂() { }
 
-	private void 丕丒丆下丟丄丞不上(string 业业丞丌下世丙上专) { }
+	[CompilerGenerated]
+	internal static void 丅丘丒东丗三丕丅与(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 下丏不丏丂丟丅一三(bool 丟不丏丐三丈丏不业) { }
+
+	private void 下丗丒万三东万丙三(bool 丅丒且业丁丞丌丛丘) { }
+
+	private void 专丏东丞丄丝丙丏丒() { }
+
+	private void 业且丈丕丐丗丑世上(string 丁丈丛上丙万一且东) { }
+
+	private void 丝丐丕万丘三丂丌丈(bool 丟不丏丐三丈丏不业) { }
 
 }

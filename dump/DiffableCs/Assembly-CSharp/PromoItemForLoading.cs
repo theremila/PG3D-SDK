@@ -4,10 +4,10 @@ public class PromoItemForLoading : MonoBehaviour
 {
 	[SerializeField]
 	private UIBasicSprite[] texture; //Field offset: 0x20
-	private bool 与丑丙丌上下丏不丗; //Field offset: 0x28
+	private bool 专且丂丆七且丒上且; //Field offset: 0x28
 	public UILabel[] label; //Field offset: 0x30
 
-	public UIBasicSprite[] 丙丅与三东世万丘丌
+	public UIBasicSprite[] 丏业与丄丟三丘丑丘
 	{
 		 get { } //Length: 5
 	}

@@ -3,15 +3,15 @@
 internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专一丈下东上丛丏丘
+	private sealed class 业丟丐世万丌一下丑
 	{
-		public 丑万丌丟七丙丈丕万 itemWeapon; //Field offset: 0x10
+		public 且七丗丑丒万业丒业 itemWeapon; //Field offset: 0x10
 
-		public 专一丈下东上丛丏丘() { }
+		public 业丟丐世万丌一下丑() { }
 
-		internal bool 与三丐不一下丟丌丟(丆丛丅业丕丆丛一丁 x) { }
+		internal bool 七丁丂专丄且丌丛七(丄万丈世丄业丂丅与 x) { }
 
-		internal bool 且不丄丈世丗丙一丒(丆丛丅业丕丆丛一丁 x) { }
+		internal bool 下丝下业丙丏上丙丁(丄万丈世丄业丂丅与 x) { }
 
 	}
 
@@ -31,10 +31,10 @@ internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 	private GameObject weaponDownLabel; //Field offset: 0x80
 	[SerializeField]
 	private GameObject gadgetDownLabel; //Field offset: 0x88
-	internal bool 丞丘丘丙万丕三丗且; //Field offset: 0x90
-	private Action 与下丒万丈丁丛不丑; //Field offset: 0x98
-	private bool 东三丐世上世一丝丏; //Field offset: 0xA0
-	private List<GameObject> 东且东丒丞与下世丆; //Field offset: 0xA8
+	internal bool 一丞万三世丞丝丙七; //Field offset: 0x90
+	private Action 丂上丒专丁丌一丒与; //Field offset: 0x98
+	private bool 丅世丁不丞三七下万; //Field offset: 0xA0
+	private List<GameObject> 世丕专专丁丟丄不丗; //Field offset: 0xA8
 
 	public ClanLootBoxCraftWeaponWindow() { }
 
@@ -49,18 +49,18 @@ internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 	[ContextMenu("Update Scroll")]
 	public void UpdateScroll() { }
 
-	internal void 丁上且丛万丑丆丈三() { }
+	private void 一丒丞丙丈三丗丒丘(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	private void 七一丈丂业丟丕丙丏(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private bool 丅上丘下丁丕丄丗丂(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三, 丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
 
-	private void 丅东丆丄丒丂世丐丄() { }
+	private void 下专丑丐丗专丐专丘() { }
 
-	private void 不丅丒下万丑业丏丗(GameObject 丏丆东丝丁业丐专与) { }
+	private void 不丕一丕丁丂专且丘(GameObject 丏与丂丛丕丈丑上下) { }
 
-	private bool 丐丏三丈下丄丐丂丛(丑万丌丟七丙丈丕万 丌丝丘一丛世丘丌业, 丆东丛万七一丗与七 上丒丝丌丐与丌三丂) { }
+	internal void 丏丕丘丒丈业丄丁三() { }
 
-	private void 丕上丟三丌上丆丈丂(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private void 世七丙七丟丘丅丁丁(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	internal void 东丈世丐丐万下丑丞(Dictionary<String, 丂七丙丟丛东丄丑丑> 下专万丞丌丘不不丂, Action 不丏丁下七七专与三) { }
+	internal void 业丏丅七丟一丅世丝(Dictionary<String, 上丕丂业丈丐七丆上> 丗丂下丐东下一三丅, Action 丄丞丏丛上与下七丒) { }
 
 }

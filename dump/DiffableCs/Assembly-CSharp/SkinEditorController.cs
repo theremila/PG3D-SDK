@@ -2,14 +2,14 @@
 
 public class SkinEditorController : MonoBehaviour
 {
-	internal enum 且丄业一不丐且丐东 : int
+	internal enum 丛与东七丘丒丆与丐 : int
 	{
 		SkinPers = 0,
 		Cape = 1,
 		LogoClan = 2,
 	}
 
-	internal enum 丟丌与东丙一丅一丑 : int
+	internal enum 东丌不专丅东七三丟 : int
 	{
 		Pencil = 0,
 		Brash = 1,
@@ -19,19 +19,19 @@ public class SkinEditorController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action<String> 丐丌丘专丟丅丂丘丐; //Field offset: 0x0
-	internal static Color 丐丕专与世世丙下丗; //Field offset: 0x8
-	internal static Color[] 丑丄上丐三丌下丈丅; //Field offset: 0x18
-	internal static 丟丌与东丙一丅一丑 丂下世丈七三丈丞丟; //Field offset: 0x20
-	internal static 丟丌与东丙一丅一丑 丛一丏专丁三下丛丌; //Field offset: 0x24
-	internal static 且丄业一不丐且丐东 不丏丅世万世丌丂七; //Field offset: 0x28
-	internal static SkinEditorController 业丅业万世丐万三上; //Field offset: 0x30
-	internal static Texture2D 丒世业丟世丛丐丗丟; //Field offset: 0x38
-	internal static string 丑丑丐与丌丈业专专; //Field offset: 0x40
-	internal static Dictionary<String, Dictionary`2<String, Rect>> 与万丂丛丂丏丄世丒; //Field offset: 0x48
-	internal static Dictionary<String, Dictionary`2<String, Texture2D>> 丁丒丈丟丁丘丟一世; //Field offset: 0x50
-	internal static bool 丙业丁上一丑丕丟万; //Field offset: 0x58
-	internal static bool 丗丈丒东丝丅七丞丏; //Field offset: 0x59
+	private static Action<String> 丂且三与丄且丕业东; //Field offset: 0x0
+	internal static Color 丒专丏东丄三丟丐且; //Field offset: 0x8
+	internal static Color[] 与世丘丙丏且一丘万; //Field offset: 0x18
+	internal static 东丌不专丅东七三丟 丑与丂世丆丁丏专上; //Field offset: 0x20
+	internal static 东丌不专丅东七三丟 东且丏丏下丁丂与三; //Field offset: 0x24
+	internal static 丛与东七丘丒丆与丐 丄丅丗丒业丗东三丂; //Field offset: 0x28
+	internal static SkinEditorController 丘下一丐丕丑与东丝; //Field offset: 0x30
+	internal static Texture2D 专丘丟丅丆丕丟一丏; //Field offset: 0x38
+	internal static string 丆丟万东丕专三丑下; //Field offset: 0x40
+	internal static Dictionary<String, Dictionary`2<String, Rect>> 万东上一丙万且丕丐; //Field offset: 0x48
+	internal static Dictionary<String, Dictionary`2<String, Texture2D>> 业上丏丕丂丘丈丌与; //Field offset: 0x50
+	internal static bool 丛专与下丞丝世一且; //Field offset: 0x58
+	internal static bool 与丁世丏一东丑丙业; //Field offset: 0x59
 	public GameObject topPart; //Field offset: 0x20
 	public GameObject downPart; //Field offset: 0x28
 	public GameObject leftPart; //Field offset: 0x30
@@ -87,17 +87,17 @@ public class SkinEditorController : MonoBehaviour
 	public ButtonHandler[] colorHistoryButtons; //Field offset: 0x1C0
 	public UIInput skinNameInput; //Field offset: 0x1C8
 	public bool isSaveAndExit; //Field offset: 0x1D0
-	private List<GameObject> 丂丅丑丈与丙一丐丝; //Field offset: 0x1D8
-	private string 上三不万丈丑与与丑; //Field offset: 0x1E0
+	private List<GameObject> 丄丑与丌上世东丅丒; //Field offset: 0x1D8
+	private string 世丄丅下丁不丈东丆; //Field offset: 0x1E0
 	public UISprite[] colorOnBrashSprites; //Field offset: 0x1E8
 	public FrameResizer frameResizer; //Field offset: 0x1F0
 	public UIWrapContent skinPresentsWrap; //Field offset: 0x1F8
-	private List<String> 三上丄丒丟与丈下丁; //Field offset: 0x200
-	private CharacterInterfaceV2 与业专世七丝七上丗; //Field offset: 0x208
-	private bool 且丐丅丐东丂丅丏丙; //Field offset: 0x210
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x218
+	private List<String> 世丘丌且丂三丒七丝; //Field offset: 0x200
+	private CharacterInterfaceV2 丙丘丈丂丈丈丄世丄; //Field offset: 0x208
+	private bool 丗丄丏业丝万丘丗与; //Field offset: 0x210
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x218
 
-	internal static event Action<String> 丐丌丘专丟丅丂丘丐
+	internal static event Action<String> 丂且三与丄且丕业东
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 257
@@ -105,7 +105,7 @@ public class SkinEditorController : MonoBehaviour
 		internal remove { } //Length: 257
 	}
 
-	private List<String> 丅丅丌丑丑丙丛丑丌
+	private List<String> 丏丟丅丕上丝丅丂丌
 	{
 		private get { } //Length: 110
 		private set { } //Length: 19
@@ -117,9 +117,9 @@ public class SkinEditorController : MonoBehaviour
 
 	private void Awake() { }
 
-	public void HandleSetColorClicked(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	public void HandleSetColorClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	public void HandleSetHistoryColorClicked(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	public void HandleSetHistoryColorClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	private void OnDestroy() { }
 
@@ -127,7 +127,7 @@ public class SkinEditorController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SelectPart(string 东与丗丅丂丑七丙且) { }
+	public void SelectPart(string 丈且丘丄丘不丐丈丘) { }
 
 	public void SetColorClickedUp() { }
 
@@ -135,86 +135,86 @@ public class SkinEditorController : MonoBehaviour
 
 	public void UpdateTexturesPartsInDictionary() { }
 
-	private void 一一上丌丅丞丂与丝() { }
+	private void 丁且丙业丕与丄丝丑() { }
 
-	private List<String> 一丂东丌丐东世不世() { }
+	private void 丂七丂丈丈下丛丒七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丁丂丏丟丏且丄三不(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 七七丌不专丛且丝专(Color 丘东专丑七丗丌业世) { }
 
-	private void 丂东专丗丅丂丂丄丘(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 七丌丄丂丝丒丈丐丛() { }
 
-	private Texture2D 七三世丞丟丄世一与(Texture2D 丈丑丘万丅下丞丆不, Rect 万丄丗丆丐一丗下丙) { }
+	private void 丅专专丆世且三丒丗(Color 丘东专丑七丗丌业世) { }
 
-	[CompilerGenerated]
-	internal static void 丄丕与万丆丙三丗专(Action<String> 丞丟丟上七丗不下丐) { }
+	private void 丅丘与丘丙三业不丅(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丅与丟丑丁三万丝丝() { }
+	private List<String> 丅丘丑且丞三丐丆丛() { }
 
-	private void 丆丅七一东上丒丕丈(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 丆丟丆且丙一丙一不(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 万丂东丟业万丟丑且(string 东与丗丅丂丑七丙且) { }
-
-	private void 三上丕丁三业七丝丁(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 丌不世且丘七丁丂丘(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 丌丕一丁丛丂丆丟丑(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 丏丘丄丛与丆与不丏(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 丐丗下丘丅丏下且万(GameObject 且丄丐丄丒丌东丙万, int 三下丂丐丟丝丅一丙, int 丅丕万丈且丂下专世) { }
-
-	private void 丐业东业专一丁上七(int 丏丛七专三丕丆世一) { }
-
-	private void 丐业东业专一丁上七(GameObject 且丄丐丄丒丌东丙万) { }
-
-	internal void 丒丅丝丆丏业丑丈丈() { }
-
-	private void 丒丏丄丞丁一与下丙(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 专丌且丏丛专上三丙() { }
-
-	private void 专丐丈丈七丂丐且丟(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 专丞丈丟丆上丗丈一() { }
-
-	private void 丗丑丗东三与丂万丒(Color 下三东上丆三丘丟丈) { }
-
-	internal void 丗专不丄且丒不丆丙() { }
-
-	private void 丕丁丌丅上一丟丌上(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	private void 丕万专与丘丏丐丒丑(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 万丙丐丁上上丗丟丆(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	private void 世万丏不丅万业丒丄() { }
+	private void 丈丙七丗丑丕丑丅丞() { }
+
+	private void 三下丗丈世丒丑丝丂() { }
+
+	private void 三与丈且丗丅丁丏丏(GameObject 丕世上丌丆丌丑丆且, int 丌丂丟丁不丕万丆丙, int 与丞丙丟丁丄且丄丕) { }
+
+	private void 上与丝丄丘与丐世专() { }
+
+	private void 上丛丌不世丟丈且丅(string 丈且丘丄丘不丐丈丘) { }
+
+	private void 下上丑丅丁丛且丛丟(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 不丘一与丕丝丗与七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	internal static Texture2D 不丟丁丄万丗丘丌下(Dictionary<String, Dictionary`2<String, Texture2D>> 世世丙丘三东丁三丈) { }
+
+	private void 与丑下一且不丟业业() { }
+
+	private void 丏丌丗不丑丆业与且(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丏专七丝丑七丝丁丈(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丑一七丑丘丆丈三丛(GameObject 丕世上丌丆丌丑丆且) { }
+
+	private void 丑一七丑丘丆丈三丛(int 东三丑丗丟丟丑丘与) { }
+
+	private void 丑丟三万世丌丞丐上(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	internal static void 世丑三丂丕不丂七七(Action<String> 丞丟丟上七丗不下丐) { }
+	internal static void 丒丑丈丕与丘丏丈丝(Action<String> 丞丟丙丅下万丒丙七) { }
 
-	private void 丘世丒丐丙丘丐丑丐(EventArgs 三丆专丒丆丙丗丕上 = null) { }
+	private void 专丟丙丞三丛丂丂丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丘世丟一丙上且丑丈(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 且丄丈一丂下丞丐丙() { }
 
-	private void 业丛丂丛丝丑丒丙一() { }
+	private void 世丗丕丝丗与丈且不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 东丆丛丏丝丘下下丏() { }
+	private void 丘丙丅丅不丙丌丂世(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丘丝丆三丁上丝丝丞(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 业丈上三丄业一与丂(List<String> 丞丟丙丅下万丒丙七) { }
+
+	private Texture2D 业专上丌与丁一七一(Texture2D 丝丈一丘丝丟专丁丟, Rect 丅丕世与丅丛丁下丆) { }
+
+	private void 丛丌丆下丙丐三丘丙(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丛丌丐且丟丈丝上丈() { }
 
 	[CompilerGenerated]
-	private void 东三与丆丐丂丏丑丞() { }
+	internal static void 东丂丒东上七且业丘(Action<String> 丞丟丙丅下万丒丙七) { }
 
-	private void 东上丗与业七世丕世(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 东丌丝上丌三万下下(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal static Texture2D 东专七丆丑丌不丕丄(Dictionary<String, Dictionary`2<String, Texture2D>> 与丅丈丗上丆专且且) { }
+	private void 东丕丝丗丑东丆丁丟(EventArgs 丝一丒丙丕丄一丙丙 = null) { }
 
-	private void 东且丕专丑丅丄下丝(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 东世丕一丅一丗七与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丝丌丏丞世丂丈不下(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丝三东丄丟不丄丐丑(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丝丑丝丞三下专丘丑(Color 下三东上丆三丘丟丈) { }
+	internal void 丟丅业业丌不丞且丂() { }
 
-	private void 丝丒丑不下丞丕丂丈(List<String> 丞丟丟上七丗不下丐) { }
+	[CompilerGenerated]
+	private void 丟专丘上丅丛上丅丆() { }
 
 }

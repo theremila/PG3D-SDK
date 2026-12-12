@@ -3,11 +3,11 @@
 internal class CalendarProgressCellView : BaseProgressCellView
 {
 	[CompilerGenerated]
-	private static Action<CalendarProgressCellView> 丌丄丐世丝丞东丘丛; //Field offset: 0x0
+	private static Action<CalendarProgressCellView> 丄三万三丆丙丞不业; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<CalendarProgressCellView> 丘丏一丄世业丟丘丗; //Field offset: 0x8
+	private static Action<CalendarProgressCellView> 丄丐丌丈丏丒专丟丛; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action<CalendarProgressCellView> 丆丘丏丐与丑与不丅; //Field offset: 0x10
+	private static Action<CalendarProgressCellView> 三丄三万丒三丗丕业; //Field offset: 0x10
 	[SerializeField]
 	private List<InventoryItemView> itemViews; //Field offset: 0x88
 	[SerializeField]
@@ -48,18 +48,10 @@ internal class CalendarProgressCellView : BaseProgressCellView
 	internal ReusableRewardedVideo rewardedVideo; //Field offset: 0x118
 	[SerializeField]
 	internal AdsUniversalView adUniversalView; //Field offset: 0x120
-	private CalendarProgressView 七丌丕丄丄丝丌且丄; //Field offset: 0x128
-	protected 丈丕上丕万世丞丙上 丐且三上万丈业丒下; //Field offset: 0x130
+	private CalendarProgressView 且丛不丅丁丏丂丄业; //Field offset: 0x128
+	protected 丄上专丝三世丗东一 丏世丄丄丁丟世万丛; //Field offset: 0x130
 
-	internal static event Action<CalendarProgressCellView> 丆丘丏丐与丑与不丅
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 223
-		[CompilerGenerated]
-		internal remove { } //Length: 223
-	}
-
-	internal static event Action<CalendarProgressCellView> 丌丄丐世丝丞东丘丛
+	internal static event Action<CalendarProgressCellView> 丄三万三丆丙丞不业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -67,7 +59,7 @@ internal class CalendarProgressCellView : BaseProgressCellView
 		internal remove { } //Length: 215
 	}
 
-	internal static event Action<CalendarProgressCellView> 丘丏一丄世业丟丘丗
+	internal static event Action<CalendarProgressCellView> 丄丐丌丈丏丒专丟丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -75,12 +67,20 @@ internal class CalendarProgressCellView : BaseProgressCellView
 		internal remove { } //Length: 223
 	}
 
-	internal 丈丕上丕万世丞丙上 丐丑丕东丟东丂丐不
+	internal static event Action<CalendarProgressCellView> 三丄三万丒三丗丕业
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 223
+		[CompilerGenerated]
+		internal remove { } //Length: 223
+	}
+
+	internal CalendarProgressView 三丆丂丌丂丗下上丑
 	{
 		internal get { } //Length: 8
 	}
 
-	internal CalendarProgressView 丐丟世世丟世丒东丕
+	internal 丄上专丝三世丗东一 丏万丈丆丌丈丁丗丆
 	{
 		internal get { } //Length: 8
 	}
@@ -96,45 +96,45 @@ internal class CalendarProgressCellView : BaseProgressCellView
 	public void U_ShowAd() { }
 
 	[CompilerGenerated]
-	internal static void 丅丑丝丅下七与丏一(Action<CalendarProgressCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 一一丗丄丕且下丌万(Action<CalendarProgressCellView> 丞丟丙丅下万丒丙七) { }
 
-	private void 万世下丙丒丈丑业下() { }
+	internal void 一专与丘丟下不东丏() { }
 
-	private void 丈东上丌丁丟丒丒三(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, 丏丄上丑丆丏丝丘业 上东丄世丂丁七丈丝) { }
+	internal CalendarProgressView 丂与丝丑下业丏丂丅() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal 丄上专丝三世丗东一 丅三丛丌丂不丌东上() { }
 
-	[CompilerGenerated]
-	internal static void 上且丂丟不丈丈丄一(Action<CalendarProgressCellView> 丞丟丟上七丗不下丐) { }
+	protected override void 丆丁丙下万丛且丟一() { }
 
-	protected override void 丌一东丞且丟世丛丆() { }
+	private void 丆业丙丅丄丒丁专丏(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
 
-	[CompilerGenerated]
-	internal static void 不丁七丙丑丘丆东丑(Action<CalendarProgressCellView> 丞丟丟上七丗不下丐) { }
+	protected override void 上上丕上与丐业不三() { }
 
-	[CompilerGenerated]
-	private void 与丐丏丅丁丌世上下(InventoryItemView 丈丞丗丞丞丂世丆丒) { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	[CompilerGenerated]
-	internal static void 丒丙丛丂丝下丄一一(Action<CalendarProgressCellView> 丞丟丟上七丗不下丐) { }
+	private void 专丁丘业专丌七丗且() { }
 
 	[CompilerGenerated]
-	private void 丗丘业丁丙丒下上丒(InventoryItemView 丈丞丗丞丞丂世丆丒) { }
-
-	internal virtual void 丙一丈丞上万丑业丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝) { }
-
-	internal CalendarProgressView 业三世丙丌世不丑丛() { }
-
-	protected override void 业丕丗世与世专与丞() { }
-
-	internal void 业丟丈世上一丂丞下() { }
+	internal static void 丗丝丆丏丆丞丟与丂(Action<CalendarProgressCellView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 东一丄一丏丝丛丅丈(Action<CalendarProgressCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 丕七且丕丞专东七三(Action<CalendarProgressCellView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丞七丟丁丛丏业丐不(Action<CalendarProgressCellView> 丞丟丟上七丗不下丐) { }
+	private void 丕丌丏万丛丛上丟世(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
 
-	internal 丈丕上丕万世丞丙上 丞万七丏丘丝一丁丄() { }
+	internal virtual void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }
+
+	[CompilerGenerated]
+	internal static void 世丘丟丒丕且丄丘丕(Action<CalendarProgressCellView> 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal static void 丛丏丌丄与丛世丗上(Action<CalendarProgressCellView> 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	private void 东丐万不专一丏丅丑(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
+
+	[CompilerGenerated]
+	internal static void 丞且丟万三丅丗丞丙(Action<CalendarProgressCellView> 丞丟丙丅下万丒丙七) { }
 
 }

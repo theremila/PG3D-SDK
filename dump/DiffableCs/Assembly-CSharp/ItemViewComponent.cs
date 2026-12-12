@@ -2,29 +2,29 @@
 
 internal class ItemViewComponent : PGBehaviour
 {
-	protected 丆东丛万七一丗与七 世万不与上丞上下丟; //Field offset: 0x50
-	protected 丂七丙丟丛东丄丑丑 丆丁丞丟丏上不丟下; //Field offset: 0x58
+	protected 丟七世丄一世一丘上 丑业丙丁丐一丑丈丟; //Field offset: 0x50
+	protected 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0x58
 
-	internal 丂七丙丟丛东丄丑丑 不丐丝丛丒丌下丅丅
+	internal 上丕丂业丈丐七丆上 丘丝丞一东丗与丐丞
 	{
 		internal get { } //Length: 38
 	}
 
-	internal 丆东丛万七一丗与七 丗丕丏丄丄丗丈丟七
+	internal 丟七世丄一世一丘上 丝丗丅丏丆丅丙丛不
 	{
 		internal get { } //Length: 5
 	}
 
 	public ItemViewComponent() { }
 
-	internal 丆东丛万七一丗与七 七丌丐丅丝丆丁东丅() { }
+	internal 上丕丂业丈丐七丆上 三与丟丐世专不丛丄() { }
 
-	internal override void 三丄丕丟丕三业丞丝() { }
+	internal 丟七世丄一世一丘上 丌丝与丏业丅不丅丂() { }
 
-	internal 丂七丙丟丛东丄丑丑 世东丙业不万丞丛丟() { }
+	internal override void 丒丁万丄与丕一专丆() { }
 
-	internal override void 丙一丈丞上万丑业丝(丆东丛万七一丗与七 上丒丝丌丐与丌三丂) { }
+	internal override void 世丅专与且万丌丗七(丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
 
-	internal override void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	internal override void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 }

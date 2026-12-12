@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ArmRaceKillTweener"sv, "internal sealed class ArmRaceKillTweener : PGBehaviour"sv, ""sv, 3, -1},
     {"ArmRaceKillTweener"sv, "field"sv, "tweenAnimationOnKill"sv, "private SimpleTweenePlayer tweenAnimationOnKill; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ArmRaceKillTweener"sv, "field"sv, "killAudio"sv, "private AudioSource killAudio; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"ArmRaceKillTweener"sv, "field"sv, "一一业一一丐东丝一"sv, "private bool 一一业一一丐东丝一; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"ArmRaceKillTweener"sv, "field"sv, "丕丄丝不丒丞不丕世"sv, "private bool 丕丄丝不丒丞不丕世; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"ArmRaceKillTweener"sv, "method"sv, "ArmRaceKillTweener"sv, "public ArmRaceKillTweener() { }"sv, ""sv, 11, -1},
     {"ArmRaceKillTweener"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
     {"ArmRaceKillTweener"sv, "method"sv, "PlayKillAnimation"sv, "public void PlayKillAnimation() { }"sv, ""sv, 15, -1},

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanWarStartEndAchieveBox.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany"sv, "class"sv, "ClanWarStartEndAchieveBox"sv, "internal sealed class ClanWarStartEndAchieveBox : AchieveBox"sv, ""sv, 3, -1},
-    {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "丝丗丑丛丛下业丆丑"sv, "private const string 丝丗丑丛丛下业丆丑; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "且三丌三下丞世不丛"sv, "private const string 且三丌三下丞世不丛; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "七丈世上丈丅丗丁下"sv, "private const string 七丈世上丈丅丗丁下; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "与丝丂丑世丌不丈丐"sv, "private const string 与丝丂丑世丌不丈丐; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "与七丆丘下业丛丞丅"sv, "private const string 与七丆丘下业丛丞丅; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "丕丏丈世丝丒丘专丄"sv, "private const string 丕丏丈世丝丒丘专丄; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "且丗一专丟丏且丙丑"sv, "private const string 且丗一专丟丏且丙丑; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "且丛丛丆与万丐丂下"sv, "private const string 且丛丛丆与万丐丂下; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "titleLabel"sv, "private UILabel titleLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PGCompany.ClanWarStartEndAchieveBox"sv, "field"sv, "statusTexture"sv, "private UITexture statusTexture; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"PGCompany.ClanWarStartEndAchieveBox"sv, "method"sv, "ClanWarStartEndAchieveBox"sv, "public ClanWarStartEndAchieveBox() { }"sv, ""sv, 14, -1},
     {"PGCompany.ClanWarStartEndAchieveBox"sv, "method"sv, "GoToClanLobby"sv, "public void GoToClanLobby() { }"sv, ""sv, 16, -1},
-    {"PGCompany.ClanWarStartEndAchieveBox"sv, "method"sv, "丕七世东丌上不专不"sv, "internal void 丕七世东丌上不专不(bool 不丒丝丅丝丄且一丘) { }"sv, ""sv, 18, -1},
+    {"PGCompany.ClanWarStartEndAchieveBox"sv, "method"sv, "丆东丂三丝丆丄丏丒"sv, "internal void 丆东丂三丝丆丄丏丒(bool 丗丑万丂不丈丅三丙) { }"sv, ""sv, 18, -1},
 }};
 }

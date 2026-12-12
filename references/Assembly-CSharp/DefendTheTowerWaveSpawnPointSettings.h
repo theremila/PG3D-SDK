@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DefendTheTowerWaveSpawnPointSettings.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DefendTheTowerWaveSpawnPointSettings"sv, "public class DefendTheTowerWaveSpawnPointSettings"sv, ""sv, 3, -1},
-    {"DefendTheTowerWaveSpawnPointSettings"sv, "field"sv, "mobs"sv, "public List<不丁丒丆且丁专万丝> mobs; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"DefendTheTowerWaveSpawnPointSettings"sv, "field"sv, "mobs"sv, "public List<丙丙丌丗丘下七业丆> mobs; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"DefendTheTowerWaveSpawnPointSettings"sv, "field"sv, "interval"sv, "public int interval; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"DefendTheTowerWaveSpawnPointSettings"sv, "field"sv, "spawnDelay"sv, "public int spawnDelay; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"DefendTheTowerWaveSpawnPointSettings"sv, "field"sv, "squadCount"sv, "public int squadCount; //Field offset: 0x20"sv, ""sv, 8, 32},

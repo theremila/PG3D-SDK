@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PlayDragonAudio"sv, "field"sv, "ChargeClip"sv, "public AudioClip ChargeClip; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"PlayDragonAudio"sv, "field"sv, "audioSourceComp"sv, "public AudioSource audioSourceComp; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"PlayDragonAudio"sv, "method"sv, "PlayDragonAudio"sv, "public PlayDragonAudio() { }"sv, ""sv, 11, -1},
-    {"PlayDragonAudio"sv, "method"sv, "丄东丕七丂丆三丐七"sv, "private void 丄东丕七丂丆三丐七() { }"sv, ""sv, 13, -1},
-    {"PlayDragonAudio"sv, "method"sv, "三丒丕丁丁上丙丘与"sv, "private void 三丒丕丁丁上丙丘与() { }"sv, ""sv, 15, -1},
-    {"PlayDragonAudio"sv, "method"sv, "丐丕专业世下丂专丕"sv, "private void 丐丕专业世下丂专丕() { }"sv, ""sv, 17, -1},
-    {"PlayDragonAudio"sv, "method"sv, "世业东丂丟上丙且丈"sv, "private void 世业东丂丟上丙且丈() { }"sv, ""sv, 19, -1},
+    {"PlayDragonAudio"sv, "method"sv, "丁不丒丌丈丟且三丞"sv, "private void 丁不丒丌丈丟且三丞() { }"sv, ""sv, 13, -1},
+    {"PlayDragonAudio"sv, "method"sv, "上丑丄丛丞不世丘上"sv, "private void 上丑丄丛丞不世丘上() { }"sv, ""sv, 15, -1},
+    {"PlayDragonAudio"sv, "method"sv, "下东丌一与下丙丝丅"sv, "private void 下东丌一与下丙丝丅() { }"sv, ""sv, 17, -1},
+    {"PlayDragonAudio"sv, "method"sv, "丗丆丅丟丟业丑且丟"sv, "private void 丗丆丅丟丟业丑且丟() { }"sv, ""sv, 19, -1},
 }};
 }

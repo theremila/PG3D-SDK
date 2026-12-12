@@ -2,7 +2,7 @@
 
 internal sealed class ClansTutorialController : PGBehaviour
 {
-	public enum 丏上七上丏业丞丕丞 : int
+	public enum 丏丆丄丟不世丑丛丙 : int
 	{
 		None = 0,
 		ClansMigration = 1,
@@ -12,17 +12,17 @@ internal sealed class ClansTutorialController : PGBehaviour
 		EnterClan = 5,
 	}
 
-	private static ClansTutorialController 丑丝丈下下下丁丗丒; //Field offset: 0x0
+	private static ClansTutorialController 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<丏上七上丏业丞丕丞> 丑丐七三丆丞丄三丂; //Field offset: 0x8
-	private Dictionary<丏上七上丏业丞丕丞, Action`1<Transform>> 丒与丐专业丗丘丒丟; //Field offset: 0x50
-	private Dictionary<丏上七上丏业丞丕丞, 七丘不丞世且丌不丒> 与丈丂丑一丂丘业万; //Field offset: 0x58
-	private Dictionary<七丘不丞世且丌不丒, 丏上七上丏业丞丕丞> 与丂三丌丝丈丄丌丗; //Field offset: 0x60
-	private Dictionary<丏上七上丏业丞丕丞, 丏丕下不丗东七丝丒> 丅世丄丗丟丕丛万丕; //Field offset: 0x68
-	private Dictionary<丏上七上丏业丞丕丞, String> 上业七业丆下不东七; //Field offset: 0x70
-	private Dictionary<丏上七上丏业丞丕丞, ClansTutorilStap> 不七世丅丅丞丅专上; //Field offset: 0x78
+	private static Action<丏丆丄丟不世丑丛丙> 丌丕万东专丙丄丌下; //Field offset: 0x8
+	private Dictionary<丏丆丄丟不世丑丛丙, Action`1<Transform>> 一丑与丞丞业万丅上; //Field offset: 0x50
+	private Dictionary<丏丆丄丟不世丑丛丙, 丞不东丏东一业丅万> 上下业丛丟东丁七丞; //Field offset: 0x58
+	private Dictionary<丞不东丏东一业丅万, 丏丆丄丟不世丑丛丙> 不三丁丙业不丞丑世; //Field offset: 0x60
+	private Dictionary<丏丆丄丟不世丑丛丙, 东丞丞丁东丐一一丗> 丕丘丗丂丈一丌世丆; //Field offset: 0x68
+	private Dictionary<丏丆丄丟不世丑丛丙, String> 丙七丄丈丑丁一丟三; //Field offset: 0x70
+	private Dictionary<丏丆丄丟不世丑丛丙, ClansTutorilStap> 东丘且丙世丙丄丆丙; //Field offset: 0x78
 
-	internal static event Action<丏上七上丏业丞丕丞> 丑丐七三丆丞丄三丂
+	internal static event Action<丏丆丄丟不世丑丛丙> 丌丕万东专丙丄丌下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -30,7 +30,7 @@ internal sealed class ClansTutorialController : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	public static ClansTutorialController 丒丘丆丒丟丕万东东
+	public static ClansTutorialController 丑一三丏不丞上丅万
 	{
 		 get { } //Length: 965
 	}
@@ -39,56 +39,56 @@ internal sealed class ClansTutorialController : PGBehaviour
 
 	public static ClansTutorialController get_Instance() { }
 
-	private void 一与丂丄丌上丒七三() { }
+	private void 一万丄丘丂世丘丕且(东丞丞丁东丐一一丗 东七三丏丏丕专丌七, int 丞丟丙丅下万丒丙七) { }
 
-	private void 丁丘丌一东丕上丄世(丏丕下不丗东七丝丒 丑丞丕下丅东丙万丂, int 丞丟丟上七丗不下丐) { }
+	private void 一万丄丘丂世丘丕且(丞不东丏东一业丅万 东七三丏丏丕专丌七, bool 丞丟丙丅下万丒丙七) { }
 
-	private void 丁丘丌一东丕上丄世(七丘不丞世且丌不丒 丑丞丕下丅东丙万丂, bool 丞丟丟上七丗不下丐) { }
+	private void 丂丗丏丗丙世七丑丌() { }
 
-	private void 丅丈丛与与下丕丌丐(Transform 三业丆丁丞下丒丌万) { }
-
-	internal static bool 丅业业丌且丝丆丒丒() { }
-
-	private void 丆丙丅东丞丕上丗世(Transform 三业丆丁丞下丒丌万) { }
-
-	private void 丈世丟丒万丘丛专下(Transform 三业丆丁丞下丒丌万) { }
-
-	internal void 上丞专丈三丐七丗专(丏上七上丏业丞丕丞 丂丕与丒丂丈丟丞三, Transform 三业丆丁丞下丒丌万) { }
-
-	private void 丌丐丈业且世丛一丈(丏丕下不丗东七丝丒 丑丞丕下丅东丙万丂) { }
-
-	private void 丌丛丏丛丅与丕万且() { }
-
-	internal void 不且世丛丄不东丄七(丏上七上丏业丞丕丞 丂丕与丒丂丈丟丞三, Transform 三业丆丁丞下丒丌万) { }
-
-	private void 不丙丄丟专丂万且丟() { }
-
-	private void 与三丆丄与三丝业丌(ClansTutorilStap 东丙东丝丁下世丞丛) { }
-
-	private ClansTutorilStap 丒丗不丙上丆丂不丛(丏上七上丏业丞丕丞 丂丕与丒丂丈丟丞三, Transform 三业丆丁丞下丒丌万) { }
-
-	private int 专三不丈丕专七丄上(丏丕下不丗东七丝丒 丑丞丕下丅东丙万丂) { }
-
-	private bool 专三不丈丕专七丄上(七丘不丞世且丌不丒 丑丞丕下丅东丙万丂) { }
-
-	internal bool 丗一丆业丘丌丈业且(丏上七上丏业丞丕丞 丂丕与丒丂丈丟丞三) { }
-
-	private static ClansTutorialController 丗丌与丈且丐与丗丁() { }
-
-	internal bool 世万丈不丄丆上业业(丏上七上丏业丞丕丞 专万丁丌且丌万丟丘) { }
-
-	private void 丙丕下世丅丈专丆丛(Transform 三业丆丁丞下丒丌万) { }
+	private void 丂丕不丟丞东东不业(Transform 不丘丗世丛丗丈不丏) { }
 
 	[CompilerGenerated]
-	internal static void 丛丈一下东丟三丈丟(Action<丏上七上丏业丞丕丞> 丞丟丟上七丗不下丐) { }
+	internal static void 七丝丑下业丐丁世丑(Action<丏丆丄丟不世丑丛丙> 丞丟丙丅下万丒丙七) { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private void 丅丗丝且三丈丁丘与(Transform 不丘丗世丛丗丈不丏) { }
 
-	private void 丝下业丄丕丈丆世丞(七丘不丞世且丌不丒 丑丞丕下丅东丙万丂) { }
+	internal static bool 丆丞与丕丄下丂丑业() { }
+
+	internal bool 万与七丐丅丁丑丝且(丏丆丄丟不世丑丛丙 丐丝丅世丅丂业丒一) { }
+
+	private ClansTutorilStap 万专万丐丁丛丑下丞(丏丆丄丟不世丑丛丙 丐丝丅世丅丂业丒一, Transform 不丘丗世丛丗丈不丏) { }
 
 	[CompilerGenerated]
-	internal static void 丞丞丕且万丞且业丙(Action<丏上七上丏业丞丕丞> 丞丟丟上七丗不下丐) { }
+	internal static void 万世丒三丑一丆丏不(Action<丏丆丄丟不世丑丛丙> 丞丟丙丅下万丒丙七) { }
 
-	private void 丟三丕丕丟与丛专业(Transform 三业丆丁丞下丒丌万) { }
+	internal void 上东丅且世丆不下丝(丏丆丄丟不世丑丛丙 丐丝丅世丅丂业丒一, Transform 不丘丗世丛丗丈不丏) { }
+
+	private void 下业与不且丒丏丕丝(Transform 不丘丗世丛丗丈不丏) { }
+
+	private int 不丅丟丈三丌一丏下(东丞丞丁东丐一一丗 东七三丏丏丕专丌七) { }
+
+	private bool 不丅丟丈三丌一丏下(丞不东丏东一业丅万 东七三丏丏丕专丌七) { }
+
+	private void 丑丆丕不三丗下丅东(ClansTutorilStap 丐一丟丁丞丂丄丂丗) { }
+
+	private void 丑丑丗三丝丟业丘东(Transform 不丘丗世丛丗丈不丏) { }
+
+	private void 丒丙丟丞丟丘丞丕东() { }
+
+	private void 且三丘三与丛上且丄() { }
+
+	private void 且专丒丞专丞专丆七(丞不东丏东一业丅万 东七三丏丏丕专丌七) { }
+
+	private static ClansTutorialController 世丐七丆丐下丆丈上() { }
+
+	internal void 世丝一丞下丝专丐丌(丏丆丄丟不世丑丛丙 丐丝丅世丅丂业丒一, Transform 不丘丗世丛丗丈不丏) { }
+
+	internal bool 丘丒丑且七丒丐七一(丏丆丄丟不世丑丛丙 丐丄丈业丆七丆不丕) { }
+
+	private void 丝丞丄下丝且丞丙丒() { }
+
+	private void 丞下丑三且丗一丟三(东丞丞丁东丐一一丗 东七三丏丏丕专丌七) { }
+
+	private void 丟万三专且丂丌与七(Transform 不丘丗世丛丗丈不丏) { }
 
 }

@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "ScopeViewGameEventSettings"sv, "public class ScopeViewGameEventSettings"sv, ""sv, 3, -1},
     {"ScopeViewGameEventSettings"sv, "field"sv, "eventGuiItem"sv, "public ScopeViewGameEventGuiItem eventGuiItem; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"ScopeViewGameEventSettings"sv, "field"sv, "eventName"sv, "private string eventName; //Field offset: 0x18"sv, "[SerializeField]"sv, 7, 24},
-    {"ScopeViewGameEventSettings"sv, "field"sv, "eventType"sv, "public 七且东丈东万丑丈专 eventType; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"ScopeViewGameEventSettings"sv, "field"sv, "eventType"sv, "public 一丞与丁丐丝丙专七 eventType; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"ScopeViewGameEventSettings"sv, "field"sv, "followTargetPosition"sv, "public bool followTargetPosition; //Field offset: 0x24"sv, ""sv, 9, 36},
     {"ScopeViewGameEventSettings"sv, "field"sv, "hideSmoothTime"sv, "public float hideSmoothTime; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"ScopeViewGameEventSettings"sv, "field"sv, "maxGuiItemsCount"sv, "public int maxGuiItemsCount; //Field offset: 0x2C"sv, ""sv, 11, 44},
     {"ScopeViewGameEventSettings"sv, "field"sv, "maxTargetDistance"sv, "public float maxTargetDistance; //Field offset: 0x30"sv, ""sv, 12, 48},
     {"ScopeViewGameEventSettings"sv, "field"sv, "showSmoothTime"sv, "public float showSmoothTime; //Field offset: 0x34"sv, ""sv, 13, 52},
-    {"ScopeViewGameEventSettings"sv, "field"sv, "showType"sv, "public 业丆丄丏业丟丌丈丕 showType; //Field offset: 0x38"sv, ""sv, 14, 56},
+    {"ScopeViewGameEventSettings"sv, "field"sv, "showType"sv, "public 东丄三三丂丐且丟七 showType; //Field offset: 0x38"sv, ""sv, 14, 56},
     {"ScopeViewGameEventSettings"sv, "method"sv, "ScopeViewGameEventSettings"sv, "public ScopeViewGameEventSettings() { }"sv, ""sv, 16, -1},
 }};
 }

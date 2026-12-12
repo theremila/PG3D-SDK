@@ -12,44 +12,44 @@ public sealed class RespawnWindow : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丝下且丐世丈与一丘(GameObject frame, bool active) { }
+		internal void 丐丕丟七三一七一丒(GameObject frame, bool active) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 一丈丈丛七丅业丘业
+	private sealed class 丌丏七丆丅丒万业丙
+	{
+		public RespawnWindow <>4__this; //Field offset: 0x10
+		public 丘丒七万丁丅下且丆 savePrice; //Field offset: 0x18
+
+		public 丌丏七丆丅丒万业丙() { }
+
+		internal void 一万专丂丄丌丙丟丁() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 与与丗丟专与丒丌丗
 	{
 		public float yourDps; //Field offset: 0x10
 		public RespawnWindow <>4__this; //Field offset: 0x18
 		public string yourWeaponTag; //Field offset: 0x20
-		public 万专不丅七丂丁下丈 killerInfo; //Field offset: 0x28
+		public 丄丌丄丁一东丅七东 killerInfo; //Field offset: 0x28
 		public float killerDps; //Field offset: 0x30
 		public float maxDps; //Field offset: 0x34
 		public bool showMy; //Field offset: 0x38
-		public 丑万丌丟七丙丈丕万 weapon; //Field offset: 0x40
-		public 丙世丑东且三上世且 yourUp; //Field offset: 0x48
+		public 且七丗丑丒万业丒业 weapon; //Field offset: 0x40
+		public 万丙丑业七丆丛丐东 yourUp; //Field offset: 0x48
 
-		public 一丈丈丛七丅业丘业() { }
+		public 与与丗丟专与丒丌丗() { }
 
-		internal void 丆三丄与三不一丙与() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丕丝丞丕下世丈不丕
-	{
-		public RespawnWindow <>4__this; //Field offset: 0x10
-		public 七丈丂专丐丒丄专东 savePrice; //Field offset: 0x18
-
-		public 丕丝丞丕下世丈不丕() { }
-
-		internal void 丄丗丐丑丁丁丑上丝() { }
+		internal void 七丟丌丘丅丌丈丝与() { }
 
 	}
 
-	private static RespawnWindow 丑丝丈下下下丁丗丒; //Field offset: 0x0
-	private const int 与丄七丛不丆丘丒与; //Field offset: 0x0
-	private const int 丅三与丈丕丗丈丟三; //Field offset: 0x0
+	private static RespawnWindow 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private const int 丛丗万上丄与丅丘上; //Field offset: 0x0
+	private const int 丞丂一丙万丗丕丟三; //Field offset: 0x0
 	public RespawnWindow_Healthbar healthbar; //Field offset: 0x20
 	public RespawnWindowEquipmentItem armorItem; //Field offset: 0x28
 	public RespawnWindowEquipmentItem bootsItem; //Field offset: 0x30
@@ -89,8 +89,8 @@ public sealed class RespawnWindow : MonoBehaviour
 	[SerializeField]
 	private UITexture _killerAvatar; //Field offset: 0x140
 	public GameObject[] killerTournamentFrames; //Field offset: 0x148
-	private readonly 丒丏三丑丒丐三万丛 丘丞丆丑万丙丐丕丟; //Field offset: 0x150
-	private 万专不丅七丂丁下丈 三且丐丙丑丌万丈专; //Field offset: 0x158
+	private readonly 丛不丛下丟丗丂丂世 丌丌丒且不丘丄下丏; //Field offset: 0x150
+	private 丄丌丄丁一东丅七东 丁万业丈专丐一丅与; //Field offset: 0x158
 	public WeaponInfoInRespawnWindow killerWeapon; //Field offset: 0x160
 	public WeaponInfoInRespawnWindow yourWeapon; //Field offset: 0x168
 	public UIButton respawnButton; //Field offset: 0x170
@@ -99,8 +99,8 @@ public sealed class RespawnWindow : MonoBehaviour
 	public GameObject goLobbyBtn; //Field offset: 0x188
 	public AudioClip respawnBuySound; //Field offset: 0x190
 	public UILabel respawnPriceLabel; //Field offset: 0x198
-	private int 丘丑丐丗专万丒丙丒; //Field offset: 0x1A0
-	private int 七丌一丐丆七专丒与; //Field offset: 0x1A4
+	private int 且丕七一丒且丛丒万; //Field offset: 0x1A0
+	private int 丒与丒一丙专七丟丛; //Field offset: 0x1A4
 	public UILabel extractionPortaliumLabel; //Field offset: 0x1A8
 	public GameObject winningBlue; //Field offset: 0x1B0
 	public GameObject winningRed; //Field offset: 0x1B8
@@ -119,7 +119,7 @@ public sealed class RespawnWindow : MonoBehaviour
 	private Transform _battlePassHolderCenter; //Field offset: 0x1F0
 	[SerializeField]
 	private Transform _pixelPassHolderCenter; //Field offset: 0x1F8
-	private PixelPassTasksInGameUI 丁七不七丑丗且丐丟; //Field offset: 0x200
+	private PixelPassTasksInGameUI 丕且丕丐丙丒下丘丒; //Field offset: 0x200
 	[SerializeField]
 	private Transform _clanwarTasksHolderCenter; //Field offset: 0x208
 	[SerializeField]
@@ -132,11 +132,11 @@ public sealed class RespawnWindow : MonoBehaviour
 	private GameObject _loadoutsUi; //Field offset: 0x228
 	[SerializeField]
 	private GameObject respawnPointsPanelFreeplay; //Field offset: 0x230
-	private ChallangeConnectSceneAbstract 丕丙上丐丗丛且丌专; //Field offset: 0x238
-	private bool 丝丂一丅一丑丅丛丂; //Field offset: 0x240
-	private 丆东丛万七一丗与七 世丙业丞丈丝丘东丂; //Field offset: 0x248
-	private bool 丐世丁不下丐世三丛; //Field offset: 0x250
-	private Action 七丒丒丌丒丅丌丅丑; //Field offset: 0x258
+	private ChallangeConnectSceneAbstract 丆且一东一世下一不; //Field offset: 0x238
+	private bool 丘且且七丏丌与丑不; //Field offset: 0x240
+	private 丟七世丄一世一丘上 丅丝丅丄丙丛不丘丛; //Field offset: 0x248
+	private bool 丒专丏专与丏丄丑丈; //Field offset: 0x250
+	private Action 丟一万下丘丙三丆七; //Field offset: 0x258
 	[SerializeField]
 	private VeteranBadgeView veteranBadge; //Field offset: 0x260
 	[SerializeField]
@@ -155,47 +155,47 @@ public sealed class RespawnWindow : MonoBehaviour
 	private UILabel[] respawnCostGemPriceLabel; //Field offset: 0x298
 	[SerializeField]
 	private ButtonHandler buttonReport; //Field offset: 0x2A0
-	private bool 丅丝丗且丛世丐丂丝; //Field offset: 0x2A8
-	private bool 上七丈丅丄业一丘丏; //Field offset: 0x2A9
+	private bool 丂三丄丈丟丐丘丟丝; //Field offset: 0x2A8
+	private bool 丕丕世专上丌丒丞不; //Field offset: 0x2A9
 	[SerializeField]
 	private GameObject killerNameMainObject; //Field offset: 0x2B0
-	private Player_move_c 丘专丕上七丘丄一一; //Field offset: 0x2B8
-	private Transform 丁不丑丆丞丛丐不丝; //Field offset: 0x2C0
-	private List<Player_move_c> 与丘丅丝不三丞丕丁; //Field offset: 0x2C8
+	private Player_move_c 丈丏丄丂丐丙丏不业; //Field offset: 0x2B8
+	private Transform 丛万丂上七丗丗丄丌; //Field offset: 0x2C0
+	private List<Player_move_c> 丌丐丐七丁不丕万丗; //Field offset: 0x2C8
 
-	internal bool 七丁丛与三丐丄业丌
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 上不丆一丂与丂丞丌
-	{
-		internal get { } //Length: 151
-	}
-
-	internal Player_move_c 与七下上丒丂丗专丂
-	{
-		internal get { } //Length: 8
-	}
-
-	internal static RespawnWindow 丒丘丆丒丟丕万东东
-	{
-		internal get { } //Length: 54
-	}
-
-	public bool 业丄一与丆专上专丄
+	public bool 丅丒丐丆丝丅丘东上
 	{
 		 get { } //Length: 135
 	}
 
-	public bool 丛与丄丙世丁业丂与
+	internal bool 万丑不丗与丅万丗与
+	{
+		internal get { } //Length: 8
+	}
+
+	internal static RespawnWindow 丑一三丏不丞上丅万
+	{
+		internal get { } //Length: 54
+	}
+
+	internal bool 丗上三丟丟丗世下丝
+	{
+		internal get { } //Length: 151
+	}
+
+	public bool 丕丕丒丙丒专一丟万
 	{
 		 get { } //Length: 35
 	}
 
-	internal static string 东丏丑丆丁下丏丄丙
+	internal static string 丞下丙万丂丆丅丁丐
 	{
 		internal get { } //Length: 44
+	}
+
+	internal Player_move_c 丟丗丙丏世七丞专业
+	{
+		internal get { } //Length: 8
 	}
 
 	public RespawnWindow() { }
@@ -214,7 +214,7 @@ public sealed class RespawnWindow : MonoBehaviour
 
 	public void HandleNextPlayerButton() { }
 
-	public void Hide(bool 丝丛丗丁丒且丏丝七 = false) { }
+	public void Hide(bool 丅万一上专七与与丗 = false) { }
 
 	public void HideWearPanel() { }
 
@@ -236,11 +236,11 @@ public sealed class RespawnWindow : MonoBehaviour
 
 	private void Reset() { }
 
-	public void SetCanRespawnTime(float 一与不丝丙丏丐丈丂) { }
+	public void SetCanRespawnTime(float 丒与世丆且丄世丐丆) { }
 
-	public void SetCurrentTime(float 一与不丝丙丏丐丈丂) { }
+	public void SetCurrentTime(float 丒与世丆且丄世丐丆) { }
 
-	public void SetRespawnButtonActive(bool 东丂下丁丕丆丄一丒, bool 丑且丞丛丞丝七业世 = false) { }
+	public void SetRespawnButtonActive(bool 丅丐丛丛丞丟万丆丕, bool 丘丞丈丐专且丟丗丙 = false) { }
 
 	public void ShowWearPanel() { }
 
@@ -252,80 +252,80 @@ public sealed class RespawnWindow : MonoBehaviour
 
 	private void Update() { }
 
-	internal bool 一丌七丆下丄丏与丐() { }
+	internal void 丂三丁丗丘丛与下丁(丄丌丄丁一东丅七东 丅丂上丝丐丌丑丂丆) { }
 
-	private void 丁一下丆丒丁三丛丑(int 三三三丛丒丂丙丟丒) { }
+	private void 丂东丁专丗丟丕业丗(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
 
-	private void 丂东东东东丘丅上丘() { }
+	private void 七一丆不丅丁万丒东() { }
 
-	private void 丂丞一丙丑丈丏不三() { }
+	internal Player_move_c 七世丆万丒世七丟丐() { }
 
-	private void 七丒丑丒丆丟丆且丞(bool 丙丄丈万丅世且上万 = false) { }
+	private void 七丟专丏丑业丐丂丈(Texture 世业丞丌丝丈丆丂丕) { }
 
-	private static void 丄世丑东丛丗下丌且(bool 丌下丏一丅东丛丛丛) { }
-
-	internal void 丅丐业一丝一丂丈专() { }
-
-	private void 丈丅丛专丗丄丘丞业(bool 丑丏丝业丈丂一丙上, bool 丒丒丛丆世丕丗上丌) { }
-
-	internal void 丈丛丘三东丆丝丒丄() { }
-
-	internal void 上业万丘丆业丑丝丝(万专不丅七丂丁下丈 丐一业丑丌三丁上且) { }
-
-	private void 下丌丒业丙丒专上丁() { }
-
-	private void 与业丞丏丌业丗丙丙(bool 丝丛丗丁丒且丏丝七) { }
-
-	internal void 与丟丆上丂且丙万东(bool 下丛万丄丈一丗丘丕) { }
-
-	internal void 丏丌丘丈丘专丌业丌() { }
-
-	private void 丏丑丟东丄三万专三() { }
-
-	internal static string 丐不丅丙丁丏世东丙() { }
-
-	internal static RespawnWindow 丑下与丕一丈丅丁丛() { }
-
-	private void 丑丕丗丁业不业丘下(bool 丞丙上丞专上专丅丒 = true) { }
-
-	internal bool 丒万且上下世不万世() { }
-
-	private void 丒丒专丘丈下丞上世(bool 丑丏丝业丈丂一丙上) { }
-
-	private void 丒丕丁业丗丙丈丛七(万专不丅七丂丁下丈 丝一世世丐上丘丌丛, bool 丞丙上丞专上专丅丒 = true) { }
-
-	internal void 丒业不丝一业丗与世(万专不丅七丂丁下丈 丝一世世丐上丘丌丛) { }
-
-	internal void 专丙三丄丗东上业丂(bool 且三丆丈丙丏东丏业) { }
-
-	private static Texture 丗下专丗丝专上丕丄(万专不丅七丂丁下丈 丝一世世丐上丘丌丛) { }
-
-	private void 且东下与丝丘丐丁三(Texture 丏专三丂上丞丕丒丕) { }
-
-	private void 丕丒丝丐丛世三丛业() { }
-
-	private void 丕世上丗丘丂丒世七() { }
-
-	private void 世上丝丛丂下丆丗三() { }
-
-	private void 世下专丄万丒丟业七() { }
-
-	private void 世业丞丙丕业丗专丞() { }
-
-	internal void 丘一东三下世丈丅万() { }
-
-	internal Player_move_c 丙不丕丐丘业三丛与() { }
-
-	private void 丛丏东丈丏一丟上一(万专不丅七丂丁下丈 丝一世世丐上丘丌丛) { }
+	private void 丄下丒丗丏丄世世世() { }
 
 	[CompilerGenerated]
-	private void 东下上丐与丗且丟专() { }
+	private void 丄丛丑丑丙业丑丝东() { }
 
-	private void 丝丛万丌业三丞且世() { }
+	private void 丄丟与丒丛且丞不且() { }
 
-	private void 丟丅丙丄东丌不七不() { }
+	private void 丅丏丗三丕丘丆丁七() { }
+
+	private void 三丞丁丞三七业丁丝(bool 丅丕丙丅丛世丞且一 = false) { }
+
+	private void 下丈万丅世且丕丂七() { }
+
+	private void 下业丞丄业丆丟丗丐(bool 三下丞业丗世丁丘业 = true) { }
+
+	internal void 丌丏丂丑丏丗丛丌丙() { }
+
+	internal static RespawnWindow 丌丗丆丌不丑丝世下() { }
+
+	private void 丌丞与一业丗下丒七() { }
+
+	private static void 不丏且不丞上东丏不(bool 丐丈丟且丒丒七丑丄) { }
+
+	internal void 与不不丄专专丗丗丕(bool 专丙丏丒不三三三与) { }
+
+	internal void 丏丙丛东丛丏丈丙丆() { }
+
+	private void 丐丄三丛丙万东丞一() { }
+
+	private void 丒丏不丝丄下上丏丆(bool 丅万一上专七与与丗) { }
 
 	[CompilerGenerated]
-	private void 丟业丘且丄丝丁丒与() { }
+	private void 专丕与丛丂且丌丂丏() { }
+
+	internal void 专丙丂丛一丝三世上() { }
+
+	internal void 丗丆东七不丛七丆一(bool 一丕丝且丌业丕不业) { }
+
+	internal bool 丕丂丕丕丒一丂丁丈() { }
+
+	private static Texture 业丄丈三丂业与丌丈(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
+
+	private void 业丄三与丒丙丛丈不() { }
+
+	private void 业世丂上丟七下丗丄() { }
+
+	internal void 业世七丟丁丗且丐丅(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
+
+	private void 丛丅丑丆三丈丁丁丈(bool 三丂丆丐丌丛东丆与) { }
+
+	internal static string 丛丘丙东且三丑丅丟() { }
+
+	private void 东且丏丛丞丁丕丏业(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐, bool 三下丞业丗世丁丘业 = true) { }
+
+	private void 东丕丗丌七七丆与丁(int 下丁专七丏东不世世) { }
+
+	internal bool 丝与与东丌丑丅丝丘() { }
+
+	internal void 丝丝丂丌丒三上丝专() { }
+
+	private void 丞丗下世专三丞不丌() { }
+
+	private void 丟丏丞丈东丗丕专丝() { }
+
+	private void 丟世丂丒不丘上丟万(bool 三丂丆丐丌丛东丆与, bool 丗不丑一东丙且丅丟) { }
 
 }

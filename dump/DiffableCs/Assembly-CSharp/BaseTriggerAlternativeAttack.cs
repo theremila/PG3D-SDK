@@ -8,7 +8,7 @@ public abstract class BaseTriggerAlternativeAttack
 	[CompilerGenerated]
 	private Action OnActivateAttack; //Field offset: 0x28
 
-	internal event Action 且东丕七丘世丄万丕
+	internal event Action 万与不丏丑丛丈三丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -18,20 +18,20 @@ public abstract class BaseTriggerAlternativeAttack
 
 	protected BaseTriggerAlternativeAttack() { }
 
-	[CompilerGenerated]
-	internal void 丁丐且一丈万一丅业(Action 丞丟丟上七丗不下丐) { }
+	internal void 七万世丕万专东且丌(Action 东七下丆且丗东丏丞) { }
 
-	internal void 三丑万专一丏七丄与(Action 丑一丁丒丈丂丕丛丘) { }
-
-	internal abstract void 下丂与丕一且丂丟丕() { }
+	internal override void 丅专丅下丛万不与丌(TriggerAlternativeAttackSetting 丘上世丟万且丙丝万, AlternativeMobAttackController 丂丄丁丑万与丞丈丁) { }
 
 	[CompilerGenerated]
-	internal void 丐丙丌丌且上丄丘丆(Action 丞丟丟上七丗不下丐) { }
+	internal void 三丙丟丁丆丄丌丅下(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丐丙丒丑上不丈上专() { }
+	[CompilerGenerated]
+	internal void 丒丅丝一丙丗三丄丛(Action 丞丟丙丅下万丒丙七) { }
 
-	internal override void 专丟丕一下丒且丕下(TriggerAlternativeAttackSetting 丂三上丅丛丁丂且丏, AlternativeMobAttackController 下与上万丝业专丗丕) { }
+	internal void 专业七丝丒丟丏丝上() { }
 
-	internal void 丝丑世丛丘东丝万东(Action 丑一丁丒丈丂丕丛丘) { }
+	internal abstract void 丙丐丘丁万万丑丘丈() { }
+
+	internal void 丝丞丏丆专且丐丙且(Action 东七下丆且丗东丏丞) { }
 
 }

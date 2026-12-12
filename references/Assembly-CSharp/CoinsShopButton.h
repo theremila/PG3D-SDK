@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"CoinsShopButton"sv, "method"sv, "CoinsShopButton"sv, "public CoinsShopButton() { }"sv, ""sv, 7, -1},
     {"CoinsShopButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 9, -1},
     {"CoinsShopButton"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
-    {"CoinsShopButton"sv, "method"sv, "东世丟丏丏丅东世丅"sv, "private void 东世丟丏丏丅东世丅() { }"sv, ""sv, 13, -1},
+    {"CoinsShopButton"sv, "method"sv, "丒世丝丁丂丙与下丙"sv, "private void 丒世丝丁丂丙与下丙() { }"sv, ""sv, 13, -1},
 }};
 }

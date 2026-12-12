@@ -10,7 +10,7 @@ public class TipsHelpPanelView : MonoBehaviour
 	private GameObject aimTip; //Field offset: 0x30
 	[SerializeField]
 	private GameObject attackTip; //Field offset: 0x38
-	private List<业与东丞七丛万且丝> 丞上丄丘不与丞丏与; //Field offset: 0x40
+	private List<与丁东一丛丕不丄丞> 丝丏丌丙一下丌丕不; //Field offset: 0x40
 
 	public TipsHelpPanelView() { }
 
@@ -24,12 +24,12 @@ public class TipsHelpPanelView : MonoBehaviour
 
 	private void SetMonsterHunterTips() { }
 
-	private void 丅丕丕丑丞丘世丛三(bool 丙丅丈业丟丌丛丗专, bool 万丆丗丁丂丈三丏丌, bool 业丅丑下丑丛丐丁七) { }
+	private void 丅万丑丕丅丕上丝丕(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑) { }
 
-	private void 丆丙东丁丞东不丆丞(业与东丞七丛万且丝 与下丝专丒上丅业丙) { }
+	private void 不丞丕专丈丌丙丐万(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 下专丆丁与上一不丑(bool 丞丟丟上七丗不下丐) { }
+	private bool 与丗一一丄丆丆丄丈() { }
 
-	private bool 丑世三且丒丒丝丗一() { }
+	private void 世业且丐丞丏专万丌(bool 东丛上东专丛丝丙丁, bool 业世丅下东丐丟业业, bool 与丘不丟丕不东丞七) { }
 
 }

@@ -12,7 +12,7 @@ internal sealed class PixelPassMigrationBanner : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丕丑下下与万丟丙丗(GameObject slide) { }
+		internal void 丞丑一业专丕丌丅且(GameObject slide) { }
 
 	}
 
@@ -22,7 +22,7 @@ internal sealed class PixelPassMigrationBanner : PGBehaviour
 	private GameObject _buttonNext; //Field offset: 0x58
 	[SerializeField]
 	private GameObject _buttonSweet; //Field offset: 0x60
-	private int 丟丞一丐丟七丘丗丂; //Field offset: 0x68
+	private int 世上丘丛丁丏丞一上; //Field offset: 0x68
 
 	public PixelPassMigrationBanner() { }
 
@@ -30,8 +30,8 @@ internal sealed class PixelPassMigrationBanner : PGBehaviour
 
 	public void U_Next() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal void 丂三丁丗丘丛与下丁() { }
 
-	internal void 上业万丘丆业丑丝丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

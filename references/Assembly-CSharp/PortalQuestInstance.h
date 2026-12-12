@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PortalQuestInstance"sv, "field"sv, "_damageZone"sv, "private GameObject _damageZone; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PortalQuestInstance"sv, "field"sv, "_finalPortal"sv, "private GameObject _finalPortal; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PortalQuestInstance"sv, "field"sv, "_mainTrigger"sv, "private BoxCollider _mainTrigger; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"PortalQuestInstance"sv, "field"sv, "丕一丕丞丐东丅丄东"sv, "private PortalQuestList 丕一丕丞丐东丅丄东; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"PortalQuestInstance"sv, "field"sv, "丆丘丄专丟丌东丙丂"sv, "private PortalQuestList 丆丘丄专丟丌东丙丂; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"PortalQuestInstance"sv, "method"sv, "PortalQuestInstance"sv, "public PortalQuestInstance() { }"sv, ""sv, 13, -1},
-    {"PortalQuestInstance"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 一东上上丐与丘丐东) { }"sv, ""sv, 15, -1},
-    {"PortalQuestInstance"sv, "method"sv, "SetDamageZone"sv, "public void SetDamageZone(bool 丗丁丈丒丕三丗东丅) { }"sv, ""sv, 17, -1},
-    {"PortalQuestInstance"sv, "method"sv, "Setup"sv, "public void Setup(PortalQuestList 丝丈上且业丑丄专丄) { }"sv, ""sv, 19, -1},
-    {"PortalQuestInstance"sv, "method"sv, "不不世世丕业丕丘三"sv, "internal void 不不世世丕业丕丘三(bool 丗丁丈丒丕三丗东丅) { }"sv, ""sv, 21, -1},
+    {"PortalQuestInstance"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }"sv, ""sv, 15, -1},
+    {"PortalQuestInstance"sv, "method"sv, "SetDamageZone"sv, "public void SetDamageZone(bool 丒丕三丗七且丑丄且) { }"sv, ""sv, 17, -1},
+    {"PortalQuestInstance"sv, "method"sv, "Setup"sv, "public void Setup(PortalQuestList 丟丂上丝专专不丗与) { }"sv, ""sv, 19, -1},
+    {"PortalQuestInstance"sv, "method"sv, "丄万丙丟不丕万七丅"sv, "internal void 丄万丙丟不丕万七丅(bool 丒丕三丗七且丑丄且) { }"sv, ""sv, 21, -1},
 }};
 }

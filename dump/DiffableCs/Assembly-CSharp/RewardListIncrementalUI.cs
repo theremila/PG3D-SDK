@@ -4,17 +4,17 @@ internal sealed class RewardListIncrementalUI : PGBehaviour
 {
 	[SerializeField]
 	internal ItemRewardView itemViewExample; //Field offset: 0x50
-	private MiniPoolMonoBehaviour 三业丛丝丄下丐丘丗; //Field offset: 0x58
-	private WidgetLayout 不上七丑丄丕丂丈丕; //Field offset: 0x60
-	private UIGrid 上丈丕丙上丕丅东丂; //Field offset: 0x68
-	private List<ItemRewardView> 一丐丘丒丆一且不东; //Field offset: 0x70
+	private MiniPoolMonoBehaviour 东丞丛且丈丈丆丅七; //Field offset: 0x58
+	private WidgetLayout 与丁丗丗丆丕丂丞丗; //Field offset: 0x60
+	private UIGrid 上丐丄丞丏七且丂丈; //Field offset: 0x68
+	private List<ItemRewardView> 丞丌丑不丕丐丆与业; //Field offset: 0x70
 
 	public RewardListIncrementalUI() { }
 
-	internal void 丕东丞三丗丄丌丅专(丁丁专丙丐东与丛丅 丗丞丟业丑丗上丞丛) { }
+	internal void 上与丒丐丛下与丄丐() { }
 
-	internal void 丙丅丌丈丌丘东丟三() { }
+	internal void 世丈丟万丗丂丁世丒(不丟丄三丞丑丛丏丘 丗下一东丒丟丙七东) { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
 }

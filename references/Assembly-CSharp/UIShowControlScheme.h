@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UIShowControlScheme"sv, "method"sv, "UIShowControlScheme"sv, "public UIShowControlScheme() { }"sv, ""sv, 10, -1},
     {"UIShowControlScheme"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"UIShowControlScheme"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"UIShowControlScheme"sv, "method"sv, "丈不丈且丞丐丝丕与"sv, "private void 丈不丈且丞丐丝丕与() { }"sv, ""sv, 16, -1},
+    {"UIShowControlScheme"sv, "method"sv, "丗丗万且丞万丄世与"sv, "private void 丗丗万且丞万丄世与() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LabePlaterNameInSpectatorMode.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "LabePlaterNameInSpectatorMode"sv, "public class LabePlaterNameInSpectatorMode : MonoBehaviour"sv, ""sv, 3, -1},
-    {"LabePlaterNameInSpectatorMode"sv, "field"sv, "下丈丒世丐上且丄丙"sv, "private UILabel 下丈丒世丐上且丄丙; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"LabePlaterNameInSpectatorMode"sv, "field"sv, "丏丂与下一丏上丑丒"sv, "private UILabel 丏丂与下一丏上丑丒; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"LabePlaterNameInSpectatorMode"sv, "field"sv, "clanNameLabel"sv, "public UILabel clanNameLabel; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"LabePlaterNameInSpectatorMode"sv, "field"sv, "clanTexture"sv, "public UITexture clanTexture; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"LabePlaterNameInSpectatorMode"sv, "field"sv, "countKillLabel"sv, "public UILabel countKillLabel; //Field offset: 0x38"sv, ""sv, 8, 56},

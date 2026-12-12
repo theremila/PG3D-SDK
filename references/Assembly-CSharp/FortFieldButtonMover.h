@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortFieldButtonMover.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "FortFieldButtonMover"sv, "internal sealed class FortFieldButtonMover : PGBehaviour"sv, ""sv, 3, -1},
-    {"FortFieldButtonMover"sv, "field"sv, "东丟丏业丅且丞一一"sv, "private UIWidget 东丟丏业丅且丞一一; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"FortFieldButtonMover"sv, "field"sv, "一丟业丝七丕与三东"sv, "private UIWidget 一丟业丝七丕与三东; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"FortFieldButtonMover"sv, "field"sv, "shadowingTransform"sv, "private Transform shadowingTransform; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"FortFieldButtonMover"sv, "method"sv, "FortFieldButtonMover"sv, "public FortFieldButtonMover() { }"sv, ""sv, 9, -1},
     {"FortFieldButtonMover"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 11, -1},
     {"FortFieldButtonMover"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 13, -1},
-    {"FortFieldButtonMover"sv, "method"sv, "丙专丌丌与丈专丘丏"sv, "private void 丙专丌丌与丈专丘丏() { }"sv, ""sv, 15, -1},
+    {"FortFieldButtonMover"sv, "method"sv, "丗上专万与与七下丛"sv, "private void 丗上专万与与七下丛() { }"sv, ""sv, 15, -1},
 }};
 }

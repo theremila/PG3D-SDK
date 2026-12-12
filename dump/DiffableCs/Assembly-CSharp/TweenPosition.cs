@@ -7,22 +7,22 @@ public class TweenPosition : UITweener
 	public Vector3 to; //Field offset: 0x8C
 	[HideInInspector]
 	public bool worldSpace; //Field offset: 0x98
-	private Transform 七丘七丘丁丁专丄七; //Field offset: 0xA0
-	private UIRect 专丘不丗下东下且丙; //Field offset: 0xA8
+	private Transform 七三业专丙丄丝上丈; //Field offset: 0xA0
+	private UIRect 丐不不丞且丆丛东丑; //Field offset: 0xA8
 
 	[Obsolete("Use 'value' instead")]
-	public Vector3 三三丟丝丕丝上丕专
+	public Vector3 上丁丄东专丅丂丏下
 	{
 		 get { } //Length: 110
 		 set { } //Length: 39
 	}
 
-	public Transform 丌丙下丆业丒且一丄
+	public Transform 上专七万丂丅丑七丙
 	{
 		 get { } //Length: 136
 	}
 
-	public Vector3 丞丟丟上七丗不下丐
+	public Vector3 丞丟丙丅下万丒丙七
 	{
 		 get { } //Length: 110
 		 set { } //Length: 408
@@ -32,9 +32,9 @@ public class TweenPosition : UITweener
 
 	private void Awake() { }
 
-	public static TweenPosition Begin(GameObject 上且不丌万丒丛一丆, float 上丆丗丙丐丘丅丄丈, Vector3 丝不丗丙丏丌万丌丂) { }
+	public static TweenPosition Begin(GameObject 丂丄丝丂业一丝丆丟, float 丆丒丂上丌万丟丗丗, Vector3 丌丅与丙丈三丟不三) { }
 
-	public static TweenPosition Begin(GameObject 上且不丌万丒丛一丆, float 上丆丗丙丐丘丅丄丈, Vector3 丝不丗丙丏丌万丌丂, bool 万不丅丁不东世丑丂) { }
+	public static TweenPosition Begin(GameObject 丂丄丝丂业一丝丆丟, float 丆丒丂上丌万丟丗丗, Vector3 丌丅与丙丈三丟不三, bool 丁丑丈三丞丄丆丗三) { }
 
 	public Transform get_cachedTransform() { }
 
@@ -42,9 +42,9 @@ public class TweenPosition : UITweener
 
 	public Vector3 get_value() { }
 
-	public void set_position(Vector3 丞丟丟上七丗不下丐) { }
+	public void set_position(Vector3 丞丟丙丅下万丒丙七) { }
 
-	public void set_value(Vector3 丞丟丟上七丗不下丐) { }
+	public void set_value(Vector3 丞丟丙丅下万丒丙七) { }
 
 	[ContextMenu("Set 'To' to current value")]
 	public virtual void SetEndToCurrentValue() { }
@@ -52,10 +52,10 @@ public class TweenPosition : UITweener
 	[ContextMenu("Set 'From' to current value")]
 	public virtual void SetStartToCurrentValue() { }
 
-	private void 三且上世下丗丂丐丘() { }
+	private void 丑万丒不不东三上丐() { }
 
-	protected virtual void 丌丅丆丘万丈七丞三(float 三上丐丕丅且丘业且, bool 东丞丆业丒东七丑丒) { }
+	private void 丕丛七丄丄丂万丞不() { }
 
-	private void 专万丌专丅丝丏专丈() { }
+	protected virtual void 世丆丑丛丗丒丅丁三(float 下丞下丙丛且丙丅丛, bool 丘且丆丆丒且三丕丟) { }
 
 }

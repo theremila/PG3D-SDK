@@ -31,139 +31,139 @@ public class UIFont : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	private FontStyle mDynamicFontStyle; //Field offset: 0x64
-	private UISpriteData 丆丝丞丄专业且丄与; //Field offset: 0x68
-	private int 丞万万丅丕与下与丁; //Field offset: 0x70
-	private int 不丛丅业丕丘丏丙专; //Field offset: 0x74
+	private UISpriteData 三丟丛丙丄专不三世; //Field offset: 0x68
+	private int 丗丙不世东世万丈一; //Field offset: 0x70
+	private int 丙丑世东丞一丐丕丈; //Field offset: 0x74
 
-	public UISpriteData 丁丛丅下七三丑丂丞
-	{
-		 get { } //Length: 587
-	}
-
-	public UIFont 七丈七万丐与世且丄
-	{
-		 get { } //Length: 5
-		 set { } //Length: 443
-	}
-
-	[Obsolete("Use UIFont.defaultSize instead")]
-	public int 丅丐万下丙丂丁丆业
+	[Obsolete("Use UIFont.premultipliedAlphaShader instead")]
+	public bool 一丏丞下丛丒丐一丅
 	{
 		 get { } //Length: 7
-		 set { } //Length: 8
 	}
 
-	public UIAtlas 丅且不丗一丗丆丈丞
+	public bool 一世七丛丐丈丝三丝
+	{
+		 get { } //Length: 406
+	}
+
+	public UIAtlas 七丏三上丛丗丒下丁
 	{
 		 get { } //Length: 129
 		 set { } //Length: 322
 	}
 
-	public Texture2D 丅东不丄与丕丗一丌
-	{
-		 get { } //Length: 240
-	}
-
-	public bool 丈下丙丄丂下丝一且
-	{
-		 get { } //Length: 419
-	}
-
-	public List<BMSymbol> 上丆丝与业丅且且丏
-	{
-		 get { } //Length: 129
-	}
-
-	public bool 上丞丄专一丗业丝上
-	{
-		 get { } //Length: 162
-	}
-
-	public bool 丌七上七丟丂三丞丁
-	{
-		 get { } //Length: 406
-	}
-
-	public string 不丟丅上丒丄丛丐丆
-	{
-		 get { } //Length: 138
-		 set { } //Length: 189
-	}
-
-	public int 丏丗丛丂丑丅七东丞
-	{
-		 get { } //Length: 167
-		 set { } //Length: 128
-	}
-
-	public Material 丒丐丘丞七丅丁丙丛
-	{
-		 get { } //Length: 497
-		 set { } //Length: 202
-	}
-
-	public BMFont 丗一丅丄丄丅与丄与
-	{
-		 get { } //Length: 129
-		 set { } //Length: 141
-	}
-
-	public int 丗丏丞丆且专与丁丄
-	{
-		 get { } //Length: 155
-		 set { } //Length: 139
-	}
-
-	public Font 世丒丏一不丅与不与
-	{
-		 get { } //Length: 129
-		 set { } //Length: 254
-	}
-
-	public FontStyle 丙丞丑丐丞丙丙丏上
+	public FontStyle 丆丞下丒丅丞丏七丝
 	{
 		 get { } //Length: 128
 		 set { } //Length: 143
 	}
 
-	[Obsolete("Use UIFont.premultipliedAlphaShader instead")]
-	public bool 业丈与丅专不与下丝
+	public Texture2D 丈丐丑业丘东丆不丒
+	{
+		 get { } //Length: 240
+	}
+
+	public bool 下丝与东业不不丈下
+	{
+		 get { } //Length: 162
+	}
+
+	public bool 丌丅丈丗丂丘丒七丂
+	{
+		 get { } //Length: 168
+	}
+
+	public UIFont 不专且丈业丗丛丙丈
+	{
+		 get { } //Length: 5
+		 set { } //Length: 443
+	}
+
+	public BMFont 与丒丅丏丁丂世七丁
+	{
+		 get { } //Length: 129
+		 set { } //Length: 141
+	}
+
+	public Material 丑业三丛丞丝丑丈三
+	{
+		 get { } //Length: 497
+		 set { } //Length: 202
+	}
+
+	public UISpriteData 专下丌与丆丞丛世丗
+	{
+		 get { } //Length: 587
+	}
+
+	public bool 丗且丂丒丛世丄丙与
+	{
+		 get { } //Length: 419
+	}
+
+	public Font 丕丁且业丙丅丁与世
+	{
+		 get { } //Length: 129
+		 set { } //Length: 254
+	}
+
+	public bool 丕与丈一丘且丁丗丛
+	{
+		 get { } //Length: 127
+	}
+
+	public string 丕东丟专且丁丒丁丑
+	{
+		 get { } //Length: 138
+		 set { } //Length: 189
+	}
+
+	[Obsolete("Use UIFont.defaultSize instead")]
+	public int 世丞丞一丒不业丁丟
 	{
 		 get { } //Length: 7
+		 set { } //Length: 8
 	}
 
-	public Rect 东丐一丈丏丆一丄不
+	private Texture 丘丂上万且世上丏丈
 	{
-		 get { } //Length: 244
-		 set { } //Length: 365
+		private get { } //Length: 179
 	}
 
-	public int 丝丅万丁丗下丅丆丞
+	public int 丘万丌丘世一丆丈与
 	{
 		 get { } //Length: 155
 		 set { } //Length: 139
 	}
 
-	public bool 丝丗业丘丄丛丈万且
+	public List<BMSymbol> 丙丆丗丂七丁丟上丏
 	{
-		 get { } //Length: 127
+		 get { } //Length: 129
 	}
 
-	public bool 丞下东丅上丁丟丞东
+	public Rect 丝丄丌丞与丄且丅丆
 	{
-		 get { } //Length: 168
+		 get { } //Length: 244
+		 set { } //Length: 365
 	}
 
-	private Texture 丞丕业世丕丞丂东丒
+	public int 丝不一一丝不丝万丟
 	{
-		private get { } //Length: 179
+		 get { } //Length: 155
+		 set { } //Length: 139
+	}
+
+	public int 丝东丞业丒与且丘丙
+	{
+		 get { } //Length: 167
+		 set { } //Length: 128
 	}
 
 	public UIFont() { }
 
-	public void AddSymbol(string 万丅业丛丑丏丄一不, string 不丟丅上丒丄丛丐丆) { }
+	public void AddSymbol(string 东与七丆七业专不丘, string 丕东丟专且丁丒丁丑) { }
 
-	public static bool CheckIfRelated(UIFont 丛一丑三一下丌世与, UIFont 丆丅专一丑世丕丞丟) { }
+	public static bool CheckIfRelated(UIFont 专丈且七世丐不三丕, UIFont 丂业上丁七丆丐七且) { }
 
 	public UIAtlas get_atlas() { }
 
@@ -209,46 +209,46 @@ public class UIFont : MonoBehaviour
 
 	public void MarkAsChanged() { }
 
-	public BMSymbol MatchSymbol(string 三上上丒东丘丝一丅, int 丁下三世万东业丟丏, int 丗一丗丙丏业丏三丝) { }
+	public BMSymbol MatchSymbol(string 丘业丑丕丕丅丙与不, int 万丏丐丒七丁丙丈丕, int 专丆上丕丛三上世与) { }
 
-	public void RemoveSymbol(string 万丅业丛丑丏丄一不) { }
+	public void RemoveSymbol(string 东与七丆七业专不丘) { }
 
-	public void RenameSymbol(string 丝世丁丌丑丐丈丞下, string 下三丟世丛三丑下东) { }
+	public void RenameSymbol(string 丟与专三下三世业丂, string 七业丛丛世上专丌七) { }
 
-	public void set_atlas(UIAtlas 丞丟丟上七丗不下丐) { }
+	public void set_atlas(UIAtlas 丞丟丙丅下万丒丙七) { }
 
-	public void set_bmFont(BMFont 丞丟丟上七丗不下丐) { }
+	public void set_bmFont(BMFont 丞丟丙丅下万丒丙七) { }
 
-	public void set_defaultSize(int 丞丟丟上七丗不下丐) { }
+	public void set_defaultSize(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_dynamicFont(Font 丞丟丟上七丗不下丐) { }
+	public void set_dynamicFont(Font 丞丟丙丅下万丒丙七) { }
 
-	public void set_dynamicFontStyle(FontStyle 丞丟丟上七丗不下丐) { }
+	public void set_dynamicFontStyle(FontStyle 丞丟丙丅下万丒丙七) { }
 
-	public void set_material(Material 丞丟丟上七丗不下丐) { }
+	public void set_material(Material 丞丟丙丅下万丒丙七) { }
 
-	public void set_replacement(UIFont 丞丟丟上七丗不下丐) { }
+	public void set_replacement(UIFont 丞丟丙丅下万丒丙七) { }
 
-	public void set_size(int 丞丟丟上七丗不下丐) { }
+	public void set_size(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_spriteName(string 丞丟丟上七丗不下丐) { }
+	public void set_spriteName(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_texHeight(int 丞丟丟上七丗不下丐) { }
+	public void set_texHeight(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_texWidth(int 丞丟丟上七丗不下丐) { }
+	public void set_texWidth(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_uvRect(Rect 丞丟丟上七丗不下丐) { }
+	public void set_uvRect(Rect 丞丟丙丅下万丒丙七) { }
 
 	public void UpdateUVRect() { }
 
-	public bool UsesSprite(string 丆专丆七丛丁丆万丂) { }
+	public bool UsesSprite(string 且丗丑丁万不不丐上) { }
 
-	private Texture 七丏一丂且万世丅丕() { }
+	private BMSymbol 丁丈丞且七丏丑丟丕(string 东与七丆七业专不丘, bool 丄丟丑丐东不丈丝上) { }
 
-	private void 丈丒丗万丑与丅丆丏() { }
+	private Texture 丏业上万与万丗业丙() { }
 
-	private bool 丌万七丑与丞丘世下(UIFont 与万丅丏三丗丄专丙) { }
+	private bool 丙东丝一三丗丟三东(UIFont 且万七丅东万下丘世) { }
 
-	private BMSymbol 不丟且万丘下丗上丗(string 万丅业丛丑丏丄一不, bool 专世丝七丂丆且丞丗) { }
+	private void 东丒丞丁丘丈且丒丏() { }
 
 }

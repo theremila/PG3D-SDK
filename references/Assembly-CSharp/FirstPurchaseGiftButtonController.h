@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"FirstPurchaseGiftButtonController"sv, "method"sv, "FirstPurchaseGiftButtonController"sv, "public FirstPurchaseGiftButtonController() { }"sv, ""sv, 8, -1},
     {"FirstPurchaseGiftButtonController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"FirstPurchaseGiftButtonController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"FirstPurchaseGiftButtonController"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 14, -1},
-    {"FirstPurchaseGiftButtonController"sv, "method"sv, "丌丆下丑且丂万丙丈"sv, "private void 丌丆下丑且丂万丙丈(丘丕丟丑丏丟业丝丞 丞业业丏丟丅上万丈) { }"sv, ""sv, 16, -1},
-    {"FirstPurchaseGiftButtonController"sv, "method"sv, "丐丆业丂上丁东丈丈"sv, "private void 丐丆业丂上丁东丈丈(丘丕丟丑丏丟业丝丞 丞业业丏丟丅上万丈, 不一丙丑万与丅丞专 不七一一与丗丈丕丗) { }"sv, ""sv, 18, -1},
+    {"FirstPurchaseGiftButtonController"sv, "method"sv, "七丆丕丈丈丈丒丑丝"sv, "private void 七丆丕丈丈丈丒丑丝(上丈丏丁丗三丑世丑 丂丐丕丆三七与丐丂, 下不丗专一世世丙丆 东东丒丟丄丗丁丁丑) { }"sv, ""sv, 14, -1},
+    {"FirstPurchaseGiftButtonController"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 16, -1},
+    {"FirstPurchaseGiftButtonController"sv, "method"sv, "丙七世丗与丘一丝丁"sv, "private void 丙七世丗与丘一丝丁(上丈丏丁丗三丑世丑 丂丐丕丆三七与丐丂) { }"sv, ""sv, 18, -1},
 }};
 }

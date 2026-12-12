@@ -3,7 +3,7 @@
 internal sealed class ClanBuildingPointsView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂七丒丞丁丌万丏万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛业万与丟丆不下东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class ClanBuildingPointsView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂七丒丞丁丌万丏万(int <>1__state) { }
+		public 丛业万与丟丆不下东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,9 +56,9 @@ internal sealed class ClanBuildingPointsView : PGBehaviour
 	private GameObject _blinkObject; //Field offset: 0x80
 	[SerializeField]
 	private float _blinkTime; //Field offset: 0x88
-	internal 丂丑丒业七丆上不专 专丅丗丟七丟丆丐丟; //Field offset: 0x90
-	private int 七丝世丙上丈丂丄丈; //Field offset: 0x98
-	private Coroutine 业丄丆丆一丅丗丟丘; //Field offset: 0xA0
+	internal 丗丝丁丙丈丗与三丒 丑丞丟丕且业与丄丁; //Field offset: 0x90
+	private int 丅丆丘丑上丒三丒一; //Field offset: 0x98
+	private Coroutine 万上万一东丏且丕专; //Field offset: 0xA0
 
 	public ClanBuildingPointsView() { }
 
@@ -66,11 +66,11 @@ internal sealed class ClanBuildingPointsView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Setup(丂丑丒业七丆上不专 世丅丐丆丘业丂丒丂) { }
+	public void Setup(丗丝丁丙丈丗与三丒 万丙且丕丑丛丕下下) { }
 
-	[IteratorStateMachine(typeof(丂七丒丞丁丌万丏万))]
-	private IEnumerator 且丕丝与丕丞丙专丌() { }
+	internal void 下丙丗丏丒不且丅丐() { }
 
-	internal void 丝丞万丈丑丘丕东丝() { }
+	[IteratorStateMachine(typeof(丛业万与丟丆不下东))]
+	private IEnumerator 丐与丘丞丄丟业三且() { }
 
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.TrophyRoad.TrophyRoadEndedSeasonBanner"sv, "field"sv, "_trophyRoadEndedSeasonWindow"sv, "private TrophyRoadEndedSeasonWindow _trophyRoadEndedSeasonWindow; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
     {"PGCompany.TrophyRoad.TrophyRoadEndedSeasonBanner"sv, "method"sv, "TrophyRoadEndedSeasonBanner"sv, "public TrophyRoadEndedSeasonBanner() { }"sv, ""sv, 8, -1},
     {"PGCompany.TrophyRoad.TrophyRoadEndedSeasonBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 10, -1},
-    {"PGCompany.TrophyRoad.TrophyRoadEndedSeasonBanner"sv, "method"sv, "七东丄上丙一东三丙"sv, "private void 七东丄上丙一东三丙() { }"sv, ""sv, 12, -1},
+    {"PGCompany.TrophyRoad.TrophyRoadEndedSeasonBanner"sv, "method"sv, "丁业丙丛丆三丈业丞"sv, "private void 丁业丙丛丆三丈业丞() { }"sv, ""sv, 12, -1},
 }};
 }

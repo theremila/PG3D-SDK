@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany"sv, "class"sv, "InventoryItemViewController"sv, "public class InventoryItemViewController : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.InventoryItemViewController"sv, "field"sv, "itemView"sv, "private InventoryItemView itemView; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.InventoryItemViewController"sv, "method"sv, "InventoryItemViewController"sv, "public InventoryItemViewController() { }"sv, ""sv, 8, -1},
-    {"PGCompany.InventoryItemViewController"sv, "method"sv, "丑且丂丆万世世丄丅"sv, "internal void 丑且丂丆万世世丄丅() { }"sv, ""sv, 10, -1},
-    {"PGCompany.InventoryItemViewController"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丆东丛万七一丗与七 世丅丐丆丘业丂丒丂) { }"sv, ""sv, 12, -1},
+    {"PGCompany.InventoryItemViewController"sv, "method"sv, "丅三丏丂且丘丒丁丘"sv, "internal void 丅三丏丂且丘丒丁丘() { }"sv, ""sv, 10, -1},
+    {"PGCompany.InventoryItemViewController"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }"sv, ""sv, 12, -1},
 }};
 }

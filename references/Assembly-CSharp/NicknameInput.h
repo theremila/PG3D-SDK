@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NicknameInput.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "NicknameInput"sv, "internal sealed class NicknameInput : MonoBehaviour"sv, ""sv, 3, -1},
-    {"NicknameInput"sv, "field"sv, "丅丝丙丛世下丆丈丞"sv, "private UIButton 丅丝丙丛世下丆丈丞; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"NicknameInput"sv, "field"sv, "丕丟业丆上不丒三丒"sv, "private UIButton 丕丟业丆上不丒三丒; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"NicknameInput"sv, "field"sv, "input"sv, "public UIInput input; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"NicknameInput"sv, "method"sv, "NicknameInput"sv, "public NicknameInput() { }"sv, ""sv, 8, -1},
     {"NicknameInput"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 10, -1},
-    {"NicknameInput"sv, "method"sv, "丈下丙丕丈丒丏一丄"sv, "private void 丈下丙丕丈丒丏一丄(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 12, -1},
+    {"NicknameInput"sv, "method"sv, "上一丛丛丏丟丅丌丆"sv, "private void 上一丛丛丏丟丅丌丆(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 12, -1},
 }};
 }

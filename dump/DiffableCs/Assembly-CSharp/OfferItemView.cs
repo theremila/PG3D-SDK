@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal class OfferItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<OfferItem>
+internal class OfferItemView : MonoBehaviour, 丕世丆丐万丆三业丒<OfferItem>
 {
 	[CompilerGenerated]
-	private static Action<OfferItemView> 丄一一东丐丑世丕丗; //Field offset: 0x0
+	private static Action<OfferItemView> 丟不丙东下丟丏丒专; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _nameLabel; //Field offset: 0x20
 	[SerializeField]
@@ -23,9 +23,9 @@ internal class OfferItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<OfferI
 	[SerializeField]
 	private UIWidget _widget; //Field offset: 0x50
 	[CompilerGenerated]
-	private OfferItem <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x58
+	private OfferItem <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x58
 
-	internal static event Action<OfferItemView> 丄一一东丐丑世丕丗
+	internal static event Action<OfferItemView> 丟不丙东下丟丏丒专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -33,17 +33,17 @@ internal class OfferItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<OfferI
 		internal remove { } //Length: 215
 	}
 
-	internal UIWidget 丂丛丛七丈丌丕业丐
-	{
-		internal get { } //Length: 5
-	}
-
-	public private override OfferItem 与丐七与下丞丘丘丐
+	public private override OfferItem 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
+	}
+
+	internal UIWidget 丟丒下业且丐上丌丂
+	{
+		internal get { } //Length: 5
 	}
 
 	public OfferItemView() { }
@@ -55,19 +55,19 @@ internal class OfferItemView : MonoBehaviour, 丞业丐不丙丙丒丏东<OfferI
 
 	private void OnClick() { }
 
-	public override void Setup(OfferItem 丁与丆丞且丄七下与) { }
+	public override void Setup(OfferItem 丁丝七丟丅丑丁丛丌) { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(OfferItem 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(OfferItem 丞丟丙丅下万丒丙七) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal UIWidget 丌丘丞七专丌东世丅() { }
+
+	private void 丒丁万丄与丕一专丆() { }
 
 	[CompilerGenerated]
-	internal static void 丌一丑丁丈丞丐七丅(Action<OfferItemView> 丞丟丟上七丗不下丐) { }
+	internal static void 世业三与丏丏不丗不(Action<OfferItemView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 专丕七丛丞一一不丈(Action<OfferItemView> 丞丟丟上七丗不下丐) { }
-
-	internal UIWidget 业丒一业丙丅丆丙一() { }
+	internal static void 业下丛丟丈丞丈且丝(Action<OfferItemView> 丞丟丙丅下万丒丙七) { }
 
 }

@@ -12,7 +12,7 @@ public class LoadoutUiCellRespawnWindow : PGBehaviour
 
 		public <>c() { }
 
-		internal void 业丌丒丐丙丕东丟万(ItemCellOfLoadoutsUi x) { }
+		internal void 万丕丟且一丆丕下丌(ItemCellOfLoadoutsUi x) { }
 
 	}
 
@@ -34,12 +34,12 @@ public class LoadoutUiCellRespawnWindow : PGBehaviour
 	private ItemCellOfLoadoutsUi _premiumWeaponCell; //Field offset: 0x88
 	[SerializeField]
 	private GameObject _inUseBackgroundContainer; //Field offset: 0x90
-	private List<ItemCellOfLoadoutsUi> 丟万丟丈七丕七丟丝; //Field offset: 0x98
-	private 业丞丙丟丕世下丆丈 丟丈下三下丅上丞丑; //Field offset: 0xA0
+	private List<ItemCellOfLoadoutsUi> 丄丂丗世丗三且丏万; //Field offset: 0x98
+	private 下丛丐东丌丟丕丏且 上七三丑三业丏丞丛; //Field offset: 0xA0
 	[CompilerGenerated]
-	private Action 丕丛专丞丘丏丐丂不; //Field offset: 0xA8
+	private Action 三一与世丆东丟丗世; //Field offset: 0xA8
 
-	public event Action 丕丛专丞丘丏丐丂不
+	public event Action 三一与世丆东丟丗世
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -50,17 +50,17 @@ public class LoadoutUiCellRespawnWindow : PGBehaviour
 	public LoadoutUiCellRespawnWindow() { }
 
 	[CompilerGenerated]
-	public void add_cellClicked(Action 丞丟丟上七丗不下丐) { }
+	public void add_cellClicked(Action 丞丟丙丅下万丒丙七) { }
 
 	private void Awake() { }
 
 	[CompilerGenerated]
-	public void remove_cellClicked(Action 丞丟丟上七丗不下丐) { }
+	public void remove_cellClicked(Action 丞丟丙丅下万丒丙七) { }
 
 	public void U_OnClick() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(业丞丙丟丕世下丆丈 丁丟世不丕下丗丂丈) { }
+	internal void 世丅专与且万丌丗七(下丛丐东丌丟丕丏且 世三丈业丄专上丅丛) { }
 
 }

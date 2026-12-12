@@ -17,14 +17,14 @@ public class WearScriptableObject_GENERATED : ScriptableObject
 	[HideInInspector]
 	[SerializeField]
 	public string WearIdConverterToOriginJson; //Field offset: 0x38
-	public Dictionary<CategoryNames, List`1<丂丏丞与丘丝上丗东>> DictionaryInfos; //Field offset: 0x40
-	public Dictionary<String, 丞东一丄丆世丛下丑> DictionaryWearInfoById; //Field offset: 0x48
+	public Dictionary<CategoryNames, List`1<丄世丂业丄丂丐丌一>> DictionaryInfos; //Field offset: 0x40
+	public Dictionary<String, 业三专丒丒丞丑丅与> DictionaryWearInfoById; //Field offset: 0x48
 	public Dictionary<CategoryNames, List`1<List`1<String>>> DictionaryWearIds; //Field offset: 0x50
 	public Dictionary<String, Int32> WearIdConverterToServer; //Field offset: 0x58
 	public Dictionary<Int32, String> WearIdConverterToOrigin; //Field offset: 0x60
 
 	public WearScriptableObject_GENERATED() { }
 
-	public void 不东三东东丌与与丟() { }
+	public void 丅下丗上丅专丞丑一() { }
 
 }

@@ -2,17 +2,17 @@
 
 public class PetCell : BaseArmoryCellWithEquips
 {
-	private Tweener 丟且上丗丕东丏丈七; //Field offset: 0x88
-	private bool 三丟与且丐丌丂丘丟; //Field offset: 0x90
+	private Tweener 且下业下丄丈丙丆三; //Field offset: 0x88
+	private bool 丟丏业与万丈世丕东; //Field offset: 0x90
 	public GameObject equipped; //Field offset: 0x98
 	[Header("Informational objects")]
 	[SerializeField]
 	private GameObject upgradeArrows; //Field offset: 0xA0
 	public GameObject upgradeStar; //Field offset: 0xA8
 	[CompilerGenerated]
-	private bool <丄丝世丘世丘万丟丞>k__BackingField; //Field offset: 0xB0
+	private bool <丙一专七丝丘丁丛不>k__BackingField; //Field offset: 0xB0
 
-	private bool 且不丅丒三业丐丏一
+	private bool 丂丒且丐丈丅世与三
 	{
 		[CompilerGenerated]
 		private get { } //Length: 8
@@ -26,24 +26,24 @@ public class PetCell : BaseArmoryCellWithEquips
 
 	private void Update() { }
 
-	protected virtual void 一丞丌丑丑丙丑丞丟(string 丛丑上不丅不丏丆丏, string 丕丐专与丟丑丈丄丕) { }
+	private void 一丑专丘丗丁丏丘丐() { }
+
+	protected virtual void 三丘不且世丆业不丆(string 丕世上丌丆丌丑丆且) { }
+
+	protected virtual void 不丂且丟万丘丄且下(CategoryNames 丟丈东丘世丗丆丅丕, string 丁丂丛且丙世丗不丒) { }
+
+	internal virtual void 丏七丅丟丌丑丝一丈(ItemRecord 丄七一业世万万三丌) { }
+
+	private void 丐丂丙与丛丆丏七丅(bool 丝一丒丙丕丄一丙丙) { }
+
+	protected virtual void 丐丝东丂丂丛丛丈丌(string 丟丟万丞丝丏七且上, CategoryNames 丟丈东丘世丗丆丅丕, string 丁丂丛且丙世丗不丒) { }
 
 	[CompilerGenerated]
-	private void 丅与世丘丒丑丛丟丘(bool 丞丟丟上七丗不下丐) { }
+	private void 丒丘万不专丝不丕东(bool 丞丟丙丅下万丒丙七) { }
+
+	protected virtual void 丘上丅丗东业三不丞(string 丆丞丅世丌丞丞丑丁, string 丑不丏丗丂七丝丗丙) { }
 
 	[CompilerGenerated]
-	private bool 下丏丘万三丞丂三下() { }
-
-	private void 专丑七丟丌丆丒业丐() { }
-
-	internal virtual void 东不与七丝丌且万丘(ItemRecord 三下丈丌丏丗丆丏七) { }
-
-	protected virtual void 东丑下上与丑丛丂丆(string 且丄丐丄丒丌东丙万) { }
-
-	private void 丝丟丂不丛东与三丘(bool 三丆专丒丆丙丗丕上) { }
-
-	protected virtual void 丟下丁丘丁三世丆丑(CategoryNames 丏丛下丂七丂丑世丄, string 且丙丁丘丅丝丐丅丁) { }
-
-	protected virtual void 丟东丏丅世丛上且七(string 丁丞业丂丄丂三世丌, CategoryNames 丏丛下丂七丂丑世丄, string 且丙丁丘丅丝丐丅丁) { }
+	private bool 东七丝不七丅上丂丒() { }
 
 }

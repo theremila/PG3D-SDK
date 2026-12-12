@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SnowmobileController.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "SnowmobileController"sv, "internal class SnowmobileController : VehicleController"sv, ""sv, 3, -1},
-    {"SnowmobileController"sv, "property"sv, "不上丛丁丒丙丙万且"sv, "internal virtual string 不上丛丁丒丙丙万且"sv, ""sv, 6, -1},
-    {"SnowmobileController.不上丛丁丒丙丙万且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 8, -1},
-    {"SnowmobileController"sv, "property"sv, "丞不不丆丘丄丘丛万"sv, "internal virtual 丞不不丆丘丄丘丛万 丞不不丆丘丄丘丛万"sv, ""sv, 11, -1},
-    {"SnowmobileController.丞不不丆丘丄丘丛万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 13, -1},
+    {"SnowmobileController"sv, "property"sv, "下丗丙专世七丂且丗"sv, "internal virtual string 下丗丙专世七丂且丗"sv, ""sv, 6, -1},
+    {"SnowmobileController.下丗丙专世七丂且丗"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 8, -1},
+    {"SnowmobileController"sv, "property"sv, "下丞丂丒丂业上丒万"sv, "internal virtual 下丞丂丒丂业上丒万 下丞丂丒丂业上丒万"sv, ""sv, 11, -1},
+    {"SnowmobileController.下丞丂丒丂业上丒万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 13, -1},
     {"SnowmobileController"sv, "method"sv, "SnowmobileController"sv, "public SnowmobileController() { }"sv, ""sv, 16, -1},
-    {"SnowmobileController"sv, "method"sv, "上丄一丛一丙丟丏一"sv, "internal virtual 丞不不丆丘丄丘丛万 上丄一丛一丙丟丏一() { }"sv, ""sv, 18, -1},
-    {"SnowmobileController"sv, "method"sv, "上丈丂丑丆丞丑万丈"sv, "internal virtual string 上丈丂丑丆丞丑万丈() { }"sv, ""sv, 20, -1},
+    {"SnowmobileController"sv, "method"sv, "业业丛丒不业三丘丒"sv, "internal virtual string 业业丛丒不业三丘丒() { }"sv, ""sv, 18, -1},
+    {"SnowmobileController"sv, "method"sv, "东七丒与七丑丁一业"sv, "internal virtual 下丞丂丒丂业上丒万 东七丒与七丑丁一业() { }"sv, ""sv, 20, -1},
 }};
 }

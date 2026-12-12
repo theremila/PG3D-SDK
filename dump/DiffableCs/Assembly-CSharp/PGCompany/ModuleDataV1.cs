@@ -5,28 +5,28 @@ public class ModuleDataV1 : IEquatable<ModuleDataV1>
 	[JsonProperty("id")]
 	internal string Id; //Field offset: 0x10
 	[JsonProperty("s")]
-	private 丁丕三丟业丟七专不 _indexContainer; //Field offset: 0x18
+	private 丑丑丗丂丝丗丕三专 _indexContainer; //Field offset: 0x18
 	[JsonProperty("t")]
 	internal ModuleType Type; //Field offset: 0x20
 	[JsonProperty("c")]
 	internal ModuleCategory Category; //Field offset: 0x24
 	[JsonProperty("up")]
-	internal 丁丕三丟业丟七专不 Up; //Field offset: 0x28
+	internal 丑丑丗丂丝丗丕三专 Up; //Field offset: 0x28
 	[JsonProperty("m")]
-	private 丝丙世丈丟丒专丌丌 _modificatorContainer; //Field offset: 0x30
-	[JsonConverter(typeof(下丑丕丈丘丁丕一三))]
+	private 业七世丏世丕丗丏丑 _modificatorContainer; //Field offset: 0x30
+	[JsonConverter(typeof(丏且丝丛下丒下丏万))]
 	[JsonProperty("dp")]
-	internal 七丈丂专丐丒丄专东 DetachPrice; //Field offset: 0x40
-	[JsonConverter(typeof(下丑丕丈丘丁丕一三))]
+	internal 丘丒七万丁丅下且丆 DetachPrice; //Field offset: 0x40
+	[JsonConverter(typeof(丏且丝丛下丒下丏万))]
 	[JsonProperty("dsp")]
-	internal 七丈丂专丐丒丄专东 DestroyPrice; //Field offset: 0x48
-	[JsonConverter(typeof(下丑丕丈丘丁丕一三))]
+	internal 丘丒七万丁丅下且丆 DestroyPrice; //Field offset: 0x48
+	[JsonConverter(typeof(丏且丝丛下丒下丏万))]
 	[JsonProperty("upp")]
-	internal 七丈丂专丐丒丄专东 UpgradePrice; //Field offset: 0x50
+	internal 丘丒七万丁丅下且丆 UpgradePrice; //Field offset: 0x50
 	[JsonProperty("e")]
-	internal 丁丕三丟业丟七专不 Weight; //Field offset: 0x58
+	internal 丑丑丗丂丝丗丕三专 Weight; //Field offset: 0x58
 	[JsonProperty("u")]
-	internal 丁丕三丟业丟七专不 CountForUp; //Field offset: 0x60
+	internal 丑丑丗丂丝丗丕三专 CountForUp; //Field offset: 0x60
 	internal string modulIdNextUp; //Field offset: 0x68
 	internal string modulIdLastUp; //Field offset: 0x70
 
@@ -44,16 +44,16 @@ public class ModuleDataV1 : IEquatable<ModuleDataV1>
 
 	public ModuleDataV1() { }
 
-	public override bool Equals(ModuleDataV1 东丙丘丘万七且专丗) { }
+	public override bool Equals(ModuleDataV1 丙丁不下下丅东丄三) { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 	internal int get_Index() { }
 
 	internal float get_Modificator() { }
 
-	internal void set_Index(int 丞丟丟上七丗不下丐) { }
+	internal void set_Index(int 丞丟丙丅下万丒丙七) { }
 
-	internal void set_Modificator(float 丞丟丟上七丗不下丐) { }
+	internal void set_Modificator(float 丞丟丙丅下万丒丙七) { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "GMEModificatorWidgetEnum"sv, "internal sealed class GMEModificatorWidgetEnum : GMEModificatorWidget"sv, ""sv, 3, -1},
     {"GMEModificatorWidgetEnum"sv, "field"sv, "value"sv, "private UILabel value; //Field offset: 0x40"sv, "[SerializeField]"sv, 6, 64},
     {"GMEModificatorWidgetEnum"sv, "method"sv, "GMEModificatorWidgetEnum"sv, "public GMEModificatorWidgetEnum() { }"sv, ""sv, 8, -1},
-    {"GMEModificatorWidgetEnum"sv, "method"sv, "丄且丛三三丟丄丆与"sv, "protected virtual void 丄且丛三三丟丄丆与() { }"sv, ""sv, 10, -1},
-    {"GMEModificatorWidgetEnum"sv, "method"sv, "与丕丆万丏不丘丒丘"sv, "protected virtual void 与丕丆万丏不丘丒丘() { }"sv, ""sv, 12, -1},
+    {"GMEModificatorWidgetEnum"sv, "method"sv, "下丞丗业丙丘丌上丗"sv, "protected virtual void 下丞丗业丙丘丌上丗() { }"sv, ""sv, 10, -1},
+    {"GMEModificatorWidgetEnum"sv, "method"sv, "丐丄丌不且丁丛丛世"sv, "protected virtual void 丐丄丌不且丁丛丛世() { }"sv, ""sv, 12, -1},
 }};
 }

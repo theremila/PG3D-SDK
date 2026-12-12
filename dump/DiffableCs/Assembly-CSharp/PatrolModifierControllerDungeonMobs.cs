@@ -2,26 +2,26 @@
 
 internal class PatrolModifierControllerDungeonMobs : PatrolModifierController
 {
-	private Vector3 万丕丁万丅丝丌丛丟; //Field offset: 0x50
-	private Vector3 三上丝七丗丏丘不丏; //Field offset: 0x5C
-	private List<AreaInfo> 不上丂万丙专专丞丙; //Field offset: 0x68
-	private Vector3 丟不丐三且丒且丙丕; //Field offset: 0x70
-	private bool 丅丘丟丗丁丞上下三; //Field offset: 0x7C
+	private Vector3 丏丑丈丁丌丟业与世; //Field offset: 0x50
+	private Vector3 丗丐丒丕丏七七丆万; //Field offset: 0x5C
+	private List<AreaInfo> 丟丏且业丘丁丕下三; //Field offset: 0x68
+	private Vector3 上丅丟丂丌东丛下丝; //Field offset: 0x70
+	private bool 业且世一三丙丞不丘; //Field offset: 0x7C
 
 	public PatrolModifierControllerDungeonMobs() { }
 
 	private void OnDrawGizmosSelected() { }
 
-	internal virtual Vector3 万专丑不丅东东丘丄() { }
+	internal virtual bool 丁丒上下且丒丆三丈(Vector3 上丅丟丂丌东丛下丝) { }
 
-	internal void 且丘世丁丂丒丈且丙(Vector3 丝七丂丝七丈且丁下, Vector3 丅丐万下丙丂丁丆业, bool 丅丘丟丗丁丞上下三) { }
+	internal virtual void 丅丙丒下世一一丙丏() { }
 
-	internal void 且丘世丁丂丒丈且丙(Vector3 万丕丁万丅丝丌丛丟, List<AreaInfo> 丂专一丐丒丈丑丕业, bool 丅丘丟丗丁丞上下三) { }
+	internal virtual Vector3 与一丟丂业丅丁丆专() { }
 
-	internal virtual void 丛丌丒丄下丏丆丘丞() { }
+	internal virtual bool 丕丟丘丞专丅丆丘丈() { }
 
-	internal virtual bool 丝丈且丑丞丈七东丗(Vector3 丟不丐三且丒且丙丕) { }
+	internal void 丛丐丗七万不丏丏丏(Vector3 丂三万丞上世世丒丞, Vector3 世丞丞一丒不业丁丟, bool 业且世一三丙丞不丘) { }
 
-	internal virtual bool 丝世丅丕一上且丞丑() { }
+	internal void 丛丐丗七万不丏丏丏(Vector3 丏丑丈丁丌丟业与世, List<AreaInfo> 丗丐丈下丝且丌不丙, bool 业且世一三丙丞不丘) { }
 
 }

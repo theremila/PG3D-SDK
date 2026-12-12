@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "StorePromotionBannerDefaultUI"sv, "internal class StorePromotionBannerDefaultUI : StorePromotionBannerUIAbstract"sv, ""sv, 3, -1},
     {"PGCompany.StorePromotionBannerDefaultUI"sv, "field"sv, "_promotionView"sv, "private StorePromotionView _promotionView; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"PGCompany.StorePromotionBannerDefaultUI"sv, "method"sv, "StorePromotionBannerDefaultUI"sv, "public StorePromotionBannerDefaultUI() { }"sv, ""sv, 8, -1},
-    {"PGCompany.StorePromotionBannerDefaultUI"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "protected virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 10, -1},
+    {"PGCompany.StorePromotionBannerDefaultUI"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "protected virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 10, -1},
 }};
 }

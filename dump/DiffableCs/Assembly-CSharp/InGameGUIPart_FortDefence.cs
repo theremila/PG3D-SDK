@@ -20,42 +20,42 @@ internal sealed class InGameGUIPart_FortDefence : InGameGUIPartContainer
 	private ButtonHandler _respawnNowButton; //Field offset: 0x60
 	public FortKilledByUI killedByUI; //Field offset: 0x68
 
-	internal GameObject 一丂丑丅丅丙东七丘
+	internal GameStageEvent 丁丌丞丕丟世丗丙丕
 	{
 		internal get { } //Length: 5
 	}
 
-	internal GameStageEvent 七丄业丟丑丘丑丄业
+	internal ButtonHandler 七丏丛丞下丐七且与
 	{
 		internal get { } //Length: 5
 	}
 
-	internal ButtonHandler 丆丝不且丟丟丘丄丑
+	internal GameStageEvent 不丈丟七七丟丕专丟
 	{
 		internal get { } //Length: 5
 	}
 
-	internal TopRoundInfo 万且丞丄万丆上丁丄
+	internal GameObject 丏丌丈一与丅丕丌丐
 	{
 		internal get { } //Length: 5
 	}
 
-	internal ProgressBarUI 专三七下东三丕业世
+	internal GameStageEvent 丗丅丐下业丙丂丙下
 	{
 		internal get { } //Length: 5
 	}
 
-	internal GameStageEvent 专丝丐丕丆丟丒东丆
+	internal FortDefenceGeneratorOneLineUI 世丐不丒丒世丐丟丐
 	{
 		internal get { } //Length: 5
 	}
 
-	internal GameStageEvent 丙丐世丈业七丟丐丂
+	internal TopRoundInfo 东丙丑与且丒专丄世
 	{
 		internal get { } //Length: 5
 	}
 
-	internal FortDefenceGeneratorOneLineUI 丝上世专七丈业丈且
+	internal ProgressBarUI 丝丕丟丕七丄三丛与
 	{
 		internal get { } //Length: 5
 	}
@@ -64,22 +64,22 @@ internal sealed class InGameGUIPart_FortDefence : InGameGUIPartContainer
 
 	private void Awake() { }
 
-	internal ProgressBarUI 丈丅丁一丒东不上一() { }
+	private void 一丛三东下下丘上世(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal ButtonHandler 上与丌世丗丗丈下一() { }
+	internal GameStageEvent 丄丈万一丏丆与丛丐() { }
 
-	internal GameStageEvent 上丞且东丁丗丞丅七() { }
+	internal TopRoundInfo 丈与丟七丘丙丕丏丌() { }
 
-	internal GameObject 丌丐丑丘业丞丝业与() { }
+	internal GameStageEvent 丕丅七七丌丑世专丗() { }
 
-	internal FortDefenceGeneratorOneLineUI 专专丘丐丑丐丂丙万() { }
+	internal GameStageEvent 丕东丅业丝丆东丅上() { }
 
-	internal GameStageEvent 专丝上丂一专丟业丝() { }
+	internal ProgressBarUI 丙丌丆与一丆丄不丑() { }
 
-	internal TopRoundInfo 业七丆丅丝丞丏丕万() { }
+	internal ButtonHandler 业丙丕丄一上丑丝专() { }
 
-	internal GameStageEvent 丝丏丑丌世七丂专一() { }
+	internal FortDefenceGeneratorOneLineUI 东丐三且丛丒丄丆世() { }
 
-	private void 丞丆丈下丌专丒三不(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal GameObject 丟丑七业丘与丄不且() { }
 
 }

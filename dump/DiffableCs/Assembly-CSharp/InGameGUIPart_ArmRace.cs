@@ -3,7 +3,7 @@
 public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 丒丆业丞丁丛丌与丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丅丐丟丆丕丑丌丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 丒丆业丞丁丛丌与丏(int <>1__state) { }
+		public 与丅丐丟丆丕丑丌丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -92,14 +92,14 @@ public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 	public float gunCellDistToDelete; //Field offset: 0xF0
 	[SerializeField]
 	private GameObject gunsPanel; //Field offset: 0xF8
-	private Vector3 丑七世世丝丅丟万丂; //Field offset: 0x100
+	private Vector3 一东丐丌丞七且上业; //Field offset: 0x100
 	[SerializeField]
 	private SimpleTweenePlayer myPlayerFinal; //Field offset: 0x110
-	private bool 七七不世世东丅丘世; //Field offset: 0x118
+	private bool 丞丈业丘丛丂业丏丝; //Field offset: 0x118
 	[SerializeField]
 	private SimpleTweenePlayer enemyPlayerFinal; //Field offset: 0x120
-	private bool 上丑丕三丌丑丐七世; //Field offset: 0x128
-	private AudioSource 下上且与世下丙万丘; //Field offset: 0x130
+	private bool 丒万东丞丒丘丕东七; //Field offset: 0x128
+	private AudioSource 且东丝且丁上丗丄上; //Field offset: 0x130
 	[SerializeField]
 	private AudioClip soundKill; //Field offset: 0x138
 	[SerializeField]
@@ -111,7 +111,7 @@ public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 	[SerializeField]
 	private UIGrid tweensGrid; //Field offset: 0x158
 
-	private bool 七丑且丌丐丙丝三与
+	private bool 丟七丞丞专丂丂丂丄
 	{
 		private get { } //Length: 451
 	}
@@ -126,19 +126,19 @@ public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 
 	private void Update() { }
 
-	private void 丆丞不丕且丞业不丌() { }
+	[IteratorStateMachine(typeof(与丅丐丟丆丕丑丌丝))]
+	private IEnumerator 一丘丐丑万与丁丕丈() { }
 
-	private void 与丄丄丞丕丒丒丞下(int 世与丘丛丛丐万丑与) { }
+	private void 丁丛丛丂丅丑三丒世(int 丆丙专丝丞丂丁丆丗) { }
 
-	private void 丘七不万三丌丕丟与(int 丁丒丞七下专丅且业) { }
+	private void 丄丑下丂丘丞不丌业() { }
 
-	private void 业丅丈七丟丁东丝丏() { }
+	private bool 不丄丄东一丘丁丕业() { }
 
-	private void 东丅丌七且一丂丏丌() { }
+	private void 丐丅万丞丕丛丄丘丏() { }
 
-	private bool 东下丞丑丈业丒万上() { }
+	private void 业丁下专丒万业丅专(int 上业丕丞世专三丌丌) { }
 
-	[IteratorStateMachine(typeof(丒丆业丞丁丛丌与丏))]
-	private IEnumerator 丝丈下不丁丟丞丟上() { }
+	private void 丝丅七三三丐下丝丅() { }
 
 }

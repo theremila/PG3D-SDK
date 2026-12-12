@@ -14,6 +14,6 @@ public abstract class SerializableDictionary : ISerializationCallbackReceiver
 
 	public override void OnBeforeSerialize() { }
 
-	public static T 东丘丅丂丁丛下丌丗() { }
+	public static T 丅丙业七丅与丈上与() { }
 
 }

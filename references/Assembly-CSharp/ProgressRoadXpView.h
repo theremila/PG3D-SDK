@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ProgressRoadXpView"sv, "field"sv, "xpLabel"sv, "private UILabel xpLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"ProgressRoadXpView"sv, "field"sv, "maxFillValue"sv, "private float maxFillValue; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"ProgressRoadXpView"sv, "method"sv, "ProgressRoadXpView"sv, "public ProgressRoadXpView() { }"sv, ""sv, 14, -1},
-    {"ProgressRoadXpView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(int 万丞世丞丅上丅七上) { }"sv, ""sv, 16, -1},
+    {"ProgressRoadXpView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 东专丕下丕七七且丏) { }"sv, ""sv, 16, -1},
 }};
 }

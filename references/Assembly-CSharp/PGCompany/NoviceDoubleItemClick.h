@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NoviceDoub
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "NoviceDoubleItemClick"sv, "internal class NoviceDoubleItemClick : PGBehaviour"sv, "[RequireComponent(typeof(InventoryItemView))]"sv, 4, -1},
     {"PGCompany.NoviceDoubleItemClick"sv, "field"sv, "_offerIndex"sv, "private int _offerIndex; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
-    {"PGCompany.NoviceDoubleItemClick"sv, "field"sv, "丝丄与丗丌丝丅与丈"sv, "private InventoryItemView 丝丄与丗丌丝丅与丈; //Field offset: 0x58"sv, ""sv, 8, 88},
+    {"PGCompany.NoviceDoubleItemClick"sv, "field"sv, "丟丅丟丕丙七丆丗丞"sv, "private InventoryItemView 丟丅丟丕丙七丆丗丞; //Field offset: 0x58"sv, ""sv, 8, 88},
     {"PGCompany.NoviceDoubleItemClick"sv, "method"sv, "NoviceDoubleItemClick"sv, "public NoviceDoubleItemClick() { }"sv, ""sv, 10, -1},
     {"PGCompany.NoviceDoubleItemClick"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"PGCompany.NoviceDoubleItemClick"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 14, -1},

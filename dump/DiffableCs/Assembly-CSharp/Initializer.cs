@@ -2,26 +2,26 @@
 
 public class Initializer : MonoBehaviour
 {
-	internal static List<SingularityHole> 七与丁丒世专丞丝丞; //Field offset: 0x0
-	private const int 丌东丁业丆丌丝不上; //Field offset: 0x0
-	private const int 丌上丈丒丘且丐一与; //Field offset: 0x0
-	private static NamedZoneOnMap[] 丗万丆专丄丐丗丝丏; //Field offset: 0x8
-	internal static int 丗七业丏丅一丌与丒; //Field offset: 0x10
+	internal static List<SingularityHole> 丒三东丄业丞专不世; //Field offset: 0x0
+	private const int 丏与一丝丅丟三专上; //Field offset: 0x0
+	private const int 丝丄丞丗丙业一丌业; //Field offset: 0x0
+	private static NamedZoneOnMap[] 万专丛丅丕丈丞且丕; //Field offset: 0x8
+	internal static int 丛万丘丞丟丝不丒丌; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Initializer <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x18
-	private static readonly 世丟七丐丕上专万丘<String> 丗丐丑且丐与丏世与; //Field offset: 0x20
+	private static Initializer <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x18
+	private static readonly 丅专丈万七丝下东专<String> 丁丝与七且丟丈丘业; //Field offset: 0x20
 	public AudioClip resistSound; //Field offset: 0x20
 	public Texture killstreakeAtlas; //Field offset: 0x28
 	public GameObject playerPrefab; //Field offset: 0x30
-	internal Dictionary<Collider, AreaBase> 丂丑丐丐下丐丏丘且; //Field offset: 0x38
-	private Stopwatch 上丗丌世上丝七丄丏; //Field offset: 0x40
+	internal Dictionary<Collider, AreaBase> 世丘丙一丑七世三丅; //Field offset: 0x38
+	private Stopwatch 丝丟丄万丂丁丆丘不; //Field offset: 0x40
 
-	internal static string 与上丝丁丒丅世丐丙
+	internal static string 丂丄丕丏世一丙丂丂
 	{
 		internal get { } //Length: 112
 	}
 
-	internal static Initializer 丒丘丆丒丟丕万东东
+	internal static Initializer 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -29,7 +29,7 @@ public class Initializer : MonoBehaviour
 		private set { } //Length: 110
 	}
 
-	internal static NamedZoneOnMap[] 丙世丏世业丅丏丅丒
+	internal static NamedZoneOnMap[] 业丛丑一丛丞丁且丞
 	{
 		internal get { } //Length: 238
 	}
@@ -44,26 +44,26 @@ public class Initializer : MonoBehaviour
 
 	private void Start() { }
 
-	private static string 丁丅丈丑与且世丙丆() { }
+	internal static string 一且万丆丒丙世丟一() { }
 
-	internal static string 丂丕丒丁丛上丏七东(Vector3 三三丟丝丕丝上丕专) { }
+	private static string 丂丁丕业丟丁丗丒七() { }
 
-	internal static string 三丌三万丘丅上丘丞(Vector3 三三丟丝丕丝上丕专) { }
-
-	internal static GameObject 上丂七万丈丏丘丗丑(Vector3 三三丟丝丕丝上丕专, 且丑不丐丘丕上丕丟 七丞丌丛丛丟且万丐) { }
-
-	internal static NamedZoneOnMap[] 下丂丘三丘丅丁且丌() { }
+	private static string 丄东与丝丐丝下丁丅() { }
 
 	[CompilerGenerated]
-	internal static Initializer 丑下与丕一丈丅丁丛() { }
+	internal static Initializer 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(Initializer 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(Initializer 丞丟丙丅下万丒丙七) { }
 
-	private static string 且丐丟丏七丗丐丐丈() { }
+	internal static string 丕丙下丐丘丁丟专丈(Vector3 上丁丄东专丅丂丏下) { }
 
-	internal static string 丘世丄下专业丗丕丅() { }
+	internal static NamedZoneOnMap[] 丘丙丄丏丑一丘业丛() { }
 
-	private static string 业世业丐上丈丒丘业() { }
+	internal static string 丛丅上业丑丟丅丆丅(Vector3 上丁丄东专丅丂丏下) { }
+
+	private static string 丛上不东丗丈上丅七() { }
+
+	internal static GameObject 丞丛下丌丝丒丒万七(Vector3 上丁丄东专丅丂丏下, 上丕丗丑丂丈丗丌与 不丘东丁且专七且丅) { }
 
 }

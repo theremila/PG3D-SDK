@@ -2,8 +2,8 @@
 
 public class ChatButtonSideSwapper : MonoBehaviour
 {
-	private Transform 三上丁丗丒上七丏丗; //Field offset: 0x20
-	private Vector3 东丄不丁丐东丟丑专; //Field offset: 0x28
+	private Transform 丐世上丕万丝上丐世; //Field offset: 0x20
+	private Vector3 丑一丏丗丝下下万丅; //Field offset: 0x28
 
 	public ChatButtonSideSwapper() { }
 
@@ -13,8 +13,8 @@ public class ChatButtonSideSwapper : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丌丆丗丒丆丘不且与() { }
+	private void 万与丏专上且丐丗丁() { }
 
-	private void 专丂丄上且丟与丅丞() { }
+	private void 下丌丞丙上丅丐丒与() { }
 
 }

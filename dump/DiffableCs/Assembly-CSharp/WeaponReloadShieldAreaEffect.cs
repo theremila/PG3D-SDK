@@ -3,7 +3,7 @@
 public class WeaponReloadShieldAreaEffect : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 一丂三丏丝且业一世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟上且丘下丞专世丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class WeaponReloadShieldAreaEffect : WeaponReloadEffect
 		}
 
 		[DebuggerHidden]
-		public 一丂三丏丝且业一世(int <>1__state) { }
+		public 丟上且丘下丞专世丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,14 +58,14 @@ public class WeaponReloadShieldAreaEffect : WeaponReloadEffect
 	[SerializeField]
 	private int shieldPrefabID; //Field offset: 0x50
 	[SerializeField]
-	private 丛业丙丐与且万丒万 shieldEffectType; //Field offset: 0x54
-	private Coroutine 丞丞与一丗世万专丈; //Field offset: 0x58
+	private 丝世丐丑丈丌业丗丐 shieldEffectType; //Field offset: 0x54
+	private Coroutine 丈东业世丁丅丅丅丙; //Field offset: 0x58
 
 	public WeaponReloadShieldAreaEffect() { }
 
-	[IteratorStateMachine(typeof(一丂三丏丝且业一世))]
-	private IEnumerator 七丌三丆万一丝东丕() { }
+	internal virtual void 一丞三丞丘丅丆丐丂() { }
 
-	internal virtual void 丏万丛丄丗丄与专上() { }
+	[IteratorStateMachine(typeof(丟上且丘下丞专世丆))]
+	private IEnumerator 丟且丕业与丁丕七丅() { }
 
 }

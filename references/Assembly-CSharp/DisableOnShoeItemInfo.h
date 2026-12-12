@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"DisableOnShoeItemInfo"sv, "method"sv, "DisableOnShoeItemInfo"sv, "public DisableOnShoeItemInfo() { }"sv, ""sv, 8, -1},
     {"DisableOnShoeItemInfo"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"DisableOnShoeItemInfo"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"DisableOnShoeItemInfo"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 14, -1},
+    {"DisableOnShoeItemInfo"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 14, -1},
 }};
 }

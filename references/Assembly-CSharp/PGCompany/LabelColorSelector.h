@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.LabelColorSelector"sv, "field"sv, "secondaryTextColor"sv, "private Color32 secondaryTextColor; //Field offset: 0x38"sv, "[SerializeField]"sv, 15, 56},
     {"PGCompany.LabelColorSelector"sv, "field"sv, "secondaryBackgroundColor"sv, "private Color32 secondaryBackgroundColor; //Field offset: 0x3C"sv, "[SerializeField]"sv, 17, 60},
     {"PGCompany.LabelColorSelector"sv, "method"sv, "LabelColorSelector"sv, "public LabelColorSelector() { }"sv, ""sv, 19, -1},
-    {"PGCompany.LabelColorSelector"sv, "method"sv, "丆丗与丞丝不不丅丅"sv, "internal void 丆丗与丞丝不不丅丅(int 世丟丛丏丞丈丒丅三) { }"sv, ""sv, 21, -1},
-    {"PGCompany.LabelColorSelector"sv, "method"sv, "丆丗与丞丝不不丅丅"sv, "internal void 丆丗与丞丝不不丅丅(Color32 丆丞丏丟丌与下丕丑, Color32 丟丟七三七下且上丏) { }"sv, ""sv, 23, -1},
+    {"PGCompany.LabelColorSelector"sv, "method"sv, "一世专丁与丌丟丆三"sv, "internal void 一世专丁与丌丟丆三(int 丐丄东丆丟丆丛不丘) { }"sv, ""sv, 21, -1},
+    {"PGCompany.LabelColorSelector"sv, "method"sv, "一世专丁与丌丟丆三"sv, "internal void 一世专丁与丌丟丆三(Color32 丘丕丘七丅东与不丐, Color32 且丝一丕三七丕下丅) { }"sv, ""sv, 23, -1},
 }};
 }

@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/CardRouletteCollecte
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "CardRouletteCollectedRewardsView"sv, "internal sealed class CardRouletteCollectedRewardsView : PGBehaviour"sv, ""sv, 3, -1},
     {"CardRouletteCollectedRewardsView"sv, "field"sv, "rewardListView"sv, "private CardRouletteRewardViewList rewardListView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"CardRouletteCollectedRewardsView"sv, "field"sv, "丙丆丛东三丏丗丐三"sv, "private 七丌丙七丘世丝丗丛 丙丆丛东三丏丗丐三; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"CardRouletteCollectedRewardsView"sv, "property"sv, "三丁万不丞丄丆上丛"sv, "internal 七丌丙七丘世丝丗丛 三丁万不丞丄丆上丛"sv, ""sv, 9, -1},
-    {"CardRouletteCollectedRewardsView.三丁万不丞丄丆上丛"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"CardRouletteCollectedRewardsView"sv, "field"sv, "世丛上丛丙丝丛上丙"sv, "private 业丗丙丝丛丐七丕丌 世丛上丛丙丝丛上丙; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"CardRouletteCollectedRewardsView"sv, "property"sv, "丏且丏丟丝丟万一丆"sv, "internal 业丗丙丝丛丐七丕丌 丏且丏丟丝丟万一丆"sv, ""sv, 9, -1},
+    {"CardRouletteCollectedRewardsView.丏且丏丟丝丟万一丆"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
     {"CardRouletteCollectedRewardsView"sv, "method"sv, "CardRouletteCollectedRewardsView"sv, "public CardRouletteCollectedRewardsView() { }"sv, ""sv, 14, -1},
-    {"CardRouletteCollectedRewardsView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 16, -1},
-    {"CardRouletteCollectedRewardsView"sv, "method"sv, "丌一与丕丈七丂丝东"sv, "internal 七丌丙七丘世丝丗丛 丌一与丕丈七丂丝东() { }"sv, ""sv, 18, -1},
-    {"CardRouletteCollectedRewardsView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(七丌丙七丘世丝丗丛 丏丆一丌专丁丙东丞) { }"sv, ""sv, 20, -1},
+    {"CardRouletteCollectedRewardsView"sv, "method"sv, "丐业不丙上丒丕丙丕"sv, "internal 业丗丙丝丛丐七丕丌 丐业不丙上丒丕丙丕() { }"sv, ""sv, 16, -1},
+    {"CardRouletteCollectedRewardsView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
+    {"CardRouletteCollectedRewardsView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(业丗丙丝丛丐七丕丌 丑且丁世丙下七丏丝) { }"sv, ""sv, 20, -1},
 }};
 }

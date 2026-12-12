@@ -8,7 +8,7 @@ public class SimpleTweenScale : SimpleTween
 	[HideInInspector]
 	public Vector3 initial; //Field offset: 0x70
 
-	public Transform 上丟丐且丛丕不丁东
+	public Transform 丙丒丒丗与万且万丌
 	{
 		 get { } //Length: 124
 	}
@@ -19,12 +19,12 @@ public class SimpleTweenScale : SimpleTween
 
 	public virtual void GetInitial() { }
 
-	public void PlayCustom(Vector3 七丆业专丒丌丌丏丄, Vector3 丄丗丈万丆丅丅丏不) { }
+	public void PlayCustom(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且) { }
 
-	public void PlayCustom(Vector3 七丆业专丒丌丌丏丄, Vector3 丄丗丈万丆丅丅丏不, float 上丆丗丙丐丘丅丄丈, AnimationCurve 丈业专与丐丙专丑三 = null) { }
+	public void PlayCustom(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗, AnimationCurve 丈三丗万不丙丙一丝 = null) { }
 
 	public virtual void SetInitial() { }
 
-	protected virtual void 丌丅丆丘万丈七丞三(float 丞丟丟上七丗不下丐) { }
+	protected virtual void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }
 
 }

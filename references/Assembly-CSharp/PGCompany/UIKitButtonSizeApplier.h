@@ -22,12 +22,12 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"PGCompany.UIKitButtonSizeApplier"sv, "field"sv, "sizes"sv, "public UIKitButtonSizeSettings[] sizes; //Field offset: 0x60"sv, ""sv, 15, 96},
     {"PGCompany.UIKitButtonSizeApplier"sv, "field"sv, "settings"sv, "public UIKitButtonSizeSettings settings; //Field offset: 0x68"sv, ""sv, 16, 104},
     {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "UIKitButtonSizeApplier"sv, "public UIKitButtonSizeApplier() { }"sv, ""sv, 18, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "Apply"sv, "public void Apply(UIKitButtonSizeSettings 丆专丆七丛丁丆万丂) { }"sv, ""sv, 20, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "Apply"sv, "public void Apply(UIKitButtonSizeSettings 且丗丑丁万不不丐上) { }"sv, ""sv, 20, -1},
     {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "Relayout"sv, "public void Relayout() { }"sv, ""sv, 24, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "SetSize"sv, "public void SetSize(int 丏丛七专三丕丆世一) { }"sv, ""sv, 26, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "丄下丟丑世丛丘与丞"sv, "internal bool 丄下丟丑世丛丘与丞(UILabel 下丑丞丛丛丏世丐丆) { }"sv, ""sv, 28, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "丄下丟丑世丛丘与丞"sv, "internal static bool 丄下丟丑世丛丘与丞(UILabel 下丑丞丛丛丏世丐丆, int 丕丏三与丑丞丝一下, int 三丄丏丏丙世丑丆丈, float 专与丛七丈与丌不丘) { }"sv, ""sv, 30, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "专丆且且丅丒丗不东"sv, "internal static bool 专丆且且丅丒丗不东(GameObject 不丌丕三丛丘万丙丐, UILabel 下丑丞丛丛丏世丐丆) { }"sv, ""sv, 32, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "SetSize"sv, "public void SetSize(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 26, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "不下丒丐上丄丙万丁"sv, "internal static bool 不下丒丐上丄丙万丁(GameObject 丑丑东且上不丅丛丙, UILabel 上世业且丁丝且丆丘) { }"sv, ""sv, 28, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "丐与一丐一世丌丅丈"sv, "internal bool 丐与一丐一世丌丅丈(UILabel 上世业且丁丝且丆丘) { }"sv, ""sv, 30, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "丐与一丐一世丌丅丈"sv, "internal static bool 丐与一丐一世丌丅丈(UILabel 上世业且丁丝且丆丘, int 丏丆东丁东丗下丆七, int 丙丑丘丌专丆丞丛丌, float 且丂丛且丟一万丑丄) { }"sv, ""sv, 32, -1},
 }};
 }

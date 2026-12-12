@@ -4,7 +4,7 @@ internal class HelicopterRotorDeadCollider : DeadCollider
 {
 	public HelicopterEngine engine; //Field offset: 0x28
 
-	internal bool 丁上万丕丘七丄丝丕
+	internal bool 三丑丞丟万东丛丝丞
 	{
 		internal get { } //Length: 98
 	}
@@ -13,6 +13,6 @@ internal class HelicopterRotorDeadCollider : DeadCollider
 
 	protected virtual void Awake() { }
 
-	internal bool 与丐世三丗丘丙丙丈() { }
+	internal bool 丂丞且丞专丅丄丁丛() { }
 
 }

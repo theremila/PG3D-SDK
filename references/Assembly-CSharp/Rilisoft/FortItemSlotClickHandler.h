@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.FortItemSlotClickHandler.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Func<Collider, Boolean> <>9__2_0; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"Rilisoft.FortItemSlotClickHandler.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"Rilisoft.FortItemSlotClickHandler.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"Rilisoft.FortItemSlotClickHandler.<>c"sv, "method"sv, "丗东丂丕丐丘一丘丌"sv, "internal bool 丗东丂丕丐丘一丘丌(Collider c) { }"sv, ""sv, 16, -1},
-    {"Rilisoft.FortItemSlotClickHandler"sv, "field"sv, "itemSlot"sv, "private 三丆丑与世丐丞丏丆 itemSlot; //Field offset: 0x20"sv, "[SerializeField]"sv, 21, 32},
+    {"Rilisoft.FortItemSlotClickHandler.<>c"sv, "method"sv, "七丆丆三不丏丌三下"sv, "internal bool 七丆丆三不丏丌三下(Collider c) { }"sv, ""sv, 16, -1},
+    {"Rilisoft.FortItemSlotClickHandler"sv, "field"sv, "itemSlot"sv, "private 丏一七丁丞丈丈丞业 itemSlot; //Field offset: 0x20"sv, "[SerializeField]"sv, 21, 32},
     {"Rilisoft.FortItemSlotClickHandler"sv, "method"sv, "FortItemSlotClickHandler"sv, "public FortItemSlotClickHandler() { }"sv, ""sv, 23, -1},
     {"Rilisoft.FortItemSlotClickHandler"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 25, -1},
     {"Rilisoft.FortItemSlotClickHandler"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 27, -1},
-    {"Rilisoft.FortItemSlotClickHandler"sv, "method"sv, "一不丏丏丅丟世三丕"sv, "private void 一不丏丏丅丟世三丕() { }"sv, ""sv, 29, -1},
+    {"Rilisoft.FortItemSlotClickHandler"sv, "method"sv, "丙丈世丞不丝一东丛"sv, "private void 丙丈世丞不丝一东丛() { }"sv, ""sv, 29, -1},
 }};
 }

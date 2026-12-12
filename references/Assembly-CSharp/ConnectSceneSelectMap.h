@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ConnectSceneSelectMap.cs"sv;
 inline constexpr std::array<Declaration, 38> declarations{{
     {""sv, "class"sv, "ConnectSceneSelectMap"sv, "public class ConnectSceneSelectMap : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ConnectSceneSelectMap"sv, "field"sv, "丑丝丈下下下丁丗丒"sv, "private static ConnectSceneSelectMap 丑丝丈下下下丁丗丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ConnectSceneSelectMap"sv, "field"sv, "丛丗丝丌丒专丘丏丂"sv, "private static ConnectSceneSelectMap 丛丗丝丌丒专丘丏丂; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ConnectSceneSelectMap"sv, "field"sv, "customButtonsGrid"sv, "public UIGrid customButtonsGrid; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"ConnectSceneSelectMap"sv, "field"sv, "customButtonsContainer"sv, "public GameObject customButtonsContainer; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"ConnectSceneSelectMap"sv, "field"sv, "mapPreviewTexture"sv, "public GameObject mapPreviewTexture; //Field offset: 0x30"sv, ""sv, 8, 48},
@@ -39,12 +39,12 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"ConnectSceneSelectMap"sv, "field"sv, "FreePlayMapPanel"sv, "public SelectMapPanel FreePlayMapPanel; //Field offset: 0xF0"sv, ""sv, 32, 240},
     {"ConnectSceneSelectMap"sv, "field"sv, "ArmRaceMapPanel"sv, "public SelectMapPanel ArmRaceMapPanel; //Field offset: 0xF8"sv, ""sv, 33, 248},
     {"ConnectSceneSelectMap"sv, "field"sv, "armRaceContainer"sv, "public GameObject armRaceContainer; //Field offset: 0x100"sv, ""sv, 34, 256},
-    {"ConnectSceneSelectMap"sv, "property"sv, "丒丘丆丒丟丕万东东"sv, "internal static ConnectSceneSelectMap 丒丘丆丒丟丕万东东"sv, ""sv, 36, -1},
-    {"ConnectSceneSelectMap.丒丘丆丒丟丕万东东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 813"sv, ""sv, 38, -1},
+    {"ConnectSceneSelectMap"sv, "property"sv, "丑一三丏不丞上丅万"sv, "internal static ConnectSceneSelectMap 丑一三丏不丞上丅万"sv, ""sv, 36, -1},
+    {"ConnectSceneSelectMap.丑一三丏不丞上丅万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 813"sv, ""sv, 38, -1},
     {"ConnectSceneSelectMap"sv, "method"sv, "ConnectSceneSelectMap"sv, "public ConnectSceneSelectMap() { }"sv, ""sv, 41, -1},
-    {"ConnectSceneSelectMap"sv, "method"sv, "GetMapCell"sv, "public Transform GetMapCell(int 且丌丝丄万且丂万且) { }"sv, ""sv, 43, -1},
+    {"ConnectSceneSelectMap"sv, "method"sv, "GetMapCell"sv, "public Transform GetMapCell(int 丗业丙三专三丘丐丁) { }"sv, ""sv, 43, -1},
     {"ConnectSceneSelectMap"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 45, -1},
-    {"ConnectSceneSelectMap"sv, "method"sv, "SetWideBg"sv, "public void SetWideBg(bool 丈丞丗丞丞丂世丆丒) { }"sv, ""sv, 47, -1},
-    {"ConnectSceneSelectMap"sv, "method"sv, "丑下与丕一丈丅丁丛"sv, "internal static ConnectSceneSelectMap 丑下与丕一丈丅丁丛() { }"sv, ""sv, 49, -1},
+    {"ConnectSceneSelectMap"sv, "method"sv, "SetWideBg"sv, "public void SetWideBg(bool 丛丟丆丅丆丞丟丗丁) { }"sv, ""sv, 47, -1},
+    {"ConnectSceneSelectMap"sv, "method"sv, "丌丗丆丌不丑丝世下"sv, "internal static ConnectSceneSelectMap 丌丗丆丌不丑丝世下() { }"sv, ""sv, 49, -1},
 }};
 }

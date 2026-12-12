@@ -5,6 +5,6 @@ internal class NewTaskInTaskbookGuiNotification : GuiNotification
 
 	public NewTaskInTaskbookGuiNotification() { }
 
-	internal void 丙一丈丞上万丑业丝(丂丟丟一七丄丌且丘 一专丂丏丝丞与不丐) { }
+	internal void 世丅专与且万丌丗七(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐) { }
 
 }

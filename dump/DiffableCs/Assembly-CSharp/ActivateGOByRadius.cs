@@ -3,7 +3,7 @@
 internal class ActivateGOByRadius : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝不与丝一丁丐上与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丕与丕丂万丑不丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class ActivateGOByRadius : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝不与丝一丁丐上与(int <>1__state) { }
+		public 丁丕与丕丂万丑不丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,17 +46,17 @@ internal class ActivateGOByRadius : MonoBehaviour
 	[Header("НЕ ПОДКИДЫВАТЬ ОБЬЕКТ НА КОТОРОМ ВИСИТ СКРИПТ")]
 	[SerializeField]
 	private List<GameObject> _listGO; //Field offset: 0x28
-	private bool 丑上丈丆丑丝丑万丁; //Field offset: 0x30
+	private bool 丝丛三且万丈一丙丂; //Field offset: 0x30
 
 	public ActivateGOByRadius() { }
 
 	private void Start() { }
 
-	private void 丈丐丁丝万丆丙专丕(bool 丘丄丌丂丒与丟万下) { }
+	private void 丄丂东丁丙丑丞上丛(bool 丄三与丕丄且丑丐专) { }
 
-	private bool 下丑丕东丄丟上丐专() { }
+	[IteratorStateMachine(typeof(丁丕与丕丂万丑不丁))]
+	private IEnumerator 丌专世下丄且一丏万() { }
 
-	[IteratorStateMachine(typeof(丝不与丝一丁丐上与))]
-	private IEnumerator 东且七三专丕丕丄业() { }
+	private bool 东丐东上三丝下万丈() { }
 
 }

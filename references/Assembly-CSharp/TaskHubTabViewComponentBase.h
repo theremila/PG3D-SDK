@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TaskHubTabViewComponentBase.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TaskHubTabViewComponentBase"sv, "internal class TaskHubTabViewComponentBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"TaskHubTabViewComponentBase"sv, "field"sv, "丐丛上丂丑丑丙丈且"sv, "internal TaskHubTabViewBase 丐丛上丂丑丑丙丈且; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"TaskHubTabViewComponentBase"sv, "field"sv, "丒上不丒丂丟丕丁下"sv, "protected 丗丅丐下专丗丂世丗 丒上不丒丂丟丕丁下; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"TaskHubTabViewComponentBase"sv, "property"sv, "不丛三丈专上专丒丟"sv, "internal 丗丅丐下专丗丂世丗 不丛三丈专上专丒丟"sv, ""sv, 8, -1},
-    {"TaskHubTabViewComponentBase.不丛三丈专上专丒丟"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"TaskHubTabViewComponentBase"sv, "field"sv, "与丂七丟丘丐丐上丘"sv, "internal TaskHubTabViewBase 与丂七丟丘丐丐上丘; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TaskHubTabViewComponentBase"sv, "field"sv, "且丟丐万丑丐丐丈丌"sv, "protected 不丏丈丈丛专丏三丒 且丟丐万丑丐丐丈丌; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"TaskHubTabViewComponentBase"sv, "property"sv, "不东丑东专丗三丂丕"sv, "internal 不丏丈丈丛专丏三丒 不东丑东专丗三丂丕"sv, ""sv, 8, -1},
+    {"TaskHubTabViewComponentBase.不东丑东专丗三丂丕"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
     {"TaskHubTabViewComponentBase"sv, "method"sv, "TaskHubTabViewComponentBase"sv, "public TaskHubTabViewComponentBase() { }"sv, ""sv, 13, -1},
-    {"TaskHubTabViewComponentBase"sv, "method"sv, "丐与丏与东丗下丏丏"sv, "internal 丗丅丐下专丗丂世丗 丐与丏与东丗下丏丏() { }"sv, ""sv, 15, -1},
-    {"TaskHubTabViewComponentBase"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal override void 丙一丈丞上万丑业丝(丗丅丐下专丗丂世丗 丌丏不丛丗丕丆丁丁) { }"sv, ""sv, 17, -1},
+    {"TaskHubTabViewComponentBase"sv, "method"sv, "丌丂三与丅不下丁丞"sv, "internal 不丏丈丈丛专丏三丒 丌丂三与丅不下丁丞() { }"sv, ""sv, 15, -1},
+    {"TaskHubTabViewComponentBase"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal override void 世丅专与且万丌丗七(不丏丈丈丛专丏三丒 万万丁丝丄丕不且一) { }"sv, ""sv, 17, -1},
 }};
 }

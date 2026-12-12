@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/WeaponSkinT
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "WeaponSkinTexture"sv, "public class WeaponSkinTexture"sv, ""sv, 3, -1},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "_texture"sv, "private Texture2D _texture; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "Raw"sv, "public string Raw; //Field offset: 0x18"sv, "[丂丘世丗丙不丌丂丘]"sv, 7, 24},
+    {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "Raw"sv, "public string Raw; //Field offset: 0x18"sv, "[万丌丙世一丙业丅东]"sv, 7, 24},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "W"sv, "public int W; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "H"sv, "public int H; //Field offset: 0x24"sv, ""sv, 9, 36},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "FilterMode"sv, "public FilterMode FilterMode; //Field offset: 0x28"sv, ""sv, 10, 40},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "ShaderPropertyName"sv, "public string ShaderPropertyName; //Field offset: 0x38"sv, ""sv, 12, 56},
     {"Rilisoft.WeaponSkinTexture"sv, "property"sv, "Texture"sv, "public Texture2D Texture"sv, ""sv, 14, -1},
     {"Rilisoft.WeaponSkinTexture.Texture"sv, "accessor"sv, "get"sv, "get { } //Length: 312"sv, ""sv, 16, -1},
-    {"Rilisoft.WeaponSkinTexture"sv, "method"sv, "WeaponSkinTexture"sv, "public WeaponSkinTexture(string 丛丁且不丏丑七丛丁, int 三丝丏万丒丆丙丟丙, int 丞丟丂世丑业丝丅上, String[] 丁丏丈三丌丆专万东 = null) { }"sv, ""sv, 19, -1},
+    {"Rilisoft.WeaponSkinTexture"sv, "method"sv, "WeaponSkinTexture"sv, "public WeaponSkinTexture(string 丁丅七专东上丗丁与, int 丘丒业丂丙丆丒丂丝, int 专业一丐丈丂且丛丅, String[] 东丒东丄丞丛丌东丈 = null) { }"sv, ""sv, 19, -1},
     {"Rilisoft.WeaponSkinTexture"sv, "method"sv, "get_Texture"sv, "public Texture2D get_Texture() { }"sv, ""sv, 21, -1},
 }};
 }

@@ -2,13 +2,7 @@
 
 public class PlaceableItemSettings
 {
-	internal enum 丈丟东丄丒丛与丁丑 : int
-	{
-		GameObject = 0,
-		Material = 1,
-	}
-
-	internal enum 丒丁与丏丗世丐丁东 : int
+	internal enum 不丂丕七丁一丐丘丘 : int
 	{
 		None = 0,
 		ClanFort_Defence = 1,
@@ -19,6 +13,12 @@ public class PlaceableItemSettings
 		ClanTank_Turret = 6,
 		ClanTank_Gadget = 7,
 		ClanTank_Decoration = 8,
+	}
+
+	internal enum 与东丗丘丟业万不三 : int
+	{
+		GameObject = 0,
+		Material = 1,
 	}
 
 	private const string CATEGORY_NAME_DECORATION; //Field offset: 0x0
@@ -36,13 +36,13 @@ public class PlaceableItemSettings
 	[JsonProperty("dk")]
 	public string descriptionLocalizationKey; //Field offset: 0x38
 	[JsonProperty("tp")]
-	public 丒丁与丏丗世丐丁东 itemType; //Field offset: 0x40
+	public 不丂丕七丁一丐丘丘 itemType; //Field offset: 0x40
 	[JsonProperty("cs")]
 	public SquareFieldCellSize cellSize; //Field offset: 0x44
 	[JsonProperty("ip")]
-	public List<丈东万丌与与一丞业> infoProreties; //Field offset: 0x48
+	public List<世一且专丒丑丌丒与> infoProreties; //Field offset: 0x48
 	[JsonProperty("se")]
-	public List<不上丗丞七丟丛万丄> inShopEffects; //Field offset: 0x50
+	public List<丑不七丐万三业七丟> inShopEffects; //Field offset: 0x50
 	[JsonProperty("n")]
 	public string name; //Field offset: 0x58
 	public PlaceableItemSettingsSO so; //Field offset: 0x60
@@ -51,14 +51,14 @@ public class PlaceableItemSettings
 	[JsonProperty("mf")]
 	public bool moveableInFortField; //Field offset: 0x69
 	[JsonProperty("ut")]
-	public 丈丟东丄丒丛与丁丑 uploadItemType; //Field offset: 0x6C
+	public 与东丗丘丟业万不三 uploadItemType; //Field offset: 0x6C
 	[JsonProperty("un")]
 	public List<String> uploadItemNames; //Field offset: 0x70
 	[JsonIgnore]
 	private Nullable<Boolean> _isUnknown; //Field offset: 0x78
 
 	[JsonIgnore]
-	private 万不丞业丙丙业丛且 _buildingSettings
+	private 一七丝业丈一丟丆丁 _buildingSettings
 	{
 		private get { } //Length: 46
 	}
@@ -88,7 +88,7 @@ public class PlaceableItemSettings
 	}
 
 	[JsonIgnore]
-	internal 丛专丛丐丒丝丛三一 ClanDivision
+	internal 与丟专丟丑丘丂上丆 ClanDivision
 	{
 		internal get { } //Length: 104
 	}
@@ -236,7 +236,7 @@ public class PlaceableItemSettings
 		 get { } //Length: 36
 	}
 
-	internal 七丈丂专丐丒丄专东 PurchasePrice
+	internal 丘丒七万丁丅下且丆 PurchasePrice
 	{
 		internal get { } //Length: 513
 	}
@@ -254,7 +254,7 @@ public class PlaceableItemSettings
 	}
 
 	[JsonIgnore]
-	internal 丁丕三丟业丟七专不 RewardPoints
+	internal 丑丑丗丂丝丗丕三专 RewardPoints
 	{
 		internal get { } //Length: 30
 	}
@@ -302,7 +302,7 @@ public class PlaceableItemSettings
 	}
 
 	[JsonIgnore]
-	internal 丁丕三丟业丟七专不 UpgradeCards
+	internal 丑丑丗丂丝丗丕三专 UpgradeCards
 	{
 		internal get { } //Length: 30
 	}
@@ -315,7 +315,7 @@ public class PlaceableItemSettings
 
 	public PlaceableItemSettings() { }
 
-	private 万不丞业丙丙业丛且 get__buildingSettings() { }
+	private 一七丝业丈一丟丆丁 get__buildingSettings() { }
 
 	private PlaceableItemProperties get__properties() { }
 
@@ -325,7 +325,7 @@ public class PlaceableItemSettings
 
 	public string get_CategoryName() { }
 
-	internal 丛专丛丐丒丝丛三一 get_ClanDivision() { }
+	internal 与丟专丟丑丘丂上丆 get_ClanDivision() { }
 
 	internal float get_Cooldown() { }
 
@@ -377,13 +377,13 @@ public class PlaceableItemSettings
 
 	public int get_Power() { }
 
-	internal 七丈丂专丐丒丄专东 get_PurchasePrice() { }
+	internal 丘丒七万丁丅下且丆 get_PurchasePrice() { }
 
 	internal float get_Radius() { }
 
 	public bool get_Removable() { }
 
-	internal 丁丕三丟业丟七专不 get_RewardPoints() { }
+	internal 丑丑丗丂丝丗丕三专 get_RewardPoints() { }
 
 	internal float get_SortingWeight() { }
 
@@ -399,30 +399,30 @@ public class PlaceableItemSettings
 
 	internal int get_Upgrade() { }
 
-	internal 丁丕三丟业丟七专不 get_UpgradeCards() { }
+	internal 丑丑丗丂丝丗丕三专 get_UpgradeCards() { }
 
 	internal int get_UpgradeTime() { }
 
-	public void set_Id(string 丞丟丟上七丗不下丐) { }
+	public void set_Id(string 丞丟丙丅下万丒丙七) { }
 
-	internal 丅三业与专万丌丒专 一世丛业丙丄丄世上() { }
+	internal 丕丅丒丄世七丂丅丕 七丘下七丗七丝丘丑() { }
 
-	public string 丁与下丙丗与丌丐丗() { }
+	public string 下上丞万丕七丘业丆() { }
 
-	public Texture 丄丕丑丏东丞丘东丞() { }
+	public Texture 丌丆丐丟丐世专专丅() { }
 
-	internal 丅三业与专万丌丒专 丌丝世丝三丆万丈丞() { }
+	public string 丐丁业丕丄丏三丈丆() { }
 
-	public int 与丂丕丛且下丂丟不(int 不丄上万丝丒丗丁丁) { }
+	internal 三不丌丅且丅丁且七 丑丁丅丌丗丏上三业() { }
 
-	internal 丅三业与专万丌丒专 丐专丑丛与丝业丄丑() { }
+	public int 世丄与七且丗丌万业(int 业丑世丆丐丗丄丒丑) { }
 
-	public string 丕丞万且万万世丒丘() { }
+	internal int 业三上丅万三丑七下(int 丑丛丂丁丂丕丙且丌) { }
 
-	internal 丄丙丆丅丐丄丛丛上 丘丐丘丏丞丕丙丁三() { }
+	internal 三不丌丅且丅丁且七 业丘丌不丈专业业丕() { }
 
-	public int 东丆丁丁丟万丌丆东() { }
+	public int 业丟丂丘上丆丏丐丂() { }
 
-	internal int 丞丟丂下丐丞不丝下(int 七丈且一下丐且东丂) { }
+	internal 三不丌丅且丅丁且七 丞丏丙丐丐丌且世东() { }
 
 }

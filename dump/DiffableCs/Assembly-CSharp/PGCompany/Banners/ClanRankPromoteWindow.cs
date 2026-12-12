@@ -3,18 +3,7 @@ namespace PGCompany.Banners;
 internal class ClanRankPromoteWindow : BannerWindow
 {
 	[CompilerGenerated]
-	private sealed class 丅与且三丏业上不东
-	{
-		public List<Int32> availableWarVersions; //Field offset: 0x10
-
-		public 丅与且三丏业上不东() { }
-
-		internal bool 丐不世丂丞丟丞丙丗(一丌万专且丌下丕丅 data) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丟上业丁与丄七七业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丂下丒丅下丘丝丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +25,7 @@ internal class ClanRankPromoteWindow : BannerWindow
 		}
 
 		[DebuggerHidden]
-		public 丟上业丁与丄七七业(int <>1__state) { }
+		public 丑丂下丒丅下丘丝丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,11 +44,22 @@ internal class ClanRankPromoteWindow : BannerWindow
 	}
 
 	[CompilerGenerated]
-	private static bool <下丌丕丙与世丙丌丙>k__BackingField; //Field offset: 0x0
+	private sealed class 业丆丆丞丄丅丘丈与
+	{
+		public List<Int32> availableWarVersions; //Field offset: 0x10
+
+		public 业丆丆丞丄丅丘丈与() { }
+
+		internal bool 丅丐丁丐与丞丞万丙(丂丈三丕丙专丁世丟 data) { }
+
+	}
+
 	[CompilerGenerated]
-	private static bool <业且业丞丌丝丑丐丟>k__BackingField; //Field offset: 0x1
-	private static 世丙上三丌且世下丒 丘丐丗丄不一丞业丏; //Field offset: 0x4
-	private static bool 下丕丐丟丈丕东丘上; //Field offset: 0x14
+	private static bool <业丙丘业丅专专东丈>k__BackingField; //Field offset: 0x0
+	[CompilerGenerated]
+	private static bool <丑丒丗一上与七丙丁>k__BackingField; //Field offset: 0x1
+	private static 上丞丆上且丏下丙丈 丅一万丙丄东丂且丞; //Field offset: 0x4
+	private static bool 世丕三丁万一丑丄世; //Field offset: 0x14
 	[Header("Main")]
 	[SerializeField]
 	private Animator animator; //Field offset: 0x1A0
@@ -88,17 +88,17 @@ internal class ClanRankPromoteWindow : BannerWindow
 	private UISprite newRankSprite; //Field offset: 0x1F8
 	[SerializeField]
 	private UILabel newRankLabel; //Field offset: 0x200
-	private string 上丑不专一七丏世丞; //Field offset: 0x208
-	private string 七不丙丂一丒丐丘专; //Field offset: 0x210
-	private float 丟专且丂业丆丅业丟; //Field offset: 0x218
-	private float 丗丑丂下丐丂丛业上; //Field offset: 0x21C
-	private float 丄业丛万世下丒丏丑; //Field offset: 0x220
-	private ClanRankScrollElementView[] 丑万丁丛丏且丑丑丌; //Field offset: 0x228
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x230
-	private bool 丌丕丝丄丒丈丆下丛; //Field offset: 0x238
-	private bool 丒万丂丁丈一丅业与; //Field offset: 0x239
+	private string 一上丕丒且专丌专下; //Field offset: 0x208
+	private string 业丄上上丅丛与丆丈; //Field offset: 0x210
+	private float 专丈丙丆丈且丕东七; //Field offset: 0x218
+	private float 丆丆丌不丆丌丛七且; //Field offset: 0x21C
+	private float 丒丞丕且丏东丑丐丙; //Field offset: 0x220
+	private ClanRankScrollElementView[] 丈与丟丕上丞丌丂丆; //Field offset: 0x228
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x230
+	private bool 上丈世丙丕三丁不丏; //Field offset: 0x238
+	private bool 丞丛且东丏丐东丝一; //Field offset: 0x239
 
-	internal static bool 世丆丅专上丄业丅丝
+	internal static bool 丈丅丕专万丞丝丅世
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -106,7 +106,7 @@ internal class ClanRankPromoteWindow : BannerWindow
 		internal set { } //Length: 59
 	}
 
-	internal static bool 丘专丂丛专丑业一丟
+	internal static bool 三丌上丆丁丑丁丟丗
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -120,7 +120,7 @@ internal class ClanRankPromoteWindow : BannerWindow
 
 	public virtual void HideSelf() { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	public void OnBackListTaskClicked() { }
 
@@ -136,34 +136,34 @@ internal class ClanRankPromoteWindow : BannerWindow
 
 	public void U_Hide() { }
 
-	private void 丁丂丞丛丛丅与且丟(bool 不丄一东丌丒丟丝不) { }
-
-	private Transform 丂丛一丛七三万下且() { }
+	internal static void 丂世丞丕世东丑丙丄(上丞丆上且丏下丙丈 专丟东丆业七丙丂丞) { }
 
 	[CompilerGenerated]
-	private void 丅与专万下丆三业丑() { }
-
-	private void 不且业丟丄与上丒与() { }
+	private void 三丗丛丝丝丕丗丐丞() { }
 
 	[CompilerGenerated]
-	internal static void 不丟丅丂万万丈丏世(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丌业万丕业专丒一丌(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static bool 与三三业丑上丏丁丛() { }
+	internal static bool 与丕丞丁与下丘下丁() { }
+
+	private void 丏且丛丘丐专丒丟三(bool 世丟三丘丑丛丑丆丂) { }
+
+	[IteratorStateMachine(typeof(丑丂下丒丅下丘丝丈))]
+	private IEnumerator 丒丘业上丐万丛丈丁(Transform 上世业且丁丝且丆丘, float 丝三丘丂丛丙专丛丏, bool 七且丞丂丁丑丙丝丘 = false) { }
+
+	private void 世丄丘三丛且丅丞丁() { }
 
 	[CompilerGenerated]
-	internal static bool 丏丐不丝丄与专丞丕() { }
+	internal static void 世业丙不丕丆三七丏(bool 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丑丒丌丄丙丈丑丒丐(世丙上三丌且世下丒 丟丅世丗业丅丏丑丛) { }
+	private Transform 丙丛丙丁丐丄三东不() { }
+
+	private void 丙东下丕且丌丒丆丙() { }
+
+	private void 丝三丗上丌丆丑丌丒() { }
 
 	[CompilerGenerated]
-	internal static void 专万专专七上下丐世(bool 丞丟丟上七丗不下丐) { }
-
-	private void 专上丌丙丗丗上专丁() { }
-
-	[IteratorStateMachine(typeof(丟上业丁与丄七七业))]
-	private IEnumerator 世丁业且丛丂丂丌丏(Transform 下丑丞丛丛丏世丐丆, float 丘三丘万丐与丐丂丗, bool 万丑丘丂与丄丝丐丛 = false) { }
-
-	private void 丙丘丏丟与丛上丗丁() { }
+	internal static bool 丝丑丒与丗万丘丟三() { }
 
 }

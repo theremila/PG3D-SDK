@@ -11,6 +11,6 @@ internal sealed class FortFieldObjectMover : PGBehaviour
 
 	private void Update() { }
 
-	private void 且丗业七丒专万一专() { }
+	private void 上丄丘丂万丞丝下丒() { }
 
 }

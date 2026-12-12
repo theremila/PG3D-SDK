@@ -3,7 +3,7 @@
 public class BrightnessController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛一丗且丙丂三上丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丂丞丒丏业丝与丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class BrightnessController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛一丗且丙丂三上丑(int <>1__state) { }
+		public 三丂丞丒丏业丝与丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,18 +43,18 @@ public class BrightnessController : PGBehaviour
 	public static BrightnessController Instance; //Field offset: 0x0
 	[SerializeField]
 	private Material fullscreenQuadMat; //Field offset: 0x50
-	private CommandBuffer 丁七丕丝丄丝丝下三; //Field offset: 0x58
-	private float 丅世丛与业万与世丝; //Field offset: 0x60
+	private CommandBuffer 丕专且丅丄万一丗专; //Field offset: 0x58
+	private float 三丆丅丞丐丗七丂业; //Field offset: 0x60
 
 	public BrightnessController() { }
 
 	private void Awake() { }
 
-	public void SetBrightness(float 丘丑东丛丒丘丗东丘) { }
+	public void SetBrightness(float 丆丟丌不丐丁丌业丗) { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丛一丗且丙丂三上丑))]
-	private IEnumerator 丂丒丆丝一专且丕丄() { }
+	[IteratorStateMachine(typeof(三丂丞丒丏业丝与丅))]
+	private IEnumerator 世专东丏丂万丌丂业() { }
 
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"StopButtonClicking"sv, "method"sv, "StopButtonClicking"sv, "public StopButtonClicking() { }"sv, ""sv, 6, -1},
     {"StopButtonClicking"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 8, -1},
     {"StopButtonClicking"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 10, -1},
-    {"StopButtonClicking"sv, "method"sv, "丝丏丑与丘丂丐下丑"sv, "private void 丝丏丑与丘丂丐下丑() { }"sv, ""sv, 12, -1},
+    {"StopButtonClicking"sv, "method"sv, "丟下丅专丛丟三丂不"sv, "private void 丟下丅专丛丟三丂不() { }"sv, ""sv, 12, -1},
 }};
 }

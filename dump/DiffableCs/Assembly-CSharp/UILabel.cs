@@ -4,22 +4,14 @@
 [ExecuteInEditMode]
 public class UILabel : UIWidget
 {
-	internal enum 丈丁万下丙与业丞丞 : int
+	internal enum 丂丈丛丅丙丛丏丅三 : int
 	{
 		Never = 0,
 		OnDesktop = 1,
 		Always = 2,
 	}
 
-	internal enum 三丞丄下丒丑丌专一 : int
-	{
-		ShrinkContent = 0,
-		ClampContent = 1,
-		ResizeFreely = 2,
-		ResizeHeight = 3,
-	}
-
-	internal enum 丒丙与东丞丄一且专 : int
+	internal enum 万丌丙丆下世七丆丟 : int
 	{
 		None = 0,
 		Shadow = 1,
@@ -27,16 +19,24 @@ public class UILabel : UIWidget
 		Outline8 = 3,
 	}
 
-	private static 丞丛与丝丒丆上丘不<UILabel> 丑丑万丈丑万丏丒万; //Field offset: 0x0
-	private static Dictionary<Font, Int32> 专丑丆丆上丙上丆丏; //Field offset: 0x8
-	private static List<UIDrawCall> 丙上一且丑丅丂丆且; //Field offset: 0x10
-	private static bool 丐丐丘丂上丟且丁丂; //Field offset: 0x18
-	private static 丞丛与丝丒丆上丘不<Vector3> 世丌丑业专丈丅丏不; //Field offset: 0x20
-	private static 丞丛与丝丒丆上丘不<Int32> 与丗与上丕丆丟上丟; //Field offset: 0x28
-	private static 丞丛与丝丒丆上丘不<Vector3> 丂丄且丁丅七与丛丄; //Field offset: 0x30
-	private static 丞丛与丝丒丆上丘不<Vector2> 丞丈丝丄万世上丅不; //Field offset: 0x38
-	private static 丞丛与丝丒丆上丘不<Color32> 丏丝丝丐丆丗丕下专; //Field offset: 0x40
-	public 丈丁万下丙与业丞丞 keepCrispWhenShrunk; //Field offset: 0x180
+	internal enum 与专丈一业丙丆专东 : int
+	{
+		ShrinkContent = 0,
+		ClampContent = 1,
+		ResizeFreely = 2,
+		ResizeHeight = 3,
+	}
+
+	private static 专丒三丂丘丞三三丂<UILabel> 业丕丄丈丐上三丏丆; //Field offset: 0x0
+	private static Dictionary<Font, Int32> 丌丂丑丘世三丕丌万; //Field offset: 0x8
+	private static List<UIDrawCall> 三丏丘专专丑丐下丟; //Field offset: 0x10
+	private static bool 丂丙丏且上下业上丕; //Field offset: 0x18
+	private static 专丒三丂丘丞三三丂<Vector3> 下丙丅丕丐一专丂丒; //Field offset: 0x20
+	private static 专丒三丂丘丞三三丂<Int32> 丂丒丞丂万业丕东丙; //Field offset: 0x28
+	private static 专丒三丂丘丞三三丂<Vector3> 丕丞丐与东丏丏丁下; //Field offset: 0x30
+	private static 专丒三丂丘丞三三丂<Vector2> 万丄三专七丆丑丒丈; //Field offset: 0x38
+	private static 专丒三丂丘丞三三丂<Color32> 丞丝丈上丗丏专丘丄; //Field offset: 0x40
+	public 丂丈丛丅丙丛丏丅三 keepCrispWhenShrunk; //Field offset: 0x180
 	[HideInInspector]
 	[SerializeField]
 	private Font mTrueTypeFont; //Field offset: 0x188
@@ -64,7 +64,7 @@ public class UILabel : UIWidget
 	private FontStyle mFontStyle; //Field offset: 0x1BC
 	[HideInInspector]
 	[SerializeField]
-	private 丅丆丝专丕丅丁丅七 mAlignment; //Field offset: 0x1C0
+	private 丒七丝世丁丑丑丅专 mAlignment; //Field offset: 0x1C0
 	[HideInInspector]
 	[SerializeField]
 	private bool mEncoding; //Field offset: 0x1C4
@@ -73,19 +73,19 @@ public class UILabel : UIWidget
 	private int mMaxLineCount; //Field offset: 0x1C8
 	[HideInInspector]
 	[SerializeField]
-	private 丒丙与东丞丄一且专 mEffectStyle; //Field offset: 0x1CC
+	private 万丌丙丆下世七丆丟 mEffectStyle; //Field offset: 0x1CC
 	[HideInInspector]
 	[SerializeField]
 	private Color mEffectColor; //Field offset: 0x1D0
 	[HideInInspector]
 	[SerializeField]
-	private 丁万丘丌世不世丙与 mSymbols; //Field offset: 0x1E0
+	private 上东一专丛三与一不 mSymbols; //Field offset: 0x1E0
 	[HideInInspector]
 	[SerializeField]
 	private Vector2 mEffectDistance; //Field offset: 0x1E4
 	[HideInInspector]
 	[SerializeField]
-	private 三丞丄下丒丑丌专一 mOverflow; //Field offset: 0x1EC
+	private 与专丈一业丙丆专东 mOverflow; //Field offset: 0x1EC
 	[HideInInspector]
 	[SerializeField]
 	private Material mMaterial; //Field offset: 0x1F0
@@ -134,298 +134,298 @@ public class UILabel : UIWidget
 	[HideInInspector]
 	[SerializeField]
 	private bool mMultiline; //Field offset: 0x240
-	private Font 丅丕丐不丕七丛三丝; //Field offset: 0x248
-	private float 下丂三与丅世丛一丏; //Field offset: 0x250
-	private bool 丞上丒丟业世专丙业; //Field offset: 0x254
-	private string 丕丐丑东丏与丈东三; //Field offset: 0x258
-	private bool 丟丁且丁丂丟丙丘丒; //Field offset: 0x260
-	private Vector2 下东丑丛丟丂与丛不; //Field offset: 0x264
-	private float 世丁丁丗万丁丆丗丘; //Field offset: 0x26C
-	private int 且丌丛且丛丛丙丂丞; //Field offset: 0x270
-	private int 丗世丞丙丗专一丄丈; //Field offset: 0x274
-	private int 丘万东万上丌丐丂丐; //Field offset: 0x278
+	private Font 七丄丘不丛丏丈丟丏; //Field offset: 0x248
+	private float 丌丆万世丏丐丂世丙; //Field offset: 0x250
+	private bool 丝七丌三丒万东上专; //Field offset: 0x254
+	private string 三丐丐世丝丕丒万丗; //Field offset: 0x258
+	private bool 且万丆丐业丅丝七万; //Field offset: 0x260
+	private Vector2 上丟丁丑丁丗且丆下; //Field offset: 0x264
+	private float 一丒丛丛万与东且丒; //Field offset: 0x26C
+	private int 丏上丞丕丗且丅世不; //Field offset: 0x270
+	private int 万业丅丝丗世万丒丗; //Field offset: 0x274
+	private int 七业丅丁丞东丄丁丕; //Field offset: 0x278
 	[SerializeField]
 	private List<UILabel> copyTo; //Field offset: 0x280
 	[SerializeField]
 	private List<WidgetLayout> widgetLayouts; //Field offset: 0x288
 
-	public virtual Vector2 丁丌下丂专丕丈丈丐
-	{
-		 get { } //Length: 46
-	}
-
-	public string 丂丆丝丒丂丕丟专七
+	public string 丁丅丈丞丗不丘上一
 	{
 		 get { } //Length: 116
 	}
 
-	public virtual bool 七一世丂丒上万丛万
-	{
-		 get { } //Length: 44
-	}
-
-	public int 七下丒丛丞丅与不一
-	{
-		 get { } //Length: 204
-	}
-
-	public Font 丄丏丏一丛丘上业上
-	{
-		 get { } //Length: 196
-		 set { } //Length: 436
-	}
-
-	public int 丄丑丟丄丆下万丒七
-	{
-		 get { } //Length: 125
-	}
-
-	public int 万一丈丑丟业世丆丑
+	[Obsolete("Use 'width' instead")]
+	public int 丁万丘七丄且世不丅
 	{
 		 get { } //Length: 7
-		 set { } //Length: 35
-	}
-
-	public Vector2 万丄丝丗丑丘丑丒丞
-	{
-		 get { } //Length: 25
-		 set { } //Length: 88
-	}
-
-	public int 万下丙丐三丑丟丐三
-	{
-		 get { } //Length: 7
-		 set { } //Length: 61
-	}
-
-	private bool 丈三丝丁丄丁专不丈
-	{
-		private get { } //Length: 126
-	}
-
-	public 丁万丘丌世不世丙与 丈东三不上丄下丄丈
-	{
-		 get { } //Length: 7
-		 set { } //Length: 26
-	}
-
-	public string 三上上丒东丘丝一丅
-	{
-		 get { } //Length: 8
-		 set { } //Length: 288
-	}
-
-	public bool 上东专丏丏世丛不丁
-	{
-		 get { } //Length: 8
-		 set { } //Length: 26
-	}
-
-	public float 上丞下三不丗不不下
-	{
-		 get { } //Length: 30
-	}
-
-	public object 下丁丗丑丂业丙丗丌
-	{
-		 get { } //Length: 20
-		 set { } //Length: 649
-	}
-
-	public Vector2 下丘丛下下三丛与丘
-	{
-		 get { } //Length: 70
-	}
-
-	public int 不业一丁丝专丗丆丏
-	{
-		 get { } //Length: 7
-		 set { } //Length: 35
-	}
-
-	public float 不丞丂丑丌下不上丒
-	{
-		 get { } //Length: 9
-		 set { } //Length: 78
-	}
-
-	[Obsolete("Use UILabel.bitmapFont instead")]
-	public UIFont 与万丅丏三丗丄专丙
-	{
-		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	public Color 与不丆丈丞丘丟世丙
+	public virtual Vector3[] 丁丗一丗业丅且专丟
 	{
-		 get { } //Length: 14
-		 set { } //Length: 152
+		 get { } //Length: 46
 	}
 
-	public Color 与东丏三上三专丈业
-	{
-		 get { } //Length: 14
-		 set { } //Length: 152
-	}
-
-	public bool 丏与丌不丟丆丌丄丈
-	{
-		 get { } //Length: 11
-		 set { } //Length: 46
-	}
-
-	public UIFont 丏丘业丁丘丈世一丝
+	public UIFont 丁丝丘丗三丅世丂一
 	{
 		 get { } //Length: 8
 		 set { } //Length: 190
 	}
 
-	public 丒丙与东丞丄一且专 丏东丄丕丕丗上丝世
+	public virtual bool 丂丌丂专东专业丞丝
 	{
-		 get { } //Length: 7
-		 set { } //Length: 26
+		 get { } //Length: 44
 	}
 
-	public 三丞丄下丒丑丌专一 丏丝丈且三丐丕丘丝
-	{
-		 get { } //Length: 7
-		 set { } //Length: 26
-	}
-
-	public bool 丑丑丌丞万不万三丑
+	public bool 丂业丑丑丟丒丙一丅
 	{
 		 get { } //Length: 8
 		 set { } //Length: 35
 	}
 
-	private bool 丒丅丁丁丘丄且与丂
-	{
-		private get { } //Length: 8
-		private set { } //Length: 23
-	}
-
-	public string 丒丆丝东与不与且且
-	{
-		 get { } //Length: 8
-	}
-
-	public virtual Material 丒丐丘丞七丅丁丙丛
-	{
-		 get { } //Length: 274
-		 set { } //Length: 165
-	}
-
-	public virtual Vector4 丒且万下且丏三丆丅
-	{
-		 get { } //Length: 77
-	}
-
-	public FontStyle 丗一丏东丙丕丆业丏
-	{
-		 get { } //Length: 7
-		 set { } //Length: 33
-	}
-
-	[Obsolete("Use 'width' instead")]
-	public int 丗丕一丑丁上且丄丄
-	{
-		 get { } //Length: 7
-		 set { } //Length: 8
-	}
-
-	[Obsolete("Use 'height' instead")]
-	public int 且三丁丏丗世下专丁
-	{
-		 get { } //Length: 7
-		 set { } //Length: 8
-	}
-
-	public float 且下一丗七丏万丁丟
-	{
-		 get { } //Length: 30
-	}
-
-	public virtual Vector3[] 且下丈不丘世丄专东
-	{
-		 get { } //Length: 46
-	}
-
-	public bool 且专丐丝丐七丗万不
-	{
-		 get { } //Length: 8
-		 set { } //Length: 35
-	}
-
-	[Obsolete("Use 'overflowMethod == UILabel.Overflow.ShrinkContent' instead")]
-	public bool 且丛丏丟丆且丛七一
-	{
-		 get { } //Length: 11
-		 set { } //Length: 35
-	}
-
-	public string 丕丒丛丐万三万丈丙
-	{
-		 get { } //Length: 8
-	}
-
-	public 丅丆丝专丕丅丁丅七 丙丝不万下三丆丟丏
-	{
-		 get { } //Length: 7
-		 set { } //Length: 33
-	}
-
-	public virtual Vector3[] 业上丒且且专丟丏下
-	{
-		 get { } //Length: 46
-	}
-
-	public bool 业不丐丂下丞不丘丝
-	{
-		 get { } //Length: 8
-		 set { } //Length: 26
-	}
-
-	public int 丛丂丟丄丘丅上丙不
-	{
-		 get { } //Length: 7
-		 set { } //Length: 54
-	}
-
-	private bool 丝丗业丘丄丛丈万且
-	{
-		private get { } //Length: 150
-	}
-
-	public float 丝丗丝一世三不丕一
+	public float 丂丛丙丙东丞业丛丌
 	{
 		 get { } //Length: 9
 		 set { } //Length: 78
 	}
 
-	public virtual bool 丝丙万丟丛万与七世
+	public float 七丅丂丙三丁丗万丆
+	{
+		 get { } //Length: 9
+		 set { } //Length: 78
+	}
+
+	public int 七下不上下七丟且丙
+	{
+		 get { } //Length: 7
+		 set { } //Length: 35
+	}
+
+	public string 七丞丝三与丘丞丒下
+	{
+		 get { } //Length: 8
+	}
+
+	public 与专丈一业丙丆专东 丄丌丏丛与丅丆丈丞
+	{
+		 get { } //Length: 7
+		 set { } //Length: 26
+	}
+
+	public virtual Vector4 丄业丕万上丙专丗丘
+	{
+		 get { } //Length: 77
+	}
+
+	public int 丄丛东下丕与丙专东
+	{
+		 get { } //Length: 7
+		 set { } //Length: 35
+	}
+
+	public Font 丆丁丙丂业丅上万丐
+	{
+		 get { } //Length: 196
+		 set { } //Length: 436
+	}
+
+	public bool 丆丕三丕丙丐丕一丝
+	{
+		 get { } //Length: 11
+		 set { } //Length: 46
+	}
+
+	public object 万丛丕七丝业丝丁专
+	{
+		 get { } //Length: 20
+		 set { } //Length: 649
+	}
+
+	public bool 丈丁专万七与丟丗丟
+	{
+		 get { } //Length: 8
+		 set { } //Length: 35
+	}
+
+	public string 三丑丟丘东三七丐七
+	{
+		 get { } //Length: 8
+	}
+
+	private bool 三丗丟丐世丗下丆丆
+	{
+		private get { } //Length: 126
+	}
+
+	[Obsolete("Use 'height' instead")]
+	public int 三丘专丟上丆下丅丅
+	{
+		 get { } //Length: 7
+		 set { } //Length: 8
+	}
+
+	public Color 三丛丙丒万丁世丘丗
+	{
+		 get { } //Length: 14
+		 set { } //Length: 152
+	}
+
+	public Color 上七丗丄丐上丆丙专
+	{
+		 get { } //Length: 14
+		 set { } //Length: 152
+	}
+
+	public Vector2 下与丌丟丁七一与丌
+	{
+		 get { } //Length: 70
+	}
+
+	public 上东一专丛三与一不 下专世世下万丝丒业
+	{
+		 get { } //Length: 7
+		 set { } //Length: 26
+	}
+
+	public int 与丗专丝东丙万世丁
+	{
+		 get { } //Length: 204
+	}
+
+	public 丒七丝世丁丑丑丅专 与丘丟丛丒丄丕丕丝
+	{
+		 get { } //Length: 7
+		 set { } //Length: 33
+	}
+
+	public int 丐万丘业不一丏且上
+	{
+		 get { } //Length: 7
+		 set { } //Length: 54
+	}
+
+	private bool 丑专东与丞一业丁丐
+	{
+		private get { } //Length: 8
+		private set { } //Length: 23
+	}
+
+	public 万丌丙丆下世七丆丟 丑丙东上丛丛东丄业
+	{
+		 get { } //Length: 7
+		 set { } //Length: 26
+	}
+
+	public virtual Material 丑业三丛丞丝丑丈三
+	{
+		 get { } //Length: 274
+		 set { } //Length: 165
+	}
+
+	public bool 专丆万万下丅三丞丟
+	{
+		 get { } //Length: 8
+		 set { } //Length: 26
+	}
+
+	public float 专不下丒三丘不丕丟
+	{
+		 get { } //Length: 30
+	}
+
+	public float 且丆专丕丕丟丑不丅
+	{
+		 get { } //Length: 30
+	}
+
+	[Obsolete("Use UILabel.bitmapFont instead")]
+	public UIFont 且万七丅东万下丘世
+	{
+		 get { } //Length: 8
+		 set { } //Length: 8
+	}
+
+	private bool 丕与丈一丘且丁丗丛
+	{
+		private get { } //Length: 150
+	}
+
+	public int 丕丗业与不丕丝丆且
+	{
+		 get { } //Length: 125
+	}
+
+	public string 丘业丑丕丕丅丙与不
+	{
+		 get { } //Length: 8
+		 set { } //Length: 288
+	}
+
+	public int 丘丝万且世丅万与丒
+	{
+		 get { } //Length: 7
+		 set { } //Length: 61
+	}
+
+	public FontStyle 丙丄与下丅一上三不
+	{
+		 get { } //Length: 7
+		 set { } //Length: 33
+	}
+
+	[Obsolete("Use 'overflowMethod == UILabel.Overflow.ShrinkContent' instead")]
+	public bool 丙业且万与丝丂不丐
+	{
+		 get { } //Length: 11
+		 set { } //Length: 35
+	}
+
+	public Vector2 业丌下上丂丕世万世
+	{
+		 get { } //Length: 25
+		 set { } //Length: 88
+	}
+
+	public virtual bool 业丏不丕与丐丛丈丄
 	{
 		 get { } //Length: 53
 	}
 
-	public Color 丞丝丕丏丆一丝丏不
+	public Color 东丂丄丟丈丒东丝一
 	{
 		 get { } //Length: 14
 		 set { } //Length: 143
+	}
+
+	public virtual Vector2 丝世丑专丂业与丆专
+	{
+		 get { } //Length: 46
+	}
+
+	public virtual Vector3[] 丞丏丐丘不丁丌丏丘
+	{
+		 get { } //Length: 46
+	}
+
+	public bool 丟丆丈丐丏业七世丕
+	{
+		 get { } //Length: 8
+		 set { } //Length: 26
 	}
 
 	private static UILabel() { }
 
 	public UILabel() { }
 
-	public Vector2 ApplyOffset(丞丛与丝丒丆上丘不<Vector3> 三丒东专上丌上丌丌, int 丐丗万三丗上东丒丛) { }
+	public Vector2 ApplyOffset(专丒三丂丘丞三三丂<Vector3> 丌丝不丞丌一丛且世, int 丝丈丒丑丕丕世三上) { }
 
-	public void ApplyShadow(丞丛与丝丒丆上丘不<Vector3> 三丒东专上丌上丌丌, 丞丛与丝丒丆上丘不<Vector2> 业丛与丛丕世丗上丑, 丞丛与丝丒丆上丘不<Color32> 丏丌丞上丆且丂下丁, int 丐丗万三丗上东丒丛, int 且丞丐丘世丄丕丅不, float 丈丞丗丞丞丂世丆丒, float 丅三丟丌不丙丙丆世) { }
+	public void ApplyShadow(专丒三丂丘丞三三丂<Vector3> 丌丝不丞丌一丛且世, 专丒三丂丘丞三三丂<Vector2> 丒丕丐丗丞丗东丙丛, 专丒三丂丘丞三三丂<Color32> 丂东丕七七且丅业丐, int 丝丈丒丑丕丕世三上, int 丆丅专丕与万丐丅丝, float 丛丟丆丅丆丞丟丗丁, float 世下业丈东丟万丝丂) { }
 
 	public void AssumeNaturalSize() { }
 
-	public int CalculateOffsetToFit(string 三上上丒东丘丝一丅) { }
+	public int CalculateOffsetToFit(string 丘业丑丕丕丅丙与不) { }
 
-	public 丅丆丝专丕丅丁丅七 get_alignment() { }
+	public 丒七丝世丁丑丑丅专 get_alignment() { }
 
 	public object get_ambigiousFont() { }
 
@@ -445,7 +445,7 @@ public class UILabel : UIWidget
 
 	public float get_effectiveSpacingY() { }
 
-	public 丒丙与东丞丄一且专 get_effectStyle() { }
+	public 万丌丙丆下世七丆丟 get_effectStyle() { }
 
 	public int get_finalFontSize() { }
 
@@ -485,7 +485,7 @@ public class UILabel : UIWidget
 
 	public bool get_overflowEllipsis() { }
 
-	public 三丞丄下丒丑丌专一 get_overflowMethod() { }
+	public 与专丈一业丙丆专东 get_overflowMethod() { }
 
 	public Vector2 get_printedSize() { }
 
@@ -499,7 +499,7 @@ public class UILabel : UIWidget
 
 	public bool get_supportEncoding() { }
 
-	public 丁万丘丌世不世丙与 get_symbolStyle() { }
+	public 上东一专丛三与一不 get_symbolStyle() { }
 
 	public string get_text() { }
 
@@ -512,30 +512,30 @@ public class UILabel : UIWidget
 	public virtual Vector3[] get_worldCorners() { }
 
 	[Obsolete("Use UILabel.GetCharacterAtPosition instead")]
-	public int GetCharacterIndex(Vector2 不上万丏丆万丙下一) { }
+	public int GetCharacterIndex(Vector2 丑丏东丏丐丂与丁丆) { }
 
 	[Obsolete("Use UILabel.GetCharacterAtPosition instead")]
-	public int GetCharacterIndex(Vector3 丘丒一东与世不丌与) { }
+	public int GetCharacterIndex(Vector3 东丁不丄丆业丟丌丂) { }
 
-	public int GetCharacterIndex(int 丄丏东丞丙世东丐三, KeyCode 丞丝丒万丄上丒丅丑) { }
+	public int GetCharacterIndex(int 七三世丑东丗丞三丐, KeyCode 丁丑上丌下专丈一丆) { }
 
-	public int GetCharacterIndexAtPosition(Vector2 不上万丏丆万丙下一, bool 丌丅丏三不万专丛丄) { }
+	public int GetCharacterIndexAtPosition(Vector2 丑丏东丏丐丂与丁丆, bool 丏丞下丅丗丄不世丂) { }
 
-	public int GetCharacterIndexAtPosition(Vector3 丘丒一东与世不丌与, bool 丌丅丏三不万专丛丄) { }
+	public int GetCharacterIndexAtPosition(Vector3 东丁不丄丆业丟丌丂, bool 丏丞下丅丗丄不世丂) { }
 
-	public virtual Vector3[] GetSides(Transform 万业丆万世七丅一一) { }
+	public virtual Vector3[] GetSides(Transform 下丕丙专丕丅且丅丝) { }
 
-	public string GetUrlAtCharacterIndex(int 丝丑丝不丕丐丆七一) { }
+	public string GetUrlAtCharacterIndex(int 丗专与不万业丞七下) { }
 
-	public string GetUrlAtPosition(Vector2 不上万丏丆万丙下一) { }
+	public string GetUrlAtPosition(Vector2 丑丏东丏丐丂与丁丆) { }
 
-	public string GetUrlAtPosition(Vector3 丘丒一东与世不丌与) { }
+	public string GetUrlAtPosition(Vector3 东丁不丄丆业丟丌丂) { }
 
-	public string GetWordAtCharacterIndex(int 丝丑丝不丕丐丆七一) { }
+	public string GetWordAtCharacterIndex(int 丗专与不万业丞七下) { }
 
-	public string GetWordAtPosition(Vector2 不上万丏丆万丙下一) { }
+	public string GetWordAtPosition(Vector2 丑丏东丏丐丂与丁丆) { }
 
-	public string GetWordAtPosition(Vector3 丘丒一东与世不丌与) { }
+	public string GetWordAtPosition(Vector3 东丁不丄丆业丟丌丂) { }
 
 	public virtual void MakePixelPerfect() { }
 
@@ -545,71 +545,71 @@ public class UILabel : UIWidget
 
 	protected virtual void OnEnable() { }
 
-	public virtual void OnFill(丞丛与丝丒丆上丘不<Vector3> 三丒东专上丌上丌丌, 丞丛与丝丒丆上丘不<Vector2> 业丛与丛丕世丗上丑, 丞丛与丝丒丆上丘不<Color32> 丏丌丞上丆且丂下丁) { }
+	public virtual void OnFill(专丒三丂丘丞三三丂<Vector3> 丌丝不丞丌一丛且世, 专丒三丂丘丞三三丂<Vector2> 丒丕丐丗丞丗东丙丛, 专丒三丂丘丞三三丂<Color32> 丂东丕七七且丅业丐) { }
 
 	public void OnLocalize() { }
 
-	public void PrintOverlay(int 丐丗万三丗上东丒丛, int 且丞丐丘世丄丕丅不, 万专丄丄丈丄且丐东 上丂丂丙丐丟东丂世, 万专丄丄丈丄且丐东 丒丗丛不丁丘专业丝, Color 丞丗世丞丐丝丞东丞, Color 丂丌业丙丕东丏七丂) { }
+	public void PrintOverlay(int 丝丈丒丑丕丕世三上, int 丆丅专丕与万丐丅丝, 丂丗下丈丘下丒业丄 丈丞七丟丝上下七丅, 丂丗下丈丘下丒业丄 业丘三丕与丅丘丟东, Color 东丕丙丝丒丛世三丏, Color 下一万丕丐七丁丆与) { }
 
 	public void ProcessText() { }
 
-	public void set_alignment(丅丆丝专丕丅丁丅七 丞丟丟上七丗不下丐) { }
+	public void set_alignment(丒七丝世丁丑丑丅专 丞丟丙丅下万丒丙七) { }
 
-	public void set_ambigiousFont(object 丞丟丟上七丗不下丐) { }
+	public void set_ambigiousFont(object 丞丟丙丅下万丒丙七) { }
 
-	public void set_applyGradient(bool 丞丟丟上七丗不下丐) { }
+	public void set_applyGradient(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_bitmapFont(UIFont 丞丟丟上七丗不下丐) { }
+	public void set_bitmapFont(UIFont 丞丟丙丅下万丒丙七) { }
 
-	public void set_effectColor(Color 丞丟丟上七丗不下丐) { }
+	public void set_effectColor(Color 丞丟丙丅下万丒丙七) { }
 
-	public void set_effectDistance(Vector2 丞丟丟上七丗不下丐) { }
+	public void set_effectDistance(Vector2 丞丟丙丅下万丒丙七) { }
 
-	public void set_effectStyle(丒丙与东丞丄一且专 丞丟丟上七丗不下丐) { }
+	public void set_effectStyle(万丌丙丆下世七丆丟 丞丟丙丅下万丒丙七) { }
 
-	public void set_floatSpacingX(float 丞丟丟上七丗不下丐) { }
+	public void set_floatSpacingX(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_floatSpacingY(float 丞丟丟上七丗不下丐) { }
+	public void set_floatSpacingY(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_font(UIFont 丞丟丟上七丗不下丐) { }
+	public void set_font(UIFont 丞丟丙丅下万丒丙七) { }
 
-	public void set_fontSize(int 丞丟丟上七丗不下丐) { }
+	public void set_fontSize(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_fontStyle(FontStyle 丞丟丟上七丗不下丐) { }
+	public void set_fontStyle(FontStyle 丞丟丙丅下万丒丙七) { }
 
-	public void set_gradientBottom(Color 丞丟丟上七丗不下丐) { }
+	public void set_gradientBottom(Color 丞丟丙丅下万丒丙七) { }
 
-	public void set_gradientTop(Color 丞丟丟上七丗不下丐) { }
+	public void set_gradientTop(Color 丞丟丙丅下万丒丙七) { }
 
-	public void set_lineHeight(int 丞丟丟上七丗不下丐) { }
+	public void set_lineHeight(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_lineWidth(int 丞丟丟上七丗不下丐) { }
+	public void set_lineWidth(int 丞丟丙丅下万丒丙七) { }
 
-	public virtual void set_material(Material 丞丟丟上七丗不下丐) { }
+	public virtual void set_material(Material 丞丟丙丅下万丒丙七) { }
 
-	public void set_maxLineCount(int 丞丟丟上七丗不下丐) { }
+	public void set_maxLineCount(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_multiLine(bool 丞丟丟上七丗不下丐) { }
+	public void set_multiLine(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_overflowEllipsis(bool 丞丟丟上七丗不下丐) { }
+	public void set_overflowEllipsis(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_overflowMethod(三丞丄下丒丑丌专一 丞丟丟上七丗不下丐) { }
+	public void set_overflowMethod(与专丈一业丙丆专东 丞丟丙丅下万丒丙七) { }
 
-	public void set_shrinkToFit(bool 丞丟丟上七丗不下丐) { }
+	public void set_shrinkToFit(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_spacingX(int 丞丟丟上七丗不下丐) { }
+	public void set_spacingX(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_spacingY(int 丞丟丟上七丗不下丐) { }
+	public void set_spacingY(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_supportEncoding(bool 丞丟丟上七丗不下丐) { }
+	public void set_supportEncoding(bool 丞丟丙丅下万丒丙七) { }
 
-	public void set_symbolStyle(丁万丘丌世不世丙与 丞丟丟上七丗不下丐) { }
+	public void set_symbolStyle(上东一专丛三与一不 丞丟丙丅下万丒丙七) { }
 
-	public void set_text(string 丞丟丟上七丗不下丐) { }
+	public void set_text(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_trueTypeFont(Font 丞丟丟上七丗不下丐) { }
+	public void set_trueTypeFont(Font 丞丟丙丅下万丒丙七) { }
 
-	public void set_useFloatSpacing(bool 丞丟丟上七丗不下丐) { }
+	public void set_useFloatSpacing(bool 丞丟丙丅下万丒丙七) { }
 
 	public void SetCurrentPercent() { }
 
@@ -617,40 +617,40 @@ public class UILabel : UIWidget
 
 	public void SetCurrentSelection() { }
 
-	public void SetFontTerm(string 不专丛丑一丝业丌丟) { }
+	public void SetFontTerm(string 丛丟丕丗丟丛世上万) { }
 
-	public void SetTextTerm(string 专丐东三丕业丞下丒) { }
+	public void SetTextTerm(string 丂丛丆丅丌丛万丛与) { }
 
 	public void UpdateNGUIText() { }
 
-	public bool Wrap(string 三上上丒东丘丝一丅, out string 丟且三丗上丂丌下且, int 丂丈丛世丒丟丐一不) { }
+	public bool Wrap(string 丘业丑丕丕丅丙与不, out string 世丝且上丏丄丒丅世, int 丟且丗与丙丛七丗万) { }
 
-	public bool Wrap(string 三上上丒东丘丝一丅, out string 丟且三丗上丂丌下且) { }
+	public bool Wrap(string 丘业丑丕丕丅丙与不, out string 世丝且上丏丄丒丅世) { }
 
-	private bool 一万丏下世七万丗业() { }
+	private bool 丅丁丈丌丞丂世丛丘() { }
 
-	private bool 一三七丌丄七东丙丁() { }
+	protected void 丅专业丙丗丘三丌不(Font 业与丞丅下丛丐丟丌) { }
 
-	private void 丄丌丈丗丄下丑丗丅(bool 丞丟丟上七丗不下丐) { }
+	protected virtual void 丅丞丒万丛业丟专专() { }
 
-	private bool 丈丐丘万丅丟且丘业() { }
+	private void 上一丑丅业丂七上丞() { }
 
-	private void 不且世丅丆东且丕丂(bool 丛且丝一且丐丂丛丐, bool 丅丘丂下丅丞丙丌不) { }
+	protected virtual void 下丐丐且丁七丐丂丗() { }
 
-	private void 与不下丈丘丑丛丕与() { }
+	protected virtual void 下东三丏与专万且丟() { }
 
-	protected virtual void 与且下丐丏且丗丛一() { }
+	protected virtual void 丌丑丒丑丗丗万丘丏() { }
 
-	protected void 丗三丟丂上丛专下下(Font 业丞与下丁丘丈下业) { }
+	private void 不丒三丄东丝丌专丐(bool 三丄丁丞丗丛上丁业) { }
 
-	private static void 且丂丛与不与东丟丘(Font 与万丅丏三丗丄专丙) { }
+	private void 丐丞丛丁一丕丐丘与(bool 丞丟丙丅下万丒丙七) { }
 
-	protected virtual void 世丛七丙世专丅丝一() { }
+	private bool 专丛丏专丕丕丕世丗() { }
 
-	protected virtual void 东丗与东丝丄丐业专() { }
+	private bool 丕丝与与丞丆与丛丕() { }
 
-	protected virtual void 丝丂一世丛三丘丏万() { }
+	private static void 丘丐一不丒东下上丗(Font 且万七丅东万下丘世) { }
 
-	private void 丟一且丝丏丂丟一业(bool 丈丆丄丛上且丌丁丞) { }
+	private void 丟丕丈丏丏不与丅不(bool 丄专丒世丆丈丟丒丐, bool 一丙丛世东丙丑与七) { }
 
 }

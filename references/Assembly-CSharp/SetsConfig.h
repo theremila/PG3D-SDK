@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"SetsConfig.<>c"sv, "field"sv, "<>9__7_0"sv, "public static Func<SetsSettings, Single> <>9__7_0; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"SetsConfig.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"SetsConfig.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"SetsConfig.<>c"sv, "method"sv, "丗丙不丕丕丅丗专不"sv, "internal float 丗丙不丕丕丅丗专不(SetsSettings x) { }"sv, ""sv, 16, -1},
+    {"SetsConfig.<>c"sv, "method"sv, "丗不丁业丂七三且与"sv, "internal float 丗不丁业丂七三且与(SetsSettings x) { }"sv, ""sv, 16, -1},
     {"SetsConfig"sv, "field"sv, "_instance"sv, "private static SetsConfig _instance; //Field offset: 0x0"sv, ""sv, 20, 0},
     {"SetsConfig"sv, "field"sv, "listSetSettings"sv, "internal List<SetsSettings> listSetSettings; //Field offset: 0x18"sv, "[SerializeField]"sv, 22, 24},
     {"SetsConfig"sv, "field"sv, "dictionarySetSettings"sv, "internal Dictionary<String, SetsSettings> dictionarySetSettings; //Field offset: 0x20"sv, "[SerializeField]"sv, 24, 32},
@@ -22,8 +22,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"SetsConfig.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 383"sv, ""sv, 28, -1},
     {"SetsConfig"sv, "method"sv, "SetsConfig"sv, "public SetsConfig() { }"sv, ""sv, 31, -1},
     {"SetsConfig"sv, "method"sv, "get_Instance"sv, "internal static SetsConfig get_Instance() { }"sv, ""sv, 33, -1},
-    {"SetsConfig"sv, "method"sv, "丄丒一下丛万丗丙丞"sv, "public void 丄丒一下丛万丗丙丞() { }"sv, ""sv, 35, -1},
-    {"SetsConfig"sv, "method"sv, "丗丞下丛丆丞丄丑上"sv, "public void 丗丞下丛丆丞丄丑上() { }"sv, ""sv, 37, -1},
-    {"SetsConfig"sv, "method"sv, "东不丞东丂不丄不丕"sv, "private void 东不丞东丂不丄不丕() { }"sv, ""sv, 39, -1},
+    {"SetsConfig"sv, "method"sv, "专丅与丙一丈丝丗东"sv, "public void 专丅与丙一丈丝丗东() { }"sv, ""sv, 35, -1},
+    {"SetsConfig"sv, "method"sv, "专丘且下七丈丌万丂"sv, "public void 专丘且下七丈丌万丂() { }"sv, ""sv, 37, -1},
+    {"SetsConfig"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 39, -1},
 }};
 }

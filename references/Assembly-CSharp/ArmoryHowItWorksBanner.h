@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ArmoryHowItWorksBanner.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ArmoryHowItWorksBanner"sv, "internal sealed class ArmoryHowItWorksBanner : BannerWindow"sv, ""sv, 3, -1},
-    {"ArmoryHowItWorksBanner"sv, "property"sv, "万丂丆丒丐万丅丗丘"sv, "internal static bool 万丂丆丒丐万丅丗丘"sv, ""sv, 6, -1},
-    {"ArmoryHowItWorksBanner.万丂丆丒丐万丅丗丘"sv, "accessor"sv, "get"sv, "internal get { } //Length: 157"sv, ""sv, 8, -1},
+    {"ArmoryHowItWorksBanner"sv, "property"sv, "专三上不丐三丗丈与"sv, "internal static bool 专三上不丐三丗丈与"sv, ""sv, 6, -1},
+    {"ArmoryHowItWorksBanner.专三上不丐三丗丈与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 157"sv, ""sv, 8, -1},
     {"ArmoryHowItWorksBanner"sv, "method"sv, "ArmoryHowItWorksBanner"sv, "public ArmoryHowItWorksBanner() { }"sv, ""sv, 11, -1},
-    {"ArmoryHowItWorksBanner"sv, "method"sv, "丄丙丅且丞丄丂业丂"sv, "internal static bool 丄丙丅且丞丄丂业丂() { }"sv, ""sv, 13, -1},
-    {"ArmoryHowItWorksBanner"sv, "method"sv, "不丅三丘一不丏丏不"sv, "internal static void 不丅三丘一不丏丏不() { }"sv, ""sv, 15, -1},
+    {"ArmoryHowItWorksBanner"sv, "method"sv, "丁丄丟丅世丂丄七丛"sv, "internal static void 丁丄丟丅世丂丄七丛() { }"sv, ""sv, 13, -1},
+    {"ArmoryHowItWorksBanner"sv, "method"sv, "世丞丟业丑三丗丕业"sv, "internal static bool 世丞丟业丑三丗丕业() { }"sv, ""sv, 15, -1},
 }};
 }

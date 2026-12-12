@@ -6,29 +6,29 @@ public class ImposterVoteChatUi : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丟东且丕丗丄专且丙, Double> <>9__19_0; //Field offset: 0x8
+		public static Func<丁丆下且丐上丛丌上, Double> <>9__19_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal double 下丞丞丄丁与东丝丌(丟东且丕丗丄专且丙 x) { }
+		internal double 七丁七丌三丑上丝丞(丁丆下且丐上丛丌上 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丈且丞丁不丄丟丌
+	private sealed class 丘且万上丂丘万丐丛
 	{
 		public double lastCreatedMessageTime; //Field offset: 0x10
 
-		public 丆丈且丞丁不丄丟丌() { }
+		public 丘且万上丂丘万丐丛() { }
 
-		internal bool 丈丝东业专丝丞丁下(丟东且丕丗丄专且丙 x) { }
+		internal bool 上丒丒丌三上与丗丏(丁丆下且丐上丛丌上 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丛丆丞丙丙且丁丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丅丑丟丄七丁且且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -49,7 +49,7 @@ public class ImposterVoteChatUi : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈丛丆丞丙丙且丁丘(int <>1__state) { }
+		public 丙丅丑丟丄七丁且且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -68,7 +68,7 @@ public class ImposterVoteChatUi : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丙丆且丌丄丟丅专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟上丂丞丒一丁丝丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -89,7 +89,7 @@ public class ImposterVoteChatUi : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丙丆且丌丄丟丅专(int <>1__state) { }
+		public 丟上丂丞丒一丁丝丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -107,9 +107,9 @@ public class ImposterVoteChatUi : PGBehaviour
 
 	}
 
-	private 丛七丝丛丁专业丁与 东丆七万丒丘丘丈丅; //Field offset: 0x50
-	private string 丅一丗丐丞业东东丕; //Field offset: 0x58
-	private float 七丛丕丅丑丒丙丞丈; //Field offset: 0x60
+	private 世东丞丟丅丆三丈丙 一丟一一丒专丆业丅; //Field offset: 0x50
+	private string 丘万丝丅丐世七丌丑; //Field offset: 0x58
+	private float 丂且丁下丏上丒丝世; //Field offset: 0x60
 	[SerializeField]
 	private WidgetLayoutBearingWidget _widgetLayout; //Field offset: 0x68
 	[SerializeField]
@@ -132,8 +132,8 @@ public class ImposterVoteChatUi : PGBehaviour
 	private UIButton _sendMessageButton; //Field offset: 0xB0
 	[SerializeField]
 	private UILabel _sendButtonTimer; //Field offset: 0xB8
-	private readonly List<GameObject> 丟上丙丐丁丙丗东丕; //Field offset: 0xC0
-	private readonly List<丟东且丕丗丄专且丙> 丁不丄丌丘丒丈与丗; //Field offset: 0xC8
+	private readonly List<GameObject> 下丆丑世丒不丒世业; //Field offset: 0xC0
+	private readonly List<丁丆下且丐上丛丌上> 丐丂丕下一丗七一丌; //Field offset: 0xC8
 
 	public ImposterVoteChatUi() { }
 
@@ -151,26 +151,26 @@ public class ImposterVoteChatUi : PGBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丈丛丆丞丙丙且丁丘))]
-	private IEnumerator 一丗丛丐丆丝丕下世() { }
+	[IteratorStateMachine(typeof(丟上丂丞丒一丁丝丒))]
+	private IEnumerator 丈且丘丁七世丟业与() { }
 
-	private void 七丛丘丐下丑丒丁丕() { }
+	private void 三丅丏业不丑丁丌一() { }
 
-	private void 丄万丝丄丛丁七丂且(string 七丗不下丒七七业丐) { }
+	private void 三丛上下且丈丒专丆(string 丟东东丟丗丛丝世丐) { }
 
-	private void 丄东且丁丗丝与世丘() { }
+	private void 丗丞丛且与万丅万丄() { }
 
-	[IteratorStateMachine(typeof(下丙丆且丌丄丟丅专))]
-	private IEnumerator 万与专丑丗世三七万() { }
+	private void 丙丑七丄七丞丂丕丗(string 丄世东丝丁丑世三业) { }
 
-	private NetworkStartTable 与丏丙一丘丌上丁丝() { }
+	private void 丙丕丛世与丝三丌丒() { }
 
-	private void 世丏与丁且万世上一(string 丈与万上七丂世丞丕) { }
+	private NetworkStartTable 业丂丝丗万丄丂东七() { }
 
-	internal void 东丈世丐丐万下丑丞(丛七丝丛丁专业丁与 业丏丟丐丆丅七丟专) { }
+	internal void 业丏丅七丟一丅世丝(世东丞丟丅丆三丈丙 丆不丂丝不丅丅三上) { }
 
-	private void 丝丆丌下丄丒丝丂丅() { }
+	private void 东一丝丞丟业东丈一() { }
 
-	private void 丞丟丅上丕七丕丙与() { }
+	[IteratorStateMachine(typeof(丙丅丑丟丄七丁且且))]
+	private IEnumerator 东不丈不丘七三世丕() { }
 
 }

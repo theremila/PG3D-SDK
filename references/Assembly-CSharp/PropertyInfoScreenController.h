@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PropertyInfoScreenController"sv, "public class PropertyInfoScreenController : MonoBehaviour"sv, ""sv, 3, -1},
     {"PropertyInfoScreenController"sv, "field"sv, "description"sv, "public GameObject description; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PropertyInfoScreenController"sv, "field"sv, "descriptionMelee"sv, "public GameObject descriptionMelee; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"PropertyInfoScreenController"sv, "field"sv, "上与不一三丐上丆丟"sv, "private IDisposable 上与不一三丐上丆丟; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"PropertyInfoScreenController"sv, "field"sv, "丗业且东东丆丒七丅"sv, "private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PropertyInfoScreenController"sv, "method"sv, "PropertyInfoScreenController"sv, "public PropertyInfoScreenController() { }"sv, ""sv, 9, -1},
     {"PropertyInfoScreenController"sv, "method"sv, "Hide"sv, "public override void Hide() { }"sv, ""sv, 11, -1},
     {"PropertyInfoScreenController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 13, -1},
     {"PropertyInfoScreenController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
-    {"PropertyInfoScreenController"sv, "method"sv, "Show"sv, "public override void Show(bool 世丒不丗丙三丒丐丐) { }"sv, ""sv, 17, -1},
-    {"PropertyInfoScreenController"sv, "method"sv, "丄丅东且业专丆丂下"sv, "private void 丄丅东且业专丆丂下() { }"sv, ""sv, 19, -1},
+    {"PropertyInfoScreenController"sv, "method"sv, "Show"sv, "public override void Show(bool 丗丒三世丛丑丏丂三) { }"sv, ""sv, 17, -1},
+    {"PropertyInfoScreenController"sv, "method"sv, "丒丈不且东丅下丐丂"sv, "private void 丒丈不且东丅下丐丂() { }"sv, ""sv, 19, -1},
 }};
 }

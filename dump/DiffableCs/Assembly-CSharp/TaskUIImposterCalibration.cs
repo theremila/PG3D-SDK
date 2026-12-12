@@ -4,8 +4,8 @@ internal class TaskUIImposterCalibration : TaskUIImposterModeAbstract
 {
 	[SerializeField]
 	private List<ControlGroup> _controls; //Field offset: 0x68
-	private int 丑丙不丄七丕业业上; //Field offset: 0x70
-	private Random 丟丂丈丕丟丏丌丏丐; //Field offset: 0x78
+	private int 丞三丆丗丂丛万业丌; //Field offset: 0x70
+	private Random 专丆丛一一丏丕丝丌; //Field offset: 0x78
 
 	public TaskUIImposterCalibration() { }
 
@@ -13,10 +13,10 @@ internal class TaskUIImposterCalibration : TaskUIImposterModeAbstract
 
 	protected virtual void OnEnable() { }
 
-	private void 一业万东丒下丌丝与(ControlGroup 丕东丂与丞专丄丄丂) { }
+	protected virtual void 一丅世丏丛丆丌丈且() { }
 
-	protected virtual void 丑万丙丈与丒丆丘七() { }
+	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
 
-	protected virtual void 丕丙七万丛业丑万万() { }
+	private void 丏丛万丗丕三丝丞且(ControlGroup 丈丑丘丗丄丛世丛三) { }
 
 }

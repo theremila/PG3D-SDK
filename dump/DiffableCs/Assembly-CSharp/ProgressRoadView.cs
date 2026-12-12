@@ -6,40 +6,40 @@ internal sealed class ProgressRoadView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<下丕丄丒丄上一丑丒, Boolean> <>9__86_0; //Field offset: 0x8
+		public static Func<丕七世丏万丙丅与丐, Boolean> <>9__86_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丁丌丁丐且万丄万业(下丕丄丒丄上一丑丒 x) { }
+		internal bool 丂三下丕丆且丑东万(丕七世丏万丙丅与丐 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下三丅下专丌专丙丟
-	{
-		public int currentPointIndex; //Field offset: 0x10
-
-		public 下三丅下专丌专丙丟() { }
-
-		internal bool 专丂专丗丕丈丏丘七(EndlessScrollCellDynamic x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丒丆丈上丂丁世丗
+	private sealed class 上丐与丆丝丘丗下专
 	{
 		public int indexOfCurrentPointData; //Field offset: 0x10
 
-		public 丗丒丆丈上丂丁世丗() { }
+		public 上丐与丆丝丘丗下专() { }
 
-		internal bool 丑丒下丈东丑世丐丛(EndlessScrollCellDynamic x) { }
+		internal bool 与丐丆丗七丄世世东(EndlessScrollCellDynamic x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丞一丘与丛丛丒七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗七且丑专丛丟一丑
+	{
+		public int currentPointIndex; //Field offset: 0x10
+
+		public 丗七且丑专丛丟一丑() { }
+
+		internal bool 东下丛一一与东丐下(EndlessScrollCellDynamic x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 世丗且丆七七且七丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -58,7 +58,7 @@ internal sealed class ProgressRoadView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丞一丘与丛丛丒七(int <>1__state) { }
+		public 世丗且丆七七且七丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -77,12 +77,12 @@ internal sealed class ProgressRoadView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static ProgressRoadView <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
-	private static bool 丆丕丅丑丏丈丁丘丌; //Field offset: 0x8
+	private static ProgressRoadView <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
+	private static bool 三一万丟丕业丞丐丟; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 业丝三丐丟上丛丙丗; //Field offset: 0x10
+	private static Action 东丄丄七业万丅丄七; //Field offset: 0x10
 	[CompilerGenerated]
-	private Action 丐与万上与与丝丆丙; //Field offset: 0x50
+	private Action 丗下丙东丕丟与丕丁; //Field offset: 0x50
 	public UIPanel mainPanel; //Field offset: 0x58
 	public UIPanel sizePanel; //Field offset: 0x60
 	[SerializeField]
@@ -114,11 +114,11 @@ internal sealed class ProgressRoadView : PGBehaviour
 	[SerializeField]
 	private GameObject _buttonToVeteranChestContainer; //Field offset: 0xC0
 	public int _targetedProgress_DEBUG; //Field offset: 0xC8
-	private int 东丟东世丌世丗丏丞; //Field offset: 0xCC
-	private int 丕三丒业丐上丅专不; //Field offset: 0xD0
-	private int 丅丘丘丞丈丐万丞丑; //Field offset: 0xD4
-	private bool 丟专万丌丕丌丅万丂; //Field offset: 0xD8
-	private ProgressRoadPointView 不专不丆下上万丝丒; //Field offset: 0xE0
+	private int 世丅一丁丘专世万七; //Field offset: 0xCC
+	private int 专丁世丏丞丆丆丘与; //Field offset: 0xD0
+	private int 丂东丌丁丈丐丌丝业; //Field offset: 0xD4
+	private bool 业丝丝业万世专专丆; //Field offset: 0xD8
+	private ProgressRoadPointView 丄世丕丙上丞丅东丈; //Field offset: 0xE0
 	[SerializeField]
 	private PGPlaySound showRewardsSound; //Field offset: 0xE8
 	[SerializeField]
@@ -133,23 +133,23 @@ internal sealed class ProgressRoadView : PGBehaviour
 	public List<UIRect> rectsToUpdate; //Field offset: 0x110
 	[SerializeField]
 	private GameObject tpGo; //Field offset: 0x118
-	private bool 丙丗与且丅下专七丛; //Field offset: 0x120
-	private int 丞丗丕丌世丄丐一与; //Field offset: 0x124
-	private int 丄丟且一丕丑丆丒世; //Field offset: 0x128
-	private IDisposable 一丏丑丛且丙丄丒丝; //Field offset: 0x130
-	private Coroutine 丙丑丏丞丄丄七丞七; //Field offset: 0x138
-	private List<下丕丄丒丄上一丑丒> 丄丝万丗业丒丁与丟; //Field offset: 0x140
+	private bool 丄万丛丄丂丆一一丒; //Field offset: 0x120
+	private int 专丏丗丅丂丈丏丏七; //Field offset: 0x124
+	private int 丂上一丈与不丕七丄; //Field offset: 0x128
+	private IDisposable 丕三丁丗上丁万万丕; //Field offset: 0x130
+	private Coroutine 且丏丏东丅丈专七丘; //Field offset: 0x138
+	private List<丕七世丏万丙丅与丐> 丙丄丂丑三丄丕上东; //Field offset: 0x140
 	[SerializeField]
 	private UIScrollView scrollView; //Field offset: 0x148
 	[SerializeField]
 	private UIPanel scrollPanel; //Field offset: 0x150
-	private float 丂丞丌丑且丄东业万; //Field offset: 0x158
-	private float 七丑世一丁丈七世丟; //Field offset: 0x15C
-	private float 丝丕丄丆东与丏丘丄; //Field offset: 0x160
+	private float 丘与丂丈丁不一丄丌; //Field offset: 0x158
+	private float 丈丘世丂七丐丒丁丏; //Field offset: 0x15C
+	private float 丟世不丐丒丙丘丌世; //Field offset: 0x160
 	[SerializeField]
 	private AudioListener audioListener; //Field offset: 0x168
 
-	internal event Action 丐与万上与与丝丆丙
+	internal event Action 丗下丙东丕丟与丕丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -157,7 +157,7 @@ internal sealed class ProgressRoadView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal static event Action 业丝三丐丟上丛丙丗
+	internal static event Action 东丄丄七业万丅丄七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -165,37 +165,32 @@ internal sealed class ProgressRoadView : PGBehaviour
 		internal remove { } //Length: 184
 	}
 
-	public int 一万不专丏丒东丑下
-	{
-		 get { } //Length: 13
-	}
-
-	private ProgressRoadPointView 丂下业业专丄三丏丘
-	{
-		private get { } //Length: 8
-	}
-
-	public int 丅丘丘下丌丙丞上丘
-	{
-		 get { } //Length: 290
-	}
-
-	public int 丆丙丅与七丄丕东丙
-	{
-		 get { } //Length: 7
-	}
-
-	public static bool 万世业下丑世下业东
+	public static bool 丁不七且丞世一三与
 	{
 		 get { } //Length: 55
 	}
 
-	public int 丌世一丂丐东万丐丌
+	public int 丁业丑丒且一丝丞与
+	{
+		 get { } //Length: 13
+	}
+
+	public int 丆东东丅丝万丑七专
 	{
 		 get { } //Length: 7
 	}
 
-	internal static ProgressRoadView 丒丘丆丒丟丕万东东
+	private ProgressRoadPointView 下丁丅丑专丗丌东丗
+	{
+		private get { } //Length: 8
+	}
+
+	public int 下业丑丈丁丌丂且丝
+	{
+		 get { } //Length: 290
+	}
+
+	internal static ProgressRoadView 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -203,14 +198,19 @@ internal sealed class ProgressRoadView : PGBehaviour
 		private set { } //Length: 81
 	}
 
-	public int 丗不丂丞丕万丌下丕
+	public bool 丘丘丈丏下丈丟东不
+	{
+		 get { } //Length: 8
+	}
+
+	public int 业丌且下丛丌丝丆丅
 	{
 		 get { } //Length: 7
 	}
 
-	public bool 且丑七丘七与一丌三
+	public int 东三丏与丆丝丟丗丕
 	{
-		 get { } //Length: 8
+		 get { } //Length: 7
 	}
 
 	public ProgressRoadView() { }
@@ -241,11 +241,11 @@ internal sealed class ProgressRoadView : PGBehaviour
 
 	public void ScrollToCurrentPoint() { }
 
-	public void ShowLevelUpInfo(下丕丄丒丄上一丑丒 且丞一丛专丁丟丟丈) { }
+	public void ShowLevelUpInfo(丕七世丏万丙丅与丐 七丂丆东与丙业上下) { }
 
-	public void ShowPointInfo(List<下丕丄丒丄上一丑丒> 且丞一丛专丁丟丟丈) { }
+	public void ShowPointInfo(List<丕七世丏万丙丅与丐> 七丂丆东与丙业上下) { }
 
-	public void ShowPointInfo(下丕丄丒丄上一丑丒 丐下业丞丞丏且东万) { }
+	public void ShowPointInfo(丕七世丏万丙丅与丐 丞丈且一与丌且丝业) { }
 
 	public void U_Back() { }
 
@@ -253,77 +253,77 @@ internal sealed class ProgressRoadView : PGBehaviour
 
 	public void UpdateRects() { }
 
-	private void 一丁丁与东丗丙东丂() { }
+	private void 一下万丌三丏丘丙世() { }
 
-	private void 丂上丆三且丛丕三万() { }
+	private ProgressRoadPointView 一与丗丛世业丄丂不() { }
 
-	private ProgressRoadPointView 丂世与丆丆丒不丐丅() { }
+	private void 七丙七丕丄不上与上(ProgressRoadPointView 丐丞丘世丌东丙丏丁) { }
 
-	private void 丂丝下丆专不东万丂(ProgressRoadPointView 东不丗丙丂丝丟丛三) { }
+	private Transform 丄丛上且万丗不下一(int 丌与下丁丛三丒业一) { }
 
-	private bool 丆丛丞丘业丝丄且业(int 丏丛七专三丕丆世一) { }
+	private bool 丆丒丆丗一丕不业三(int 东三丑丗丟丟丑丘与) { }
 
-	private ProgressRoadPointView 丈东七万丞丟丗专丌() { }
+	private void 丆丕丟丄三一丗丆丌() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丆丟丛丙丐丆一丏世() { }
 
-	private void 三丑与丑丆七丙下七() { }
-
-	private void 三丘丁下丝东丟丟业() { }
+	private void 上丒不且丙丝东丝万() { }
 
 	[CompilerGenerated]
-	internal static void 上一且丙丝东世丕丝(Action 丞丟丟上七丗不下丐) { }
+	internal static ProgressRoadView 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	internal void 上丅丌七世万丙丑丄(Action 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(ProgressRoadView 丞丟丙丅下万丒丙七) { }
+
+	private void 不不丒丑万丑丂丈丒() { }
+
+	private bool 不且丙上万丆丏丒万(int 东三丑丗丟丟丑丘与) { }
+
+	private void 与丕上丆丂七丑丗一() { }
 
 	[CompilerGenerated]
-	internal void 上丗丒丕丞万丂丕上(Action 丞丟丟上七丗不下丐) { }
+	internal void 丏且下且一丌丘丌丙(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 下丘丅丈上丟与丁与(bool 丈丅丘丈丏且东下丑) { }
+	private void 丐丞业丕丞丛丄专丄() { }
 
-	private Transform 丌丗且丂世丗丗丞且(int 专上不丞丕丝丄丄不) { }
-
-	private bool 不丁丙丙世上七丒丕(int 丏丛七专三丕丆世一) { }
-
-	private Transform 不丒丆丑三业业万世() { }
-
-	private void 不丝世专丗丅丂世丟() { }
-
-	private void 与丁丌下丂丙丅丙丙(bool 丈丅丘丈丏且东下丑) { }
-
-	private void 与七东丟丒丑丕丂专() { }
-
-	[IteratorStateMachine(typeof(丙丞一丘与丛丛丒七))]
-	private IEnumerator 与丙丁万丅丛丒丈丟() { }
-
-	private void 丏丄三丟丏丞丅万且() { }
-
-	private void 丏且丅世丘三与丏不() { }
+	private ProgressRoadPointView 丐丟丝三上丈丂丌丐() { }
 
 	[CompilerGenerated]
-	internal static void 丏丝上一不丗丅丟七(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丑业丈下丂丁丑下下(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丐下专丕丛丆丟七丘() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丑一丄丁丂丁一丘万() { }
+	private void 丒丅万一东丁不丁丁(bool 丂东丛丂上业一丘丛) { }
 
-	private void 丑丁丛丛与丄丘丆丙() { }
+	private void 丗丁丘专丏丄丄丗丞() { }
+
+	private int 丗丒丗丆丐丞丐丂丝() { }
+
+	private void 丗丛丁与丙丁不上且(EndlessScrollCellDynamic 丗丞丏与万业丘专业) { }
 
 	[CompilerGenerated]
-	internal static ProgressRoadView 丑下与丕一丈丅丁丛() { }
+	internal void 且丆丈丂丂丗世丒业(Action 丞丟丙丅下万丒丙七) { }
+
+	private ProgressRoadPointView 世丁与丏丝丆丂东丆() { }
+
+	internal void 世丅专与且万丌丗七(int 丏丂下丘且丟万世三, int 与丏上专且丌丁丙丒) { }
+
+	[IteratorStateMachine(typeof(世丗且丆七七且七丒))]
+	private IEnumerator 世下丐上且丞丐丗丐() { }
+
+	private void 世丑丕丂世丌丙丗丁() { }
+
+	private void 丘丑丁东且与丌上上() { }
+
+	private void 丛丆专丘下丘业丝丙() { }
+
+	private void 东丘且丁丟丗三万七() { }
+
+	private void 东丞丝不丕丙丅丁丂(bool 丂东丛丂上业一丘丛) { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(ProgressRoadView 丞丟丟上七丗不下丐) { }
+	internal static void 丝丑丆世丛丌世不与(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丗东丟与三丙丁丒丘(EndlessScrollCellDynamic 丐下丝丁丁丏丆万丁) { }
-
-	private void 世东丈丅丅一专丌丘() { }
-
-	internal void 丙一丈丞上万丑业丝(int 丟丛下丂丑丒丈丅丁, int 丕三丝七丐丛不上且) { }
-
-	private int 东丑丂丑丞丆丒丁专() { }
-
-	private ProgressRoadPointView 丞一三东且丆丈丈丏() { }
+	private Transform 丝丒东不七丝上丅不() { }
 
 }

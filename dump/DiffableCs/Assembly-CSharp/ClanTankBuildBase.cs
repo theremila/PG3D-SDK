@@ -12,19 +12,19 @@ public class ClanTankBuildBase : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 丗丄丆三丝丕丞丝丈(ClanTankPlaceableItemPoint x) { }
+		internal bool 三丆丏与丌丟不不丄(ClanTankPlaceableItemPoint x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丁丑丈且丛且三专
+	private sealed class 七东东上下下不丏万
 	{
 		public string category; //Field offset: 0x10
 		public string subcategory; //Field offset: 0x18
 
-		public 丆丁丑丈且丛且三专() { }
+		public 七东东上下下不丏万() { }
 
-		internal bool 丙万丟丝三丄下丛丒(ClanTankPlaceableItemPoint x) { }
+		internal bool 丈丁七下丆丘丞丛不(ClanTankPlaceableItemPoint x) { }
 
 	}
 
@@ -32,12 +32,12 @@ public class ClanTankBuildBase : PGBehaviour
 	public List<ClanTankPlaceableItemPoint> itemPoints; //Field offset: 0x50
 	public ClanTankPlaceableItemPoint selectedItemPoint; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 丙丄丄丂一丁上上世; //Field offset: 0x60
+	private Action 丏丄七丞专丈丅三世; //Field offset: 0x60
 	public bool clickOnPointEnabled; //Field offset: 0x68
-	private 丞丆丝与丆丑下与业 丌丌丏世丌丝丟上丙; //Field offset: 0x70
-	private readonly List<ClanTankEquipInfo> 丄丈丅且丁不三丘丞; //Field offset: 0x78
+	private 丁丗七丛丑万三丙三 丂丘丄世东丗世丄七; //Field offset: 0x70
+	private readonly List<ClanTankEquipInfo> 丝丕丑丂丕且万丛下; //Field offset: 0x78
 
-	internal event Action 丙丄丄丂一丁上上世
+	internal event Action 丏丄七丞专丈丅三世
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -52,36 +52,36 @@ public class ClanTankBuildBase : PGBehaviour
 	[ContextMenu("CollectItemPints")]
 	public void CollectItemPints() { }
 
-	public ClanTankPlaceableItemPoint GetNearestPlaceableItemPoint(Vector3 丗与丒三丏丈丈丞业) { }
+	public ClanTankPlaceableItemPoint GetNearestPlaceableItemPoint(Vector3 专丙专丄丝三丗东东) { }
 
-	public ClanTankPlaceableItemPoint GetPlaceablePointById(int 丏丂丕丙丗世丂业丛) { }
+	public ClanTankPlaceableItemPoint GetPlaceablePointById(int 业丂一丛丈不且业丈) { }
 
 	private void OnDestroy() { }
 
-	public void OnSelectItemPoint(ClanTankPlaceableItemPoint 且丆一丅一丛丙丟专) { }
+	public void OnSelectItemPoint(ClanTankPlaceableItemPoint 丞东丞丑丙丄丅上丅) { }
 
 	private void Start() { }
 
 	public void UpdateView() { }
 
-	private void 丄丑丂专下丅丈丄丐(string 丛丄丏丛丟丐不丞丐, string 万上丕丞丒万丑丘业) { }
+	private void 丁七丈上丕丞丟丞丒(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+
+	private void 丂下世丈丄一丗丄东() { }
+
+	private void 七丌下一丞丟一丆丒(string 丗一专丁不丘下丞东, string 丝丞丌上丟丏丁一丂) { }
 
 	[CompilerGenerated]
-	internal void 丅七丄下七与万丆丄(Action 丞丟丟上七丗不下丐) { }
+	internal void 丄丏丛丄一丐丝丈万(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丅丑一且三丈万三丘(int 专丗丘一丏丈丌东丌) { }
+	private void 丅下七丐三丆业万丞() { }
 
-	private void 不丟丈一丙万丘丆且() { }
-
-	private void 与丈丏丞下丄丞不丙() { }
+	private void 丏专一丙一下丒丑且() { }
 
 	[CompilerGenerated]
-	internal void 丑丛丆丏下丌上丆与(Action 丞丟丟上七丗不下丐) { }
+	internal void 丘丛三七丂丗上丝东(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丒三丞三丏丕与丟丏() { }
+	internal void 丞丕业丟丕丞与上丁(List<ClanTankEquipInfo> 上丗丝万七丅丏万且) { }
 
-	private void 丙三丘丏专丒下且丏(PlaceableItemSettings 丏丆业业丘东下三丁) { }
-
-	internal void 业丈下丞丁上丟丅丝(List<ClanTankEquipInfo> 丗不专下丒丗丞丝丄) { }
+	private void 丟七丌与丄丙三丌且(int 丝下丏丕丆丂万丑上) { }
 
 }

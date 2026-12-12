@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/AndroidDisplayCutout.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "AndroidDisplayCutout"sv, "internal static class AndroidDisplayCutout"sv, ""sv, 3, -1},
-    {"PGCompany.AndroidDisplayCutout"sv, "field"sv, "丟三且丘且七上且世"sv, "private const int 丟三且丘且七上且世; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.AndroidDisplayCutout"sv, "field"sv, "丙丅与丕丅丕万丅丄"sv, "private const int 丙丅与丕丅丕万丅丄; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"PGCompany.AndroidDisplayCutout"sv, "field"sv, "丕丗丂丈丟丞丌丟丒"sv, "private const int 丕丗丂丈丟丞丌丟丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.AndroidDisplayCutout"sv, "field"sv, "丄一业丆世且丑丙丁"sv, "private const int 丄一业丆世且丑丙丁; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"PGCompany.AndroidDisplayCutout"sv, "method"sv, "Install"sv, "private static void Install() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::AfterSceneLoad (0))]"sv, 9, -1},
 }};
 }

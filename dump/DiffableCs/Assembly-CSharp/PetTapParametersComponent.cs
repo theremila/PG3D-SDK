@@ -6,6 +6,6 @@ public class PetTapParametersComponent : MonoBehaviour
 
 	public PetTapParametersComponent() { }
 
-	internal void 丒丏世丁七丕一世与(bool 下丛万丄丈一丗丘丕) { }
+	internal void 世丙丛丈丝七丝丅丙(bool 一丕丝且丌业丕不业) { }
 
 }

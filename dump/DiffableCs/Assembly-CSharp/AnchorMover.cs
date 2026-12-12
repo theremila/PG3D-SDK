@@ -13,8 +13,8 @@ public class AnchorMover : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丙丛丄与东不丘丌万() { }
+	private void 丂丞专丑丙丄万一丞() { }
 
-	private void 丝丈丗丟丈丘丕世丟() { }
+	private void 丌专专下丝上丏丆丝() { }
 
 }

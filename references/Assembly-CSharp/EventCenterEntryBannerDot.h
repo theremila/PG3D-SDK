@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "EventCenterEntryBannerDot"sv, "internal sealed class EventCenterEntryBannerDot : PGBehaviour"sv, ""sv, 3, -1},
     {"EventCenterEntryBannerDot"sv, "field"sv, "state_Selected"sv, "private GameObject state_Selected; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"EventCenterEntryBannerDot"sv, "field"sv, "state_NotSelected"sv, "private GameObject state_NotSelected; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"EventCenterEntryBannerDot"sv, "field"sv, "丙一业万丛丂上丛丛"sv, "private EventCenterEntryBaseView 丙一业万丛丂上丛丛; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"EventCenterEntryBannerDot"sv, "property"sv, "专丄丑丑丌丛上丈不"sv, "internal EventCenterEntryBaseView 专丄丑丑丌丛上丈不"sv, ""sv, 11, -1},
-    {"EventCenterEntryBannerDot.专丄丑丑丌丛上丈不"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 13, -1},
+    {"EventCenterEntryBannerDot"sv, "field"sv, "东丗下七丕上业世丝"sv, "private EventCenterEntryBaseView 东丗下七丕上业世丝; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"EventCenterEntryBannerDot"sv, "property"sv, "世且上七丘丒丌东东"sv, "internal EventCenterEntryBaseView 世且上七丘丒丌东东"sv, ""sv, 11, -1},
+    {"EventCenterEntryBannerDot.世且上七丘丒丌东东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 13, -1},
     {"EventCenterEntryBannerDot"sv, "method"sv, "EventCenterEntryBannerDot"sv, "public EventCenterEntryBannerDot() { }"sv, ""sv, 16, -1},
-    {"EventCenterEntryBannerDot"sv, "method"sv, "不专东丒丕丈一与丅"sv, "internal void 不专东丒丕丈一与丅(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 18, -1},
-    {"EventCenterEntryBannerDot"sv, "method"sv, "不丞丒丏丅与与丛专"sv, "internal EventCenterEntryBaseView 不丞丒丏丅与与丛专() { }"sv, ""sv, 20, -1},
-    {"EventCenterEntryBannerDot"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(EventCenterEntryBaseView 丈专与丟丒专上丝丝) { }"sv, ""sv, 22, -1},
+    {"EventCenterEntryBannerDot"sv, "method"sv, "丗丑丐丆丕丟丆专丗"sv, "internal EventCenterEntryBaseView 丗丑丐丆丕丟丆专丗() { }"sv, ""sv, 18, -1},
+    {"EventCenterEntryBannerDot"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(EventCenterEntryBaseView 丂丝丈世丅丄丅业与) { }"sv, ""sv, 20, -1},
+    {"EventCenterEntryBannerDot"sv, "method"sv, "世丞丈丁丛七丘上丅"sv, "internal void 世丞丈丁丛七丘上丅(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 22, -1},
 }};
 }

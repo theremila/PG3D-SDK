@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.UIKitButtonColorApplier"sv, "field"sv, "settings"sv, "public UIKitButtonColorSettings settings; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"PGCompany.UIKitButtonColorApplier"sv, "field"sv, "disabled"sv, "public bool disabled; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "UIKitButtonColorApplier"sv, "public UIKitButtonColorApplier() { }"sv, ""sv, 12, -1},
-    {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "Apply"sv, "public void Apply(UIKitButtonColorSettings 丆专丆七丛丁丆万丂) { }"sv, ""sv, 14, -1},
+    {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "Apply"sv, "public void Apply(UIKitButtonColorSettings 且丗丑丁万不不丐上) { }"sv, ""sv, 14, -1},
     {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "SetColor"sv, "public void SetColor(int 丏丛七专三丕丆世一) { }"sv, ""sv, 18, -1},
-    {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "SetDisabled"sv, "public void SetDisabled(bool 丘万丁丗七丘丈专不) { }"sv, ""sv, 20, -1},
-    {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "丄一下丙丆丂专丛丕"sv, "private void 丄一下丙丆丂专丛丕() { }"sv, ""sv, 22, -1},
+    {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "SetColor"sv, "public void SetColor(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 18, -1},
+    {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "SetDisabled"sv, "public void SetDisabled(bool 丕下丞丞七丅下三丅) { }"sv, ""sv, 20, -1},
+    {"PGCompany.UIKitButtonColorApplier"sv, "method"sv, "七专丕丝丅下一丟丆"sv, "private void 七专丕丝丅下一丟丆() { }"sv, ""sv, 22, -1},
 }};
 }

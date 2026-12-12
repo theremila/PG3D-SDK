@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExitGames/UtilityScripts/PlayerRoomIndexingExtensions.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"ExitGames.UtilityScripts"sv, "class"sv, "PlayerRoomIndexingExtensions"sv, "public static class PlayerRoomIndexingExtensions"sv, "[Extension]"sv, 4, -1},
-    {"ExitGames.UtilityScripts.PlayerRoomIndexingExtensions"sv, "method"sv, "GetRoomIndex"sv, "public static int GetRoomIndex(丆与丘万丌丒丒丌丁 player) { }"sv, "[Extension]"sv, 8, -1},
+    {"ExitGames.UtilityScripts.PlayerRoomIndexingExtensions"sv, "method"sv, "GetRoomIndex"sv, "public static int GetRoomIndex(丐下丏丘三丙上三三 player) { }"sv, "[Extension]"sv, 8, -1},
 }};
 }

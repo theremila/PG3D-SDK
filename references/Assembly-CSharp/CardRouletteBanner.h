@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_3fbc53b1d62b8115c3ac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CardRouletteBanner.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {""sv, "class"sv, "CardRouletteBanner"sv, "internal sealed class CardRouletteBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
-    {"CardRouletteBanner"sv, "field"sv, "丒丘丆丒丟丕万东东"sv, "internal static CardRouletteBanner 丒丘丆丒丟丕万东东; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {""sv, "class"sv, "CardRouletteBanner"sv, "internal sealed class CardRouletteBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
+    {"CardRouletteBanner"sv, "field"sv, "丑一三丏不丞上丅万"sv, "internal static CardRouletteBanner 丑一三丏不丞上丅万; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"CardRouletteBanner"sv, "field"sv, "rouletteView"sv, "private CardRouletteMainView rouletteView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 7, 424},
     {"CardRouletteBanner"sv, "field"sv, "rectsToUpdate"sv, "private List<UIRect> rectsToUpdate; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 9, 432},
     {"CardRouletteBanner"sv, "method"sv, "CardRouletteBanner"sv, "public CardRouletteBanner() { }"sv, ""sv, 11, -1},
@@ -23,6 +23,6 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"CardRouletteBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 27, -1},
     {"CardRouletteBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 29, -1},
     {"CardRouletteBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 31, -1},
-    {"CardRouletteBanner"sv, "method"sv, "七上丆丂丏丈不与丕"sv, "private void 七上丆丂丏丈不与丕() { }"sv, ""sv, 33, -1},
+    {"CardRouletteBanner"sv, "method"sv, "丟丅三丘丁与丘不丘"sv, "private void 丟丅三丘丁与丘不丘() { }"sv, ""sv, 33, -1},
 }};
 }

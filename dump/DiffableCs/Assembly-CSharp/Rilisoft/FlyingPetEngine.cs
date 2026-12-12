@@ -40,7 +40,7 @@ internal class FlyingPetEngine : PetEngine
 
 	}
 
-	private class PetMoveToOwnerState : 丌丛丌丆丂丂丕不丁<丞丅世且丐丞丁丆且, 丞丅世且丐丞丁丆且>
+	private class PetMoveToOwnerState : 丆三丈一丅专与丗且<下丒世丂丒丁丌不下, 下丒世丂丒丁丌不下>
 	{
 		private const float _resetMonitorInterval; //Field offset: 0x0
 		private float _resetMonitorTimeElapsed; //Field offset: 0x20
@@ -51,15 +51,15 @@ internal class FlyingPetEngine : PetEngine
 		[CompilerGenerated]
 		private Vector3 <In>b__4_0() { }
 
-		public virtual void In(丞丅世且丐丞丁丆且 fromState) { }
+		public virtual void In(下丒世丂丒丁丌不下 fromState) { }
 
-		public virtual void Out(丞丅世且丐丞丁丆且 toState) { }
+		public virtual void Out(下丒世丂丒丁丌不下 toState) { }
 
 		public virtual void Update() { }
 
 	}
 
-	private class PetMoveToTargetState : 丌丛丌丆丂丂丕不丁<丞丅世且丐丞丁丆且, 丞丅世且丐丞丁丆且>
+	private class PetMoveToTargetState : 丆三丈一丅专与丗且<下丒世丂丒丁丌不下, 下丒世丂丒丁丌不下>
 	{
 		private const float _resetMonitorInterval; //Field offset: 0x0
 		private float _resetMonitorTimeElapsed; //Field offset: 0x20
@@ -70,9 +70,9 @@ internal class FlyingPetEngine : PetEngine
 		[CompilerGenerated]
 		private Vector3 <In>b__4_0() { }
 
-		public virtual void In(丞丅世且丐丞丁丆且 fromState) { }
+		public virtual void In(下丒世丂丒丁丌不下 fromState) { }
 
-		public virtual void Out(丞丅世且丐丞丁丆且 toState) { }
+		public virtual void Out(下丒世丂丒丁丌不下 toState) { }
 
 		public virtual void Update() { }
 
@@ -92,7 +92,7 @@ internal class FlyingPetEngine : PetEngine
 		internal get { } //Length: 198
 	}
 
-	protected virtual 丌丛丌丆丂丂丕不丁<丞丅世且丐丞丁丆且, 丞丅世且丐丞丁丆且> MoveToOwnerState
+	protected virtual 丆三丈一丅专与丗且<下丒世丂丒丁丌不下, 下丒世丂丒丁丌不下> MoveToOwnerState
 	{
 		 get { } //Length: 84
 	}
@@ -102,7 +102,7 @@ internal class FlyingPetEngine : PetEngine
 		 get { } //Length: 328
 	}
 
-	protected virtual 丌丛丌丆丂丂丕不丁<丞丅世且丐丞丁丆且, 丞丅世且丐丞丁丆且> MoveToTargetState
+	protected virtual 丆三丈一丅专与丗且<下丒世丂丒丁丌不下, 下丒世丂丒丁丌不下> MoveToTargetState
 	{
 		 get { } //Length: 84
 	}
@@ -123,11 +123,11 @@ internal class FlyingPetEngine : PetEngine
 
 	internal virtual Vector3 get_MovePosition() { }
 
-	protected virtual 丌丛丌丆丂丂丕不丁<丞丅世且丐丞丁丆且, 丞丅世且丐丞丁丆且> get_MoveToOwnerState() { }
+	protected virtual 丆三丈一丅专与丗且<下丒世丂丒丁丌不下, 下丒世丂丒丁丌不下> get_MoveToOwnerState() { }
 
 	protected virtual Nullable<Vector3> get_MoveToTargetPosition() { }
 
-	protected virtual 丌丛丌丆丂丂丕不丁<丞丅世且丐丞丁丆且, 丞丅世且丐丞丁丆且> get_MoveToTargetState() { }
+	protected virtual 丆三丈一丅专与丗且<下丒世丂丒丁丌不下, 下丒世丂丒丁丌不下> get_MoveToTargetState() { }
 
 	private TargetPositionMonitor get_TargetPosMon() { }
 

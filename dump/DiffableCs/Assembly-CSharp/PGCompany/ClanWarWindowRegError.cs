@@ -4,7 +4,7 @@ internal sealed class ClanWarWindowRegError : PGBehaviour
 {
 	[SerializeField]
 	private UILabel textLabel; //Field offset: 0x50
-	private IDisposable 丑与七丁丑丗且不丟; //Field offset: 0x58
+	private IDisposable 丒丂丙丈丒丟丞不一; //Field offset: 0x58
 
 	public ClanWarWindowRegError() { }
 
@@ -14,6 +14,6 @@ internal sealed class ClanWarWindowRegError : PGBehaviour
 
 	public void U_Close() { }
 
-	internal void 东丆业万丅与专不丕(string 三上上丒东丘丝一丅) { }
+	internal void 与下上丐丁上七不三(string 丘业丑丕丕丅丙与不) { }
 
 }

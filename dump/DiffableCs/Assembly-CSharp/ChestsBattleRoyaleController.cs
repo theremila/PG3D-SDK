@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [ExecuteInEditMode]
-internal class ChestsBattleRoyaleController : VTableHolder, 三上丏丆东丙下丂丐
+internal class ChestsBattleRoyaleController : VTableHolder, 丌三业丗丞与丕下丅
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -14,22 +14,22 @@ internal class ChestsBattleRoyaleController : VTableHolder, 三上丏丆东丙�
 
 		public <>c() { }
 
-		internal short 丘丏丐世丟七丕下丂(ChestBatleRoyale chest) { }
+		internal short 不丗丞丟丗丏丝上丗(ChestBatleRoyale chest) { }
 
-		internal byte 业丟丒丑丞丆下下丂(ChestBatleRoyale chest) { }
+		internal byte 丝丕丟丂万万丛东丟(ChestBatleRoyale chest) { }
 
 	}
 
-	private class 七万丁丒丐丑且丛丗
+	private class 丐丏丝丛丂丛丑丂世
 	{
 		[CompilerGenerated]
-		private short <丄丝丏丛丌一世丁三>k__BackingField; //Field offset: 0x10
+		private short <丘上丝万丛丘丝一下>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private int <不七上丅下专世业世>k__BackingField; //Field offset: 0x14
+		private int <三业丌丘丐丝下东不>k__BackingField; //Field offset: 0x14
 		[CompilerGenerated]
-		private int <且丆上丈丏丑丄丌万>k__BackingField; //Field offset: 0x18
+		private int <丕三东丌且丑上丌下>k__BackingField; //Field offset: 0x18
 
-		internal int 一丈不丕丒三丙丆七
+		internal int 丁一丐东丝下专丛丘
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 4
@@ -37,7 +37,7 @@ internal class ChestsBattleRoyaleController : VTableHolder, 三上丏丆东丙�
 			private set { } //Length: 4
 		}
 
-		internal int 与万世丙丄丏丂丑与
+		internal int 不丐世丄上丗七与丄
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 4
@@ -45,7 +45,7 @@ internal class ChestsBattleRoyaleController : VTableHolder, 三上丏丆东丙�
 			private set { } //Length: 4
 		}
 
-		internal short 丏丛七专三丕丆世一
+		internal short 东三丑丗丟丟丑丘与
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
@@ -53,36 +53,36 @@ internal class ChestsBattleRoyaleController : VTableHolder, 三上丏丆东丙�
 			private set { } //Length: 5
 		}
 
-		internal 七万丁丒丐丑且丛丗(short 丏丛七专三丕丆世一, int 与万世丙丄丏丂丑与, int 一丈不丕丒三丙丆七) { }
+		internal 丐丏丝丛丂丛丑丂世(short 东三丑丗丟丟丑丘与, int 不丐世丄上丗七与丄, int 丁一丐东丝下专丛丘) { }
 
 		[CompilerGenerated]
-		private void 一与丌丄丙丄丝下业(short 丞丟丟上七丗不下丐) { }
+		internal int 一丘丅东万丈万丂丕() { }
 
 		[CompilerGenerated]
-		private void 一丛丄下丂丄业丝丙(int 丞丟丟上七丗不下丐) { }
+		private void 丄丐丘下不丁专丝专(int 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		internal short 七丅丈丛不丁世丒丁() { }
+		private void 丌丌丐丗丌一世丒丐(int 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		internal int 丆七丏万丅丘丈丘丅() { }
+		private void 专丈丏丌一专丐丂丟(short 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		private void 丑丕三丝丗丈丅七万(int 丞丟丟上七丗不下丐) { }
+		internal int 丗一丙不东丂丗东丅() { }
 
 		[CompilerGenerated]
-		internal int 丗丑丅东且丄上世丄() { }
+		internal short 丟丟上上丐丙丑三丅() { }
 
 	}
 
-	private class 且丝且丛专丅与东丄
+	private class 丒不且丌东不上三下
 	{
 		[CompilerGenerated]
-		private short <丄丝丏丛丌一世丁三>k__BackingField; //Field offset: 0x10
+		private short <丘上丝万丛丘丝一下>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private int <且丆上丈丏丑丄丌万>k__BackingField; //Field offset: 0x14
+		private int <丕三东丌且丑上丌下>k__BackingField; //Field offset: 0x14
 
-		internal int 一丈不丕丒三丙丆七
+		internal int 丁一丐东丝下专丛丘
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 4
@@ -90,7 +90,7 @@ internal class ChestsBattleRoyaleController : VTableHolder, 三上丏丆东丙�
 			private set { } //Length: 4
 		}
 
-		internal short 丏丛七专三丕丆世一
+		internal short 东三丑丗丟丟丑丘与
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
@@ -98,146 +98,146 @@ internal class ChestsBattleRoyaleController : VTableHolder, 三上丏丆东丙�
 			private set { } //Length: 5
 		}
 
-		internal 且丝且丛专丅与东丄(short 丏丛七专三丕丆世一, int 一丈不丕丒三丙丆七) { }
+		internal 丒不且丌东不上三下(short 东三丑丗丟丟丑丘与, int 丁一丐东丝下专丛丘) { }
 
 		[CompilerGenerated]
-		private void 一与丌丄丙丄丝下业(short 丞丟丟上七丗不下丐) { }
+		private void 丌丌丐丗丌一世丒丐(int 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		internal short 七丅丈丛不丁世丒丁() { }
+		private void 专丈丏丌一专丐丂丟(short 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		internal int 丆七丏万丅丘丈丘丅() { }
+		internal int 丗一丙不东丂丗东丅() { }
 
 		[CompilerGenerated]
-		private void 丑丕三丝丗丈丅七万(int 丞丟丟上七丗不下丐) { }
+		internal short 丟丟上上丐丙丑三丅() { }
 
 	}
 
-	internal static int 丝东丞丆丆丕且且上; //Field offset: 0x0
-	internal static ChestsBattleRoyaleController 下万丝丛业丁一丕丁; //Field offset: 0x8
-	internal static readonly Int32[] 专丙专上丌专丕业丏; //Field offset: 0x10
-	internal static readonly Int32[] 万丑丆与丂丁一东丏; //Field offset: 0x18
-	internal static readonly Int32[] 业丁丑丟丟丅丙不丛; //Field offset: 0x20
-	internal static readonly Int32[] 下丅丂丌丕且三东丞; //Field offset: 0x28
-	internal static readonly Int32[] 一丌丆丁丙丁丁与丆; //Field offset: 0x30
-	internal static readonly String[][] 万丆上专丑万丌丄丆; //Field offset: 0x38
-	internal static readonly Int32[][] 丌丕与丛业上丐丕不; //Field offset: 0x40
-	internal static readonly Int32[] 三专丅丅丑丗丘丏且; //Field offset: 0x48
-	internal static readonly Int32[] 丗丄世世丈丌丐丂丕; //Field offset: 0x50
-	internal static readonly Int32[] 三丙专丕专丗且丁丄; //Field offset: 0x58
-	internal static readonly Int32[] 丆丁丘丂丘不丘丘丁; //Field offset: 0x60
-	internal static readonly Int32[] 丆不与下丕丅丁丏世; //Field offset: 0x68
-	internal static readonly Int32[][] 丄世且专丆丅万丕丏; //Field offset: 0x70
-	private static List<Int32> 丝不丂丟丛丕丕丌丝; //Field offset: 0x78
-	private 丄丕三丐上丒丝丂丐 丆丄丅丏丂丛丟丛下; //Field offset: 0x30
-	private readonly List<ChestBatleRoyale> 三丛丅下三上丏丌丟; //Field offset: 0x38
-	private readonly Queue<且丝且丛专丅与东丄> 专丒丝万专丐丈业丟; //Field offset: 0x40
-	private readonly Queue<七万丁丒丐丑且丛丗> 丟下丙丈且万三上丅; //Field offset: 0x48
-	private readonly List<丘丘丑业丐三丅丒丁> 丞三丐丂丗下丑丐丂; //Field offset: 0x50
-	private readonly List<PickUpObject> 丆丙且万丞丄丗丈东; //Field offset: 0x58
+	internal static int 丛丂世丐丙丐丐丄丑; //Field offset: 0x0
+	internal static ChestsBattleRoyaleController 上业三三专丝世业世; //Field offset: 0x8
+	internal static readonly Int32[] 丑丆丝一丛丂丄万一; //Field offset: 0x10
+	internal static readonly Int32[] 业丌丑下丗丒与下不; //Field offset: 0x18
+	internal static readonly Int32[] 丏不丙丛上东丑丙丅; //Field offset: 0x20
+	internal static readonly Int32[] 丌三丞丅丑且丄三一; //Field offset: 0x28
+	internal static readonly Int32[] 丏丕丒世丈丟万丕世; //Field offset: 0x30
+	internal static readonly String[][] 丕业专丛上一世丌与; //Field offset: 0x38
+	internal static readonly Int32[][] 东世世丂丘丒丐不七; //Field offset: 0x40
+	internal static readonly Int32[] 上与且七丙专丑丏丁; //Field offset: 0x48
+	internal static readonly Int32[] 下一丏丛上下丞丘不; //Field offset: 0x50
+	internal static readonly Int32[] 一万上丟与丙丘不丑; //Field offset: 0x58
+	internal static readonly Int32[] 万丅丘与丗丟丝丙丄; //Field offset: 0x60
+	internal static readonly Int32[] 丛丈丝丛丒丗丘丌不; //Field offset: 0x68
+	internal static readonly Int32[][] 丌丅下世东丟丂丄丆; //Field offset: 0x70
+	private static List<Int32> 丗丁丂丈丗丄业与上; //Field offset: 0x78
+	private 一丁丘丑丈七丕七丈 丘丙三丅世丛丕丛丁; //Field offset: 0x30
+	private readonly List<ChestBatleRoyale> 三七万丟七丝丕丈不; //Field offset: 0x38
+	private readonly Queue<丒不且丌东不上三下> 丈世七丆丘三下丟丟; //Field offset: 0x40
+	private readonly Queue<丐丏丝丛丂丛丑丂世> 一丟专丟三丒专丒丅; //Field offset: 0x48
+	private readonly List<世与丟东三与丙丝丄> 丂业丂专丏丘丅与上; //Field offset: 0x50
+	private readonly List<PickUpObject> 丑七丆丈丙东丄丈丌; //Field offset: 0x58
 	public ChestBatleRoyale[] chests; //Field offset: 0x60
 	public ChestsPointsBattleRoyale[] points; //Field offset: 0x68
 	public ChestBatleRoyale[] airDropChests; //Field offset: 0x70
 	public AirDropItem[] airDropItems; //Field offset: 0x78
 	public int countAirDronInWave; //Field offset: 0x80
-	private bool 丐丄丗不下丆下丆丙; //Field offset: 0x84
-	private float 且丁业丗丐丏不下业; //Field offset: 0x88
-	private bool 不丅丏丄与东丈一丏; //Field offset: 0x8C
-	private byte 下丙丒丝下丑丂不上; //Field offset: 0x8D
+	private bool 专东丞丑丅不丞丕且; //Field offset: 0x84
+	private float 丕丟丌丕丛丈下丟丝; //Field offset: 0x88
+	private bool 丒下与丁丒上下丝丑; //Field offset: 0x8C
+	private byte 丁丘万七丙丗丏丟世; //Field offset: 0x8D
 	[SerializeField]
 	private AirDropPoints _airdropPoint; //Field offset: 0x90
-	private int 业下丝丄丈丁丄三丌; //Field offset: 0x98
-	private int 丛丄丑一七丈世丂丄; //Field offset: 0x9C
+	private int 丁一丛下丄一一丞丕; //Field offset: 0x98
+	private int 丂丗丘丂东丄一丏丑; //Field offset: 0x9C
 
-	internal static String[] 与丑上上专丂上丆七
+	internal 一丁丘丑丈七丕七丈 丕业丄三一业丈七丟
+	{
+		internal get { } //Length: 381
+	}
+
+	internal static String[] 世丈不不丂丕一丘丘
 	{
 		internal get { } //Length: 162
 	}
 
-	internal static bool 丑丝下丞万丏丂丂丆
-	{
-		internal get { } //Length: 71
-	}
-
-	internal static int 丗丏丟万丏丟丗丑丁
+	internal static int 东丏丌丁下丐丅上丄
 	{
 		internal get { } //Length: 389
 	}
 
-	internal 丄丕三丐上丒丝丂丐 世丑世业与丞丒三业
+	internal static bool 丟丄上下丂不丌丅不
 	{
-		internal get { } //Length: 381
+		internal get { } //Length: 71
 	}
 
 	private static ChestsBattleRoyaleController() { }
 
 	internal ChestsBattleRoyaleController() { }
 
-	public void AirDrop(Vector3 丝不丗丙丏丌万丌丂, float 丂丘丟丂丁丐三不丕) { }
+	public void AirDrop(Vector3 丌丅与丙丈三丟不三, float 万丘三一丕万业丂不) { }
 
-	public void KillChest(short 丏丛七专三丕丆世一, bool 业下丁一不东丙丈丛) { }
+	public void KillChest(short 东三丑丗丟丟丑丘与, bool 丗丄万丄丐丙丐丙丟) { }
 
 	private void OnDestroy() { }
 
 	private void OnDisconnectedFromPhoton() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	private void OnMasterClientSwitched(丆与丘万丌丒丒丌丁 丟专丛丝丟丛世丆丄) { }
+	private void OnMasterClientSwitched(丐下丏丘三丙上三三 丒上丑丁丞一世丛下) { }
 
-	public void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	public void Register(丘丘丑业丐三丅丒丁 丈丒丟丛七丌丑丑丅) { }
+	public void Register(世与丟东三与丙丝丄 万丒丑下且业丞一且) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 万下东丈专且丏且丈(Vector3 丝不丗丙丏丌万丌丂, int 与丗丐世丂七丆丈丌, int 丒丆业丈且七丏丏丝, double 且丟丂丂丆丞三丙丕) { }
+	private void 丁一丟丛七三丛丒丙(Hashtable 丕世上丌丆丌丑丆且) { }
 
-	private void 三丅丆与东万下丏与() { }
+	internal static IReadOnlyList<Int32> 丄万丏丝七业七丒丅() { }
 
-	internal static int 三上丆丒一丒丐上丗() { }
+	internal static int 丅世丞一丞东且丈且() { }
 
-	private void 三下丟丛上丏与与东() { }
+	internal static String[] 丆丐丁且上丏丐下一() { }
 
-	private PickUpObject 丌业丂丈丌且丈丁丕(丘丘丑业丐三丅丒丁 丈丒丟丛七丌丑丑丅) { }
+	private void 上一丒丑丑万下丅丁() { }
 
-	private void 与下一丝业且丘丂丌() { }
+	private PickUpObject 不下东与丆丝三丐丟(世与丟东三与丙丝丄 万丒丑下且业丞一且) { }
 
-	private void 与丌丟丝丗丌丛丅上(且丝且丛专丅与东丄 万丝丘且七丌与一丞) { }
+	internal void 与丙丘丄丕丑一世下(Vector3 丌丅与丙丈三丟不三, int 下三与一丙丑专丟丕, int 且丕丆与丞丐丂丒丒, double 丕丆下丝专丂万与丘) { }
 
-	internal void 与丌丟丝丗丌丛丅上(short 丏丛七专三丕丆世一) { }
+	internal void 丏丏丙丐下丅丂与丁(short 东三丑丗丟丟丑丘与, int 丁一丐东丝下专丛丘) { }
 
-	internal void 与丌丟丝丗丌丛丅上(short 丏丛七专三丕丆世一, int 一丈不丕丒三丙丆七) { }
+	internal void 丏丏丙丐下丅丂与丁(short 东三丑丗丟丟丑丘与) { }
 
-	private void 丏不不世丘业专丏丁(七万丁丒丐丑且丛丗 丈业不业上丑与丌专) { }
+	private void 丏丏丙丐下丅丂与丁(丒不且丌东不上三下 东专丘上丌丝丛丁与) { }
 
-	private void 丏不不世丘业专丏丁(short 丏丛七专三丕丆世一, int 与万世丙丄丏丂丑与, int 一丈不丕丒三丙丆七) { }
+	internal 一丁丘丑丈七丕七丈 丐不丅丘丌且且丛丈() { }
 
-	internal static IReadOnlyList<Int32> 丏世世丟丑丆下且东() { }
+	private void 丒丂丒丒丝世与世万() { }
 
-	private void 丐专世丛七不专业与() { }
+	private void 丗丐丛丏丛丂丅业丄(int 丄丝三上丁专丒不下) { }
 
-	internal static bool 丑三丅丏丗七丟丗东() { }
+	private void 丕丌三业丝丞下丄上(丐丏丝丛丂丛丑丂世 下上丂三世万丞业与) { }
 
-	private void 专丐丑丄且丘丗丈下(丘丘丑业丐三丅丒丁 丈丒丟丛七丌丑丑丅, bool 丈丌丞丂上不丌丐下 = false) { }
+	private void 丕丌三业丝丞下丄上(short 东三丑丗丟丟丑丘与, int 不丐世丄上丗七与丄, int 丁一丐东丝下专丛丘) { }
 
-	private void 且丕不丆且业丝上七(int 丙丆丝丘丑丌丅丛丗) { }
+	private void 丕世七丈丙专丄丅丄(世与丟东三与丙丝丄 万丒丑下且业丞一且, bool 丛丝丄丄丅万一不与 = false) { }
 
-	internal 丄丕三丐上丒丝丂丐 丕丈且一万丘丏丗丝() { }
+	internal static 世与丟东三与丙丝丄 丕东一丅丛丝丟与且(int 丂不七丄世万丁丆世, 业业三且不且丞丌丟 丐东与万丈丌丛丐丒, Random 专丆丛一一丏丕丝丌, 丙与丟下丏丈丈丕七 上三三丝丘丅丈上丙) { }
 
-	internal static String[] 丘丄丟丒万丄上丙丞() { }
+	internal static 世与丟东三与丙丝丄 丕东一丅丛丝丟与且(int 丂不七丄世万丁丆世, int 丐东与万丈丌丛丐丒, Random 专丆丛一一丏丕丝丌, 丙与丟下丏丈丈丕七 上三三丝丘丅丈上丙) { }
 
-	internal void 丘丑丛丟丝丄丕与丆(ChestPickUpObject 丈丏丁万世与上丁丁) { }
+	internal void 世丂丞丅丂一专丝丟(ChestPickUpObject 丂丑下丌丌专东下三) { }
 
-	internal static 丘丘丑业丐三丅丒丁 丙东丄丒且且丕东上(int 丟东不万上不丌丆且, int 丒世下丟东三丁丁丅, Random 丟丂丈丕丟丏丌丏丐, 丆丝世一丈丐万丏丗 丅丄东且丈丗专业丗) { }
+	internal static bool 世世丞丞上丐丟丗丄() { }
 
-	internal static 丘丘丑业丐三丅丒丁 丙东丄丒且且丕东上(int 丟东不万上不丌丆且, 丅丙不一与丐丗丈丕 丒世下丟东三丁丁丅, Random 丟丂丈丕丟丏丌丏丐, 丆丝世一丈丐万丏丗 丅丄东且丈丗专业丗) { }
+	private void 丘丁丈业与丒丐三丈(Vector3[] 丁丁万丗丕丅专一丂) { }
 
-	private void 业丘下万丙丁业丟丄(Vector3[] 丁丁上丈丙三下专丞) { }
+	private void 丘与一丁下丘丅丏丙() { }
 
-	private void 丟丗丞上下丁丛上丐(Hashtable 且丄丐丄丒丌东丙万) { }
+	private void 丛下丐丛丒与丈与丑() { }
 
 }

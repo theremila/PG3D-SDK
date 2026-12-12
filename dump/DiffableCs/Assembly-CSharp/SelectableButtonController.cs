@@ -3,10 +3,10 @@
 public class SelectableButtonController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action 丌丕丗东丛丅丒丌与; //Field offset: 0x20
+	private Action 不丙万丏丕丘丐丛丅; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 丅与七丈丄七丏丑丂; //Field offset: 0x28
-	internal Action 与丌三世上一丌丂丕; //Field offset: 0x30
+	private Action 丘下七一丕丒丂丏业; //Field offset: 0x28
+	internal Action 不丝一东丌丆万业丏; //Field offset: 0x30
 	public WidgetLayout widgetLayout; //Field offset: 0x38
 	public UIGrid grid; //Field offset: 0x40
 	public GridLayout gridLayout; //Field offset: 0x48
@@ -15,7 +15,7 @@ public class SelectableButtonController : MonoBehaviour
 	public SelectableButton selectedButton; //Field offset: 0x58
 	public List<SelectableButton> allButtons; //Field offset: 0x60
 
-	public event Action 丅与七丈丄七丏丑丂
+	public event Action 不丙万丏丕丘丐丛丅
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -23,7 +23,7 @@ public class SelectableButtonController : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 丌丕丗东丛丅丒丌与
+	public event Action 丘下七一丕丒丂丏业
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -34,37 +34,37 @@ public class SelectableButtonController : MonoBehaviour
 	public SelectableButtonController() { }
 
 	[CompilerGenerated]
-	public void add_onReselect(Action 丞丟丟上七丗不下丐) { }
+	public void add_onReselect(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_onSelect(Action 丞丟丟上七丗不下丐) { }
+	public void add_onSelect(Action 丞丟丙丅下万丒丙七) { }
 
-	public override void AddNewButton(SelectableButton 世丈与丗丝丒一丟上) { }
+	public override void AddNewButton(SelectableButton 三下丆丁丙丘业丄七) { }
 
 	public override void ClearAllButtons() { }
 
 	public override void ClearLayout() { }
 
-	public override void DisableButton(SelectableButton 丏丁丅丁丟丛丂东万) { }
+	public override void DisableButton(SelectableButton 七世业丅丐一下丝下) { }
 
-	public override void EnableButton(SelectableButton 丘丕丁丞丏丑与三丝) { }
+	public override void EnableButton(SelectableButton 丄丘上丕三丒丞丅丗) { }
 
 	protected override void OnDisable() { }
 
 	protected override void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_onReselect(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onReselect(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_onSelect(Action 丞丟丟上七丗不下丐) { }
+	public void remove_onSelect(Action 丞丟丙丅下万丒丙七) { }
 
-	public override bool SelectButton(SelectableButton 丞丌丑丕业丕丑丁三) { }
+	public override bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
 
-	internal void 丆丘丆上与丅专东丑(SelectableButton 不丌丕三丛丘万丙丐) { }
+	internal void 丈丞一丂丒不丘业丁() { }
 
-	internal void 不上丙丄一丞业专世() { }
+	internal void 丐与业丂万丗世丗丌() { }
 
-	internal void 丛丕丕东丆业丝且东() { }
+	internal void 且万上且下一与丐丌(SelectableButton 丑丑东且上不丅丛丙) { }
 
 }

@@ -8,19 +8,19 @@ namespace pg3d::sdk_reference::file_de0cb0e868a2f82d1d05 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SettingsCustomToggleButton.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {""sv, "class"sv, "SettingsCustomToggleButton"sv, "internal sealed class SettingsCustomToggleButton : PGBehaviour, 与丒丝三丕下丕丏与"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "SettingsCustomToggleButton"sv, "internal sealed class SettingsCustomToggleButton : PGBehaviour, 丅丘万万丂丗丟丞且"sv, ""sv, 3, -1},
     {"SettingsCustomToggleButton"sv, "field"sv, "checkStateObject"sv, "private GameObject checkStateObject; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"SettingsCustomToggleButton"sv, "field"sv, "defaultValue"sv, "private bool defaultValue; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"SettingsCustomToggleButton"sv, "field"sv, "上丞专丕丞万丝下丕"sv, "private bool 上丞专丕丞万丝下丕; //Field offset: 0x59"sv, ""sv, 9, 89},
+    {"SettingsCustomToggleButton"sv, "field"sv, "丞丄丝丛专丂东丝与"sv, "private bool 丞丄丝丛专丂东丝与; //Field offset: 0x59"sv, ""sv, 9, 89},
     {"SettingsCustomToggleButton"sv, "method"sv, "SettingsCustomToggleButton"sv, "public SettingsCustomToggleButton() { }"sv, ""sv, 11, -1},
     {"SettingsCustomToggleButton"sv, "method"sv, "CheckState"sv, "public bool CheckState() { }"sv, ""sv, 13, -1},
     {"SettingsCustomToggleButton"sv, "method"sv, "Get"sv, "public override object Get() { }"sv, ""sv, 15, -1},
     {"SettingsCustomToggleButton"sv, "method"sv, "IsDefault"sv, "public override bool IsDefault() { }"sv, ""sv, 17, -1},
-    {"SettingsCustomToggleButton"sv, "method"sv, "Set"sv, "public override void Set(object 丌东丐丄丄世下世万) { }"sv, ""sv, 19, -1},
-    {"SettingsCustomToggleButton"sv, "method"sv, "SetCheckState"sv, "public void SetCheckState(bool 丈丞丗丞丞丂世丆丒) { }"sv, ""sv, 21, -1},
+    {"SettingsCustomToggleButton"sv, "method"sv, "Set"sv, "public override void Set(object 丈业丑丏丟丝丞世丕) { }"sv, ""sv, 19, -1},
+    {"SettingsCustomToggleButton"sv, "method"sv, "SetCheckState"sv, "public void SetCheckState(bool 丛丟丆丅丆丞丟丗丁) { }"sv, ""sv, 21, -1},
     {"SettingsCustomToggleButton"sv, "method"sv, "SetDefault"sv, "public override void SetDefault() { }"sv, ""sv, 23, -1},
-    {"SettingsCustomToggleButton"sv, "method"sv, "SetReadonly"sv, "public override void SetReadonly(bool 丈丞丗丞丞丂世丆丒) { }"sv, ""sv, 25, -1},
+    {"SettingsCustomToggleButton"sv, "method"sv, "SetReadonly"sv, "public override void SetReadonly(bool 丛丟丆丅丆丞丟丗丁) { }"sv, ""sv, 25, -1},
     {"SettingsCustomToggleButton"sv, "method"sv, "SwitchCheckState"sv, "public void SwitchCheckState() { }"sv, ""sv, 27, -1},
-    {"SettingsCustomToggleButton"sv, "method"sv, "丒丟丂丒下丘丄丗丐"sv, "private void 丒丟丂丒下丘丄丗丐() { }"sv, ""sv, 29, -1},
+    {"SettingsCustomToggleButton"sv, "method"sv, "丗三丅丝丅上万业下"sv, "private void 丗三丅丝丅上万业下() { }"sv, ""sv, 29, -1},
 }};
 }

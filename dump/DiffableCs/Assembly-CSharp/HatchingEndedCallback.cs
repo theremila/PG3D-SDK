@@ -3,9 +3,9 @@
 public class HatchingEndedCallback : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丆丑丕不丌丑世不世; //Field offset: 0x0
+	private static Action 不丄东丟丌丒丆丒丞; //Field offset: 0x0
 
-	internal static event Action 丆丑丕不丌丑世不世
+	internal static event Action 不丄东丟丌丒丆丒丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -18,9 +18,9 @@ public class HatchingEndedCallback : MonoBehaviour
 	public void HatchingCompleted() { }
 
 	[CompilerGenerated]
-	internal static void 丁丙丈丐丑丈专丞丗(Action 丞丟丟上七丗不下丐) { }
+	internal static void 下上丕丌丐上丒不专(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丏丞与下丈丌世丛丑(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丒丗丆三丙东丕丌丗(Action 丞丟丙丅下万丒丙七) { }
 
 }

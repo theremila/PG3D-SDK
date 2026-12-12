@@ -12,13 +12,13 @@ internal class ModuleInsertPropertiesView : MonoBehaviour
 	private GameObject _noGadget; //Field offset: 0x38
 	[SerializeField]
 	private GadgetPreviewUI _gadgetPreview; //Field offset: 0x40
-	private 专丘丝丁不丈与丈业 丕七且丕专七业世丈; //Field offset: 0x48
-	private 且丑一丄丄丁丌丆丕 上丒丑下丘丟丌丏东; //Field offset: 0x50
+	private 丐丞丗丕丛丘丐万不 不一下丑东丕丑丁丅; //Field offset: 0x48
+	private 丞丙丄不东丘下丕丆 丗且丗丂丆与不不三; //Field offset: 0x50
 
 	public ModuleInsertPropertiesView() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(专丘丝丁不丈与丈业 丁且丝专下丁丛世丅, 且丑一丄丄丁丌丆丕 丘丒丙丕丘丏上丑万) { }
+	internal void 世丅专与且万丌丗七(丐丞丗丕丛丘丐万不 万丌丂东不丈与世专, 丞丙丄不东丘下丕丆 丝丘世下且丕丗丄一) { }
 
 }

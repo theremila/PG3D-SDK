@@ -3,26 +3,26 @@ namespace PGCompany;
 internal class ButtonOpenModuleInsertPanel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗丏与丂丝与丗三东
+	private sealed class 下下丆丙丒万丑丝丕
 	{
-		public ArmoryInfoScreenController infoScreen; //Field offset: 0x10
+		public Action actionOnHide; //Field offset: 0x10
 
-		public 丗丏与丂丝与丗三东() { }
+		public 下下丆丙丒万丑丝丕() { }
 
-		internal void 一丂专丌丙七丆丞上() { }
-
-		internal void 且万丏丟丌一与丒丝() { }
+		internal void 万丑三业丁丅万丁专() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 且世丗丟东不丗七丒
+	private sealed class 不一丏丅丗上丐丐丏
 	{
-		public Action actionOnHide; //Field offset: 0x10
+		public ArmoryInfoScreenController infoScreen; //Field offset: 0x10
 
-		public 且世丗丟东不丗七丒() { }
+		public 不一丏丅丗上丐丐丏() { }
 
-		internal void 丗丐丁丒下丌丒丏丐() { }
+		internal void 七丈丟业万丈东丙下() { }
+
+		internal void 万世世丈丒丛业丝三() { }
 
 	}
 
@@ -31,10 +31,10 @@ internal class ButtonOpenModuleInsertPanel : MonoBehaviour
 
 	public ButtonOpenModuleInsertPanel() { }
 
-	public void ShowModuleInsertPanelFromArmoryInfoScreen(Action 丗与丐丑且业且丕上 = null, Action 世一丘丅丑丅丞七不 = null) { }
+	public void ShowModuleInsertPanelFromArmoryInfoScreen(Action 丗丒丑不丛且三丆丘 = null, Action 丙东丅与上下丆丕三 = null) { }
 
-	public void ShowModuleInsertPanelFromModuleList(Action 丗与丐丑且业且丕上 = null, Action 世一丘丅丑丅丞七不 = null) { }
+	public void ShowModuleInsertPanelFromModuleList(Action 丗丒丑不丛且三丆丘 = null, Action 丙东丅与上下丆丕三 = null) { }
 
-	private void 万下丁丘丂专业丛丁(丆丛丅业丕丆丛一丁 世丅丐丆丘业丂丒丂, Action 丗与丐丑且业且丕上 = null, Action 世一丘丅丑丅丞七不 = null) { }
+	private void 与丞丐上与丌丑丘与(丄万丈世丄业丂丅与 万丙且丕丑丛丕下下, Action 丗丒丑不丛且三丆丘 = null, Action 丙东丅与上下丆丕三 = null) { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DisableHardwareBack.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "DisableHardwareBack"sv, "internal sealed class DisableHardwareBack : PGBehaviour"sv, ""sv, 3, -1},
-    {"DisableHardwareBack"sv, "field"sv, "丛专业丁不万丝三丞"sv, "private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"DisableHardwareBack"sv, "field"sv, "丟一丟丒业丒丛丈丟"sv, "private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"DisableHardwareBack"sv, "method"sv, "DisableHardwareBack"sv, "public DisableHardwareBack() { }"sv, ""sv, 7, -1},
     {"DisableHardwareBack"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 9, -1},
     {"DisableHardwareBack"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},

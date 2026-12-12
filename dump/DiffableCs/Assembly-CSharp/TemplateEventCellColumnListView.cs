@@ -3,13 +3,13 @@
 internal sealed class TemplateEventCellColumnListView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丈且丞丁不丄丟丌
+	private sealed class 丘且万上丂丘万丐丛
 	{
-		public 七世丒丂不万上丅东 cell; //Field offset: 0x10
+		public 与丙丐丄丟万丏专东 cell; //Field offset: 0x10
 
-		public 丆丈且丞丁不丄丟丌() { }
+		public 丘且万上丂丘万丐丛() { }
 
-		internal bool 丏上丞业丑丝丏丅丐(TemplateEventCellColumnView x) { }
+		internal bool 丞丟丗业业丏丁丘丏(TemplateEventCellColumnView x) { }
 
 	}
 
@@ -33,36 +33,36 @@ internal sealed class TemplateEventCellColumnListView : PGBehaviour
 	internal float defaultCellOffset; //Field offset: 0x84
 	[SerializeField]
 	internal float scrollSpeed; //Field offset: 0x88
-	private List<丗东专上丐上业丘丆> 业业丅万专不丅万万; //Field offset: 0x90
-	private BaseProgressView 丗三丏东专丞丞丛丘; //Field offset: 0x98
-	protected List<TemplateEventCellColumnView> 丝丆丅七丙丌丁七丘; //Field offset: 0xA0
+	private List<上不业东东丗丒丂丕> 东丝万丆三丞下丛东; //Field offset: 0x90
+	private BaseProgressView 丏丘丐东上丞丏丗不; //Field offset: 0x98
+	protected List<TemplateEventCellColumnView> 丆丌丁丝七丗丈世丆; //Field offset: 0xA0
 
-	internal BaseProgressView 丁与丗丅七丟丆丟一
+	internal BaseProgressView 丌专丝下与丟丆不丅
 	{
 		internal get { } //Length: 8
 	}
 
-	internal List<丗东专上丐上业丘丆> 且丑丐丘且丄丕下东
+	internal List<上不业东东丗丒丂丕> 丛一上丟丌三丏丈三
 	{
 		internal get { } //Length: 8
 	}
 
 	public TemplateEventCellColumnListView() { }
 
-	internal void 丁丑一丏丑且万丛丗(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, bool 万丑丘丂与丄丝丐丛) { }
+	internal void 七丙丁丈丑丆丂丌下(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, bool 七且丞丂丁丑丙丝丘) { }
 
-	internal List<丗东专上丐上业丘丆> 丆丑且丁业丂下丑下() { }
+	internal BaseProgressView 七丝东业三丒丒丘丛() { }
 
-	internal void 丆世下丙万专万丙专() { }
+	internal void 丄丝不七一丒业且丗() { }
 
-	private void 丌七三丌一丘丆丛一() { }
+	private void 丅上丅不不丕丝且丙() { }
 
-	internal BaseProgressView 不且与丅世丞下丁丟() { }
+	internal void 不不下丂且丞不与丞() { }
 
-	internal void 不世丅丈且丘丅丈世() { }
+	private void 丐且世万丏世丘一丌() { }
 
-	internal void 丙一丈丞上万丑业丝(List<丗东专上丐上业丘丆> 下丞上丟丗下丘丆上, BaseProgressView 且丘专下丄丝丌丒丝) { }
+	internal void 世丅专与且万丌丗七(List<上不业东东丗丒丂丕> 丐一业丘丟丈与专不, BaseProgressView 丟丏业三专丆七业丌) { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	internal List<上不业东东丗丒丂丕> 业丛专丆七业东丁丁() { }
 
 }

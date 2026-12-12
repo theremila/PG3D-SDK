@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanRequestsWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
     {""sv, "class"sv, "ClanRequestsWrapGridItem"sv, "public class ClanRequestsWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
-    {"ClanRequestsWrapGridItem"sv, "field"sv, "与丌一丕丘丁一丌丘"sv, "private bool 与丌一丕丘丁一丌丘; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"ClanRequestsWrapGridItem"sv, "field"sv, "丁丝丟丒丕上丏丘丕"sv, "private bool 丁丝丟丒丕上丏丘丕; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"ClanRequestsWrapGridItem"sv, "field"sv, "levelLabel"sv, "private UILabel levelLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 7, 56},
     {"ClanRequestsWrapGridItem"sv, "field"sv, "messageLabel"sv, "private UILabel messageLabel; //Field offset: 0x40"sv, "[SerializeField]"sv, 9, 64},
     {"ClanRequestsWrapGridItem"sv, "field"sv, "nameLabel"sv, "private UILabel nameLabel; //Field offset: 0x48"sv, "[SerializeField]"sv, 11, 72},
     {"ClanRequestsWrapGridItem"sv, "field"sv, "parentPanel"sv, "protected GameObject parentPanel; //Field offset: 0x50"sv, "[SerializeField]"sv, 13, 80},
-    {"ClanRequestsWrapGridItem"sv, "field"sv, "业丑丆丁七丂丙丒专"sv, "private 丝丐上与三丆丂三上 业丑丆丁七丂丙丒专; //Field offset: 0x58"sv, ""sv, 14, 88},
+    {"ClanRequestsWrapGridItem"sv, "field"sv, "丅丁世丈丏丅丑丞丕"sv, "private 丕丄丕七丂不丂丁丁 丅丁世丈丏丅丑丞丕; //Field offset: 0x58"sv, ""sv, 14, 88},
     {"ClanRequestsWrapGridItem"sv, "field"sv, "rateLabel"sv, "private UILabel rateLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 16, 96},
     {"ClanRequestsWrapGridItem"sv, "field"sv, "table"sv, "private UITable table; //Field offset: 0x68"sv, "[SerializeField]"sv, 18, 104},
     {"ClanRequestsWrapGridItem"sv, "field"sv, "clanRankSprite"sv, "private UISprite clanRankSprite; //Field offset: 0x70"sv, "[SerializeField]"sv, 20, 112},
@@ -24,9 +24,9 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"ClanRequestsWrapGridItem"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 28, -1},
     {"ClanRequestsWrapGridItem"sv, "method"sv, "U_AcceptCLick"sv, "public void U_AcceptCLick() { }"sv, ""sv, 30, -1},
     {"ClanRequestsWrapGridItem"sv, "method"sv, "U_RejectClick"sv, "public void U_RejectClick() { }"sv, ""sv, 32, -1},
-    {"ClanRequestsWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且丒丒且丛丐丈丘不) { }"sv, ""sv, 34, -1},
-    {"ClanRequestsWrapGridItem"sv, "method"sv, "业丏七丈东丒世世丙"sv, "private void 业丏七丈东丒世世丙(int 丒丟专丞丆丏与下业) { }"sv, ""sv, 36, -1},
-    {"ClanRequestsWrapGridItem"sv, "method"sv, "丛东一下丒丒丝丝万"sv, "private void 丛东一下丒丒丝丝万(string 丞丘下三丗且七丄丏) { }"sv, ""sv, 38, -1},
-    {"ClanRequestsWrapGridItem"sv, "method"sv, "丟丞丙丙万专东七丒"sv, "private void 丟丞丙丙万专东七丒(bool 不丁丒三与万丆丑专) { }"sv, "[CompilerGenerated]"sv, 41, -1},
+    {"ClanRequestsWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }"sv, ""sv, 34, -1},
+    {"ClanRequestsWrapGridItem"sv, "method"sv, "七丛丗丈丌七丝万丕"sv, "private void 七丛丗丈丌七丝万丕(int 三万丒丁与丕一一丘) { }"sv, ""sv, 36, -1},
+    {"ClanRequestsWrapGridItem"sv, "method"sv, "丄业丌丏丏丝丕七业"sv, "private void 丄业丌丏丏丝丕七业(bool 一东丏不丗下丛专世) { }"sv, "[CompilerGenerated]"sv, 39, -1},
+    {"ClanRequestsWrapGridItem"sv, "method"sv, "丑丗丗丙丛丙丆不丙"sv, "private void 丑丗丗丙丛丙丆不丙(string 丙丁丆专丘丆与丌上) { }"sv, ""sv, 41, -1},
 }};
 }

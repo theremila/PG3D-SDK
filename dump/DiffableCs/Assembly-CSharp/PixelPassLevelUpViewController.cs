@@ -8,9 +8,9 @@ internal sealed class PixelPassLevelUpViewController : PGBehaviour
 	private GameObject blockScreen; //Field offset: 0x58
 	[SerializeField]
 	private PixelPassAnimatedProgressView animatedProgressView; //Field offset: 0x60
-	private bool 丘丐丏专丞专上业世; //Field offset: 0x68
-	private int 丘丁丝丟与专丙丏东; //Field offset: 0x6C
-	private int 丙业且不丞丑丌丆丌; //Field offset: 0x70
+	private bool 丄丞丑丈丌一上业业; //Field offset: 0x68
+	private int 下专丟丘下丏专三专; //Field offset: 0x6C
+	private int 丆丟丕世丄丒丛丙丞; //Field offset: 0x70
 
 	public PixelPassLevelUpViewController() { }
 
@@ -18,11 +18,11 @@ internal sealed class PixelPassLevelUpViewController : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丅丑一且三丈万三丘(丝万丗丆丂丐丂丏丟 丗不专下丒丗丞丝丄) { }
+	private void 丁丐丈丆万丆上丙丄() { }
 
 	[CompilerGenerated]
-	private void 下丝丏与七丆下东上() { }
+	private void 东丄丏丄且丁丏世七() { }
 
-	private void 丑丐丌丝丕丐丆丂丛() { }
+	private void 丟七丌与丄丙三丌且(丈丆丒丑丅下丁丝丛 上丗丝万七丅丏万且) { }
 
 }

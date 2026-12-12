@@ -12,97 +12,97 @@ internal class SquareFieldCell : PGBehaviour
 
 		public <>c() { }
 
-		internal int 不丞丙丟丕一丟三不(RaycastHit hit, RaycastHit raycastHit) { }
+		internal int 丄丒三上且万丑丈世(RaycastHit hit, RaycastHit raycastHit) { }
 
 	}
 
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private Vector3 _coordinate; //Field offset: 0x50
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private int _rotation; //Field offset: 0x5C
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private SquareFieldCellSize _size; //Field offset: 0x60
 	[SerializeField]
 	private Transform _body; //Field offset: 0x68
 	[SerializeField]
 	protected GameObject _cellObject; //Field offset: 0x70
-	internal bool 专丞丁丞丟丄丁丘丙; //Field offset: 0x78
-	internal bool 专丙上丘丁丘丂丏丌; //Field offset: 0x79
-	private bool 丟丞丌丘上丕东丐丕; //Field offset: 0x7A
-	internal bool 且丅三丒丆丂下丞丂; //Field offset: 0x7B
-	internal GameObject 世丟丏不丁三丞世丘; //Field offset: 0x80
-	internal bool 万丐丅丄丛丑业丟丏; //Field offset: 0x88
+	internal bool 丗七与万丅一丈丗七; //Field offset: 0x78
+	internal bool 万丏丙丙且丕且丐丆; //Field offset: 0x79
+	private bool 丘七与丑丆丝业且丛; //Field offset: 0x7A
+	internal bool 丟丟丙丝三世丁与丅; //Field offset: 0x7B
+	internal GameObject 丝与丑丄丄丐丕丁七; //Field offset: 0x80
+	internal bool 丛上丒丟丗丂且东三; //Field offset: 0x88
 	[SerializeField]
 	private float cameraZoomAfterSetup; //Field offset: 0x8C
 	[SerializeField]
 	private float cameraZoomSpeed; //Field offset: 0x90
-	internal PlaceableItemSettings 丏丆业业丘东下三丁; //Field offset: 0x98
+	internal PlaceableItemSettings 丏丂丈丂三丑丁丛丆; //Field offset: 0x98
 
-	internal int 三丛业一不丐且专七
+	internal int 七丌丗丘丞丝丕丑世
 	{
 		internal get { } //Length: 4
 		internal set { } //Length: 217
 	}
 
-	internal GameObject 丕三专丕丛丄下下丆
+	internal GameObject 丄东丞与世万上丑丑
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 678
 	}
 
-	internal Vector3 丘且与丈不丛世专专
-	{
-		internal get { } //Length: 19
-		internal set { } //Length: 182
-	}
-
-	internal SquareFieldCellSize 丙丞丟与丅与丟丝丗
+	internal SquareFieldCellSize 不丙丝七丅丘丆丞不
 	{
 		internal get { } //Length: 4
 		private set { } //Length: 4
 	}
 
+	internal Vector3 业东丛与丄丝丕上丐
+	{
+		internal get { } //Length: 19
+		internal set { } //Length: 182
+	}
+
 	public SquareFieldCell() { }
 
-	internal int 丁丅丒丐丛丌丄一三() { }
+	internal GameObject 一三业上不丘丞丌丑() { }
 
-	internal override void 丄下东丝丘丌丘万丟() { }
+	internal SquareFieldCellSize 丄东业丄专丐丙丁业() { }
 
-	internal Vector3 丆下丌万丈丒丆丐专(Vector3 三三丟丝丕丝上丕专) { }
+	internal override void 丆丁丙下万丛且丟一() { }
 
-	private void 万丅丒丐丐丈不丌丅(SquareFieldCellSize 丞丟丟上七丗不下丐) { }
+	internal override void 万丂与丝上万丙丕一() { }
 
-	internal override void 丈丞业万丐丑万丙丗() { }
+	internal int 万丆丌七丌且三丗丑() { }
 
-	internal Vector2 上丌丂丅上一三专一() { }
+	internal void 万丝丁丝丝丟三丒万(int 丞丟丙丅下万丒丙七) { }
 
-	internal void 丏丗丑丆三不丏七且(GameObject 丞丟丟上七丗不下丐) { }
+	private void 三丛丈丆丌丂丞丂丁(SquareFieldCellSize 丞丟丙丅下万丒丙七) { }
 
-	internal void 丒一丑丕万与专丐丑() { }
+	private RaycastHit 上万丘丐不丑与丌丝(Vector3 上丅丟丂丌东丛下丝) { }
 
-	private void 专三丐业丗丝丒丏专(bool 丄丂上丌丆丟世专丄) { }
+	internal Vector3 下丄丄丄丘一且丝丟(Vector3 上丁丄东专丅丂丏下) { }
 
-	internal void 专且丄丕专丛丏丁丏(int 丞丟丟上七丗不下丐) { }
+	internal void 丏与丐丕丟世丙七丅(GameObject 丞丟丙丅下万丒丙七) { }
 
-	internal SquareFieldCellSize 世丂丆丐丑不丅丝与() { }
+	internal Vector3 专丅丑与丏丌丏丏丛() { }
 
-	internal override void 丙一丈丞上万丑业丝(Vector3 三三丟丝丕丝上丕专, SquareFieldCellSize 丅丐万下丙丂丁丆业, int 丞与丘丈丈丗丌丟丑, GameObject 丂丈丂丟世丒丄丗三, PlaceableItemSettings 丏丆业业丘东下三丁, bool 丏一世丑万丗丐上丝, bool 丄丂上丌丆丟世专丄, bool 丞上业丑一七世一丏) { }
+	private List<RaycastHit> 丗丗丂下丝丄世不丏(Vector3 丌丅与丙丈三丟不三) { }
 
-	internal Vector3 丙丌世丈丙丐丄丞丟() { }
+	internal void 且丑丏七三万丝丆丝(Vector3 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙丗丕丗丁丈世下世(Vector3 丞丟丟上七丗不下丐) { }
+	internal Vector2 世丁且丄丂丅丟丏丌() { }
 
-	private RaycastHit 丙丛万一丒丟丂丏万(Vector3 丟不丐三且丒且丙丕) { }
+	internal override void 世丅专与且万丌丗七(Vector3 上丁丄东专丅丂丏下, SquareFieldCellSize 世丞丞一丒不业丁丟, int 丆丗世世丟与一丁下, GameObject 上丈丏一丝丗下与专, PlaceableItemSettings 丏丂丈丂三丑丁丛丆, bool 不不与丒世世七丟丟, bool 丞丏世丌专丏丐下丗, bool 丑丒丆丆不专丕与丞) { }
 
-	internal override void 业丕丗世与世专与丞() { }
+	internal override void 业丆丘专丝丝丛丕丛() { }
 
-	internal GameObject 丛丄丗下丐业七丑一() { }
+	private void 东丑丏丏下不丌业丟(bool 丞丏世丌专丏丐下丗) { }
 
-	internal void 丛丈业与下丟丌业丛(bool 东丝丝丒丆丗一七不 = false) { }
+	internal void 丞丌丑专丅丄七且一(bool 丘专万丈不与丙东丄 = false) { }
 
-	private List<RaycastHit> 丝业丕丁丛丅丁业丟(Vector3 丝不丗丙丏丌万丌丂) { }
+	internal void 丟丌丕业丏七专丕丒() { }
 
 }

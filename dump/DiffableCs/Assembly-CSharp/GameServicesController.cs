@@ -14,16 +14,16 @@ internal sealed class GameServicesController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 下七丂丙丕东丗不业(bool success) { }
+		internal void 丂丂丄丟丑上丝丈下(bool success) { }
 
-		internal void 丐一丕一丁丙三万丗(bool success) { }
+		internal void 不丈丅丈丞丕丂丙不(bool success) { }
 
-		internal void 业丞丅下丙丗七丒丞(bool success) { }
+		internal void 丏丂丗三丅与不世世(bool success) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒丏七丆丗丄丑三不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世东不且不丅丟一丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -44,7 +44,7 @@ internal sealed class GameServicesController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒丏七丆丗丄丑三不(int <>1__state) { }
+		public 世东不且不丅丟一丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -62,9 +62,9 @@ internal sealed class GameServicesController : MonoBehaviour
 
 	}
 
-	private static GameServicesController 丑丝丈下下下丁丗丒; //Field offset: 0x0
+	private static GameServicesController 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
 
-	internal static GameServicesController 丒丘丆丒丟丕万东东
+	internal static GameServicesController 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 78
 	}
@@ -77,11 +77,11 @@ internal sealed class GameServicesController : MonoBehaviour
 
 	public void WaitAuthenticationAndIncrementBeginnerAchievement() { }
 
-	[IteratorStateMachine(typeof(丒丏七丆丗丄丑三不))]
-	private static IEnumerator 七丕且下丂丆丈丛业() { }
+	[IteratorStateMachine(typeof(世东不且不丅丟一丝))]
+	private static IEnumerator 丈业丝专丘专丁三万() { }
 
-	internal static GameServicesController 丑下与丕一丈丅丁丛() { }
+	internal static GameServicesController 丌丗丆丌不丑丝世下() { }
 
-	private static void 丝丐万丕一丁丌不丕() { }
+	private static void 世下丘丌七丝丈东七() { }
 
 }

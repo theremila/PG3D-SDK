@@ -6,8 +6,8 @@ public class DuelEmojiController : EmojiController
 
 	public DuelEmojiController() { }
 
-	internal virtual bool 丄丂东一丝万丆丞丝(NetworkStartTable 上不丝三丟丟上丟业) { }
+	protected virtual void 下丏七丏一丁丆专丞(EmojiChat 世与丑丑丐下丕下与) { }
 
-	protected virtual void 业且丂业丁丈丗下丞(EmojiChat 与东丅丑丈丟丅丛丝) { }
+	internal virtual bool 丏丛丆丈丌丆丁丗业(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
 
 }

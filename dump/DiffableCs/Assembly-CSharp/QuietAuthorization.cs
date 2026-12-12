@@ -12,12 +12,12 @@ internal class QuietAuthorization : Singleton<QuietAuthorization>
 
 		public <>c() { }
 
-		internal bool 一万世丘丂丑丘七丐() { }
+		internal bool 下东丐丝丕丘丕丂丙() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂世丌上丘丕丅上丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丆上丗丕丒丞东丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal class QuietAuthorization : Singleton<QuietAuthorization>
 		}
 
 		[DebuggerHidden]
-		public 丂世丌上丘丕丅上丈(int <>1__state) { }
+		public 丂丆上丗丕丒丞东丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,15 +54,15 @@ internal class QuietAuthorization : Singleton<QuietAuthorization>
 
 	}
 
-	private Coroutine 且七不丁三丘一丅丈; //Field offset: 0x20
-	private bool 三与专不丘丛专东丈; //Field offset: 0x28
+	private Coroutine 与三丒丞上业丅且万; //Field offset: 0x20
+	private bool 专东丈丏丁丁丞丟与; //Field offset: 0x28
 
-	internal bool 丅一万上丅丛丅七丞
+	internal bool 万上丄一丙业丐丒丐
 	{
-		internal get { } //Length: 691
+		internal get { } //Length: 804
 	}
 
-	internal bool 丑丅与丗丗丙丐丁丛
+	internal bool 专丁上下丁三丌丙业
 	{
 		internal get { } //Length: 134
 	}
@@ -71,21 +71,21 @@ internal class QuietAuthorization : Singleton<QuietAuthorization>
 
 	private void Awake() { }
 
-	[IteratorStateMachine(typeof(丂世丌上丘丕丅上丈))]
-	private IEnumerator 丁丑万不丗上丛业丆() { }
+	internal bool 丆丑业三丂三丆丅上() { }
 
-	private void 丂丕丝丁丕万丞丁丐() { }
+	internal void 万不丏东丕丗丙丏丂() { }
 
-	internal void 七丌丒三丗丈丄上丛() { }
+	[IteratorStateMachine(typeof(丂丆上丗丕丒丞东丘))]
+	private IEnumerator 万丘万且丆丙丄丂世() { }
 
-	internal bool 三三丛丟丄业业下丌() { }
+	internal static bool 丌丒丑丄丒丑丘丄且(AuthorizationStates 丒丕三丗七且丑丄且) { }
 
-	internal bool 丌一丄一丒丈丁下丐() { }
+	private void 丏业丈丘丄丏且与不() { }
 
-	private void 丌丆七丟丙丈丗丗丁() { }
+	internal bool 丒与与七专丘与丟丘() { }
 
-	internal static bool 丙七万丆丄与三与丕(AuthorizationStates 丗丁丈丒丕三丗东丅) { }
+	private void 且丕上七丟丙丞丈丌() { }
 
-	private void 丝丝不丒丈丌丑不丟() { }
+	private void 丝世丌丛丌丗七万丒() { }
 
 }

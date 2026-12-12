@@ -11,6 +11,6 @@ public class EventCenterNotificationBanner : BannerWindowWithBack
 
 	public void ToEventCenter() { }
 
-	internal static bool 与丒丅丐丝丟不专专() { }
+	internal static bool 丄丑三丄丌丐丝丌且() { }
 
 }

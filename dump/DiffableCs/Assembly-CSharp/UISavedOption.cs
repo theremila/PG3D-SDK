@@ -4,11 +4,11 @@
 public class UISavedOption : MonoBehaviour
 {
 	public string keyName; //Field offset: 0x20
-	private UIPopupList 丑丑万丈丑万丏丒万; //Field offset: 0x28
-	private UIToggle 业三丒丌丆丅七丅丘; //Field offset: 0x30
-	private UIProgressBar 业七丅丈丘丒业丏七; //Field offset: 0x38
+	private UIPopupList 业丕丄丈丐上三丏丆; //Field offset: 0x28
+	private UIToggle 万与且七东丟丒一丞; //Field offset: 0x30
+	private UIProgressBar 丛专丞丛不且丅丝专; //Field offset: 0x38
 
-	private string 丞丝丒万丄上丒丅丑
+	private string 丁丑上丌下专丈一丆
 	{
 		private get { } //Length: 95
 	}
@@ -27,6 +27,6 @@ public class UISavedOption : MonoBehaviour
 
 	public void SaveState() { }
 
-	private string 丁丞丑丅三丆丁与东() { }
+	private string 丕且丕三专丌丘丌丅() { }
 
 }

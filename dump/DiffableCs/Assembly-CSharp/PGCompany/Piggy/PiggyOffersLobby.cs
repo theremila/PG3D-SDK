@@ -3,7 +3,7 @@ namespace PGCompany.Piggy;
 internal sealed class PiggyOffersLobby : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 东丌丏丑丏与丐丅丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丄世丙世丑丒丅且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class PiggyOffersLobby : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东丌丏丑丏与丐丅丆(int <>1__state) { }
+		public 一丄世丙世丑丒丅且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,13 +44,13 @@ internal sealed class PiggyOffersLobby : PGBehaviour
 	private GoblinHeader _headerTime; //Field offset: 0x50
 	[SerializeField]
 	private TextMeshBounds _textMeshLevel; //Field offset: 0x58
-	private Coroutine 三丟丝丘丅丌上上丄; //Field offset: 0x60
+	private Coroutine 业丛万丌丕三丁上丆; //Field offset: 0x60
 
 	public PiggyOffersLobby() { }
 
-	internal void 丙一丈丞上万丑业丝(bool 下丛万丄丈一丗丘丕) { }
+	[IteratorStateMachine(typeof(一丄世丙世丑丒丅且))]
+	private IEnumerator 丏丏丗丙一丁一丒丞() { }
 
-	[IteratorStateMachine(typeof(东丌丏丑丏与丐丅丆))]
-	private IEnumerator 丞万业丒不丙专东丙() { }
+	internal void 世丅专与且万丌丗七(bool 一丕丝且丌业丕不业) { }
 
 }

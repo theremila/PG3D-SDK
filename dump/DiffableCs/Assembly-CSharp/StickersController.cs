@@ -2,14 +2,14 @@
 
 public class StickersController : MonoBehaviour
 {
-	internal static string 丂三丗丕专不丈丒丗; //Field offset: 0x0
-	internal static string 丂世世与专丆丒丆三; //Field offset: 0x8
-	internal static string 世丈专不丕丙丝东不; //Field offset: 0x10
+	internal static string 丙丛下丗丕且且三丁; //Field offset: 0x0
+	internal static string 丝三且上丘丑世与丅; //Field offset: 0x8
+	internal static string 丝丛丐三专上业丑丘; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 上专丌不丑丗世丈不; //Field offset: 0x18
-	private static Dictionary<七丘不丞世且丌不丒, String> 丆一丗丗业丞一丞丂; //Field offset: 0x20
+	private static Action 上丝丈丑丑丞世业七; //Field offset: 0x18
+	private static Dictionary<丞不东丏东一业丅万, String> 丌与三丁丄丑丗丈丗; //Field offset: 0x20
 
-	internal static event Action 上专丌不丑丗世丈不
+	internal static event Action 上丝丈丑丑丞世业七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -21,28 +21,28 @@ public class StickersController : MonoBehaviour
 
 	public StickersController() { }
 
-	internal static bool 丁丈丅七丏丂丆丙一() { }
-
-	internal static string 丁丕丈东三丒丆丞万(七丘不丞世且丌不丒 丝丞丝丙一丏丟万下) { }
-
-	internal static 七丈丂专丐丒丄专东 丄丗世丌丈丈丂与下(丆丌丈与丆世丈下且 专丙丛丈一丘丝一丆) { }
+	internal static 丘丒七万丁丅下且丆 一上丞丞下丄与丐丒(丙丄丏与万下丗丛万 七三丈丂且下丑上丆) { }
 
 	[CompilerGenerated]
-	internal static void 丅丗且丒丆丈一不丛(Action 丞丟丟上七丗不下丐) { }
+	internal static void 一丘东丒世丅丅丆万(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static List<丆丌丈与丆世丈下且> 丆丗丆丂不且万一业() { }
+	internal static 丞不东丏东一业丅万 三丞世丌丑上不丙丄(丙丄丏与万下丗丛万 七三丈丂且下丑上丆) { }
 
-	internal static 七丘不丞世且丌不丒 与丑丁世丌丆丞万七(丆丌丈与丆世丈下且 专丙丛丈一丘丝一丆) { }
+	internal static string 上万七丑七丄丅一丕(丞不东丏东一业丅万 丘万丄丘丐业丝不下) { }
 
-	internal static bool 丐万丁丌一世下一丞(丆丌丈与丆世丈下且 专丙丛丈一丘丝一丆) { }
+	internal static bool 与丛万丈丐丅丘上丌(丙丄丏与万下丗丛万 七三丈丂且下丑上丆) { }
 
-	internal static void 专万丂与东丆丄业东(丆丌丈与丆世丈下且 万丙丟且丌丌世万丆) { }
+	internal static void 专丏万下丈世丁一七(丙丄丏与万下丗丛万 三丒丟七世一丄且丆) { }
 
-	internal static bool 丛丄上上不丞丙丙与() { }
+	internal static void 丕丛上丛丅业丘不丕() { }
 
 	[CompilerGenerated]
-	internal static void 东丏丕丘丆与丘丈丏(Action 丞丟丟上七丗不下丐) { }
+	internal static void 世丘与丆丙丑丂丙不(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丝上七丄丙不东下东() { }
+	internal static bool 业专下丏丑七丟丆一() { }
+
+	internal static bool 丝上丑丆东丈丁丅东() { }
+
+	internal static List<丙丄丏与万下丗丛万> 丝丑丏与万丐世丞丆() { }
 
 }

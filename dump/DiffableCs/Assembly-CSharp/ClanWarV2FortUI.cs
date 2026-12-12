@@ -30,10 +30,10 @@ internal sealed class ClanWarV2FortUI : PGBehaviour
 	private Transform clanInfoHolder; //Field offset: 0xC0
 	[SerializeField]
 	private List<UIWidget> clanColorRessivers; //Field offset: 0xC8
-	private ClanWarV2Fort 丞三丑丄丞丑东一丒; //Field offset: 0xD0
+	private ClanWarV2Fort 丙一丑丈丝丑丑与丙; //Field offset: 0xD0
 	public float barAlphaMult; //Field offset: 0xD8
 
-	internal ClanWarV2Fort 丂下丟专业丙丆丟丑
+	internal ClanWarV2Fort 丈丆与七丟上与不东
 	{
 		internal get { } //Length: 8
 	}
@@ -48,16 +48,16 @@ internal sealed class ClanWarV2FortUI : PGBehaviour
 
 	public void U_ShowClanInfo() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal ClanWarV2Fort 丆七丁丄且丅上丂丝() { }
 
-	private void 与七丆丛丑丘三丆丗() { }
+	private Vector3 不丛丁丟专三东丟丑(Transform 与丅丄且一丝丙丟专, Vector3 丄丞上专丑与七丘且) { }
 
-	private Vector3 丒业丙丙丛丙一丒丛(Transform 丑丈丏业世丅且丙丏, Vector3 丙且万丗丝专专丂丝) { }
+	private void 丏一丘丑丁丟丁七下() { }
 
-	private void 世丆三丕丘上丙丂东() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal ClanWarV2Fort 丘丈专一丆专且东上() { }
+	internal void 世丅专与且万丌丗七(ClanWarV2Fort 东不丛丛丞丙丕丈丅) { }
 
-	internal void 丙一丈丞上万丑业丝(ClanWarV2Fort 丂丂丕专丂丛丅丘丒) { }
+	private void 丛丒丛丟丆万丆丄七() { }
 
 }

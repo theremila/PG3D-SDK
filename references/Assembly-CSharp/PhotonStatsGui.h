@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PhotonStatsGui"sv, "method"sv, "PhotonStatsGui"sv, "public PhotonStatsGui() { }"sv, ""sv, 13, -1},
     {"PhotonStatsGui"sv, "method"sv, "OnGUI"sv, "public void OnGUI() { }"sv, ""sv, 15, -1},
     {"PhotonStatsGui"sv, "method"sv, "Start"sv, "public void Start() { }"sv, ""sv, 17, -1},
-    {"PhotonStatsGui"sv, "method"sv, "TrafficStatsWindow"sv, "public void TrafficStatsWindow(int 丝丒丕丞七丛且丟丘) { }"sv, ""sv, 19, -1},
+    {"PhotonStatsGui"sv, "method"sv, "TrafficStatsWindow"sv, "public void TrafficStatsWindow(int 丆丝专丂丒丅丏丄一) { }"sv, ""sv, 19, -1},
     {"PhotonStatsGui"sv, "method"sv, "Update"sv, "public void Update() { }"sv, ""sv, 21, -1},
 }};
 }

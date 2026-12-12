@@ -23,12 +23,12 @@ internal sealed class TaskUIImposterModeStabilizeControls : TaskUIImposterModeAb
 
 	protected virtual void OnEnable() { }
 
-	public void OnPointerDown(bool 业丆丟不丅丛专丕世) { }
+	public void OnPointerDown(bool 丂万丐丝丒不且与丐) { }
 
 	private void Update() { }
 
-	protected virtual void 丑万丙丈与丒丆丘七() { }
+	protected virtual void 一丅世丏丛丆丌丈且() { }
 
-	protected virtual void 丕丙七万丛业丑万万() { }
+	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
 
 }

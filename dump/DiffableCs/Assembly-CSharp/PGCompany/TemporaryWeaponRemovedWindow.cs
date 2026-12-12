@@ -3,57 +3,57 @@ namespace PGCompany;
 internal sealed class TemporaryWeaponRemovedWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丐丅业上丛上丅丝
+	private sealed class 一上一丏丒丗丏丈丘
 	{
 		public Action action; //Field offset: 0x10
 
-		public 丏丐丅业上丛上丅丝() { }
+		public 一上一丏丒丗丏丈丘() { }
 
-		internal void 丑与不业丙万丆世丆(GameObject _) { }
+		internal void 三丗丌丙下丐丑且上(GameObject _) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业世丒万丏专万丂丐
+	private sealed class 丛丂上丗丕丐丝丑与
 	{
 		public int weaponIndex; //Field offset: 0x10
 
-		public 业世丒万丏专万丂丐() { }
+		public 丛丂上丗丕丐丝丑与() { }
 
-		internal bool 丆丆丌七万世丁与丅(且丝丄七丌丆丁三丛 removal) { }
+		internal bool 丕丏丛且世丑丟丕万(丏丁东丌丕上丕丒丐 removal) { }
 
 	}
 
-	internal const string 丄丆丐专不与丞丝丘; //Field offset: 0x0
-	internal static Func<String, Boolean> 东下丆丄丌丐丛丗丆; //Field offset: 0x0
-	internal const string 东丞丝丑丏丕丐丒七; //Field offset: 0x0
-	internal const string 一丒丂世一丙丈不丌; //Field offset: 0x0
-	internal const string 丗丙丅丆七且丑丈丁; //Field offset: 0x0
-	internal const string 专下丂丅丙丂上丛东; //Field offset: 0x0
-	internal const string 丆一丟丐丛上且世丗; //Field offset: 0x0
-	internal const string 丏丘丁丆且丝丙丟丐; //Field offset: 0x0
-	internal const string 丅丅丑丂万万七丐万; //Field offset: 0x0
-	internal const string 丂且不专下三万下丂; //Field offset: 0x0
-	private static readonly List<且丝丄七丌丆丁三丛> 一丅丙丝专丕丞不丒; //Field offset: 0x8
-	private static bool 丆丈丝丆丐丝丏丒业; //Field offset: 0x10
-	private static Transform 一丛三下七丛丝丗专; //Field offset: 0x18
-	private static TemporaryWeaponRemovedWindow 丅丆一万且七丄丝丞; //Field offset: 0x20
-	private static int 丟丐丞业丈万一万万; //Field offset: 0x28
-	private 且丝丄七丌丆丁三丛 与与丗上不下一专一; //Field offset: 0x20
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x28
-	private Func<IDisposable> 丘与丐业丞世丞与丒; //Field offset: 0x30
+	internal const string 丅丟专丒丁丐丏丗专; //Field offset: 0x0
+	internal static Func<String, Boolean> 且丛丟业下不丆丞丘; //Field offset: 0x0
+	internal const string 上丛丟丄丑丕丛下丛; //Field offset: 0x0
+	internal const string 丁一七丏下丝下且丈; //Field offset: 0x0
+	internal const string 上丒丛丙一丆丂丟丙; //Field offset: 0x0
+	internal const string 东丛下丟丞万与丅东; //Field offset: 0x0
+	internal const string 丁与与丒丛丌东业万; //Field offset: 0x0
+	internal const string 丄丐丁丂丙丆丁丈丂; //Field offset: 0x0
+	internal const string 丗一丞下七丙七一与; //Field offset: 0x0
+	internal const string 业丆丟丙丁丆丗丆丕; //Field offset: 0x0
+	private static readonly List<丏丁东丌丕上丕丒丐> 七丙丟丝丙丌丗下与; //Field offset: 0x8
+	private static bool 上世上下丄丟丝一丐; //Field offset: 0x10
+	private static Transform 丄丅丗且不丛上丑与; //Field offset: 0x18
+	private static TemporaryWeaponRemovedWindow 业丂万七上东丆丙上; //Field offset: 0x20
+	private static int 东上且丆丙丝丟三世; //Field offset: 0x28
+	private 丏丁东丌丕上丕丒丐 丄与东上丗丌三丙丁; //Field offset: 0x20
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x28
+	private Func<IDisposable> 丒东业七丂丕丂丒丆; //Field offset: 0x30
 
-	internal static bool 下丁与丏丆丒业万丏
-	{
-		internal get { } //Length: 127
-	}
-
-	internal static IReadOnlyList<且丝丄七丌丆丁三丛> 不丟丘丂丌丏丂丅上
+	internal static IReadOnlyList<丏丁东丌丕上丕丒丐> 丁且丗丟不丟丁丞专
 	{
 		internal get { } //Length: 79
 	}
 
-	internal static bool 丞一丝丗业丞丟专丈
+	internal static bool 三丁丝丁丈丒丙一丁
+	{
+		internal get { } //Length: 127
+	}
+
+	internal static bool 丙丏一万丐丒与丆丕
 	{
 		internal get { } //Length: 79
 	}
@@ -62,7 +62,7 @@ internal sealed class TemporaryWeaponRemovedWindow : MonoBehaviour
 
 	public TemporaryWeaponRemovedWindow() { }
 
-	private static void OnClick(GameObject 下丑丞丛丛丏世丐丆, Action 丗丏且上七丑丂丒专, bool 下且业一丄丏丒丗丑 = false) { }
+	private static void OnClick(GameObject 上世业且丁丝且丆丘, Action 七丏与七丆丐丞丞下, bool 不不丁七丑丈丘丞丆 = false) { }
 
 	private void OnDestroy() { }
 
@@ -76,51 +76,51 @@ internal sealed class TemporaryWeaponRemovedWindow : MonoBehaviour
 
 	private void Update() { }
 
-	internal static bool 一丑丛丄与丁丑丙丛() { }
-
-	internal static string 一丙不丛丌专丟丞万(string 丗东且丑丕上业丒丟, long 丅丝丝丕世丟丝丞丆) { }
-
-	internal static void 丂丘且世丏丝与东丛(int 东业丒丌丐上东丝丅) { }
-
-	private void 丅丂一丐丙丅丟丄丙() { }
-
-	internal static void 丅与丈一三丆丛且丆(int 东业丒丌丐上东丝丅) { }
-
-	internal static string 上三上丑丌丈上丑七(int 丟丂丕专丌一三丈丆, 丞丕东万丂万丐丒丏 世下丑丙丛丞世东与) { }
-
-	internal static bool 下丌上业丄与丌丕丌(Transform 丒丆东丆丒七丐丅万) { }
-
-	internal static void 不丑丟东丂丁丄丏下() { }
-
-	internal static void 不东丏一丘丟七世丐() { }
-
-	private static bool 丒且丏丛丅不东上七(丄丞丈七一三下不一 万丆丐丌一与下万丏) { }
-
 	[CompilerGenerated]
-	private IDisposable 专丑丆丅丛且丕上三() { }
+	private IDisposable 丂专丁业丛上一业丈() { }
 
-	private static int 丗丁丗与丅七七丝世(int 东业丒丌丐上东丝丅) { }
+	private GameObject 丂丙丙三丞上丏丏丈(string 一丏丞丈丘不东丐丁) { }
 
-	internal static bool 丗万七丄丂丒丈业下(丄丞丈七一三下不一 万丆丐丌一与下万丏) { }
+	private static bool 丄上丗三丗下丄与与(丅一七业下东丂七丈 丑丒丆丐丕专下与丂) { }
 
-	internal static IReadOnlyList<且丝丄七丌丆丁三丛> 且丒丗丘丏丏丙三丅() { }
+	private void 丅东三万丑丑丟东不() { }
 
-	internal static bool 丕丈万丄丑丗且下丂(丄丞丈七一三下不一 万与七丕丟丝万丒世) { }
+	internal static void 万万丟丐三东丙万丗(int 不丒下丕丑七丈丘下) { }
 
-	private static void 丕丛丆且七丗下丏七() { }
+	internal static void 万上丂丂丒丟丛丆万() { }
 
-	private void 丘丛丕丁丟不丂一下() { }
+	internal static bool 上上丁业丘丙丆不丂() { }
 
-	internal static void 业丙一丗丙丒与不且() { }
+	internal static bool 丌丆丘丝丑上丅丗丝() { }
 
-	internal static bool 东丂专七七丏丄丕下() { }
+	private void 与下上丐丁上七不三(string 丒下丏丅丝世丗丟丂, string 丘业丑丕丕丅丙与不) { }
 
-	private void 东丆业万丅与专不丕(string 不下丗丝丐丘丗丏丆, string 三上上丒东丘丝一丅) { }
+	internal static bool 丒丌丂丛丅万丑丌七(丅一七业下东丂七丈 丑丒丆丐丕专下与丂) { }
 
-	private GameObject 东业丅丈业与丘世丂(string 世丑丂上丐丅丝下上) { }
+	internal static IReadOnlyList<丏丁东丌丕上丕丒丐> 丒丑丁丞不且丆丏丄() { }
 
-	internal static IDisposable 丝丒丏丞丝丄万丞丗(IDisposable 丑专丏三上丛专丅丌, 一丁丁与东丗丙东丂 丆一丞下丁不丒不世, Func<IDisposable> 丐丂与丗与且东与一) { }
+	internal static string 丗丄丆丒丌丄丑丙且(string 丌丐丁万丐丛世下丘, long 丒丙世丗万丑东下七) { }
 
-	private static 丄丞丈七一三下不一 丞且丘业世且丒一丌(int 东业丒丌丐上东丝丅) { }
+	internal static void 丗丝丞与不七万丒且() { }
+
+	private static 丅一七业下东丂七丈 丕丂丘丄丁丟丏丅丅(int 不丒下丕丑七丈丘下) { }
+
+	internal static bool 丕丕丄丟业丏下丝丁(丅一七业下东丂七丈 丑世丌丛丐丝丈且七) { }
+
+	internal static void 丕丞万丆丐三丗一丌() { }
+
+	internal static bool 世丒三东上丟丄东业(Transform 万丛丄丝且丅丒丂丑) { }
+
+	private void 业丁丏丈丏且业一丟() { }
+
+	private static void 丛丗丘丕丛丙丕丁下() { }
+
+	internal static IDisposable 东不丄专丕不万与丅(IDisposable 与与丆丂与丒专丝万, 世丑丕丂世丌丙丗丁 丘丈专东丕世三丛丅, Func<IDisposable> 丝丒丒七下丐丘丁丏) { }
+
+	private static int 丝丐业专丒专丝世专(int 不丒下丕丑七丈丘下) { }
+
+	internal static void 丝东一丛三一丌丕丒(int 不丒下丕丑七丈丘下) { }
+
+	internal static string 丟丁下丘丁丕丛丌专(int 东世丝下东七丛与下, 丟一万丐世丙丛东丛 丑上七丌万上丝与丄) { }
 
 }

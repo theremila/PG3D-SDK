@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany.GameModeHub.GMHCategoryCompetitionComponent"sv, "method"sv, "GMHCategoryCompetitionComponent"sv, "public GMHCategoryCompetitionComponent() { }"sv, ""sv, 26, -1},
     {"PGCompany.GameModeHub.GMHCategoryCompetitionComponent"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 28, -1},
     {"PGCompany.GameModeHub.GMHCategoryCompetitionComponent"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 30, -1},
-    {"PGCompany.GameModeHub.GMHCategoryCompetitionComponent"sv, "method"sv, "Setup"sv, "public virtual void Setup(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }"sv, ""sv, 32, -1},
-    {"PGCompany.GameModeHub.GMHCategoryCompetitionComponent"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 34, -1},
+    {"PGCompany.GameModeHub.GMHCategoryCompetitionComponent"sv, "method"sv, "Setup"sv, "public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }"sv, ""sv, 32, -1},
+    {"PGCompany.GameModeHub.GMHCategoryCompetitionComponent"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 34, -1},
 }};
 }

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Rilisoft.InAppBonusLobbyTopView"sv, "field"sv, "_badge"sv, "private GameObject _badge; //Field offset: 0x30"sv, "[Header(\"Common\")] [SerializeField]"sv, 7, 48},
     {"Rilisoft.InAppBonusLobbyTopView"sv, "field"sv, "_eventSpinAvailableOfferWall"sv, "private GameObject _eventSpinAvailableOfferWall; //Field offset: 0x38"sv, "[SerializeField]"sv, 9, 56},
     {"Rilisoft.InAppBonusLobbyTopView"sv, "field"sv, "actionDependingObjectsHolder"sv, "private GameObject actionDependingObjectsHolder; //Field offset: 0x40"sv, "[SerializeField]"sv, 11, 64},
-    {"Rilisoft.InAppBonusLobbyTopView"sv, "field"sv, "专上丛不专丁世丈丆"sv, "private InAppBonusLobbyButtonDependingObject 专上丛不专丁世丈丆; //Field offset: 0x48"sv, ""sv, 12, 72},
+    {"Rilisoft.InAppBonusLobbyTopView"sv, "field"sv, "丛下专三丂丑丆万上"sv, "private InAppBonusLobbyButtonDependingObject 丛下专三丂丑丆万上; //Field offset: 0x48"sv, ""sv, 12, 72},
     {"Rilisoft.InAppBonusLobbyTopView"sv, "field"sv, "multButton"sv, "private MultButton multButton; //Field offset: 0x50"sv, "[SerializeField]"sv, 14, 80},
     {"Rilisoft.InAppBonusLobbyTopView"sv, "field"sv, "_offerwallObj"sv, "private InAppBonusLobbyButtonDependingObject _offerwallObj; //Field offset: 0x58"sv, "[SerializeField]"sv, 16, 88},
     {"Rilisoft.InAppBonusLobbyTopView"sv, "field"sv, "_timeLeftLabel"sv, "private UILabel _timeLeftLabel; //Field offset: 0x60"sv, "[Header(\"[ base ]\")] [SerializeField]"sv, 19, 96},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Rilisoft.InAppBonusLobbyTopView"sv, "method"sv, "InAppBonusLobbyTopView"sv, "public InAppBonusLobbyTopView() { }"sv, ""sv, 23, -1},
     {"Rilisoft.InAppBonusLobbyTopView"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 25, -1},
     {"Rilisoft.InAppBonusLobbyTopView"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 27, -1},
-    {"Rilisoft.InAppBonusLobbyTopView"sv, "method"sv, "UpdateView"sv, "public virtual void UpdateView(bool 丈丌丞丂上不丌丐下 = false) { }"sv, ""sv, 29, -1},
-    {"Rilisoft.InAppBonusLobbyTopView"sv, "method"sv, "丁业专丗丐且丌丆丙"sv, "protected virtual void 丁业专丗丐且丌丆丙() { }"sv, ""sv, 31, -1},
+    {"Rilisoft.InAppBonusLobbyTopView"sv, "method"sv, "UpdateView"sv, "public virtual void UpdateView(bool 丛丝丄丄丅万一不与 = false) { }"sv, ""sv, 29, -1},
+    {"Rilisoft.InAppBonusLobbyTopView"sv, "method"sv, "世业丗丅丙丒与专丕"sv, "protected virtual void 世业丗丅丙丒与专丕() { }"sv, ""sv, 31, -1},
 }};
 }

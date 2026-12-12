@@ -13,9 +13,9 @@ internal struct CampaignProgressMemento : IEquatable<CampaignProgressMemento>
 
 		public <>c() { }
 
-		internal bool 不丑一丞上丂丄东丐(LevelProgressMemento l) { }
+		internal bool 丁三七一七丏丝世丟(LevelProgressMemento l) { }
 
-		internal string 丏丂不万丆丆丌世丑(LevelProgressMemento l) { }
+		internal string 业丘与丘丌万三且上(LevelProgressMemento l) { }
 
 	}
 
@@ -33,11 +33,11 @@ internal struct CampaignProgressMemento : IEquatable<CampaignProgressMemento>
 		internal get { } //Length: 118
 	}
 
-	internal CampaignProgressMemento(bool 不七专丂丒东丘且丆) { }
+	internal CampaignProgressMemento(bool 万丝万丅丘丒万丞且) { }
 
-	public override bool Equals(CampaignProgressMemento 东丙丘丘万七且专丗) { }
+	public override bool Equals(CampaignProgressMemento 丙丁不下下丅东丄三) { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 	internal bool get_Conflicted() { }
 
@@ -47,8 +47,8 @@ internal struct CampaignProgressMemento : IEquatable<CampaignProgressMemento>
 
 	public virtual string ToString() { }
 
-	internal void 丌不上七丙下下与专() { }
+	internal static CampaignProgressMemento 下丆丂丘世世丗且丆(CampaignProgressMemento 丅丄丆且丑丕七丂丞, CampaignProgressMemento 七丅与东与丌与丌丒) { }
 
-	internal static CampaignProgressMemento 丟丅丅不丟丝世丑丗(CampaignProgressMemento 万丟一专一下与下下, CampaignProgressMemento 业万丑东不丗丆下七) { }
+	internal void 丕丐丙下上丁丝丐丑() { }
 
 }

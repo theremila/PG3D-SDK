@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/CountKillsDuelLabel.
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "CountKillsDuelLabel"sv, "public class CountKillsDuelLabel : MonoBehaviour"sv, ""sv, 3, -1},
     {"CountKillsDuelLabel"sv, "field"sv, "enemyKills"sv, "public bool enemyKills; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"CountKillsDuelLabel"sv, "field"sv, "下丈丒世丐上且丄丙"sv, "private UILabel 下丈丒世丐上且丄丙; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"CountKillsDuelLabel"sv, "field"sv, "丏丂与下一丏上丑丒"sv, "private UILabel 丏丂与下一丏上丑丒; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"CountKillsDuelLabel"sv, "method"sv, "CountKillsDuelLabel"sv, "public CountKillsDuelLabel() { }"sv, ""sv, 8, -1},
     {"CountKillsDuelLabel"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"CountKillsDuelLabel"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},

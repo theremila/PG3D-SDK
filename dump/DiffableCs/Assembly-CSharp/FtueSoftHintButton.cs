@@ -2,7 +2,7 @@
 
 internal sealed class FtueSoftHintButton : PGBehaviour
 {
-	private enum 丏丘丂不丞丌专丙不 : int
+	private enum 丈丛且万丒丐且丈丛 : int
 	{
 		PostMatchReward = 0,
 		FirstProgressRoad = 1,
@@ -10,12 +10,12 @@ internal sealed class FtueSoftHintButton : PGBehaviour
 	}
 
 	[SerializeField]
-	private 丏丘丂不丞丌专丙不 place; //Field offset: 0x50
-	private GameObject 丘丆丏丞丅东丗丅丞; //Field offset: 0x58
-	private UIWidget 丑三丐东丙丆下丐七; //Field offset: 0x60
-	private TutorialHintWidgetFrame 三专丗且丘丅一不丂; //Field offset: 0x68
+	private 丈丛且万丒丐且丈丛 place; //Field offset: 0x50
+	private GameObject 上下不丟丕一不丏三; //Field offset: 0x58
+	private UIWidget 丑丂丛上专一丑丑丒; //Field offset: 0x60
+	private TutorialHintWidgetFrame 丑七与丂东丆七专丗; //Field offset: 0x68
 
-	private string 不七丌丑丟三东专七
+	private string 丅七丌丘专东万且丐
 	{
 		private get { } //Length: 106
 	}
@@ -28,14 +28,14 @@ internal sealed class FtueSoftHintButton : PGBehaviour
 
 	private void Update() { }
 
-	private void 丂丘丏丛与业丏三且(UIPanel 专专丏丗东东上不丁, int 下丞万丒三丒东业业) { }
+	private string 丁丒世下丝专上丞丅() { }
 
-	private static bool 丅三丟东且丙一丛下(丞丗不丘世世丑与丙 不与丒下丟丂丙丗丑) { }
+	private static int 三与丄丒东丄三丐丑(UIPanel 东丏丌丒专不丆下丒, UIPanel 丒丟丑丁丄丕七丆丙) { }
 
-	private string 上丙丈万东下一丒丗() { }
+	private static bool 下不一下上丞下丞三(丞丟世丏丒一丈丙一 丝丄一丙下专丛丄丄) { }
 
-	private static int 丕上丒丟东不丞丙七(UIPanel 专专丏丗东东上不丁, UIPanel 丄丘下丘丘丄与且与) { }
+	private void 与丟丟丅下丘丏世丑(UIPanel 东丏丌丒专不丆下丒, int 业万世丅丙丈丝丒专) { }
 
-	private bool 世且丆丌丝下丞与丏() { }
+	private bool 且丑业丑一丗下丐丏() { }
 
 }

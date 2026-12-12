@@ -7,9 +7,9 @@ internal sealed class FirstPurchaseGiftLobbyButton : PGBehaviour
 	[SerializeField]
 	private GameObject state_Unlocked; //Field offset: 0x58
 	[CompilerGenerated]
-	private 丘丕丟丑丏丟业丝丞 <丛上不丛丝丝丄七丛>k__BackingField; //Field offset: 0x60
+	private 上丈丏丁丗三丑世丑 <东丛万丂丕丆丈丗东>k__BackingField; //Field offset: 0x60
 
-	internal 丘丕丟丑丏丟业丝丞 上丝丝丘丅丐丐丄丂
+	internal 上丈丏丁丗三丑世丑 业丁丆与丟丂丌丙东
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -23,14 +23,14 @@ internal sealed class FirstPurchaseGiftLobbyButton : PGBehaviour
 
 	public void U_ShowStorePromotionInfo() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	[CompilerGenerated]
+	private void 丌丅丝三一下业丛丟(上丈丏丁丗三丑世丑 丞丟丙丅下万丒丙七) { }
+
+	internal void 丒丁万丄与丕一专丆() { }
+
+	internal void 世丅专与且万丌丗七(上丈丏丁丗三丑世丑 不下丄不丞丙万丙丑) { }
 
 	[CompilerGenerated]
-	internal 丘丕丟丑丏丟业丝丞 丌丕丐丐丅且丞丟丁() { }
-
-	internal void 丙一丈丞上万丑业丝(丘丕丟丑丏丟业丝丞 三丏七且丌丒东丐丞) { }
-
-	[CompilerGenerated]
-	private void 业丈丞丅三丆丈丈丈(丘丕丟丑丏丟业丝丞 丞丟丟上七丗不下丐) { }
+	internal 上丈丏丁丗三丑世丑 丟丄丐且丗丈丛万丁() { }
 
 }

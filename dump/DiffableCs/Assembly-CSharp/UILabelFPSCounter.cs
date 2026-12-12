@@ -5,13 +5,13 @@
 public class UILabelFPSCounter : MonoBehaviour
 {
 	public float updateInterval; //Field offset: 0x20
-	private UILabel 下丈丒世丐上且丄丙; //Field offset: 0x28
-	private float 丞上丛丅丄三丈世丆; //Field offset: 0x30
-	private float 丈丝下丞丂东世丅丆; //Field offset: 0x34
-	private float 丝丄丅丗丁丑丟与丄; //Field offset: 0x38
-	private float 丄丕丘丌丁一三丒丈; //Field offset: 0x3C
-	private double 东丅丑世丅丕丛专下; //Field offset: 0x40
-	private float 下丏丘丗丗丘东丁丑; //Field offset: 0x48
+	private UILabel 丏丂与下一丏上丑丒; //Field offset: 0x28
+	private float 丘上丌丄一上丐与上; //Field offset: 0x30
+	private float 丂丐丌专丟丌上上专; //Field offset: 0x34
+	private float 丒一东一丙不三丈东; //Field offset: 0x38
+	private float 东丞一丘丟与丙丟七; //Field offset: 0x3C
+	private double 丗丅上丘丆且丘专七; //Field offset: 0x40
+	private float 丙丌与丈三丞丆一丑; //Field offset: 0x48
 
 	public UILabelFPSCounter() { }
 

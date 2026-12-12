@@ -11,7 +11,7 @@ internal sealed class KeyActionData
 	[SerializeField]
 	internal bool cantChangeOnGamepad; //Field offset: 0x21
 	[SerializeField]
-	internal 七丐世下丑丆丁丛丕 action; //Field offset: 0x24
+	internal 与万世下丒丙业丝丌 action; //Field offset: 0x24
 
 	public KeyActionData() { }
 

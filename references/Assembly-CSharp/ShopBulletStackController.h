@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ShopBulletStackController.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "ShopBulletStackController"sv, "public class ShopBulletStackController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ShopBulletStackController"sv, "field"sv, "业丅业万世丐万三上"sv, "internal static ShopBulletStackController 业丅业万世丐万三上; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ShopBulletStackController"sv, "field"sv, "丘下一丐丕丑与东丝"sv, "internal static ShopBulletStackController 丘下一丐丕丑与东丝; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ShopBulletStackController"sv, "field"sv, "bullets"sv, "public List<GameObject>[] bullets; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"ShopBulletStackController"sv, "field"sv, "丘世世丛丒丄三丌且"sv, "private Int32[] 丘世世丛丒丄三丌且; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"ShopBulletStackController"sv, "field"sv, "丒丂丝三一世东业丏"sv, "private Int32[] 丒丂丝三一世东业丏; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"ShopBulletStackController"sv, "field"sv, "for252BulletStack"sv, "public Transform for252BulletStack; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"ShopBulletStackController"sv, "field"sv, "greenBulletStack"sv, "public Transform greenBulletStack; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"ShopBulletStackController"sv, "field"sv, "redBulletStack"sv, "public Transform redBulletStack; //Field offset: 0x40"sv, ""sv, 10, 64},
@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"ShopBulletStackController"sv, "field"sv, "turquoiseBulletStack"sv, "public Transform turquoiseBulletStack; //Field offset: 0x50"sv, ""sv, 12, 80},
     {"ShopBulletStackController"sv, "field"sv, "violetBulletStack"sv, "public Transform violetBulletStack; //Field offset: 0x58"sv, ""sv, 13, 88},
     {"ShopBulletStackController"sv, "method"sv, "ShopBulletStackController"sv, "public ShopBulletStackController() { }"sv, ""sv, 15, -1},
-    {"ShopBulletStackController"sv, "method"sv, "GetCurrentBullet"sv, "public GameObject GetCurrentBullet(int 专万丁丌且丌万丟丘 = 0) { }"sv, ""sv, 17, -1},
+    {"ShopBulletStackController"sv, "method"sv, "GetCurrentBullet"sv, "public GameObject GetCurrentBullet(int 丐丄丈业丆七丆不丕 = 0) { }"sv, ""sv, 17, -1},
     {"ShopBulletStackController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 19, -1},
     {"ShopBulletStackController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 21, -1},
 }};

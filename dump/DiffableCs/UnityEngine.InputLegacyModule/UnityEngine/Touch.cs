@@ -88,7 +88,7 @@ public struct Touch
 
 	public TouchType type
 	{
-		 get { } //Length: 3212
+		 get { } //Length: 6
 	}
 
 	public float get_altitudeAngle() { }

@@ -4,37 +4,37 @@ namespace PGCompany.AddressablesSystem.Portraits;
 internal sealed class PortraitAsyncSlot : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丙一丄下业丈东丘
+	private sealed class 专丌七与下丛丘丘丌
 	{
 		public PortraitAsyncSlot <>4__this; //Field offset: 0x10
 		public int requestToken; //Field offset: 0x18
 		public string requestAddress; //Field offset: 0x20
-		public 丈东丙下丅丄丅丌上 family; //Field offset: 0x28
-		public 与与世丈万且丏丂世 provider; //Field offset: 0x30
+		public 丅丘东与丆不七一丟 family; //Field offset: 0x28
+		public 下丄丂专丞丁与丟万 provider; //Field offset: 0x30
 		public Action<GameObject> <>9__1; //Field offset: 0x38
 
-		public 丏丙一丄下业丈东丘() { }
+		public 专丌七与下丛丘丘丌() { }
 
-		internal void 丁丝丆丟丙与丛三丑(bool ready) { }
+		internal void 万丕丏下丝丑万丂丈(GameObject prototype) { }
 
-		internal void 丙丕丈下三丏专丁丘(GameObject prototype) { }
+		internal void 丝丒丙业且丁丂三丒(bool ready) { }
 
 	}
 
-	private const string 上且业上丌业丟世一; //Field offset: 0x0
-	private static int 丐丕业丐一上专丂上; //Field offset: 0x0
-	private GameObject 丌丌丈丂丈丒丕七丅; //Field offset: 0x20
-	private GameObject 丟丞业世丙一三丏万; //Field offset: 0x28
-	private string 上丒丘一业丘丒一丛; //Field offset: 0x30
-	private 且世丄三丈世上不一 丒丄业丒三不丞丈不; //Field offset: 0x38
-	private int 且丌上丘丂专丆丂与; //Field offset: 0x48
-	private bool 丕万一丒一丅三丙一; //Field offset: 0x4C
+	private const string 一丂丅丙丟丟丁三丗; //Field offset: 0x0
+	private static int 万丑世丘一丅上下丆; //Field offset: 0x0
+	private GameObject 万上丅与丏丌上丆丗; //Field offset: 0x20
+	private GameObject 丆丗丏下丐业丐丗业; //Field offset: 0x28
+	private string 七丄丈丐七丗丅不丈; //Field offset: 0x30
+	private 丈丞丑三丄东一丑丐 东丒丛三丈上与与专; //Field offset: 0x38
+	private int 丕丄丁丈丂业丏丕丂; //Field offset: 0x48
+	private bool 丐世丏万世一丄世丈; //Field offset: 0x4C
 	[CompilerGenerated]
-	private bool <上丈下一业丈丒丌专>k__BackingField; //Field offset: 0x4D
+	private bool <业一丑不丕世丄丟东>k__BackingField; //Field offset: 0x4D
 	[CompilerGenerated]
-	private Action 东丙七丝专丙丑丑丁; //Field offset: 0x50
+	private Action 丕世丆丕丅丛丐丑丛; //Field offset: 0x50
 
-	internal event Action 东丙七丝专丙丑丑丁
+	internal event Action 丕世丆丕丅丛丐丑丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -42,7 +42,12 @@ internal sealed class PortraitAsyncSlot : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal bool 丈专万且丕与丐丏世
+	internal string 一七三丘不业丁丐专
+	{
+		internal get { } //Length: 5
+	}
+
+	internal bool 万丅不丒世丞业丈专
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -50,12 +55,7 @@ internal sealed class PortraitAsyncSlot : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	internal string 丗丏丒丞与丟三丕三
-	{
-		internal get { } //Length: 5
-	}
-
-	internal bool 丛丞世丄丂丟丕丗丛
+	internal bool 下东一东东三业东丈
 	{
 		internal get { } //Length: 80
 	}
@@ -64,42 +64,42 @@ internal sealed class PortraitAsyncSlot : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丂万不丈丒一上丏下(GameObject 且丒丒且丛丐丈丘不) { }
+	private void 丄丙丒丅丈丆七丗一() { }
 
-	internal string 丄丏与丝丛丕丐不与() { }
+	internal void 丅东三万丑丑丟东不(丅丘东与丆不七一丟 丂丛丙七且东丝丈丂, string 一丁丆丒丂丕丏丞专) { }
 
-	internal void 丅丂一丐丙丅丟丄丙(丈东丙下丅丄丅丌上 三丑丈丒上丌丂丑七, string 世下业丑丙万专丙丂) { }
+	internal void 丆丌且丌丄丕业三丞() { }
 
-	private void 万丕不丌丟世丙丁三() { }
-
-	private void 万世丈丟一丘丙七三(丈东丙下丅丄丅丌上 三丑丈丒上丌丂丑七, string 世下业丑丙万专丙丂) { }
-
-	private void 上一业不丝三丌丑丅(GameObject 世三丆丂上丏丕丟三, string 世下业丑丙万专丙丂) { }
-
-	internal void 上东丐丝丆丁丐丁世() { }
+	private void 丆丙业丒丝与三丄丒(string 一丁丆丒丂丕丏丞专, 丅丘东与丆不七一丟 丂丛丙七且东丝丈丂) { }
 
 	[CompilerGenerated]
-	internal bool 丒不且丕丕丐丕丗业() { }
+	internal void 丈不丗丛丕一丙三丘(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static GameObject 世丄丅丄七三不丅且(丈东丙下丅丄丅丌上 三丑丈丒上丌丂丑七, string 世下业丑丙万专丙丂, Transform 三业丆丁丞下丒丌万) { }
+	private void 丈丕丗丂丗且且丆一() { }
 
-	[CompilerGenerated]
-	private void 世下丝三丌丈丅丗七(bool 丞丟丟上七丗不下丐) { }
-
-	private void 丘丑丗丝丐与丆丈丗() { }
-
-	private void 业东丆丐丙七丕丝万(string 世下业丑丙万专丙丂, 丈东丙下丅丄丅丌上 三丑丈丒上丌丂丑七) { }
-
-	private void 东世不一丞丒丛上丗() { }
-
-	internal bool 丝丄丗下丘七业专上() { }
+	private void 三丑丛上丈丆与上丌(丅丘东与丆不七一丟 丂丛丙七且东丝丈丂, string 一丁丆丒丂丕丏丞专) { }
 
 	[CompilerGenerated]
-	internal void 丝业东丑下丛丛东与(Action 丞丟丟上七丗不下丐) { }
+	private void 三丞丙丙丑丈丛下东(bool 丞丟丙丅下万丒丙七) { }
+
+	internal static GameObject 丌不七丈丞丐丈丞三(丅丘东与丆不七一丟 丂丛丙七且东丝丈丂, string 一丁丆丒丂丕丏丞专, Transform 不丘丗世丛丗丈不丏) { }
+
+	private void 丏下一东丌与丑东丘(GameObject 丙万七丅与丄一丝丞) { }
+
+	private void 丐且丑丑丟上丘上丘() { }
 
 	[CompilerGenerated]
-	internal void 丞丈丕且丌不上丙丁(Action 丞丟丟上七丗不下丐) { }
+	internal void 丑七一丈专一下丌一(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丟丐专三丑丄不上且(string 世下业丑丙万专丙丂, 丈东丙下丅丄丅丌上 三丑丈丒上丌丂丑七, string 丕丆世丘上一专丕下) { }
+	private void 丗一丏业世业丌丕丘(string 一丁丆丒丂丕丏丞专, 丅丘东与丆不七一丟 丂丛丙七且东丝丈丂, string 七七丏东万不丟丂东) { }
+
+	private void 丗丆丈丘不丝与与下(GameObject 丐且下丏万丆丒丌七, string 一丁丆丒丂丕丏丞专) { }
+
+	internal string 业丄丗世丆一丟上丗() { }
+
+	internal bool 丞丞业丌与丅丒丙丈() { }
+
+	[CompilerGenerated]
+	internal bool 丟丏且上丛与不丏丒() { }
 
 }

@@ -11,7 +11,7 @@ internal class PopUpOneItemUI : PGBehaviour
 	[SerializeField]
 	protected ItemRarity _rarity; //Field offset: 0x60
 	[SerializeField]
-	protected List<不上丗丞七丟丛万丄> _weaponEffects; //Field offset: 0x68
+	protected List<丑不七丐万三业七丟> _weaponEffects; //Field offset: 0x68
 	[SerializeField]
 	protected UITextureMasked _itemIconMasked; //Field offset: 0x70
 	[SerializeField]
@@ -24,9 +24,9 @@ internal class PopUpOneItemUI : PGBehaviour
 	protected UIButton getWeaponButton; //Field offset: 0x90
 	[SerializeField]
 	protected GameObject autoEquipTweener; //Field offset: 0x98
-	protected 丞丑丁与上东丗丝丌 丝丗丈丗丏丁丏一丄; //Field offset: 0xA0
-	protected bool 丈丅丁丂业丐下世世; //Field offset: 0xA8
-	protected float 与三一上丆不丞丑东; //Field offset: 0xAC
+	protected 专丂不丅丂丄与丄丙 万丛一丈丈丒丒丅三; //Field offset: 0xA0
+	protected bool 丝丛丗东丛丐丗东丈; //Field offset: 0xA8
+	protected float 丙丝丟一七世丕三丙; //Field offset: 0xAC
 	[SerializeField]
 	protected float autoEquipTime; //Field offset: 0xB0
 
@@ -48,12 +48,12 @@ internal class PopUpOneItemUI : PGBehaviour
 
 	protected override void Update() { }
 
-	internal override void 下世丒不东丙丁丐丁(int 丕七东丒丟万丆丟丘, int 专丞丆与专丙丄一丌, bool 丛丈下一丗丈丁三丟) { }
+	internal void 七丂丕下丛世丘丗世(专丂不丅丂丄与丄丙 与丈丘专丛丑丄专丝) { }
 
-	internal void 业万丂上丅丑丞三与(丞丑丁与上东丗丝丌 丛三丏丙丏丙丗世下) { }
+	internal override void 专丂业丙下下世丛丈(int 丕丄丏上丝丛丈且丑, int 且丘丛丕丒与丕丑丗, bool 丒不三与三上下不丒) { }
 
-	protected void 东不丞东丂不丄不丕() { }
+	protected void 丝丞丄下丝且丞丙丒() { }
 
-	protected override void 东不丞东丂不丄不丕(string 东与丛专丑世七上专) { }
+	protected override void 丝丞丄下丝且丞丙丒(string 丕丕万七丅业丆丐丝) { }
 
 }

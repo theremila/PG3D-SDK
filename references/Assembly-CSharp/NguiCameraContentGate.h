@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NguiCameraContentGate.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "NguiCameraContentGate"sv, "internal sealed class NguiCameraContentGate : MonoBehaviour"sv, "[DefaultExecutionOrder(1000)]"sv, 4, -1},
-    {"NguiCameraContentGate"sv, "field"sv, "丗丆丐与与丏世三丙"sv, "private Camera 丗丆丐与与丏世三丙; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"NguiCameraContentGate"sv, "field"sv, "丒丕丁东专丒专不丟"sv, "private Camera 丒丕丁东专丒专不丟; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"NguiCameraContentGate"sv, "method"sv, "NguiCameraContentGate"sv, "public NguiCameraContentGate() { }"sv, ""sv, 8, -1},
     {"NguiCameraContentGate"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 10, -1},
-    {"NguiCameraContentGate"sv, "method"sv, "三专业丒且丛上丙丙"sv, "internal static void 三专业丒且丛上丙丙(GameObject 世丆七丆丐丝丗七丁, string 丌业不专与丞下丟丒) { }"sv, ""sv, 12, -1},
-    {"NguiCameraContentGate"sv, "method"sv, "丐丗丝丅丄与东丅丗"sv, "private static bool 丐丗丝丅丄与东丅丗(int 下不三万丝且丟丟丏) { }"sv, ""sv, 14, -1},
-    {"NguiCameraContentGate"sv, "method"sv, "丟丕丘且丐不丈丒丒"sv, "internal static void 丟丕丘且丐不丈丒丒(Camera 丂与世与丛丁丂三不) { }"sv, ""sv, 16, -1},
+    {"NguiCameraContentGate"sv, "method"sv, "万上丙丛丅丘与丞丛"sv, "internal static void 万上丙丛丅丘与丞丛(GameObject 下丑丆丘专丙丌与丆, string 一丝丟不一丈丐上丘) { }"sv, ""sv, 12, -1},
+    {"NguiCameraContentGate"sv, "method"sv, "丈专丏丞下上丗丆丞"sv, "internal static void 丈专丏丞下上丗丆丞(Camera 专丅丌专三且专世下) { }"sv, ""sv, 14, -1},
+    {"NguiCameraContentGate"sv, "method"sv, "丒丂丛丒三世业丒东"sv, "private static bool 丒丂丛丒三世业丒东(int 丗丑丛东三丘三丒丑) { }"sv, ""sv, 16, -1},
 }};
 }

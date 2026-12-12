@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"WorldPosIndicationItem_RoyaleSquad"sv, "field"sv, "injuredSprite"sv, "private UISprite injuredSprite; //Field offset: 0x90"sv, "[SerializeField]"sv, 6, 144},
     {"WorldPosIndicationItem_RoyaleSquad"sv, "field"sv, "fillingInjuredSprite"sv, "private UISprite fillingInjuredSprite; //Field offset: 0x98"sv, "[SerializeField]"sv, 8, 152},
     {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "WorldPosIndicationItem_RoyaleSquad"sv, "public WorldPosIndicationItem_RoyaleSquad() { }"sv, ""sv, 10, -1},
-    {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "专上东丗丒下丄东万"sv, "internal void 专上东丗丒下丄东万(bool 且三丆丈丙丏东丏业) { }"sv, ""sv, 12, -1},
-    {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "业丞与业一丘丆且丝"sv, "internal void 业丞与业一丘丆且丝(float 下业丕上世一丛丆丘) { }"sv, ""sv, 14, -1},
+    {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "丈丑丁丕丕丛上东上"sv, "internal void 丈丑丁丕丕丛上东上(float 三丗丑下丒丅丌不丕) { }"sv, ""sv, 12, -1},
+    {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "且丆丄丌丟与丄不丂"sv, "internal void 且丆丄丌丟与丄不丂(bool 专丙丏丒不三三三与) { }"sv, ""sv, 14, -1},
 }};
 }

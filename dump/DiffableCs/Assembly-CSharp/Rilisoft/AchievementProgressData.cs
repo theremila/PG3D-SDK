@@ -14,68 +14,68 @@ public class AchievementProgressData
 
 		public <>c() { }
 
-		internal Dictionary<String, Object> 丘丏丈丑丏丟丛世丌(AchievementProgressData o) { }
+		internal Dictionary<String, Object> 丒丞丆与丘七丘丝世(AchievementProgressData o) { }
 
-		internal Dictionary<String, Object> 丘专下丕丒上丆丐丑(object o) { }
+		internal AchievementProgressData 世万丐不丆丞世世丁(Dictionary<String, Object> d) { }
 
-		internal AchievementProgressData 丙丅丆丒丆丁上丙与(Dictionary<String, Object> d) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丅丅丙世业万丈专专
-	{
-		public string key; //Field offset: 0x10
-
-		public 丅丅丙世业万丈专专() { }
-
-		internal bool 上专丆丞丁一丟与世(KeyValuePair<String, Object> k) { }
+		internal Dictionary<String, Object> 丝丟丏上与丆丟东丁(object o) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万七上丂丝丑丄丂下
-	{
-		public AchievementProgressSyncObject res; //Field offset: 0x10
-
-		public 万七上丂丝丑丄丂下() { }
-
-		internal bool 东丛且丗万丙丏丙东(AchievementProgressData i) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 与丑丈丏丐丝丘丁下
-	{
-		public AchievementProgressData item; //Field offset: 0x10
-
-		public 与丑丈丏丐丝丘丁下() { }
-
-		internal bool 世丄丌万丘东丁丁丙(AchievementProgressData i) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙七业丅专丂丟丕七
+	private sealed class 丂丟丘丕世下且东丒
 	{
 		public AchievementProgressData i; //Field offset: 0x10
 
-		public 丙七业丅专丂丟丕七() { }
+		public 丂丟丘丕世下且东丒() { }
 
-		internal bool 上专丆丞丁一丟与世(AchievementProgressData ei) { }
+		internal bool 专且丐东七万丞下七(AchievementProgressData ei) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丁万一丏下丐丛丈
+	private sealed class 丏东丏丟丞丂下丌丟
+	{
+		public AchievementProgressData item; //Field offset: 0x10
+
+		public 丏东丏丟丞丂下丌丟() { }
+
+		internal bool 业且丌丅丅专丂丟丟(AchievementProgressData i) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐万专丄东丁下三丆
+	{
+		public AchievementProgressSyncObject res; //Field offset: 0x10
+
+		public 丐万专丄东丁下三丆() { }
+
+		internal bool 且丑与丞丌丂一丅下(AchievementProgressData i) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丕与东世丒丆丑一丄
 	{
 		public List<KeyValuePair`2<String, Object>> all; //Field offset: 0x10
 
-		public 业丁万一丏下丐丛丈() { }
+		public 丕与东世丒丆丑一丄() { }
 
-		internal void 世丄丌万丘东丁丁丙(KeyValuePair<String, Object> kvp) { }
+		internal void 且丑与丞丌丂一丅下(KeyValuePair<String, Object> kvp) { }
 
-		internal void 东丛且丗万丙丏丙东(KeyValuePair<String, Object> kvp) { }
+		internal void 业且丌丅丅专丂丟丟(KeyValuePair<String, Object> kvp) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘业一丒丝与丛丅丕
+	{
+		public string key; //Field offset: 0x10
+
+		public 丘业一丒丝与丛丅丕() { }
+
+		internal bool 专且丐东七万丞下七(KeyValuePair<String, Object> k) { }
 
 	}
 
@@ -86,26 +86,26 @@ public class AchievementProgressData
 
 	public AchievementProgressData() { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
-	internal Dictionary<String, Object> 万且上丑丕丅丐七七() { }
+	internal static List<AchievementProgressData> 丁丟丘东丕丆丙丈万(string 丁丅七专东上丗丁与) { }
 
-	internal void 万丟专下丙丕丈丐专(Dictionary<String, Object> 丐丈丗丗丟丟三丅丌) { }
+	private static int 丄下三不与丛丂丞丟(object 丈业丑丏丟丝丞世丕) { }
 
-	internal static List<AchievementProgressData> 丈丞丁与一世不丌专(string 丛丁且不丏丑七丛丁) { }
+	internal Dictionary<String, Object> 丈丝业丘不且三三丈() { }
 
-	internal Dictionary<String, Object> 与且七东三一丏丅万() { }
+	internal static string 下丆丂丘世世丗且丆(string 丝丘丁业业丒丕丒世, string 丞专丅丏丕丘丐且丟) { }
 
-	internal static AchievementProgressData 世丄丅丄七三不丅且(string 丛丁且不丏丑七丛丁) { }
+	internal static AchievementProgressSyncObject 下丆丂丘世世丗且丆(AchievementProgressSyncObject 世丙与丞万七与丛丈, AchievementProgressSyncObject 丂上三丕上一丕丙专) { }
 
-	internal static AchievementProgressData 世丄丅丄七三不丅且(Dictionary<String, Object> 且丄丐丄丒丌东丙万) { }
+	internal static AchievementProgressData 下丆丂丘世世丗且丆(AchievementProgressData 世丙与丞万七与丛丈, AchievementProgressData 丂上三丕上一丕丙专) { }
 
-	private static int 业丙世丘三专下丒丄(object 丌东丐丄丄世下世万) { }
+	internal static AchievementProgressData 丌不七丈丞丐丈丞三(string 丁丅七专东上丗丁与) { }
 
-	internal static string 丟丅丅不丟丝世丑丗(string 万丈一丅丂业上丏一, string 与丌丌丐丏丅不七丈) { }
+	internal static AchievementProgressData 丌不七丈丞丐丈丞三(Dictionary<String, Object> 丕世上丌丆丌丑丆且) { }
 
-	internal static AchievementProgressSyncObject 丟丅丅不丟丝世丑丗(AchievementProgressSyncObject 万丈丝不丘丆丑丆丏, AchievementProgressSyncObject 丟业一下丘丏丘专丅) { }
+	internal Dictionary<String, Object> 专下丁丞丂丆丁业世() { }
 
-	internal static AchievementProgressData 丟丅丅不丟丝世丑丗(AchievementProgressData 万丈丝不丘丆丑丆丏, AchievementProgressData 丟业一下丘丏丘专丅) { }
+	internal void 丙丞一一丟且丆丁东(Dictionary<String, Object> 丛丁丐丈不下丑丈丈) { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "GMEModificatorWidgetGuns"sv, "internal sealed class GMEModificatorWidgetGuns : GMEModificatorWidget"sv, ""sv, 3, -1},
     {"GMEModificatorWidgetGuns"sv, "field"sv, "gunTogglers"sv, "private GameObject[] gunTogglers; //Field offset: 0x40"sv, "[SerializeField]"sv, 6, 64},
     {"GMEModificatorWidgetGuns"sv, "method"sv, "GMEModificatorWidgetGuns"sv, "public GMEModificatorWidgetGuns() { }"sv, ""sv, 8, -1},
-    {"GMEModificatorWidgetGuns"sv, "method"sv, "丄且丛三三丟丄丆与"sv, "protected virtual void 丄且丛三三丟丄丆与() { }"sv, ""sv, 10, -1},
-    {"GMEModificatorWidgetGuns"sv, "method"sv, "与丕丆万丏不丘丒丘"sv, "protected virtual void 与丕丆万丏不丘丒丘() { }"sv, ""sv, 12, -1},
+    {"GMEModificatorWidgetGuns"sv, "method"sv, "下丞丗业丙丘丌上丗"sv, "protected virtual void 下丞丗业丙丘丌上丗() { }"sv, ""sv, 10, -1},
+    {"GMEModificatorWidgetGuns"sv, "method"sv, "丐丄丌不且丁丛丛世"sv, "protected virtual void 丐丄丌不且丁丛丛世() { }"sv, ""sv, 12, -1},
 }};
 }

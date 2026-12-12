@@ -6,22 +6,22 @@ internal sealed class ConstructableOfferView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<业丛丂丝三丄东丌丐> <>9__27_0; //Field offset: 0x8
-		public static Func<业丛丂丝三丄东丌丐, Boolean> <>9__35_0; //Field offset: 0x10
+		public static Predicate<丂丒七与丑丑丏丂东> <>9__27_0; //Field offset: 0x8
+		public static Func<丂丒七与丑丑丏丂东, Boolean> <>9__35_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丁业丗业与下丅丞下(业丛丂丝三丄东丌丐 cell) { }
+		internal bool 丛一一丘专丂丄一丕(丂丒七与丑丑丏丂东 cell) { }
 
-		internal bool 丈万不丆万丗丞万丄(业丛丂丝三丄东丌丐 cell) { }
+		internal bool 丞丅丒万丈丁丝且一(丂丒七与丑丑丏丂东 cell) { }
 
 	}
 
-	internal static Action<丕丗世丘丕不丅丂世> 丕丂万丆丕丂专下下; //Field offset: 0x0
+	internal static Action<东丈丕丕一下丐丕三> 丈丌丐万丞丂丌丟专; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 专业专上万世丏丂丘; //Field offset: 0x50
+	private Action 丝世丑丝不丝且一丏; //Field offset: 0x50
 	[SerializeField]
 	private SPViewComponentBase pusrchaseViewComponent; //Field offset: 0x58
 	[SerializeField]
@@ -56,11 +56,11 @@ internal sealed class ConstructableOfferView : PGBehaviour
 	private List<GameObject> disableInInfoBanner; //Field offset: 0xD0
 	[SerializeField]
 	private List<WidgetLayout> layoutToUpdate; //Field offset: 0xD8
-	private List<ConstructableOfferCellView> 丝丅丒业丅下东万丘; //Field offset: 0xE0
-	private 丕丗世丘丕不丅丂世 三丟下丑专丗上业且; //Field offset: 0xE8
-	private IDisposable 丛专业丁不万丝三丞; //Field offset: 0xF0
+	private List<ConstructableOfferCellView> 丏且与与丘丌丐三上; //Field offset: 0xE0
+	private 东丈丕丕一下丐丕三 一东不业一万丐万下; //Field offset: 0xE8
+	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0xF0
 
-	internal event Action 专业专上万世丏丂丘
+	internal event Action 丝世丑丝不丝且一丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -78,39 +78,39 @@ internal sealed class ConstructableOfferView : PGBehaviour
 
 	public void U_Purchase() { }
 
-	[CompilerGenerated]
-	internal void 丂丝丟七丄丅丂丐丙(Action 丞丟丟上七丗不下丐) { }
+	private void 丁丑不丁丄不下万丙() { }
 
 	[CompilerGenerated]
-	private void 七业业丂丌丗丗专业(InventoryItemView 丈丞丗丞丞丂世丆丒) { }
+	internal void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丆丂丙丌七丆丙丟丄(Action 丞丟丟上七丗不下丐) { }
+	private void 丌丆丏丅下丕丆丏丑() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
-
-	private void 上专世丕丄专且丌丄() { }
-
-	private void 丌上东丝丅丅丑丑丒() { }
-
-	private void 专丛与丝七东丛不一() { }
+	private void 不专丆丕丄且与七专() { }
 
 	[CompilerGenerated]
-	private void 世丁丄丛七业丛上丄(BuyButtonUI 丈丞丗丞丞丂世丆丒) { }
+	private void 丏七丕世下三丙丄丈(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
 
-	internal void 丘丂丏丗丝丟丕且丏(业丛丂丝三丄东丌丐 丐下丝丁丁丏丆万丁) { }
+	private void 丏且丘下与丆东且丞() { }
 
-	internal void 丙一丈丞上万丑业丝(丕丗世丘丕不丅丂世 七丒丗丈万丌丂东下, bool 下与且丌丞丒下丗且, Action 下世丅丝丗丗丞与丄 = null) { }
+	private void 丐且世万丏世丘一丌() { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	internal void 丒丁万丄与丕一专丆() { }
+
+	private void 专丞丁东与专不丄丏() { }
+
+	internal void 世丅专与且万丌丗七(东丈丕丕一下丐丕三 丌丗丛丘丑上丑丞业, bool 东丛上丅丁一世丕丑, Action 世丞丗丘上丝丟上丘 = null) { }
+
+	private void 丘丈丟丒世业下丏丙() { }
 
 	[CompilerGenerated]
-	private void 东三丌丘丑丞丄丕丝() { }
+	internal void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 东下丘丑丘丄丈丐丄(业丛丂丝三丄东丌丐 丐下丝丁丁丏丆万丁, 丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	internal void 丛三丅丕上丘丙与丄(丂丒七与丑丑丏丂东 丗丞丏与万业丘专业) { }
 
-	private void 东丒丙丐丕与丄丝丒() { }
+	private void 丛不业丑丒丛丈丛丟(丂丒七与丑丑丏丂东 丗丞丏与万业丘专业, 上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	private void 丝丏丈丐丗丙丅丄业() { }
+	[CompilerGenerated]
+	private void 丝三丂丄一丐丌丂世(BuyButtonUI 丛丟丆丅丆丞丟丗丁) { }
 
 }

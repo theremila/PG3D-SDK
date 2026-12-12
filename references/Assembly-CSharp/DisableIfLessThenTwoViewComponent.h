@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "DisableIfLessThenTwoViewComponent"sv, "internal sealed class DisableIfLessThenTwoViewComponent : ItemViewComponent"sv, ""sv, 3, -1},
     {"DisableIfLessThenTwoViewComponent"sv, "field"sv, "gameObjectsToDisable"sv, "private List<GameObject> gameObjectsToDisable; //Field offset: 0x98"sv, "[SerializeField]"sv, 6, 152},
     {"DisableIfLessThenTwoViewComponent"sv, "method"sv, "DisableIfLessThenTwoViewComponent"sv, "public DisableIfLessThenTwoViewComponent() { }"sv, ""sv, 8, -1},
-    {"DisableIfLessThenTwoViewComponent"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 10, -1},
+    {"DisableIfLessThenTwoViewComponent"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 10, -1},
 }};
 }

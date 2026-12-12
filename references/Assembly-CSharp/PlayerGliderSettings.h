@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlayerGliderSettings.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "PlayerGliderSettings"sv, "public class PlayerGliderSettings"sv, ""sv, 3, -1},
-    {"PlayerGliderSettings"sv, "field"sv, "gliderType"sv, "public 丗丐丆七丟丝上丌丘 gliderType; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"PlayerGliderSettings"sv, "field"sv, "gliderType"sv, "public 丐丅丄东丞丑丙上丄 gliderType; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"PlayerGliderSettings"sv, "field"sv, "gliderAnimator"sv, "public AnimatorOverrideController gliderAnimator; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"PlayerGliderSettings"sv, "field"sv, "rootTransformPoint"sv, "public Transform rootTransformPoint; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"PlayerGliderSettings"sv, "field"sv, "rotationPoint"sv, "public Transform rotationPoint; //Field offset: 0x28"sv, ""sv, 8, 40},

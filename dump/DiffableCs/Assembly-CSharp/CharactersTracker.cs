@@ -2,7 +2,7 @@
 
 internal class CharactersTracker : MonoBehaviour
 {
-	public enum 万丒丝丈三不不与丌 : byte
+	public enum 丁业丗丗丅丛丞专丌 : byte
 	{
 		none = 0,
 		selected = 1,
@@ -11,22 +11,22 @@ internal class CharactersTracker : MonoBehaviour
 		timeoutSelection = 4,
 	}
 
-	internal const string 丈丕丅三丑丌丁丝丆; //Field offset: 0x0
-	internal const string 七丏丛丕丈丆七与丘; //Field offset: 0x0
-	internal const string 丆丗且与丏丅三丅七; //Field offset: 0x0
-	protected 下专丌上丒丒丁丅丐 且丌七丒不专丑上七; //Field offset: 0x20
-	internal Action<丅丕一丙丙东三丅丞> 丐丟丆万丟丗丈丄丁; //Field offset: 0x28
+	internal const string 且万丕丛丐丏丘丐七; //Field offset: 0x0
+	internal const string 丅丄丛丕丒与不万丛; //Field offset: 0x0
+	internal const string 丂万丌丂丏不一丄业; //Field offset: 0x0
+	protected 上不一七丟且丏一丁 万丄丗丈东丒丁丁万; //Field offset: 0x20
+	internal Action<且世丈万业丛业丈且> 丝东丐一丟丕且丏丁; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action 世专且丛丒且七丞丝; //Field offset: 0x30
+	private Action 丆丟丞丑三丂丈丄专; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action 世且专丝下丕丄七业; //Field offset: 0x38
+	private Action 下丏丁三丂世丕丏万; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action 世丄丌丂不三丁丂丄; //Field offset: 0x40
+	private Action 丗丘丑丕丕世不丗丛; //Field offset: 0x40
 	[CompilerGenerated]
-	private Action 丁丆东丁丐七丕且丝; //Field offset: 0x48
-	private bool 专不丄专丆丏丏七丘; //Field offset: 0x50
+	private Action 丒业丙且丙七丞丙丝; //Field offset: 0x48
+	private bool 与丞丈一丙下丐丕丕; //Field offset: 0x50
 
-	internal event Action 丁丆东丁丐七丕且丝
+	internal event Action 丆丟丞丑三丂丈丄专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -34,7 +34,7 @@ internal class CharactersTracker : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 世丄丌丂不三丁丂丄
+	internal event Action 下丏丁三丂世丕丏万
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -42,7 +42,7 @@ internal class CharactersTracker : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 世专且丛丒且七丞丝
+	internal event Action 丒业丙且丙七丞丙丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -50,7 +50,7 @@ internal class CharactersTracker : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 世且专丝下丕丄七业
+	internal event Action 丗丘丑丕丕世不丗丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -58,14 +58,14 @@ internal class CharactersTracker : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	private 丂丞丙万丗下丄丄专 丏丘丒丕丌丅与丒丙
-	{
-		private get { } //Length: 73
-	}
-
-	internal List<丅丕一丙丙东三丅丞> 专丗丁且丂与丞且三
+	internal List<且世丈万业丛业丈且> 世丑丂业一丅丛且丆
 	{
 		internal get { } //Length: 76
+	}
+
+	private 与丘上丐丛丕丛丘东 丘丈三丑丆不业丅丒
+	{
+		private get { } //Length: 73
 	}
 
 	public CharactersTracker() { }
@@ -74,84 +74,84 @@ internal class CharactersTracker : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	protected override bool 一丈丟丘不丂专上专(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	[CompilerGenerated]
+	internal void 一世丈且丛世与丐七(Action 丞丟丙丅下万丒丙七) { }
+
+	internal void 一丘上丟上丅丈一万(string 丁丛丈世丅上丞丑丐) { }
+
+	private void 一丝丗丞丙丛丘丅七() { }
+
+	internal override string 一丟上丌与丄丛丂万() { }
+
+	private void 丁七丟一丈丄丈丄与(丐下丏丘三丙上三三 一丐丈世丐世丙丙一, Hashtable 上专丙世丏丙丈丟专) { }
+
+	internal static bool 丁专丘与丗丐丙丂丛(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
 	[CompilerGenerated]
-	internal void 一上下一与丙丛丛丗(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丁三丗丝丝与丈丁丅(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
-
-	internal string 丁不丈丙三不丕专丅() { }
-
-	internal static Hashtable 丂丗万下丘丏丐三丄(bool 丗丑丄专七不丌丙丛 = true) { }
-
-	internal override Dictionary<String, Int32> 丄业丝丞万丁丈丂丟(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
-
-	private 丂丞丙万丗下丄丄专 丅丅丞丂丁丑下丐且() { }
-
-	private void 丆三丑丘丛丙丙业丒(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌, Hashtable 万业东上丆丛不三丙) { }
-
-	internal int 万上与下丒下世下丞(string 丘与丛丙万丟世专丘) { }
-
-	protected int 丈七丒丛丑丆丌丂且(List<丆与丘万丌丒丒丌丁> 不丗丗丈丌下不三专) { }
-
-	internal void 丈丐丏世丂七丛丏丟(string 丞东不丅东丕东丄丏) { }
+	internal void 丅东万丒丑万一专丄(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 三丟丟不东丁丐下丞(Action 丞丟丟上七丗不下丐) { }
-
-	protected override void 下丅七丗世丁下丏丝(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	internal void 丆丆丈与与不丕下丄(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 不一三下丌丆万东丕(Action 丞丟丟上七丗不下丐) { }
-
-	internal void 不丒且丘丂丞丟万丕(string 丞东不丅东丕东丄丏) { }
-
-	internal Dictionary<String, Int32> 不东丅世丌七丘一丘(List<丆与丘万丌丒丒丌丁> 不丗丗丈丌下不三专) { }
+	internal void 万丌万丈一上专丄丈(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丏丄丞丆丁丘丁不丕(Action 丞丟丟上七丗不下丐) { }
+	internal void 丈三三专专丗丟丐专(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丏专丒丗丒丅三三业(Hashtable 万业东上丆丛不三丙) { }
+	internal string 丈丕丈丘丄丈丗专世() { }
 
-	internal override string 丏丛东丈下丝丑丒丘() { }
+	internal static bool 上三丛万丏丝丁七上(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	private void 丐丒丑丟丘丗丁丟丏(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	protected override bool 下一世世上业且且丌(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	internal void 丑丕七丘与不下丟丁() { }
+	private void 下业与丏丏丐万丆丑(Object[] 丕世上丌丆丌丑丆且) { }
 
-	[CompilerGenerated]
-	internal void 丒丂丑丟专丌丟不与(Action 丞丟丟上七丗不下丐) { }
+	internal void 丌丑丅丆世不丘上与() { }
 
-	internal bool 丒丄丕一东世丑丙且(string 不丗丂且与东三丄与) { }
+	internal void 丌丕丘丁丂丟丐丌下(丟万丈丁丁丛丛丕东 万三丐丄一世丑下丛) { }
 
-	private void 丒丑丈丂业丒丕业丈(Object[] 且丄丐丄丒丌东丙万) { }
+	internal void 丐三丗丝丞丝丁丑丛(bool 丕丙与丗丂丐丕一一 = false) { }
 
-	internal static bool 丒丙丟丆丅丏丒丈丞(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
-
-	[CompilerGenerated]
-	internal void 丗三万丝丑丏世丏丑(Action 丞丟丟上七丗不下丐) { }
-
-	internal static bool 且丁丞不丞七丆丘三(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
-
-	internal static bool 且丘下丐东丈丒丌丙(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
-
-	internal void 丕丄丒丝专一丛丌丆(丑丌丞丆丝专七丒丌 一丒丅丑丆丂三丘丐) { }
-
-	internal void 丕下丒丂丝一丆世丆() { }
-
-	internal List<丅丕一丙丙东三丅丞> 丙世丟专丅丗不丞万() { }
+	private void 丑一且且丒三东一丆(Hashtable 上专丙世丏丙丈丟专) { }
 
 	[CompilerGenerated]
-	internal void 业世三丐万丌下丛一(Action 丞丟丟上七丗不下丐) { }
+	internal void 丑世三万丆丏万丞七(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 东丅下丑上丏万专丛(bool 上与丈万丟且世与万 = false) { }
+	internal override Dictionary<String, Int32> 丒万丈且不丟丏丕丐(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	private void 东且丄且丟丑世丈丁() { }
+	protected int 专专业丅丞丙丕万一(List<丐下丏丘三丙上三三> 专丞丒万一丟丆且七) { }
 
-	protected int 丝与丆丘一与丟东丞(string 丟丝万丏丟丑丈丗业, 丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	protected int 丗丄专丞丛丈世与世(string 三丄丛丛丌丂三丂丏, 丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+
+	internal static Hashtable 丗丒丛丛丛七丁三不(bool 且且丝丘与丛丙丕丕 = true) { }
+
+	internal static bool 且下丌丛丞万世丈丒(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
 	[CompilerGenerated]
-	internal void 丟丞下丏丅一丑专专(Action 丞丟丟上七丗不下丐) { }
+	internal void 丕不丟不三不万丒业(Action 丞丟丙丅下万丒丙七) { }
+
+	internal void 丕丞丌丑丕丟不丒业(string 丁丛丈世丅上丞丑丐) { }
+
+	private 与丘上丐丛丕丛丘东 世丏丟东丁丏东丗丛() { }
+
+	internal int 丘一世丞丂丝三丐丗(string 上丅丆东丘世丈七丝) { }
+
+	internal List<且世丈万业丛业丈且> 丘丆东丅七业东不丛() { }
+
+	internal Dictionary<String, Int32> 丘业世专丑万业丛丑(List<丐下丏丘三丙上三三> 专丞丒万一丟丆且七) { }
+
+	private void 丙丌专丑丒与丐丛东(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+
+	private void 丙东且丅丕与丝不万(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+
+	internal bool 丛丅万一丐丁与丙丈(string 专丄且丕丌且且丈丄) { }
+
+	protected override void 东且丟一丈一东丒丐(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+
+	[CompilerGenerated]
+	internal void 丝丈丟世丕丄丁丏丕(Action 丞丟丙丅下万丒丙七) { }
+
+	internal void 丞丗丛丄丈丛三丆丘() { }
 
 }

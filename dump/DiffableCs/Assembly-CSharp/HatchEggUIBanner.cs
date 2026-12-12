@@ -2,38 +2,38 @@
 
 internal sealed class HatchEggUIBanner : BannerWindowWithBack
 {
-	private static HatchEggUIBanner 丑丝丈下下下丁丗丒; //Field offset: 0x0
-	private static 丈东且与上丕丅丟丄 万丒专丞世丛丈丟丈; //Field offset: 0x8
-	private static 丈东且与上丕丅丟丄 且丝丘且丐一专业丌; //Field offset: 0x10
-	private static 丙丌专三丙业丒丗丏 下丁丄且一丘三丌丏; //Field offset: 0x18
-	private static Action 丘丏丝下东丂丗不世; //Field offset: 0x20
+	private static HatchEggUIBanner 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static 世丘下丅不丗丂丗丌 专丁且丐丐上丄且七; //Field offset: 0x8
+	private static 世丘下丅不丗丂丗丌 丂丝且不上专专丈丗; //Field offset: 0x10
+	private static 丌一一丄三丕丘丄丌 丟不丘丟东丂丑下丗; //Field offset: 0x18
+	private static Action 七丘专丁丛丑专丁丙; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 且丂丘丆丒丗万万丒; //Field offset: 0x1A8
+	private Action 丁丛丘丏业丈下丛丛; //Field offset: 0x1A8
 	[CompilerGenerated]
-	private Action 丕丂万丆丕丂专下下; //Field offset: 0x1B0
+	private Action 丈丌丐万丞丂丌丟专; //Field offset: 0x1B0
 	[CompilerGenerated]
-	private Action 丝业不一丗下东东丞; //Field offset: 0x1B8
+	private Action 丁丝三丝丐丆三丐丄; //Field offset: 0x1B8
 	[CompilerGenerated]
-	private Action 丞万业与三下一业丟; //Field offset: 0x1C0
+	private Action 丟丌不丘丙丟与丟丕; //Field offset: 0x1C0
 	[CompilerGenerated]
-	private Action 丝一丈丘世丛丛且丏; //Field offset: 0x1C8
+	private Action 业丐丒不丛丝丅丈丐; //Field offset: 0x1C8
 	[CompilerGenerated]
-	private Action 业不丘丄丐丟下丟世; //Field offset: 0x1D0
+	private Action 万丞三不上丒丌丆丄; //Field offset: 0x1D0
 	[CompilerGenerated]
-	private Action 万上万一丌丆丕丌丘; //Field offset: 0x1D8
+	private Action 七不东三丄丟且下丞; //Field offset: 0x1D8
 	[CompilerGenerated]
-	private Action 专一且丙丕丄丒丏丂; //Field offset: 0x1E0
+	private Action 丆且丆丅丒丂七丞丏; //Field offset: 0x1E0
 	[CompilerGenerated]
-	private Action 丛丞丆丟一与丄丒丑; //Field offset: 0x1E8
+	private Action 丈上丙东七七世一东; //Field offset: 0x1E8
 	[CompilerGenerated]
-	private Action 丐且丈丕丂丆丛丁不; //Field offset: 0x1F0
+	private Action 丒丛与丟丂万丗丟三; //Field offset: 0x1F0
 	[CompilerGenerated]
-	private Action 专业专上万世丏丂丘; //Field offset: 0x1F8
+	private Action 丝世丑丝不丝且一丏; //Field offset: 0x1F8
 	[SerializeField]
 	private HatchEggUI hatchEggUI; //Field offset: 0x200
-	private IDisposable 一丏丑丛且丙丄丒丝; //Field offset: 0x208
+	private IDisposable 丕三丁丗上丁万万丕; //Field offset: 0x208
 
-	internal event Action 万上万一丌丆丕丌丘
+	internal event Action 丁丛丘丏业丈下丛丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -41,7 +41,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丐且丈丕丂丆丛丁不
+	internal event Action 丁丝三丝丐丆三丐丄
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -49,7 +49,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 专一且丙丕丄丒丏丂
+	internal event Action 七不东三丄丟且下丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -57,7 +57,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 专业专上万世丏丂丘
+	internal event Action 丆且丆丅丒丂七丞丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -65,7 +65,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 且丂丘丆丒丗万万丒
+	internal event Action 万丞三不上丒丌丆丄
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -73,7 +73,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丕丂万丆丕丂专下下
+	internal event Action 丈上丙东七七世一东
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -81,7 +81,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 业不丘丄丐丟下丟世
+	internal event Action 丈丌丐万丞丂丌丟专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -89,7 +89,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丛丞丆丟一与丄丒丑
+	internal event Action 丒丛与丟丂万丗丟三
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -97,7 +97,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丝一丈丘世丛丛且丏
+	internal event Action 业丐丒不丛丝丅丈丐
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -105,7 +105,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丝业不一丗下东东丞
+	internal event Action 丝世丑丝不丝且一丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -113,7 +113,7 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丞万业与三下一业丟
+	internal event Action 丟丌不丘丙丟与丟丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -121,29 +121,29 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 		internal remove { } //Length: 162
 	}
 
-	internal static bool 万世业下丑世下业东
+	internal static bool 丁不七且丞世一三与
 	{
 		internal get { } //Length: 257
 	}
 
-	internal 丈东且与上丕丅丟丄 丈东且与上丕丅丟丄
+	internal 业丝丘丗东丞丐万丅 丄丑业与丁七丁丈业
 	{
-		internal get { } //Length: 33
+		internal get { } //Length: 45
 	}
 
-	public HatchEggUI 不丌与七丏不七丞丄
+	public HatchEggUI 丈丒东丅丟丂三七丕
 	{
 		 get { } //Length: 8
 	}
 
-	internal static HatchEggUIBanner 丒丘丆丒丟丕万东东
+	internal static HatchEggUIBanner 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 78
 	}
 
-	internal 世与下东丛丞专东丝 丞丒丝丕丞丅下丘丛
+	internal 世丘下丅不丗丂丗丌 世丘下丅不丗丂丗丌
 	{
-		internal get { } //Length: 45
+		internal get { } //Length: 33
 	}
 
 	private static HatchEggUIBanner() { }
@@ -162,114 +162,114 @@ internal sealed class HatchEggUIBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	private void 丁丙一丄丙一丟万三() { }
+	[CompilerGenerated]
+	internal void 一丏一丝丝丁丟且上(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 一丗业丞业丂丈万一() { }
+
+	private void 丁万丘东且一业三丒() { }
 
 	[CompilerGenerated]
-	internal void 丂丝丟七丄丅丂丐丙(Action 丞丟丟上七丗不下丐) { }
+	internal void 七丅丆丄东一丒丄东(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丄丕丁丑丁不世丑丟() { }
 
 	[CompilerGenerated]
-	internal void 七七世丂不丕丟与丆(Action 丞丟丟上七丗不下丐) { }
+	internal void 丄丙丌丛丌丞丙且不(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 七丑丛丟丞不丘丐丏(Action 丞丟丟上七丗不下丐) { }
+	internal void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丆丂丙丌七丆丙丟丄(Action 丞丟丟上七丗不下丐) { }
+	internal void 丆丞丛三业上丘专丈(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丆丅丛与丕丌世丛丙(Action 丞丟丟上七丗不下丐) { }
+	internal void 万与丐不丙世丈下万(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丆丗丐丙业一不一丟() { }
+	private void 丈丁万丘且丗丝丏丄() { }
 
-	internal void 万丅与东丙丄丆丏世() { }
-
-	[CompilerGenerated]
-	internal void 丈丞七万丁下业丝不(Action 丞丟丟上七丗不下丐) { }
-
-	internal 丈东且与上丕丅丟丄 三丅丗丝且丝下丗丐() { }
-
-	private void 三丆丟丒丂丌丒且丈() { }
+	private void 三丄丒万世丏世丛一() { }
 
 	[CompilerGenerated]
-	internal void 三万丝东世丕一丁丛(Action 丞丟丟上七丗不下丐) { }
+	internal void 三丅东不丈丄且专业(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 三丈丟丁一丈丙丌七(Action 丞丟丟上七丗不下丐) { }
+	internal void 上不与世丛丟三丌丌(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 上丐丒丛丛丛一业丒() { }
 
 	[CompilerGenerated]
-	internal void 三且万丐丘丂三七丒(Action 丞丟丟上七丗不下丐) { }
-
-	private void 上世且丘丗丈丈丟丆() { }
+	internal void 上丑丟丏丐下丈一丑(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 上东丌丗专万专且丏(Action 丞丟丟上七丗不下丐) { }
+	internal void 上丝且丂丗业上与丌(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丌丂三丛上丒丆丞丟() { }
-
-	[CompilerGenerated]
-	internal void 丌丕专业丏丆三丈丗(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丌业万丆七丏与七丌() { }
+	internal static void 下万与丗丝且丑专丟(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗, BankBannersHolder 丝东丌下丛丕与上丐, 丌一一丄三丕丘丄丌 丘丆丞丈丌丛丆万丁) { }
 
 	[CompilerGenerated]
-	internal void 不七与东丝下丄丄丛(Action 丞丟丟上七丗不下丐) { }
+	internal void 下三丞万三丅世丑三(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丐丁丌丟专东业丑业() { }
+	internal 业丝丘丗东丞丐万丅 丌丗一丆丒业丂上丙() { }
 
-	internal static void 丐丑丝丕丅丐丙丟丕(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝, BankBannersHolder 丂且世丙丟丗上丌丌 = null) { }
+	internal static HatchEggUIBanner 丌丗丆丌不丑丝世下() { }
 
-	internal static bool 丐丕且丞丅与丄上万() { }
-
-	internal static HatchEggUIBanner 丑下与丕一丈丅丁丛() { }
-
-	private void 丑与与丆万七且丏丆() { }
-
-	internal 世与下东丛丞专东丝 丑丟丆丘丛丅丟三世() { }
+	private void 不下一丏丟丟丝丌不() { }
 
 	[CompilerGenerated]
-	internal void 丒三东下丝丅丌丝丒(Action 丞丟丟上七丗不下丐) { }
+	internal void 不与丏丏丂丐丒丘下(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丒丏上东丟丄专下下(Action 丞丟丟上七丗不下丐) { }
+	internal void 与丞丂专不不丞丟丘(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丒丙七丕丛且万一丗(Action 世丙不专丙业丙上丁) { }
+	private void 与丞不丙丂不东七业() { }
 
-	private void 专丅丕一丘丙丌丞丗() { }
+	private void 丏丙不丅三丗丆丝不() { }
 
-	[CompilerGenerated]
-	internal void 专万且下与万丈且丄(Action 丞丟丟上七丗不下丐) { }
-
-	[CompilerGenerated]
-	internal void 且丑不丁专与丞丛丒(Action 丞丟丟上七丗不下丐) { }
+	private void 丐万丅下下丗丒世丝() { }
 
 	[CompilerGenerated]
-	internal void 且且七丕下丌丅丅七(Action 丞丟丟上七丗不下丐) { }
+	internal void 丐与业丐下世下七丅(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丐丏丑丘丐三丝丑丝() { }
 
 	[CompilerGenerated]
-	internal void 世丙丂丄不丒丏三下(Action 丞丟丟上七丗不下丐) { }
+	internal void 丑一不东丄丝东专七(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static void 世丛丕七业一丟且不(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝, BankBannersHolder 丂且世丙丟丗上丌丌 = null, Action 世丙不专丙业丙上丁 = null) { }
-
-	[CompilerGenerated]
-	internal void 丘丁业丗丙丗不丛下(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丙三丛世三三丞丞万() { }
+	internal static void 丒丒丁丏下一丒业与(Action 丞七丆丂下丁丟下丂) { }
 
 	[CompilerGenerated]
-	internal void 丙下业丂丌一上丅丌(Action 丞丟丟上七丗不下丐) { }
+	internal void 丒丘丁与丝丄丁丂丂(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 业丈丆丗与丄丂七世() { }
+	internal 世丘下丅不丗丂丗丌 专丂丒丅丐丟且下一() { }
 
-	internal static void 丛三一丈丂一丝下世(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝, BankBannersHolder 丂且世丙丟丗上丌丌, 丙丌专三丙业丒丗丏 丕丞上丑丙且丒丟世) { }
+	internal void 丗不丞丟丒三三丂丁() { }
 
-	[CompilerGenerated]
-	internal void 东丂东东三丂丒丟丑(Action 丞丟丟上七丗不下丐) { }
+	internal static bool 且丕丕丈一下业下丅() { }
 
-	private void 东与丌丘丗丙丁丙丈() { }
-
-	private void 东丗丈丛丟丌丏丅万() { }
+	internal static void 且丟丝丏专东东专丏(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗, BankBannersHolder 丝东丌下丛丕与上丐 = null) { }
 
 	[CompilerGenerated]
-	internal void 丞丅丌丅丝丝丙丗下(Action 丞丟丟上七丗不下丐) { }
+	internal void 世世且丗上万专与丝(Action 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 世东上万一不万丝丕(Action 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丙丝丄一上丐丕丗丙() { }
+
+	[CompilerGenerated]
+	internal void 丛丄丟丒丞丛丛业万(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 东丁丁万丂与丆三丈() { }
+
+	internal static void 东丌且丂世三与丒与(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗, BankBannersHolder 丝东丌下丛丕与上丐 = null, Action 丞七丆丂下丁丟下丂 = null) { }
+
+	[CompilerGenerated]
+	internal void 东东丏丌丘丄丏下下(Action 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 丟东丟丞世丅丑丆七(Action 丞丟丙丅下万丒丙七) { }
 
 }

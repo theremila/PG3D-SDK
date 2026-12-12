@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"ClanRankAction"sv, "field"sv, "actionLabel"sv, "internal UILabel actionLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ClanRankAction"sv, "field"sv, "actionCountLabel"sv, "internal UILabel actionCountLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"ClanRankAction"sv, "method"sv, "ClanRankAction"sv, "public ClanRankAction() { }"sv, ""sv, 10, -1},
-    {"ClanRankAction"sv, "method"sv, "东不丞东丂不丄不丕"sv, "internal void 东不丞东丂不丄不丕(string 丙丕丞丒丏丏丅丒丘, int 业丑东丒且丗世丅丕) { }"sv, ""sv, 12, -1},
+    {"ClanRankAction"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "internal void 丝丞丄下丝且丞丙丒(string 丌丛世一丟与一丒丙, int 丁专丅不丞不丕且一) { }"sv, ""sv, 12, -1},
 }};
 }

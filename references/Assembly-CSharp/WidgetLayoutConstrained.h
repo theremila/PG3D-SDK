@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"WidgetLayoutConstrained"sv, "field"sv, "sizeCompensate"sv, "public bool sizeCompensate; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"WidgetLayoutConstrained"sv, "method"sv, "WidgetLayoutConstrained"sv, "public WidgetLayoutConstrained() { }"sv, ""sv, 9, -1},
     {"WidgetLayoutConstrained"sv, "method"sv, "Reposition"sv, "public void Reposition() { }"sv, ""sv, 11, -1},
-    {"WidgetLayoutConstrained"sv, "method"sv, "丂丞丏专东丁业专丆"sv, "private float 丂丞丏专东丁业专丆(float 世丛不丝与业丙丏三) { }"sv, ""sv, 13, -1},
-    {"WidgetLayoutConstrained"sv, "method"sv, "世业丛丄丑丐万万上"sv, "private void 世业丛丄丑丐万万上(UIWidget 东丟丏业丅且丞一一) { }"sv, ""sv, 15, -1},
-    {"WidgetLayoutConstrained"sv, "method"sv, "丘丑丈丐业丈上丞且"sv, "private void 丘丑丈丐业丈上丞且(float 丘丒下丛丒丂丅丄丐) { }"sv, ""sv, 17, -1},
-    {"WidgetLayoutConstrained"sv, "method"sv, "丝下与丐丄不丞丂丟"sv, "private void 丝下与丐丄不丞丂丟(float 丂丈丛世丒丟丐一不) { }"sv, ""sv, 19, -1},
+    {"WidgetLayoutConstrained"sv, "method"sv, "丁丘七丕三丞丆丂且"sv, "private float 丁丘七丕三丞丆丂且(float 一且世丌不丗丏不上) { }"sv, ""sv, 13, -1},
+    {"WidgetLayoutConstrained"sv, "method"sv, "丆世丅不一丅上世业"sv, "private void 丆世丅不一丅上世业(UIWidget 一丟业丝七丕与三东) { }"sv, ""sv, 15, -1},
+    {"WidgetLayoutConstrained"sv, "method"sv, "上丙七七丌丆丌上丅"sv, "private void 上丙七七丌丆丌上丅(float 丟且丗与丙丛七丗万) { }"sv, ""sv, 17, -1},
+    {"WidgetLayoutConstrained"sv, "method"sv, "丕丆专下上七且丛丘"sv, "private void 丕丆专下上七且丛丘(float 丗丅不丝万丝丂丁上) { }"sv, ""sv, 19, -1},
 }};
 }

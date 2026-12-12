@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"ClansInfoMemberView"sv, "field"sv, "clanRankSprite"sv, "public UISprite clanRankSprite; //Field offset: 0x90"sv, ""sv, 11, 144},
     {"ClansInfoMemberView"sv, "field"sv, "wrapIndex"sv, "public int wrapIndex; //Field offset: 0x98"sv, ""sv, 12, 152},
     {"ClansInfoMemberView"sv, "method"sv, "ClansInfoMemberView"sv, "public ClansInfoMemberView() { }"sv, ""sv, 14, -1},
-    {"ClansInfoMemberView"sv, "method"sv, "UpdateView"sv, "public void UpdateView(与丙一丒丌专与丏丛 业丞专丌丁丕东丄丘) { }"sv, ""sv, 16, -1},
-    {"ClansInfoMemberView"sv, "method"sv, "丆丛丟丞丞一丁丈丈"sv, "private void 丆丛丟丞丞一丁丈丈(与丙一丒丌专与丏丛 业丞专丌丁丕东丄丘) { }"sv, ""sv, 18, -1},
-    {"ClansInfoMemberView"sv, "method"sv, "业丆丗丒三丌七万丏"sv, "private void 业丆丗丒三丌七万丏(Color 丑丈丟丘与与三东专) { }"sv, ""sv, 20, -1},
+    {"ClansInfoMemberView"sv, "method"sv, "UpdateView"sv, "public void UpdateView(丅丝丞专丛丄丝业上 丙一万丛丆丟丌丒丁) { }"sv, ""sv, 16, -1},
+    {"ClansInfoMemberView"sv, "method"sv, "丄七三与专业丗丐丒"sv, "private void 丄七三与专业丗丐丒(丅丝丞专丛丄丝业上 丙一万丛丆丟丌丒丁) { }"sv, ""sv, 18, -1},
+    {"ClansInfoMemberView"sv, "method"sv, "业下丆丈下专丟丞丑"sv, "private void 业下丆丈下专丟丞丑(Color 下东丟丁东丑七丅丅) { }"sv, ""sv, 20, -1},
 }};
 }

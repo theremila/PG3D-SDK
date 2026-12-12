@@ -9,6 +9,6 @@ internal sealed class GameObjectSelector : MonoBehaviour
 
 	public GameObjectSelector() { }
 
-	internal void 不一专丗专丐丈丛丈(int 专丁丁丏丗丐丞业下) { }
+	internal void 丂丝丆丙丂三丄万丑(int 丅丛万丂丙下丛不丘) { }
 
 }

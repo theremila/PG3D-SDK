@@ -12,8 +12,8 @@ internal sealed class SPViewComponentConstructable : SPViewComponentBase
 	private List<InventoryItemView> oldPrice; //Field offset: 0x70
 	[SerializeField]
 	private List<GameObject> enableIfStarted; //Field offset: 0x78
-	private 丟丛一丂万一一世上 丙丐丝丒丑三丅不丅; //Field offset: 0x80
-	private 丕丗世丘丕不丅丂世 三丟下丑专丗上业且; //Field offset: 0x88
+	private 丐世且东丐一丛丂丐 丘丁丁与丟丟丞下三; //Field offset: 0x80
+	private 东丈丕丕一下丐丕三 一东不业一万丐万下; //Field offset: 0x88
 
 	public SPViewComponentConstructable() { }
 
@@ -21,13 +21,13 @@ internal sealed class SPViewComponentConstructable : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private void 丂丙万丆丙丙东丁专(业丛丂丝三丄东丌丐 丐下丝丁丁丏丆万丁, 丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
-
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 	[CompilerGenerated]
-	private void 丗丝东丗丒与下专东(InventoryItemView 丈丞丗丞丞丂世丆丒) { }
+	private void 丙丆丅丑上丝丆丛丄(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
+
+	private void 业丂丝丑丕业丑东一(丂丒七与丑丑丏丂东 丗丞丏与万业丘专业, 上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 }

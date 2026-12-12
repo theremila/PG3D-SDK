@@ -9,8 +9,8 @@ internal sealed class FreeplayModeRespawnButtonUI : PGBehaviour
 
 	public FreeplayModeRespawnButtonUI() { }
 
-	internal void 专业丞丑丂丌丟丞丛(string 三与专业万丏专上世) { }
+	internal void 丂与与丛丁专丗丞业(string 丆丐丆丟丒一丕丙专) { }
 
-	internal void 东不丞东丂不丄不丕(EventDelegate 专业与与丞业东丕丘) { }
+	internal void 丝丞丄下丝且丞丙丒(EventDelegate 不丘丗丕丏丘万万且) { }
 
 }

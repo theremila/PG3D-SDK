@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/FortDefenceGenerator
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "FortDefenceGeneratorOneLineItemUI"sv, "internal sealed class FortDefenceGeneratorOneLineItemUI : PGBehaviour"sv, ""sv, 3, -1},
     {"FortDefenceGeneratorOneLineItemUI"sv, "field"sv, "_backSprite"sv, "private UISprite _backSprite; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"FortDefenceGeneratorOneLineItemUI"sv, "field"sv, "丌下与七丑且世上丛"sv, "private DamageableObject 丌下与七丑且世上丛; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"FortDefenceGeneratorOneLineItemUI"sv, "field"sv, "丌且一丙七丞三业世"sv, "private DamageableObject 丌且一丙七丞三业世; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"FortDefenceGeneratorOneLineItemUI"sv, "method"sv, "FortDefenceGeneratorOneLineItemUI"sv, "public FortDefenceGeneratorOneLineItemUI() { }"sv, ""sv, 9, -1},
-    {"FortDefenceGeneratorOneLineItemUI"sv, "method"sv, "丈一上丟三丕东丂丞"sv, "private void 丈一上丟三丕东丂丞() { }"sv, ""sv, 11, -1},
-    {"FortDefenceGeneratorOneLineItemUI"sv, "method"sv, "丌一丒丕丕与丏丆丁"sv, "internal void 丌一丒丕丕与丏丆丁(DamageableObject 一丙丈丅丑一世丛丑) { }"sv, ""sv, 13, -1},
+    {"FortDefenceGeneratorOneLineItemUI"sv, "method"sv, "东业丆丈丗万丈一东"sv, "private void 东业丆丈丗万丈一东() { }"sv, ""sv, 11, -1},
+    {"FortDefenceGeneratorOneLineItemUI"sv, "method"sv, "丞万业丘业丒三丑丘"sv, "internal void 丞万业丘业丒三丑丘(DamageableObject 丈丟丝丙上丒丙丅丏) { }"sv, ""sv, 13, -1},
 }};
 }

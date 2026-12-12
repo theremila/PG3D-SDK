@@ -16,27 +16,27 @@ internal sealed class ProgressRoadPointNewContentView : PGBehaviour
 	private WidgetLayout newContentLayout; //Field offset: 0x78
 	[SerializeField]
 	private WidgetLayoutDelayed widgetLayoutDelayed; //Field offset: 0x80
-	private List<PGContentView> 一丙丁丘不丄丞丙业; //Field offset: 0x88
-	private List<下丕丄丒丄上一丑丒> 丂丁丂丞丈丛丐丝上; //Field offset: 0x90
+	private List<PGContentView> 东七丛丅丞世丟丄丐; //Field offset: 0x88
+	private List<丕七世丏万丙丅与丐> 丑且东万东丛上专丂; //Field offset: 0x90
 
-	internal int 丗不丟丐丒丐丞丘世
+	internal int 丟丅丈下丈丈丁丆丝
 	{
 		internal get { } //Length: 100
 	}
 
 	public ProgressRoadPointNewContentView() { }
 
-	internal int 七下丈丛丈丈丕七丙() { }
-
 	[CompilerGenerated]
-	private void 丐丞丝丂丟丅丙丁丑() { }
+	private void 不丄且不丏丟丞丅丐() { }
 
-	private void 专丛与丝七东丛不一() { }
+	private void 丐且世万丏世丘一丌(List<丕七世丏万丙丅与丐> 七丂丆东与丙业上下) { }
 
-	internal void 丙一丈丞上万丑业丝(下丕丄丒丄上一丑丒 丐下业丞丞丏且东万, float 丄专丄世与与丆丏丙 = 0) { }
+	private void 专丞丁东与专不丄丏() { }
 
-	internal void 丙一丈丞上万丑业丝(List<下丕丄丒丄上一丑丒> 且丞一丛专丁丟丟丈, float 丄专丄世与与丆丏丙 = 0) { }
+	internal void 世丅专与且万丌丗七(丕七世丏万丙丅与丐 丞丈且一与丌且丝业, float 丘丗丙上且三丒丏丛 = 0) { }
 
-	private void 业丁丞上丅丕专三丄(List<下丕丄丒丄上一丑丒> 且丞一丛专丁丟丟丈) { }
+	internal void 世丅专与且万丌丗七(List<丕七世丏万丙丅与丐> 七丂丆东与丙业上下, float 丘丗丙上且三丒丏丛 = 0) { }
+
+	internal int 丘丒下下丛专丛丈丗() { }
 
 }

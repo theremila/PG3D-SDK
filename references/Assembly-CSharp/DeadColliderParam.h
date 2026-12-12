@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DeadColliderParam.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "DeadColliderParam"sv, "public class DeadColliderParam : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DeadColliderParam"sv, "field"sv, "typeDead"sv, "public 丞丗丄丛七丘世世丕 typeDead; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"DeadColliderParam"sv, "field"sv, "typeDead"sv, "public 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DeadColliderParam"sv, "method"sv, "DeadColliderParam"sv, "public DeadColliderParam() { }"sv, ""sv, 7, -1},
 }};
 }

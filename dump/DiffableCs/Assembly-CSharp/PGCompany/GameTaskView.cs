@@ -12,7 +12,7 @@ internal class GameTaskView : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 不丅专丌丏东丈丆万(InventoryItemView x) { }
+		internal void 上丙七丏七丏丂三丅(InventoryItemView x) { }
 
 	}
 
@@ -36,9 +36,9 @@ internal class GameTaskView : MonoBehaviour
 	internal List<OfferItemType> rewardTypeToIgnore; //Field offset: 0x58
 	[SerializeField]
 	internal bool removeBBCode; //Field offset: 0x60
-	private 丂丟丟一七丄丌且丘 丝不丌业东三且丏丕; //Field offset: 0x68
-	private List<InventoryItemView> 丌丄丄丂不不世东丒; //Field offset: 0x70
-	private Nullable<Color> 丞专丙丈丄丟丟丌丟; //Field offset: 0x78
+	private 丄丌丈丄丘与业丕丄 丒丙丁世丈一不世专; //Field offset: 0x68
+	private List<InventoryItemView> 丄东丙丁丄丒丞丂丑; //Field offset: 0x70
+	private Nullable<Color> 丒且丝丕丗丘一丈丅; //Field offset: 0x78
 
 	public GameTaskView() { }
 
@@ -48,13 +48,13 @@ internal class GameTaskView : MonoBehaviour
 
 	public void U_GiveReward() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 七下丘专丐丕上丒上() { }
 
-	internal void 三丌丟不下下丏下丑(丂丟丟一七丄丌且丘 一专丂丏丝丞与不丐, Nullable<Color> 丞专丙丈丄丟丟丌丟 = null) { }
-
-	private void 上丞世丏丌丑丏丞且() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
 	[CompilerGenerated]
-	private bool 东下丛丈丝丂丅东不(丂七丙丟丛东丄丑丑 丈丞丗丞丞丂世丆丒) { }
+	private bool 丝丌丛与不丂丒丂丞(上丕丂业丈丐七丆上 丛丟丆丅丆丞丟丗丁) { }
+
+	internal void 丞且丕不三不丝与业(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐, Nullable<Color> 丒且丝丕丗丘一丈丅 = null) { }
 
 }

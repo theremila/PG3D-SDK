@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"CampaignBaseUI"sv, "method"sv, "CampaignBaseUI"sv, "public CampaignBaseUI() { }"sv, ""sv, 8, -1},
     {"CampaignBaseUI"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 10, -1},
     {"CampaignBaseUI"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
-    {"CampaignBaseUI"sv, "method"sv, "丆丁丈万丅丘丂不七"sv, "internal void 丆丁丈万丅丘丂不七(CampaignBase 下丑七丏不丌丂丑丕) { }"sv, ""sv, 14, -1},
-    {"CampaignBaseUI"sv, "method"sv, "丕三丛丏丘丈丝三丈"sv, "internal void 丕三丛丏丘丈丝三丈(float 丈丈丙丞丄丆与下七) { }"sv, ""sv, 16, -1},
+    {"CampaignBaseUI"sv, "method"sv, "万丟丆丈不丈不丙业"sv, "internal void 万丟丆丈不丈不丙业(CampaignBase 不且丝七丑丞且丄丙) { }"sv, ""sv, 14, -1},
+    {"CampaignBaseUI"sv, "method"sv, "丙且与丝丅丕丌丘不"sv, "internal void 丙且与丝丅丕丌丘不(float 且七一且丟丁一丄上) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -3,7 +3,7 @@
 public sealed class CameraSceneController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆七丞丏万业丁丅丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丕丌丁专丒丝丌丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ public sealed class CameraSceneController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆七丞丏万业丁丅丙(int <>1__state) { }
+		public 丏丕丌丁专丒丝丌丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +40,47 @@ public sealed class CameraSceneController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 三丗业丞东不丗丙专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业世丒丁丁丝丐丕丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public CameraSceneController <>4__this; //Field offset: 0x20
+		public Quaternion rotation; //Field offset: 0x28
+		private Transform <killcam>5__2; //Field offset: 0x38
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 业世丒丁丁丝丐丕丐(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 业丘专业丙丘一不丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -73,7 +113,7 @@ public sealed class CameraSceneController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 三丗业丞东不丗丙专(int <>1__state) { }
+		public 业丘专业丙丘一不丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -91,59 +131,19 @@ public sealed class CameraSceneController : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 专且丛丁专三丅丁丝 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public CameraSceneController <>4__this; //Field offset: 0x20
-		public Quaternion rotation; //Field offset: 0x28
-		private Transform <killcam>5__2; //Field offset: 0x38
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 专且丛丁专三丅丁丝(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal static CameraSceneController 业丅业万世丐万三上; //Field offset: 0x0
-	private Vector3 业丑丄丄丏丅一丛丌; //Field offset: 0x20
-	private Quaternion 七丐丈丅丅一丐与且; //Field offset: 0x2C
-	private Transform 上万业丄业丝万丐丈; //Field offset: 0x40
+	internal static CameraSceneController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	private Vector3 丕不丘不丂丝不丘且; //Field offset: 0x20
+	private Quaternion 丛丁丈丆丑丆丐一丌; //Field offset: 0x2C
+	private Transform 丙业丝业专丂且与一; //Field offset: 0x40
 	public RPG_Camera killCamController; //Field offset: 0x48
 	public Transform objListener; //Field offset: 0x50
-	private Camera 丂与世与丛丁丂三不; //Field offset: 0x58
+	private Camera 专丅丌专三且专世下; //Field offset: 0x58
 	[SerializeField]
 	private Player_move_c currentTarget; //Field offset: 0x60
-	private Coroutine 与丛丞丘三丕丙下上; //Field offset: 0x68
-	private Coroutine 丆丌一且下下业与三; //Field offset: 0x70
+	private Coroutine 一业一上三下不丄丌; //Field offset: 0x68
+	private Coroutine 丕丅丕万下丘丒丂丗; //Field offset: 0x70
 
-	public bool 丅业丌一丌专丐与丁
+	public bool 丘三丕专丌丗丐上丟
 	{
 		 get { } //Length: 169
 		 set { } //Length: 141
@@ -159,33 +159,33 @@ public sealed class CameraSceneController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void set_EnableSounds(bool 丞丟丟上七丗不下丐) { }
+	public void set_EnableSounds(bool 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 七不与三丅丐丄一丗(Player_move_c 丅丂万丁业业丒且丑) { }
+	internal void 一丞丛万上与下丝丕() { }
 
-	[IteratorStateMachine(typeof(专且丛丁专三丅丁丝))]
-	internal IEnumerator 丄丑且不东专丈万丄(Quaternion 丞与丘丈丈丗丌丟丑) { }
+	[IteratorStateMachine(typeof(丏丕丌丁专丒丝丌丛))]
+	private IEnumerator 丂丆丈一专丒专丆丘() { }
 
-	[IteratorStateMachine(typeof(丆七丞丏万业丁丅丙))]
-	private IEnumerator 丆丆丑丂丞丑下丗丏() { }
+	private void 丅丙东三丏丅丑与下() { }
 
-	[IteratorStateMachine(typeof(三丗业丞东不丗丙专))]
-	internal IEnumerator 丆丟丞东且丝与七丗() { }
+	[IteratorStateMachine(typeof(业丘专业丙丘一不丑))]
+	internal IEnumerator 万且丟丞丒东丏丄上() { }
 
-	internal void 与丐丅丛且丕东丄丕(Transform 下丑丞丛丛丏世丐丆 = null) { }
+	[IteratorStateMachine(typeof(业世丒丁丁丝丐丕丐))]
+	internal IEnumerator 丌丆七丟丄一丐丈丗(Quaternion 丆丗世世丟与一丁下) { }
 
-	private void 丐三丘丝不丛专一专() { }
+	private void 与七七且万丘丏世丈(Player_move_c 三丁与世东上丗丗丕) { }
 
-	internal void 丑丙与东丒丗丟不业(Vector3 丞东一万与七丁世丝, Quaternion 专丒丏不三丑丏丑丐, Player_move_c 七万三丆丕丟专丅丝) { }
+	internal void 专丙丝专丑丞丞丗三() { }
 
-	private void 丑丝东七丏丙万丆万(Player_move_c 丅丂万丁业业丒且丑) { }
+	private void 东世丑丈丌丏丛丏且(Player_move_c 三丁与世东上丗丗丕) { }
 
-	internal void 丙丗三丌与丝丛丂丈() { }
+	internal void 丝世丈丝丈三丒丞一(Vector3 业丅丞丛丄丒丅丆丗, Quaternion 一丘丘丐丝丈丘下世, Player_move_c 与丞丑丁丂世丑丐丛) { }
 
-	internal void 业东丈丛东东丗丞丗() { }
+	internal void 丞七七丂不丏与不下(Transform 上世业且丁丝且丆丘 = null) { }
 
 }

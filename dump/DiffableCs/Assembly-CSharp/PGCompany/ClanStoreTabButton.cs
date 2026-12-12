@@ -12,9 +12,9 @@ internal sealed class ClanStoreTabButton : PGBehaviour
 	[SerializeField]
 	private UILabel _notificationLabel; //Field offset: 0x70
 	[CompilerGenerated]
-	private ClanStoreTab <七七丂丄下丁东丈丛>k__BackingField; //Field offset: 0x78
+	private ClanStoreTab <丑丂丄丝与下且七东>k__BackingField; //Field offset: 0x78
 
-	internal ClanStoreTab 不丛三丈专上专丒丟
+	internal ClanStoreTab 不东丑东专丗三丂丕
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -32,18 +32,18 @@ internal sealed class ClanStoreTabButton : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丂丁丝世丟七丆丏丑() { }
+	private void 丁丑丈丘上世丐下丗() { }
+
+	private void 丌丁不丙丑与丐三不(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
 
 	[CompilerGenerated]
-	private void 丈丌下东东与丛下丕(ClanStoreTab 丞丟丟上七丗不下丐) { }
+	internal ClanStoreTab 丌丂三与丅不下丁丞() { }
 
 	[CompilerGenerated]
-	internal ClanStoreTab 丐与丏与东丗下丏丏() { }
+	private void 丒丈业丒丏不业丁世(ClanStoreTab 丞丟丙丅下万丒丙七) { }
 
-	private void 丐丘丈丐丗丒丘且东() { }
+	internal void 世丅专与且万丌丗七(ClanStoreTab 万万丁丝丄丕不且一) { }
 
-	internal void 丙一丈丞上万丑业丝(ClanStoreTab 丌丏不丛丗丕丆丁丁) { }
-
-	private void 业丑下丐三丐七且丗(专三业七丟下丟丗丐 三丘世丂七丞业丐丆) { }
+	private void 丟丒丒与专丆丟丈不() { }
 
 }

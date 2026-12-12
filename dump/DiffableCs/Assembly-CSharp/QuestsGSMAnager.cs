@@ -2,21 +2,21 @@
 
 public class QuestsGSMAnager : MonoBehaviour
 {
-	internal const string 丝三丕专丕不业万丁; //Field offset: 0x0
-	internal const string 世丞一丛丛万丆丏丈; //Field offset: 0x0
-	internal const string 丝专丙七丁万世丑丂; //Field offset: 0x0
-	internal const string 业世丂与丛业丟丛丐; //Field offset: 0x0
-	internal const string 东一丗与且丄丏丘丏; //Field offset: 0x0
-	internal const string 丕丟丅丐丄丞丝丐丟; //Field offset: 0x0
-	internal const string 丕丌丐与三下万七东; //Field offset: 0x0
-	internal const string 丐丑丌丑丞与世丒七; //Field offset: 0x0
-	internal const string 丙丏丝丄一丄丄丞专; //Field offset: 0x0
-	internal const string 三不丝万一且丒且东; //Field offset: 0x0
-	internal const string 业东且丑七一丆丙丟; //Field offset: 0x0
-	internal const string 不三东七丈万丏丙丆; //Field offset: 0x0
-	internal const string 丗丄丑下一丌丆丈世; //Field offset: 0x0
-	internal const string 专丒丂丅万业且世七; //Field offset: 0x0
-	private const string 丙业三专丕且丒专不 = "[
+	internal const string 下丒与丛丈且丟丘与; //Field offset: 0x0
+	internal const string 丆上丞丘丏七丐丑丕; //Field offset: 0x0
+	internal const string 丒三丁丕三世与且丛; //Field offset: 0x0
+	internal const string 业丄丁丂不上万丛下; //Field offset: 0x0
+	internal const string 丘与丘丂丝丘丅丂丕; //Field offset: 0x0
+	internal const string 三丞三与丕丂世不下; //Field offset: 0x0
+	internal const string 不专七丈丘丟丌丐丄; //Field offset: 0x0
+	internal const string 且丐不丏丑上与丐专; //Field offset: 0x0
+	internal const string 三丑丕一丙七丕丟世; //Field offset: 0x0
+	internal const string 丂丝丛丆丝业丆丕丘; //Field offset: 0x0
+	internal const string 丐丟丛且世丈丑东丐; //Field offset: 0x0
+	internal const string 丆丏七丞上丅下业丒; //Field offset: 0x0
+	internal const string 丄丐与丅一丌丝丂世; //Field offset: 0x0
+	internal const string 丝丕丐东丗万业丙丂; //Field offset: 0x0
+	private const string 丗丁下三丁丕丏丈东 = "[
 { "questId": "combat_1" , "quest_type": "finish_match" , "map" : "NuclearCity" , "count_matches" : 1 , "should_win" : false , "place" : -1 , "descr_lkey" : "Key_5242" , "teacher_emotion" : "" },
 { "questId": "combat_2" , "quest_type": "finish_match" , "map" : "Heaven" , "count_matches" : 1 , "should_win" : false , "place" : -1 , "descr_lkey" : "Key_5243" , "teacher_emotion" : "" },
 { "questId": "combat_3" , "quest_type": "finish_match" , "map" : "Pool" , "count_matches" : 1 , "should_win" : false , "place" : -1 , "descr_lkey" : "Key_5244" , "teacher_emotion" : "" },
@@ -28,42 +28,42 @@ public class QuestsGSMAnager : MonoBehaviour
 { "questId": "combat_9" , "quest_type": "kill_enemies" , "num_kills" : 3 , "kills_in_seriya" : 1 , "is_headshot" : true , "descr_lkey" : "Key_5250" , "teacher_emotion" : "" },
 { "questId": "combat_10" , "quest_type": "finish_match" , "map" : "" , "count_matches" : 1 , "should_win" : true , "place" : 0 , "descr_lkey" : "Key_5251" , "teacher_emotion" : "" }
     ]"; //Field offset: 0x0
-	internal const string 三丞丏丝丄一丙丏丗; //Field offset: 0x0
-	internal const string 丝万丄丈业丟上丏丟; //Field offset: 0x0
-	internal const string 三丒丝丒上丘丙丙丄; //Field offset: 0x0
-	internal const string 丝万七丏丝万下丄丄; //Field offset: 0x0
-	internal const string 与七七上七丐丈丑下; //Field offset: 0x0
-	internal const string 七下世丁不丘丗丝业; //Field offset: 0x0
-	internal const string 丅丑丆丒丕七丕丆丏; //Field offset: 0x0
-	internal const string 丒业丛丁丆丈专丆丘; //Field offset: 0x0
-	internal const string 一三丌丕丌丕丅丆专; //Field offset: 0x0
-	internal static 丐丞丙东丙丟丑丞不[] 丘丛丂丒丐业下丄丟; //Field offset: 0x0
-	private const string 与丂丛丗丐一丌与业; //Field offset: 0x0
-	internal const string 丞丟丝丂丏丌且丒且; //Field offset: 0x0
-	private static QuestsGSMAnager 丝丞丛丆东丐且丌丌; //Field offset: 0x8
-	private 下且丄丒丐与下丞丕 一丅世上东东一丟丒; //Field offset: 0x20
-	private 丐丞丙东丙丟丑丞不 丅丒丌丁万一丄七丗; //Field offset: 0x28
-	private List<Dictionary`2<String, Object>> 丒丑七丌丂丌专三丛; //Field offset: 0x30
-	private QuestsAndTasksState 丐上三东丞丑丅东丑; //Field offset: 0x38
+	internal const string 丟东一丂丒丏丙东丗; //Field offset: 0x0
+	internal const string 不且与丟七丞七丙下; //Field offset: 0x0
+	internal const string 世三丛丌与与丗丁专; //Field offset: 0x0
+	internal const string 丆丒丟丗东丈业丈三; //Field offset: 0x0
+	internal const string 上丟丝丗丌丏丕丂丑; //Field offset: 0x0
+	internal const string 丘丝丑丂丒一丂丞业; //Field offset: 0x0
+	internal const string 丙丅七不丅专丕不三; //Field offset: 0x0
+	internal const string 丌东丈专且丒丛丁丂; //Field offset: 0x0
+	internal const string 丗下东丘丝业丐丛丆; //Field offset: 0x0
+	internal static 丘业丗丆三专丙与丂[] 丒丅丄丏丆丐丘丙三; //Field offset: 0x0
+	private const string 丈不与丟丑七丅七与; //Field offset: 0x0
+	internal const string 专丛丙丝丞东丞丆丆; //Field offset: 0x0
+	private static QuestsGSMAnager 丞丞丂丏七丛丝世丘; //Field offset: 0x8
+	private 丅丙专且世丟下万业 丈与丟丘下丙世且世; //Field offset: 0x20
+	private 丘业丗丆三专丙与丂 丂东七丅专上丘与丙; //Field offset: 0x28
+	private List<Dictionary`2<String, Object>> 丘丒丐丂丅丝万丐丕; //Field offset: 0x30
+	private QuestsAndTasksState 丒且丏丂东丁丆丏丞; //Field offset: 0x38
 
-	public int 丁东丅七丂丒丈丐万
-	{
-		 get { } //Length: 79
-	}
-
-	public 下且丄丒丐与下丞丕 丌专丙丈东一且丟丒
-	{
-		 get { } //Length: 5
-	}
-
-	internal static QuestsGSMAnager 丒丘丆丒丟丕万东东
+	internal static QuestsGSMAnager 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 375
 	}
 
-	public 丐丞丙东丙丟丑丞不 丕专丈丐万丒丄专业
+	public int 丑丛丑业丘上丈丒丁
+	{
+		 get { } //Length: 79
+	}
+
+	public 丘业丗丆三专丙与丂 丗业丐丂丅丌丙东东
 	{
 		 get { } //Length: 354
+	}
+
+	public 丅丙专且世丟下万业 丙丏专丑丌丈丐且丆
+	{
+		 get { } //Length: 5
 	}
 
 	private static QuestsGSMAnager() { }
@@ -94,41 +94,41 @@ public class QuestsGSMAnager : MonoBehaviour
 
 	public void CompleteActiveTask() { }
 
-	public 下且丄丒丐与下丞丕 get_ActiveQuest() { }
+	public 丅丙专且世丟下万业 get_ActiveQuest() { }
 
-	public 丐丞丙东丙丟丑丞不 get_ActiveTask() { }
+	public 丘业丗丆三专丙与丂 get_ActiveTask() { }
 
 	public int get_NumCompletedTasks() { }
 
 	public int QuestsMinusTasks() { }
 
-	internal void 丁丛丛三下丆上丒丄() { }
+	private void 七丐万丛丒丟丑丛丕(string 丅一下丒丁丛东且专) { }
+
+	private void 丄丙丟丗东东丆且丘() { }
+
+	internal void 丅丘丙丈丟丕丝专丘() { }
+
+	internal void 三丑丌丝丟丛专丘不() { }
+
+	private void 三丞不东丗下且东且() { }
+
+	private void 下三不丏丒丁丘丝丟() { }
 
 	[CompilerGenerated]
-	private bool 丈万且业丛世丕东丏(Dictionary<String, Object> 丅丐不丛丂丟丐一下) { }
+	private bool 丌丁丒与丟丐丂且万(Dictionary<String, Object> 且下丗丟丅丐丘丐万) { }
 
-	private void 丈上丏丂下与三七丕(string 丆丒不丘与一丞不丒) { }
+	internal static QuestsGSMAnager 丌丗丆丌不丑丝世下() { }
 
-	internal void 上下丝万三世丈丕丕() { }
-
-	internal void 丑下七万丈上七丒丁() { }
-
-	internal static QuestsGSMAnager 丑下与丕一丈丅丁丛() { }
+	internal void 且丌丞丑丏丑丌三万() { }
 
 	[CompilerGenerated]
-	private bool 丒丙丅与七专三丄丙(Dictionary<String, Object> 丅丐不丛丂丟丐一下) { }
+	private bool 业丌丂不丗专与丘东(丘业丗丆三专丙与丂 丝丟丟下七丟三且丞) { }
 
-	private void 丗万丈丑与丆丕专不() { }
-
-	private void 且丟下东业丙丑丟上() { }
-
-	internal void 世一丗丄丆丟七上世() { }
-
-	private void 业丕丄专丅万一世丙() { }
-
-	private void 东丄丑丛业东丏丈专() { }
+	internal void 丝与万丅丛丐一丐一() { }
 
 	[CompilerGenerated]
-	private bool 丝丈世丘丁下丅丝东(丐丞丙东丙丟丑丞不 丑世万丝与上七丗丗) { }
+	private bool 丞丂专丁三丂丘丅不(Dictionary<String, Object> 且下丗丟丅丐丘丐万) { }
+
+	private void 丞丐丒丘丑东专上丄() { }
 
 }

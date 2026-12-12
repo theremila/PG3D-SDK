@@ -7,19 +7,21 @@
 namespace pg3d::sdk_reference::file_1d723d1601e6bdc22aaa {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WheelPointerTicker.cs"sv;
-inline constexpr std::array<Declaration, 13> declarations{{
+inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "WheelPointerTicker"sv, "internal sealed class WheelPointerTicker : MonoBehaviour"sv, ""sv, 3, -1},
     {"WheelPointerTicker"sv, "field"sv, "source"sv, "private Transform source; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"WheelPointerTicker"sv, "field"sv, "segments"sv, "private int segments; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"WheelPointerTicker"sv, "field"sv, "kickAngle"sv, "private float kickAngle; //Field offset: 0x2C"sv, "[SerializeField]"sv, 10, 44},
     {"WheelPointerTicker"sv, "field"sv, "returnTime"sv, "private float returnTime; //Field offset: 0x30"sv, "[SerializeField]"sv, 12, 48},
-    {"WheelPointerTicker"sv, "field"sv, "专丄丄且丌丏丐世且"sv, "private Quaternion 专丄丄且丌丏丐世且; //Field offset: 0x34"sv, ""sv, 13, 52},
-    {"WheelPointerTicker"sv, "field"sv, "与丑且丛丗七丕丁丁"sv, "private int 与丑且丛丗七丕丁丁; //Field offset: 0x44"sv, ""sv, 14, 68},
-    {"WheelPointerTicker"sv, "field"sv, "丗且丒下与且丒七万"sv, "private float 丗且丒下与且丒七万; //Field offset: 0x48"sv, ""sv, 15, 72},
+    {"WheelPointerTicker"sv, "field"sv, "七丕丗丙丒丄与丞七"sv, "private Quaternion 七丕丗丙丒丄与丞七; //Field offset: 0x34"sv, ""sv, 13, 52},
+    {"WheelPointerTicker"sv, "field"sv, "下万专一不业上业丑"sv, "private int 下万专一不业上业丑; //Field offset: 0x44"sv, ""sv, 14, 68},
+    {"WheelPointerTicker"sv, "field"sv, "世丄丑丁丅丗丕丂丄"sv, "private float 世丄丑丁丅丗丕丂丄; //Field offset: 0x48"sv, ""sv, 15, 72},
     {"WheelPointerTicker"sv, "method"sv, "WheelPointerTicker"sv, "public WheelPointerTicker() { }"sv, ""sv, 17, -1},
     {"WheelPointerTicker"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
     {"WheelPointerTicker"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 21, -1},
     {"WheelPointerTicker"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 23, -1},
-    {"WheelPointerTicker"sv, "method"sv, "丕丗且七一丙丞丐丁"sv, "private int 丕丗且七一丙丞丐丁() { }"sv, ""sv, 25, -1},
+    {"WheelPointerTicker"sv, "method"sv, "万丞丙丛下丒丘三三"sv, "private int 万丞丙丛下丒丘三三() { }"sv, ""sv, 25, -1},
+    {"WheelPointerTicker"sv, "method"sv, "不业上七世丙丆与丞"sv, "internal static float 不业上七世丙丆与丞(int 与一丈丛丅丕丄丄丞, int 丒丌万丌与三三业东, int 丛丄丁丕丕丗丝丑丈, float 丗下万三万丆三专丂) { }"sv, ""sv, 27, -1},
+    {"WheelPointerTicker"sv, "method"sv, "与丛丐下丌丘上世丁"sv, "internal static int 与丛丐下丌丘上世丁(float 丑与上丘丄万丏丅丈, int 丛丄丁丕丕丗丝丑丈) { }"sv, ""sv, 29, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ConsumablesToggle.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {""sv, "class"sv, "ConsumablesToggle"sv, "internal sealed class ConsumablesToggle : PGBehaviour"sv, ""sv, 3, -1},
-    {"ConsumablesToggle"sv, "field"sv, "type"sv, "private 丛丆丕业不三丂专丁 type; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
+    {"ConsumablesToggle"sv, "field"sv, "type"sv, "private 与七丞下丐丑丆丂且 type; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ConsumablesToggle"sv, "field"sv, "stateUsing"sv, "private GameObject stateUsing; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"ConsumablesToggle"sv, "field"sv, "stateBlocked"sv, "private GameObject stateBlocked; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"ConsumablesToggle"sv, "field"sv, "stateInterrupted"sv, "private GameObject stateInterrupted; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"ConsumablesToggle"sv, "field"sv, "iconConsumable"sv, "private GameObject iconConsumable; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"ConsumablesToggle"sv, "field"sv, "usingProgress"sv, "private UITexture usingProgress; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"ConsumablesToggle"sv, "field"sv, "amountLabel"sv, "private UILabel amountLabel; //Field offset: 0x88"sv, "[SerializeField]"sv, 20, 136},
-    {"ConsumablesToggle"sv, "field"sv, "不丌丕三丛丘万丙丐"sv, "private UIButton 不丌丕三丛丘万丙丐; //Field offset: 0x90"sv, ""sv, 21, 144},
-    {"ConsumablesToggle"sv, "field"sv, "万一专丁丄一与不丄"sv, "private UIBasicSprite 万一专丁丄一与不丄; //Field offset: 0x98"sv, ""sv, 22, 152},
+    {"ConsumablesToggle"sv, "field"sv, "丑丑东且上不丅丛丙"sv, "private UIButton 丑丑东且上不丅丛丙; //Field offset: 0x90"sv, ""sv, 21, 144},
+    {"ConsumablesToggle"sv, "field"sv, "丒东丑丅且丘下专丄"sv, "private UIBasicSprite 丒东丑丅且丘下专丄; //Field offset: 0x98"sv, ""sv, 22, 152},
     {"ConsumablesToggle"sv, "method"sv, "ConsumablesToggle"sv, "public ConsumablesToggle() { }"sv, ""sv, 24, -1},
     {"ConsumablesToggle"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 26, -1},
     {"ConsumablesToggle"sv, "method"sv, "HideAllStates"sv, "public void HideAllStates() { }"sv, ""sv, 28, -1},

@@ -3,16 +3,16 @@
 public class SuperIncubatorWindowController : GeneralBannerWindow
 {
 	[CompilerGenerated]
-	private sealed class 与丄丅丑下七不丐丞
+	private sealed class 万不世丏业不丆丕上
 	{
-		public 七丈丂专丐丒丄专东 price; //Field offset: 0x10
+		public 丘丒七万丁丅下且丆 price; //Field offset: 0x10
 		public int discount; //Field offset: 0x18
 
-		public 与丄丅丑下七不丐丞() { }
+		public 万不世丏业不丆丕上() { }
 
-		internal void 不丙上世与丅上七丏(UILabel label) { }
+		internal void 丘丐丛七专丐上丕丑(UILabel label) { }
 
-		internal void 东丗丛丟上丏丆业三(UILabel label) { }
+		internal void 丙丗丌丕且丑丐丗丈(UILabel label) { }
 
 	}
 
@@ -21,10 +21,10 @@ public class SuperIncubatorWindowController : GeneralBannerWindow
 	public List<UILabel> saleLabels; //Field offset: 0x40
 	public List<UILabel> priceLabels; //Field offset: 0x48
 	[CompilerGenerated]
-	private Action <丅丟上丙丕东上丁下>k__BackingField; //Field offset: 0x50
-	private float 与丛丑世丘丛七一丟; //Field offset: 0x58
+	private Action <丞丝丈万世世丐且世>k__BackingField; //Field offset: 0x50
+	private float 世与丏丌业丂丕丕丙; //Field offset: 0x58
 
-	public Action 且丕东且丗丙七丅东
+	public Action 丒业业丝丕丐丂专三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -44,12 +44,12 @@ public class SuperIncubatorWindowController : GeneralBannerWindow
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public void set_BuyAction(Action 丞丟丟上七丗不下丐) { }
+	public void set_BuyAction(Action 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 上三丁丘业与丗丅丌() { }
+	private void 东丒与丄且且丌丐丈() { }
 
 }

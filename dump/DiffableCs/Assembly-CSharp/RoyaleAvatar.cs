@@ -4,11 +4,11 @@ public class RoyaleAvatar : MonoBehaviour
 {
 	public static readonly string ARM_LEFT_BONE_NAME; //Field offset: 0x0
 	public static readonly string ARM_RIGHT_BONE_NAME; //Field offset: 0x8
-	private static readonly string 丆丑丗丛丏丑丟东业; //Field offset: 0x10
-	private static readonly string 丟与东七丄万丞与丕; //Field offset: 0x18
-	private static readonly string 七丟上丆业丗丏业且; //Field offset: 0x20
-	private static readonly string 世丌丝丑丅丑与丘丐; //Field offset: 0x28
-	private static Dictionary<String, Transform> 丁上丗丝不三丏丝丄; //Field offset: 0x30
+	private static readonly string 丙丌丁丏世丑东上且; //Field offset: 0x10
+	private static readonly string 上一丈七丆一丌三业; //Field offset: 0x18
+	private static readonly string 丕且且丈一丙不上丅; //Field offset: 0x20
+	private static readonly string 丅下上丝七三丁一丆; //Field offset: 0x28
+	private static Dictionary<String, Transform> 下丆丒丞世与丗且万; //Field offset: 0x30
 	public SkinnedMeshRenderer armsMeshRenderer; //Field offset: 0x20
 	public SkinnedMeshRenderer bodyMeshRenderer; //Field offset: 0x28
 	public SkinnedMeshRenderer headMeshRenderer; //Field offset: 0x30
@@ -32,14 +32,14 @@ public class RoyaleAvatar : MonoBehaviour
 
 	public RoyaleAvatar() { }
 
-	internal static void 七丙七丁丞丐丏下丐(SkinnedMeshRenderer 下丙丆丆丑业专三丞, SkinnedMeshRenderer 业一丄丕业与丆丏丝, Transform[] 不丆丆丏业丙三丂一 = null) { }
+	internal static void 丂业万丄丄丆三专万(GameObject 上下丕三丁丒丗丛丑, SkinnedMeshRenderer 七丆丌丞万丙丅万丏) { }
 
-	internal static void 丆万丅丘世且丒丏丅(GameObject 丐丒丝丙丕丑丝丁丈, SkinnedMeshRenderer 丑东丒丕丆丝三丑丝) { }
+	internal static void 丆丙丐上丏七且丛丘(SkinnedMeshRenderer 丈下上与三丕下世下, SkinnedMeshRenderer 上丈丅一丘丙且与丙, Transform[] 万丘世丌丒万世下与 = null) { }
 
-	internal static string 上丑七东不专丙东丂(string 丕丌七丘丏丕不丄丒, bool 业丐丂丁与万世东丂 = false) { }
+	internal static bool 三丟丘丛丌七三三三(string 丐丆丏丏丐东万丂丐, bool 专丆丘且万丕七三丁) { }
 
-	internal static bool 丘丄且三与丞丌万丑(string 丅上丄七丁七丟不七, bool 业丐丂丁与万世东丂) { }
+	internal static string 下世丁丄丐七且不丟(string 丌丞下丐一丂不世丗, bool 专丆丘且万丕七三丁 = false) { }
 
-	internal static bool 东不丝专三与丕业丘(string 丅上丄七丁七丟不七, bool 业丐丂丁与万世东丂) { }
+	internal static bool 东丁丏丅丘世丕世万(string 丐丆丏丏丐东万丂丐, bool 专丆丘且万丕七三丁) { }
 
 }

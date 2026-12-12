@@ -16,12 +16,12 @@ public class SmartUiGrid : UIGrid
 	[ContextMenu("Reposition Object After Grid")]
 	public void RepositionObjectAfterGrid() { }
 
-	internal int 七世上丒丂丈与且专() { }
+	internal void 丄丁与一一万丞丅丁(GameObject 世丁丛丛万丗丌丒三) { }
 
-	internal int 丌丟与不丐丙下下不() { }
+	internal GameObject 丏丝不丙与丐丘丈不(GameObject 丅丗东丛丞与丛一丏) { }
 
-	internal GameObject 丒丟丑丒下且专丄丗(GameObject 丞丙世丄七丟且东丄) { }
+	internal int 且丘丐一世丂丈丛丅() { }
 
-	internal void 丕三七世丘丛丌三丂(GameObject 丘丁丅丘一丌丕丕与) { }
+	internal int 世七丄丐一且下丐东() { }
 
 }

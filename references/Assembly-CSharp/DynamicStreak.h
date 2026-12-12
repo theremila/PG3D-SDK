@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"DynamicStreak"sv, "field"sv, "sprites"sv, "private UISprite[] sprites; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"DynamicStreak"sv, "field"sv, "message"sv, "private UILabel message; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"DynamicStreak"sv, "method"sv, "DynamicStreak"sv, "public DynamicStreak() { }"sv, ""sv, 10, -1},
-    {"DynamicStreak"sv, "method"sv, "Set"sv, "public void Set(string 不丟丅上丒丄丛丐丆, string 七丗不下丒七七业丐) { }"sv, ""sv, 12, -1},
+    {"DynamicStreak"sv, "method"sv, "Set"sv, "public void Set(string 丕东丟专且丁丒丁丑, string 丟东东丟丗丛丝世丐) { }"sv, ""sv, 12, -1},
 }};
 }

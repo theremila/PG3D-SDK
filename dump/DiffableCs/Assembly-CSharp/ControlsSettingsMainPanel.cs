@@ -12,24 +12,24 @@ internal sealed class ControlsSettingsMainPanel : MonoBehaviour
 	private GameObject ZoneBottonRight; //Field offset: 0x40
 	[SerializeField]
 	private GameObject ZoneTopLeft; //Field offset: 0x48
-	private Vector3 一下丟丅七下万丙七; //Field offset: 0x50
-	private Vector3 丘丗丞丁丐丌上业与; //Field offset: 0x5C
-	private Vector3 与万与下丌丘丆一丑; //Field offset: 0x68
-	private Vector2 不专丛七丈丁丁丙丞; //Field offset: 0x74
-	private Vector2 丟东丅丙丐丗丏不丁; //Field offset: 0x7C
+	private Vector3 丑丄丁丘丝丞下万丑; //Field offset: 0x50
+	private Vector3 专丈丆万世业且丒与; //Field offset: 0x5C
+	private Vector3 丟丗三丛丂专下丌丒; //Field offset: 0x68
+	private Vector2 丕丒丅专世丕万丁丏; //Field offset: 0x74
+	private Vector2 与丘丟世丈丐世丌七; //Field offset: 0x7C
 
 	public ControlsSettingsMainPanel() { }
 
 	private void Awake() { }
 
-	private void OnDrag(Vector2 丏丟七东上上且丑且) { }
+	private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
 
 	private void OnEnable() { }
 
 	private void Update() { }
 
-	private Vector2 万丐下丟且世丝一丞(Vector2 丝不丗丙丏丌万丌丂) { }
+	private Vector2 丕上下丂且丈丂丝三(Vector2 丌丅与丙丈三丟不三) { }
 
-	private void 三丌世上丂丕丌上下(Transform 丄下丐丆下下丗三丗, float 丈丞丗丞丞丂世丆丒, float 丅三丟丌不丙丙丆世) { }
+	private void 丘丛丟丈不专不丌丆(Transform 丆丕丞万丁丗东且丝, float 丛丟丆丅丆丞丟丗丁, float 世下业丈东丟万丝丂) { }
 
 }

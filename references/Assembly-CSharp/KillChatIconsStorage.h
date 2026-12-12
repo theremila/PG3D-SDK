@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/KillChatIconsStorage.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "KillChatIconsStorage"sv, "internal class KillChatIconsStorage : MonoBehaviour"sv, ""sv, 3, -1},
-    {"KillChatIconsStorage"sv, "field"sv, "下万丝丛业丁一丕丁"sv, "internal static KillChatIconsStorage 下万丝丛业丁一丕丁; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"KillChatIconsStorage"sv, "field"sv, "丙丄丗丙丝丙世丕丌"sv, "private static readonly string 丙丄丗丙丝丙世丕丌; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"KillChatIconsStorage"sv, "field"sv, "丗上丙丞三下东与丒"sv, "private Dictionary<String, Texture> 丗上丙丞三下东与丒; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"KillChatIconsStorage"sv, "field"sv, "上丒一丂丏丂丕业七"sv, "private StringBuilder 上丒一丂丏丂丕业七; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"KillChatIconsStorage"sv, "field"sv, "上业三三专丝世业世"sv, "internal static KillChatIconsStorage 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"KillChatIconsStorage"sv, "field"sv, "业万丘丄丁丗不与丅"sv, "private static readonly string 业万丘丄丁丗不与丅; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"KillChatIconsStorage"sv, "field"sv, "丛东万三丘丂不业丏"sv, "private Dictionary<String, Texture> 丛东万三丘丂不业丏; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"KillChatIconsStorage"sv, "field"sv, "业丛下下丌丅丑丛且"sv, "private StringBuilder 业丛下下丌丅丑丛且; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"KillChatIconsStorage"sv, "method"sv, "KillChatIconsStorage"sv, "private static KillChatIconsStorage() { }"sv, ""sv, 10, -1},
     {"KillChatIconsStorage"sv, "method"sv, "KillChatIconsStorage"sv, "public KillChatIconsStorage() { }"sv, ""sv, 12, -1},
     {"KillChatIconsStorage"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"KillChatIconsStorage"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
-    {"KillChatIconsStorage"sv, "method"sv, "专丄丞东丏与丐丅东"sv, "internal Texture 专丄丞东丏与丐丅东(string 丆丙丂业与丆丞丏丑) { }"sv, ""sv, 18, -1},
+    {"KillChatIconsStorage"sv, "method"sv, "丑丌丘丆与丂丒七丏"sv, "internal Texture 丑丌丘丆与丂丒七丏(string 与丒丛丝丗世不不万) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -3,24 +3,24 @@ namespace Rilisoft;
 public class BindedBillboard : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万上丑丄且一且三丘
+	private sealed class 丄上世丙一丝丟丗东
 	{
 		public string goName; //Field offset: 0x10
 
-		public 万上丑丄且一且三丘() { }
+		public 丄上世丙一丝丟丗东() { }
 
-		internal bool 专丐丆丙专丙业丆三(BindedBillboard inst) { }
+		internal bool 丟丛丟世一万且丕且(BindedBillboard inst) { }
 
 	}
 
-	private static List<BindedBillboard> 丑丐丅丑丙与三丝世; //Field offset: 0x0
-	private Func<Transform> 七丌丏世一专丅七且; //Field offset: 0x20
+	private static List<BindedBillboard> 丝丌丐丆丟丆丑丒丕; //Field offset: 0x0
+	private Func<Transform> 丈下丂丘丄丐下与一; //Field offset: 0x20
 	[SerializeField]
 	private Transform _pointInWorld; //Field offset: 0x28
 	[SerializeField]
 	private Collider _touchCollider; //Field offset: 0x30
 
-	public Collider 丐丙业丅与丅三丌三
+	public Collider 东丌东丘丂丈丕丐丆
 	{
 		 get { } //Length: 246
 	}
@@ -31,7 +31,7 @@ public class BindedBillboard : MonoBehaviour
 
 	private void Awake() { }
 
-	public void BindTo(Func<Transform> 丟不丐三且丒且丙丕) { }
+	public void BindTo(Func<Transform> 上丅丟丂丌东丛下丝) { }
 
 	public Collider get_Collider() { }
 
@@ -39,12 +39,12 @@ public class BindedBillboard : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	private Transform 且丈东三下上丞丘下() { }
-
-	internal static BindedBillboard 且丏丌丕不丐丒一上(string 上与且丟丕丙丐丈上) { }
+	internal static BindedBillboard 万与且丟丙丙丒丘下(string 业业丝下丄丌丂丆东) { }
 
 	[CompilerGenerated]
-	private Transform 丕三丑业世丁下丗丝() { }
+	private Transform 三七丂丝丌不丟三业() { }
+
+	[CompilerGenerated]
+	private Transform 且东上丞丅世丞七丒() { }
 
 }

@@ -2,11 +2,11 @@
 
 internal class ModuleChestsMaxCountReachedUI : MonoBehaviour
 {
-	internal static bool 不世丌专与丆丈丏七; //Field offset: 0x0
+	internal static bool 七丗丌上七三业七丂; //Field offset: 0x0
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x20
-	private Action 东万丁丒丛丄一七丟; //Field offset: 0x28
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x30
+	private Action 丄丙专丏丄东世丛东; //Field offset: 0x28
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x30
 
 	public ModuleChestsMaxCountReachedUI() { }
 
@@ -16,6 +16,6 @@ internal class ModuleChestsMaxCountReachedUI : MonoBehaviour
 
 	public void ToChests() { }
 
-	internal void 丙一丈丞上万丑业丝(Action 东万丁丒丛丄一七丟) { }
+	internal void 世丅专与且万丌丗七(Action 丄丙专丏丄东世丛东) { }
 
 }

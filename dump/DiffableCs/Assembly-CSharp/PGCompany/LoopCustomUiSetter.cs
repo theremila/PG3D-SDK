@@ -2,26 +2,7 @@ namespace PGCompany;
 
 public class LoopCustomUiSetter : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class 丆下丛业丐业东丑丐
-	{
-		public LoopCustomUiSetter <>4__this; //Field offset: 0x10
-		public string itemId; //Field offset: 0x18
-		public int itemIndex; //Field offset: 0x20
-		public CategoryNames category; //Field offset: 0x24
-		public GameplayLoopType loopType; //Field offset: 0x28
-		public bool showTimer; //Field offset: 0x2C
-		public Action callbackByEnd; //Field offset: 0x30
-
-		public 丆下丛业丐业东丑丐() { }
-
-		internal void 一丂丐丝业丛业丄丁(GameObject prefab) { }
-
-		internal void 世丐丘一七一丌丛丟(GameObject prefab) { }
-
-	}
-
-	public enum 上丈七丐丂丈丘下丁 : int
+	public enum 丆上丑丏丏丘万丏上 : int
 	{
 		Now = 0,
 		Start = 1,
@@ -29,7 +10,7 @@ public class LoopCustomUiSetter : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛丅丝丕丒丏下丝丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丗丛世丆不三丛东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +18,7 @@ public class LoopCustomUiSetter : MonoBehaviour
 		public string defaultPath; //Field offset: 0x28
 		public LoopCustomUiSetter <>4__this; //Field offset: 0x30
 		public string prefabName; //Field offset: 0x38
-		private IEnumerator<专丒丂丝业丅丐丝丟> <request>5__2; //Field offset: 0x40
+		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x40
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -52,7 +33,7 @@ public class LoopCustomUiSetter : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛丅丝丕丒丏下丝丗(int <>1__state) { }
+		public 丝丗丛世丆不三丛东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -70,27 +51,46 @@ public class LoopCustomUiSetter : MonoBehaviour
 
 	}
 
+	[CompilerGenerated]
+	private sealed class 丞丟且丑与丂丐丈丅
+	{
+		public LoopCustomUiSetter <>4__this; //Field offset: 0x10
+		public string itemId; //Field offset: 0x18
+		public int itemIndex; //Field offset: 0x20
+		public CategoryNames category; //Field offset: 0x24
+		public GameplayLoopType loopType; //Field offset: 0x28
+		public bool showTimer; //Field offset: 0x2C
+		public Action callbackByEnd; //Field offset: 0x30
+
+		public 丞丟且丑与丂丐丈丅() { }
+
+		internal void 丁专七上丛不上丌万(GameObject prefab) { }
+
+		internal void 与丗且丆东丈丏下三(GameObject prefab) { }
+
+	}
+
 	[SerializeField]
 	private string _prefabsPrefix; //Field offset: 0x20
 	[SerializeField]
 	private string _lkeyTimer; //Field offset: 0x28
-	private GameObject 下丅丏丈丄七世业三; //Field offset: 0x30
-	private string 与丅万丏丒丛万且丞; //Field offset: 0x38
-	private Action<GameObject> 丗丕七丒丈丕丞三丛; //Field offset: 0x40
+	private GameObject 丐丏丟丂万丆七丕丅; //Field offset: 0x30
+	private string 三下丌与丑丝丒丆丟; //Field offset: 0x38
+	private Action<GameObject> 丛与一不业专且丈丙; //Field offset: 0x40
 
 	public LoopCustomUiSetter() { }
 
-	internal static 上丈七丐丂丈丘下丁 丂丂丟丞丏丑不丁丞(bool 且业业丙丆不丒丗不, string 与丗三丟丙世丕不三, string 丟丅上丕丟丌世丛丐) { }
+	[IteratorStateMachine(typeof(丝丗丛世丆不三丛东))]
+	private IEnumerator 丂业丆丂丟丈丈世下(string 丈专丘丄丈丛东丛丞, string 丟丆丙丁丗上丄东丆, string 专丈不丕丗丁一丄丌) { }
 
-	[IteratorStateMachine(typeof(丛丅丝丕丒丏下丝丗))]
-	private IEnumerator 丅丝丝丆丂丆丂丌丙(string 丟丅上丕丟丌世丛丐, string 丄上业丆丑七且丞不, string 丂丁丐丁世丗上一专) { }
+	private void 万业丕丘三万丘丈丞(string 丂不七丄世万丁丆世, int 世丂东上一三丈与不, CategoryNames 丗一专丁不丘下丞东, GameplayLoopType 世丛丙丆丙三且业丙, bool 丒丝丄丈丞上丄丙丁, Action 且与七丞丄世丌丕丕) { }
 
-	private void 下业丈丆丂一与丈丈(GameObject 丐丗丟丌丌丘丐丅丄) { }
+	private void 丈丁丟丗丛世三与世(GameObject 丄业丑业丂丕下丈与, string 丂不七丄世万丁丆世, int 世丂东上一三丈与不, CategoryNames 丗一专丁不丘下丞东, GameplayLoopType 世丛丙丆丙三且业丙, bool 丒丝丄丈丞上丄丙丁, Action 且与七丞丄世丌丕丕) { }
 
-	private void 丑丅三丅三上丟丅下(string 丟东不万上不丌丆且, int 万丅三且丏丗丘业与, CategoryNames 丛丄丏丛丟丐不丞丐, GameplayLoopType 三世七丅下丁专丘且, bool 丏下丗丆丐丈不与丁, Action 丟专丅丝丏且上东丒) { }
+	internal static 丆上丑丏丏丘万丏上 上业丅丑丝丛丒丏丏(bool 丕丟丈七丑丝丆丆七, string 丁丕专业丄丘丕上万, string 丈专丘丄丈丛东丛丞) { }
 
-	internal void 丙一丈丞上万丑业丝(string 丟东不万上不丌丆且, int 万丅三且丏丗丘业与, CategoryNames 丛丄丏丛丟丐不丞丐, GameplayLoopType 三世七丅下丁专丘且, bool 丏下丗丆丐丈不与丁, Action 丟专丅丝丏且上东丒 = null) { }
+	internal void 世丅专与且万丌丗七(string 丂不七丄世万丁丆世, int 世丂东上一三丈与不, CategoryNames 丗一专丁不丘下丞东, GameplayLoopType 世丛丙丆丙三且业丙, bool 丒丝丄丈丞上丄丙丁, Action 且与七丞丄世丌丕丕 = null) { }
 
-	private void 东丛丛丌专一丞丞一(GameObject 丐丗丟丌丌丘丐丅丄, string 丟东不万上不丌丆且, int 万丅三且丏丗丘业与, CategoryNames 丛丄丏丛丟丐不丞丐, GameplayLoopType 三世七丅下丁专丘且, bool 丏下丗丆丐丈不与丁, Action 丟专丅丝丏且上东丒) { }
+	private void 丙丟一丈丄一丒上不(GameObject 丄业丑业丂丕下丈与) { }
 
 }

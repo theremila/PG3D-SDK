@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.StorePromotionInfoUI"sv, "field"sv, "_priceUI"sv, "private InventoryItemView _priceUI; //Field offset: 0x90"sv, "[SerializeField]"sv, 8, 144},
     {"PGCompany.StorePromotionInfoUI"sv, "field"sv, "_itemView"sv, "private InventoryItemView _itemView; //Field offset: 0x98"sv, "[SerializeField]"sv, 10, 152},
     {"PGCompany.StorePromotionInfoUI"sv, "field"sv, "_mainStorePromotionView"sv, "private MainStorePromotionView _mainStorePromotionView; //Field offset: 0xA0"sv, "[SerializeField]"sv, 12, 160},
-    {"PGCompany.StorePromotionInfoUI"sv, "field"sv, "丛专业丁不万丝三丞"sv, "private IDisposable 丛专业丁不万丝三丞; //Field offset: 0xA8"sv, ""sv, 13, 168},
+    {"PGCompany.StorePromotionInfoUI"sv, "field"sv, "丟一丟丒业丒丛丈丟"sv, "private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0xA8"sv, ""sv, 13, 168},
     {"PGCompany.StorePromotionInfoUI"sv, "method"sv, "StorePromotionInfoUI"sv, "public StorePromotionInfoUI() { }"sv, ""sv, 15, -1},
     {"PGCompany.StorePromotionInfoUI"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 17, -1},
     {"PGCompany.StorePromotionInfoUI"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 19, -1},
-    {"PGCompany.StorePromotionInfoUI"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "protected virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 21, -1},
-    {"PGCompany.StorePromotionInfoUI"sv, "method"sv, "且丙万上万丈且且世"sv, "private void 且丙万上万丈且且世(丌与丁丆丞丂下一丙 丙丐丝丒丑三丅不丅) { }"sv, ""sv, 23, -1},
+    {"PGCompany.StorePromotionInfoUI"sv, "method"sv, "丁丗丄业丞东丐万且"sv, "private void 丁丗丄业丞东丐万且(丁万丟丒丒丕一丂丝 丘丁丁与丟丟丞下三) { }"sv, ""sv, 21, -1},
+    {"PGCompany.StorePromotionInfoUI"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "protected virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 23, -1},
 }};
 }

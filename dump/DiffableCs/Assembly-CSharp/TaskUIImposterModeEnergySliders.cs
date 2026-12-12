@@ -8,17 +8,17 @@ internal sealed class TaskUIImposterModeEnergySliders : TaskUIImposterModeAbstra
 	private WidgetLayoutConstrained widgetLayoutConstrained; //Field offset: 0x70
 	[SerializeField]
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x78
-	private List<ImposterModeEnergySlider> 丐丌丂东丞三丁丑丌; //Field offset: 0x80
+	private List<ImposterModeEnergySlider> 丈丙与世丒下丏丑丂; //Field offset: 0x80
 	public List<String> roomLocals; //Field offset: 0x88
 
 	public TaskUIImposterModeEnergySliders() { }
 
-	private void 七丆丆丑丗世丘丈万(ImposterModeEnergySlider 一专丛三专不丄丞丗) { }
+	protected virtual void 一丅世丏丛丆丌丈且() { }
 
-	private void 万丅丟丘丌丌丆丕专() { }
+	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
 
-	protected virtual void 丑万丙丈与丒丆丘七() { }
+	private void 丏三丈业业丕丗丛万(ImposterModeEnergySlider 丌丗丏丗专丑丛丈东) { }
 
-	protected virtual void 丕丙七万丛业丑万万() { }
+	private void 业七丕丗丞丘一丅与() { }
 
 }

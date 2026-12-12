@@ -2,11 +2,11 @@
 
 public class EnemyPortalStackController : MonoBehaviour
 {
-	internal static EnemyPortalStackController 业丅业万世丐万三上; //Field offset: 0x0
+	internal static EnemyPortalStackController 丘下一丐丕丑与东丝; //Field offset: 0x0
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private EnemyPortal[] _portals; //Field offset: 0x20
-	private int 丄丏东丞丙世东丐三; //Field offset: 0x28
+	private int 七三世丑东丗丞三丐; //Field offset: 0x28
 
 	public EnemyPortalStackController() { }
 
@@ -16,6 +16,6 @@ public class EnemyPortalStackController : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丟且不丏丌万丈丘丝() { }
+	private void 丝丄丐丗丆丝丅丞丏() { }
 
 }

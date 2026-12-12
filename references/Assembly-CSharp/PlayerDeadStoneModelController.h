@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/PlayerDeadStoneModel
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "PlayerDeadStoneModelController"sv, "internal class PlayerDeadStoneModelController : PlayerDeadRigidbodyModelController"sv, ""sv, 3, -1},
     {"PlayerDeadStoneModelController"sv, "field"sv, "timeBetweenImpulseForStone"sv, "private float timeBetweenImpulseForStone; //Field offset: 0xB0"sv, "[SerializeField] [Tooltip(\"Время между импульсами\")]"sv, 7, 176},
-    {"PlayerDeadStoneModelController"sv, "field"sv, "下与丞丛万东东下丏"sv, "private bool 下与丞丛万东东下丏; //Field offset: 0xB4"sv, ""sv, 8, 180},
-    {"PlayerDeadStoneModelController"sv, "field"sv, "丁万丂三万丝丞丂一"sv, "private float 丁万丂三万丝丞丂一; //Field offset: 0xB8"sv, ""sv, 9, 184},
-    {"PlayerDeadStoneModelController"sv, "field"sv, "丛东万丂丟上与丏与"sv, "private int 丛东万丂丟上与丏与; //Field offset: 0xBC"sv, ""sv, 10, 188},
+    {"PlayerDeadStoneModelController"sv, "field"sv, "丄丙丌丞专丛丐不下"sv, "private bool 丄丙丌丞专丛丐不下; //Field offset: 0xB4"sv, ""sv, 8, 180},
+    {"PlayerDeadStoneModelController"sv, "field"sv, "丈东丞且丄丟不丑业"sv, "private float 丈东丞且丄丟不丑业; //Field offset: 0xB8"sv, ""sv, 9, 184},
+    {"PlayerDeadStoneModelController"sv, "field"sv, "丁丌业丝丒丅丈丆丝"sv, "private int 丁丌业丝丒丅丈丆丝; //Field offset: 0xBC"sv, ""sv, 10, 188},
     {"PlayerDeadStoneModelController"sv, "method"sv, "PlayerDeadStoneModelController"sv, "public PlayerDeadStoneModelController() { }"sv, ""sv, 12, -1},
     {"PlayerDeadStoneModelController"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 14, -1},
-    {"PlayerDeadStoneModelController"sv, "method"sv, "一丝专业东丑一丑丛"sv, "private void 一丝专业东丑一丑丛() { }"sv, ""sv, 16, -1},
-    {"PlayerDeadStoneModelController"sv, "method"sv, "世一丈丒丟丗丆丏一"sv, "protected virtual void 世一丈丒丟丗丆丏一() { }"sv, ""sv, 18, -1},
+    {"PlayerDeadStoneModelController"sv, "method"sv, "上丙东丕与丞下丒丏"sv, "protected virtual void 上丙东丕与丞下丒丏() { }"sv, ""sv, 16, -1},
+    {"PlayerDeadStoneModelController"sv, "method"sv, "专丞丐丌丄丟丒丟七"sv, "private void 专丞丐丌丄丟丒丟七() { }"sv, ""sv, 18, -1},
 }};
 }

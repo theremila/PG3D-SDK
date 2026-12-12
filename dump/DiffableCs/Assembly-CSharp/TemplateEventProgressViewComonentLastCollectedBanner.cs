@@ -3,7 +3,7 @@
 internal sealed class TemplateEventProgressViewComonentLastCollectedBanner : TemplateEventProgressViewComonentBase
 {
 	[CompilerGenerated]
-	private sealed class 丄与七丛丝丈且丂且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一东丟丟丄三世上东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class TemplateEventProgressViewComonentLastCollectedBanner : Tem
 		}
 
 		[DebuggerHidden]
-		public 丄与七丛丝丈且丂且(int <>1__state) { }
+		public 一东丟丟丄三世上东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,7 +44,7 @@ internal sealed class TemplateEventProgressViewComonentLastCollectedBanner : Tem
 	private SimpleBunner lastRewardCollected; //Field offset: 0x58
 	[SerializeField]
 	private List<BaseProgressView> progressViews; //Field offset: 0x60
-	private Coroutine 业丞不丒丕丞不丗一; //Field offset: 0x68
+	private Coroutine 丙东丕丌上丌丐下丙; //Field offset: 0x68
 
 	public TemplateEventProgressViewComonentLastCollectedBanner() { }
 
@@ -52,17 +52,17 @@ internal sealed class TemplateEventProgressViewComonentLastCollectedBanner : Tem
 
 	protected void OnEnable() { }
 
-	private void 丅丏一世丙丟丕丑丈() { }
+	private void 丂且上丙下不且丗业() { }
 
-	private void 三丞丙七丈业与专丙(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	private void 丂业丂世丐业万丐东(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
-	private bool 上丂丞丁丈丛丁丏丛() { }
+	private bool 丈专丒下丙丟丞东东() { }
 
-	[IteratorStateMachine(typeof(丄与七丛丝丈且丂且))]
-	private IEnumerator 专丒一丐丛丗丄丞下() { }
+	private void 三丒丈丌丄七丒世三() { }
 
-	private bool 丘丗丅丅丏丈且专下() { }
+	[IteratorStateMachine(typeof(一东丟丟丄三世上东))]
+	private IEnumerator 不丗丞丈丈丟丈下业() { }
 
-	private void 丞丕丑七丙丁丅且丄() { }
+	private bool 丏不下丗丄丄丟丄万() { }
 
 }

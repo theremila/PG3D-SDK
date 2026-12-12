@@ -3,7 +3,7 @@
 internal class ScenarioZoneSettings : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丁丂专丄专专丒专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丈丞一丟丘丐专丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class ScenarioZoneSettings : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七丁丂专丄专专丒专(int <>1__state) { }
+		public 丅丈丞一丟丘丐专丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal class ScenarioZoneSettings : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 不业三丘丈业东不丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丘丗丐七一丕丐丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -61,7 +61,7 @@ internal class ScenarioZoneSettings : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不业三丘丈业东不丟(int <>1__state) { }
+		public 上丘丗丐七一丕丐丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -80,23 +80,23 @@ internal class ScenarioZoneSettings : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丆不丘东丞不丒丅
+	private sealed class 业丆丝三世与丛与丁
 	{
-		public 上七丞丘业不丙世不 typeScenario; //Field offset: 0x10
+		public 丅下下丛丂世丗丄丈 typeScenario; //Field offset: 0x10
 
-		public 丙丆不丘东丞不丒丅() { }
+		public 业丆丝三世与丛与丁() { }
 
-		internal bool 万业丛东丕丆丁东世(ZoneSpawnDungeonSettings x) { }
+		internal bool 丌与且世丅丝与一一(ZoneSpawnDungeonSettings x) { }
 
 	}
 
-	internal static ScenarioZoneSettings 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static ScenarioZoneSettings 上业三三专丝世业世; //Field offset: 0x0
 	public List<ZoneSpawnDungeonSettings> listRulesForZone; //Field offset: 0x20
 	[SerializeField]
 	private TriggerObject _triggerObject; //Field offset: 0x28
 	public bool activateScenario; //Field offset: 0x30
-	internal ZoneSpawnDungeonSettings 丁丄丑丄万丄丕万世; //Field offset: 0x38
-	internal int 丁丐上东丕丞丂丕丝; //Field offset: 0x40
+	internal ZoneSpawnDungeonSettings 丂东世万丗业下丈丅; //Field offset: 0x38
+	internal int 丑不三不丝三丕丝丟; //Field offset: 0x40
 	[SerializeField]
 	private Vector3 positionSpawnKey; //Field offset: 0x44
 	[SerializeField]
@@ -104,25 +104,25 @@ internal class ScenarioZoneSettings : MonoBehaviour
 	public bool uniqueChallenge; //Field offset: 0x58
 	[SerializeField]
 	private string _keyEnterTheDoor; //Field offset: 0x60
-	private List<BaseBot> 一丙七世丘丂丘丑与; //Field offset: 0x68
-	private List<FlasksDungeonObject> 丟三世三上丝与世业; //Field offset: 0x70
-	private List<SpawnMobBaseDungeon> 且一丅丂东七丈丂丆; //Field offset: 0x78
-	internal List<AltarePoint> 丂丌丆丙丕丒丄七丞; //Field offset: 0x80
-	private TriggerOpenDungeonDoor 丌上丌不丄丂一丂万; //Field offset: 0x88
-	private bool 丅与丞万七七丟丂上; //Field offset: 0x90
+	private List<BaseBot> 丑丕下丂丆丟丑一与; //Field offset: 0x68
+	private List<FlasksDungeonObject> 丌与丗丆丕且丈丝丄; //Field offset: 0x70
+	private List<SpawnMobBaseDungeon> 丒丌万丕丛丁丗万东; //Field offset: 0x78
+	internal List<AltarePoint> 丕丛丑丙丆且且丌业; //Field offset: 0x80
+	private TriggerOpenDungeonDoor 丒七世不丐万不丟丅; //Field offset: 0x88
+	private bool 丂丝丞一下世与万丁; //Field offset: 0x90
 	[SerializeField]
 	private Transform _targetDoor; //Field offset: 0x98
 	[CompilerGenerated]
-	private Action 丞万业东与三万东丁; //Field offset: 0xA0
-	private WorldPosIndicationItem_Distanced 且东丑丂丏丑业七七; //Field offset: 0xA8
-	private Coroutine 丝专下丐业丄三丐丕; //Field offset: 0xB0
-	private Coroutine 丕七下万丝丌丁七专; //Field offset: 0xB8
+	private Action 丒丞丅丙丑专丅上丆; //Field offset: 0xA0
+	private WorldPosIndicationItem_Distanced 丈丟丏丆与上丈东不; //Field offset: 0xA8
+	private Coroutine 丞与丌丂与下丒丙丂; //Field offset: 0xB0
+	private Coroutine 东丂丛业丕丗丂丟专; //Field offset: 0xB8
 	[SerializeField]
 	private float _distanceForActivateIndicator; //Field offset: 0xC0
 	[SerializeField]
 	private Transform pointForCalculateDistance; //Field offset: 0xC8
 
-	internal event Action 丞万业东与三万东丁
+	internal event Action 丒丞丅丙丑专丅上丆
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -130,7 +130,7 @@ internal class ScenarioZoneSettings : MonoBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal TriggerOpenDungeonDoor 万丄与上业上东丛丗
+	internal TriggerOpenDungeonDoor 丛丄丛七丈不丏专东
 	{
 		internal get { } //Length: 114
 	}
@@ -141,50 +141,50 @@ internal class ScenarioZoneSettings : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal string 一丟丈下丐专丒专东() { }
+	private void 七丟业丝丄业丂七丄() { }
 
-	private void 丁上丄不丂下丘万丒(int 三世丈丐丘不七东万) { }
+	internal void 丄且上丗专一丐专丟() { }
+
+	private void 丆上与世且三丑下东() { }
+
+	internal void 丆东万世专丄不一上(AltarePoint 与一丆丅丕丙丄专世) { }
+
+	internal void 万不下世丐专丈丙一() { }
+
+	internal void 上三三七丅与丟丑世(Random 专丆丛一一丏丕丝丌) { }
+
+	private void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }
+
+	internal Vector3 丏丆丅业丐上丕丂东() { }
 
 	[CompilerGenerated]
-	internal void 七丑丑丌丑丁与丏丆(Action 丞丟丟上七丗不下丐) { }
+	internal void 专丁上丛丕丒丑上七(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 七专丛与丁丞专丒一(SpawnMobBaseDungeon 丑上丌丏丒七丄与三) { }
+	[IteratorStateMachine(typeof(上丘丗丐七一丕丐丒))]
+	private IEnumerator 专丛丕业下万丞丐上() { }
+
+	internal TriggerOpenDungeonDoor 丗业丟世丈万丙业世() { }
+
+	internal string 且不丘丘东丑丐专丘() { }
+
+	internal void 丘丞丗丁丐丅丙丙丈(Random 专丆丛一一丏丕丝丌, 丅下下丛丂世丗丄丈 丗丄一且专丙丟丆丝) { }
+
+	internal void 业上与丘丏丟上丛东() { }
+
+	internal void 业丏丈业专丘世丌丌() { }
 
 	[CompilerGenerated]
-	internal void 丆与丘丐专世与丈丙(Action 丞丟丟上七丗不下丐) { }
+	internal void 丛丑业丘且丝丄七东(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 三上丛丌丙丄世丁下() { }
+	internal void 东丅丅且下丅丕丄丙(SpawnMobBaseDungeon 下三丙丛丙七丂丒丛) { }
 
-	internal void 下丅丆丞东丗丒丘不(FlasksDungeonObject 丆丆丑丘丛下业东且) { }
+	internal void 东丞丙丂万丞丄东丒() { }
 
-	internal void 不一丄丏三业丆一丂(BaseBot 丙专丟一丁不丄三丑) { }
+	[IteratorStateMachine(typeof(丅丈丞一丟丘丐专丑))]
+	private IEnumerator 丟万丂下丟丙丆丘丞() { }
 
-	internal void 丒丙与下七七三与七() { }
+	internal void 丟丌丘上不世三丐丐(BaseBot 七丗丁丂丘且丌丑丈) { }
 
-	internal void 专丟丆丒丞丙丝丘丛(Random 丟丂丈丕丟丏丌丏丐, 上七丞丘业不丙世不 不业丙丁世上三丂且) { }
-
-	internal void 且业世丈一丝丒业丞() { }
-
-	internal TriggerOpenDungeonDoor 丕丁不与丝东丒丂丛() { }
-
-	private void 丕下丄丅丄丞世丘丏() { }
-
-	[IteratorStateMachine(typeof(七丁丂专丄专专丒专))]
-	private IEnumerator 世东丗三丆与丛东专() { }
-
-	internal Vector3 丙丈不丆上丑上世丑() { }
-
-	internal void 丙下丌丝万丟上专七() { }
-
-	internal void 业丈万丆丂一七丒世() { }
-
-	[IteratorStateMachine(typeof(不业三丘丈业东不丟))]
-	private IEnumerator 业不丑不丑丕上丅三() { }
-
-	internal void 业东丝丛丒下丄丛下() { }
-
-	internal void 东专万丆丐丕一丅一(Random 丟丂丈丕丟丏丌丏丐) { }
-
-	internal void 丝世专七下七丁丟丟(AltarePoint 上丐丂丞丙丂七业丘) { }
+	internal void 丟丘丆上丌七丌与丅(FlasksDungeonObject 七丛丏丛丄丁与丆丏) { }
 
 }

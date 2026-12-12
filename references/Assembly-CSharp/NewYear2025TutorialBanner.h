@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1e6f4fcdf03c3bbffa38 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NewYear2025TutorialBanner.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {""sv, "class"sv, "NewYear2025TutorialBanner"sv, "internal sealed class NewYear2025TutorialBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "NewYear2025TutorialBanner"sv, "internal sealed class NewYear2025TutorialBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"NewYear2025TutorialBanner"sv, "method"sv, "NewYear2025TutorialBanner"sv, "public NewYear2025TutorialBanner() { }"sv, ""sv, 6, -1},
     {"NewYear2025TutorialBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
     {"NewYear2025TutorialBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 10, -1},
@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"NewYear2025TutorialBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 20, -1},
     {"NewYear2025TutorialBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 22, -1},
     {"NewYear2025TutorialBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 24, -1},
-    {"NewYear2025TutorialBanner"sv, "method"sv, "不丅三丘一不丏丏不"sv, "internal static void 不丅三丘一不丏丏不() { }"sv, ""sv, 26, -1},
+    {"NewYear2025TutorialBanner"sv, "method"sv, "丁丄丟丅世丂丄七丛"sv, "internal static void 丁丄丟丅世丂丄七丛() { }"sv, ""sv, 26, -1},
 }};
 }

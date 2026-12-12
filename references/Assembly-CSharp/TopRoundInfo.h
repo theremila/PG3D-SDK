@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "TopRoundInfo"sv, "public sealed class TopRoundInfo : PGBehaviour"sv, ""sv, 3, -1},
     {"TopRoundInfo"sv, "field"sv, "_listMiniPool"sv, "private List<MiniPoolMonoBehaviour> _listMiniPool; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"TopRoundInfo"sv, "field"sv, "_widgetLayout"sv, "private WidgetLayout _widgetLayout; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"TopRoundInfo"sv, "field"sv, "丑与丝丕丛业业丒丈"sv, "private List<TopRoundItemInfo> 丑与丝丕丛业业丒丈; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"TopRoundInfo"sv, "field"sv, "丞丙三丝三且东丒上"sv, "private List<TopRoundItemInfo> 丞丙三丝三且东丒上; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"TopRoundInfo"sv, "method"sv, "TopRoundInfo"sv, "public TopRoundInfo() { }"sv, ""sv, 11, -1},
     {"TopRoundInfo"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},
-    {"TopRoundInfo"sv, "method"sv, "不与丛丝丈下万丝且"sv, "internal void 不与丛丝丈下万丝且(List<丈丞丏与不丂丌且不> 丕丙且且万业丄万业) { }"sv, ""sv, 15, -1},
+    {"TopRoundInfo"sv, "method"sv, "世丞东丟不下东丛丁"sv, "internal void 世丞东丟不下东丛丁(List<世丁上与丂万业东丌> 丘下业丈丆丝上东丞) { }"sv, ""sv, 15, -1},
 }};
 }

@@ -3,7 +3,7 @@
 public class Gravitan : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丄业下世丁万丆下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗下三丌一丑一不丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class Gravitan : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丄业下世丁万丆下(int <>1__state) { }
+		public 丗下三丌一丑一不丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,16 +51,16 @@ public class Gravitan : MonoBehaviour
 	private float gravityModifier; //Field offset: 0x30
 	[SerializeField]
 	private float delayBeforeAddGravitan; //Field offset: 0x34
-	private bool 下专丈业一世丄丁七; //Field offset: 0x38
-	private bool 丌丂丑丌丕专丑业丐; //Field offset: 0x39
+	private bool 丈七丌丙业专丅丂丝; //Field offset: 0x38
+	private bool 业丄丞丕丄丘七专七; //Field offset: 0x39
 
 	public Gravitan() { }
 
-	private void OnTriggerEnter(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }
 
-	private void OnTriggerExit(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerExit(Collider 丌丝丅丈丛丑下丕丐) { }
 
-	[IteratorStateMachine(typeof(丌丄业下世丁万丆下))]
-	private IEnumerator 专上下丌世丑丟丆丛(float 丄专丄世与与丆丏丙) { }
+	[IteratorStateMachine(typeof(丗下三丌一丑一不丄))]
+	private IEnumerator 万万丅丈丒丈丁丘丅(float 丘丗丙上且三丒丏丛) { }
 
 }

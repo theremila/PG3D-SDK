@@ -12,23 +12,23 @@ public class LoadoutsUi : PGBehaviour
 
 		public <>c() { }
 
-		internal void 一丝丁丌世丝上丅丌(ItemCellOfLoadoutsUi x) { }
+		internal void 丁丂世丈丆丈七且丙(ItemCellOfLoadoutsUi x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏下丁世东丐万丗东
+	private sealed class 世丂上丂东且世一丁
 	{
 		public bool enable; //Field offset: 0x10
 
-		public 丏下丁世东丐万丗东() { }
+		public 世丂上丂东且世一丁() { }
 
-		internal void 丈丅丗丙与丟丗与丅(ItemCellOfLoadoutsUi x) { }
+		internal void 丝且丞丗丐丆丒且且(ItemCellOfLoadoutsUi x) { }
 
 	}
 
-	private const string 七丆三万七丌世丒丝; //Field offset: 0x0
-	internal static LoadoutsUi 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	private const string 丝丐业下下三不且丝; //Field offset: 0x0
+	internal static LoadoutsUi 丑一三丏不丞上丅万; //Field offset: 0x0
 	public Color activeTabTint; //Field offset: 0x50
 	public Color lockedTabTint; //Field offset: 0x60
 	public Color defaultTabTint; //Field offset: 0x70
@@ -88,10 +88,10 @@ public class LoadoutsUi : PGBehaviour
 	private List<GameObject> _categoryLabels; //Field offset: 0x178
 	[SerializeField]
 	private UIToggle _additionalInfoToggle; //Field offset: 0x180
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x188
-	private int 东丄不且丁上丈丐东; //Field offset: 0x190
-	private bool 东上东丟世东东七业; //Field offset: 0x194
-	private List<ItemCellOfLoadoutsUi> 丟万丟丈七丕七丟丝; //Field offset: 0x198
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x188
+	private int 三丐丙丁与丄世丐世; //Field offset: 0x190
+	private bool 丑丆丅丗丈丙丆专丛; //Field offset: 0x194
+	private List<ItemCellOfLoadoutsUi> 丄丂丗世丗三且丏万; //Field offset: 0x198
 
 	public LoadoutsUi() { }
 
@@ -115,30 +115,30 @@ public class LoadoutsUi : PGBehaviour
 
 	public void U_ToggleAdditionalInfo() { }
 
-	private void 丅上世丒世丛与与丈() { }
+	internal static void 丂三丁丗丘丛与下丁(Transform 不丘丗世丛丗丈不丏) { }
 
-	private void 万三丄丈七业丙丛与() { }
+	private void 七业东丒丌丕丞丘业() { }
 
-	private void 丈丈且东丂丌丛东丂() { }
+	private void 丄丈丄丗三丝下与丄() { }
 
-	internal static void 上业万丘丆业丑丝丝(Transform 三业丆丁丞下丒丌万) { }
+	private void 丅业七丞丈丘且丈丑() { }
 
-	private void 下与万与丛丁丆万丘() { }
+	private void 丈不丆不丑东不丕丁() { }
 
-	private void 丌丈七丁七不丟上上() { }
+	private void 与丆丄万丈上丑业专() { }
 
-	private void 不丕且一万三丒上丐() { }
+	private void 丒七丈丛丅且丛业丂() { }
 
-	private void 丏丅丈万一七且丙东() { }
+	private void 丒万下上丕丒三丙专() { }
 
-	private void 丑丕丄丌世且丐丏丐() { }
+	private void 丛丈丆上丟世世七不(bool 丂东丛丂上业一丘丛) { }
 
-	private void 专丘丗丄丁丛丐丗丁(bool 丈丅丘丈丏且东下丑) { }
+	private void 东上丐丛与丗丝丟且() { }
 
-	private void 且丌丒一专不丆丕丅() { }
+	private void 东丑丞万丄世丕万且() { }
 
-	private void 且丝丑丁丄丛下丆丁() { }
+	private void 丝丏丘丒一不丆与丄() { }
 
-	private void 丙丆世丘丏丐丁上七() { }
+	private void 丟七丄丒业丐丅丁世() { }
 
 }

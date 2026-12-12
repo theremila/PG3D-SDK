@@ -6,6 +6,6 @@ internal sealed class AddFrendsButtonInTableRangs : MonoBehaviour
 
 	public AddFrendsButtonInTableRangs() { }
 
-	private void OnPress(bool 丆世丆丒不丟丝不丌) { }
+	private void OnPress(bool 丘东丌丌丌万丕丗丝) { }
 
 }

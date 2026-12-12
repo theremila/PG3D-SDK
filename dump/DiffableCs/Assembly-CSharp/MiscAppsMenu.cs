@@ -2,7 +2,7 @@
 
 internal sealed class MiscAppsMenu : MonoBehaviour
 {
-	internal static MiscAppsMenu 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static MiscAppsMenu 丑一三丏不丞上丅万; //Field offset: 0x0
 	public HiddenSettings misc; //Field offset: 0x20
 
 	public MiscAppsMenu() { }
@@ -13,8 +13,8 @@ internal sealed class MiscAppsMenu : MonoBehaviour
 
 	public void UnloadMisc() { }
 
-	private static void 不一丏丌丐丘丐丈下() { }
+	private static bool 三丒一丒丕七丙业上() { }
 
-	private static bool 丑丟上丞下万丅丏丄() { }
+	private static void 丙一与丛七且下且丟() { }
 
 }

@@ -3,9 +3,9 @@
 public class EggModelEventHandler : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action 丒丗不丅丆七丆丙且; //Field offset: 0x20
+	private Action 丛丁丕丑世一丌丙丟; //Field offset: 0x20
 
-	public event Action 丒丗不丅丆七丆丙且
+	public event Action 丛丁丕丑世一丌丙丟
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -16,11 +16,11 @@ public class EggModelEventHandler : MonoBehaviour
 	public EggModelEventHandler() { }
 
 	[CompilerGenerated]
-	public void add_OnOpened(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnOpened(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_OnOpened(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnOpened(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丐丌万丌丈丛丈丁丛() { }
+	private void 丕丕且且丏丈丈丁丂() { }
 
 }

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/PetWheelRotator.cs"s
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "PetWheelRotator"sv, "public class PetWheelRotator : MonoBehaviour"sv, ""sv, 3, -1},
     {"PetWheelRotator"sv, "field"sv, "coef"sv, "public float coef; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PetWheelRotator"sv, "field"sv, "一丁丅丐丁万七丗七"sv, "private Vector3 一丁丅丐丁万七丗七; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"PetWheelRotator"sv, "field"sv, "丄下万丗世丑丐世丟"sv, "private Transform 丄下万丗世丑丐世丟; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"PetWheelRotator"sv, "field"sv, "丏下丘丏丆丙丒专丄"sv, "private Vector3 丏下丘丏丆丙丒专丄; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"PetWheelRotator"sv, "field"sv, "丅丈业丐专丝三丆下"sv, "private Transform 丅丈业丐专丝三丆下; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PetWheelRotator"sv, "method"sv, "PetWheelRotator"sv, "public PetWheelRotator() { }"sv, ""sv, 9, -1},
     {"PetWheelRotator"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
     {"PetWheelRotator"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},

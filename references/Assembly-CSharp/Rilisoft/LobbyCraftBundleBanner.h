@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyCraftBundleBanner.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyCraftBundleBanner"sv, "public class LobbyCraftBundleBanner : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "丄专丈上丞与不丈一"sv, "private LobbyItemsBundle 丄专丈上丞与不丈一; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "下丌下与与丅丑丟丄"sv, "private LobbyItemsBundle 下丌下与与丅丑丟丄; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "_rootObject"sv, "private GameObject _rootObject; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "_itemSprite"sv, "private UIBasicSprite _itemSprite; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "_itemNameLabels"sv, "private List<UILabel> _itemNameLabels; //Field offset: 0x38"sv, "[SerializeField]"sv, 11, 56},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 31, -1},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "U_OnClick"sv, "public void U_OnClick() { }"sv, ""sv, 33, -1},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 35, -1},
-    {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "三七丘丙丈一丟丌下"sv, "private void 三七丘丙丈一丟丌下(上丝与丘丅丕丄丝一 世丅丐丆丘业丂丒丂) { }"sv, ""sv, 37, -1},
-    {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 39, -1},
+    {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "丄七丑业丄且一与丑"sv, "private void 丄七丑业丄且一与丑(丁下丝丕丞丈不丘与 万丙且丕丑丛丕下下) { }"sv, ""sv, 37, -1},
+    {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 39, -1},
 }};
 }

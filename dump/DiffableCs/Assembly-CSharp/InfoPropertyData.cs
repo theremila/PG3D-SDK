@@ -2,7 +2,7 @@
 
 public class InfoPropertyData
 {
-	public 丈东万丌与与一丞业 propertyId; //Field offset: 0x10
+	public 世一且专丒丑丌丒与 propertyId; //Field offset: 0x10
 	public string nameKey; //Field offset: 0x18
 	public string iconName; //Field offset: 0x20
 	[HideInInspector]

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AdjustSpriteToLabel.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "AdjustSpriteToLabel"sv, "internal sealed class AdjustSpriteToLabel : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AdjustSpriteToLabel"sv, "field"sv, "丌上丞丟丞丟丆丛丁"sv, "private UISprite 丌上丞丟丞丟丆丛丁; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AdjustSpriteToLabel"sv, "field"sv, "丌一丛丙专一不丌上"sv, "private UISprite 丌一丛丙专一不丌上; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AdjustSpriteToLabel"sv, "field"sv, "label"sv, "public UILabel label; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"AdjustSpriteToLabel"sv, "field"sv, "padding"sv, "public float padding; //Field offset: 0x30"sv, "[Range(0, 100)]"sv, 8, 48},
     {"AdjustSpriteToLabel"sv, "method"sv, "AdjustSpriteToLabel"sv, "public AdjustSpriteToLabel() { }"sv, ""sv, 10, -1},

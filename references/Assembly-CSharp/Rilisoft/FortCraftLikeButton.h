@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Rilisoft.FortCraftLikeButton"sv, "field"sv, "_buttonHandler"sv, "private ButtonHandler _buttonHandler; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"Rilisoft.FortCraftLikeButton"sv, "method"sv, "FortCraftLikeButton"sv, "public FortCraftLikeButton() { }"sv, ""sv, 8, -1},
     {"Rilisoft.FortCraftLikeButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 10, -1},
-    {"Rilisoft.FortCraftLikeButton"sv, "method"sv, "丅丄丙不丄上下丞上"sv, "private void 丅丄丙不丄上下丞上() { }"sv, ""sv, 12, -1},
+    {"Rilisoft.FortCraftLikeButton"sv, "method"sv, "丗丄且丞丂丐万丝丟"sv, "private void 丗丄且丞丂丐万丝丟() { }"sv, ""sv, 12, -1},
 }};
 }

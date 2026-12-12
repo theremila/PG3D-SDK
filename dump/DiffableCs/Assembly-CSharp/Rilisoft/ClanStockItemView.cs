@@ -15,8 +15,8 @@ public class ClanStockItemView : ClanItemView
 
 	public ClanStockItemView() { }
 
-	public virtual void Set(ClanItem 世丅丐丆丘业丂丒丂) { }
+	public virtual void Set(ClanItem 万丙且丕丑丛丕下下) { }
 
-	protected virtual void 丄上上不东丟东丛万() { }
+	protected virtual void 下不东丆丒一业丂丅() { }
 
 }

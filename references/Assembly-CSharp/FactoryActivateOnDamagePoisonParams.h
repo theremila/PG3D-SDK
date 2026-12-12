@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "FactoryActivateOnDamagePoisonParams"sv, "public FactoryActivateOnDamagePoisonParams() { }"sv, ""sv, 12, -1},
     {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
-    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "丁下丁业丟万丙丞七"sv, "private void 丁下丁业丟万丙丞七(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑) { }"sv, ""sv, 18, -1},
-    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "上丐东丑丗业万丛丂"sv, "private void 上丐东丑丗业万丛丂(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑) { }"sv, ""sv, 20, -1},
-    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "丑不丅丂丝专丝丅丘"sv, "private void 丑不丅丂丝专丝丅丘() { }"sv, ""sv, 22, -1},
-    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "丗上丑丛下丄东丄与"sv, "private void 丗上丑丛下丄东丄与() { }"sv, ""sv, 24, -1},
-    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "丗专专丒专丄世且丛"sv, "private void 丗专专丒专丄世且丛() { }"sv, ""sv, 26, -1},
-    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "东丘不业业丄七丞世"sv, "private void 东丘不业业丄七丞世() { }"sv, ""sv, 28, -1},
+    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "一丄专丕业且不且与"sv, "private void 一丄专丕业且不且与() { }"sv, ""sv, 18, -1},
+    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "丈下丙且东三与万世"sv, "private void 丈下丙且东三与万世() { }"sv, ""sv, 20, -1},
+    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "不丌万一专世丅与丝"sv, "private void 不丌万一专世丅与丝() { }"sv, ""sv, 22, -1},
+    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "丏丁专丂不世丏丆七"sv, "private void 丏丁专丂不世丏丆七() { }"sv, ""sv, 24, -1},
+    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "丐万丅丘一丙丙丆丁"sv, "private void 丐万丅丘一丙丙丆丁(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }"sv, ""sv, 26, -1},
+    {"FactoryActivateOnDamagePoisonParams"sv, "method"sv, "丙与丅东东万专万丒"sv, "private void 丙与丅东东万专万丒(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }"sv, ""sv, 28, -1},
 }};
 }

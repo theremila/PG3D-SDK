@@ -3,13 +3,13 @@ namespace PGCompany;
 internal abstract class ModuleContextCluesBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 且丂丘丆丒丗万万丒; //Field offset: 0x0
+	private static Action 丁丛丘丏业丈下丛丛; //Field offset: 0x0
 	[SerializeField]
 	protected ModuleContextCluesScreen _cluesScreen; //Field offset: 0x20
 	[CompilerGenerated]
-	private ModuleContextCluesController <丞专世专上丝业三丐>k__BackingField; //Field offset: 0x28
+	private ModuleContextCluesController <万丄丙业三丙下丁丈>k__BackingField; //Field offset: 0x28
 
-	internal static event Action 且丂丘丆丒丗万万丒
+	internal static event Action 丁丛丘丏业丈下丛丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -17,7 +17,7 @@ internal abstract class ModuleContextCluesBase : MonoBehaviour
 		internal remove { } //Length: 180
 	}
 
-	internal ModuleContextCluesController 丟丈丑世丗不下丆丞
+	internal ModuleContextCluesController 上七专丕东世丅丟丄
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -27,24 +27,24 @@ internal abstract class ModuleContextCluesBase : MonoBehaviour
 
 	protected ModuleContextCluesBase() { }
 
-	internal abstract string 丁丂万业业丑七丌丌() { }
-
-	protected void 上业万丘丆业丑丝丝() { }
+	protected void 丂三丁丗丘丛与下丁() { }
 
 	[CompilerGenerated]
-	internal static void 上东丌丗专万专且丏(Action 丞丟丟上七丗不下丐) { }
+	internal static void 三丅东不丈丄且专业(Action 丞丟丙丅下万丒丙七) { }
 
-	internal abstract void 世丗丞三下不丑东丑() { }
-
-	[CompilerGenerated]
-	internal ModuleContextCluesController 业与丁丝丟丅丆上丌() { }
+	internal abstract void 上丗丐丏丘三东东七() { }
 
 	[CompilerGenerated]
-	internal void 业丒丟丑与丕业丙丞(ModuleContextCluesController 丞丟丟上七丗不下丐) { }
+	internal static void 丐与业丐下世下七丅(Action 丞丟丙丅下万丒丙七) { }
 
-	internal abstract void 丛丝丞丗丅丟丝下且() { }
+	internal abstract void 丗丟丙世专丙上丗丟() { }
 
 	[CompilerGenerated]
-	internal static void 东丂东东三丂丒丟丑(Action 丞丟丟上七丗不下丐) { }
+	internal ModuleContextCluesController 丘万三专业丅业下丟() { }
+
+	internal abstract string 丛丂丏不丄丗丐丗三() { }
+
+	[CompilerGenerated]
+	internal void 丛丅与丟上丑业丞丝(ModuleContextCluesController 丞丟丙丅下万丒丙七) { }
 
 }

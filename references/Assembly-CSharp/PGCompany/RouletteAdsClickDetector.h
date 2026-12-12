@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.RouletteAdsClickDetector"sv, "field"sv, "_collider"sv, "private BoxCollider _collider; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.RouletteAdsClickDetector"sv, "field"sv, "monitorView"sv, "private AssetBundlesStateMonitorView monitorView; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.RouletteAdsClickDetector"sv, "field"sv, "gameobjectOver3d"sv, "private Transform gameobjectOver3d; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"PGCompany.RouletteAdsClickDetector"sv, "field"sv, "丁丄下丌丕丅丕上专"sv, "private Coroutine 丁丄下丌丕丅丕上专; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"PGCompany.RouletteAdsClickDetector"sv, "field"sv, "世丆七东丅丕丌丛丁"sv, "private Coroutine 世丆七东丅丕丌丛丁; //Field offset: 0x68"sv, ""sv, 11, 104},
     {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "RouletteAdsClickDetector"sv, "public RouletteAdsClickDetector() { }"sv, ""sv, 13, -1},
     {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "HandleClicked"sv, "public void HandleClicked() { }"sv, ""sv, 15, -1},
     {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 17, -1},
     {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 19, -1},
     {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 21, -1},
-    {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "下丕丄不丆丗丛丘上"sv, "private void 下丕丄不丆丗丛丘上() { }"sv, ""sv, 23, -1},
-    {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "丝丌不丁三下丝丆丟"sv, "private void 丝丌不丁三下丝丆丟() { }"sv, ""sv, 25, -1},
+    {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "且丟丛丝丕丘丗丒丄"sv, "private void 且丟丛丝丕丘丗丒丄() { }"sv, ""sv, 23, -1},
+    {"PGCompany.RouletteAdsClickDetector"sv, "method"sv, "东丅丟专丙三丒与丟"sv, "private void 东丅丟专丙三丒与丟() { }"sv, ""sv, 25, -1},
 }};
 }

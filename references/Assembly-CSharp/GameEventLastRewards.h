@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_faaba1b2da2921677b40 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GameEventLastRewards.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {""sv, "class"sv, "GameEventLastRewards"sv, "public class GameEventLastRewards : MonoBehaviour, 丞业丐不丙丙丒丏东<丘丌丑专七专七世丈>"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "GameEventLastRewards"sv, "public class GameEventLastRewards : MonoBehaviour, 丕世丆丐万丆三业丒<丝丒七不丟丄丕下丄>"sv, ""sv, 3, -1},
     {"GameEventLastRewards"sv, "field"sv, "chestsCountLabels"sv, "public UILabel[] chestsCountLabels; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GameEventLastRewards"sv, "field"sv, "<与丌丄专东业上丐丑>k__BackingField"sv, "private 丘丌丑专七专七世丈 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 7, 40},
-    {"GameEventLastRewards"sv, "property"sv, "与丐七与下丞丘丘丐"sv, "public private override 丘丌丑专七专七世丈 与丐七与下丞丘丘丐"sv, ""sv, 9, -1},
-    {"GameEventLastRewards.与丐七与下丞丘丘丐"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"GameEventLastRewards.与丐七与下丞丘丘丐"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"GameEventLastRewards"sv, "field"sv, "<三丛上万丗丆专与七>k__BackingField"sv, "private 丝丒七不丟丄丕下丄 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 7, 40},
+    {"GameEventLastRewards"sv, "property"sv, "东三丕东丟万世专丆"sv, "public private override 丝丒七不丟丄丕下丄 东三丕东丟万世专丆"sv, ""sv, 9, -1},
+    {"GameEventLastRewards.东三丕东丟万世专丆"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"GameEventLastRewards.东三丕东丟万世专丆"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"GameEventLastRewards"sv, "method"sv, "GameEventLastRewards"sv, "public GameEventLastRewards() { }"sv, ""sv, 17, -1},
-    {"GameEventLastRewards"sv, "method"sv, "get_Context"sv, "public override 丘丌丑专七专七世丈 get_Context() { }"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"GameEventLastRewards"sv, "method"sv, "Setup"sv, "public override void Setup(丘丌丑专七专七世丈 丁与丆丞且丄七下与) { }"sv, ""sv, 22, -1},
-    {"GameEventLastRewards"sv, "method"sv, "丁丐七丂丄丌与不丒"sv, "private void 丁丐七丂丄丌与不丒(丘丌丑专七专七世丈 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"GameEventLastRewards"sv, "method"sv, "get_Context"sv, "public override 丝丒七不丟丄丕下丄 get_Context() { }"sv, "[CompilerGenerated]"sv, 20, -1},
+    {"GameEventLastRewards"sv, "method"sv, "Setup"sv, "public override void Setup(丝丒七不丟丄丕下丄 丁丝七丟丅丑丁丛丌) { }"sv, ""sv, 22, -1},
+    {"GameEventLastRewards"sv, "method"sv, "丁丘丈丝丐丗下七丕"sv, "private void 丁丘丈丝丐丗下七丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

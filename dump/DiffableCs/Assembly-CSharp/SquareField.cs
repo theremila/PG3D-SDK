@@ -2,16 +2,16 @@
 
 internal class SquareField : MonoBehaviour
 {
-	internal const float 东专丁丟丅丏万丗一; //Field offset: 0x0
-	internal static SquareField 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal const float 丆丛丏丝丗世丈万丘; //Field offset: 0x0
+	internal static SquareField 上业三三专丝世业世; //Field offset: 0x0
 	[SerializeField]
 	internal float minDistanceDelta; //Field offset: 0x20
 	[SerializeField]
 	internal float distanceDelta; //Field offset: 0x24
-	internal Dictionary<GameObject, FortBuildingPlace> 丘丙丝与丘丟万专丄; //Field offset: 0x28
+	internal Dictionary<GameObject, FortBuildingPlace> 丛丕下世世丛丝丌丈; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<GameObject> 丌丕丗东丛丅丒丌与; //Field offset: 0x30
-	private GameObject 丕丌三东三丌万七丙; //Field offset: 0x38
+	private Action<GameObject> 不丙万丏丕丘丐丛丅; //Field offset: 0x30
+	private GameObject 丞三丄丅丙丅且世丏; //Field offset: 0x38
 	[SerializeField]
 	private float _cellSize; //Field offset: 0x40
 	[SerializeField]
@@ -20,18 +20,18 @@ internal class SquareField : MonoBehaviour
 	private Transform _tankGameObject; //Field offset: 0x50
 	[SerializeField]
 	private FortFieldObjectUI _selectedObjectUi; //Field offset: 0x58
-	internal Vector3 三丏业万丙万丄丌丆; //Field offset: 0x60
-	internal SquareFieldCell 丏丈下丌一丒丄丗丄; //Field offset: 0x70
+	internal Vector3 丞丆丝且丆不丗丙且; //Field offset: 0x60
+	internal SquareFieldCell 丌一丈丁不万丂丂丘; //Field offset: 0x70
 	[SerializeField]
 	private float lerpSpeed; //Field offset: 0x78
 	[SerializeField]
 	private float lerpHeightSpeed; //Field offset: 0x7C
 	[SerializeField]
 	private float delta; //Field offset: 0x80
-	internal bool 丕丈丒三业丆丑下丟; //Field offset: 0x84
-	private readonly Dictionary<SquareFieldCellSize, GameObject> 三世丈丞且丛丗且丆; //Field offset: 0x88
+	internal bool 丏丑上丛万丑丙且丟; //Field offset: 0x84
+	private readonly Dictionary<SquareFieldCellSize, GameObject> 且丅丝丘不与上丙与; //Field offset: 0x88
 
-	internal event Action<GameObject> 丌丕丗东丛丅丒丌与
+	internal event Action<GameObject> 不丙万丏丕丘丐丛丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -39,13 +39,13 @@ internal class SquareField : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	public GameObject 丄万三与不丏丕丄专
+	public GameObject 三一丗丈丅丘三万丞
 	{
 		 get { } //Length: 5
 		 set { } //Length: 61
 	}
 
-	internal PlaceableItemSettings 丒不三上丒丛且一不
+	internal PlaceableItemSettings 东丌丈丒丐丐下丛与
 	{
 		internal get { } //Length: 198
 	}
@@ -58,50 +58,50 @@ internal class SquareField : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_SelectedObject(GameObject 丞丟丟上七丗不下丐) { }
+	public void set_SelectedObject(GameObject 丞丟丙丅下万丒丙七) { }
 
 	private void Update() { }
 
-	internal FortBuildingPlace 七万丟万丐丄一丝与(GameObject 丅丞下三丝丕万丙三) { }
+	internal void 丂业一丆上三丏三东(GameObject 丕世上丌丆丌丑丆且) { }
 
-	internal static Vector3 七丙与丈不丌上世丛(Vector3 丝不丗丙丏丌万丌丂, float 丐丟七丘七丅且七丙) { }
+	internal void 丅丁下丆丏丏世丏丅() { }
 
-	private bool 丄丄上丅万丞丁丗上() { }
+	internal void 万丅丅且丟丕丛丌丝(Vector3 七且专专业与丁丟丛, SquareFieldCellSize 丟且下丕下丟七丌丁, int 丆丗世世丟与一丁下, PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	[CompilerGenerated]
-	internal void 丄丝丆丑丏七丘丅不(Action<GameObject> 丞丟丟上七丗不下丐) { }
+	private bool 万丐万丗三一丅一丆() { }
 
-	internal void 丈七丛丟丏丛不丙丘(GameObject 且丄丐丄丒丌东丙万) { }
+	internal bool 万丕丟一丁不丁丕万() { }
 
-	internal static Vector3 不世不丅下世丏丝丌(Vector3 丑丐丑且与丘丂丞万, float 丐丟七丘七丅且七丙) { }
-
-	internal List<T> 与上丞丝专业丟丆丌() { }
-
-	private GameObject 丐且丟丝丝丗丟丒丒(SquareFieldCellSize 专丗丐丞丆丂丆世丁) { }
-
-	internal void 丒三丕丛专与下业丑(SquareFieldCell 丐下丝丁丁丏丆万丁, Vector3 丝不丗丙丏丌万丌丂) { }
-
-	internal bool 丒世业丗专且下与专() { }
-
-	internal void 专丑丆且丛业丞七丂(GameObject 且丄丐丄丒丌东丙万) { }
-
-	internal void 且与七丂万业丒三丕(Vector3 下且丝丐丟丄丅三万, SquareFieldCellSize 专丗丐丞丆丂丆世丁, int 丞与丘丈丈丗丌丟丑, PlaceableItemSettings 丏丆业业丘东下三丁) { }
-
-	internal void 世丙上丄专丘丆丂专(Vector3 丐万三东丄丞丑丅专) { }
-
-	internal PlaceableItemSettings 世东七丌上业丗丘丘() { }
-
-	internal bool 丘丐丗丛上业丗七世(bool 且万丄万丐且万专丆) { }
-
-	internal void 丘世世业丌下万业丒() { }
-
-	internal void 业丒一下丅丑丙丂丈() { }
-
-	internal void 东丄丅丛三丗万丂一() { }
+	internal static Vector3 万丟丄丏万丅丐专且(Vector3 丌丅与丙丈三丟不三, float 丒与丛不丛丈且与丕) { }
 
 	[CompilerGenerated]
-	internal void 东丐丕丟世上业丞丏(Action<GameObject> 丞丟丟上七丗不下丐) { }
+	internal void 丈丝丝丐三丌不世丞(Action<GameObject> 丞丟丙丅下万丒丙七) { }
 
-	internal void 丞七专丒丐丂丐万不(Vector3 下且丝丐丟丄丅三万, SquareFieldCellSize 专丗丐丞丆丂丆世丁, int 丞与丘丈丈丗丌丟丑, PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	private GameObject 三三丙不一不丐丂丛(SquareFieldCellSize 丟且下丕下丟七丌丁) { }
+
+	internal PlaceableItemSettings 三不丄丈丅专万上丛() { }
+
+	[CompilerGenerated]
+	internal void 上丘丗丞世丆丆上丐(Action<GameObject> 丞丟丙丅下万丒丙七) { }
+
+	internal void 丌丄丏丂上专丈丈且(Vector3 东丐丙丌七丄丝世丄) { }
+
+	internal FortBuildingPlace 不丕丝丁且不丕专丝(GameObject 世丗丏丂七丂一丟世) { }
+
+	internal void 丒万丄丟丌一丅丙丏(Vector3 七且专专业与丁丟丛, SquareFieldCellSize 丟且下丕下丟七丌丁, int 丆丗世世丟与一丁下, PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+
+	internal void 丗丂专丌丁丘东丁丐(SquareFieldCell 丗丞丏与万业丘专业, Vector3 丌丅与丙丈三丟不三) { }
+
+	internal void 且丛丕且丛业丘且世() { }
+
+	internal static Vector3 丕与与丗丏丘业丛世(Vector3 不丝丅一丄丟业上丆, float 丒与丛不丛丈且与丕) { }
+
+	internal List<T> 丘丈东丙下七丑万丈() { }
+
+	internal void 丘丟丝七丅丅丗丐丒(GameObject 丕世上丌丆丌丑丆且) { }
+
+	internal bool 业丈丟世丝丄丌丘万(bool 下万丐丐东丗三丗丐) { }
+
+	internal void 东且一丌专丁业一三() { }
 
 }

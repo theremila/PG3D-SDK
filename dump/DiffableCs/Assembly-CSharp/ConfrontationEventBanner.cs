@@ -1,13 +1,13 @@
 //Type is in global namespace
 
-internal sealed class ConfrontationEventBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞
+internal sealed class ConfrontationEventBanner : BannerWindowWithBack, 丞且世东丟世万丒东
 {
 	[CompilerGenerated]
-	private static bool <不万丝丑七丏丘与丏>k__BackingField; //Field offset: 0x0
+	private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private ConfrontationEventView eventView; //Field offset: 0x1A8
 
-	internal static bool 万世业下丑世下业东
+	internal static bool 丁不七且丞世一三与
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -36,9 +36,9 @@ internal sealed class ConfrontationEventBanner : BannerWindowWithBack, 三一丈
 	public override void TurnOn() { }
 
 	[CompilerGenerated]
-	private static void 丁与丕丑上万一丗丌(bool 丞丟丟上七丗不下丐) { }
+	private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static bool 丐丕且丞丅与丄上万() { }
+	internal static bool 且丕丕丈一下业下丅() { }
 
 }

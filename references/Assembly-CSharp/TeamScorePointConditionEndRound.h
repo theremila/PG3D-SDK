@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/TeamScorePointCondit
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "TeamScorePointConditionEndRound"sv, "internal sealed class TeamScorePointConditionEndRound : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"TeamScorePointConditionEndRound"sv, "field"sv, "maxScorePoints"sv, "private float maxScorePoints; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
-    {"TeamScorePointConditionEndRound"sv, "field"sv, "七丞丗丑专万不丗不"sv, "private float 七丞丗丑专万不丗不; //Field offset: 0x34"sv, ""sv, 7, 52},
+    {"TeamScorePointConditionEndRound"sv, "field"sv, "丏下丅世不丟业丒专"sv, "private float 丏下丅世不丟业丒专; //Field offset: 0x34"sv, ""sv, 7, 52},
     {"TeamScorePointConditionEndRound"sv, "method"sv, "TeamScorePointConditionEndRound"sv, "public TeamScorePointConditionEndRound() { }"sv, ""sv, 9, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "丂丒业丄丂丆丛一丗"sv, "private void 丂丒业丄丂丆丛一丗() { }"sv, ""sv, 11, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "不丄丄丏三丛三丑丞"sv, "internal void 不丄丄丏三丛三丑丞(float 上且丛丕丐丙丙丟与) { }"sv, ""sv, 13, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal virtual void 不丆与丅丟丑七下丝(Object[] 一万丒下丑丕丗丙丙) { }"sv, ""sv, 15, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "且不丆丒丑一丑下丞"sv, "internal virtual void 且不丆丒丑一丑下丞() { }"sv, ""sv, 17, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "丘且专与丑丐丗业丏"sv, "internal virtual void 丘且专与丑丐丗业丏() { }"sv, ""sv, 19, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "丈丆七一丞丑下丙丐"sv, "internal void 丈丆七一丞丑下丙丐(float 万一丄丑与丛丕专与) { }"sv, ""sv, 11, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }"sv, ""sv, 13, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "三丛丑丈丘世专丈下"sv, "internal virtual void 三丛丑丈丘世专丈下() { }"sv, ""sv, 15, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "丌三丒与业丅丗丈丘"sv, "private void 丌三丒与业丅丗丈丘() { }"sv, ""sv, 17, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "丝丝丙万一丏丛丁世"sv, "internal virtual void 丝丝丙万一丏丛丁世() { }"sv, ""sv, 19, -1},
 }};
 }

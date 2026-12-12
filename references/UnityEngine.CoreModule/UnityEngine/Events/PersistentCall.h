@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Events.PersistentCall"sv, "property"sv, "methodName"sv, "public string methodName"sv, ""sv, 29, -1},
     {"UnityEngine.Events.PersistentCall.methodName"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 31, -1},
     {"UnityEngine.Events.PersistentCall"sv, "property"sv, "mode"sv, "public PersistentListenerMode mode"sv, ""sv, 34, -1},
-    {"UnityEngine.Events.PersistentCall.mode"sv, "accessor"sv, "get"sv, "get { } //Length: 3212"sv, ""sv, 36, -1},
+    {"UnityEngine.Events.PersistentCall.mode"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 36, -1},
     {"UnityEngine.Events.PersistentCall"sv, "property"sv, "target"sv, "public object target"sv, ""sv, 39, -1},
     {"UnityEngine.Events.PersistentCall.target"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 41, -1},
     {"UnityEngine.Events.PersistentCall"sv, "property"sv, "targetAssemblyTypeName"sv, "public string targetAssemblyTypeName"sv, ""sv, 44, -1},

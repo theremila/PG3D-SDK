@@ -3,9 +3,9 @@
 public class PauseTapReceiver : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 三丌丐丆三世丄丆丕; //Field offset: 0x0
+	private static Action 七万下丝且业丏丏七; //Field offset: 0x0
 
-	internal static event Action 三丌丐丆三世丄丆丕
+	internal static event Action 七万下丝且业丏丏七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -15,14 +15,14 @@ public class PauseTapReceiver : MonoBehaviour
 
 	public PauseTapReceiver() { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	internal static void 丈丁丁七丄下丙且万(Action 丞丟丟上七丗不下丐) { }
+	internal static void 一丝丏东丐且丆丁下(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 业丞丑丕丗专业丝业(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丞丙丁三丄不丕丝不(Action 丞丟丙丅下万丒丙七) { }
 
 }

@@ -1,22 +1,17 @@
 //Type is in global namespace
 
-internal class PlayerDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, 丕三丏丟丞丏且专丅
+internal class PlayerDamageable : MonoBehaviour, 世一世丝三丅丗东丏, 丂上不不与丛丁丞丝
 {
-	internal Player_move_c 业下丁一不东丙丈丛; //Field offset: 0x20
+	internal Player_move_c 丗丄万丄丐丙丐丙丟; //Field offset: 0x20
 	[CompilerGenerated]
-	private int <丝上下丈丝丞丁丑丄>k__BackingField; //Field offset: 0x28
+	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x28
 
-	public override float 七丘世丙丗丑丟东丛
-	{
-		 get { } //Length: 256
-	}
-
-	public override Transform 丑丛万专丌丙丘世丂
+	public override Transform 丂专丗丏丁丑丁东下
 	{
 		 get { } //Length: 35
 	}
 
-	public override int 业丑东东丌业丅丅丒
+	public override int 丐丏专专三丂丄且万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -24,22 +19,27 @@ internal class PlayerDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, �
 		 set { } //Length: 4
 	}
 
-	public override bool 东世丈丙且上丝丂丞
+	public override bool 业下不业丏丐专丂业
 	{
 		 get { } //Length: 3
 	}
 
+	public override float 丟丂丞业业下丅东不
+	{
+		 get { } //Length: 256
+	}
+
 	public PlayerDamageable() { }
 
-	public void AddAmmoFromWeaponOnline(float 丈丈丙丞丄丆与下七) { }
+	public void AddAmmoFromWeaponOnline(float 且七一且丟丁一丄上) { }
 
-	public void AddArmorFromWeaponOnline(float 丌丂东丛丁专丝丂丟, string 丄万上丆与丘且一丆) { }
+	public void AddArmorFromWeaponOnline(float 业丒丕丕世丟丕丞万, string 一丐丅世丑丑丙丞且) { }
 
-	public override void AddHealthFromWeaponOnline(一东世丄世丗七丛丏 丕专丕丁专与万业一) { }
+	public override void AddHealthFromWeaponOnline(丟丙下丒与专下丘丌 一丝万万上丌丙丆上) { }
 
-	public void AddShieldFromWeaponOnline(float 不丈丏丞且丑丕东丕, float 上丆丗丙丐丘丅丄丈, PlayerDamageable 一丙丈丅丑一世丛丑, int 世东下丑丙万与丞丐, 丛业丙丐与且万丒万 丏丂不与三丏丞不不) { }
+	public void AddShieldFromWeaponOnline(float 丅丏丙丐丌一七丈丐, float 丆丒丂上丌万丟丗丗, PlayerDamageable 丈丟丝丙上丒丙丅丏, int 七丂丒丘丅上丕丙万, 丝世丐丑丈丌业丗丐 下丗下丐丆丝与东丅) { }
 
-	public override void ApplyDamage(float 丙世上丂业万丅丝丛, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, Collider 上丆与万丕丐丌丌丕, Vector3 丁丞丗丕丞下丒丌三, 且业丏与七丘东丝丞 丙七丘专上丑丄丆丌, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙 = 0, string 丄万上丆与丘且一丆 = "", int 丐丙上丄东世丐七丘 = 0, 丑丁七丟东丙三一专 丐丐丐三专业专与丑 = null) { }
+	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
 
 	private void Awake() { }
 
@@ -54,20 +54,20 @@ internal class PlayerDamageable : MonoBehaviour, 东与一丈丄丅丒丟丁, �
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丟上七丗不下丐) { }
-
-	private float 丁业世七下七丅且丗(float 丙世上丂业万丅丝丛, 且业丏与七丘东丝丞 丙七丘专上丑丄丆丌, bool 丂东丗三丄丛不业丄) { }
-
-	private bool 丈丕丞丐东丝丕丅东() { }
+	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 专丙丝万三丌业丅丙(float 丑与七东丟丒且一丒) { }
+	internal static void 丂丑东七丘丞业丐业(float 丗业丞上一专丄丕丂) { }
 
-	private float 业与不丛丑丒丟丈丕(Player_move_c 丝丆丈丌丟丄丑下丌, 丄与下丞下下丄丏丟 丛丏上丐东丞世东丏) { }
+	private float 丑下丌丕三下且丂世(Player_move_c 一丐丈世丐世丙丙一, 丙不丄丗丐丗东与三 丄丗丞专万丝丐专丑) { }
 
-	private bool 丛七丌丏不七专七上(MonoBehaviour 且上世丝丌丒丒丌丆, Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	private bool 丒丂丘丐一世丟丁丑(MonoBehaviour 丅丆丄丒且丗与丌丕, Player_move_c 一丐丈世丐世丙丙一) { }
+
+	private bool 丘专与丏丒且丟丏丏() { }
+
+	private float 丟丌丐东丘丒且丛丁(float 丛东丁业丅一东七丐, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, bool 丑丐丂下丆且一丅东) { }
 
 }

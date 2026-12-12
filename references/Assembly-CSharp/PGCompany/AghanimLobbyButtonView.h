@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.AghanimLobbyButtonView"sv, "method"sv, "AghanimLobbyButtonView"sv, "public AghanimLobbyButtonView() { }"sv, ""sv, 16, -1},
     {"PGCompany.AghanimLobbyButtonView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"PGCompany.AghanimLobbyButtonView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
-    {"PGCompany.AghanimLobbyButtonView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 22, -1},
+    {"PGCompany.AghanimLobbyButtonView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 22, -1},
 }};
 }

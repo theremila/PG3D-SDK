@@ -5,7 +5,7 @@ internal sealed class TagSpecificObject
 	internal class Entry
 	{
 		public string tag; //Field offset: 0x10
-		public 与一丞丁丄丈下且丑 compareMethod; //Field offset: 0x18
+		public 丙且上与丐丅丒专丐 compareMethod; //Field offset: 0x18
 		public bool inverseCompareResult; //Field offset: 0x1C
 		public GameObject gameObject; //Field offset: 0x20
 
@@ -16,7 +16,7 @@ internal sealed class TagSpecificObject
 	internal class EntryV2
 	{
 		public List<String> tags; //Field offset: 0x10
-		public 且丘世丑下丐世丒丝 compareMethod; //Field offset: 0x18
+		public 三丈不七丂丗东上业 compareMethod; //Field offset: 0x18
 		public bool inverseCompareResult; //Field offset: 0x1C
 		public List<GameObject> gameObjects; //Field offset: 0x20
 
@@ -29,10 +29,10 @@ internal sealed class TagSpecificObject
 
 	public TagSpecificObject() { }
 
-	internal int 三七专丕丒丆丆不且() { }
+	internal void 专丞丁东与专不丄丏() { }
 
-	internal void 专丛与丝七东丛不一() { }
+	internal void 世丅专与且万丌丗七(下丏丘丌丑东丞丅东 七东下下丞丁丆上业) { }
 
-	internal void 丙一丈丞上万丑业丝(且丏丕上丗丝下三丞 丂丌丁丗一上七丌丘) { }
+	internal int 世且丈丕丗东七丝丅() { }
 
 }

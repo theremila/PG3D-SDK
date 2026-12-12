@@ -3,7 +3,7 @@
 internal sealed class WeaponReloadCleanseEffect : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 丁万丌丁丑丆万业丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆下丙业专万丛丂丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class WeaponReloadCleanseEffect : WeaponReloadEffect
 		}
 
 		[DebuggerHidden]
-		public 丁万丌丁丑丆万业丆(int <>1__state) { }
+		public 丆下丙业专万丛丂丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,23 +40,23 @@ internal sealed class WeaponReloadCleanseEffect : WeaponReloadEffect
 
 	}
 
-	private const string 万万丑丕丝丏下丈专; //Field offset: 0x0
+	private const string 丙七万三丐丘三上丗; //Field offset: 0x0
 	[SerializeField]
 	private float _protectionTime; //Field offset: 0x38
-	private Coroutine 丞丞与一丗世万专丈; //Field offset: 0x40
-	private 丙一丒丄丂丈与东不 丄丏上丛上七与丅专; //Field offset: 0x48
+	private Coroutine 丈东业世丁丅丅丅丙; //Field offset: 0x40
+	private 下且且丒不且丈丗丐 下丑下丌丝丕丑专丝; //Field offset: 0x48
 
 	public WeaponReloadCleanseEffect() { }
 
 	private void OnDestroy() { }
 
-	private void 丁下丗丆业丁丛丌丏() { }
+	private void 一丄业上丏丌丈万且() { }
 
-	private void 丂丞丛丗丆丄且丈丝(bool 丆丝丕下丂丕丕丒丗) { }
+	internal virtual void 一丞三丞丘丅丆丐丂() { }
 
-	[IteratorStateMachine(typeof(丁万丌丁丑丆万业丆))]
-	private IEnumerator 七丌三丆万一丝东丕() { }
+	private void 丏丅丕七丛业丗业七(bool 丟上东三丏不丅丏万) { }
 
-	internal virtual void 丏万丛丄丗丄与专上() { }
+	[IteratorStateMachine(typeof(丆下丙业专万丛丂丙))]
+	private IEnumerator 丟且丕业与丁丕七丅() { }
 
 }

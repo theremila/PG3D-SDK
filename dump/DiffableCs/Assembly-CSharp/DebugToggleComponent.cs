@@ -3,9 +3,9 @@
 internal sealed class DebugToggleComponent : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丅不业丆不丕丑丌
+	private sealed class 不丞丆丗丞丒丂专丟
 	{
-		public 万丕丟丗丘上丘丅丁 parent; //Field offset: 0x10
+		public 且丞三丁不丆丞丛丛 parent; //Field offset: 0x10
 		public DebugToggleComponent <>4__this; //Field offset: 0x18
 		public string text1; //Field offset: 0x20
 		public string text2; //Field offset: 0x28
@@ -15,9 +15,9 @@ internal sealed class DebugToggleComponent : MonoBehaviour
 		public Color color; //Field offset: 0x48
 		public Color two; //Field offset: 0x58
 
-		public 下丅不业丆不丕丑丌() { }
+		public 不丞丆丗丞丒丂专丟() { }
 
-		internal void 一丂丐丝业丛业丄丁(object sender, EventArgs e) { }
+		internal void 与丗且丆东丈丏下三(object sender, EventArgs e) { }
 
 	}
 
@@ -33,11 +33,11 @@ internal sealed class DebugToggleComponent : MonoBehaviour
 	internal UIButton buttonForColors; //Field offset: 0x40
 	[SerializeField]
 	internal UIDragScrollView dragScollView; //Field offset: 0x48
-	private Action 丗丏且上七丑丂丒专; //Field offset: 0x50
-	private 万丕丟丗丘上丘丅丁 三业丆丁丞下丒丌万; //Field offset: 0x58
+	private Action 七丏与七丆丐丞丞下; //Field offset: 0x50
+	private 且丞三丁不丆丞丛丛 不丘丗世丛丗丈不丏; //Field offset: 0x58
 
 	public DebugToggleComponent() { }
 
-	internal DebugToggleComponent 丙一丈丞上万丑业丝(string 丒丟一业丘丑丁不丌, string 丟丅丆世丂一三丒丄, Action 丂丈丁丗丆万且七世, Action 丐丘丏丝业丑不一世, 万丕丟丗丘上丘丅丁 三业丆丁丞下丒丌万, UIScrollView 丄丈下丑丕丟丗且丛, Color 下三东上丆三丘丟丈 = null, Color 丟业一下丘丏丘专丅 = null) { }
+	internal DebugToggleComponent 世丅专与且万丌丗七(string 与丄七不丕丁一丒七, string 丑丝丟丘丝不丂丒上, Action 丁丏丅东丞丝丝不丌, Action 丝丂世业丌丘丄万丅, 且丞三丁不丆丞丛丛 不丘丗世丛丗丈不丏, UIScrollView 丘丁丌丟专丝业丙丒, Color 丘东专丑七丗丌业世 = null, Color 丂上三丕上一丕丙专 = null) { }
 
 }

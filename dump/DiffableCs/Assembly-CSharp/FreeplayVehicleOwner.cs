@@ -3,7 +3,7 @@
 internal sealed class FreeplayVehicleOwner : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丞丁一业丒丈丟七且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈上东上东下一三丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class FreeplayVehicleOwner : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丁一业丒丈丟七且(int <>1__state) { }
+		public 丈上东上东下一三丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,18 +40,18 @@ internal sealed class FreeplayVehicleOwner : PGBehaviour
 
 	}
 
-	private bool 丗丗丁上丅丝丒万丕; //Field offset: 0x50
+	private bool 丄丟丝业丆丑丑丟丁; //Field offset: 0x50
 	[SerializeField]
 	private int ownerId; //Field offset: 0x54
 
-	internal bool 丁且丛专丌丛上丂丐
-	{
-		internal get { } //Length: 5
-	}
-
-	internal int 丄一丈丌下东世丒专
+	internal int 丈丘丐万丌七七丙七
 	{
 		internal get { } //Length: 4
+	}
+
+	internal bool 丐丐一丒丆丏丘丞丁
+	{
+		internal get { } //Length: 5
 	}
 
 	public FreeplayVehicleOwner() { }
@@ -60,19 +60,19 @@ internal sealed class FreeplayVehicleOwner : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 一七丐丏业丁丕且丛() { }
+	[IteratorStateMachine(typeof(丈上东上东下一三丘))]
+	private IEnumerator 七七下丟丈丑丈丌上() { }
 
-	internal void 三丌丆丁丏与丙丗不(int 丟丝万丏丟丑丈丗业) { }
+	private void 万下东丁不丝丂丛一() { }
 
-	internal bool 上与下丐世世丒丆且() { }
+	internal bool 下丕丞三丈丌丙丕专(int 三丄丛丛丌丂三丂丏) { }
 
-	[IteratorStateMachine(typeof(丞丁一业丒丈丟七且))]
-	private IEnumerator 且丘东丒专丒七下业() { }
+	internal bool 丗丆万丄丈丌且丑丅() { }
 
-	internal int 世丗丗不下丑丗世丈() { }
+	internal int 且丂丝丑东七丘丒丂() { }
 
-	internal bool 业上丏三丐上与丗世(int 丟丝万丏丟丑丈丗业) { }
+	internal void 且丗丛专丘丑不丘七(int 三丄丛丛丌丂三丂丏) { }
 
-	internal bool 丞业丒与业东与丑丂(int 丟丝万丏丟丑丈丗业) { }
+	internal bool 东上东丙业丘丙与丏(int 三丄丛丛丌丂三丂丏) { }
 
 }

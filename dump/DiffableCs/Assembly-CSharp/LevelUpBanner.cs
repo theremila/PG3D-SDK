@@ -6,21 +6,45 @@ internal sealed class LevelUpBanner : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ArmorSkinSettings, 丆东丛万七一丗与七> <>9__80_1; //Field offset: 0x8
-		public static Func<丆东丛万七一丗与七, KeyValuePair`2<String, Texture>> <>9__80_2; //Field offset: 0x10
+		public static Func<ArmorSkinSettings, 丟七世丄一世一丘上> <>9__80_1; //Field offset: 0x8
+		public static Func<丟七世丄一世一丘上, KeyValuePair`2<String, Texture>> <>9__80_2; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal KeyValuePair<String, Texture> 丁丑丂不丘丝专丗万(丆东丛万七一丗与七 x) { }
+		internal KeyValuePair<String, Texture> 丄丘丐丁丁业上东丝(丟七世丄一世一丘上 x) { }
 
-		internal 丆东丛万七一丗与七 七丂丕与专七三丌七(ArmorSkinSettings x) { }
+		internal 丟七世丄一世一丘上 丞丛丟丁丗丙丕上丂(ArmorSkinSettings x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆上丗丂丅丛丝与三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丄业下丌专丒三业
+	{
+		public int level; //Field offset: 0x10
+
+		public 三丄业下丌专丒三业() { }
+
+		internal bool 丟丝丞世丏丏丄丈七(ArmorSkinSettings x) { }
+
+	}
+
+	internal sealed class 丗业且丁不丈丈丗丐 : MulticastDelegate
+	{
+
+		public 丗业且丁不丈丈丗丐(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override TResult EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override TResult Invoke() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丕丗丟丁丑丐丝丐上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -40,7 +64,7 @@ internal sealed class LevelUpBanner : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆上丗丂丅丛丝与三(int <>1__state) { }
+		public 丕丗丟丁丑丐丝丐上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,31 +82,18 @@ internal sealed class LevelUpBanner : MonoBehaviour
 
 	}
 
-	internal sealed class 万上万丒七且丗三七 : MulticastDelegate
+	public struct 丕丕专且丕与丕丏三
 	{
+		internal string 丕东丟专且丁丒丁丑; //Field offset: 0x0
+		internal string 丕专且七东丝丅万且; //Field offset: 0x8
+		internal string 上东丘丂世一丗且三; //Field offset: 0x10
 
-		public 万上万丒七且丗三七(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override TResult EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override TResult Invoke() { }
-
-	}
-
-	public struct 丑丆丁丟丂业丂万丟
-	{
-		internal string 不丟丅上丒丄丛丐丆; //Field offset: 0x0
-		internal string 丌七丑丛丕丘丄丈世; //Field offset: 0x8
-		internal string 丌丛丆丌丁丟世丆丗; //Field offset: 0x10
-
-		internal 丑丆丁丟丂业丂万丟(string 不丟丅上丒丄丛丐丆, string 丌七丑丛丕丘丄丈世, string 丌丛丆丌丁丟世丆丗) { }
+		internal 丕丕专且丕与丕丏三(string 丕东丟专且丁丒丁丑, string 丕专且七东丝丅万且, string 上东丘丂世一丗且三) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑丏且丕丄一上丒不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丙一丌业世一丏丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -101,7 +112,7 @@ internal sealed class LevelUpBanner : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑丏且丕丄一上丒不(int <>1__state) { }
+		public 丘丙一丌业世一丏丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -120,31 +131,20 @@ internal sealed class LevelUpBanner : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丙丕丑七丗丏丁丝
-	{
-		public int level; //Field offset: 0x10
-
-		public 世丙丕丑七丗丏丁丝() { }
-
-		internal bool 丐世丝丅丕丅东丏丁(ArmorSkinSettings x) { }
-
-	}
-
-	[CompilerGenerated]
-	private static int <不丘丙三丑上丆丅丈>k__BackingField; //Field offset: 0x0
-	private readonly Dictionary<业与东丞七丛万且丝, 丑丆丁丟丂业丂万丟> 丙七丟下丁且丈丘不; //Field offset: 0x20
-	private readonly Dictionary<业与东丞七丛万且丝, 丑丆丁丟丂业丂万丟> 下丈业丗丛丟且且丑; //Field offset: 0x28
-	private readonly 丑丆丁丟丂业丂万丟 丑丏丏丅丄丆丅丘丛; //Field offset: 0x30
-	private readonly 丑丆丁丟丂业丂万丟 丝丕丒丄丈丆上一丏; //Field offset: 0x48
-	private readonly 丑丆丁丟丂业丂万丟 不七一三上丝丐丗丛; //Field offset: 0x60
-	private readonly 丑丆丁丟丂业丂万丟 丘世丟丐丁丈世丒丈; //Field offset: 0x78
-	private readonly 丑丆丁丟丂业丂万丟 一丑丞丗东丈丈丌上; //Field offset: 0x90
-	private readonly 丑丆丁丟丂业丂万丟 丌丕丄丒丂且与丗且; //Field offset: 0xA8
-	private readonly 丑丆丁丟丂业丂万丟 丑丑丆丕丒万东与丁; //Field offset: 0xC0
-	private readonly 丑丆丁丟丂业丂万丟 万下丂丁丑丄不丞一; //Field offset: 0xD8
-	private readonly 丑丆丁丟丂业丂万丟 丛万专丐七丁丒专且; //Field offset: 0xF0
-	internal readonly Dictionary<Int32, List`1<丑丆丁丟丂业丂万丟>> 专丐丄丁丌丘下丏丌; //Field offset: 0x108
-	private readonly Dictionary<万上万丒七且丗三七<Boolean>, List`1<丑丆丁丟丂业丂万丟>> 下专丈东丝丈下丗不; //Field offset: 0x110
+	private static int <一丆东下丏一丂丕丄>k__BackingField; //Field offset: 0x0
+	private readonly Dictionary<与丁东一丛丕不丄丞, 丕丕专且丕与丕丏三> 丙万丐丅丂上七万业; //Field offset: 0x20
+	private readonly Dictionary<与丁东一丛丕不丄丞, 丕丕专且丕与丕丏三> 业丘三丂丅专丒东丅; //Field offset: 0x28
+	private readonly 丕丕专且丕与丕丏三 丟丅一七上丅业不且; //Field offset: 0x30
+	private readonly 丕丕专且丕与丕丏三 丑丂丂三专丌丑丑丕; //Field offset: 0x48
+	private readonly 丕丕专且丕与丕丏三 丒丆丕上丆丝丞丐丕; //Field offset: 0x60
+	private readonly 丕丕专且丕与丕丏三 丈丆七丌丕且不丄丈; //Field offset: 0x78
+	private readonly 丕丕专且丕与丕丏三 丞丟丛万丘丂与丅丂; //Field offset: 0x90
+	private readonly 丕丕专且丕与丕丏三 丟丁万与丞专一丛丗; //Field offset: 0xA8
+	private readonly 丕丕专且丕与丕丏三 东万专丈丝丘业丙一; //Field offset: 0xC0
+	private readonly 丕丕专且丕与丕丏三 丛丂东下不丆丒丕丙; //Field offset: 0xD8
+	private readonly 丕丕专且丕与丕丏三 丝丌丝丂丂丈丒丄丈; //Field offset: 0xF0
+	internal readonly Dictionary<Int32, List`1<丕丕专且丕与丕丏三>> 丒三丂丒世七业丁丆; //Field offset: 0x108
+	private readonly Dictionary<丗业且丁不丈丈丗丐<Boolean>, List`1<丕丕专且丕与丕丏三>> 与且丙万丘专丕一丄; //Field offset: 0x110
 	public ButtonHandler okButton; //Field offset: 0x118
 	public UILabel[] levelTierLabels; //Field offset: 0x120
 	public UILabel[] levelLabels; //Field offset: 0x128
@@ -184,8 +184,8 @@ internal sealed class LevelUpBanner : MonoBehaviour
 	public UIScrollView bannerScroll; //Field offset: 0x230
 	public UIScrollView newContentScroll; //Field offset: 0x238
 	public UIWrapContent newContentWrap; //Field offset: 0x240
-	private readonly List<LevelUpBannerNewContentView> 三下丈业丁丗丌业不; //Field offset: 0x248
-	private readonly List<LevelUpFeatureItem> 丆丕下业不三丕丄丆; //Field offset: 0x250
+	private readonly List<LevelUpBannerNewContentView> 丆丕丁丟与七世东丒; //Field offset: 0x248
+	private readonly List<LevelUpFeatureItem> 丘丏专东丂丒丈专丞; //Field offset: 0x250
 	public GameObject contentItemsBuffer; //Field offset: 0x258
 	public GameObject levelUpPanel; //Field offset: 0x260
 	public GameObject leagueUpAnimationPanel; //Field offset: 0x268
@@ -195,29 +195,29 @@ internal sealed class LevelUpBanner : MonoBehaviour
 	public GameObject[] tierObjects; //Field offset: 0x288
 	public GameObject[] defaultObjects; //Field offset: 0x290
 	public UIGrid rewardGrid; //Field offset: 0x298
-	private bool 丞丑丐一丝上世丌七; //Field offset: 0x2A0
-	private bool 丂丆丝丁与上丗下丕; //Field offset: 0x2A1
-	private bool 丛与丌三业丛一万丂; //Field offset: 0x2A2
-	private 丕丆与与且东丛丙丞 专丝上丐且丆丁不万; //Field offset: 0x2A8
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x2B0
-	private bool 丛丁世丈与东丈丂七; //Field offset: 0x2B8
-	private bool 丁丘不丐丕丐与七丂; //Field offset: 0x2B9
-	private bool 丑丏一一与丅东丟丛; //Field offset: 0x2BA
-	private bool 与丐丅丘专丆东丕丁; //Field offset: 0x2BB
-	private bool 丐与丝业丁丙专三与; //Field offset: 0x2BC
-	private bool 丛上一世丂丄不丛丐; //Field offset: 0x2BD
+	private bool 丒丅世丄专且七丄丕; //Field offset: 0x2A0
+	private bool 丂丏专丁一专下与丆; //Field offset: 0x2A1
+	private bool 丅丞三丕丁丕丟丅丑; //Field offset: 0x2A2
+	private 丅丌丐丙丗丙丈三世 丅万丆丑丙丝与丕丂; //Field offset: 0x2A8
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x2B0
+	private bool 东上东丛丙世丙丗丝; //Field offset: 0x2B8
+	private bool 七丘丞丞且三丌丏丗; //Field offset: 0x2B9
+	private bool 丌丝丅上万丄三上与; //Field offset: 0x2BA
+	private bool 三丝丛丝丏上不与业; //Field offset: 0x2BB
+	private bool 丙业与下丂丛专丅万; //Field offset: 0x2BC
+	private bool 丒丐丕三丌丛丂一七; //Field offset: 0x2BD
 
-	internal static int 丌一三丙丈且上一不
+	private UIBasicSprite 丁丏专丝丝丛与丑丘
+	{
+		private get { } //Length: 119
+	}
+
+	internal static int 丌丒丛不丕与丌丆专
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 53
 		[CompilerGenerated]
 		private set { } //Length: 58
-	}
-
-	private UIBasicSprite 丛丐丁丄丌丝丈专丕
-	{
-		private get { } //Length: 119
 	}
 
 	public LevelUpBanner() { }
@@ -226,11 +226,11 @@ internal sealed class LevelUpBanner : MonoBehaviour
 
 	private void Awake() { }
 
-	public void HandleOkPress(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	public void HandleOkPress(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	private void LateUpdate() { }
 
-	public void OnClickToGridReward(GameObject 且丄丐丄丒丌东丙万) { }
+	public void OnClickToGridReward(GameObject 丕世上丌丆丌丑丆且) { }
 
 	private void OnDestroy() { }
 
@@ -238,60 +238,60 @@ internal sealed class LevelUpBanner : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丑丏且丕丄一上丒不))]
-	public IEnumerator StartAnimation(bool 丝下丙丁丒下丛下丁) { }
+	[IteratorStateMachine(typeof(丘丙一丌业世一丏丄))]
+	public IEnumerator StartAnimation(bool 丑万专丟专东不业丈) { }
 
 	private void Update() { }
 
-	private void 一丅世丙专且下下丒() { }
+	private void 丁丛七且下丛下一丞() { }
 
-	private void 一丝丑东下丁业丐丄(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	[CompilerGenerated]
-	private static void 丅丌丝丅世丐丒丘丐(int 丞丟丟上七丗不下丐) { }
-
-	private List<KeyValuePair`2<String, Texture>> 丅且世丄丌丈专丞与(int 专丗丘一丏丈丌东丌, bool 与丑与丞丙丟不万丞) { }
-
-	private void 丅丕丙一七万丗丕万(int 专丗丘一丏丈丌东丌, 丑丆丁丟丂业丂万丟 丟丌丌丙丞丒东丈丕) { }
-
-	private UIBasicSprite 上丟丈丟万且业三东() { }
+	private void 丁丛上丒东上丂丗丏(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	private void 下世七丛丕丙七丙世(ButtonHandler 丞丟丂世丑业丝丅上) { }
+	private void 丂一丈东上七丅丆一(ButtonHandler 专业一丐丈丂且丛丅) { }
+
+	private void 七七丛丛丟丛丆丐丒(LevelUpBannerNewContentView 丕世上丌丆丌丑丆且) { }
 
 	[CompilerGenerated]
-	private void 与丐上东丑丙丂七七(ButtonHandler 丞丟丂世丑业丝丅上) { }
+	private void 丄与业专专下丅丐与(ButtonHandler 专业一丐丈丂且丛丅) { }
 
 	[CompilerGenerated]
-	private void 与且丒七三丈丄丅上(ButtonHandler 丞丟丂世丑业丝丅上) { }
+	internal static int 丈丅与不且上丙丆丑() { }
 
-	internal void 丐丆丈世丁不丙世一(丕丆与与且东丛丙丞 与丞万丏万丝丟丟丙) { }
+	private void 丈丘丑与丝丁丌丈丁(int 丝下丏丕丆丂万丑上, 丕丕专且丕与丕丏三 丂丅三丈丅三丈丈丟) { }
 
-	private void 丐丑不丆上专丂丒丄(List<KeyValuePair`2<String, Texture>> 丌丆东丒万丝业丛丘) { }
+	private void 三丐丕世丕三世丂上(List<丕丕专且丕与丕丏三> 且丞丐丛丛丐丞丆丌, bool 丑万专丟专东不业丈) { }
 
-	private void 专丂丈万丁东丕上丛(List<丑丆丁丟丂业丂万丟> 东万丗上七丌万丂丄, bool 丝下丙丁丒下丛下丁) { }
+	private void 不丆丆丟不七且丟专(List<KeyValuePair`2<String, Texture>> 与万丒东东丗丕下丑) { }
 
-	[CompilerGenerated]
-	private void 丗丁丑一不上丟丙丒(ButtonHandler 丞丟丂世丑业丝丅上) { }
+	internal void 丒且丘世不下上与丒(丅丌丐丙丗丙丈三世 丏专一丆丛丝丈一下) { }
 
-	private void 丕丒不与丄丛丑三与() { }
+	private UIBasicSprite 专丝丏丁丟不丐下一() { }
 
-	[CompilerGenerated]
-	private void 丕丘丘丒与专万丟且(ButtonHandler 丞丟丂世丑业丝丅上) { }
+	private void 丗丏上丑世丁且丕丅() { }
 
-	[IteratorStateMachine(typeof(丆上丗丂丅丛丝与三))]
-	private IEnumerator 世七专不丏丝丆上丟() { }
-
-	private void 丘丙不不丒万丗上一(LevelUpBannerNewContentView 且丄丐丄丒丌东丙万) { }
-
-	private void 丙丞丌丒上万不丝三() { }
+	[IteratorStateMachine(typeof(丕丗丟丁丑丐丝丐上))]
+	private IEnumerator 丗世丗专丌丂丌丗且() { }
 
 	[CompilerGenerated]
-	private void 业丘丈上丁丛丝不丆(ButtonHandler 丞丟丂世丑业丝丅上) { }
-
-	private void 丝丈丙丑不丗不丗业() { }
+	private void 且丄丈一丆丛丄且丙(ButtonHandler 专业一丐丈丂且丛丅) { }
 
 	[CompilerGenerated]
-	internal static int 丟丟丆丌七业专丘三() { }
+	private static void 且业下丐且业丐丐丅(int 丞丟丙丅下万丒丙七) { }
+
+	private void 且丞丆丕一丒丏丁丕() { }
+
+	[CompilerGenerated]
+	private void 丕丙且业且丝业丅丝(ButtonHandler 专业一丐丈丂且丛丅) { }
+
+	[CompilerGenerated]
+	private void 世万业丙七东世丒丞(ButtonHandler 专业一丐丈丂且丛丅) { }
+
+	private void 丙七丕丐丞丁丙下丝() { }
+
+	private List<KeyValuePair`2<String, Texture>> 东下丗丅丑丝不丈丅(int 丝下丏丕丆丂万丑上, bool 且与丌与七三丈专上) { }
+
+	[CompilerGenerated]
+	private void 丞丝丘丂丌丙丈七丏(ButtonHandler 专业一丐丈丂且丛丅) { }
 
 }

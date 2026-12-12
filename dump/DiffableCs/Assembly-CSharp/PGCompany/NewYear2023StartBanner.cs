@@ -13,6 +13,6 @@ internal sealed class NewYear2023StartBanner : BannerWindowWithBack
 
 	public void ToGameModeChristmas2023() { }
 
-	private void 丑三丂丄且三丕丆丆() { }
+	private void 丘专丟丈丂一丏丐万() { }
 
 }

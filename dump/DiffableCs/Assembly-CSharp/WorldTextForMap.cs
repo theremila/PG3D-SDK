@@ -11,7 +11,7 @@ public class WorldTextForMap : MonoBehaviour
 	[HideInInspector]
 	public UILabel worldMapLabel; //Field offset: 0x38
 
-	public string 且丁丑七丕世世丝丒
+	public string 世下且丘业不丂丗丆
 	{
 		 get { } //Length: 120
 	}

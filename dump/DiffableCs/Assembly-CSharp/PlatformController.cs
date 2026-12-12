@@ -6,26 +6,26 @@ public class PlatformController : MonoBehaviour
 	public Vector3 fromPoint; //Field offset: 0x24
 	public bool rotatePlayer; //Field offset: 0x30
 	public bool disablePlayerMovement; //Field offset: 0x31
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	public byte index; //Field offset: 0x32
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	public Transform thisTransform; //Field offset: 0x38
 	public Vector3 toPoint; //Field offset: 0x40
 	public bool tramPlatform; //Field offset: 0x4C
-	private bool 丌丂丝丈东丛丏世丑; //Field offset: 0x4D
+	private bool 三不三东世丅丝丙丟; //Field offset: 0x4D
 
 	public PlatformController() { }
 
 	private void OnDisable() { }
 
-	private void OnTriggerEnter(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }
 
-	private void OnTriggerExit(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerExit(Collider 丌丝丅丈丛丑下丕丐) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丂丐丞丑丑丝丙丒丝() { }
+	private void 丄东一万业丒七丗丂() { }
 
 }

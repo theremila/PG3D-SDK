@@ -2,14 +2,14 @@
 
 public sealed class RespawnWindowItemToBuy : MonoBehaviour
 {
-	private static Color 东丅且丅下丘丗丛丐; //Field offset: 0x0
-	private static Color 世丁丘三东丒与下一; //Field offset: 0x10
+	private static Color 上丘丝下丞丗丑专业; //Field offset: 0x0
+	private static Color 一丂丙丗丏丘不下丘; //Field offset: 0x10
 	public UIButton btnBuy; //Field offset: 0x20
 	public int itemCategory; //Field offset: 0x28
 	[SerializeField]
 	private UIBasicSprite itemImage; //Field offset: 0x30
 	public UILabel itemNameLabel; //Field offset: 0x38
-	internal 七丈丂专丐丒丄专东 三丝七三业丝丗丙丒; //Field offset: 0x40
+	internal 丘丒七万丁丅下且丆 丆业丞与丑丘一丌专; //Field offset: 0x40
 	public GameObject itemPriceBtnBuyContainer; //Field offset: 0x48
 	public UISprite itemPriceIcon; //Field offset: 0x50
 	public UILabel itemPriceLabel; //Field offset: 0x58
@@ -17,7 +17,7 @@ public sealed class RespawnWindowItemToBuy : MonoBehaviour
 	public UILabel needTierLabel; //Field offset: 0x68
 	public string nonLocalizedName; //Field offset: 0x70
 
-	private UIBasicSprite 丟丙丞丏丙丅丏东业
+	private UIBasicSprite 专丐不万丞专丐上专
 	{
 		private get { } //Length: 107
 	}
@@ -28,14 +28,14 @@ public sealed class RespawnWindowItemToBuy : MonoBehaviour
 
 	public void Reset() { }
 
-	internal static string 丂丞丗不丁三丒丅丑(string 丕丅专丒丗丘七丑三, CategoryNames 丕丈丞丐丆丙丛丁专, int 丝业丟丙丏丕丌丅丏 = 0) { }
+	internal static string 丁万下专丆丄下丘一(string 丙不业世丁丝丒丟下, CategoryNames 丌世丄上丅丐上丛丑, int 丕丁丒上上东上一丐 = 0) { }
 
-	private UIBasicSprite 丐且丘丟丒丂丟丐丏() { }
+	internal void 丁丕世一丈丟丐世丙(string 丙不业世丁丝丒丟下, Nullable<Int32> 丕丁丒上上东上一丐 = null, string 上丑东丙丁丞一世与 = "") { }
 
-	private static void 丐丝丒丛与丑丙丟丑(UISprite 丘丝一业万七一丘丟, UILabel 七丆三专丅丌上丘专, 七丈丂专丐丒丄专东 丑与世丈专不丕丛丞) { }
+	internal static string 且一丂下丁丗丂一上(string 丙不业世丁丝丒丟下, CategoryNames 丌世丄上丅丐上丛丑, int 丕丁丒上上东上一丐 = 0) { }
 
-	internal static string 专丒丌丙上丝且丏丕(string 丕丅专丒丗丘七丑三, CategoryNames 丕丈丞丐丆丙丛丁专, int 丝业丟丙丏丕丌丅丏 = 0) { }
+	private static void 世丑丆丁业专丈丘世(UISprite 丞丟丝丐三不丛丁且, UILabel 丝丛业丙丌三下业丕, 丘丒七万丁丅下且丆 丈丁不丟丅丙丌丄业) { }
 
-	internal void 业七丗与东丈丏七丟(string 丕丅专丒丗丘七丑三, Nullable<Int32> 丝业丟丙丏丕丌丅丏 = null, string 丒丘下丛一东七丈与 = "") { }
+	private UIBasicSprite 丘丅丒丌丟三丟上一() { }
 
 }

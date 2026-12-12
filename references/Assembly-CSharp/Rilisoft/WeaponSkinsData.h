@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Rilisoft"sv, "class"sv, "WeaponSkinsData"sv, "public class WeaponSkinsData : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"weapon_skins_data\", menuName = \"Rilisoft/SO/WeaponSkins\", order = 1)]"sv, 4, -1},
     {"Rilisoft.WeaponSkinsData"sv, "field"sv, "Data"sv, "public List<WeaponSkin> Data; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Rilisoft.WeaponSkinsData"sv, "method"sv, "WeaponSkinsData"sv, "public WeaponSkinsData() { }"sv, ""sv, 8, -1},
-    {"Rilisoft.WeaponSkinsData"sv, "method"sv, "丛一下丗丈丂与七上"sv, "public string 丛一下丗丈丂与七上() { }"sv, ""sv, 10, -1},
+    {"Rilisoft.WeaponSkinsData"sv, "method"sv, "丕丏丄下业专与丂丏"sv, "public string 丕丏丄下业专与丂丏() { }"sv, ""sv, 10, -1},
 }};
 }

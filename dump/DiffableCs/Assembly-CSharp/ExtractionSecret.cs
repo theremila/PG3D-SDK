@@ -2,7 +2,7 @@
 
 internal sealed class ExtractionSecret : PGBehaviour
 {
-	private bool 丕丈丑丝丄与丄上丕; //Field offset: 0x50
+	private bool 丅丞业东世丝丙且世; //Field offset: 0x50
 
 	public ExtractionSecret() { }
 

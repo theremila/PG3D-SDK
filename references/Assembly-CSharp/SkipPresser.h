@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SkipPresser.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "SkipPresser"sv, "public sealed class SkipPresser : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SkipPresser"sv, "field"sv, "丒丑丟三与丐丁丁丞"sv, "private static Action 丒丑丟三与丐丁丁丞; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"SkipPresser"sv, "field"sv, "丕丞丂与东丗丕丐丑"sv, "private static Action 丕丞丂与东丗丕丐丑; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"SkipPresser"sv, "field"sv, "windowAnchor"sv, "public GameObject windowAnchor; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"SkipPresser"sv, "event"sv, "丒丑丟三与丐丁丁丞"sv, "internal static event Action 丒丑丟三与丐丁丁丞"sv, ""sv, 9, -1},
-    {"SkipPresser.丒丑丟三与丐丁丁丞"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"SkipPresser.丒丑丟三与丐丁丁丞"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"SkipPresser"sv, "event"sv, "丕丞丂与东丗丕丐丑"sv, "internal static event Action 丕丞丂与东丗丕丐丑"sv, ""sv, 9, -1},
+    {"SkipPresser.丕丞丂与东丗丕丐丑"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"SkipPresser.丕丞丂与东丗丕丐丑"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 14, -1},
     {"SkipPresser"sv, "method"sv, "SkipPresser"sv, "public SkipPresser() { }"sv, ""sv, 17, -1},
     {"SkipPresser"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"SkipPresser"sv, "method"sv, "丑丈三丂丐丈丂丆丛"sv, "internal static void 丑丈三丂丐丈丂丆丛(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"SkipPresser"sv, "method"sv, "丒丆丄丝三丐丕丂上"sv, "internal static void 丒丆丄丝三丐丕丂上(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"SkipPresser"sv, "method"sv, "万丟丄一丌丐丘丟丂"sv, "internal static void 万丟丄一丌丐丘丟丂(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"SkipPresser"sv, "method"sv, "三专与丛丂丁丟不万"sv, "internal static void 三专与丛丂丁丟不万(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

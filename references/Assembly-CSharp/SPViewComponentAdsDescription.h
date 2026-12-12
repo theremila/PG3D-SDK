@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "SPViewComponentAdsDescription"sv, "internal sealed class SPViewComponentAdsDescription : SPViewComponentBase"sv, ""sv, 3, -1},
     {"SPViewComponentAdsDescription"sv, "field"sv, "descriptionLabel"sv, "private UILabel descriptionLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"SPViewComponentAdsDescription"sv, "method"sv, "SPViewComponentAdsDescription"sv, "public SPViewComponentAdsDescription() { }"sv, ""sv, 8, -1},
-    {"SPViewComponentAdsDescription"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 10, -1},
+    {"SPViewComponentAdsDescription"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 10, -1},
 }};
 }

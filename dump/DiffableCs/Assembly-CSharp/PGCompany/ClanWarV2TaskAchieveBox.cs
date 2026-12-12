@@ -7,6 +7,6 @@ internal sealed class ClanWarV2TaskAchieveBox : AchieveBox
 
 	public ClanWarV2TaskAchieveBox() { }
 
-	internal void 丟丑丐专丙丌业丗七(上专丟下世丞丞七三 一专丂丏丝丞与不丐) { }
+	internal void 三一丗世万东丛丙丐(丆丙丑上丌丛丕丅下 丒丘丙丘丏丒丕丒丐) { }
 
 }

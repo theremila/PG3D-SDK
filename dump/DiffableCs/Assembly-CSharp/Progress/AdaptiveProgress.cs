@@ -16,27 +16,27 @@ internal class AdaptiveProgress : ICloneable
 
 		public <>c() { }
 
-		internal string 一丆上万丈丕与丌丂(SkippedItem i) { }
+		internal string 丅丛丆东东丙与丝丒(SkippedItem i) { }
 
-		internal string 丅丝丛丐丙三业丛上(SkippedItem i) { }
+		internal string 与专万世与一七与丐(SkippedItem i) { }
 
-		internal SkippedItem 丆且丂丟丝一业世丆(SkippedItem i) { }
+		internal SkippedItem 与丟东万七丞专万丝(SkippedItem i) { }
 
-		internal string 丑七丕丈丏专丂丁丒(SkippedItem i) { }
+		internal string 专丅业且七万下丑丂(SkippedItem i) { }
 
-		internal string 丙丝丘下上三三丝丌(SkippedItem i) { }
+		internal string 丙业与丝不丗且七丁(SkippedItem i) { }
 
 	}
 
 	public class SkippedItem
 	{
-		private 下专七与丂丝丟丐世 _offerItemId; //Field offset: 0x10
+		private 丝丁上丝丕万与一丅 _offerItemId; //Field offset: 0x10
 		[JsonProperty("i")]
 		internal string ItemId; //Field offset: 0x18
 		[JsonProperty("m")]
 		internal int Module; //Field offset: 0x20
 
-		internal 下专七与丂丝丟丐世 OfferItemId
+		internal 丝丁上丝丕万与一丅 OfferItemId
 		{
 			internal get { } //Length: 170
 		}
@@ -44,13 +44,13 @@ internal class AdaptiveProgress : ICloneable
 		[Obsolete("this constructor only for serializator", True)]
 		internal SkippedItem() { }
 
-		internal SkippedItem(string 丟东不万上不丌丆且, int 世丂丛丂世上丂丂丂) { }
+		internal SkippedItem(string 丂不七丄世万丁丆世, int 下三丄丐丁与业丝丐) { }
 
-		internal 下专七与丂丝丟丐世 get_OfferItemId() { }
+		internal 丝丁上丝丕万与一丅 get_OfferItemId() { }
 
 		public virtual string ToString() { }
 
-		internal static SkippedItem 三业丕下丞丕业业丁(string 丛丁且不丏丑七丛丁) { }
+		internal static SkippedItem 一丐丛一下丑丝下专(string 丁丅七专东上丗丁与) { }
 
 	}
 
@@ -81,8 +81,8 @@ internal class AdaptiveProgress : ICloneable
 
 	public override object Clone() { }
 
-	internal static Dictionary<String, Object> 一丆丅专一丛与世丌(AdaptiveProgress 下与丟丞丕且丄丏不, AdaptiveProgress 世万一丅丞丑丟丐丂) { }
+	internal static Dictionary<String, Object> 丕丕下丛万丏丛丆丕(AdaptiveProgress 且上丈不丕丁丟丗一, AdaptiveProgress 丕下丅丞业丝丐七丁) { }
 
-	internal static Dictionary<String, Object> 丛丂且丛且与丏七丄(AdaptiveProgress 万上与丗丏丒且丁丐) { }
+	internal static Dictionary<String, Object> 丘丆丙丐丈七业不丏(AdaptiveProgress 丘一丅丑丏丗丐万丞) { }
 
 }

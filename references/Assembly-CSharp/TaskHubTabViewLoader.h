@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/TaskHubTabViewLoader
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TaskHubTabViewLoader"sv, "internal sealed class TaskHubTabViewLoader : PGBehaviour"sv, ""sv, 3, -1},
     {"TaskHubTabViewLoader"sv, "field"sv, "poolGroup"sv, "private MiniPoolGroup poolGroup; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TaskHubTabViewLoader"sv, "field"sv, "不丒丁丗丆下丆丑丕"sv, "private TaskHubTabViewMain 不丒丁丗丆下丆丑丕; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TaskHubTabViewLoader"sv, "property"sv, "业丈丏丄上丘七丒丑"sv, "internal TaskHubTabViewMain 业丈丏丄上丘七丒丑"sv, ""sv, 9, -1},
-    {"TaskHubTabViewLoader.业丈丏丄上丘七丒丑"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"TaskHubTabViewLoader"sv, "field"sv, "丝丟丌丟且业丑丆万"sv, "private TaskHubTabViewMain 丝丟丌丟且业丑丆万; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TaskHubTabViewLoader"sv, "property"sv, "且丘万丐七上丈丒丛"sv, "internal TaskHubTabViewMain 且丘万丐七上丈丒丛"sv, ""sv, 9, -1},
+    {"TaskHubTabViewLoader.且丘万丐七上丈丒丛"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
     {"TaskHubTabViewLoader"sv, "method"sv, "TaskHubTabViewLoader"sv, "public TaskHubTabViewLoader() { }"sv, ""sv, 14, -1},
-    {"TaskHubTabViewLoader"sv, "method"sv, "丈三七丆丌丝丏丁丗"sv, "internal TaskHubTabViewMain 丈三七丆丌丝丏丁丗() { }"sv, ""sv, 16, -1},
-    {"TaskHubTabViewLoader"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丗丅丐下专丗丂世丗 丌丏不丛丗丕丆丁丁, int 一丆丘丑世丕业不一) { }"sv, ""sv, 18, -1},
+    {"TaskHubTabViewLoader"sv, "method"sv, "三丝丙且专丞丈且丒"sv, "internal TaskHubTabViewMain 三丝丙且专丞丈且丒() { }"sv, ""sv, 16, -1},
+    {"TaskHubTabViewLoader"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(不丏丈丈丛专丏三丒 万万丁丝丄丕不且一, int 丕丛丅丂且丅丛七丝) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -12,18 +12,18 @@ public class QuestTasksGSCraftController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丈丝丘丆丂上丄与丗() { }
+		internal void 东丙业三丟丕丌丘丛() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丈且丞丁不丄丟丌
+	private sealed class 丘且万上丂丘万丐丛
 	{
-		public 上丝与丘丅丕丄丝一 lobbyItem; //Field offset: 0x10
+		public 丁下丝丕丞丈不丘与 lobbyItem; //Field offset: 0x10
 
-		public 丆丈且丞丁不丄丟丌() { }
+		public 丘且万上丂丘万丐丛() { }
 
-		internal bool 丐万丏丈东不丏丝且(上丝与丘丅丕丄丝一 i) { }
+		internal bool 丂丝上丞专丝上且丆(丁下丝丕丞丈不丘与 i) { }
 
 	}
 
@@ -34,17 +34,17 @@ public class QuestTasksGSCraftController : MonoBehaviour
 	public UILabel[] itemNames; //Field offset: 0x40
 	public UISprite[] arrows; //Field offset: 0x48
 	public UISprite chooseButtonArrow; //Field offset: 0x50
-	private string 丝七丄丆丐丙丂丙丝; //Field offset: 0x58
-	private String[] 三三专世且丒丟丗与; //Field offset: 0x60
-	private string 不丙丄七专丏下丑丗; //Field offset: 0x68
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x70
+	private string 且业丝丟且世下丞与; //Field offset: 0x58
+	private String[] 丑丕丛专丒一丏丈七; //Field offset: 0x60
+	private string 丐丏不七一丌上丟丅; //Field offset: 0x68
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x70
 
-	private UIBasicSprite[] 丁专丅世丞丈丂七上
+	private UIBasicSprite[] 丂丈三丁丞一丑一丐
 	{
 		private get { } //Length: 280
 	}
 
-	public string 丘丐丞不丌丄丄丑丕
+	public string 丘丁不丏专丆丅业丑
 	{
 		 get { } //Length: 5
 	}
@@ -67,23 +67,23 @@ public class QuestTasksGSCraftController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void Show(string 丆丒不丘与一丞不丒, String[] 一世丗丟丅丒丁上丐) { }
+	public void Show(string 丅一下丒丁丛东且专, String[] 上上丐不丅丂丆且丑) { }
 
-	public void ShowNoVariants(string 丆丒不丘与一丞不丒, string 丌丛丅丏与下东丝丛) { }
+	public void ShowNoVariants(string 丅一下丒丁丛东且专, string 丞丈三三三世不世丗) { }
 
-	public void ShowNoVariants(string 丆丒不丘与一丞不丒) { }
+	public void ShowNoVariants(string 丅一下丒丁丛东且专) { }
 
-	private UIBasicSprite[] 丅专七丌下丑世丆丕() { }
+	private void 丄丂与丅一丁万丈丞() { }
 
-	private 上丝与丘丅丕丄丝一 丅丕万丛且丁且且且() { }
+	private void 丅三丏丂且丘丒丁丘() { }
 
-	private void 上东丞丆下丏丛丞丝() { }
+	private UIBasicSprite[] 与七丁丌丈丂丙丕丙() { }
 
-	private void 丑且丂丆万世世丄丅() { }
+	private 丁下丝丕丞丈不丘与 与丛丗丑丆三不万世() { }
 
-	private void 世丂丘专丁上丟上与() { }
+	private void 专丆七业丝丄丌丙丂() { }
 
 	[CompilerGenerated]
-	private bool 丛丏丌丂一东丝丏丙(上丝与丘丅丕丄丝一 丟丑东不丟万丒三下) { }
+	private bool 丝且且东丘丄丗专丌(丁下丝丕丞丈不丘与 丐丅丙丗与业丌上丅) { }
 
 }

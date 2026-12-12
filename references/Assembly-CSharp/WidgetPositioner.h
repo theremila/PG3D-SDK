@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"WidgetPositioner"sv, "field"sv, "state_center"sv, "private List<GameObject> state_center; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"WidgetPositioner"sv, "field"sv, "state_side"sv, "private List<GameObject> state_side; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"WidgetPositioner"sv, "method"sv, "WidgetPositioner"sv, "public WidgetPositioner() { }"sv, ""sv, 16, -1},
-    {"WidgetPositioner"sv, "method"sv, "与下丁下业一东丈丘"sv, "internal void 与下丁下业一东丈丘() { }"sv, ""sv, 18, -1},
+    {"WidgetPositioner"sv, "method"sv, "且丑三丒万不丌上一"sv, "internal void 且丑三丒万不丌上一() { }"sv, ""sv, 18, -1},
 }};
 }

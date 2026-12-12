@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"OnCompleteProgressStatesChanger.<>c"sv, "field"sv, "<>9__6_0"sv, "public static Action<WidgetLayout> <>9__6_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"OnCompleteProgressStatesChanger.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"OnCompleteProgressStatesChanger.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"OnCompleteProgressStatesChanger.<>c"sv, "method"sv, "上与丏丞东丄丈丕且"sv, "internal void 上与丏丞东丄丈丕且(WidgetLayout x) { }"sv, ""sv, 15, -1},
+    {"OnCompleteProgressStatesChanger.<>c"sv, "method"sv, "丁七上丘丕下丘业专"sv, "internal void 丁七上丘丕下丘业专(WidgetLayout x) { }"sv, ""sv, 15, -1},
     {"OnCompleteProgressStatesChanger"sv, "field"sv, "_baseProgressView"sv, "private BaseProgressView _baseProgressView; //Field offset: 0x50"sv, "[SerializeField]"sv, 20, 80},
     {"OnCompleteProgressStatesChanger"sv, "field"sv, "_showOnCompleteObjects"sv, "private List<GameObject> _showOnCompleteObjects; //Field offset: 0x58"sv, "[SerializeField]"sv, 22, 88},
     {"OnCompleteProgressStatesChanger"sv, "field"sv, "_hideOnCompleteObjects"sv, "private List<GameObject> _hideOnCompleteObjects; //Field offset: 0x60"sv, "[SerializeField]"sv, 24, 96},
@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"OnCompleteProgressStatesChanger"sv, "method"sv, "OnCompleteProgressStatesChanger"sv, "public OnCompleteProgressStatesChanger() { }"sv, ""sv, 28, -1},
     {"OnCompleteProgressStatesChanger"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 30, -1},
     {"OnCompleteProgressStatesChanger"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 32, -1},
-    {"OnCompleteProgressStatesChanger"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "private void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }"sv, ""sv, 34, -1},
+    {"OnCompleteProgressStatesChanger"sv, "method"sv, "世丅专与且万丌丗七"sv, "private void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }"sv, ""sv, 34, -1},
 }};
 }

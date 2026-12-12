@@ -21,8 +21,8 @@ public class CarTouchButton : TouchButton
 
 	protected virtual void OnEnable() { }
 
-	public virtual void SetPressed(bool 上丘东丕且不丝下万) { }
+	public virtual void SetPressed(bool 且不丘丞七丞丐七丛) { }
 
-	private bool 丌丘东与丕丒上丗丂() { }
+	private bool 丆丕业世丈丕世丞丗() { }
 
 }

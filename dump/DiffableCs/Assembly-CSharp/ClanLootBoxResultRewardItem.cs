@@ -3,20 +3,20 @@
 internal sealed class ClanLootBoxResultRewardItem : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂世万与丘世上丛丁
+	private sealed class 丒与丟丝丕世丏丕与
 	{
-		public 丆东丛万七一丗与七 itemBase; //Field offset: 0x10
+		public 丟七世丄一世一丘上 itemBase; //Field offset: 0x10
 		public ClanLootBoxResultRewardItem <>4__this; //Field offset: 0x18
 		public int Category; //Field offset: 0x20
-		public 丂七丙丟丛东丄丑丑 itemParams; //Field offset: 0x28
+		public 上丕丂业丈丐七丆上 itemParams; //Field offset: 0x28
 
-		public 丂世万与丘世上丛丁() { }
+		public 丒与丟丝丕世丏丕与() { }
 
-		internal void 一丂丐丝业丛业丄丁(UILabel o) { }
+		internal void 丁专七上丛不上丌万(UILabel o) { }
 
-		internal void 丂丂世上丗且丅世上(UILabel o) { }
+		internal void 丄上丕丁且丛丞不不(UILabel o) { }
 
-		internal void 世丐丘一七一丌丛丟(UILabel o) { }
+		internal void 与丗且丆东丈丏下三(UILabel o) { }
 
 	}
 
@@ -38,16 +38,16 @@ internal sealed class ClanLootBoxResultRewardItem : PGBehaviour
 
 	public ClanLootBoxResultRewardItem() { }
 
-	private 三丞丐下丅业丂业丛 丂丕七东专且业万丕(OfferItem 七丙丑且三业丙业丁) { }
+	private int 万丐专丅丁丗下东丅(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	internal void 万与丙丑与丘上一丝(丆东丛万七一丗与七 上丒丝丌丐与丌三丂, int 丛丄丏丛丟丐不丞丐, 丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private 上与丗且丂万丈世且 丑世丕丏不专丛丁专(OfferItem 丏丅丙丐丐丗业上丐) { }
 
-	private string 万丙万丈丕万且丈丒(int 丏丛七专三丕丆世一, 丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private string 且且丙不丏丄丄丄丘(int 东三丑丗丟丟丑丘与, 上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	private void 丒丂丆丘丑丅三丌丗(丛专丛丐丒丝丛三一 丟东七专下丝丏丑丄) { }
+	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
-	private int 丗丆专业丄丏丒东丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private void 丘丛丝丈丐万丄丕专(与丟专丟丑丘丂上丆 不丝丌丄七世丅不与) { }
 
-	internal void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	internal void 丞丒丌丝丘丌丟丈丏(丟七世丄一世一丘上 一丒不万丕丟丞丆丆, int 丗一专丁不丘下丞东, 上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 }

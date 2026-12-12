@@ -2,17 +2,17 @@ namespace PGCompany.ConfrontationEventV2;
 
 internal sealed class ConfrontationEventV2InLobby : PGBehaviour
 {
-	private static ConfrontationEventV2InLobby 丑丝丈下下下丁丗丒; //Field offset: 0x0
+	private static ConfrontationEventV2InLobby 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x50
-	private ConfrontationEventV2Lobby 上一丏丄三七丘七丏; //Field offset: 0x58
+	private ConfrontationEventV2Lobby 与三与一且东一上与; //Field offset: 0x58
 
-	internal GameObject 万丘东丙七上丝一丘
+	internal GameObject 下一丂丘丐丞不丌丐
 	{
 		internal get { } //Length: 5
 	}
 
-	internal static ConfrontationEventV2InLobby 丒丘丆丒丟丕万东东
+	internal static ConfrontationEventV2InLobby 丑一三丏不丞上丅万
 	{
 		internal get { } //Length: 54
 	}
@@ -25,14 +25,14 @@ internal sealed class ConfrontationEventV2InLobby : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丂丙且丄丂丅丑丅丄(bool 丞丟丟上七丗不下丐) { }
+	internal static ConfrontationEventV2InLobby 丌丗丆丌不丑丝世下() { }
 
-	internal Vector3 丅丂万丁业业上丟丗() { }
+	internal void 丐丐万丄世与丅丘丈(bool 丞丟丙丅下万丒丙七) { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal static ConfrontationEventV2InLobby 丑下与丕一丈丅丁丛() { }
+	internal Vector3 丒世丁丁专丌业丄世() { }
 
-	internal GameObject 丞丁丘丛东下三丞且() { }
+	internal GameObject 丞丛三丁万丆丒丑不() { }
 
 }

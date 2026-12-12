@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearIdsJson"sv, "public string DictionaryWearIdsJson; //Field offset: 0x28"sv, "[HideInInspector] [SerializeField]"sv, 13, 40},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToServerJson"sv, "public string WearIdConverterToServerJson; //Field offset: 0x30"sv, "[HideInInspector] [SerializeField]"sv, 16, 48},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToOriginJson"sv, "public string WearIdConverterToOriginJson; //Field offset: 0x38"sv, "[HideInInspector] [SerializeField]"sv, 19, 56},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryInfos"sv, "public Dictionary<CategoryNames, List`1<丂丏丞与丘丝上丗东>> DictionaryInfos; //Field offset: 0x40"sv, ""sv, 20, 64},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearInfoById"sv, "public Dictionary<String, 丞东一丄丆世丛下丑> DictionaryWearInfoById; //Field offset: 0x48"sv, ""sv, 21, 72},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryInfos"sv, "public Dictionary<CategoryNames, List`1<丄世丂业丄丂丐丌一>> DictionaryInfos; //Field offset: 0x40"sv, ""sv, 20, 64},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearInfoById"sv, "public Dictionary<String, 业三专丒丒丞丑丅与> DictionaryWearInfoById; //Field offset: 0x48"sv, ""sv, 21, 72},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearIds"sv, "public Dictionary<CategoryNames, List`1<List`1<String>>> DictionaryWearIds; //Field offset: 0x50"sv, ""sv, 22, 80},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToServer"sv, "public Dictionary<String, Int32> WearIdConverterToServer; //Field offset: 0x58"sv, ""sv, 23, 88},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToOrigin"sv, "public Dictionary<Int32, String> WearIdConverterToOrigin; //Field offset: 0x60"sv, ""sv, 24, 96},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "method"sv, "WearScriptableObject_GENERATED"sv, "public WearScriptableObject_GENERATED() { }"sv, ""sv, 26, -1},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "method"sv, "不东三东东丌与与丟"sv, "public void 不东三东东丌与与丟() { }"sv, ""sv, 28, -1},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "method"sv, "丅下丗上丅专丞丑一"sv, "public void 丅下丗上丅专丞丑一() { }"sv, ""sv, 28, -1},
 }};
 }

@@ -2,7 +2,7 @@
 
 public class CachedChildWidgets : MonoBehaviour
 {
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	public UIPanel thisPanel; //Field offset: 0x20
 
 	public CachedChildWidgets() { }

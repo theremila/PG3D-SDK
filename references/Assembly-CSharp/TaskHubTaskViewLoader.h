@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/TaskHubTaskViewLoade
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "TaskHubTaskViewLoader"sv, "internal sealed class TaskHubTaskViewLoader : PGBehaviour"sv, ""sv, 3, -1},
     {"TaskHubTaskViewLoader"sv, "field"sv, "poolGroup"sv, "private MiniPoolGroup poolGroup; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TaskHubTaskViewLoader"sv, "field"sv, "不丒丁丗丆下丆丑丕"sv, "private TaskHubTaskViewMain 不丒丁丗丆下丆丑丕; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TaskHubTaskViewLoader"sv, "field"sv, "丝丟丌丟且业丑丆万"sv, "private TaskHubTaskViewMain 丝丟丌丟且业丑丆万; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"TaskHubTaskViewLoader"sv, "method"sv, "TaskHubTaskViewLoader"sv, "public TaskHubTaskViewLoader() { }"sv, ""sv, 9, -1},
-    {"TaskHubTaskViewLoader"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丌万上丐专丅丈一丂 一专丂丏丝丞与不丐) { }"sv, ""sv, 11, -1},
+    {"TaskHubTaskViewLoader"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(万下丏与与不万世丞 丒丘丙丘丏丒丕丒丐) { }"sv, ""sv, 11, -1},
 }};
 }

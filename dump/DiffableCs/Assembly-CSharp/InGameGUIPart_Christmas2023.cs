@@ -3,7 +3,7 @@
 internal sealed class InGameGUIPart_Christmas2023 : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 丈与丄业与丆丕三丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丐一丑丆专专与丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class InGameGUIPart_Christmas2023 : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 丈与丄业与丆丕三丄(int <>1__state) { }
+		public 丗丐一丑丆专专与丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -69,21 +69,21 @@ internal sealed class InGameGUIPart_Christmas2023 : InGameGUIPartContainer
 	private GameObject _activationProgressBar; //Field offset: 0x88
 	[SerializeField]
 	private UITexture _activationProgressFill; //Field offset: 0x90
-	private bool 丕丙丈丞丙丗丛丟丌; //Field offset: 0x98
-	private Color 丘三上不丕丘丞丐丅; //Field offset: 0x9C
-	private Color 世丗专丈丛丁丂丟上; //Field offset: 0xAC
-	private bool 丛世丌丈东丙七丞丈; //Field offset: 0xBC
-	private int 三不东丙丞丟丄万丑; //Field offset: 0xC0
-	private Coroutine 丒丂下丅三专上业七; //Field offset: 0xC8
-	private int 丞三丛丗下丁丆七丛; //Field offset: 0xD0
-	private int 丂世丗业丒丅与丄世; //Field offset: 0xD4
-	private bool 下丛与丈一丌世东东; //Field offset: 0xD8
+	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x98
+	private Color 丏丞专丄下业丙丞丙; //Field offset: 0x9C
+	private Color 丛丟丆丛业丅东业丗; //Field offset: 0xAC
+	private bool 丄七上上丏丅丗丕与; //Field offset: 0xBC
+	private int 丞与丁万丐三丏丕丞; //Field offset: 0xC0
+	private Coroutine 上丟专丗丗三万丈丌; //Field offset: 0xC8
+	private int 丂下丆丄专丌且丄专; //Field offset: 0xD0
+	private int 丛不不下且与不丆七; //Field offset: 0xD4
+	private bool 丐丆一一丌一丝三丑; //Field offset: 0xD8
 	[SerializeField]
 	private AudioClip _pickUpSound; //Field offset: 0xE0
 	[SerializeField]
 	private AudioClip _pickDownSound; //Field offset: 0xE8
 
-	internal Christmas2023Messages 丘丕丗七丏丝丗丐七
+	internal Christmas2023Messages 世丄丙丘丅丏一丟丛
 	{
 		internal get { } //Length: 5
 	}
@@ -98,45 +98,45 @@ internal sealed class InGameGUIPart_Christmas2023 : InGameGUIPartContainer
 
 	private void Update() { }
 
-	internal void 七专丑七丂丏丅丁专() { }
+	private void 丂丙丁丟与丝上丂世(int 丘丘丛丂丅丈丐业丕) { }
 
-	private void 七且丄与丕丄一丑丒(string 不业丝一丂丙丏丂丗, int 专丁丕丕丏丞丁丂丂) { }
+	[IteratorStateMachine(typeof(丗丐一丑丆专专与丐))]
+	private IEnumerator 七丟且丝下丁丆丁丈(float 上丆丂丒丙丌七丒七) { }
 
-	private void 丅丒三不业丒丁东丐(丞丙且丂丕七且业丝 专丂丘与下丕专一东, bool 丟丕丟丝东丂丞丑业) { }
+	internal void 丄丆不丗业丏丂业不() { }
 
-	private void 万丐丈专丟一专丈且(string 不业丝一丂丙丏丂丗, int 丏丟七东上上且丑且, int 专丁丕丕丏丞丁丂丂) { }
+	private void 丅丑不专丕丐丆丌丄(Christmas2023ModeController 丞东三丈丏不与丟丛) { }
 
-	private void 万丗七一与丗不上丌() { }
+	internal Christmas2023Messages 三下丈丂丗丅丌下丛() { }
 
-	internal void 丈丂丗丙丆丘万下三() { }
+	internal void 上上与丛专丏丒丆业() { }
 
-	[IteratorStateMachine(typeof(丈与丄业与丆丕三丄))]
-	private IEnumerator 上与业下丌世丑丐丑(float 东东丒丙丏丟上丘东) { }
+	private void 上丗丐丏丘三东东七() { }
 
-	private void 下丕丒世丏与丆上丄(int 专丁丕丕丏丞丁丂丂) { }
+	private void 上丘丆丕不三丝业且(bool 丂东丛丂上业一丘丛, float 三丗丑下丒丅丌不丕) { }
 
-	internal void 丌丈三丐七丟上与丏() { }
+	private void 下世丞丟丌下丟丈与(string 丐世丘丙与丂三丅丄, int 丘丘丛丂丅丈丐业丕) { }
 
-	private void 不丅上丞上东丛丒与(int 丞丟丟上七丗不下丐) { }
+	private void 不丒七丙不且上下丕(int 丞丟丙丅下万丒丙七) { }
 
-	private void 丏七丂丘上丈丙丂七(int 丞丟丟上七丗不下丐) { }
+	private void 专丈上一下且丒丏业(string 丐世丘丙与丂三丅丄, int 一丏上丌丈丈丘万丁, int 丘丘丛丂丅丈丐业丕) { }
 
-	private void 丒一丞七上东万丆上(int 丞丟丟上七丗不下丐) { }
+	private void 丗与丌丝下丕丙丒丕(int 丞丟丙丅下万丒丙七) { }
 
-	private void 专丒下一上丌三丝与() { }
+	private void 丗丟丙世专丙上丗丟() { }
 
-	private void 且丈丌丝丘丐丄不万(bool 丈丅丘丈丏且东下丑, float 下业丕上世一丛丆丘) { }
+	private void 丕丙丌丑丛世丄丙东() { }
 
-	private void 丕丄万丆世丆七丈丗(BaseBot 万三丛丘丘丞丏丁丏) { }
+	private void 世丆丟世丑丆丅与下(int 丞丟丙丅下万丒丙七) { }
 
-	private void 世丗丞三下不丑东丑() { }
+	private void 世下丆丕丁丟丒丕不(int 丞丟丙丅下万丒丙七) { }
 
-	internal Christmas2023Messages 丛丌丗丘一丗丐丆丙() { }
+	private void 业七与与七丝丗丘专() { }
 
-	private void 丛不丐专丅世丁丁丐(Christmas2023ModeController 丝丁业丂与丏丅丙丝) { }
+	internal void 丝丞万丝且与业丟丟() { }
 
-	private void 丛丝丞丗丅丟丝下且() { }
+	private void 丟丄丁丂丆丟与丙专(BaseBot 丆三丞下丌丙丑丞丌) { }
 
-	private void 丟丌下三丑且丈一三(int 丞丟丟上七丗不下丐) { }
+	private void 丟上丐东丄一丈丏东(丐丂不丁丁专丛丟业 上丈丂丒丒丆丑丝东, bool 丄丙丅丛世丛业与丈) { }
 
 }

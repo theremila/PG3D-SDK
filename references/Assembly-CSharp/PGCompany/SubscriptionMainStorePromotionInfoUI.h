@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "SubscriptionMainStorePromotionInfoUI"sv, "public SubscriptionMainStorePromotionInfoUI() { }"sv, ""sv, 6, -1},
     {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 8, -1},
     {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 10, -1},
-    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丁丙万丞丒丏丒七丘"sv, "private void 丁丙万丞丒丏丒七丘() { }"sv, ""sv, 12, -1},
-    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丙七业丐一七丞东三"sv, "private void 丙七业丐一七丞东三() { }"sv, ""sv, 14, -1},
-    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丙不丙丛丘丁与业丌"sv, "private void 丙不丙丛丘丁与业丌() { }"sv, ""sv, 16, -1},
+    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丁丞丙丏丘丐三且丝"sv, "private void 丁丞丙丏丘丐三且丝() { }"sv, ""sv, 12, -1},
+    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丗丐丙丂三丌丁万丒"sv, "private void 丗丐丙丂三丌丁万丒() { }"sv, ""sv, 14, -1},
+    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丝丛丙七丆丂丐世丛"sv, "private void 丝丛丙七丆丂丐世丛() { }"sv, ""sv, 16, -1},
 }};
 }

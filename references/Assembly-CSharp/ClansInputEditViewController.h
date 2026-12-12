@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClansInputEditViewController.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "ClansInputEditViewController"sv, "public class ClansInputEditViewController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ClansInputEditViewController"sv, "enum"sv, "丅七世丏丞丝七一上"sv, "internal enum 丅七世丏丞丝七一上 : int"sv, ""sv, 5, -1},
-    {"ClansInputEditViewController.丅七世丏丞丝七一上"sv, "enum_value"sv, "ClanName"sv, "ClanName = 0,"sv, ""sv, 7, -1},
-    {"ClansInputEditViewController.丅七世丏丞丝七一上"sv, "enum_value"sv, "ClanSlogan"sv, "ClanSlogan = 1,"sv, ""sv, 8, -1},
+    {"ClansInputEditViewController"sv, "enum"sv, "三丆丞丝且世丕丕丁"sv, "internal enum 三丆丞丝且世丕丕丁 : int"sv, ""sv, 5, -1},
+    {"ClansInputEditViewController.三丆丞丝且世丕丕丁"sv, "enum_value"sv, "ClanName"sv, "ClanName = 0,"sv, ""sv, 7, -1},
+    {"ClansInputEditViewController.三丆丞丝且世丕丕丁"sv, "enum_value"sv, "ClanSlogan"sv, "ClanSlogan = 1,"sv, ""sv, 8, -1},
     {"ClansInputEditViewController"sv, "field"sv, "btnCancel"sv, "private UIButton btnCancel; //Field offset: 0x20"sv, "[SerializeField]"sv, 12, 32},
     {"ClansInputEditViewController"sv, "field"sv, "btnOk"sv, "private UIButton btnOk; //Field offset: 0x28"sv, "[SerializeField]"sv, 14, 40},
-    {"ClansInputEditViewController"sv, "field"sv, "且东丁下丞丒上丌丄"sv, "private 丝丈三七丈上一上丂 且东丁下丞丒上丌丄; //Field offset: 0x30"sv, ""sv, 15, 48},
-    {"ClansInputEditViewController"sv, "field"sv, "业丁丅丑丙丑丛丙业"sv, "private 丅七世丏丞丝七一上 业丁丅丑丙丑丛丙业; //Field offset: 0x38"sv, ""sv, 16, 56},
+    {"ClansInputEditViewController"sv, "field"sv, "丙下专且世一丐丂丗"sv, "private 不专丛丑上不丞上东 丙下专且世一丐丂丗; //Field offset: 0x30"sv, ""sv, 15, 48},
+    {"ClansInputEditViewController"sv, "field"sv, "丟丂丑丐丒丌丘丅丑"sv, "private 三丆丞丝且世丕丕丁 丟丂丑丐丒丌丘丅丑; //Field offset: 0x38"sv, ""sv, 16, 56},
     {"ClansInputEditViewController"sv, "field"sv, "windowText"sv, "private UILabel windowText; //Field offset: 0x40"sv, "[SerializeField]"sv, 18, 64},
     {"ClansInputEditViewController"sv, "method"sv, "ClansInputEditViewController"sv, "public ClansInputEditViewController() { }"sv, ""sv, 20, -1},
     {"ClansInputEditViewController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 22, -1},
-    {"ClansInputEditViewController"sv, "method"sv, "七七与万丙丒丘丒与"sv, "private void 七七与万丙丒丘丒与(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 24, -1},
-    {"ClansInputEditViewController"sv, "method"sv, "下一下东不一上丞与"sv, "private void 下一下东不一上丞与(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 26, -1},
-    {"ClansInputEditViewController"sv, "method"sv, "世丂丟丞丘世业丄丟"sv, "internal void 世丂丟丞丘世业丄丟(丝丈三七丈上一上丂 丑下专与东与丈丈丆, 丅七世丏丞丝七一上 丒与一东丙丞丅丒七) { }"sv, ""sv, 28, -1},
+    {"ClansInputEditViewController"sv, "method"sv, "丄不丙丑丕丞丝下万"sv, "private void 丄不丙丑丕丞丝下万(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 24, -1},
+    {"ClansInputEditViewController"sv, "method"sv, "上丅上丛丁丕东业东"sv, "private void 上丅上丛丁丕东业东(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 26, -1},
+    {"ClansInputEditViewController"sv, "method"sv, "世不丐丌与丕三专丑"sv, "internal void 世不丐丌与丕三专丑(不专丛丑上不丞上东 丐上丗丞丏丙丗且东, 三丆丞丝且世丕丕丁 丑世丒丗七丞丛一东) { }"sv, ""sv, 28, -1},
 }};
 }

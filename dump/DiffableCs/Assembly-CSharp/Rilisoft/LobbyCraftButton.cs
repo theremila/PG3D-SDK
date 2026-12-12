@@ -7,18 +7,18 @@ internal class LobbyCraftButton : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丝与丘丅丕丄丝一, Boolean> <>9__8_0; //Field offset: 0x8
+		public static Func<丁下丝丕丞丈不丘与, Boolean> <>9__8_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 专东且一丏丐丁下丑(上丝与丘丅丕丄丝一 i) { }
+		internal bool 丐业丛一丑万丈丞丌(丁下丝丕丞丈不丘与 i) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丂丅世业且丈东与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七且丛丂丟丞不丟丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ internal class LobbyCraftButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七丂丅世业且丈东与(int <>1__state) { }
+		public 七且丛丂丟丞不丟丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,7 +58,7 @@ internal class LobbyCraftButton : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄丙丄丒丒丞丈丐丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丑丑上丑上且丂上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -78,7 +78,7 @@ internal class LobbyCraftButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丙丄丒丒丞丈丐丟(int <>1__state) { }
+		public 丘丑丑上丑上且丂上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -96,7 +96,7 @@ internal class LobbyCraftButton : MonoBehaviour
 
 	}
 
-	internal static LobbyCraftButton 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static LobbyCraftButton 丑一三丏不丞上丅万; //Field offset: 0x0
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x20
 	[SerializeField]
@@ -116,12 +116,12 @@ internal class LobbyCraftButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(七丂丅世业且丈东与))]
-	private IEnumerator 丅业丈丛丂丄丄下七() { }
+	private void 丄丁丄丆丑七丛丅丗() { }
 
-	private void 丕上世丏不不丄世丏() { }
+	[IteratorStateMachine(typeof(七且丛丂丟丞不丟丟))]
+	private IEnumerator 丌丛丈丏丗世丘业丝() { }
 
-	[IteratorStateMachine(typeof(丄丙丄丒丒丞丈丐丟))]
-	private IEnumerator 丘万丌丈万丒三丄不() { }
+	[IteratorStateMachine(typeof(丘丑丑上丑上且丂上))]
+	private IEnumerator 丕专万丂世下丝丄世() { }
 
 }

@@ -6,6 +6,6 @@ public sealed class CompoundTagHolder
 
 	public CompoundTagHolder() { }
 
-	public 且丏丕上丗丝下三丞 七与一下丁丒三丛三() { }
+	public 下丏丘丌丑东丞丅东 丌丒丒丆丐东丙东丌() { }
 
 }

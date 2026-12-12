@@ -10,24 +10,24 @@ internal sealed class SimpleStorePromotionListView : PGBehaviour
 	private WidgetLayout layout; //Field offset: 0x60
 	[SerializeField]
 	private UIGrid grid; //Field offset: 0x68
-	private List<丌与丁丆丞丂下一丙> 丈业三丗丆专丅丟丕; //Field offset: 0x70
-	private List<PromotionViewAbstract> 下专丟下丕丞业丙下; //Field offset: 0x78
+	private List<丁万丟丒丒丕一丂丝> 丝丟上丗不丐丟七丅; //Field offset: 0x70
+	private List<PromotionViewAbstract> 上七世丏世专东丄丆; //Field offset: 0x78
 
-	internal List<丌与丁丆丞丂下一丙> 不业丒与专丂丝业丘
+	internal List<丁万丟丒丒丕一丂丝> 丟世东万丅业丑丙丙
 	{
 		internal get { } //Length: 5
 	}
 
 	public SimpleStorePromotionListView() { }
 
-	internal List<丌与丁丆丞丂下一丙> 丄丒丄丟丆世丕丄东() { }
+	internal List<丁万丟丒丒丕一丂丝> 丌丏丑东东丟不丕与() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 丐且世万丏世丘一丌() { }
 
-	private void 专丛与丝七东丛不一() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(List<丌与丁丆丞丂下一丙> 丆丟丅丑丐丝丁丏丙) { }
+	private void 专丞丁东与专不丄丏() { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	internal void 世丅专与且万丌丗七(List<丁万丟丒丒丕一丂丝> 下与丐一七与丟世丛) { }
 
 }

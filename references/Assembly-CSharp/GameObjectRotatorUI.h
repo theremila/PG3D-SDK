@@ -18,12 +18,12 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"GameObjectRotatorUI"sv, "field"sv, "resetSpeed"sv, "public float resetSpeed; //Field offset: 0x34"sv, ""sv, 13, 52},
     {"GameObjectRotatorUI"sv, "field"sv, "objectToRotate"sv, "public Transform objectToRotate; //Field offset: 0x38"sv, ""sv, 14, 56},
     {"GameObjectRotatorUI"sv, "field"sv, "defaultRotation"sv, "public Vector3 defaultRotation; //Field offset: 0x40"sv, ""sv, 15, 64},
-    {"GameObjectRotatorUI"sv, "field"sv, "七专丙丗丏丝一专万"sv, "private float 七专丙丗丏丝一专万; //Field offset: 0x4C"sv, ""sv, 16, 76},
+    {"GameObjectRotatorUI"sv, "field"sv, "丂丐丌丁下且专万丁"sv, "private float 丂丐丌丁下且专万丁; //Field offset: 0x4C"sv, ""sv, 16, 76},
     {"GameObjectRotatorUI"sv, "method"sv, "GameObjectRotatorUI"sv, "public GameObjectRotatorUI() { }"sv, ""sv, 18, -1},
-    {"GameObjectRotatorUI"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 丏丟七东上上且丑且) { }"sv, ""sv, 20, -1},
+    {"GameObjectRotatorUI"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }"sv, ""sv, 20, -1},
     {"GameObjectRotatorUI"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"GameObjectRotatorUI"sv, "method"sv, "ResetRotation"sv, "public void ResetRotation() { }"sv, ""sv, 24, -1},
     {"GameObjectRotatorUI"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 26, -1},
-    {"GameObjectRotatorUI"sv, "method"sv, "丐丌丘丐与东不七丆"sv, "private void 丐丌丘丐与东不七丆(Vector2 丏丟七东上上且丑且) { }"sv, ""sv, 28, -1},
+    {"GameObjectRotatorUI"sv, "method"sv, "丘丟丐业丕不不丝万"sv, "private void 丘丟丐业丕不不丝万(Vector2 一丏上丌丈丈丘万丁) { }"sv, ""sv, 28, -1},
 }};
 }

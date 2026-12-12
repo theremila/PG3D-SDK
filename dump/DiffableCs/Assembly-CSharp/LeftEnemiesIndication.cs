@@ -3,7 +3,83 @@
 internal sealed class LeftEnemiesIndication : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 三丗丐丘且丙丙下丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁三丙丈丒东丛丝丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public LeftEnemiesIndication <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丁三丙丈丒东丛丝丌(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 七丁下万丄业丁丙一 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public LeftEnemiesIndication <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 七丁下万丄业丁丙一(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丈丅丝丑丁丞丁丟下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +99,7 @@ internal sealed class LeftEnemiesIndication : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 三丗丐丘且丙丙下丐(int <>1__state) { }
+		public 丈丅丝丑丁丞丁丟下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,123 +117,47 @@ internal sealed class LeftEnemiesIndication : PGBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 世且丛丁丂下七丝丕 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public LeftEnemiesIndication <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世且丛丁丂下七丝丕(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业丁丕东丈丏丞丘丕 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public LeftEnemiesIndication <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 业丁丕东丈丏丞丘丕(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private Coroutine 不丙丙丏七丏丅且丈; //Field offset: 0x50
-	private Coroutine 丕不丈且万丑丈东丝; //Field offset: 0x58
-	private Coroutine 且与丅丂业丟丗丅丒; //Field offset: 0x60
-	private List<WorldPosIndicationItem> 七且丏丐三丝且丝万; //Field offset: 0x68
-	private List<Boolean> 丏丘丄东下丟专丄丂; //Field offset: 0x70
-	private AudioSource 业丗东丂丁丂丙一丂; //Field offset: 0x78
-	private bool 丅与世丗东丝丑丛丕; //Field offset: 0x80
-	private float 丗丞丞丟丘万丞丏万; //Field offset: 0x84
-	private float 世丂丘丛丒丑且七丌; //Field offset: 0x88
+	private Coroutine 一三三丈丛业丆丆丄; //Field offset: 0x50
+	private Coroutine 且一丄丏丟丈丐丆下; //Field offset: 0x58
+	private Coroutine 三专下丅丑丞丘丘丂; //Field offset: 0x60
+	private List<WorldPosIndicationItem> 丁丕丑万丈世丗七丂; //Field offset: 0x68
+	private List<Boolean> 丘丒丝业丑与且不丌; //Field offset: 0x70
+	private AudioSource 三上丑丐丝丝丝丁丘; //Field offset: 0x78
+	private bool 世丌万丏丌丁三七与; //Field offset: 0x80
+	private float 丅且万丑且丞丈丕业; //Field offset: 0x84
+	private float 丐丏万丅且丒丆七下; //Field offset: 0x88
 
 	public LeftEnemiesIndication() { }
 
 	private void Start() { }
 
-	private void 一丂丁丆不丏一丌丐() { }
+	[IteratorStateMachine(typeof(丈丅丝丑丁丞丁丟下))]
+	private IEnumerator 丁东丙上专丐丁丈东() { }
 
-	internal Texture 七丂东下丏与一丛丁(int 上万万东丆下世丛业) { }
+	private double 丄丕万与七不且业丆() { }
 
-	private double 丄丘丑丕与丏丆与丅() { }
+	private void 万丄与丟下且上丑丟() { }
 
-	[IteratorStateMachine(typeof(三丗丐丘且丙丙下丐))]
-	private IEnumerator 万丌丅丕丌七丄丒丐() { }
+	private void 下一丛业上丘与上与() { }
 
-	private void 丏业且专专一丆丅丗() { }
+	private void 下世丞丗丑丏丐丆万() { }
 
-	private void 丐不不丐东世丐丒丘() { }
+	private void 丑丙一丞且一丐专丒() { }
 
-	private void 丐丘东丄丐丐且专丙() { }
+	private void 世上丁丕丁丑不丗与() { }
 
-	private void 丒丆丐三上丘一与丗() { }
+	private void 丘专丛丆丞业丒世丒() { }
 
-	[IteratorStateMachine(typeof(业丁丕东丈丏丞丘丕))]
-	private IEnumerator 专世丗东丒一丁万丑() { }
+	private double 业丅丟丟专丂丕丆丂() { }
 
-	private double 丕东丅丐丄丘丁不丘() { }
+	[IteratorStateMachine(typeof(丁三丙丈丒东丛丝丌))]
+	private IEnumerator 业下丗上丑丌业丌丕() { }
 
-	[IteratorStateMachine(typeof(世且丛丁丂下七丝丕))]
-	private IEnumerator 世丄七丅丕丝一丅丞() { }
+	internal Texture 业丗东丄万世丂上业(int 丕丙丆丁与三万东万) { }
 
-	private void 世世不丝丅丌丈一一() { }
+	private void 丝丁丈下丆专丟万丅() { }
 
-	private void 丛丌丂世丏丘丈丒丅() { }
+	[IteratorStateMachine(typeof(七丁下万丄业丁丙一))]
+	private IEnumerator 丞丛丛丒下丒一丈三() { }
 
 }

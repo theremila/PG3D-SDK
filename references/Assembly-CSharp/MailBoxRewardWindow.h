@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_a59da20067ef6b10fb4d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MailBoxRewardWindow.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {""sv, "class"sv, "MailBoxRewardWindow"sv, "internal sealed class MailBoxRewardWindow : BannerWindow, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "MailBoxRewardWindow"sv, "internal sealed class MailBoxRewardWindow : BannerWindow, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"MailBoxRewardWindow"sv, "field"sv, "GetRewardButton"sv, "internal ButtonHandler GetRewardButton; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
-    {"MailBoxRewardWindow"sv, "field"sv, "上丘东丅丆丒与下丐"sv, "private 且丕丘丟丄丑丈东丑 上丘东丅丆丒与下丐; //Field offset: 0x1A8"sv, ""sv, 7, 424},
+    {"MailBoxRewardWindow"sv, "field"sv, "丑七三丑丘丄万业丕"sv, "private 丙且丄丞丑丗东丏丑 丑七三丑丘丄万业丕; //Field offset: 0x1A8"sv, ""sv, 7, 424},
     {"MailBoxRewardWindow"sv, "field"sv, "GetRewardText"sv, "private UILabel GetRewardText; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 9, 432},
     {"MailBoxRewardWindow"sv, "field"sv, "SpriteGem"sv, "private GameObject SpriteGem; //Field offset: 0x1B8"sv, "[SerializeField]"sv, 11, 440},
     {"MailBoxRewardWindow"sv, "field"sv, "SpriteCoin"sv, "private GameObject SpriteCoin; //Field offset: 0x1C0"sv, "[SerializeField]"sv, 13, 448},
@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"MailBoxRewardWindow"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 25, -1},
     {"MailBoxRewardWindow"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 27, -1},
     {"MailBoxRewardWindow"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 29, -1},
-    {"MailBoxRewardWindow"sv, "method"sv, "丌丅丑世丝丞上丆丛"sv, "internal void 丌丅丑世丝丞上丆丛(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 31, -1},
+    {"MailBoxRewardWindow"sv, "method"sv, "丑三上丘丞丑与下丗"sv, "internal void 丑三上丘丞丑与下丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 31, -1},
 }};
 }

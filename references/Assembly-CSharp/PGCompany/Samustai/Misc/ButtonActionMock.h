@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/Misc/ButtonActionMock.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "ButtonActionMock"sv, "public class ButtonActionMock : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Samustai.Misc.ButtonActionMock"sv, "field"sv, "action"sv, "private 三丕丏丌丐丈丅专上 action; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
+    {"PGCompany.Samustai.Misc.ButtonActionMock"sv, "field"sv, "action"sv, "private 丌丅丈万丅丑三丛丘 action; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.Samustai.Misc.ButtonActionMock"sv, "field"sv, "target"sv, "private UIButton target; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.Samustai.Misc.ButtonActionMock"sv, "method"sv, "ButtonActionMock"sv, "public ButtonActionMock() { }"sv, ""sv, 10, -1},
     {"PGCompany.Samustai.Misc.ButtonActionMock"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"PGCompany.Samustai.Misc.ButtonActionMock"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"PGCompany.Samustai.Misc.ButtonActionMock"sv, "method"sv, "三丅上上一丟丕丙丘"sv, "private void 三丅上上一丟丕丙丘(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }"sv, ""sv, 16, -1},
+    {"PGCompany.Samustai.Misc.ButtonActionMock"sv, "method"sv, "丘丙丌专丒丝丛业上"sv, "private void 丘丙丌专丒丝丛业上(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }"sv, ""sv, 16, -1},
 }};
 }

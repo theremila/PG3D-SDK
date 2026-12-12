@@ -7,6 +7,6 @@ public class LeprechauntAnimatorStateBehaviour : StateMachineBehaviour
 
 	public LeprechauntAnimatorStateBehaviour() { }
 
-	public virtual void OnStateExit(Animator 东上丏丗上丗丄丙业, AnimatorStateInfo 丝不丒万丘丅丟下三, int 三丆丒丗东丏上不且) { }
+	public virtual void OnStateExit(Animator 丟一且世丆丕世丟丙, AnimatorStateInfo 丗不丅丑三七丏丅丂, int 丘丁不东丐世世上丁) { }
 
 }

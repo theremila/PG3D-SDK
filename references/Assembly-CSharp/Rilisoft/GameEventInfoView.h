@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventInfoView.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventInfoView"sv, "public class GameEventInfoView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.GameEventInfoView"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.GameEventInfoView"sv, "field"sv, "东丄与三东丙三丘一"sv, "private 丘丌丑专七专七世丈 东丄与三东丙三丘一; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"Rilisoft.GameEventInfoView"sv, "field"sv, "丕丝丂丐不丏丐丐丙"sv, "private Action 丕丝丂丐不丏丐丐丙; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 8, 48},
-    {"Rilisoft.GameEventInfoView"sv, "event"sv, "丕丝丂丐不丏丐丐丙"sv, "public event Action 丕丝丂丐不丏丐丐丙"sv, ""sv, 10, -1},
-    {"Rilisoft.GameEventInfoView.丕丝丂丐不丏丐丐丙"sv, "accessor"sv, "add"sv, "add { } //Length: 158"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"Rilisoft.GameEventInfoView.丕丝丂丐不丏丐丐丙"sv, "accessor"sv, "remove"sv, "remove { } //Length: 158"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"Rilisoft.GameEventInfoView"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.GameEventInfoView"sv, "field"sv, "一丂丆上七专丂三下"sv, "private 丝丒七不丟丄丕下丄 一丂丆上七专丂三下; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.GameEventInfoView"sv, "field"sv, "下丟万丄丗丂丐东丙"sv, "private Action 下丟万丄丗丂丐东丙; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 8, 48},
+    {"Rilisoft.GameEventInfoView"sv, "event"sv, "下丟万丄丗丂丐东丙"sv, "public event Action 下丟万丄丗丂丐东丙"sv, ""sv, 10, -1},
+    {"Rilisoft.GameEventInfoView.下丟万丄丗丂丐东丙"sv, "accessor"sv, "add"sv, "add { } //Length: 158"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Rilisoft.GameEventInfoView.下丟万丄丗丂丐东丙"sv, "accessor"sv, "remove"sv, "remove { } //Length: 158"sv, "[CompilerGenerated]"sv, 15, -1},
     {"Rilisoft.GameEventInfoView"sv, "method"sv, "GameEventInfoView"sv, "public GameEventInfoView() { }"sv, ""sv, 18, -1},
-    {"Rilisoft.GameEventInfoView"sv, "method"sv, "add_OnCloseRequest"sv, "public void add_OnCloseRequest(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"Rilisoft.GameEventInfoView"sv, "method"sv, "add_OnCloseRequest"sv, "public void add_OnCloseRequest(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
     {"Rilisoft.GameEventInfoView"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 23, -1},
     {"Rilisoft.GameEventInfoView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 25, -1},
     {"Rilisoft.GameEventInfoView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 27, -1},
-    {"Rilisoft.GameEventInfoView"sv, "method"sv, "remove_OnCloseRequest"sv, "public void remove_OnCloseRequest(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 30, -1},
-    {"Rilisoft.GameEventInfoView"sv, "method"sv, "Show"sv, "public void Show(丘丌丑专七专七世丈 丘下丘丘一上丌且丕) { }"sv, ""sv, 32, -1},
+    {"Rilisoft.GameEventInfoView"sv, "method"sv, "remove_OnCloseRequest"sv, "public void remove_OnCloseRequest(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 30, -1},
+    {"Rilisoft.GameEventInfoView"sv, "method"sv, "Show"sv, "public void Show(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }"sv, ""sv, 32, -1},
 }};
 }

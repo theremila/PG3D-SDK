@@ -22,11 +22,11 @@ internal sealed class CompetitionPlayerCell : PGBehaviour
 	private GameObject _defaultContainer; //Field offset: 0x90
 	[SerializeField]
 	private GameObject _myPlayerContainer; //Field offset: 0x98
-	internal bool 七专不丗丏丝丑不万; //Field offset: 0xA0
+	internal bool 业万万丟三专世专上; //Field offset: 0xA0
 	[CompilerGenerated]
-	private string <丝万丆丂丅丙七丆丒>k__BackingField; //Field offset: 0xA8
+	private string <丞丗下丏丈不丑丁丏>k__BackingField; //Field offset: 0xA8
 
-	internal string 丅东丟万丛丕一丄与
+	internal string 丂不丅与丒三丐业丒
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -36,18 +36,18 @@ internal sealed class CompetitionPlayerCell : PGBehaviour
 
 	public CompetitionPlayerCell() { }
 
-	internal int 万上丟丙丌丈丄丗丂() { }
+	private void 一业丈三丏一丏丆与(int 下丁专七丏东不世世) { }
+
+	internal void 一丞丄丑丗丑业丐且(string 万丏不丂丅一丌丄丆) { }
 
 	[CompilerGenerated]
-	internal string 三专丟丝丝上丞丂丏() { }
+	internal string 丈丘东七与专丂丗业() { }
+
+	internal int 专丝不丘丆丟丝丆下() { }
+
+	internal void 世丅专与且万丌丗七(int 下丁专七丏东不世世, string 三丄丛丛丌丂三丂丏, string 万丏不丂丅一丌丄丆, int 丄与三丟丙丄三丝丕) { }
 
 	[CompilerGenerated]
-	private void 不丄专丅丌三丐不且(string 丞丟丟上七丗不下丐) { }
-
-	private void 且丈丕业丙东上专丂(int 三三三丛丒丂丙丟丒) { }
-
-	internal void 丙一丈丞上万丑业丝(int 三三三丛丒丂丙丟丒, string 丟丝万丏丟丑丈丗业, string 丌丗丝丝丒丁一丁丁, int 丆丂丂七与丂专丈专) { }
-
-	internal void 丛下丆丅丅丅丅丂丈(string 丌丗丝丝丒丁一丁丁) { }
+	private void 丟专丛三丙丗三丛且(string 丞丟丙丅下万丒丙七) { }
 
 }

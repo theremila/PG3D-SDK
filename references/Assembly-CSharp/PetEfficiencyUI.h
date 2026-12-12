@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PetEfficiencyUI"sv, "field"sv, "propertyUI"sv, "private PropertyUI propertyUI; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PetEfficiencyUI"sv, "field"sv, "colorRessicers"sv, "private List<UIWidget> colorRessicers; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PetEfficiencyUI"sv, "method"sv, "PetEfficiencyUI"sv, "public PetEfficiencyUI() { }"sv, ""sv, 12, -1},
-    {"PetEfficiencyUI"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(业丆一不上丏丌丞丈 不三东世七丑不丆东) { }"sv, ""sv, 14, -1},
+    {"PetEfficiencyUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丂丕丌丞丏一专丂上 下丗丂不三丏不丗丄) { }"sv, ""sv, 14, -1},
 }};
 }

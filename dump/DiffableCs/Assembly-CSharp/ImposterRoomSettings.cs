@@ -8,9 +8,9 @@ public class ImposterRoomSettings : MonoBehaviour
 	public ButtonHandler startButton; //Field offset: 0x38
 	public string KeyRoom; //Field offset: 0x40
 	public string KeyPassword; //Field offset: 0x48
-	private bool 丟丛东且丑丒上不丈; //Field offset: 0x50
-	private bool 不丆下丏三专丁三专; //Field offset: 0x51
-	private string 一下丟丝丂下上丐丞; //Field offset: 0x58
+	private bool 下丙七世下不丂丌丗; //Field offset: 0x50
+	private bool 丅丌丛丞东丈不丅专; //Field offset: 0x51
+	private string 专丝丆丁丈不丁丝三; //Field offset: 0x58
 
 	public ImposterRoomSettings() { }
 
@@ -22,6 +22,6 @@ public class ImposterRoomSettings : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丞上三丞丘业丏七丗(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丝七丒丝丆丆丐丐丒(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

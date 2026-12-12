@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"StorePromotionExtendUIDefault"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 8, -1},
     {"StorePromotionExtendUIDefault"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 10, -1},
     {"StorePromotionExtendUIDefault"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 12, -1},
-    {"StorePromotionExtendUIDefault"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝() { }"sv, ""sv, 14, -1},
+    {"StorePromotionExtendUIDefault"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七() { }"sv, ""sv, 14, -1},
 }};
 }

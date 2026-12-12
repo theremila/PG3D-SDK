@@ -3,26 +3,26 @@
 internal sealed class AdsUniversalView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丅东丕丟丈丁丘丒
+	private sealed class 丏下不与与丝丄丌万
 	{
 		public AdsUniversalView <>4__this; //Field offset: 0x10
 		public EventHandler onEnterWatching; //Field offset: 0x18
 		public EventHandler onExitWatching; //Field offset: 0x20
 		public Action callback; //Field offset: 0x28
-		public EventHandler<丛东丙下丏丂丑丁下> onEnterIdle; //Field offset: 0x30
+		public EventHandler<丒业丌丏丒丌三七丘> onEnterIdle; //Field offset: 0x30
 
-		public 下丅东丕丟丈丁丘丒() { }
+		public 丏下不与与丝丄丌万() { }
 
-		internal void 丆丏丐东东丞世丗丕(object sender, EventArgs e) { }
+		internal void 且丟下丏丝世丏下丗(object sender, EventArgs e) { }
 
-		internal void 丆业世丐丁七丘七丈(object sender, EventArgs e) { }
+		internal void 东丞丕丅七且下丐丏(object sender, 丒业丌丏丒丌三七丘 e) { }
 
-		internal void 丙下不丐三专丄丘丈(object sender, 丛东丙下丏丂丑丁下 e) { }
+		internal void 丝与丂不与与丏丑丏(object sender, EventArgs e) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<String> 丛一东丂丁丘七丅与; //Field offset: 0x0
+	private static Action<String> 丒丛世一丂上下东与; //Field offset: 0x0
 	[SerializeField]
 	private GameObject state_Watch; //Field offset: 0x50
 	[SerializeField]
@@ -37,12 +37,12 @@ internal sealed class AdsUniversalView : PGBehaviour
 	private List<WidgetLayout> widgetLayouts; //Field offset: 0x78
 	[SerializeField]
 	private Transform _rewardedVideoParent; //Field offset: 0x80
-	private string 万丏丛丑丒丌业世丝; //Field offset: 0x88
-	private Action 三丐东丙丛丐丙万且; //Field offset: 0x90
-	private ReusableRewardedVideo 世上丆万丕丝且万丌; //Field offset: 0x98
-	private bool 丁丙三丁丑三七丆且; //Field offset: 0xA0
+	private string 丕三丑一丄丅丆专丈; //Field offset: 0x88
+	private Action 上丂下丈上丂丗丞与; //Field offset: 0x90
+	private ReusableRewardedVideo 一丛专不丐丘专上丄; //Field offset: 0x98
+	private bool 丌丒丟丛丑三丞丐丂; //Field offset: 0xA0
 
-	internal static event Action<String> 丛一东丂丁丘七丅与
+	internal static event Action<String> 丒丛世一丂上下东与
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -50,7 +50,7 @@ internal sealed class AdsUniversalView : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal ReusableRewardedVideo 丑不上丅丑丆一不三
+	internal ReusableRewardedVideo 丙丆上丝东丙丕丆东
 	{
 		internal get { } //Length: 441
 	}
@@ -65,27 +65,27 @@ internal sealed class AdsUniversalView : PGBehaviour
 
 	private void Update() { }
 
-	private void 七丕丏丁不丙业丙丛(丕专丑丞不世丑丟丕 丕不丁丂丌丘丐丗丈) { }
-
-	private void 三丄丕丟丕三业丞丝() { }
-
-	private bool 不丞丘丘丞丐丁丐且(DateTime 丅世丕丛丝不且丒丝, Action 丑一丁丒丈丂丕丛丘) { }
+	private bool 丁与业业丄不丑丙丞(DateTime 世且七与丗丆不与且, Action 东七下丆且丗东丏丞) { }
 
 	[CompilerGenerated]
-	internal static void 专丏丆丗丗丘专丑丑(Action<String> 丞丟丟上七丗不下丐) { }
+	internal static void 丆万不丝一三丁丞丆(Action<String> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丘下不丝专丅业丕丞(Action<String> 丞丟丟上七丗不下丐) { }
+	private void 丆丞丅丈三东东下丅() { }
 
-	internal void 丙一丈丞上万丑业丝(Transform 业丅一丝不世专丟丙, string 与专丛业上丕丄丛丑, Action 丑一丁丒丈丂丕丛丘) { }
+	private void 丈且丁专丝丑丝东丄(丑业丅丙丟丘丄东七 一丌丒丂丆丗三丂专) { }
 
-	internal void 丙一丈丞上万丑业丝(ReusableRewardedVideo 下丂丟丝上丘业丛丞, string 与专丛业上丕丄丛丑, Action 丑一丁丒丈丂丕丛丘) { }
-
-	internal void 丙一丈丞上万丑业丝(string 与专丛业上丕丄丛丑, Action 丑一丁丒丈丂丕丛丘) { }
-
-	internal ReusableRewardedVideo 业世七下丄三丑专丒() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 	[CompilerGenerated]
-	private void 丝且万丘丞丒丘丈且() { }
+	internal static void 且上丙上丐丞丌不丝(Action<String> 丞丟丙丅下万丒丙七) { }
+
+	internal void 世丅专与且万丌丗七(Transform 丑世下丟不丟业丌三, string 丐丏丅下下专丑丅丝, Action 东七下丆且丗东丏丞) { }
+
+	internal void 世丅专与且万丌丗七(ReusableRewardedVideo 世丏丄丞丗下不一东, string 丐丏丅下下专丑丅丝, Action 东七下丆且丗东丏丞) { }
+
+	internal void 世丅专与且万丌丗七(string 丐丏丅下下专丑丅丝, Action 东七下丆且丗东丏丞) { }
+
+	internal ReusableRewardedVideo 丛且七丄丛丞丝丌丐() { }
 
 }

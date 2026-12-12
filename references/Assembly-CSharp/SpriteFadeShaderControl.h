@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SpriteFadeShaderControl.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "SpriteFadeShaderControl"sv, "public class SpriteFadeShaderControl : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"SpriteFadeShaderControl"sv, "field"sv, "丁丛丅下七三丑丂丞"sv, "private UI2DSprite 丁丛丅下七三丑丂丞; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"SpriteFadeShaderControl"sv, "field"sv, "专下丌与丆丞丛世丗"sv, "private UI2DSprite 专下丌与丆丞丛世丗; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"SpriteFadeShaderControl"sv, "field"sv, "controlCurve"sv, "public AnimationCurve controlCurve; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"SpriteFadeShaderControl"sv, "method"sv, "SpriteFadeShaderControl"sv, "public SpriteFadeShaderControl() { }"sv, ""sv, 9, -1},
     {"SpriteFadeShaderControl"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},

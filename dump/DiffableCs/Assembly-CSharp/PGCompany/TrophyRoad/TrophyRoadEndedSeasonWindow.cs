@@ -3,7 +3,7 @@ namespace PGCompany.TrophyRoad;
 internal sealed class TrophyRoadEndedSeasonWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 专业专上万世丏丂丘; //Field offset: 0x50
+	private Action 丝世丑丝不丝且一丏; //Field offset: 0x50
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x58
 	[SerializeField]
@@ -14,10 +14,10 @@ internal sealed class TrophyRoadEndedSeasonWindow : PGBehaviour
 	private GameObject _rewardContainer; //Field offset: 0x70
 	[SerializeField]
 	private InventoryItemView _rewardItemView; //Field offset: 0x78
-	private List<TrophyRoadSlotCell> 丟丞丐丞七丙丗丘专; //Field offset: 0x80
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x88
+	private List<TrophyRoadSlotCell> 不丗丅丛丐丞丒丕丐; //Field offset: 0x80
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x88
 
-	internal event Action 专业专上万世丏丂丘
+	internal event Action 丝世丑丝不丝且一丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -29,24 +29,24 @@ internal sealed class TrophyRoadEndedSeasonWindow : PGBehaviour
 
 	public void U_Hide() { }
 
-	[CompilerGenerated]
-	internal void 丂丝丟七丄丅丂丐丙(Action 丞丟丟上七丗不下丐) { }
+	private void 一丙丌丝丝丕丈丏不() { }
+
+	internal bool 丁不七且丞世一三与() { }
+
+	internal void 丂三丁丗丘丛与下丁(Action 丈且丛丅丕下不万丅 = null) { }
+
+	private void 丅三丏丂且丘丒丁丘() { }
 
 	[CompilerGenerated]
-	internal void 丆丂丙丌七丆丙丟丄(Action 丞丟丟上七丗不下丐) { }
+	internal void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
 
-	internal bool 万世业下丑世下业东() { }
+	[CompilerGenerated]
+	internal void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 上丒东与丂丗专且七(int 且丌丑丟丟一世不丙) { }
+	private void 业丂丗丙丕丘丑世万() { }
 
-	internal void 上业万丘丆业丑丝丝(Action 不专丆丘七丕丈丆万 = null) { }
+	private void 丛丙下丅丁丕不丘丘(List<七一丑丂丒上丑丅上> 丅丕三丒专丁丈丒万) { }
 
-	private void 丌丂丌且东且丌丙丛() { }
-
-	private void 丑且丂丆万世世丄丅() { }
-
-	private void 丛丙丗丟丟丏与世丁(List<丂丝丞与丏丆且且丗> 与丄上丁丅丗丛丟三) { }
-
-	private void 丞不丏丂下七丌丕上() { }
+	private void 丝丅与下与丏丝丏不(int 丗丟世下不不丂丄丁) { }
 
 }

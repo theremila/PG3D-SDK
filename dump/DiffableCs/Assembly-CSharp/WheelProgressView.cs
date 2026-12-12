@@ -6,47 +6,36 @@ internal sealed class WheelProgressView : BaseProgressView
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<七世丒丂不万上丅东, Boolean> <>9__47_0; //Field offset: 0x8
+		public static Func<与丙丐丄丟万丏专东, Boolean> <>9__47_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 与丆丑丌万丌丛三丞(七世丒丂不万上丅东 x) { }
+		internal bool 下丂三丕丙业丕丅丆(与丙丐丄丟万丏专东 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁丆世丐丛下丝丝丌
-	{
-		public 七世丒丂不万上丅东 cell; //Field offset: 0x10
-
-		public 丁丆世丐丛下丝丝丌() { }
-
-		internal bool 业丟丂专丕丐丝丒丆(BaseProgressCellView x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丏丐丅业上丛上丅丝
+	private sealed class 一上一丏丒丗丏丈丘
 	{
 		public WheelProgressView <>4__this; //Field offset: 0x10
 		public WheelProgressCellView resultCell; //Field offset: 0x18
 
-		public 丏丐丅业上丛上丅丝() { }
+		public 一上一丏丒丗丏丈丘() { }
 
-		internal void 丅不丙不丈丅三丞专() { }
+		internal void 一丅丙一丈下世万丄() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丄丒丏丂丁专丝丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丝丁上丗丄七丕丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 丂丒丞丙三世丑且业 spinResultData; //Field offset: 0x20
+		public 丟丄丅上业丟不不丄 spinResultData; //Field offset: 0x20
 		public WheelProgressView <>4__this; //Field offset: 0x38
-		private 七上丅东丝且丁丂丛 <serverRoll>5__2; //Field offset: 0x40
+		private 且与七丙万不丌与丝 <serverRoll>5__2; //Field offset: 0x40
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -61,7 +50,7 @@ internal sealed class WheelProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 丟丄丒丏丂丁专丝丒(int <>1__state) { }
+		public 七丝丁上丗丄七丕丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -76,6 +65,17 @@ internal sealed class WheelProgressView : BaseProgressView
 
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞三不世丒万丟丐丐
+	{
+		public 与丙丐丄丟万丏专东 cell; //Field offset: 0x10
+
+		public 丞三不世丒万丟丐丐() { }
+
+		internal bool 丅丒专且丗七丙丆业(BaseProgressCellView x) { }
 
 	}
 
@@ -121,44 +121,44 @@ internal sealed class WheelProgressView : BaseProgressView
 	private UILabel totalCellsCount; //Field offset: 0x1B8
 	[SerializeField]
 	private string cellViewNameCustom; //Field offset: 0x1C0
-	protected IDisposable 丁丌业丌万丌丗丗丑; //Field offset: 0x1C8
-	private ReusableRewardedVideo 世上丆万丕丝且万丌; //Field offset: 0x1D0
-	private 与丁丛丈不七一东世 不丐三万上与丛东丛; //Field offset: 0x1D8
-	private List<WheelProgressCellView> 丛丗丁专丏与上世丒; //Field offset: 0x1E0
+	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x1C8
+	private ReusableRewardedVideo 一丛专不丐丘专上丄; //Field offset: 0x1D0
+	private 丈丌三丏丂上丟东丒 丞丕一丞丕丝丐丕上; //Field offset: 0x1D8
+	private List<WheelProgressCellView> 一丁丕东丒上丆不万; //Field offset: 0x1E0
 	[CompilerGenerated]
-	private bool <丌丆丛与丗与丕丑万>k__BackingField; //Field offset: 0x1E8
-	private Coroutine 丅业丅一东七丙丙且; //Field offset: 0x1F0
-	private bool 业业业丂丘上丑与不; //Field offset: 0x1F8
-	private bool 丁丄丑万东丗不万丐; //Field offset: 0x1F9
-	private WheelProgressCellView 丆下丝丛一丂三丛不; //Field offset: 0x200
-	private 七上丅东丝且丁丂丛 丝世丙丈且丕丂下丕; //Field offset: 0x208
+	private bool <业丛一专三丅丕丆世>k__BackingField; //Field offset: 0x1E8
+	private Coroutine 丕丒一丆且丄丄丕丗; //Field offset: 0x1F0
+	private bool 专丅丟丄业与丐东业; //Field offset: 0x1F8
+	private bool 东不丒丕丑丌丂丌丏; //Field offset: 0x1F9
+	private WheelProgressCellView 万专丞丙一丑与丗上; //Field offset: 0x200
+	private 且与七丙万不丌与丝 丟丌三丞丞丙专丄且; //Field offset: 0x208
 
-	internal bool 丌丁丕丗七丞丝万丝
+	internal bool 三丂一丌与丑丂丄一
 	{
 		internal get { } //Length: 8
 	}
 
-	internal ReusableRewardedVideo 丑不上丅丑丆一不三
+	internal 丈丌三丏丂上丟东丒 世业丘丞专丞专丘丄
+	{
+		internal get { } //Length: 8
+	}
+
+	internal ReusableRewardedVideo 丙丆上丝东丙丕丆东
 	{
 		internal get { } //Length: 384
 	}
 
-	internal 与丁丛丈不七一东世 丙丐丞丂东业丁丈丂
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 东丟丝一丟与与丌丏
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 丟下丈万专世世东上
+	internal bool 丙且丝丝丘丟丕丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
 		[CompilerGenerated]
 		internal set { } //Length: 7
+	}
+
+	internal bool 丞七丑丑且万东丒七
+	{
+		internal get { } //Length: 8
 	}
 
 	public WheelProgressView() { }
@@ -171,77 +171,77 @@ internal sealed class WheelProgressView : BaseProgressView
 
 	public void U_SpinPaid() { }
 
-	private void 一丑丕世丞丟丞专一() { }
+	private void 一七业丐丌丄三一七(WheelSpinnerBase 万丟丆不丁丆丞且丞) { }
 
-	internal 与丁丛丈不七一东世 丁丗丄丞丑丒万丛丌() { }
+	private void 丁不万丈万上丒丟丆() { }
 
-	[CompilerGenerated]
-	private void 丂上业七丅三不丗万(InventoryItemView 丈丞丗丞丞丂世丆丒) { }
+	internal bool 丂东三丙下丒丙丆丕() { }
 
-	private void 丂丝丌丅丁下丐丐丂() { }
+	internal 丈丌三丏丂上丟东丒 丅丅丏丘与丅万万丑() { }
 
-	private void 七丆世丌万丝丝不丁(丂丒丞丙三世丑且业 丘丅丂丒不且丗七丘) { }
+	protected virtual void 丆丁丙下万丛且丟一() { }
 
-	private void 七丞丘七三丞与世丗() { }
+	private void 丆丒丈东一丆丟丈三() { }
 
-	[CompilerGenerated]
-	internal bool 丄东七业丒下丝丒东() { }
+	private void 丆丒上业丕丂丆三万() { }
 
-	private void 丅一丁丛下丝丈七一() { }
+	private void 万丆丗三丈下丟丗万(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
 
-	internal bool 丆丌丟丘丁万七丌丈() { }
-
-	protected virtual void 丈丛丗业丗丗丁丙丑() { }
-
-	internal virtual void 三丄丕丟丕三业丞丝() { }
-
-	internal bool 上七丁丅丞丙业丙七(WheelProgressCellView 丁万丙丕丘丛且丑丐) { }
+	private void 下丂丕丁丁下不专丏(int 丗丟世下不不丂丄丁, bool 丌丂世东丐七丟丁丐 = false) { }
 
 	[CompilerGenerated]
-	internal void 上专丝世丛丆丌丈业(bool 丞丟丟上七丗不下丐) { }
+	internal void 下丅专丛丈不上丟上(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 下丝丝丌丆丏下丁丘(与丁丛丈不七一东世 丟丁丄丄专丝丐丘丂, 下下丞丆丐丁丐下丄 业七丟丛丏丞专丒丂) { }
+	private void 下上丌丗丄丂丄丁丄() { }
+
+	internal void 丌七丏丄丂丆丝丆丝(WheelSpinnerBase 万丟丆不丁丆丞且丞, IReadOnlyList<WheelProgressCellView> 丈丛东丟业丘丛丗丕) { }
+
+	private void 丌七专丆三上丆丐丛() { }
+
+	private void 丌且下与丒丞万丞丕(WheelSpinnerBase 万丟丆不丁丆丞且丞) { }
+
+	internal void 丏七与丑丐东丞丗丈() { }
+
+	internal static bool 丐丗且丏丈丏丕七东(bool 丟丅万三业三业丁下, bool 丈丁丌丑丛丄丙丛丒, 丈丌三丏丂上丟东丒 丏丙丆丅专七万丅七, 丈丌三丏丂上丟东丒 丛世丞丈七丑且丆东, bool 丘万丂丅不丝丟一丙) { }
+
+	protected virtual void 丐且世万丏世丘一丌() { }
 
 	[CompilerGenerated]
-	private void 不万与丏丆丂业丆世(InventoryItemView 丈丞丗丞丞丂世丆丒) { }
+	private void 丐业丘丈丐东丗世丆(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
 
-	internal bool 不丑世上丟丙丅丒丏() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	private void 丏丆丕与丗丄丞丕且(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, 丏丄上丑丆丏丝丘业 上东丄世丂丁七丈丝) { }
+	internal bool 丒丁业丛丈专丂丏丈() { }
 
-	internal void 丐丄丄上丛丙丏世丌(WheelSpinnerBase 东丘且丟一三丄丁且, IReadOnlyList<WheelProgressCellView> 丐丆七一一七七丒丐) { }
+	private void 专丂丄七丌东丁丘丕() { }
 
-	private void 丑丙丞丅丟丟丕丗丄() { }
+	protected virtual void 专丞丁东与专不丄丏() { }
 
-	protected virtual void 专丛与丝七东丛不一() { }
+	protected virtual void 且与丂世丟丝丅专丝() { }
 
-	private void 丗丄专丌丑且上一不() { }
+	[CompilerGenerated]
+	internal bool 且丛丄万上丙丙丙七() { }
 
-	internal void 且万世丐丝三丒上且() { }
+	private void 丕丗丒丞七业丁万丈() { }
 
-	private void 丕丗丘丈万丒丌专不() { }
+	private void 丕且丕东一丈与东上(丟丄丅上业丟不不丄 东不且丕三丘丄一丛) { }
 
-	private void 世丄世丆丒专丝丛丅(int 且丌丑丟丟一世不丙, bool 东丞丟上上专上丗专 = false) { }
+	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
-	internal static bool 世世丁万上七丏丈丗(bool 下丆丄丄丄三丞丘丏, bool 一丕万且与与丛丞丘, 与丁丛丈不七一东世 丄丛东不三万丟丘万, 与丁丛丈不七一东世 丟丁丄丄专丝丐丘丂, bool 丅与丝万下丗三丅丈) { }
+	private void 世与丞与丘丆与一且() { }
 
-	private void 丘三与不丞世世世万(WheelSpinnerBase 东丘且丟一三丄丁且) { }
+	[IteratorStateMachine(typeof(七丝丁上丗丄七丕丌))]
+	private IEnumerator 丘专不丒丛世一丝丟(丟丄丅上业丟不不丄 东不且丕三丘丄一丛) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	internal bool 业不丛一上业丟东丕(WheelProgressCellView 丝丅上且丂七丝丅上) { }
 
-	protected virtual void 业丁丞上丅丕专三丄() { }
+	internal ReusableRewardedVideo 丛且七丄丛丞丝丌丐() { }
 
-	protected virtual void 业丕丗世与世专与丞() { }
+	private void 丝与丆与不丈丕上丘(丈丌三丏丂上丟东丒 丛世丞丈七丑且丆东, 七业丟丅丘丄丏上丛 丁专七世丈一丐丌丙) { }
 
-	internal ReusableRewardedVideo 业世七下丄三丑专丒() { }
+	private void 丝且不丄下专丅业上() { }
 
-	private void 丛下丒丑一丝丑丈三(WheelSpinnerBase 东丘且丟一三丄丁且) { }
-
-	private void 丛丞东丝丙丈丙丅丞() { }
-
-	private void 丝丁丅七丑丘丆丁丈() { }
-
-	[IteratorStateMachine(typeof(丟丄丒丏丂丁专丝丒))]
-	private IEnumerator 丞丒丈业三丙丞不丑(丂丒丞丙三世丑且业 丘丅丂丒不且丗七丘) { }
+	[CompilerGenerated]
+	private void 丞丑丙一丑七丟三丈(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
 
 }

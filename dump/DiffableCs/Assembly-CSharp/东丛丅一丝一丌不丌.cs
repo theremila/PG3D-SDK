@@ -1,0 +1,32 @@
+//Type is in global namespace
+
+internal sealed class 东丛丅一丝一丌不丌 : 丅丁丝且丁下丘与上
+{
+
+	public virtual int 丑丅丕三上丘东三丄
+	{
+		 get { } //Length: 6
+	}
+
+	protected virtual List<String> 专丅不不丆与丑三丝
+	{
+		 get { } //Length: 304
+	}
+
+	public 东丛丅一丝一丌不丌() { }
+
+	public virtual string 丁丈万且丐丅东丗丕() { }
+
+	public virtual float 丄专三丙东丒下上丘() { }
+
+	public virtual 丟世丕东丆丒丛东七 丅东东与丝丌丆丗不(List<String> 世丗丛丈丏与丏丕丟) { }
+
+	public virtual string 丅丝丆丗丞不丘且三() { }
+
+	public virtual int 丈丒丝且不丄丄丏下() { }
+
+	public virtual string 丕丌东一三三与丂丟() { }
+
+	protected virtual List<String> 丝万丁业专一丝世丝() { }
+
+}

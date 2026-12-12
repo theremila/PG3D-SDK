@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/RewardListIncrementa
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "RewardListIncrementalUI"sv, "internal sealed class RewardListIncrementalUI : PGBehaviour"sv, ""sv, 3, -1},
     {"RewardListIncrementalUI"sv, "field"sv, "itemViewExample"sv, "internal ItemRewardView itemViewExample; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"RewardListIncrementalUI"sv, "field"sv, "三业丛丝丄下丐丘丗"sv, "private MiniPoolMonoBehaviour 三业丛丝丄下丐丘丗; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"RewardListIncrementalUI"sv, "field"sv, "不上七丑丄丕丂丈丕"sv, "private WidgetLayout 不上七丑丄丕丂丈丕; //Field offset: 0x60"sv, ""sv, 8, 96},
-    {"RewardListIncrementalUI"sv, "field"sv, "上丈丕丙上丕丅东丂"sv, "private UIGrid 上丈丕丙上丕丅东丂; //Field offset: 0x68"sv, ""sv, 9, 104},
-    {"RewardListIncrementalUI"sv, "field"sv, "一丐丘丒丆一且不东"sv, "private List<ItemRewardView> 一丐丘丒丆一且不东; //Field offset: 0x70"sv, ""sv, 10, 112},
+    {"RewardListIncrementalUI"sv, "field"sv, "东丞丛且丈丈丆丅七"sv, "private MiniPoolMonoBehaviour 东丞丛且丈丈丆丅七; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"RewardListIncrementalUI"sv, "field"sv, "与丁丗丗丆丕丂丞丗"sv, "private WidgetLayout 与丁丗丗丆丕丂丞丗; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"RewardListIncrementalUI"sv, "field"sv, "上丐丄丞丏七且丂丈"sv, "private UIGrid 上丐丄丞丏七且丂丈; //Field offset: 0x68"sv, ""sv, 9, 104},
+    {"RewardListIncrementalUI"sv, "field"sv, "丞丌丑不丕丐丆与业"sv, "private List<ItemRewardView> 丞丌丑不丕丐丆与业; //Field offset: 0x70"sv, ""sv, 10, 112},
     {"RewardListIncrementalUI"sv, "method"sv, "RewardListIncrementalUI"sv, "public RewardListIncrementalUI() { }"sv, ""sv, 12, -1},
-    {"RewardListIncrementalUI"sv, "method"sv, "丕东丞三丗丄丌丅专"sv, "internal void 丕东丞三丗丄丌丅专(丁丁专丙丐东与丛丅 丗丞丟业丑丗上丞丛) { }"sv, ""sv, 14, -1},
-    {"RewardListIncrementalUI"sv, "method"sv, "丙丅丌丈丌丘东丟三"sv, "internal void 丙丅丌丈丌丘东丟三() { }"sv, ""sv, 16, -1},
-    {"RewardListIncrementalUI"sv, "method"sv, "东不丞东丂不丄不丕"sv, "private void 东不丞东丂不丄不丕() { }"sv, ""sv, 18, -1},
+    {"RewardListIncrementalUI"sv, "method"sv, "上与丒丐丛下与丄丐"sv, "internal void 上与丒丐丛下与丄丐() { }"sv, ""sv, 14, -1},
+    {"RewardListIncrementalUI"sv, "method"sv, "世丈丟万丗丂丁世丒"sv, "internal void 世丈丟万丗丂丁世丒(不丟丄三丞丑丛丏丘 丗下一东丒丟丙七东) { }"sv, ""sv, 16, -1},
+    {"RewardListIncrementalUI"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 18, -1},
 }};
 }

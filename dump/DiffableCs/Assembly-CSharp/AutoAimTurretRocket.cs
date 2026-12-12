@@ -7,6 +7,6 @@ internal sealed class AutoAimTurretRocket : BaseMovementTurretRocket
 
 	private void Awake() { }
 
-	protected virtual void 丆且丝丗丕丏丑丆丘() { }
+	protected virtual void 丐丟丞丅丂丞丅业丒() { }
 
 }

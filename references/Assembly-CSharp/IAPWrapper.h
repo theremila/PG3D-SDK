@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"IAPWrapper"sv, "method"sv, "PurchaseConsumable"sv, "public static void PurchaseConsumable() { }"sv, ""sv, 8, -1},
     {"IAPWrapper"sv, "method"sv, "PurchaseNonConsumable"sv, "public static void PurchaseNonConsumable() { }"sv, ""sv, 10, -1},
     {"IAPWrapper"sv, "method"sv, "PurchaseSubscription"sv, "public static void PurchaseSubscription() { }"sv, ""sv, 12, -1},
-    {"IAPWrapper"sv, "method"sv, "与丝丈三不丑与上丅"sv, "private static void 与丝丈三不丑与上丅() { }"sv, ""sv, 14, -1},
-    {"IAPWrapper"sv, "method"sv, "且丆丟丄丐丘且不丁"sv, "private static void 且丆丟丄丐丘且不丁() { }"sv, ""sv, 16, -1},
-    {"IAPWrapper"sv, "method"sv, "丛三七业且丟一万丝"sv, "private static void 丛三七业且丟一万丝() { }"sv, ""sv, 18, -1},
+    {"IAPWrapper"sv, "method"sv, "三下世丒丐与丞不上"sv, "private static void 三下世丒丐与丞不上() { }"sv, ""sv, 14, -1},
+    {"IAPWrapper"sv, "method"sv, "丙丆不七丅丘丞上丐"sv, "private static void 丙丆不七丅丘丞上丐() { }"sv, ""sv, 16, -1},
+    {"IAPWrapper"sv, "method"sv, "丞丐丙东丁丐丐丟丑"sv, "private static void 丞丐丙东丁丐丐丟丑() { }"sv, ""sv, 18, -1},
 }};
 }

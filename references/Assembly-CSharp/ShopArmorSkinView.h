@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/ShopArmorSkinView.cs
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ShopArmorSkinView"sv, "public class ShopArmorSkinView : ShopItemSkinView"sv, ""sv, 3, -1},
     {"ShopArmorSkinView"sv, "field"sv, "_skinItemTexture"sv, "private UITextureMasked _skinItemTexture; //Field offset: 0x100"sv, "[SerializeField]"sv, 6, 256},
-    {"ShopArmorSkinView"sv, "property"sv, "丟三丙业一丒丛且丗"sv, "private 丟三丙业一丒丛且丗 丟三丙业一丒丛且丗"sv, ""sv, 8, -1},
-    {"ShopArmorSkinView.丟三丙业一丒丛且丗"sv, "accessor"sv, "get"sv, "private get { } //Length: 71"sv, ""sv, 10, -1},
+    {"ShopArmorSkinView"sv, "property"sv, "东三丟丌丄三丂丛丂"sv, "private 东三丟丌丄三丂丛丂 东三丟丌丄三丂丛丂"sv, ""sv, 8, -1},
+    {"ShopArmorSkinView.东三丟丌丄三丂丛丂"sv, "accessor"sv, "get"sv, "private get { } //Length: 71"sv, ""sv, 10, -1},
     {"ShopArmorSkinView"sv, "method"sv, "ShopArmorSkinView"sv, "public ShopArmorSkinView() { }"sv, ""sv, 13, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "丅丑一丂丂三丄丄丝"sv, "private 丟三丙业一丒丛且丗 丅丑一丂丂三丄丄丝() { }"sv, ""sv, 15, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "丌丘丈丑七东丘丂丒"sv, "protected virtual void 丌丘丈丑七东丘丂丒(GameObject 丄世丘东丄一且丙丘) { }"sv, ""sv, 17, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "丑丁专丞下世七万与"sv, "protected virtual bool 丑丁专丞下世七万与() { }"sv, ""sv, 19, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "业丁丗一世丆丘上丅"sv, "internal virtual 七丈丂专丐丒丄专东 业丁丗一世丆丘上丅() { }"sv, ""sv, 21, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "业业七丕丝丞七丕丏"sv, "internal virtual bool 业业七丕丝丞七丕丏(丆东丛万七一丗与七 丌丅上业丕丄丛丌不) { }"sv, ""sv, 23, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "丑丂下七丄丛丂三丄"sv, "protected virtual void 丑丂下七丄丛丂三丄(GameObject 丝丈丞与丛丆丄七三) { }"sv, ""sv, 15, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "丒丑丁上与专且东丏"sv, "private 东三丟丌丄三丂丛丂 丒丑丁上与专且东丏() { }"sv, ""sv, 17, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "专丌万丗丂万丘一专"sv, "internal virtual 丘丒七万丁丅下且丆 专丌万丗丂万丘一专() { }"sv, ""sv, 19, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "世丒世丒专且丄世丕"sv, "internal virtual bool 世丒世丒专且丄世丕(丟七世丄一世一丘上 丆丒丅世上丂丒丘丘) { }"sv, ""sv, 21, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "丙世下丝与丒东丘丗"sv, "protected virtual bool 丙世下丝与丒东丘丗() { }"sv, ""sv, 23, -1},
 }};
 }

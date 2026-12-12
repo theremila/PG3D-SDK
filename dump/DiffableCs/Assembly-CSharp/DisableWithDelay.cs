@@ -3,7 +3,7 @@
 internal class DisableWithDelay : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丙东不下丘不丙业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘业丐世丆丘一丗世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class DisableWithDelay : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丙东不下丘不丙业(int <>1__state) { }
+		public 丘业丐世丆丘一丗世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,13 +41,13 @@ internal class DisableWithDelay : MonoBehaviour
 
 	}
 
-	private Coroutine 丁丗丘丒万丕且不三; //Field offset: 0x20
+	private Coroutine 业丅世万丗万丏丁丁; //Field offset: 0x20
 
 	public DisableWithDelay() { }
 
-	internal void 丁丐世七一丞丏丅丏(float 丄专丄世与与丆丏丙) { }
+	[IteratorStateMachine(typeof(丘业丐世丆丘一丗世))]
+	private IEnumerator 专丐丛丝专一丂下上(float 丘丗丙上且三丒丏丛) { }
 
-	[IteratorStateMachine(typeof(万丙东不下丘不丙业))]
-	private IEnumerator 丂不丄且丟丈丞丞丌(float 丄专丄世与与丆丏丙) { }
+	internal void 世丏丏七丒丘丄东丏(float 丘丗丙上且三丒丏丛) { }
 
 }

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "AnimatorAnimation"sv, "internal sealed class AnimatorAnimation : PGBehaviour"sv, ""sv, 3, -1},
     {"AnimatorAnimation"sv, "field"sv, "animator"sv, "private Animator animator; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"AnimatorAnimation"sv, "method"sv, "AnimatorAnimation"sv, "public AnimatorAnimation() { }"sv, ""sv, 8, -1},
-    {"AnimatorAnimation"sv, "method"sv, "与专丅专一东丌业三"sv, "internal void 与专丅专一东丌业三() { }"sv, ""sv, 10, -1},
-    {"AnimatorAnimation"sv, "method"sv, "且一丒七丘丁一丞丁"sv, "internal void 且一丒七丘丁一丞丁() { }"sv, ""sv, 12, -1},
-    {"AnimatorAnimation"sv, "method"sv, "世一丈丒丟丗丆丏一"sv, "internal void 世一丈丒丟丗丆丏一() { }"sv, ""sv, 14, -1},
+    {"AnimatorAnimation"sv, "method"sv, "一下丛丙丝上三丁与"sv, "internal void 一下丛丙丝上三丁与() { }"sv, ""sv, 10, -1},
+    {"AnimatorAnimation"sv, "method"sv, "上丙东丕与丞下丒丏"sv, "internal void 上丙东丕与丞下丒丏() { }"sv, ""sv, 12, -1},
+    {"AnimatorAnimation"sv, "method"sv, "丟丌丐七上丞丗丙三"sv, "internal void 丟丌丐七上丞丗丙三() { }"sv, ""sv, 14, -1},
 }};
 }

@@ -17,8 +17,8 @@ internal sealed class StorePromotionInfoBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	public static void ShowBanner(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈, BankBannersHolder 丂且世丙丟丗上丌丌 = null) { }
+	public static void ShowBanner(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, BankBannersHolder 丝东丌下丛丕与上丐 = null) { }
 
-	private void 丕丝丐且下一丛丝丑() { }
+	private void 丒世业东丂且与丕业() { }
 
 }

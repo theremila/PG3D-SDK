@@ -18,12 +18,12 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"EventCenterEntryViewComponentTemplateEventView"sv, "field"sv, "enableIfInfo"sv, "private List<GameObject> enableIfInfo; //Field offset: 0x90"sv, "[SerializeField]"sv, 18, 144},
     {"EventCenterEntryViewComponentTemplateEventView"sv, "field"sv, "enableIfAcvite"sv, "private List<GameObject> enableIfAcvite; //Field offset: 0x98"sv, "[SerializeField]"sv, 20, 152},
     {"EventCenterEntryViewComponentTemplateEventView"sv, "field"sv, "enableIsCompleted"sv, "private List<GameObject> enableIsCompleted; //Field offset: 0xA0"sv, "[FormerlySerializedAs(\"enableIfAllCollected\")] [SerializeField]"sv, 23, 160},
-    {"EventCenterEntryViewComponentTemplateEventView"sv, "field"sv, "丗丄且丝世下丐东上"sv, "private 丛万且一丌七丒丅下 丗丄且丝世下丐东上; //Field offset: 0xA8"sv, ""sv, 24, 168},
-    {"EventCenterEntryViewComponentTemplateEventView"sv, "field"sv, "丛业专与一丕丌丙与"sv, "private 丛万丏东丑丒丏专丘 丛业专与一丕丌丙与; //Field offset: 0xB0"sv, ""sv, 25, 176},
+    {"EventCenterEntryViewComponentTemplateEventView"sv, "field"sv, "丁一万上业丗丈世下"sv, "private 丝三专东丘丆业丟丆 丁一万上业丗丈世下; //Field offset: 0xA8"sv, ""sv, 24, 168},
+    {"EventCenterEntryViewComponentTemplateEventView"sv, "field"sv, "专七丂丅一丏丗七东"sv, "private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0xB0"sv, ""sv, 25, 176},
     {"EventCenterEntryViewComponentTemplateEventView"sv, "method"sv, "EventCenterEntryViewComponentTemplateEventView"sv, "public EventCenterEntryViewComponentTemplateEventView() { }"sv, ""sv, 27, -1},
     {"EventCenterEntryViewComponentTemplateEventView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 29, -1},
     {"EventCenterEntryViewComponentTemplateEventView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 31, -1},
-    {"EventCenterEntryViewComponentTemplateEventView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 33, -1},
-    {"EventCenterEntryViewComponentTemplateEventView"sv, "method"sv, "业丕丗世与世专与丞"sv, "private void 业丕丗世与世专与丞() { }"sv, ""sv, 35, -1},
+    {"EventCenterEntryViewComponentTemplateEventView"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 33, -1},
+    {"EventCenterEntryViewComponentTemplateEventView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 35, -1},
 }};
 }

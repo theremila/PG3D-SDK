@@ -6,22 +6,22 @@ internal sealed class GMHTournamentLeaguePanelView : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丛丝丘丗专东业丙丝> <>9__6_0; //Field offset: 0x8
+		public static Predicate<丘丅丒丛下丄丝不丐> <>9__6_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 上与丏丞东丄丈丕且(丛丝丘丗专东业丙丝 row) { }
+		internal bool 丁七上丘丕下丘业专(丘丅丒丛下丄丝不丐 row) { }
 
 	}
 
 	[SerializeField]
 	private List<GMHTournamentLeagueCellView> cells; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<Int32> 丒丝丕专丐丑丘丑丂; //Field offset: 0x28
+	private Action<Int32> 丕不世上丙丛业丗丕; //Field offset: 0x28
 
-	internal event Action<Int32> 丒丝丕专丐丑丘丑丂
+	internal event Action<Int32> 丕不世上丙丛业丗丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -35,14 +35,14 @@ internal sealed class GMHTournamentLeaguePanelView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[CompilerGenerated]
-	internal void 一丂丆丘丒三与丄与(Action<Int32> 丞丟丟上七丗不下丐) { }
-
-	private void 七专丏丕丁丂丝七丘(丛丝丘丗专东业丙丝 专下七丈丑丝东丛业) { }
+	private void 丁丙丞丘丏丑丑丒专(丘丅丒丛下丄丝不丐 不丒不丈万丁丏丒下) { }
 
 	[CompilerGenerated]
-	internal void 丅丁丈不一丘丅丐丘(Action<Int32> 丞丟丟上七丗不下丐) { }
+	internal void 丐丄世丑丈丛业专丟(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙一丈丞上万丑业丝(List<丛丝丘丗专东业丙丝> 世丄丂三上丙世丆万) { }
+	[CompilerGenerated]
+	internal void 且三丞丆业丂丛丛丑(Action<Int32> 丞丟丙丅下万丒丙七) { }
+
+	internal void 世丅专与且万丌丗七(List<丘丅丒丛下丄丝不丐> 不三不与丁丗丈丑丑) { }
 
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Localizati
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.Localization"sv, "class"sv, "LanguageSource"sv, "public class LanguageSource : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Localization.LanguageSource"sv, "field"sv, "mTerms"sv, "public List<TermData> mTerms; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PGCompany.Localization.LanguageSource"sv, "field"sv, "一与丒丅丛且七丗万"sv, "private Dictionary<String, TermData> 一与丒丅丛且七丗万; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"PGCompany.Localization.LanguageSource"sv, "field"sv, "不三专万专丝丅万丟"sv, "private Dictionary<String, TermData> 不三专万专丝丅万丟; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PGCompany.Localization.LanguageSource"sv, "method"sv, "LanguageSource"sv, "public LanguageSource() { }"sv, ""sv, 8, -1},
-    {"PGCompany.Localization.LanguageSource"sv, "method"sv, "GetTermData"sv, "public TermData GetTermData(string 不下丗丝丐丘丗丏丆) { }"sv, ""sv, 10, -1},
-    {"PGCompany.Localization.LanguageSource"sv, "method"sv, "丅三丕业丞业丄丁丆"sv, "private void 丅三丕业丞业丄丁丆() { }"sv, ""sv, 12, -1},
+    {"PGCompany.Localization.LanguageSource"sv, "method"sv, "GetTermData"sv, "public TermData GetTermData(string 丒下丏丅丝世丗丟丂) { }"sv, ""sv, 10, -1},
+    {"PGCompany.Localization.LanguageSource"sv, "method"sv, "丞万东丂丌丒一丆业"sv, "private void 丞万东丂丌丒一丆业() { }"sv, ""sv, 12, -1},
 }};
 }

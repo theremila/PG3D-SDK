@@ -2,15 +2,15 @@
 
 public class DamageTakenController : MonoBehaviour
 {
-	private const float 丕万丏一丂一丒专丛; //Field offset: 0x0
-	private const float 上丁丌丈上丁三一丆; //Field offset: 0x0
-	private static readonly Color 丂丆业丟三丏且七三; //Field offset: 0x0
-	private static readonly Color 丁且七丝丘与丞一丄; //Field offset: 0x10
-	private float 与丒丘一丌不万万丘; //Field offset: 0x20
-	private bool 丐丅丅七万丏丁丂业; //Field offset: 0x24
+	private const float 一丆丁丕丒丂丘丏专; //Field offset: 0x0
+	private const float 丘丌一与万丁丞东丈; //Field offset: 0x0
+	private static readonly Color 丄丏丕东丙下业下丆; //Field offset: 0x0
+	private static readonly Color 丅东丌丏专丞丂丗三; //Field offset: 0x10
+	private float 丏一丒上丛丝丏三丌; //Field offset: 0x20
+	private bool 丗丘专丄丂丑丌丙七; //Field offset: 0x24
 	public UIBasicSprite mySprite; //Field offset: 0x28
 	public UIBasicSprite shieldSprite; //Field offset: 0x30
-	private Transform 丞且专上且与东丌丆; //Field offset: 0x38
+	private Transform 世丒丟世专丆下不丙; //Field offset: 0x38
 
 	private static DamageTakenController() { }
 
@@ -20,14 +20,14 @@ public class DamageTakenController : MonoBehaviour
 
 	public void Remove() { }
 
-	public void Reset(float 丝上丏一与丘丅丞丈, bool 丐丅丅七万丏丁丂业) { }
+	public void Reset(float 丗丑丝丛不丄业丁万, bool 丗丘专丄丂丑丌丙七) { }
 
 	private void Update() { }
 
-	private Color 万一东丌专丞丂丞丛() { }
+	private void 丁丞丙丟不丂东丒七(Color 丘东专丑七丗丌业世) { }
 
-	private void 且世东丛丙七且丅丄() { }
+	private void 不丛丘丝丗丌丈丅不() { }
 
-	private void 业丘丛丑丘不丛世三(Color 下三东上丆三丘丟丈) { }
+	private Color 丝下丝业丙丐丟且不() { }
 
 }

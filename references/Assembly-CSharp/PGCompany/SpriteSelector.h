@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.SpriteSelector"sv, "field"sv, "primary"sv, "private UISprite primary; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"PGCompany.SpriteSelector"sv, "field"sv, "secondary"sv, "private UISprite secondary; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"PGCompany.SpriteSelector"sv, "method"sv, "SpriteSelector"sv, "public SpriteSelector() { }"sv, ""sv, 11, -1},
-    {"PGCompany.SpriteSelector"sv, "method"sv, "丞丅万丄且丂丙丟丗"sv, "internal void 丞丅万丄且丂丙丟丗(int 丛世丈丘丏业东丐丏) { }"sv, ""sv, 13, -1},
+    {"PGCompany.SpriteSelector"sv, "method"sv, "丘丗丛与丟丝丆丛不"sv, "internal void 丘丗丛与丟丝丆丛不(int 丅丁丈不且专东丝丝) { }"sv, ""sv, 13, -1},
 }};
 }

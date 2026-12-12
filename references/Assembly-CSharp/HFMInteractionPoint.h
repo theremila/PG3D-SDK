@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HFMInteractionPoint.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "HFMInteractionPoint"sv, "internal sealed class HFMInteractionPoint : MonoBehaviour"sv, ""sv, 3, -1},
-    {"HFMInteractionPoint"sv, "field"sv, "丒丝世丙业丙东丞丁"sv, "private static readonly Color 丒丝世丙业丙东丞丁; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"HFMInteractionPoint"sv, "field"sv, "丂丆业丟三丏且七三"sv, "private static readonly Color 丂丆业丟三丏且七三; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"HFMInteractionPoint"sv, "field"sv, "丈丘且三丗三丟丟丗"sv, "private static readonly Color 丈丘且三丗三丟丟丗; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"HFMInteractionPoint"sv, "field"sv, "丄丏丕东丙下业下丆"sv, "private static readonly Color 丄丏丕东丙下业下丆; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"HFMInteractionPoint"sv, "field"sv, "particle"sv, "private ParticleSystem particle; //Field offset: 0x20"sv, "[SerializeField]"sv, 8, 32},
-    {"HFMInteractionPoint"sv, "field"sv, "丈丝东东上丈东丝业"sv, "private bool 丈丝东东上丈东丝业; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"HFMInteractionPoint"sv, "field"sv, "一上且上丘丌七丂丌"sv, "private bool 一上且上丘丌七丂丌; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"HFMInteractionPoint"sv, "method"sv, "HFMInteractionPoint"sv, "private static HFMInteractionPoint() { }"sv, ""sv, 11, -1},
     {"HFMInteractionPoint"sv, "method"sv, "HFMInteractionPoint"sv, "public HFMInteractionPoint() { }"sv, ""sv, 13, -1},
     {"HFMInteractionPoint"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"HFMInteractionPoint"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},
-    {"HFMInteractionPoint"sv, "method"sv, "丑丁丟丘三下丆丌一"sv, "private void 丑丁丟丘三下丆丌一(Color 下三东上丆三丘丟丈) { }"sv, ""sv, 19, -1},
+    {"HFMInteractionPoint"sv, "method"sv, "丈上丌丅万且七三丞"sv, "private void 丈上丌丅万且七三丞(Color 丘东专丑七丗丌业世) { }"sv, ""sv, 19, -1},
 }};
 }

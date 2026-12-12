@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a3e448ff4de1dd31d548 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SettingsEnumSwitcher.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
-    {""sv, "class"sv, "SettingsEnumSwitcher"sv, "internal sealed class SettingsEnumSwitcher : PGBehaviour, 与丒丝三丕下丕丏与"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "SettingsEnumSwitcher"sv, "internal sealed class SettingsEnumSwitcher : PGBehaviour, 丅丘万万丂丗丟丞且"sv, ""sv, 3, -1},
     {"SettingsEnumSwitcher"sv, "field"sv, "myLabel"sv, "private UILabel myLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"SettingsEnumSwitcher"sv, "field"sv, "myParams"sv, "public SwitcherParameter[] myParams; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"SettingsEnumSwitcher"sv, "field"sv, "currentParamIndex"sv, "private int currentParamIndex; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
@@ -20,14 +20,14 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"SettingsEnumSwitcher"sv, "method"sv, "NextParam"sv, "public void NextParam() { }"sv, ""sv, 21, -1},
     {"SettingsEnumSwitcher"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 23, -1},
     {"SettingsEnumSwitcher"sv, "method"sv, "PreviousParam"sv, "public void PreviousParam() { }"sv, ""sv, 25, -1},
-    {"SettingsEnumSwitcher"sv, "method"sv, "Set"sv, "public override void Set(object 丌东丐丄丄世下世万) { }"sv, ""sv, 27, -1},
+    {"SettingsEnumSwitcher"sv, "method"sv, "Set"sv, "public override void Set(object 丈业丑丏丟丝丞世丕) { }"sv, ""sv, 27, -1},
     {"SettingsEnumSwitcher"sv, "method"sv, "SetDefault"sv, "public override void SetDefault() { }"sv, ""sv, 29, -1},
-    {"SettingsEnumSwitcher"sv, "method"sv, "SetParamIndex"sv, "public void SetParamIndex(int 一丞下三丏丅下丑丘) { }"sv, ""sv, 31, -1},
-    {"SettingsEnumSwitcher"sv, "method"sv, "SetParamsList"sv, "public void SetParamsList(SwitcherParameter[] 万上与丗丏丒且丁丐) { }"sv, ""sv, 33, -1},
-    {"SettingsEnumSwitcher"sv, "method"sv, "SetReadonly"sv, "public override void SetReadonly(bool 丈丞丗丞丞丂世丆丒) { }"sv, ""sv, 35, -1},
+    {"SettingsEnumSwitcher"sv, "method"sv, "SetParamIndex"sv, "public void SetParamIndex(int 丁丌不上丏丆东万东) { }"sv, ""sv, 31, -1},
+    {"SettingsEnumSwitcher"sv, "method"sv, "SetParamsList"sv, "public void SetParamsList(SwitcherParameter[] 丘一丅丑丏丗丐万丞) { }"sv, ""sv, 33, -1},
+    {"SettingsEnumSwitcher"sv, "method"sv, "SetReadonly"sv, "public override void SetReadonly(bool 丛丟丆丅丆丞丟丗丁) { }"sv, ""sv, 35, -1},
     {"SettingsEnumSwitcher"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 37, -1},
     {"SettingsEnumSwitcher"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 39, -1},
-    {"SettingsEnumSwitcher"sv, "method"sv, "丁业丘不万丘丁东与"sv, "private void 丁业丘不万丘丁东与() { }"sv, ""sv, 41, -1},
-    {"SettingsEnumSwitcher"sv, "method"sv, "下丑不丑丁丕东丅三"sv, "private void 下丑不丑丁丕东丅三(int 一丞下三丏丅下丑丘) { }"sv, ""sv, 43, -1},
+    {"SettingsEnumSwitcher"sv, "method"sv, "丈丟万丝丑丗上业丗"sv, "private void 丈丟万丝丑丗上业丗() { }"sv, ""sv, 41, -1},
+    {"SettingsEnumSwitcher"sv, "method"sv, "且丐业丒上丗丕三下"sv, "private void 且丐业丒上丗丕三下(int 丁丌不上丏丆东万东) { }"sv, ""sv, 43, -1},
 }};
 }

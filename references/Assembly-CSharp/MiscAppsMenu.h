@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MiscAppsMenu.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "MiscAppsMenu"sv, "internal sealed class MiscAppsMenu : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MiscAppsMenu"sv, "field"sv, "丒丘丆丒丟丕万东东"sv, "internal static MiscAppsMenu 丒丘丆丒丟丕万东东; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"MiscAppsMenu"sv, "field"sv, "丑一三丏不丞上丅万"sv, "internal static MiscAppsMenu 丑一三丏不丞上丅万; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"MiscAppsMenu"sv, "field"sv, "misc"sv, "public HiddenSettings misc; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"MiscAppsMenu"sv, "method"sv, "MiscAppsMenu"sv, "public MiscAppsMenu() { }"sv, ""sv, 8, -1},
     {"MiscAppsMenu"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"MiscAppsMenu"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
     {"MiscAppsMenu"sv, "method"sv, "UnloadMisc"sv, "public void UnloadMisc() { }"sv, ""sv, 14, -1},
-    {"MiscAppsMenu"sv, "method"sv, "不一丏丌丐丘丐丈下"sv, "private static void 不一丏丌丐丘丐丈下() { }"sv, ""sv, 16, -1},
-    {"MiscAppsMenu"sv, "method"sv, "丑丟上丞下万丅丏丄"sv, "private static bool 丑丟上丞下万丅丏丄() { }"sv, ""sv, 18, -1},
+    {"MiscAppsMenu"sv, "method"sv, "三丒一丒丕七丙业上"sv, "private static bool 三丒一丒丕七丙业上() { }"sv, ""sv, 16, -1},
+    {"MiscAppsMenu"sv, "method"sv, "丙一与丛七且下且丟"sv, "private static void 丙一与丛七且下且丟() { }"sv, ""sv, 18, -1},
 }};
 }

@@ -13,9 +13,9 @@ public class ButtonPressEffectAnimationPlayer
 
 		public ButtonPressEffectAnimation() { }
 
-		public void 万万丒丄下丑丞丈丐() { }
+		public void 丅丒丛丅业不丒丑三() { }
 
-		public void 下丂不丑丁不丏丂丟() { }
+		public void 丆东丐上丗丈丞丕万() { }
 
 	}
 
@@ -24,6 +24,6 @@ public class ButtonPressEffectAnimationPlayer
 
 	public ButtonPressEffectAnimationPlayer() { }
 
-	internal void 不丆与丅丟丑七下丝(bool 丏不七丁丑丞东丁下) { }
+	internal void 丈不万丟东专丟业丒(bool 上丝上丏丟丑万丘丂) { }
 
 }

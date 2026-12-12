@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"BlackMarketPromorionLinkView"sv, "field"sv, "activeState"sv, "private GameObject activeState; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"BlackMarketPromorionLinkView"sv, "field"sv, "inactiveState"sv, "private GameObject inactiveState; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"BlackMarketPromorionLinkView"sv, "method"sv, "BlackMarketPromorionLinkView"sv, "public BlackMarketPromorionLinkView() { }"sv, ""sv, 10, -1},
-    {"BlackMarketPromorionLinkView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(int 丗丁丈丒丕三丗东丅) { }"sv, ""sv, 12, -1},
-    {"BlackMarketPromorionLinkView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(专下丛丘三丌丆不与 丌上不不丏且丈丆丕, 专下丛丘三丌丆不与 丙丂与丝丞上丆丆丏) { }"sv, ""sv, 14, -1},
+    {"BlackMarketPromorionLinkView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 丒丕三丗七且丑丄且) { }"sv, ""sv, 12, -1},
+    {"BlackMarketPromorionLinkView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丟丗七丛不万丟下业 丟丙世且下下丐丙专, 丟丗七丛不万丟下业 丑丟丕世七丕丞一丛) { }"sv, ""sv, 14, -1},
 }};
 }

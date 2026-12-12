@@ -41,21 +41,21 @@ public class InGameGUIPart_BattleRoyale : InGameGUIPartContainer
 	private GameObject messageZoneIsComing; //Field offset: 0xB8
 	[SerializeField]
 	private GameObject hintPressToLandPrefab; //Field offset: 0xC0
-	private GameObject 三丅业丐下丙丌丗丟; //Field offset: 0xC8
-	private float 专丏丂世丟专丙东与; //Field offset: 0xD0
-	private float 丞丐与丄丄下丝且丁; //Field offset: 0xD4
-	private float 不上丈丌丞世丐丁丛; //Field offset: 0xD8
-	private Color 丒与世丑丝且丑丆丐; //Field offset: 0xDC
-	private Color 专丆一万丑三丂丏七; //Field offset: 0xEC
+	private GameObject 万上世丒丈丞丞丘丏; //Field offset: 0xC8
+	private float 丞丙七万万丗万丞丆; //Field offset: 0xD0
+	private float 不一丘世丂东丅丈万; //Field offset: 0xD4
+	private float 丆丕丙丝丂上丁上丌; //Field offset: 0xD8
+	private Color 不丂丒丑万丘丑丂下; //Field offset: 0xDC
+	private Color 丈且上丕丌不丁丘三; //Field offset: 0xEC
 
-	private bool 上丕与且不丒丑丞万
-	{
-		private get { } //Length: 7
-	}
-
-	private bool 丞专丕下丆丂丏丅丘
+	private bool 丈且丝丏不不丈业丟
 	{
 		private get { } //Length: 170
+	}
+
+	private bool 与七丁与世丒丌万上
+	{
+		private get { } //Length: 7
 	}
 
 	public InGameGUIPart_BattleRoyale() { }
@@ -66,7 +66,7 @@ public class InGameGUIPart_BattleRoyale : InGameGUIPartContainer
 
 	public void ShowCurrentSecretsMessage() { }
 
-	public void ShowMapLegend(bool 且三丆丈丙丏东丏业) { }
+	public void ShowMapLegend(bool 专丙丏丒不三三三与) { }
 
 	public void ShowMessageDanger() { }
 
@@ -80,20 +80,20 @@ public class InGameGUIPart_BattleRoyale : InGameGUIPartContainer
 
 	public void ShowMessageZoneIsComing() { }
 
-	public void ShowPlaceOnDeath(int 三三三丛丒丂丙丟丒, bool 业丐丂七一七丙业世) { }
+	public void ShowPlaceOnDeath(int 下丁专七丏东不世世, bool 丈丄一上丁丅万丕丞) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丂丆丞丕丗丏专下丆(万专不丅七丂丁下丈 丝一世世丐上丘丌丛) { }
+	private void 丅丆东上与上万丟丑() { }
 
-	internal void 丂丈七丆专丛丕丟丌() { }
+	private bool 下上丂丘丘丏丏三世() { }
 
-	private bool 三七丒且业丒丆丌丐() { }
+	internal void 与丛一丝丝业不七且(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
 
-	private void 下万丒七丐下丘且丄() { }
+	private bool 丒不丝万丈万丗丌丗() { }
 
-	private bool 丙上丁不且丅业丝丏() { }
+	internal void 世丁专且专七上丆丁() { }
 
 }

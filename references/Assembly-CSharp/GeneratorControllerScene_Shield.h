@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GeneratorControllerScene_Shield.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "GeneratorControllerScene_Shield"sv, "internal sealed class GeneratorControllerScene_Shield : GeneratorControllerScene"sv, ""sv, 3, -1},
-    {"GeneratorControllerScene_Shield"sv, "field"sv, "丝业专东丆七丝丈丆"sv, "private DamageableTankResist 丝业专东丆七丝丈丆; //Field offset: 0xD8"sv, ""sv, 5, 216},
+    {"GeneratorControllerScene_Shield"sv, "field"sv, "丆丕丒世丐丑东丆丝"sv, "private DamageableTankResist 丆丕丒世丐丑东丆丝; //Field offset: 0xD8"sv, ""sv, 5, 216},
     {"GeneratorControllerScene_Shield"sv, "method"sv, "GeneratorControllerScene_Shield"sv, "public GeneratorControllerScene_Shield() { }"sv, ""sv, 7, -1},
-    {"GeneratorControllerScene_Shield"sv, "method"sv, "丈丂丗丙丆丘万下三"sv, "internal virtual void 丈丂丗丙丆丘万下三(byte 丟丝万丏丟丑丈丗业, BaseEquipmentController 丌丏与丂不丘专不丛) { }"sv, ""sv, 9, -1},
+    {"GeneratorControllerScene_Shield"sv, "method"sv, "上上与丛专丏丒丆业"sv, "internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }"sv, ""sv, 9, -1},
 }};
 }

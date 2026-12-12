@@ -2,7 +2,7 @@ namespace PGCompany.LeaderboardNewYear2023;
 
 public class GmhLeaderboardEndView : AbstractLeaderboardEndView
 {
-	private const string 丆下下专且丛丞丒七; //Field offset: 0x0
+	private const string 专丁丗丌丗丙丟丈七; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _localNotInTopContainer; //Field offset: 0x28
 	[SerializeField]
@@ -22,8 +22,8 @@ public class GmhLeaderboardEndView : AbstractLeaderboardEndView
 	[SerializeField]
 	private GameObject _buttonCollectAllReward; //Field offset: 0x68
 	[CanBeNull]
-	private 丂下丆业丟且与专丈 丐丟丕上上东丛三丄; //Field offset: 0x70
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x78
+	private 丗丗丒丕丕丑七丁丙 丒东丆且不丆不丟丞; //Field offset: 0x70
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x78
 
 	public GmhLeaderboardEndView() { }
 
@@ -37,16 +37,16 @@ public class GmhLeaderboardEndView : AbstractLeaderboardEndView
 
 	public void U_ShowGlobalRewards() { }
 
-	internal virtual void 丄一下丙丆丂专丛丕(丂下丆业丟且与专丈 丗东丛丌丌丙且丞丟) { }
+	internal virtual void 七专丕丝丅下一丟丆(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
 
-	private void 丅丕万一世丆丒三七() { }
+	private void 三一东丑丈丘上下七() { }
 
-	private void 丆且丒东丗丘丈丛一() { }
+	private void 与专一上三丄与丕丆() { }
 
-	private void 专与七丐丆业下丆下() { }
+	private void 丐专丏下丄下丙丒且(Nullable<Int32> 丝丗丛丁丄丁丄丞三) { }
 
-	private void 丕三专上丄丏且丈且() { }
+	private void 业万不丆不丆与丛三() { }
 
-	private void 东与丅世丑上丕丒专(Nullable<Int32> 丏一且丕丗丝业且丟) { }
+	private void 丛丅不丁丟丕上丆一() { }
 
 }

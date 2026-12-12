@@ -1,16 +1,16 @@
 namespace PGCompany.Sources.Scripts.NewsInLobby;
 
-internal class GiftCellView : DynamicWrapGridItem, 丝上丟丞万丘专七丑
+internal class GiftCellView : DynamicWrapGridItem, 丅丛不上与丕丈丗下
 {
 	[CompilerGenerated]
-	private sealed class 万丞且丙东丏丕丛丛
+	private sealed class 丏丆世丑不丏丕丑不
 	{
-		public 且丘丙不丘丝七丛业 profileWindowType; //Field offset: 0x10
+		public 丘不一丞丄丅业丘丄 profileWindowType; //Field offset: 0x10
 		public GiftCellView <>4__this; //Field offset: 0x18
 
-		public 万丞且丙东丏丕丛丛() { }
+		public 丏丆世丑不丏丕丑不() { }
 
-		internal void 丈丈业三上丂丄丅丝(bool _) { }
+		internal void 丝七一丏丑丌七丁世(bool _) { }
 
 	}
 
@@ -45,12 +45,17 @@ internal class GiftCellView : DynamicWrapGridItem, 丝上丟丞万丘专七丑
 	private GameObject parentToHideWhenProfileOpens; //Field offset: 0x98
 	[SerializeField]
 	private bool cellViewInsideClanUI; //Field offset: 0xA0
-	private 丏丘丑一三万上且专 丆丒七丗丘丁丂不专; //Field offset: 0xA8
-	private 丆上丏丐一丈丆丈东 万丒丟丈七世丕丅专; //Field offset: 0xB0
+	private 不丅丏万万丘一丅丑 丂丝丂丈丕丁与不丅; //Field offset: 0xA8
+	private 不业丐丌一不丛丏下 丘丂丝丞丛丁一丞专; //Field offset: 0xB0
+
+	internal 不丅丏万万丘一丅丑 七丏丑东万丙一一丘
+	{
+		internal get { } //Length: 8
+	}
 
 	public GiftCellView() { }
 
-	public override void Initialize(丆上丏丐一丈丆丈东 丝世且业丛丞丝丞丁) { }
+	public override void Initialize(不业丐丌一不丛丏下 一丐丙东三下丗上丄) { }
 
 	public override void OpenGiftClick() { }
 
@@ -62,26 +67,28 @@ internal class GiftCellView : DynamicWrapGridItem, 丝上丟丞万丘专七丑
 
 	public void U_Player() { }
 
-	public override void UpdateContent(丏丘丑一三万上且专 与丈丒与丝丅丝丐三) { }
+	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
 
-	public virtual void UpdateContent(object 且丒丒且丛丐丈丘不) { }
+	public override void UpdateContent(不丅丏万万丘一丅丑 丘丐不丘丑东丞下丑) { }
 
-	private void 三丕丒业丁东专丝万() { }
+	private void 丁丐业丒丕丈万丆丏() { }
 
-	private void 三业专丄专丙三丘世() { }
+	private void 丄丄丏万丌东万丈丏() { }
 
-	private void 上丐业一世丛东丘业() { }
+	private void 丄上专丅上丄丄一丌() { }
 
-	private void 丒丑丕业丛上丑下丛() { }
+	private void 丄世专一七丒丝丕上() { }
 
-	private void 业不与七丈丟业丐业() { }
+	private void 丄世丕丑三丄丈丈上() { }
 
-	private void 业丘万丛专三丁不七() { }
+	private void 丈一丒丄万丅丕丟丟() { }
 
-	private void 丛丙下一与不丝丛世() { }
+	internal 不丅丏万万丘一丅丑 上东丏三一丑丅丐不() { }
 
-	private void 丛丛丄丗丈丈与与不() { }
+	private void 丞丆丙丆丟丅丌业丗() { }
 
-	private void 丞丒不业丅丛丞丛丗() { }
+	private void 丞丕下丙丕丙丟丟一() { }
+
+	private void 丟一与丂三丘七丙东() { }
 
 }

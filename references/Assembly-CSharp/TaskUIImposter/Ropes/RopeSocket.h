@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TaskUIImposter/Ropes
 inline constexpr std::array<Declaration, 10> declarations{{
     {"TaskUIImposter.Ropes"sv, "class"sv, "RopeSocket"sv, "internal class RopeSocket : MonoBehaviour"sv, ""sv, 3, -1},
     {"TaskUIImposter.Ropes.RopeSocket"sv, "field"sv, "_colorSprites"sv, "private List<UIBasicSprite> _colorSprites; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"TaskUIImposter.Ropes.RopeSocket"sv, "field"sv, "<丞丞丞丑丂上上万丞>k__BackingField"sv, "private string <丞丞丞丑丂上上万丞>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
-    {"TaskUIImposter.Ropes.RopeSocket"sv, "property"sv, "丙丈世丙丁丒丘丐专"sv, "internal string 丙丈世丙丁丒丘丐专"sv, ""sv, 10, -1},
-    {"TaskUIImposter.Ropes.RopeSocket.丙丈世丙丁丒丘丐专"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"TaskUIImposter.Ropes.RopeSocket.丙丈世丙丁丒丘丐专"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"TaskUIImposter.Ropes.RopeSocket"sv, "field"sv, "<不且丛丗一丂丄丘下>k__BackingField"sv, "private string <不且丛丗一丂丄丘下>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
+    {"TaskUIImposter.Ropes.RopeSocket"sv, "property"sv, "丐东丁丏丐丝且丟丐"sv, "internal string 丐东丁丏丐丝且丟丐"sv, ""sv, 10, -1},
+    {"TaskUIImposter.Ropes.RopeSocket.丐东丁丏丐丝且丟丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"TaskUIImposter.Ropes.RopeSocket.丐东丁丏丐丝且丟丐"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"TaskUIImposter.Ropes.RopeSocket"sv, "method"sv, "RopeSocket"sv, "public RopeSocket() { }"sv, ""sv, 18, -1},
-    {"TaskUIImposter.Ropes.RopeSocket"sv, "method"sv, "与丏且丙丌七七万丗"sv, "private void 与丏且丙丌七七万丗(string 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"TaskUIImposter.Ropes.RopeSocket"sv, "method"sv, "丒丁丆东业丝一一东"sv, "internal string 丒丁丆东业丝一一东() { }"sv, "[CompilerGenerated]"sv, 24, -1},
-    {"TaskUIImposter.Ropes.RopeSocket"sv, "method"sv, "业丆丗丒三丌七万丏"sv, "internal void 业丆丗丒三丌七万丏(Color 下三东上丆三丘丟丈) { }"sv, ""sv, 26, -1},
+    {"TaskUIImposter.Ropes.RopeSocket"sv, "method"sv, "一三丒下丄万丈丘世"sv, "private void 一三丒下丄万丈丘世(string 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"TaskUIImposter.Ropes.RopeSocket"sv, "method"sv, "丒万丝丝与丑与丅上"sv, "internal string 丒万丝丝与丑与丅上() { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"TaskUIImposter.Ropes.RopeSocket"sv, "method"sv, "业下丆丈下专丟丞丑"sv, "internal void 业下丆丈下专丟丞丑(Color 丘东专丑七丗丌业世) { }"sv, ""sv, 26, -1},
 }};
 }

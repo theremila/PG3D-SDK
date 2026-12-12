@@ -18,6 +18,6 @@ internal sealed class WearSkinsMigrationBanner : BannerWindowWithBack
 	public void U_Back() { }
 
 	[CompilerGenerated]
-	private void 丑业丝丆七不丁丁丄() { }
+	private void 丅丕世丙万丅丅一业() { }
 
 }

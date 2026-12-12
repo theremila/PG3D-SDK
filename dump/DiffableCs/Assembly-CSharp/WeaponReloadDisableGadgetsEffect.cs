@@ -3,7 +3,7 @@
 internal sealed class WeaponReloadDisableGadgetsEffect : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 丁与丁丂丂丝丘丒一 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丞丆与丟丈丝且丏 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class WeaponReloadDisableGadgetsEffect : WeaponReloadEffect
 		}
 
 		[DebuggerHidden]
-		public 丁与丁丂丂丝丘丒一(int <>1__state) { }
+		public 一丞丆与丟丈丝且丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,17 +51,17 @@ internal sealed class WeaponReloadDisableGadgetsEffect : WeaponReloadEffect
 	private float effectRadius; //Field offset: 0x38
 	[SerializeField]
 	private float gadgetDisableTime; //Field offset: 0x3C
-	private float 丟与丗丗丐丈丌东世; //Field offset: 0x40
+	private float 丝丄东丏东丁丏丈丈; //Field offset: 0x40
 
 	public WeaponReloadDisableGadgetsEffect() { }
 
-	[IteratorStateMachine(typeof(丁与丁丂丂丝丘丒一))]
-	private IEnumerable 七丌三丆万一丝东丕() { }
-
-	internal virtual void 丏万丛丄丗丄与专上() { }
+	internal virtual void 一丞三丞丘丅丆丐丂() { }
 
 	[CompilerGenerated]
 	[DebuggerHidden]
-	private void 丘丁东不且丟丕丗丈() { }
+	private void 东丆丗丒丙一丕丌丞() { }
+
+	[IteratorStateMachine(typeof(一丞丆与丟丈丝且丏))]
+	private IEnumerable 丟且丕业与丁丕七丅() { }
 
 }

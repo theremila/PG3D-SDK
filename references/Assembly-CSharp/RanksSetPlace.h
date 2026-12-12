@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"RanksSetPlace"sv, "field"sv, "cupBronze"sv, "public GameObject cupBronze; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"RanksSetPlace"sv, "field"sv, "isShowCups"sv, "public bool isShowCups; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"RanksSetPlace"sv, "method"sv, "RanksSetPlace"sv, "public RanksSetPlace() { }"sv, ""sv, 11, -1},
-    {"RanksSetPlace"sv, "method"sv, "SetPlace"sv, "public void SetPlace(int 三三三丛丒丂丙丟丒) { }"sv, ""sv, 13, -1},
+    {"RanksSetPlace"sv, "method"sv, "SetPlace"sv, "public void SetPlace(int 下丁专七丏东不世世) { }"sv, ""sv, 13, -1},
 }};
 }

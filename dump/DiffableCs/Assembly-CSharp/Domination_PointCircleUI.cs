@@ -2,24 +2,24 @@
 
 internal sealed class Domination_PointCircleUI : MonoBehaviour
 {
-	public enum 丂丅丐丆丛丙丅业丂 : int
+	public enum 东丐东世不丅丈业与 : int
 	{
 		Small = 0,
 		Big = 1,
 	}
 
-	private static readonly Color 丞丂万且三丑丕丌丄; //Field offset: 0x0
-	private const float 丁丙丆丘丛丂丕三与; //Field offset: 0x0
-	private static readonly Color 丝丏丈丆丙丂不世丞; //Field offset: 0x10
-	private static readonly Color 上丁七专丟与丄丝丈; //Field offset: 0x20
-	private static readonly Color 上业丌丑且丌业业专; //Field offset: 0x30
-	private static readonly Color 丐丙东七丕丁丛万丙; //Field offset: 0x40
+	private static readonly Color 丞丈不丂丛且一丏丄; //Field offset: 0x0
+	private const float 七丝丕丏丒且丏丘丈; //Field offset: 0x0
+	private static readonly Color 专东东世丑下丏丑丂; //Field offset: 0x10
+	private static readonly Color 万丂丑与不专丒上万; //Field offset: 0x20
+	private static readonly Color 三丟丘七丗丏且丛下; //Field offset: 0x30
+	private static readonly Color 与丕且丕丗丐专专丙; //Field offset: 0x40
 	[SerializeField]
 	private SimpleTween tween; //Field offset: 0x20
 	public BaseHoldPositionsPoint myPoint; //Field offset: 0x28
-	private float 与三一上丆不丞丑东; //Field offset: 0x30
-	private int 丒上丒丐丛丂丆业丈; //Field offset: 0x34
-	private int 一丏丁丛下丁丝与丁; //Field offset: 0x38
+	private float 丙丝丟一七世丕三丙; //Field offset: 0x30
+	private int 丗丞丞丏丂丌丐万丅; //Field offset: 0x34
+	private int 丏丟丕丐丟下一丝丄; //Field offset: 0x38
 	[SerializeField]
 	private UITexture[] rings; //Field offset: 0x40
 	[SerializeField]
@@ -33,11 +33,11 @@ internal sealed class Domination_PointCircleUI : MonoBehaviour
 	[SerializeField]
 	private GameObject stateBig; //Field offset: 0x68
 	[SerializeField]
-	private 丂丅丐丆丛丙丅业丂 mySizeState; //Field offset: 0x70
-	private float 与丒丘一丌不万万丘; //Field offset: 0x74
+	private 东丐东世不丅丈业与 mySizeState; //Field offset: 0x70
+	private float 丏一丒上丛丝丏三丌; //Field offset: 0x74
 	[SerializeField]
 	private GameObject lockedIcon; //Field offset: 0x78
-	private double 丞丟上丛且东一丑丌; //Field offset: 0x80
+	private double 且上丕丟丒万丘丞万; //Field offset: 0x80
 
 	private static Domination_PointCircleUI() { }
 
@@ -45,20 +45,20 @@ internal sealed class Domination_PointCircleUI : MonoBehaviour
 
 	private void Awake() { }
 
-	public void SetPoint(BaseHoldPositionsPoint 万上与丗丏丒且丁丐) { }
+	public void SetPoint(BaseHoldPositionsPoint 丘一丅丑丏丗丐万丞) { }
 
-	public void ShowMyPointInfo(bool 丒丞丑丑丛丈上丒一 = false) { }
+	public void ShowMyPointInfo(bool 丝丗与且丗丒万丌下 = false) { }
 
 	private void Update() { }
 
-	private void 丑丐丌丛业丗丗三丏(bool 丒丞丑丑丛丈上丒一) { }
+	internal void 丄丟专业上丙七丄丕(bool 专丗万丄丝世世与丞, bool 丗七三东丆丞丒世下, bool 万业丘丂丝丞与丆七, bool 上丆丌且丄丞丑丟丒, bool 丙丗下东丙专万七丙, bool 且丘丝丘丅七丙万丒, float 不业丘丑丝且丆丅丛, bool 丄七上丘东一丕丆上 = false, bool 丒丒丅丂专丌一三下 = false) { }
 
-	internal void 且三东上丄且一三世(string 丞丟丟上七丗不下丐) { }
+	private void 丄丟专业上丙七丄丕() { }
 
-	internal void 且不丆丈丄不丁且丗(bool 专下丄丈上丙丑东丏, bool 万不丂专丛三专丈上, bool 不丙丛与七与丕丐东, bool 与丄丞丘东一一上丏, bool 丐与三丄丏丄丐丗丏, bool 丕下丏丒丈不一世丝, float 丌丏不丕东专一丅丅, bool 丒丛与下丕丆下丄一 = false, bool 丞七丐丅丕丈丒丂丄 = false) { }
+	internal void 世丆七丝丂七丞三业(string 丞丟丙丅下万丒丙七) { }
 
-	private void 且不丆丈丄不丁且丗() { }
+	private void 丛东世丁丂丑东丞一(double 丏一丒上丛丝丏三丌) { }
 
-	private void 丛丌丞业业丄世丕丏(double 与丒丘一丌不万万丘) { }
+	private void 东下丝丑与与专业与(bool 丝丗与且丗丒万丌下) { }
 
 }

@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlayerBodyAttachment.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "PlayerBodyAttachment"sv, "public class PlayerBodyAttachment : PGBehaviour"sv, ""sv, 3, -1},
-    {"PlayerBodyAttachment"sv, "field"sv, "丒丆东丆丒七丐丅万"sv, "private Transform 丒丆东丆丒七丐丅万; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PlayerBodyAttachment"sv, "field"sv, "万丛丄丝且丅丒丂丑"sv, "private Transform 万丛丄丝且丅丒丂丑; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"PlayerBodyAttachment"sv, "field"sv, "onlyLocalRotation"sv, "public bool onlyLocalRotation; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"PlayerBodyAttachment"sv, "method"sv, "PlayerBodyAttachment"sv, "public PlayerBodyAttachment() { }"sv, ""sv, 8, -1},
-    {"PlayerBodyAttachment"sv, "method"sv, "AttachTo"sv, "public void AttachTo(Transform 丄丗丈万丆丅丅丏不) { }"sv, ""sv, 10, -1},
+    {"PlayerBodyAttachment"sv, "method"sv, "AttachTo"sv, "public void AttachTo(Transform 丌丆丆丘丞丁一丘且) { }"sv, ""sv, 10, -1},
     {"PlayerBodyAttachment"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 12, -1},
 }};
 }

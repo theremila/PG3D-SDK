@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/ChangeStepSpagetti.c
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ChangeStepSpagetti"sv, "public class ChangeStepSpagetti : MonoBehaviour"sv, ""sv, 3, -1},
     {"ChangeStepSpagetti"sv, "field"sv, "timeChangeStep"sv, "public float timeChangeStep; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ChangeStepSpagetti"sv, "field"sv, "丞丐丞丕丙丟丐专丛"sv, "private float 丞丐丞丕丙丟丐专丛; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"ChangeStepSpagetti"sv, "field"sv, "丙世万丟丞丅上与丂"sv, "private float 丙世万丟丞丅上与丂; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"ChangeStepSpagetti"sv, "field"sv, "steps"sv, "public GameObject[] steps; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"ChangeStepSpagetti"sv, "method"sv, "ChangeStepSpagetti"sv, "public ChangeStepSpagetti() { }"sv, ""sv, 9, -1},
     {"ChangeStepSpagetti"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
     {"ChangeStepSpagetti"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},
-    {"ChangeStepSpagetti"sv, "method"sv, "丝丗丂丏丛丝与一七"sv, "private void 丝丗丂丏丛丝与一七(int 三与三丅下丐丂且丁) { }"sv, ""sv, 15, -1},
+    {"ChangeStepSpagetti"sv, "method"sv, "下丏业且一业丗丅上"sv, "private void 下丏业且一业丗丅上(int 丅丙不丞不三丙丗不) { }"sv, ""sv, 15, -1},
 }};
 }

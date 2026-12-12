@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MiniBannerViewPiggy.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "MiniBannerViewPiggy"sv, "internal sealed class MiniBannerViewPiggy : UniversalMiniBannerView"sv, ""sv, 3, -1},
-    {"MiniBannerViewPiggy"sv, "property"sv, "丐丄且上丏丟万且七"sv, "protected virtual Func<Int32, String> 丐丄且上丏丟万且七"sv, ""sv, 6, -1},
-    {"MiniBannerViewPiggy.丐丄且上丏丟万且七"sv, "accessor"sv, "get"sv, "get { } //Length: 90"sv, ""sv, 8, -1},
+    {"MiniBannerViewPiggy"sv, "property"sv, "丞丌丈丗一丏一丂且"sv, "protected virtual Func<Int32, String> 丞丌丈丗一丏一丂且"sv, ""sv, 6, -1},
+    {"MiniBannerViewPiggy.丞丌丈丗一丏一丂且"sv, "accessor"sv, "get"sv, "get { } //Length: 90"sv, ""sv, 8, -1},
     {"MiniBannerViewPiggy"sv, "method"sv, "MiniBannerViewPiggy"sv, "public MiniBannerViewPiggy() { }"sv, ""sv, 11, -1},
     {"MiniBannerViewPiggy"sv, "method"sv, "U_ShowPiggy"sv, "public void U_ShowPiggy() { }"sv, ""sv, 13, -1},
-    {"MiniBannerViewPiggy"sv, "method"sv, "丄丒七丆下丞丆丒三"sv, "protected virtual Func<Int32, String> 丄丒七丆下丞丆丒三() { }"sv, ""sv, 15, -1},
+    {"MiniBannerViewPiggy"sv, "method"sv, "上丗业丌丛丂下丕丘"sv, "protected virtual Func<Int32, String> 上丗业丌丛丂下丕丘() { }"sv, ""sv, 15, -1},
 }};
 }

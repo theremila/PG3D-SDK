@@ -9,6 +9,6 @@ internal sealed class TrophyRoadEndedSeasonBanner : BannerWindow
 
 	public virtual void Show() { }
 
-	private void 七东丄上丙一东三丙() { }
+	private void 丁业丙丛丆三丈业丞() { }
 
 }

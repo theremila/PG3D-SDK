@@ -13,9 +13,9 @@ internal sealed class RouletteAdsPopupBanner : BannerWindowWithBack
 
 		public <>c() { }
 
-		internal void 丂丝专丐丑不丝丟丄(RouletteAdsCommonCellUI ui) { }
+		internal bool 七丏下丌丄丌丗万丛(RouletteAdsCommonCellUI cellUI) { }
 
-		internal bool 专三东丏丝丌丂上丘(RouletteAdsCommonCellUI cellUI) { }
+		internal void 专下丛丟业上丘丈万(RouletteAdsCommonCellUI ui) { }
 
 	}
 
@@ -33,10 +33,10 @@ internal sealed class RouletteAdsPopupBanner : BannerWindowWithBack
 	internal GameObject getButtonGo; //Field offset: 0x1D0
 	[SerializeField]
 	internal GameObject notServerTimeGO; //Field offset: 0x1D8
-	private List<RouletteAdsCommonCellUI> 一专丗丕丄丐丅业丂; //Field offset: 0x1E0
-	private List<RouletteAdsCommonCellUI> 丌丐丘丌东丝丛与丏; //Field offset: 0x1E8
-	private 丁丘丒世与上丑丆专 丈丗丏丆丞下三丝丝; //Field offset: 0x1F0
-	private 与东丕丆丅业丛丂丁 丁丕丁三上与丅丞丕; //Field offset: 0x1F8
+	private List<RouletteAdsCommonCellUI> 丂丘东丑丘且上不丞; //Field offset: 0x1E0
+	private List<RouletteAdsCommonCellUI> 业七丈上东丑丞丑丆; //Field offset: 0x1E8
+	private 丞丝丒丂丂丕东上丈 世丑丛业上专丅且丑; //Field offset: 0x1F0
+	private 丙丟丛丂三上丂丕丐 丞丒业丞丝丟丏丝东; //Field offset: 0x1F8
 
 	public RouletteAdsPopupBanner() { }
 
@@ -50,10 +50,10 @@ internal sealed class RouletteAdsPopupBanner : BannerWindowWithBack
 
 	public void U_GoToRouletteAds() { }
 
-	private void 丅丒东丛下一七丅下(List<RouletteAdsCommonCellUI> 丏丒丟下丘丅丏丑丐, 与东丕丆丅业丛丂丁 世丟丈三东三丒丆丄) { }
+	private void 上丘丘丞丗万万丕丑() { }
 
-	private void 丏世丙丁一东上丒不() { }
+	private void 世七且丈万下东丐丟(List<RouletteAdsCommonCellUI> 七与丘丆丝丄丁丆丟, 丙丟丛丂三上丂丕丐 七东丗丏丄丙专丅丂) { }
 
-	private void 丙一丈丞上万丑业丝() { }
+	private void 世丅专与且万丌丗七() { }
 
 }

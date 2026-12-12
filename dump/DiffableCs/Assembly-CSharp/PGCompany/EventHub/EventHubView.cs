@@ -12,12 +12,23 @@ public sealed class EventHubView : PGBehaviour
 
 		public <>c() { }
 
-		internal void 万丅一一丞业丑丁丗(EventButton bt) { }
+		internal void 东丏一丆上七丝丗七(EventButton bt) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂一一丄上丌一东丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈业业丞且丛丏丌丒
+	{
+		public 万世丝七丁丌且丅丏 eventType; //Field offset: 0x10
+
+		public 丈业业丞且丛丏丌丒() { }
+
+		internal bool 丞与丆丟下丑与上业(EventButton x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 下丘丁丛业与不万丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +47,7 @@ public sealed class EventHubView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂一一丄上丌一东丟(int <>1__state) { }
+		public 下丘丁丛业与不万丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,23 +65,12 @@ public sealed class EventHubView : PGBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 万丒丆万丈丅一下丑
-	{
-		public 丏丒专下东丂丟丗丄 eventType; //Field offset: 0x10
-
-		public 万丒丆万丈丅一下丑() { }
-
-		internal bool 下丅丌丘丟不丝丒丂(EventButton x) { }
-
-	}
-
-	private EventHubBanner 世专丐七丛业丟丁丗; //Field offset: 0x50
-	private 且三上且专丝丄丐万 丕业业丝丝丏丆东丄; //Field offset: 0x58
-	private TimeSpan 上万丂丟世万丅且丝; //Field offset: 0x60
-	private bool 丛丐丅丟丑上专丟专; //Field offset: 0x68
-	private List<丆东丛万七一丗与七> 上一业丑七丁丟不业; //Field offset: 0x70
-	private readonly HashSet<丏丒专下东丂丟丗丄> 丈丒丏丁丄三丝上上; //Field offset: 0x78
+	private EventHubBanner 三丛上东丐丞丞丘丄; //Field offset: 0x50
+	private 丈专丂且世一业上且 丏丈丆丘丁丒不丕万; //Field offset: 0x58
+	private TimeSpan 业三丁丆下丝不上丛; //Field offset: 0x60
+	private bool 丝丆东与不专丕丏丌; //Field offset: 0x68
+	private List<丟七世丄一世一丘上> 业三东丌丈东丕丝丝; //Field offset: 0x70
+	private readonly HashSet<万世丝七丁丌且丅丏> 丕世丑与丈万三丞丙; //Field offset: 0x78
 	[SerializeField]
 	private List<EventButton> _eventButtons; //Field offset: 0x80
 	[SerializeField]
@@ -97,16 +97,16 @@ public sealed class EventHubView : PGBehaviour
 	private BonusPromotionsView bonusPromotionsView; //Field offset: 0xD8
 	[SerializeField]
 	private GameObject CharacterContainer; //Field offset: 0xE0
-	private 丕丝丙七且丝丐业一 丅不一丛专下丐丆万; //Field offset: 0xE8
+	private 丈丐丑丐丞丄世丞丕 丌丕上三三上万万七; //Field offset: 0xE8
 	[CompilerGenerated]
-	private 丏丒专下东丂丟丗丄 <下七丙丄丂丙丄丏业>k__BackingField; //Field offset: 0xF0
+	private 万世丝七丁丌且丅丏 <三丆专上与下业不专>k__BackingField; //Field offset: 0xF0
 
-	internal EventHubBanner 万专丛且丘丄丑一丏
+	internal EventHubBanner 丁七丌丄丈丌丗且丟
 	{
 		internal get { } //Length: 5
 	}
 
-	internal 丏丒专下东丂丟丗丄 万世丂丗丑丙丛丏丑
+	internal 万世丝七丁丌且丅丏 专东东丘丒丄丙丂与
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -114,7 +114,7 @@ public sealed class EventHubView : PGBehaviour
 		private set { } //Length: 7
 	}
 
-	internal 且世丄三丈世上不一 丛三丐丘丝丆丕丌不
+	internal 丈丞丑三丄东一丑丐 且万丒且丆丞不上业
 	{
 		internal get { } //Length: 225
 	}
@@ -125,13 +125,13 @@ public sealed class EventHubView : PGBehaviour
 
 	private void OnDestroy() { }
 
-	public void SetBackground(Material 丌不七丐丗丌丛丙上) { }
+	public void SetBackground(Material 上世丕丄丗丗与丏丆) { }
 
-	public void SetSubtitle(string 三上上丒东丘丝一丅) { }
+	public void SetSubtitle(string 丘业丑丕丕丅丙与不) { }
 
-	public void SetTimerUntilEventEnd(int 丏丄丂丅丒七丛丐丞) { }
+	public void SetTimerUntilEventEnd(int 丌七与不丌丙丑丟下) { }
 
-	public void SetTitle(string 三上上丒东丘丝一丅) { }
+	public void SetTitle(string 丘业丑丕丕丅丙与不) { }
 
 	public void U_GoToEventClicked() { }
 
@@ -139,65 +139,65 @@ public sealed class EventHubView : PGBehaviour
 
 	private void Update() { }
 
-	private void 一丁丛专丞丟丈丐丛() { }
+	internal void 丁丄世丌丟丛丞不世(bool 一丕丝且丌业丕不业) { }
 
-	private void 丁丁丗丁丕丝丂丆七() { }
+	private void 丁丞不丝专丟与业丌() { }
 
-	internal EventHubBanner 丂且东专丈丝丄世三() { }
+	internal void 七丙丗丟丅三与丛丞(万世丝七丁丌且丅丏 且一与丗丕丌丒丘丌) { }
 
-	private void 七丒丂不丒丒业世丄() { }
+	internal 丈丞丑三丄东一丑丐 丄丂世丑丆丙丑丌丛() { }
+
+	internal void 万且丐不东世三上丅(万丑丞丞世丐丛丕七 丞丒一且世丄丈丕与) { }
+
+	internal void 万且丐不东世三上丅(List<上丕丂业丈丐七丆上> 与万丒东东丗丕下丑) { }
+
+	internal void 万且丐不东世三上丅(七丌丆一丒上一丏丕 丞丆东丆与丐丅丑丈) { }
+
+	internal void 万且丐不东世三上丅(且七丗丑丒万业丒业 丙一下丒丗万一三丐) { }
+
+	internal void 万丟丝与丕专丙丅不(List<丟七世丄一世一丘上> 业丞丗丞上丒丛丞万) { }
+
+	private void 丈丂丏丘丐与丈丆上() { }
+
+	private string 三与丝丄丗不东丟丂(TimeSpan 丞且业世七丄丂丈丒) { }
+
+	private void 上一丂丛丟丂下丒与() { }
+
+	[IteratorStateMachine(typeof(下丘丁丛业与不万丝))]
+	private IEnumerator 下丑丄与业丟不丝与() { }
+
+	private 万世丝七丁丌且丅丏 与下与丄且丞丌与丟() { }
+
+	private void 与与上丟丝不上丕且() { }
 
 	[CompilerGenerated]
-	internal 丏丒专下东丂丟丗丄 丆丞丗丑丗上丐丘丈() { }
+	private void 与丑丂下丏丞丘专丑(万世丝七丁丌且丅丏 丞丟丙丅下万丒丙七) { }
 
-	private void 丈丁与东丏丅丟七丒() { }
+	internal void 与且丅七丅业七一丑(bool 一丕丝且丌业丕不业) { }
 
-	private void 丈丆东丌丂丅万东丟() { }
+	private void 丏万万丏丑丏丙丂丗() { }
 
-	internal void 三丌丅丐丆丟下丅下(丏丒专下东丂丟丗丄 专万丁丌且丌万丟丘) { }
+	private void 丐与业丂万丗世丗丌() { }
 
-	private void 上专世丕丄专且丌丄(bool 与丒业上下丆丏东七 = false) { }
+	private void 丒丄丌不丞丅与丄丅() { }
+
+	private void 丒丏丙与三丞专丕丅() { }
+
+	internal EventHubBanner 专七丒与不丅丑且丗() { }
+
+	private void 丗丆丛丝丟一下丛丌() { }
+
+	internal void 丕与下丏丛丛丆一丁() { }
+
+	internal void 世丅专与且万丌丗七(EventHubBanner 七丄三专丙丘七且与, 丈专丂且世一业上且 丘丘丂世丄万丛丏世) { }
+
+	private void 丘丈丟丒世业下丏丙(bool 一丅丟丛丕丌丌专三 = false) { }
+
+	private void 丘不世丆丘七丈且丝() { }
 
 	[CompilerGenerated]
-	private void 丌专丒七三丈丒丝丘(丏丒专下东丂丟丗丄 丞丟丟上七丗不下丐) { }
+	internal 万世丝七丁丌且丅丏 业丌上与丟丆不专丝() { }
 
-	internal void 不丐丅一丝丞丝业丅(丕丙丏丏下丘不丝丆 且丂丆上丞丒万丂丂) { }
-
-	internal void 不丐丅一丝丞丝业丅(丑万丌丟七丙丈丕万 世世丈下丆丟丆业下) { }
-
-	internal void 不丐丅一丝丞丝业丅(专丟专不丏丘丛三万 丝丂东下丕不业丙丕) { }
-
-	internal void 不丐丅一丝丞丝业丅(List<丂七丙丟丛东丄丑丑> 丌丆东丒万丝业丛丘) { }
-
-	private void 与丌丛丒丒专万丟丝() { }
-
-	internal void 与丒专丕丛丏丗丞上(bool 下丛万丄丈一丗丘丕) { }
-
-	[IteratorStateMachine(typeof(丂一一丄上丌一东丟))]
-	private IEnumerator 丏专丘丄丂业丕丞七() { }
-
-	internal void 专下丐丈丅且丆与丅(List<丆东丛万七一丗与七> 不不丏业丒万专上一) { }
-
-	internal void 专丙丌业万丑丐丑七() { }
-
-	internal void 丗丂丂不丞丕业丟丒(bool 下丛万丄丈一丗丘丕) { }
-
-	private void 丗不一丁七丅丝丄万() { }
-
-	private void 丕丘七丅丄丒丗丕丑() { }
-
-	internal void 丙一丈丞上万丑业丝(EventHubBanner 丌丅万万与专丌丝丗, 且三上且专丝丄丐万 丌丏与丂不丘专不丛) { }
-
-	private 丏丒专下东丂丟丗丄 丙丆丛且专不丗丄丆() { }
-
-	internal void 业丅业丌七丞丑丛丁(丏丒专下东丂丟丗丄 丏且丟一丞丁丙丗与) { }
-
-	private string 业丒丒丘丝丕业丙丒(TimeSpan 丁丙业丑丟丟一丛与) { }
-
-	private void 丛丕丕东丆业丝且东() { }
-
-	private void 丝世业七丕丛万丐一() { }
-
-	internal 且世丄三丈世上不一 丟丄一丕一丂丘一丕() { }
+	internal void 东丕不东丌专万丂丂(万世丝七丁丌且丅丏 丐丄丈业丆七丆不丕) { }
 
 }

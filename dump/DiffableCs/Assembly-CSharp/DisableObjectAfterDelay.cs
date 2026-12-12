@@ -5,7 +5,7 @@ internal sealed class DisableObjectAfterDelay : PGBehaviour
 	public float timer; //Field offset: 0x50
 	public bool isDestroy; //Field offset: 0x54
 	public bool disableOnOnDisable; //Field offset: 0x55
-	private float 丗与一丘丈丑丕世一; //Field offset: 0x58
+	private float 东专一丛丁且专不世; //Field offset: 0x58
 
 	public DisableObjectAfterDelay() { }
 
@@ -15,6 +15,6 @@ internal sealed class DisableObjectAfterDelay : PGBehaviour
 
 	private void Update() { }
 
-	private void 丟丟丄丐丑丒且三丝() { }
+	private void 丞三不丘不丒不万丝() { }
 
 }

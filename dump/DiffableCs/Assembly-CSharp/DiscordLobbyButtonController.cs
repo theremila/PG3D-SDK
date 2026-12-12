@@ -6,33 +6,38 @@ internal sealed class DiscordLobbyButtonController : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丈七丐且丞万丐丝丘, Boolean> <>9__6_0; //Field offset: 0x8
-		public static Func<丕世丆东七丝丄丌万, Boolean> <>9__10_0; //Field offset: 0x10
+		public static Func<丟东不与丆丆丈三丆, Boolean> <>9__9_0; //Field offset: 0x8
+		public static Func<丄下丂丑丟丙丈丝丕, Boolean> <>9__14_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丕丞丌万丝丘丛丈与(丕世丆东七丝丄丌万 x) { }
+		internal bool 上丛丁上丈丑丈不专(丄下丂丑丟丙丈丝丕 x) { }
 
-		internal bool 东万丏丗丈丂东业下(丈七丐且丞万丐丝丘 x) { }
+		internal bool 上丟丄丗且与丈丑且(丟东不与丆丆丈三丆 x) { }
 
 	}
 
+	internal const int 且丒丆丒丌丙丐专世; //Field offset: 0x0
 	[SerializeField]
 	private SocialRewardCellView socialRewardCellView; //Field offset: 0x50
 	[SerializeField]
 	private GameObject discordButton; //Field offset: 0x58
 	[SerializeField]
-	private 丟丛丕东丅丅丄万不 buttonType; //Field offset: 0x60
-	private 七丐丐万丈丏下丑不 下丞世丑专专万丏七; //Field offset: 0x68
+	private 丐上丘与丛业三不丟 buttonType; //Field offset: 0x60
+	private 万丈与不丅丏业丈丌 与丌丈东丞丞丑丂丆; //Field offset: 0x68
+	private bool 丂万丏且丛且丗丈丄; //Field offset: 0x70
+	private int 丈丆丏丌丙丛丒丁丅; //Field offset: 0x74
 
-	internal 世七下丈东万丛且专 丘丂丐丌东专丈丛专
+	internal 丗丝丁万丏东丐丅丆 丌丟不与世丂一丑丅
 	{
 		internal get { } //Length: 86
 	}
 
 	public DiscordLobbyButtonController() { }
+
+	private void LateUpdate() { }
 
 	private void OnDestroy() { }
 
@@ -40,12 +45,20 @@ internal sealed class DiscordLobbyButtonController : PGBehaviour
 
 	private void Start() { }
 
-	private void 丅上且丅专上丛业丅(世七下丈东万丛且专 且丄丐丄丒丌东丙万) { }
+	private void 丂三丁丗丘丛与下丁() { }
 
-	private void 上业万丘丆业丑丝丝() { }
+	private void 丄七丞丐三丈且丌万() { }
 
-	internal 世七下丈东万丛且专 丒上东万与万万丄上() { }
+	private void 上丟丑七丁丄一下丝() { }
 
-	private void 丝丐业不与东丘一丞() { }
+	private void 丐与丝丝业一不三丑(int 丘丑丕不丄丑万丄一) { }
+
+	internal static bool 丑丝万丂丅丂丞丘东(bool 业丞业丈丄丈丆七丗, int 丘丑丕不丄丑万丄一) { }
+
+	internal static int 丑丝丒丞丌业丄丝丕(Transform 与丘丒丌下丘丝丁上, GameObject 丌丌丒丂业丗丑上丛) { }
+
+	private void 专丅一业七丅一丅上(丗丝丁万丏东丐丅丆 丕世上丌丆丌丑丆且) { }
+
+	internal 丗丝丁万丏东丐丅丆 丙下丟丒专一与丒丐() { }
 
 }

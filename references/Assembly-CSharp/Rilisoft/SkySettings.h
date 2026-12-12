@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft.SkySettings"sv, "field"sv, "mat"sv, "public Material mat; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Rilisoft.SkySettings"sv, "field"sv, "matColor"sv, "public Color matColor; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Rilisoft.SkySettings"sv, "method"sv, "SkySettings"sv, "public SkySettings() { }"sv, ""sv, 10, -1},
-    {"Rilisoft.SkySettings"sv, "method"sv, "万丞一专丟不七丂三"sv, "public void 万丞一专丟不七丂三() { }"sv, ""sv, 12, -1},
-    {"Rilisoft.SkySettings"sv, "method"sv, "上业丄专丏上上与丗"sv, "public SkySettings 上业丄专丏上上与丗(Material 丒丐丘丞七丅丁丙丛) { }"sv, ""sv, 14, -1},
+    {"Rilisoft.SkySettings"sv, "method"sv, "万丒丟与丈丁丆上下"sv, "public SkySettings 万丒丟与丈丁丆上下(Material 丑业三丛丞丝丑丈三) { }"sv, ""sv, 12, -1},
+    {"Rilisoft.SkySettings"sv, "method"sv, "上丝丑丂丕不丒上丕"sv, "public void 上丝丑丂丕不丒上丕() { }"sv, ""sv, 14, -1},
 }};
 }

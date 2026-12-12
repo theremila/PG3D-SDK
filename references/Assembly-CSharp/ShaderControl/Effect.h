@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ShaderControl/Effect.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"ShaderControl"sv, "class"sv, "Effect"sv, "public class Effect : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"ShaderControl.Effect"sv, "field"sv, "万东专世七业与丞七"sv, "private Material 万东专世七业与丞七; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"ShaderControl.Effect"sv, "field"sv, "丟丛业万丗丁一丟丑"sv, "private String[] 丟丛业万丗丁一丟丑; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"ShaderControl.Effect"sv, "field"sv, "丈丝丁业东一丘丙与"sv, "private Material 丈丝丁业东一丘丙与; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"ShaderControl.Effect"sv, "field"sv, "丘丕丂世且丁丞上丒"sv, "private String[] 丘丕丂世且丁丞上丒; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"ShaderControl.Effect"sv, "method"sv, "Effect"sv, "public Effect() { }"sv, ""sv, 9, -1},
-    {"ShaderControl.Effect"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture 与七万丘且上丅丘丌, RenderTexture 丛七丘丕三三下丐东) { }"sv, ""sv, 11, -1},
+    {"ShaderControl.Effect"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture 丕万世丒专丄业不丝, RenderTexture 丁丆丞丒世一丂丐丄) { }"sv, ""sv, 11, -1},
     {"ShaderControl.Effect"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 13, -1},
 }};
 }

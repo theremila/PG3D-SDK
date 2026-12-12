@@ -24,13 +24,13 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"CrateLootWindowController"sv, "field"sv, "itemsCenterOnChild"sv, "public UICenterOnChild itemsCenterOnChild; //Field offset: 0x80"sv, ""sv, 17, 128},
     {"CrateLootWindowController"sv, "field"sv, "detailViewPrototype"sv, "public CrateLootItemView detailViewPrototype; //Field offset: 0x88"sv, ""sv, 18, 136},
     {"CrateLootWindowController"sv, "field"sv, "itemViewPrototype"sv, "public CrateLootItemView itemViewPrototype; //Field offset: 0x90"sv, ""sv, 19, 144},
-    {"CrateLootWindowController"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x98"sv, ""sv, 20, 152},
+    {"CrateLootWindowController"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x98"sv, ""sv, 20, 152},
     {"CrateLootWindowController"sv, "method"sv, "CrateLootWindowController"sv, "public CrateLootWindowController() { }"sv, ""sv, 22, -1},
     {"CrateLootWindowController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 24, -1},
     {"CrateLootWindowController"sv, "method"sv, "HandleBackgroundTapped"sv, "public void HandleBackgroundTapped() { }"sv, ""sv, 26, -1},
     {"CrateLootWindowController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 28, -1},
-    {"CrateLootWindowController"sv, "method"sv, "Setup"sv, "public void Setup(string 且丂丒丄丑世丄丏丞) { }"sv, ""sv, 30, -1},
-    {"CrateLootWindowController"sv, "method"sv, "上东丞丆下丏丛丞丝"sv, "private void 上东丞丆下丏丛丞丝() { }"sv, ""sv, 32, -1},
-    {"CrateLootWindowController"sv, "method"sv, "丑且丂丆万世世丄丅"sv, "private void 丑且丂丆万世世丄丅() { }"sv, ""sv, 34, -1},
+    {"CrateLootWindowController"sv, "method"sv, "Setup"sv, "public void Setup(string 业上丐丁业丅三丞一) { }"sv, ""sv, 30, -1},
+    {"CrateLootWindowController"sv, "method"sv, "丄丂与丅一丁万丈丞"sv, "private void 丄丂与丅一丁万丈丞() { }"sv, ""sv, 32, -1},
+    {"CrateLootWindowController"sv, "method"sv, "丅三丏丂且丘丒丁丘"sv, "private void 丅三丏丂且丘丒丁丘() { }"sv, ""sv, 34, -1},
 }};
 }

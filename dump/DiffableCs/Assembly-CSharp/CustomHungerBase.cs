@@ -2,18 +2,18 @@
 
 public class CustomHungerBase : MonoBehaviour
 {
-	private static string 上丆上一丒丘丌丕丈; //Field offset: 0x0
-	private static bool 丁丛丌丟世一丈丂业; //Field offset: 0x8
+	private static string 丁丟一丗与丞丈丗丐; //Field offset: 0x0
+	private static bool 一丅不专丝丄丆丄东; //Field offset: 0x8
 	public bool isShowRanks; //Field offset: 0x20
 	public GameObject panelBase; //Field offset: 0x28
 	public UIButton quitBtn; //Field offset: 0x30
 	public UIButton resumeBtn; //Field offset: 0x38
 	public UITexture backTexture; //Field offset: 0x40
-	private string 不丄丌丙丙与丄丆下; //Field offset: 0x48
-	private bool 下丒丄且丙丘专上三; //Field offset: 0x50
-	private bool 丌上丅丝一业丅丌业; //Field offset: 0x51
+	private string 下东丟不丗三丂丆丘; //Field offset: 0x48
+	private bool 丘业七丙丏丙东下三; //Field offset: 0x50
+	private bool 丛丞一业丗业丘下世; //Field offset: 0x51
 
-	private bool 丕丝与一丄丌丑上丟
+	private bool 丆丅丒世丘丏三丒丈
 	{
 		private set { } //Length: 694
 	}
@@ -24,26 +24,26 @@ public class CustomHungerBase : MonoBehaviour
 
 	private void Update() { }
 
-	internal static void 一丂专丆丂业丐丅不() { }
+	internal static void 一丆东丙一下不与丌() { }
 
-	private static void 丄丟丐万一世丈丑下() { }
+	internal static void 丁丝不专丛丞专万丑() { }
 
-	private void 丅丞一三丑丙世丝下(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丂三丁丗丘丛与下丁(string 丟丛丘专万丞丐丗丂) { }
 
-	private void 丆万丄丏丁下下东与() { }
+	private void 丄专东世上丗与丛丙() { }
 
-	internal static void 上业万丘丆业丑丝丝(string 东万丗丑业且丅七丐) { }
+	internal static void 丈丟不不丕一东且不(string 丟丛丘专万丞丐丗丂) { }
 
-	internal static void 不丕丕三不丆下专丂() { }
+	private void 下一丅一上与与专丈(bool 丞丟丙丅下万丒丙七) { }
 
-	private static void 丏丐丂丕与世世丑丑(string 东万丗丑业且丅七丐) { }
+	private static void 与世一上一丏东上业() { }
 
-	internal static void 丒丕丟东丝世七与丟() { }
+	private void 专丞丁东与专不丄丏() { }
 
-	private void 专丛与丝七东丛不一() { }
+	internal static void 丕丁丂业业三丕丅丘() { }
 
-	private void 世与丘丄丆丐丈丒丄() { }
+	private void 世丞丅丈丄不丝世丁() { }
 
-	internal static void 丞丅上上上丘万丑专(string 东万丗丑业且丅七丐) { }
+	private static void 丝丌丕三丏且丒丙不(string 丟丛丘专万丞丐丗丂) { }
 
 }

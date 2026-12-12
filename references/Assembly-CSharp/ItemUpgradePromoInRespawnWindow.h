@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"ItemUpgradePromoInRespawnWindow"sv, "field"sv, "upgradeButton"sv, "private GameObject upgradeButton; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
     {"ItemUpgradePromoInRespawnWindow"sv, "field"sv, "upgrBtnEfficiencyLabelObject"sv, "private GameObject upgrBtnEfficiencyLabelObject; //Field offset: 0x48"sv, "[SerializeField]"sv, 16, 72},
     {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "ItemUpgradePromoInRespawnWindow"sv, "public ItemUpgradePromoInRespawnWindow() { }"sv, ""sv, 18, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "七丁丘东丈丛世业世"sv, "internal void 七丁丘东丈丛世业世(bool 丈丅丘丈丏且东下丑) { }"sv, ""sv, 20, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丆一丞上不丈世丞与"sv, "private bool 丆一丞上不丈世丞与(丆东丛万七一丗与七 世丅丐丆丘业丂丒丂) { }"sv, ""sv, 22, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丗丗丅七丈万丑不丑"sv, "private int 丗丗丅七丈万丑不丑(ItemRecord 世丅丐丆丘业丂丒丂) { }"sv, ""sv, 24, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丕三丑七丕七丄七万"sv, "internal void 丕三丑七丕七丄七万(bool 丈丅丘丈丏且东下丑) { }"sv, ""sv, 26, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丙一丐丈丈丄七丄业"sv, "internal 丆东丛万七一丗与七 丙一丐丈丈丄七丄业() { }"sv, ""sv, 28, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "东丘丏与丁东不一世"sv, "internal void 东丘丏与丁东不一世(丆东丛万七一丗与七 世丅丐丆丘业丂丒丂, bool 丂丏丞丁万且不丆丏) { }"sv, ""sv, 30, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "七丘东丑丄与世业不"sv, "private bool 七丘东丑丄与世业不(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }"sv, ""sv, 20, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丆上丑丈世丈万丁丝"sv, "private int 丆上丑丈世丈万丁丝(ItemRecord 万丙且丕丑丛丕下下) { }"sv, ""sv, 22, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丈丁七七丐丝专丆丟"sv, "internal void 丈丁七七丐丝专丆丟(bool 丂东丛丂上业一丘丛) { }"sv, ""sv, 24, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "上丘且丄丌丆丑丕丁"sv, "internal 丟七世丄一世一丘上 上丘且丄丌丆丑丕丁() { }"sv, ""sv, 26, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丌三三不丒丒业一丁"sv, "internal void 丌三三不丒丒业一丁(丟七世丄一世一丘上 万丙且丕丑丛丕下下, bool 丛丄东世一专丁万丐) { }"sv, ""sv, 28, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丒且丕不下与丏丐不"sv, "internal void 丒且丕不下与丏丐不(bool 丂东丛丂上业一丘丛) { }"sv, ""sv, 30, -1},
 }};
 }

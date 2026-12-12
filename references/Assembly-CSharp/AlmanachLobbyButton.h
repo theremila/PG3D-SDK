@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"AlmanachLobbyButton.<>c"sv, "field"sv, "<>9__6_0"sv, "public static Action <>9__6_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"AlmanachLobbyButton.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"AlmanachLobbyButton.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"AlmanachLobbyButton.<>c"sv, "method"sv, "东七东丄丅上丁业与"sv, "internal void 东七东丄丅上丁业与() { }"sv, ""sv, 15, -1},
+    {"AlmanachLobbyButton.<>c"sv, "method"sv, "丈丄丗七丅七丈丏丑"sv, "internal void 丈丄丗七丅七丈丏丑() { }"sv, ""sv, 15, -1},
     {"AlmanachLobbyButton"sv, "field"sv, "needLevelLabel"sv, "private UILabel needLevelLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 20, 32},
     {"AlmanachLobbyButton"sv, "field"sv, "lockedState"sv, "private GameObject lockedState; //Field offset: 0x28"sv, "[SerializeField]"sv, 22, 40},
     {"AlmanachLobbyButton"sv, "field"sv, "unlockedState"sv, "private GameObject unlockedState; //Field offset: 0x30"sv, "[SerializeField]"sv, 24, 48},
@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"AlmanachLobbyButton"sv, "method"sv, "GoToAlmanach"sv, "public void GoToAlmanach() { }"sv, ""sv, 28, -1},
     {"AlmanachLobbyButton"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 30, -1},
     {"AlmanachLobbyButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 32, -1},
-    {"AlmanachLobbyButton"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "private void 丙一丈丞上万丑业丝() { }"sv, ""sv, 34, -1},
+    {"AlmanachLobbyButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "private void 世丅专与且万丌丗七() { }"sv, ""sv, 34, -1},
 }};
 }

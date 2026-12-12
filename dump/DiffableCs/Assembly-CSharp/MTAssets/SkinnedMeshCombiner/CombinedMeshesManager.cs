@@ -4,7 +4,7 @@ namespace MTAssets.SkinnedMeshCombiner;
 [ExecuteInEditMode]
 public class CombinedMeshesManager : MonoBehaviour
 {
-	internal enum 丁丁丐与丟下丐业与 : int
+	internal enum 丆丒丅丄且丁与不专 : int
 	{
 		OneMeshPerMaterial = 0,
 		AllInOne = 1,
@@ -15,7 +15,7 @@ public class CombinedMeshesManager : MonoBehaviour
 	[HideInInspector]
 	public GameObject rootGameObject; //Field offset: 0x20
 	[HideInInspector]
-	public 丁丁丐与丟下丐业与 mergeMethodUsed; //Field offset: 0x28
+	public 丆丒丅丄且丁与不专 mergeMethodUsed; //Field offset: 0x28
 	[HideInInspector]
 	public GameObject resultOfConversionToStaticMesh; //Field offset: 0x30
 	[HideInInspector]

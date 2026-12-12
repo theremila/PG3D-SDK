@@ -1,26 +1,21 @@
 //Type is in global namespace
 
-internal class ShaderTestCubeController : MonoBehaviour, 东与一丈丄丅丒丟丁
+internal class ShaderTestCubeController : MonoBehaviour, 世一世丝三丅丗东丏
 {
 	[SerializeField]
 	private TextMesh text; //Field offset: 0x20
 	[SerializeField]
 	private Shader[] shaders; //Field offset: 0x28
-	private int 丟专丙丏丙丕万业丙; //Field offset: 0x30
+	private int 万不专丆世世东丒丌; //Field offset: 0x30
 	[CompilerGenerated]
-	private int <丝上下丈丝丞丁丑丄>k__BackingField; //Field offset: 0x34
+	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x34
 
-	public override float 七丘世丙丗丑丟东丛
-	{
-		 get { } //Length: 9
-	}
-
-	public override Transform 丑丛万专丌丙丘世丂
+	public override Transform 丂专丗丏丁丑丁东下
 	{
 		 get { } //Length: 35
 	}
 
-	public override int 业丑东东丌业丅丅丒
+	public override int 丐丏专专三丂丄且万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -28,14 +23,19 @@ internal class ShaderTestCubeController : MonoBehaviour, 东与一丈丄丅丒�
 		 set { } //Length: 4
 	}
 
-	public override bool 东世丈丙且上丝丂丞
+	public override bool 业下不业丏丐专丂业
 	{
 		 get { } //Length: 3
 	}
 
+	public override float 丟丂丞业业下丅东不
+	{
+		 get { } //Length: 9
+	}
+
 	public ShaderTestCubeController() { }
 
-	public override void ApplyDamage(float 丙世上丂业万丅丝丛, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, Collider 上丆与万丕丐丌丌丕, Vector3 丁丞丗丕丞下丒丌三, 且业丏与七丘东丝丞 丙七丘专上丑丄丆丌, 丞丗丄丛七丘世世丕 一丟丙丂丂丈丁丑丙 = 0, string 丄万上丆与丘且一丆 = "", int 丐丙上丄东世丐七丘 = 0, 丑丁七丟东丙三一专 丐丐丐三专业专与丑 = null) { }
+	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
 
 	private void Awake() { }
 
@@ -50,15 +50,15 @@ internal class ShaderTestCubeController : MonoBehaviour, 东与一丈丄丅丒�
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丟上七丗不下丐) { }
+	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
 
 	private void Update() { }
 
-	private void 丛专且与世丄丐丘丐(int 世丙丒丁丅丁丆丕丌) { }
+	private void 丅丐丄丁上且丆丈丗(int 丑丌丂丌专丛丕丌丐) { }
 
-	private void 丝与三世丘不丐丛丂() { }
+	private void 下且丄丟丐专丕丞且() { }
 
 }

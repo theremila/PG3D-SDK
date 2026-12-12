@@ -24,8 +24,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "WeaponSkinsDataStorage"sv, "private static WeaponSkinsDataStorage() { }"sv, ""sv, 28, -1},
     {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "WeaponSkinsDataStorage"sv, "public WeaponSkinsDataStorage() { }"sv, ""sv, 30, -1},
     {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "get_Instance"sv, "internal static WeaponSkinsDataStorage get_Instance() { }"sv, ""sv, 32, -1},
-    {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "丆丕三丈丛业丂上丙"sv, "private static WeaponSkinsDataStorage 丆丕三丈丛业丂上丙() { }"sv, ""sv, 34, -1},
-    {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "专丐丁丌七七丁丏东"sv, "internal List<Int32> 专丐丁丌七七丁丏东(int 东业丒丌丐上东丝丅) { }"sv, ""sv, 36, -1},
-    {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "东不丞东丂不丄不丕"sv, "private void 东不丞东丂不丄不丕() { }"sv, ""sv, 38, -1},
+    {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "与丘丕丏上丂丄丈东"sv, "internal List<Int32> 与丘丕丏上丂丄丈东(int 不丒下丕丑七丈丘下) { }"sv, ""sv, 34, -1},
+    {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "业丞丁不丟丛东东不"sv, "private static WeaponSkinsDataStorage 业丞丁不丟丛东东不() { }"sv, ""sv, 36, -1},
+    {"PGCompany.WeaponSkinsDataStorage"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 38, -1},
 }};
 }

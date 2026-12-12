@@ -2,9 +2,9 @@
 
 internal sealed class LobbySeasonBanner : BannerWindow
 {
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0
 
-	internal static bool 丙丑丈丛丑万丗丈专
+	internal static bool 下丕七东七丞丒丑丌
 	{
 		internal get { } //Length: 626
 	}
@@ -17,8 +17,8 @@ internal sealed class LobbySeasonBanner : BannerWindow
 
 	protected virtual void OnEnable() { }
 
-	private void 不且业丟丄与上丒与() { }
+	internal static bool 专丁且丆丑下业丏专() { }
 
-	internal static bool 丞丈不丐丐丈丄上且() { }
+	private void 丝三丗上丌丆丑丌丒() { }
 
 }

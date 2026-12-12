@@ -3,10 +3,10 @@
 public class ScenePrerenderer : MonoBehaviour
 {
 	public Camera activeCamera; //Field offset: 0x20
-	private RenderTexture 一万丈下业七丒丂七; //Field offset: 0x28
+	private RenderTexture 丅万丌丒丗丘三丌业; //Field offset: 0x28
 	public bool FinishPrerendering; //Field offset: 0x30
 	public GameObject[] objsToRender; //Field offset: 0x38
-	private GameObject 世丈下丈与丆不业丅; //Field offset: 0x40
+	private GameObject 丝世专三丛丑丘丙万; //Field offset: 0x40
 
 	public ScenePrerenderer() { }
 
@@ -14,6 +14,6 @@ public class ScenePrerenderer : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丁万丄丁丑丁东丁丝() { }
+	private void 丈丕上丝七丞丂丟上() { }
 
 }

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/USPViewComponentRewardCells.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "USPViewComponentRewardCells"sv, "internal sealed class USPViewComponentRewardCells : SPViewComponentBase"sv, ""sv, 3, -1},
-    {"USPViewComponentRewardCells"sv, "class"sv, "且世丗丟东不丗七丒"sv, "private sealed class 且世丗丟东不丗七丒"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"USPViewComponentRewardCells.且世丗丟东不丗七丒"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"USPViewComponentRewardCells.且世丗丟东不丗七丒"sv, "method"sv, "且世丗丟东不丗七丒"sv, "public 且世丗丟东不丗七丒() { }"sv, ""sv, 10, -1},
-    {"USPViewComponentRewardCells.且世丗丟东不丗七丒"sv, "method"sv, "一丂丐丝业丛业丄丁"sv, "internal bool 一丂丐丝业丛业丄丁(丘丕丟丑丏丟业丝丞 x) { }"sv, ""sv, 12, -1},
+    {"USPViewComponentRewardCells"sv, "class"sv, "下下丆丙丒万丑丝丕"sv, "private sealed class 下下丆丙丒万丑丝丕"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"USPViewComponentRewardCells.下下丆丙丒万丑丝丕"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"USPViewComponentRewardCells.下下丆丙丒万丑丝丕"sv, "method"sv, "下下丆丙丒万丑丝丕"sv, "public 下下丆丙丒万丑丝丕() { }"sv, ""sv, 10, -1},
+    {"USPViewComponentRewardCells.下下丆丙丒万丑丝丕"sv, "method"sv, "与丗且丆东丈丏下三"sv, "internal bool 与丗且丆东丈丏下三(上丈丏丁丗三丑世丑 x) { }"sv, ""sv, 12, -1},
     {"USPViewComponentRewardCells"sv, "field"sv, "enableIfCells"sv, "private List<GameObject> enableIfCells; //Field offset: 0x58"sv, "[SerializeField]"sv, 17, 88},
     {"USPViewComponentRewardCells"sv, "field"sv, "disableIfCells"sv, "private List<GameObject> disableIfCells; //Field offset: 0x60"sv, "[SerializeField]"sv, 19, 96},
-    {"USPViewComponentRewardCells"sv, "field"sv, "与丂不丂业三下丕上"sv, "private 丘丕丟丑丏丟业丝丞 与丂不丂业三下丕上; //Field offset: 0x68"sv, ""sv, 20, 104},
+    {"USPViewComponentRewardCells"sv, "field"sv, "丟上世丒丅七专丏丙"sv, "private 上丈丏丁丗三丑世丑 丟上世丒丅七专丏丙; //Field offset: 0x68"sv, ""sv, 20, 104},
     {"USPViewComponentRewardCells"sv, "method"sv, "USPViewComponentRewardCells"sv, "public USPViewComponentRewardCells() { }"sv, ""sv, 22, -1},
-    {"USPViewComponentRewardCells"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 24, -1},
+    {"USPViewComponentRewardCells"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 24, -1},
 }};
 }

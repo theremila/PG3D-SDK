@@ -3,10 +3,10 @@
 [DisallowMultipleComponent]
 internal sealed class EnemiesLabel : MonoBehaviour
 {
-	private UILabel 丁丈上下下三丕丅丝; //Field offset: 0x20
-	private ZombieCreator 七丌不丕且丘丐专下; //Field offset: 0x28
-	private KeyValuePair<Int32, String> 丙丞丁东万世丝丐丛; //Field offset: 0x30
-	private string 丘万丄丗丒丂丐丌丗; //Field offset: 0x40
+	private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20
+	private ZombieCreator 上东七丙丗万丆不丕; //Field offset: 0x28
+	private KeyValuePair<Int32, String> 东三一专丐上丈业丂; //Field offset: 0x30
+	private string 丆三七丕丁丟七丝丒; //Field offset: 0x40
 
 	public EnemiesLabel() { }
 
@@ -16,10 +16,10 @@ internal sealed class EnemiesLabel : MonoBehaviour
 
 	private void Update() { }
 
-	private static bool 丁丈丆丛丌丏上丒丞(int 且丌丆丌与丄丗丙丛) { }
+	private void 丁丟丑丑丏丅丘丟丗(int 下三丒与业不与且七) { }
 
-	private void 丑丅丟丙专丕下丁丝(int 且丌丆丌与丄丗丙丛) { }
+	private static bool 七一东丅且丌一丆丏(int 下三丒与业不与且七) { }
 
-	private string 丒三专丐丏万业与七(int 丞丝丒万丄上丒丅丑) { }
+	private string 且丗丑下丟业一一业(int 丁丑上丌下专丈一丆) { }
 
 }

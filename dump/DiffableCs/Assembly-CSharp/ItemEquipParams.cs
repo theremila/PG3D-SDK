@@ -2,7 +2,7 @@
 
 internal sealed class ItemEquipParams : PGBehaviour
 {
-	internal 丆东丛万七一丗与七 七三丙上丕丒与丁丘; //Field offset: 0x50
+	internal 丟七世丄一世一丘上 且丂上丘东三业专下; //Field offset: 0x50
 
 	public ItemEquipParams() { }
 

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"RedLightSoundSystem"sv, "field"sv, "stopMusic"sv, "private AudioClip stopMusic; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"RedLightSoundSystem"sv, "field"sv, "runMusic"sv, "private AudioClip runMusic; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"RedLightSoundSystem"sv, "method"sv, "RedLightSoundSystem"sv, "public RedLightSoundSystem() { }"sv, ""sv, 12, -1},
-    {"RedLightSoundSystem"sv, "method"sv, "PlayRunForTime"sv, "public void PlayRunForTime(float 与丒丘一丌不万万丘) { }"sv, ""sv, 14, -1},
+    {"RedLightSoundSystem"sv, "method"sv, "PlayRunForTime"sv, "public void PlayRunForTime(float 丏一丒上丛丝丏三丌) { }"sv, ""sv, 14, -1},
     {"RedLightSoundSystem"sv, "method"sv, "PlayStop"sv, "public void PlayStop() { }"sv, ""sv, 16, -1},
     {"RedLightSoundSystem"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
     {"RedLightSoundSystem"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},

@@ -3,16 +3,16 @@
 internal sealed class AcceptWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与丄丅丑下七不丐丞
+	private sealed class 万不世丏业不丆丕上
 	{
 		public Action OnSucces; //Field offset: 0x10
 		public Action OnCancle; //Field offset: 0x18
 
-		public 与丄丅丑下七不丐丞() { }
+		public 万不世丏业不丆丕上() { }
 
-		internal void 一丂丐丝业丛业丄丁(object sender, EventArgs e) { }
+		internal void 丁专七上丛不上丌万(object sender, EventArgs e) { }
 
-		internal void 世丐丘一七一丌丛丟(object sender, EventArgs e) { }
+		internal void 与丗且丆东丈丏下三(object sender, EventArgs e) { }
 
 	}
 
@@ -28,7 +28,7 @@ internal sealed class AcceptWindow : PGBehaviour
 	public string installBundleKey; //Field offset: 0x78
 	public string btnInstallBundleKey; //Field offset: 0x80
 	public string btnInstallSeasonKey; //Field offset: 0x88
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x90
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x90
 
 	public AcceptWindow() { }
 
@@ -36,7 +36,7 @@ internal sealed class AcceptWindow : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Setup(bool 丟上万三丟丆丏专丙, Action 丁丟且丒丁专上世三, Action 丝丁丑丒业丛且七万) { }
+	public void Setup(bool 丑丈丏丑丛丐丕且三, Action 专不七万丞不专且一, Action 丘七丑丄丙一不丏丑) { }
 
 	public void U_BackRequest() { }
 

@@ -3,14 +3,14 @@
 internal class FlasksDungeonObject : SubscribeOnTriggerObject
 {
 	[CompilerGenerated]
-	private static Action<FlasksDungeonObject> 丞丛世下下丑世丞丟; //Field offset: 0x0
+	private static Action<FlasksDungeonObject> 丞丑丙与七与丈丁一; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<FlasksDungeonObject> 丄上丌专世丐丗与下; //Field offset: 0x30
-	private bool 三下丒下丌丅丝丌丑; //Field offset: 0x38
+	private Action<FlasksDungeonObject> 且丛丒丐上下丐七丑; //Field offset: 0x30
+	private bool 丛丌与上丘丝丞丘丁; //Field offset: 0x38
 	[SerializeField]
 	private AudioClip _clip; //Field offset: 0x40
 
-	internal event Action<FlasksDungeonObject> 丄上丌专世丐丗与下
+	internal event Action<FlasksDungeonObject> 且丛丒丐上下丐七丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -18,7 +18,7 @@ internal class FlasksDungeonObject : SubscribeOnTriggerObject
 		internal remove { } //Length: 172
 	}
 
-	internal static event Action<FlasksDungeonObject> 丞丛世下下丑世丞丟
+	internal static event Action<FlasksDungeonObject> 丞丑丙与七与丈丁一
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -30,24 +30,24 @@ internal class FlasksDungeonObject : SubscribeOnTriggerObject
 
 	private void OnDestroy() { }
 
-	private void OnMasterClientSwitched(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	private void OnMasterClientSwitched(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	protected virtual void 丁上丄不丂下丘万丒(int 三世丈丐丘不七东万) { }
+	[CompilerGenerated]
+	internal void 一丆丙丐丑世万丄丒(Action<FlasksDungeonObject> 丞丟丙丅下万丒丙七) { }
+
+	protected virtual void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }
 
 	[CompilerGenerated]
-	internal static void 丌丞东丌丏业下不一(Action<FlasksDungeonObject> 丞丟丟上七丗不下丐) { }
+	internal static void 丏丌丑丘丟世下丂丂(Action<FlasksDungeonObject> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丒丗七丒下与丈丗丙(Action<FlasksDungeonObject> 丞丟丟上七丗不下丐) { }
+	internal void 丝丁且业万七不万丁(Action<FlasksDungeonObject> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丒丕丘丐三丏万丌丄(Action<FlasksDungeonObject> 丞丟丟上七丗不下丐) { }
-
-	[CompilerGenerated]
-	internal void 丗万丕不业丙业万世(Action<FlasksDungeonObject> 丞丟丟上七丗不下丐) { }
+	internal static void 丞不丈万丒丘丈下一(Action<FlasksDungeonObject> 丞丟丙丅下万丒丙七) { }
 
 }

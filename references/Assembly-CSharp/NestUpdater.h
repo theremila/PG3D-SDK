@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "NestUpdater"sv, "internal sealed class NestUpdater : PGBehaviour"sv, ""sv, 3, -1},
     {"NestUpdater"sv, "method"sv, "NestUpdater"sv, "public NestUpdater() { }"sv, ""sv, 6, -1},
     {"NestUpdater"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 8, -1},
-    {"NestUpdater"sv, "method"sv, "且丒丐丆丗与且丏且"sv, "private void 且丒丐丆丗与且丏且() { }"sv, ""sv, 10, -1},
+    {"NestUpdater"sv, "method"sv, "且丐业丛丛丗丝万丐"sv, "private void 且丐业丛丛丗丝万丐() { }"sv, ""sv, 10, -1},
 }};
 }

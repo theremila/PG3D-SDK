@@ -2,28 +2,28 @@ namespace Rilisoft;
 
 internal sealed class VIPController : Singleton<VIPController>
 {
-	internal const string 不丝丐丑七三丕不丘; //Field offset: 0x0
-	internal const string 上丅丟丆丏业丘丑丛; //Field offset: 0x0
-	internal const string 丗世七下东世丁丁丈; //Field offset: 0x0
-	internal const string 丂一丗丙三且丞丁丛; //Field offset: 0x0
-	internal const string 丑上丞丌三丒丌下丕; //Field offset: 0x0
-	internal const string 丄丘业上丄万丌丝丙; //Field offset: 0x0
-	private static 丁丕三丟业丟七专不 下丁丆丂业上且与下; //Field offset: 0x0
-	private static bool 丒丅丌丑丂丏丙且丘; //Field offset: 0x8
-	private static 丁丕三丟业丟七专不 丒专丒丑丂丂且丕下; //Field offset: 0xC
-	internal static bool 丏业丘且丐丏万丘丅; //Field offset: 0x14
-	internal static bool 且丙丄丈丏丗丝丟不; //Field offset: 0x15
-	internal readonly 且丁丁丐不下万丑一 丛三丛且丑丐丝丙世; //Field offset: 0x20
-	internal readonly 丙丗丈与东不丗下万 丁丂丕三上万世东丞; //Field offset: 0x28
-	internal readonly 丙丗丈与东不丗下万 上丏世与丌丙业东丟; //Field offset: 0x30
-	internal readonly 丙丗丈与东不丗下万 下丘丅下丛丏三丕丆; //Field offset: 0x38
-	internal readonly 丙丗丈与东不丗下万 七与丝且丌且业业丟; //Field offset: 0x40
-	internal Action 丐专丌三丛业上丈丒; //Field offset: 0x48
-	private bool 丌三下丐丘专丆丂世; //Field offset: 0x50
+	internal const string 不丁丝丞东丐丘丘丄; //Field offset: 0x0
+	internal const string 丟丏三丛丟丏丗万上; //Field offset: 0x0
+	internal const string 东丏丞且七丐万丄丛; //Field offset: 0x0
+	internal const string 丕业丄丌丂丑丕丑丞; //Field offset: 0x0
+	internal const string 东丅丆丘丘丙丙下一; //Field offset: 0x0
+	internal const string 丞丆丄丏业丘丒丒丅; //Field offset: 0x0
+	private static 丑丑丗丂丝丗丕三专 丏丞丏三丒万丂丘丐; //Field offset: 0x0
+	private static bool 且东丙七丒丄丈丂不; //Field offset: 0x8
+	private static 丑丑丗丂丝丗丕三专 专下丞不丒丑万世世; //Field offset: 0xC
+	internal static bool 与丏丛丆丘丕丈丞不; //Field offset: 0x14
+	internal static bool 世七丌丘丑丟丁丟七; //Field offset: 0x15
+	internal readonly 丒万专丁丛丈丕丟丈 丆丕丈丗丈丝丑专一; //Field offset: 0x20
+	internal readonly 丝世万专不且丑七丕 丗七不丆业丘丑丆丄; //Field offset: 0x28
+	internal readonly 丝世万专不且丑七丕 丞丅丝丏丈三上丄万; //Field offset: 0x30
+	internal readonly 丝世万专不且丑七丕 三三三丙丛丘世丘丅; //Field offset: 0x38
+	internal readonly 丝世万专不且丑七丕 丕丐上丄丁七丝丌丒; //Field offset: 0x40
+	internal Action 东东丄丌世丆丆丙三; //Field offset: 0x48
+	private bool 丘丈且丑万不不专丑; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<Boolean> 不丗三丝丙下丏丒丌; //Field offset: 0x58
+	private Action<Boolean> 丞丙丅三丈丘三丐丘; //Field offset: 0x58
 
-	internal event Action<Boolean> 不丗三丝丙下丏丒丌
+	internal event Action<Boolean> 丞丙丅三丈丘三丐丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -31,65 +31,65 @@ internal sealed class VIPController : Singleton<VIPController>
 		internal remove { } //Length: 172
 	}
 
-	internal static int 丂东万世七丁下下不
-	{
-		internal get { } //Length: 78
-		internal set { } //Length: 86
-	}
-
-	internal static int 丄与业丅东业丕丄与
+	internal static int 丁丐丏丘不丅专丘专
 	{
 		internal get { } //Length: 82
 		internal set { } //Length: 90
 	}
 
-	internal static bool 三丞专与世丂丆丙丟
+	internal int 万与丛业丙丁丕东丑
+	{
+		internal get { } //Length: 296
+		private set { } //Length: 132
+	}
+
+	internal static int 下丏上丛丁丛万丆丝
+	{
+		internal get { } //Length: 78
+		internal set { } //Length: 86
+	}
+
+	internal static bool 丌丑丗三丒丌丆东丑
+	{
+		internal get { } //Length: 376
+	}
+
+	private Nullable<Int32> 丌丙丛丅不下且丘丛
+	{
+		private get { } //Length: 150
+	}
+
+	internal int 不一丁业与专且丁丝
+	{
+		internal get { } //Length: 296
+		private set { } //Length: 132
+	}
+
+	internal int 丏上丏下丏不丌丝世
+	{
+		internal get { } //Length: 296
+		private set { } //Length: 132
+	}
+
+	internal int 丑丐七丕丝业丗专丂
+	{
+		internal get { } //Length: 177
+	}
+
+	internal bool 丑丒丐丂丝三丄东丏
+	{
+		internal get { } //Length: 21
+	}
+
+	internal static bool 业不不专丐东丑且上
 	{
 		internal get { } //Length: 79
 		internal set { } //Length: 84
 	}
 
-	internal int 下丙丌上丕丐丈万七
-	{
-		internal get { } //Length: 296
-		private set { } //Length: 132
-	}
-
-	internal int 与一丝世丌丐专丁业
-	{
-		internal get { } //Length: 296
-		private set { } //Length: 132
-	}
-
-	private Nullable<Int32> 丐丘丄且丛丛丑丐丘
-	{
-		private get { } //Length: 150
-	}
-
-	internal bool 丑东丑三丘丟与丒专
-	{
-		internal get { } //Length: 21
-	}
-
-	internal int 丕丟丂与丑丗与丙丐
+	internal int 丟东丝丁丙与一丂三
 	{
 		internal get { } //Length: 45
-	}
-
-	internal static bool 丛丑且业丞丈下丛业
-	{
-		internal get { } //Length: 376
-	}
-
-	internal int 丛丛丟专丝丂丙下且
-	{
-		internal get { } //Length: 177
-	}
-
-	internal int 丞丏丆丘上丁丐上丙
-	{
-		internal get { } //Length: 296
-		private set { } //Length: 132
 	}
 
 	private static VIPController() { }
@@ -104,64 +104,64 @@ internal sealed class VIPController : Singleton<VIPController>
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal void 丁三丑丆丗不丂丅丈(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	internal static void 一丛下不丞丟丘丌丁(int 丞丟丙丅下万丒丙七) { }
 
-	internal int 丁丗丌丐且丝丘东三() { }
+	internal static int 丂丂丄且丈丒丝丙上() { }
 
-	internal int 丁丕丘丒丗丄丈丕万() { }
+	private void 丂下丙丅不世丒丝丙(int 丞丟丙丅下万丒丙七) { }
 
-	private void 丁丘不丁丌下丗丌且(int 七丂三丂丌上丌丘丄) { }
+	internal int 七丐丙丆专业丆丛丑() { }
 
-	private void 丁丘不丁丌下丗丌且() { }
+	private void 丅七万丄丕丒丂丆丏(int 丆丒丂上丌万丟丗丗) { }
 
-	internal bool 丂丝东丝三丘专与世() { }
+	private void 丆丆世丐丕丕丂专丞(int 七丐丛七丈万丕丁丈) { }
 
-	internal void 七丏业丈上丏且上丞(int 上丆丗丙丐丘丅丄丈, 丗下丞上丞丕丒丗丒 丅世丏下丕丒且七丝 = null) { }
+	internal int 万不丗七丅丐丘万上() { }
 
-	private Nullable<Int32> 丅丐丞丕世丗丁世丈() { }
+	private void 下不丘丗三业丘丞丝(int 丞丟丙丅下万丒丙七) { }
 
-	internal int 万丆丆丙专丁丈丂丄() { }
+	internal void 丌上丛东一丅一与丝() { }
 
-	internal static void 万专丙丞丒业与丆丆(int 丞丟丟上七丗不下丐) { }
+	internal static void 丌丙丆丐且东丆丂丞(int 丞丟丙丅下万丒丙七) { }
 
-	internal void 上丒丒丟丒一万七丏(int 上丆丗丙丐丘丅丄丈, 丗下丞上丞丕丒丗丒 丅世丏下丕丒且七丝 = null) { }
+	private void 丌丟丁丞丟业丗丟丄(int 七丐丛七丈万丕丁丈) { }
 
-	private void 不东丙丑丏丌业丂丅(int 丞丟丟上七丗不下丐) { }
-
-	internal static bool 丏丑丏一三丒丄丆丕() { }
-
-	internal static void 丐丕丐丄七丕丆专丁(int 丞丟丟上七丗不下丐) { }
-
-	internal static int 丒丅世上七丑七丏丙() { }
-
-	internal static int 丒丈丗丈世丐丄与与() { }
-
-	internal int 丒丗与丟丟丁丙丌丟() { }
-
-	private void 专丅丌丄丅丘业且万(int 丆丁丞丆丄世丈不一) { }
-
-	internal static bool 且一与丈丐丑丂与专() { }
-
-	private void 丕丈丝丑丒丁丂丒丌(int 上丆丗丙丐丘丅丄丈) { }
-
-	internal static void 丕东三丕丆上丑丝丟(bool 丞丟丟上七丗不下丐) { }
+	internal static bool 不丆丙丕丙丏与丝丁() { }
 
 	[CompilerGenerated]
-	internal void 世丈三业七丈丕且万(Action<Boolean> 丞丟丟上七丗不下丐) { }
+	internal void 与一丅丟与不丌三丘(Action<Boolean> 丞丟丙丅下万丒丙七) { }
 
-	private void 世丗丄万丌丑丄丈丑(int 丞丟丟上七丗不下丐) { }
+	private void 与万不丗丂专丒丈专() { }
 
-	internal int 丘丂丈丑丏业丏丏丄() { }
+	internal void 丏丘且不丂丂一丕不() { }
 
-	private void 丘上丙丒三丒丂一三(int 丞丟丟上七丗不下丐) { }
+	private void 丑万丐东丐丙丞专不() { }
 
-	private void 丙丗丐世三丂丄不丅(int 丆丁丞丆丄世丈不一) { }
+	private void 丑万丐东丐丙丞专不(int 丅东三丑丏专丁世丄) { }
 
-	internal void 丝三不丘专丘丟丐丈() { }
+	internal static bool 丒世丑三且丆与上丝() { }
 
-	internal void 丞上上东丘丁丄丆丂() { }
+	internal bool 专东丒丗丐东丏三丈() { }
 
-	private void 丞上且东丘丟丁业业() { }
+	internal int 且下丟丝丒与与丟专() { }
+
+	[CompilerGenerated]
+	internal void 且丘东丅丈丞不丛丐(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+
+	private Nullable<Int32> 世上万丘一一下一丆() { }
+
+	internal void 世丒丑世丐丆丁东下(int 丆丒丂上丌万丟丗丗, 专七丆丈上三丘东丒 万丈丒丛世丗业丁七 = null) { }
+
+	internal static int 丘丐丟丑丝专丗一丈() { }
+
+	internal void 丘丗东不丕丁一丝东(int 丆丒丂上丌万丟丗丗, 专七丆丈上三丘东丒 万丈丒丛世丗业丁七 = null) { }
+
+	internal int 丘且万不丂丈丝下七() { }
+
+	internal static void 丛丒丌丞丐丂三丘与(bool 丞丟丙丅下万丒丙七) { }
+
+	private void 东丂七丌丆丌业一丌(int 丞丟丙丅下万丒丙七) { }
+
+	internal int 丟丟业丟丘丂七与丕() { }
 
 }

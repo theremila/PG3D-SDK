@@ -3,7 +3,7 @@
 internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一一丙丑丙丄世与且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丗丕万一丞丟丒三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一一丙丑丙丄世与且(int <>1__state) { }
+		public 丂丗丕万一丞丟丒三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 
 	}
 
-	private const float 丟丑一丁丌下丝丗丕; //Field offset: 0x0
+	private const float 丂丟丝丆丑业丕不丞; //Field offset: 0x0
 	[SerializeField]
 	private MiniPoolMonoBehaviour _elementsCache; //Field offset: 0x20
 	[SerializeField]
@@ -51,7 +51,7 @@ internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 	private Transform _fullPosition; //Field offset: 0x30
 	[SerializeField]
 	private Transform _emptyPosition; //Field offset: 0x38
-	private 丗世三且丑三上丂一 丟丒东丈七丐丙丈丙; //Field offset: 0x40
+	private 丕丏丞与三丝丟三丙 丟上丞丈且业下与丐; //Field offset: 0x40
 
 	public PlayerDamagesIndicationInHealthBar() { }
 
@@ -61,21 +61,21 @@ internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 
 	private void OnDrawGizmos() { }
 
-	internal void 万不丌丄丒三丟丆世(float 丗丛上与三丙丞业一) { }
+	[IteratorStateMachine(typeof(丂丗丕万一丞丟丒三))]
+	private IEnumerator 丂丒丌与万上丝丛万(PlayerDamagesIndicationInHealthBarElement 与丘丒丑丅且丟丄丑, float 丘丗丙上且三丒丏丛, bool 丆与东丟专丛与丂丅 = false) { }
 
-	[IteratorStateMachine(typeof(一一丙丑丙丄世与且))]
-	private IEnumerator 上丌丗丂上一丏丟万(PlayerDamagesIndicationInHealthBarElement 上丞丑丂业丟丄上丞, float 丄专丄世与与丆丏丙, bool 上且丝丒专丑丌丌丞 = false) { }
+	internal void 丄万丅丘丗丁丒不丆(丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }
 
-	internal void 丑七业丆丝丅与丂一(丗世三且丑三上丂一 下丑丞丛丛丏世丐丆) { }
+	internal void 丌上丙不上三丆丑东(float 丅丄丌丏丏丈丑丗丆) { }
 
-	private void 丗下七丗丗丞丐丈丙(丑丁七丟东丙三一专 丙丐丌丂丗丙下上丒) { }
+	private void 丏丄丝不三三丌丁丐(丈丞丑丕丄丟专丐丁 丞万丑丁一丐丘丒丌) { }
 
-	internal void 且专丈七丘下丟丅丂(float 且一丞丐丕丒丆丕丑) { }
+	internal void 丏丟上丕丞七且七丅(float 与丙世专丑东东万不) { }
 
-	private void 业丁不世三丝丅丂丘(丒丝丑七与丛丐万三 丗丈丒丐下与丕丆专) { }
+	internal void 丒丑丛丒丆丈丏下丁(PlayerDamagesIndicationInHealthBarElement 丁丅丙丁丐丝七丒下) { }
 
-	internal void 业丙丐东丕不丌丑丏(PlayerDamagesIndicationInHealthBarElement 专世不不七一且下丌) { }
+	private void 世丞丌万丌一丁丈专(丕三丈丂且丞东丛丏 丘七丞丝专丝专丌且) { }
 
-	private Vector3 丞丄业丏丙下丐丗丐() { }
+	private Vector3 丟丘丗丒丕与丏丄丅() { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WindowWithOkButton.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "WindowWithOkButton"sv, "public class WindowWithOkButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WindowWithOkButton"sv, "field"sv, "丗丙七丁丆下丄万丅"sv, "private IDisposable 丗丙七丁丆下丄万丅; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"WindowWithOkButton"sv, "field"sv, "丅丑业万丈业丆下丏"sv, "private IDisposable 丅丑业万丈业丆下丏; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"WindowWithOkButton"sv, "method"sv, "WindowWithOkButton"sv, "public WindowWithOkButton() { }"sv, ""sv, 7, -1},
     {"WindowWithOkButton"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 9, -1},
     {"WindowWithOkButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},

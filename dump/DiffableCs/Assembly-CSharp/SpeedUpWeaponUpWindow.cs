@@ -3,30 +3,30 @@
 public class SpeedUpWeaponUpWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不一业东上且丅丌丁
+	private sealed class 业丟丐世万丌一下丑
 	{
-		public string str; //Field offset: 0x10
+		public string itemName; //Field offset: 0x10
 
-		public 不一业东上且丅丌丁() { }
+		public 业丟丐世万丌一下丑() { }
 
-		internal void 七不丟丘丘一丏业丘(UILabel l) { }
+		internal void 丟丕丅丒专丅万万丗(UILabel l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专一丈下东上丛丏丘
+	private sealed class 丟丙七业上不丕三万
 	{
-		public string itemName; //Field offset: 0x10
+		public string str; //Field offset: 0x10
 
-		public 专一丈下东上丛丏丘() { }
+		public 丟丙七业上不丕三万() { }
 
-		internal void 丁丅丝丁丗且东七丈(UILabel l) { }
+		internal void 不丝丅专专丒丗且丌(UILabel l) { }
 
 	}
 
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
-	private 丆丛丅业丕丆丛一丁 丛丏不专丐丛丂与丏; //Field offset: 0x28
-	private 丆丛丅业丕丆丛一丁 下丞上丄东丙专下丄; //Field offset: 0x30
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private 丄万丈世丄业丂丅与 且丈丆上上下上丄丂; //Field offset: 0x28
+	private 丄万丈世丄业丂丅与 业丝丌七丄丈下丐丒; //Field offset: 0x30
 	public UIBasicSprite speedUpItemImage; //Field offset: 0x38
 	public UIBasicSprite instantItemImage; //Field offset: 0x40
 	public UILabel[] speedupItemName; //Field offset: 0x48
@@ -35,24 +35,24 @@ public class SpeedUpWeaponUpWindow : MonoBehaviour
 	public PriceView speedupPrice; //Field offset: 0x60
 	public PriceView instantPrice; //Field offset: 0x68
 	[CompilerGenerated]
-	private bool <丄丝世丘世丘万丟丞>k__BackingField; //Field offset: 0x70
+	private bool <丙一专七丝丘丁丛不>k__BackingField; //Field offset: 0x70
 
-	private UIBasicSprite 丁世丕丕丕丈丙丙三
-	{
-		private get { } //Length: 107
-	}
-
-	private UIBasicSprite 丗与丅不丞丕丂东业
-	{
-		private get { } //Length: 107
-	}
-
-	internal bool 且不丅丒三业丐丏一
+	internal bool 丂丒且丐丈丅世与三
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
+	}
+
+	private UIBasicSprite 丂丞丌丏一专丒丄下
+	{
+		private get { } //Length: 107
+	}
+
+	private UIBasicSprite 七世丆万丛丒丅丗东
+	{
+		private get { } //Length: 107
 	}
 
 	public SpeedUpWeaponUpWindow() { }
@@ -61,31 +61,31 @@ public class SpeedUpWeaponUpWindow : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丂丝丅丄下丁东丑世() { }
+	private void 丂丅丐专下东东东丌() { }
 
-	internal static 七丈丂专丐丒丄专东 丄专丈丒丘一东丆丆(string 丕丅七丏专丏丌丗丄, bool 丟且丏世一与丄且丅 = false, bool 丏丟丐丘丛丈上丙丑 = false) { }
+	internal void 丂三丁丗丘丛与下丁(丄万丈世丄业丂丅与 丄丑世与丆丟丌东三, 丄万丈世丄业丂丅与 丘丗丂丂万丞丙丒丙, bool 不丌丞上丅丘丆丐与 = false) { }
 
-	private UIBasicSprite 丅上丏丒丟业丛丒丅() { }
+	private void 三丛丂丈与丈丕丑且() { }
+
+	private void 上丟丙丆东与且万丅() { }
+
+	internal static 丘丒七万丁丅下且丆 不三丗与一丂丄丑丑(string 且丌丏丒世丏丞专丝, bool 丒丏上丂万丄丐一万 = false, bool 不丌丞上丅丘丆丐与 = false) { }
+
+	private UIBasicSprite 与丗丝丒上东丝丐丙() { }
+
+	private void 丐万丝丙丟丒丞下万() { }
 
 	[CompilerGenerated]
-	private void 丅与世丘丒丑丛丟丘(bool 丞丟丟上七丗不下丐) { }
-
-	internal void 上业万丘丆业丑丝丝(丆丛丅业丕丆丛一丁 一丛业一丑下专丗丆, 丆丛丅业丕丆丛一丁 东万丐丕三丛丅一丗, bool 丏丟丐丘丛丈上丙丑 = false) { }
+	private void 丑下丅世世丁丛上丝(UILabel 且专丂与下丑丆丅专) { }
 
 	[CompilerGenerated]
-	internal bool 下丏丘万三丞丂三下() { }
+	private void 丒丘万不专丝不丕东(bool 丞丟丙丅下万丒丙七) { }
+
+	private 丘丒七万丁丅下且丆 专丝丑丐丒丛业七丕() { }
 
 	[CompilerGenerated]
-	private void 与丁丅东丒丛丙不丒(UILabel 丅丛丝不且丛丞丄丑) { }
+	internal bool 东七丝不七丅上丂丒() { }
 
-	private void 与丁且丟丅三丝专丐() { }
-
-	private UIBasicSprite 丒七东三与丏业专丞() { }
-
-	private void 丒专丆丕丆丝丛三丅() { }
-
-	private void 世丄东丕丝世丏丟不() { }
-
-	private 七丈丂专丐丒丄专东 业专东一业丕下丏不() { }
+	private UIBasicSprite 丟丙不三丏丂丅上丒() { }
 
 }

@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"CompetitionSelectPanel"sv, "field"sv, "noCompetitionMatches"sv, "private GameObject noCompetitionMatches; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"CompetitionSelectPanel"sv, "field"sv, "competitionOnHold"sv, "private GameObject competitionOnHold; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"CompetitionSelectPanel"sv, "field"sv, "competitionOnHoldTimer"sv, "private TimerUI competitionOnHoldTimer; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
-    {"CompetitionSelectPanel"sv, "field"sv, "丘万丁丗七丘丈专不"sv, "private bool 丘万丁丗七丘丈专不; //Field offset: 0x80"sv, ""sv, 17, 128},
+    {"CompetitionSelectPanel"sv, "field"sv, "丕下丞丞七丅下三丅"sv, "private bool 丕下丞丞七丅下三丅; //Field offset: 0x80"sv, ""sv, 17, 128},
     {"CompetitionSelectPanel"sv, "method"sv, "CompetitionSelectPanel"sv, "public CompetitionSelectPanel() { }"sv, ""sv, 19, -1},
     {"CompetitionSelectPanel"sv, "method"sv, "InfoBtnClicked"sv, "public void InfoBtnClicked() { }"sv, ""sv, 21, -1},
     {"CompetitionSelectPanel"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 23, -1},
     {"CompetitionSelectPanel"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 25, -1},
-    {"CompetitionSelectPanel"sv, "method"sv, "丂下丕丅丟万丌丟上"sv, "private void 丂下丕丅丟万丌丟上() { }"sv, ""sv, 27, -1},
-    {"CompetitionSelectPanel"sv, "method"sv, "上一丏与丌三万丕专"sv, "internal static void 上一丏与丌三万丕专() { }"sv, ""sv, 29, -1},
+    {"CompetitionSelectPanel"sv, "method"sv, "丏丙丄三丏不丘丅三"sv, "private void 丏丙丄三丏不丘丅三() { }"sv, ""sv, 27, -1},
+    {"CompetitionSelectPanel"sv, "method"sv, "业丏丕丒世三丞丝下"sv, "internal static void 业丏丕丒世三丞丝下() { }"sv, ""sv, 29, -1},
 }};
 }

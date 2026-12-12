@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"USPViewComponentSaleBadge"sv, "field"sv, "discountLabel"sv, "private UILabel discountLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"USPViewComponentSaleBadge"sv, "field"sv, "badge"sv, "private SaleBadgeApplier badge; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"USPViewComponentSaleBadge"sv, "method"sv, "USPViewComponentSaleBadge"sv, "public USPViewComponentSaleBadge() { }"sv, ""sv, 12, -1},
-    {"USPViewComponentSaleBadge"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 14, -1},
-    {"USPViewComponentSaleBadge"sv, "method"sv, "与东丗世且下专丐丄"sv, "private static int 与东丗世且下专丐丄(string 丒丌丕下丒丙丅丑丝) { }"sv, ""sv, 16, -1},
+    {"USPViewComponentSaleBadge"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 14, -1},
+    {"USPViewComponentSaleBadge"sv, "method"sv, "世万丞与丂丒丟丆丝"sv, "private static int 世万丞与丂丒丟丆丝(string 丆丂丂丂且丂丕专丞) { }"sv, ""sv, 16, -1},
 }};
 }

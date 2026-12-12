@@ -18,17 +18,17 @@ internal sealed class EventCenterCalendarEntryView : PGBehaviour
 	private GameObject state_NoTime; //Field offset: 0x80
 	[SerializeField]
 	private GameObject pityTag; //Field offset: 0x88
-	private 丕万丆丘丑丕丁丟三 丘丗丘丒业东丘丛且; //Field offset: 0x90
-	private 三丆丅世丟丗丁丕丁 一丞丙丗丝与丌丞上; //Field offset: 0x98
-	private EventCenterCalendarDayView 丘专丕丛丄丁丌丅上; //Field offset: 0xA0
-	private EventCenterCalendarDayView 与丂丐下丟上丛丗丌; //Field offset: 0xA8
+	private 丑丌专一丞丄丙丝丐 丁专丗丐丈不一丆上; //Field offset: 0x90
+	private 丁丂丌世丆丆丞专丈 丛世丂且丐丟丐上丙; //Field offset: 0x98
+	private EventCenterCalendarDayView 下丅上万万七丞一丕; //Field offset: 0xA0
+	private EventCenterCalendarDayView 丌一丟丟丈丆丁丈丝; //Field offset: 0xA8
 
-	internal 三丆丅世丟丗丁丕丁 万上丙丘且世三上丗
+	internal 丁丂丌世丆丆丞专丈 丅上丞丏丆丄丒七丙
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 丕万丆丘丑丕丁丟三 三丟丛丝且丂万上丕
+	internal 丑丌专一丞丄丙丝丐 专丕丛丌丙丕东丝丅
 	{
 		internal get { } //Length: 8
 	}
@@ -40,14 +40,14 @@ internal sealed class EventCenterCalendarEntryView : PGBehaviour
 	public void UpdatePosition() { }
 
 	[CompilerGenerated]
-	private bool 丈丄丅世丝丁七万丕(三丆丅世丟丗丁丕丁 丈丞丗丞丞丂世丆丒) { }
+	private bool 丂丁丄万且丅丘丛七(丁丂丌世丆丆丞专丈 丛丟丆丅丆丞丟丗丁) { }
 
-	internal 丕万丆丘丑丕丁丟三 丏丈业业丗不丆丌丙() { }
+	private static bool 丅丝专世万丄丟上丘(丑丌专一丞丄丙丝丐 丑丐丕丆三丈丁万丐) { }
 
-	private static bool 丐丟业丝丒丐丞丞丁(丕万丆丘丑丕丁丟三 丌七东下七丌丈上丐) { }
+	internal 丑丌专一丞丄丙丝丐 丏丄丕丝丄丈且丏丈() { }
 
-	internal void 丙一丈丞上万丑业丝(丕万丆丘丑丕丁丟三 丌七东下七丌丈上丐, EventCenterCalendarDayView 不丐丈丝丄丙业丛丟, EventCenterCalendarDayView 上万丐丄丝世丌丅丞) { }
+	internal 丁丂丌世丆丆丞专丈 专下丒丑丞世丐丄万() { }
 
-	internal 三丆丅世丟丗丁丕丁 东一业下丒丏且丒与() { }
+	internal void 世丅专与且万丌丗七(丑丌专一丞丄丙丝丐 丑丐丕丆三丈丁万丐, EventCenterCalendarDayView 丁丆丘不丝业专丁世, EventCenterCalendarDayView 丅丒七丅一上丒七丂) { }
 
 }

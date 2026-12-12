@@ -14,11 +14,11 @@ public class MatchHistoryPlayerContextMenu : ContextMenuBase
 
 		public <>c() { }
 
-		internal bool 丆东丂丞专世且丄业(ContextMenuItemBase x) { }
+		internal bool 下丗上一不下世丕与(ContextMenuItemBase x) { }
 
-		internal bool 丛丘东七丙丟丆上专(ContextMenuItemBase x) { }
+		internal bool 下世东丟与丝丈丙丕(ContextMenuItemBase x) { }
 
-		internal bool 丟丛丞上上业业丗与(ContextMenuItemBase x) { }
+		internal bool 专与业且三丞东丟且(ContextMenuItemBase x) { }
 
 	}
 
@@ -30,7 +30,7 @@ public class MatchHistoryPlayerContextMenu : ContextMenuBase
 	private int _itemSpace; //Field offset: 0x44
 	[SerializeField]
 	private UITable _table; //Field offset: 0x48
-	private Transform 与丒一丌丘丌东丈专; //Field offset: 0x50
+	private Transform 且三丐东丝丛丁专丆; //Field offset: 0x50
 	public string Target; //Field offset: 0x58
 	public MatchHistoryPlayerView TargetView; //Field offset: 0x60
 	public Transform pointerLeft; //Field offset: 0x68
@@ -42,10 +42,10 @@ public class MatchHistoryPlayerContextMenu : ContextMenuBase
 
 	public void Refresh() { }
 
-	public virtual void Show(Transform 下丑丞丛丛丏世丐丆, Vector3 丑丌且丆丛丞与丌丒) { }
+	public virtual void Show(Transform 上世业且丁丝且丆丘, Vector3 丅丞丗丄不丙丞上一) { }
 
 	public void UpdateRoleChangingItems() { }
 
-	private void 丞丙三丁丆世丆且丂(GameObject 下丑丞丛丛丏世丐丆) { }
+	private void 东丕且东丐丈七且丂(GameObject 上世业且丁丝且丆丘) { }
 
 }

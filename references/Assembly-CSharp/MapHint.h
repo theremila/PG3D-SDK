@@ -16,14 +16,14 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"MapHint"sv, "field"sv, "monitorView"sv, "public AssetBundlesStateMonitorView monitorView; //Field offset: 0x68"sv, ""sv, 9, 104},
     {"MapHint"sv, "field"sv, "enableIfBundleLoaded"sv, "public GameObject enableIfBundleLoaded; //Field offset: 0x70"sv, ""sv, 10, 112},
     {"MapHint"sv, "field"sv, "disableIfBundleLoaded"sv, "public GameObject disableIfBundleLoaded; //Field offset: 0x78"sv, ""sv, 11, 120},
-    {"MapHint"sv, "field"sv, "丏丐东万一丌丐丒丛"sv, "private 不丕丏丞世七东丁丘 丏丐东万一丌丐丒丛; //Field offset: 0x80"sv, ""sv, 12, 128},
+    {"MapHint"sv, "field"sv, "丏丑丕万丕与专七东"sv, "private 丒下一世丗丕与丅万 丏丑丕万丕与专七东; //Field offset: 0x80"sv, ""sv, 12, 128},
     {"MapHint"sv, "method"sv, "MapHint"sv, "public MapHint() { }"sv, ""sv, 14, -1},
     {"MapHint"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"MapHint"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"MapHint"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 20, -1},
     {"MapHint"sv, "method"sv, "U_DownloadButtonPressed"sv, "public void U_DownloadButtonPressed() { }"sv, ""sv, 22, -1},
-    {"MapHint"sv, "method"sv, "三且丐专丐世上丆上"sv, "internal void 三且丐专丐世上丆上(SceneInfo 三一丒丌丐万下与业) { }"sv, ""sv, 24, -1},
-    {"MapHint"sv, "method"sv, "三且丐专丐世上丆上"sv, "internal void 三且丐专丐世上丆上(SceneInfo 三一丒丌丐万下与业, 业与东丞七丛万且丝 下丂丟丛不丅丆三丏) { }"sv, ""sv, 26, -1},
-    {"MapHint"sv, "method"sv, "三且丐专丐世上丆上"sv, "internal void 三且丐专丐世上丆上(不丕丏丞世七东丁丘 东丂三丑不东一丛丙) { }"sv, ""sv, 28, -1},
+    {"MapHint"sv, "method"sv, "丌东丝丞丟丐下丂丅"sv, "internal void 丌东丝丞丟丐下丂丅(SceneInfo 丂上丂丑丝丂丛上丅) { }"sv, ""sv, 24, -1},
+    {"MapHint"sv, "method"sv, "丌东丝丞丟丐下丂丅"sv, "internal void 丌东丝丞丟丐下丂丅(SceneInfo 丂上丂丑丝丂丛上丅, 与丁东一丛丕不丄丞 丛丑丄丑丞丆丕丛丂) { }"sv, ""sv, 26, -1},
+    {"MapHint"sv, "method"sv, "丌东丝丞丟丐下丂丅"sv, "internal void 丌东丝丞丟丐下丂丅(丒下一世丗丕与丅万 丐且丈丑丏丌专丂不) { }"sv, ""sv, 28, -1},
 }};
 }

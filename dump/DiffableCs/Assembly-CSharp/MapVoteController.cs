@@ -3,7 +3,7 @@
 public class MapVoteController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丗丝一且万丕丕丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丌丕丐下丒丂丗丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class MapVoteController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丗丝一且万丕丕丘(int <>1__state) { }
+		public 丅丌丕丐下丒丂丗丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,12 +42,24 @@ public class MapVoteController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈上丐丙专丏丈且丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丏与丑下东丑丁丈
+	{
+		public Task futureToWait; //Field offset: 0x10
+
+		public 万丏与丑下东丑丁丈() { }
+
+		internal bool 丞不丑丗丂丘丆丑丗() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 三万丒丛世丅丒丗专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public MapVoteController <>4__this; //Field offset: 0x20
-		private WaitForSecondsRealtime <waitForSecondsRealtime>5__2; //Field offset: 0x28
+		private string <urlDataAddress>5__2; //Field offset: 0x28
+		private UnityWebRequest <request>5__3; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -62,7 +74,7 @@ public class MapVoteController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈上丐丙专丏丈且丒(int <>1__state) { }
+		public 三万丒丛世丅丒丗专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -78,10 +90,23 @@ public class MapVoteController : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
+		private void 丞且下七且丒三且专() { }
+
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丒世丄丂万万专世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丆世丑不丏丕丑不
+	{
+		public Task futureToWait; //Field offset: 0x10
+
+		public 丏丆世丑不丏丕丑不() { }
+
+		internal bool 世丝丈丗业三丗丞丝() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘与丙丘世丝一丗丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -103,7 +128,7 @@ public class MapVoteController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丒世丄丂万万专世(int <>1__state) { }
+		public 丘与丙丘世丝一丗丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -119,18 +144,17 @@ public class MapVoteController : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 不丐与丅丌丄三丅丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业一丌丒三丝丅丕万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public MapVoteController <>4__this; //Field offset: 0x20
-		private string <urlDataAddress>5__2; //Field offset: 0x28
-		private UnityWebRequest <request>5__3; //Field offset: 0x30
+		private WaitForSecondsRealtime <waitForSecondsRealtime>5__2; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -145,7 +169,7 @@ public class MapVoteController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不丐与丅丌丄三丅丅(int <>1__state) { }
+		public 业一丌丒三丝丅丕万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -161,62 +185,38 @@ public class MapVoteController : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
-
 	}
 
-	[CompilerGenerated]
-	private sealed class 丕专三丘万且上丆丅
-	{
-		public Task futureToWait; //Field offset: 0x10
+	internal static MapVoteController 上业三三专丝世业世; //Field offset: 0x0
+	private const float 丄丝且丞丒丛丛丌丐; //Field offset: 0x0
+	private const float 丗丄丝丑世丘业丐且; //Field offset: 0x0
+	private const int 丁万丝丙业丙丝东丛; //Field offset: 0x0
+	internal static string 丑丘丞下丆丙丌丁上; //Field offset: 0x8
+	internal static string 七丏上世丛七万且丟; //Field offset: 0x10
+	internal static string 丄丈丒丌下业丗丙丗; //Field offset: 0x18
+	internal static string 丁三丗丐丈专丘丆三; //Field offset: 0x20
+	internal Dictionary<与丁东一丛丕不丄丞, List`1<Int32>> 丝三丙万丒下丘丑丆; //Field offset: 0x20
+	internal Dictionary<与丁东一丛丕不丄丞, Dictionary`2<Int32, Int32>> 丏丗下丕丙丌丆七世; //Field offset: 0x28
+	internal Dictionary<与丁东一丛丕不丄丞, List`1<SceneInfo>> 专丝丌业丈一不丏丏; //Field offset: 0x30
+	internal long 丞一下丟丈丕丕且丆; //Field offset: 0x38
+	internal long 业丈丘丛丄丄东丞东; //Field offset: 0x40
+	internal Action 丘丙不丈丈丌不万丛; //Field offset: 0x48
+	private bool 与丌万丞丏万丌且丒; //Field offset: 0x50
+	private bool 丛丄丄东丟丆且东东; //Field offset: 0x51
 
-		public 丕专三丘万且上丆丅() { }
-
-		internal bool 丄专丌丒丗丈丁丒丁() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东专丐丗万丗丂上丛
-	{
-		public Task futureToWait; //Field offset: 0x10
-
-		public 东专丐丗万丗丂上丛() { }
-
-		internal bool 丟丁一丁七三一且丁() { }
-
-	}
-
-	internal static MapVoteController 下万丝丛业丁一丕丁; //Field offset: 0x0
-	private const float 专丄业东下七丐七丕; //Field offset: 0x0
-	private const float 业丆世丝一且丝万丟; //Field offset: 0x0
-	private const int 丑下丛丛三且丛丏业; //Field offset: 0x0
-	internal static string 丏且丈丅且丅专丐不; //Field offset: 0x8
-	internal static string 丁丄丗丂一丘丅丒与; //Field offset: 0x10
-	internal static string 业丕且与丈且丘丗丘; //Field offset: 0x18
-	internal static string 业丐且一世丅丄丒丐; //Field offset: 0x20
-	internal Dictionary<业与东丞七丛万且丝, List`1<Int32>> 不万丅丐三丞业世丕; //Field offset: 0x20
-	internal Dictionary<业与东丞七丛万且丝, Dictionary`2<Int32, Int32>> 丛业业世丐丘丂三与; //Field offset: 0x28
-	internal Dictionary<业与东丞七丛万且丝, List`1<SceneInfo>> 下丞丒丟三不丝三七; //Field offset: 0x30
-	internal long 丟丙业不东世下不三; //Field offset: 0x38
-	internal long 且与万丞丕业与下一; //Field offset: 0x40
-	internal Action 三丞三丟丕丒丆一丐; //Field offset: 0x48
-	private bool 业丈丆万丝丄丗丕丛; //Field offset: 0x50
-	private bool 一上丈且丞丏下七专; //Field offset: 0x51
-
-	internal static string 丆丌丟七丄丝丘丏丟
-	{
-		internal get { } //Length: 44
-	}
-
-	internal static string 丐丒丏丄丛丂万丅丐
-	{
-		internal get { } //Length: 44
-	}
-
-	private static bool 丕丄丌丟丘丙丞上丂
+	private static bool 丄世丒不与丆丂三一
 	{
 		private get { } //Length: 64
+	}
+
+	internal static string 三七不东丕丕丅一丐
+	{
+		internal get { } //Length: 44
+	}
+
+	internal static string 丞丘丏丐丏业与专丛
+	{
+		internal get { } //Length: 44
 	}
 
 	private static MapVoteController() { }
@@ -227,52 +227,52 @@ public class MapVoteController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal void 一三丞且且丒丆丘丑() { }
+	[IteratorStateMachine(typeof(丅丌丕丐下丒丂丗丆))]
+	private IEnumerator 一一丟丑丂且丂丐专() { }
 
-	private bool 一丐丏丟与业丄丗丝(long 与丒丘一丌不万万丘) { }
+	[IteratorStateMachine(typeof(丘与丙丘世丝一丗丟))]
+	private IEnumerator 一三丒三与丞与上下() { }
 
-	private void 一丒丈东丄丞丏丙东() { }
+	internal bool 丄业丌业丏丝世丘专() { }
 
-	internal void 七七三丌丄丌丙丕丝() { }
+	internal List<SceneInfo> 万专丘丝丂一丞丘七(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	private void 丈丂丗丙丆丘万下三() { }
+	[IteratorStateMachine(typeof(业一丌丒三丝丅丕万))]
+	private IEnumerator 丈丆丗丂丑丏丞丆丘() { }
 
-	[IteratorStateMachine(typeof(万丗丝一且万丕丕丘))]
-	private IEnumerator 丈万一丕丆东丘丙丐() { }
+	internal void 丈丑一万丞三丄丆丗() { }
 
-	private void 丈丗丄不下丏丐丙上() { }
+	internal static string 丈丘丏与丑丑专丐丟() { }
 
-	internal int 上下丄丌东一丕丛丈(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
+	private void 上上与丛专丏丒丆业() { }
 
-	[IteratorStateMachine(typeof(不丐与丅丌丄三丅丅))]
-	private IEnumerator 丌丑万丐业丒丌业丗() { }
+	[IteratorStateMachine(typeof(三万丒丛世丅丒丗专))]
+	private IEnumerator 上丑丆丒丄丛上丝丗() { }
 
-	private static bool 不丌世丘丂丅丕丙专() { }
+	internal int 下丄丈与丛丘丟丒丝(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, int 三上业万丕丏丒丝下) { }
 
-	[IteratorStateMachine(typeof(丌丒世丄丂万万专世))]
-	private IEnumerator 与东不不业丑专丝丅() { }
+	private static bool 下世丝丘与丞丁丐丄() { }
 
-	internal bool 丑丂不丈且东丝丙丑() { }
+	internal bool 不丐丆世下下东业七(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, int 丁丆不丛下丘丑三与) { }
 
-	private void 丒丞一丐万丏不一丑() { }
+	private void 不丐丝丄与业丕丑丒() { }
 
-	internal static string 专丘下上丞三且丘丄() { }
+	internal int 丏一业丙丙业世丐丐(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	internal static string 专丘丘三丗业丅丝不() { }
+	internal long 专丏丗东业丗丄七丒() { }
 
-	internal bool 丗丞丘世丗上业不世(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝, SceneInfo 世丐丗丙丙丒丒丏丄) { }
+	internal void 丗世丞丅丏丒专上丕() { }
 
-	internal List<SceneInfo> 且一丒三上三丆丈丞(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
+	internal bool 且丂东丁专业三丕丘(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, SceneInfo 丄丞专且世丞丗丘万) { }
 
-	internal int 世三丂丛丛丅丆下丂(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝, int 专世丁下丘丂下丆丌) { }
+	private bool 且丈东丏丅丞万不业(long 丏一丒上丛丝丏三丌) { }
 
-	internal bool 世丒丕不上七下丁不(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝, int 丗七丄丈丌丁万丒七) { }
+	private void 世上丑丈丐丑丗丝下() { }
 
-	[IteratorStateMachine(typeof(丈上丐丙专丏丈且丒))]
-	private IEnumerator 丘三上丌丂东东丏丑() { }
+	private void 丘丟丑丂不不不丄丆() { }
 
-	internal long 丞丐丅丈万丂丂丒专() { }
+	internal static string 丙丞丂丄世丅丈不丞() { }
 
-	internal void 丟丆丐三且与丟丕上(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝, int 丗七丄丈丌丁万丒七) { }
+	internal void 丟业丛丙丛不丏且专(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, int 丁丆不丛下丘丑三与) { }
 
 }

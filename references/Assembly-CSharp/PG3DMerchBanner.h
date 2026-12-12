@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_6f437f03eb4d78a381bf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PG3DMerchBanner.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {""sv, "class"sv, "PG3DMerchBanner"sv, "internal sealed class PG3DMerchBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
-    {"PG3DMerchBanner"sv, "field"sv, "与丒丅丐丝丟不专专"sv, "internal static bool 与丒丅丐丝丟不专专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {""sv, "class"sv, "PG3DMerchBanner"sv, "internal sealed class PG3DMerchBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
+    {"PG3DMerchBanner"sv, "field"sv, "丄丑三丄丌丐丝丌且"sv, "internal static bool 丄丑三丄丌丐丝丌且; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PG3DMerchBanner"sv, "method"sv, "PG3DMerchBanner"sv, "public PG3DMerchBanner() { }"sv, ""sv, 7, -1},
     {"PG3DMerchBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 9, -1},
     {"PG3DMerchBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 11, -1},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PG3DMerchBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 21, -1},
     {"PG3DMerchBanner"sv, "method"sv, "U_GoToInstagram"sv, "public void U_GoToInstagram() { }"sv, ""sv, 23, -1},
     {"PG3DMerchBanner"sv, "method"sv, "U_GoToWebStore"sv, "public void U_GoToWebStore() { }"sv, ""sv, 25, -1},
-    {"PG3DMerchBanner"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 27, -1},
+    {"PG3DMerchBanner"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 27, -1},
 }};
 }

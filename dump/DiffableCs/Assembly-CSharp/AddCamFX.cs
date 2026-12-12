@@ -7,6 +7,6 @@ internal sealed class AddCamFX : MonoBehaviour
 
 	private void Start() { }
 
-	private Component 丗三世丅与东丞且丛(Component 丌万且三丛丁丁丄丘, GameObject 丛七丘丕三三下丐东) { }
+	private Component 丑丌丙七丆丈丐不丗(Component 业专且世丗万上丆东, GameObject 丁丆丞丒世一丂丐丄) { }
 
 }

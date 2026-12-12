@@ -2,7 +2,7 @@
 
 [AddComponentMenu("Photon Networking/Photon Transform View")]
 [RequireComponent(typeof(PhotonView))]
-public class PhotonTransformView : MonoBehaviour, 业丞专与丗丁不丏上
+public class PhotonTransformView : MonoBehaviour, 业丅丌万下丞丁丅丅
 {
 	[SerializeField]
 	public PhotonTransformViewPositionModel m_PositionModel; //Field offset: 0x20
@@ -10,15 +10,15 @@ public class PhotonTransformView : MonoBehaviour, 业丞专与丗丁不丏上
 	public PhotonTransformViewRotationModel m_RotationModel; //Field offset: 0x28
 	[SerializeField]
 	public PhotonTransformViewScaleModel m_ScaleModel; //Field offset: 0x30
-	private 丆丁丐下且不业丛丈 专丈上业丌业七丛上; //Field offset: 0x38
-	private 丏丌丞丘丘丏丘万丁 丌丏丄丞丝七下丝丈; //Field offset: 0x40
-	private 丛七与丑丞丅七世丌 万丁丐一世丗七专丝; //Field offset: 0x48
-	private PhotonView 丈一丏丂丈丗专东上; //Field offset: 0x50
-	private bool 丕丆丂丆专丞丛上东; //Field offset: 0x58
-	private bool 七丒丆下丏七不七丗; //Field offset: 0x59
-	private Transform 专丆与一丒丄丞丘丕; //Field offset: 0x60
+	private 丞丌丝上丕丑与丆万 丝上丄万七不丗丝专; //Field offset: 0x38
+	private 丝丂丗丂丟业三与丕 三丒丈不丁丂丂不丂; //Field offset: 0x40
+	private 万丂丆丆三丂丞且东 丄丆丈丕万丝专丗一; //Field offset: 0x48
+	private PhotonView 丑世业丐且专丘丗丟; //Field offset: 0x50
+	private bool 上丅上丕丈业三丟丅; //Field offset: 0x58
+	private bool 上丝七且且七世丕丒; //Field offset: 0x59
+	private Transform 一丞且下七三丄丑丒; //Field offset: 0x60
 
-	private Transform 丝丕专丆丁且丆丛万
+	private Transform 丅世世丐三万世三三
 	{
 		private get { } //Length: 124
 	}
@@ -29,20 +29,20 @@ public class PhotonTransformView : MonoBehaviour, 业丞专与丗丁不丏上
 
 	private void OnEnable() { }
 
-	public override void OnPhotonSerializeView(万万丐专世丟七丝丏 丁万丟丐与丌丒丒丅, 丙专三丏丌丒业一且 世丐丗丙丙丒丒丏丄) { }
+	public override void OnPhotonSerializeView(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗, 业且东丕三丁丟与世 丄丞专且世丞丗丘万) { }
 
-	public void SetSynchronizedValues(Vector3 丑丛丘丌上丑丕丘丄, float 万丕一七万三丒丘丈) { }
+	public void SetSynchronizedValues(Vector3 万一丏三丕业三下丙, float 丒丝丌丗丄且世七丙) { }
 
 	private void Update() { }
 
-	private void 上丝丅丟丐一丝且世() { }
+	private void 丂不且不丝丆丙上丏() { }
 
-	private void 丌丆三丄不且一下丌() { }
+	private void 丆丗丁丑丐丂东丒东() { }
 
-	private void 丌丆丗丒丆丘不且与() { }
+	private void 万与丏专上且丐丗丁() { }
 
-	private void 丗上丝上上丟丑丟东() { }
+	private void 上丑且丕丙丂且丈丐() { }
 
-	private Transform 丘丐且丈丈丅上丌七() { }
+	private Transform 与丕世且丞丄丝七丗() { }
 
 }

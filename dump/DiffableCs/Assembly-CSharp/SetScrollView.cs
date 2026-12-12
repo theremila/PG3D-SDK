@@ -3,7 +3,7 @@
 internal sealed class SetScrollView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且七一丝丐七东丞下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丄丟一丟丙丆不丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class SetScrollView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且七一丝丐七东丞下(int <>1__state) { }
+		public 丞丄丟一丟丙丆不丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,7 +49,7 @@ internal sealed class SetScrollView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(且七一丝丐七东丞下))]
-	private IEnumerator 与下丙万丂不丝丆东() { }
+	[IteratorStateMachine(typeof(丞丄丟一丟丙丆不丁))]
+	private IEnumerator 丘东丆丑世世丟丘下() { }
 
 }

@@ -3,7 +3,7 @@
 internal sealed class ImposterPlayerCountCondition : BaseConditionEndRound
 {
 	[CompilerGenerated]
-	private sealed class 上且三丄丄丅丛下万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝东东丕一世丝丕丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class ImposterPlayerCountCondition : BaseConditionEndRound
 		}
 
 		[DebuggerHidden]
-		public 上且三丄丄丅丛下万(int <>1__state) { }
+		public 丝东东丕一世丝丕丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,15 +40,15 @@ internal sealed class ImposterPlayerCountCondition : BaseConditionEndRound
 
 	}
 
-	private Coroutine 丗丁不丈丂丗丒丒下; //Field offset: 0x30
+	private Coroutine 丗丞丗且丒丈三一与; //Field offset: 0x30
 
 	public ImposterPlayerCountCondition() { }
 
-	[IteratorStateMachine(typeof(上且三丄丄丅丛下万))]
-	private IEnumerator 丐七丞专丝丈三七丁() { }
+	internal virtual void 三丛丑丈丘世专丈下() { }
 
-	internal virtual void 且不丆丒丑一丑下丞() { }
+	[IteratorStateMachine(typeof(丝东东丕一世丝丕丁))]
+	private IEnumerator 丗三丕万丐万不丈丂() { }
 
-	internal virtual void 丘且专与丑丐丗业丏() { }
+	internal virtual void 丝丝丙万一丏丛丁世() { }
 
 }

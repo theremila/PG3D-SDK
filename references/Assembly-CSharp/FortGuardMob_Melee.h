@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FortGuardMob_Melee"sv, "method"sv, "FortGuardMob_Melee"sv, "public FortGuardMob_Melee() { }"sv, ""sv, 9, -1},
     {"FortGuardMob_Melee"sv, "method"sv, "IsCanAttackCurrentTarget"sv, "public virtual bool IsCanAttackCurrentTarget() { }"sv, ""sv, 11, -1},
     {"FortGuardMob_Melee"sv, "method"sv, "Shot"sv, "public virtual void Shot() { }"sv, ""sv, 13, -1},
-    {"FortGuardMob_Melee"sv, "method"sv, "七万丑丅东三丕与丕"sv, "private bool 七万丑丅东三丕与丕() { }"sv, ""sv, 15, -1},
+    {"FortGuardMob_Melee"sv, "method"sv, "丞丛丘丕世与一丛丐"sv, "private bool 丞丛丘丕世与一丛丐() { }"sv, ""sv, 15, -1},
 }};
 }

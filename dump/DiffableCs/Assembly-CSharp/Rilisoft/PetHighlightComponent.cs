@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class PetHighlightComponent : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丈丆业不丌且丅丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丟丌业三丈不丝丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class PetHighlightComponent : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丈丆业不丌且丅丘(int <>1__state) { }
+		public 七丟丌业三丈不丝丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ public class PetHighlightComponent : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏且与丌丞丝东万丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且且丒丟东丁东丗丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -64,7 +64,7 @@ public class PetHighlightComponent : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏且与丌丞丝东万丅(int <>1__state) { }
+		public 且且丒丟东丁东丗丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -82,16 +82,16 @@ public class PetHighlightComponent : MonoBehaviour
 
 	}
 
-	private static readonly int 丑丞不丐丈与丁专七; //Field offset: 0x0
-	private Color 上丛下丐与丛丒丐丌; //Field offset: 0x20
-	[七世与丄专丌丁七东]
-	private Texture 丟丒丌丝丆丐一丂丆; //Field offset: 0x30
-	private Coroutine 丟丁丌丞丅丒七丒七; //Field offset: 0x38
-	private bool 丅丗丘丌专丕丟丛丙; //Field offset: 0x40
+	private static readonly int 万丅丏专丏上丂丛丂; //Field offset: 0x0
+	private Color 丑丐三丟丛丙不万丈; //Field offset: 0x20
+	[丐丂丅东东丂丂丄丆]
+	private Texture 下世丕丛丗丟上不东; //Field offset: 0x30
+	private Coroutine 丒下一丕丛丆丟丁丙; //Field offset: 0x38
+	private bool 不丅丌七丛丙东丆丏; //Field offset: 0x40
 	[SerializeField]
 	private Texture2D _damageTexture; //Field offset: 0x48
-	private Coroutine 且三丆丐丗丏七上三; //Field offset: 0x50
-	private bool 上丟下不丄丄专东且; //Field offset: 0x58
+	private Coroutine 丑丞丟一丑丟与丆丏; //Field offset: 0x50
+	private bool 丗丗丞一丛丒不丁专; //Field offset: 0x58
 	[SerializeField]
 	private Color _immortalColor; //Field offset: 0x5C
 	[SerializeField]
@@ -110,20 +110,20 @@ public class PetHighlightComponent : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private void 下丕丞丞丈丈专下丄() { }
+	private void 七丒丘专丛丒世丑一() { }
 
-	internal void 丐丁丗丟丆丑七世上(float 与丒丘一丌不万万丘) { }
+	[IteratorStateMachine(typeof(且且丒丟东丁东丗丘))]
+	private IEnumerator 三上丕丈不丟下三且() { }
 
-	[IteratorStateMachine(typeof(丏且与丌丞丝东万丅))]
-	private IEnumerator 专不三丄丐七下丅丈() { }
+	internal void 与丞丄专三丄与业万(float 丏一丒上丛丝丏三丌) { }
 
-	internal void 丕丌丛一丆下丝且丌() { }
+	[IteratorStateMachine(typeof(七丟丌业三丈不丝丐))]
+	private IEnumerator 专世丒丆丌上丅三一() { }
 
-	internal void 世七丆下丝丙世丝三() { }
+	private void 业下丆丈下专丟丞丑(Color 丘东专丑七丗丌业世) { }
 
-	[IteratorStateMachine(typeof(下丈丆业不丌且丅丘))]
-	private IEnumerator 丙丘丗丗下丑丅专丘() { }
+	internal void 丛丁专七万且下丟专() { }
 
-	private void 业丆丗丒三丌七万丏(Color 下三东上丆三丘丟丈) { }
+	internal void 丝丛万丐东三与丌与() { }
 
 }

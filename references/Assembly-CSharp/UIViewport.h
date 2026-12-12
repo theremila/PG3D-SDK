@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UIViewport"sv, "field"sv, "bottomRight"sv, "public Transform bottomRight; //Field offset: 0x38"sv, ""sv, 12, 56},
     {"UIViewport"sv, "field"sv, "fullSize"sv, "public float fullSize; //Field offset: 0x40"sv, ""sv, 13, 64},
     {"UIViewport"sv, "field"sv, "disableChangeCameraState"sv, "public bool disableChangeCameraState; //Field offset: 0x44"sv, ""sv, 14, 68},
-    {"UIViewport"sv, "field"sv, "丁丞丁七丂丈东丅业"sv, "private Camera 丁丞丁七丂丈东丅业; //Field offset: 0x48"sv, ""sv, 15, 72},
+    {"UIViewport"sv, "field"sv, "丄丄丌东丝丏丙丄丛"sv, "private Camera 丄丄丌东丝丏丙丄丛; //Field offset: 0x48"sv, ""sv, 15, 72},
     {"UIViewport"sv, "method"sv, "UIViewport"sv, "public UIViewport() { }"sv, ""sv, 17, -1},
     {"UIViewport"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 19, -1},
     {"UIViewport"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 21, -1},

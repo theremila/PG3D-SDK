@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/ChatScroll.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "ChatScroll"sv, "public class ChatScroll : MonoBehaviour"sv, ""sv, 3, -1},
     {"ChatScroll"sv, "field"sv, "_Textlist"sv, "public UITextListEdit _Textlist; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ChatScroll"sv, "field"sv, "丑丏世一世下丗专丟"sv, "private bool 丑丏世一世下丗专丟; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"ChatScroll"sv, "field"sv, "丐世下丏东丂丟丝丆"sv, "private bool 丐世下丏东丂丟丝丆; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ChatScroll"sv, "method"sv, "ChatScroll"sv, "public ChatScroll() { }"sv, ""sv, 8, -1},
     {"ChatScroll"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 10, -1},
     {"ChatScroll"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},

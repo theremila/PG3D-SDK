@@ -2,18 +2,18 @@
 
 internal sealed class SimpleProgressBarWithAnimation : PGBehaviour
 {
-	public class 七丗丁专丆丅一三丐
+	public class 丑丞下丁丈世丅万丞
 	{
-		internal int 丞丟丟上七丗不下丐; //Field offset: 0x10
-		internal int 丄与丄丅丕世丝丆七; //Field offset: 0x14
+		internal int 丞丟丙丅下万丒丙七; //Field offset: 0x10
+		internal int 丛丆丗专丗一世丙专; //Field offset: 0x14
 
-		public 七丗丁专丆丅一三丐() { }
+		public 丑丞下丁丈世丅万丞() { }
 
-		internal void 不丆与丅丟丑七下丝(七丗丁专丆丅一三丐 东丙丘丘万七且专丗) { }
+		internal void 丈不万丟东专丟业丒(丑丞下丁丈世丅万丞 丙丁不下下丅东丄三) { }
 
-		internal bool 丗丏丁丕一且专专丙(七丗丁专丆丅一三丐 东丙丘丘万七且专丗) { }
+		internal bool 丌丑丅丛丏丞三丄丌(丑丞下丁丈世丅万丞 丙丁不下下丅东丄三) { }
 
-		internal void 丕丁丄七东丛东三丒() { }
+		internal void 丛丈丛丈丟丘东丕一() { }
 
 	}
 
@@ -57,17 +57,17 @@ internal sealed class SimpleProgressBarWithAnimation : PGBehaviour
 	[SerializeField]
 	public List<UIRect> rectsToUpdate; //Field offset: 0xE0
 	public bool selectOnClick; //Field offset: 0xE8
-	private int 丞丕下与丈丙丛丟且; //Field offset: 0xEC
-	private int 七丟下丘万与三业七; //Field offset: 0xF0
-	private int 丐七丟丞丙丟三下下; //Field offset: 0xF4
-	internal Action 七丕丁丅丑丝且世下; //Field offset: 0xF8
-	internal Action 丅丑三丘三丆丐丄专; //Field offset: 0x100
-	private float 不下丏一丂丈丒丒三; //Field offset: 0x108
-	private bool 丟专万丌丕丌丅万丂; //Field offset: 0x10C
-	private float 丘不与上一业三丕丗; //Field offset: 0x110
-	private float 丝丅丁与世丅三七三; //Field offset: 0x114
+	private int 业且与不丗七丈丈丅; //Field offset: 0xEC
+	private int 一丄万丞丗业丁丂丒; //Field offset: 0xF0
+	private int 业丗丁丐丑上丛丗丝; //Field offset: 0xF4
+	internal Action 丝丏丈丗丌丅丈丙丟; //Field offset: 0xF8
+	internal Action 上下丏丄丂丘世丆业; //Field offset: 0x100
+	private float 丘丕上丏丅东丕丒专; //Field offset: 0x108
+	private bool 业丝丝业万世专专丆; //Field offset: 0x10C
+	private float 七丅丐三丛丂丒丁七; //Field offset: 0x110
+	private float 一丘丙丝丑专丁丕丙; //Field offset: 0x114
 
-	public float 丑丑丕丂丈与丗上丑
+	public float 一丟丝丛丛一丂丟丛
 	{
 		 get { } //Length: 9
 	}
@@ -82,22 +82,22 @@ internal sealed class SimpleProgressBarWithAnimation : PGBehaviour
 
 	public void UpdateRects() { }
 
-	private void 七下专万丗丙七东业() { }
+	private void 丁丆丕丗丗丂丐与丒() { }
 
-	private void 丌丒丕丆丌世丆不丐(int 万与七丕丟丝万丒世, int 丄与丄丅丕世丝丆七) { }
+	private void 万下且丟下丁丆丑丁() { }
 
-	private void 不丝丒丟丑万丄一丐() { }
+	internal void 丌且一丝且丕不丌与() { }
 
-	internal void 丑万丞七万丐丈丙丅(int 丐丗万三丗上东丒丛, int 丁丆丌丛与七与丂丛, int 丄与丄丅丕世丝丆七) { }
+	private void 不专东丛业丆业丒丂(int 丑世丌丛丐丝丈且七, int 丛丆丗专丗一世丙专) { }
 
-	internal void 且一丒七丘丁一丞丁() { }
+	internal void 且丟业丗下丕专上专(int 丝丈丒丑丕丕世三上, int 丕丄下丏一丐一丕丐, int 丛丆丗专丗一世丙专) { }
 
-	private void 且丁且万丆丙丆丟丑(string 三上上丒东丘丝一丅) { }
+	internal void 世丅专与且万丌丗七(int 丝丈丒丑丕丕世三上, int 丕丄下丏一丐一丕丐, int 丛丆丗专丗一世丙专, bool 下丄专丅上丂丑丄不 = true, bool 丌与业不丘万丌丌专 = false) { }
 
-	private void 世丐世丑丐世丆丅丑() { }
+	private void 世世丑且丞下一三丏(string 丘业丑丕丕丅丙与不) { }
 
-	internal void 世丝东七丌丆丂丌丌() { }
+	private void 东东不丁一世丏上世() { }
 
-	internal void 丙一丈丞上万丑业丝(int 丐丗万三丗上东丒丛, int 丁丆丌丛与七与丂丛, int 丄与丄丅丕世丝丆七, bool 丛丌丏七丙世丑丒丑 = true, bool 丐专不丈丑丒丐丆不 = false) { }
+	internal void 丟丌丐七上丞丗丙三() { }
 
 }

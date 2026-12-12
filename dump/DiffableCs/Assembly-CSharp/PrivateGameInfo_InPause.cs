@@ -3,12 +3,12 @@
 internal sealed class PrivateGameInfo_InPause : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下一丞与一丏丁世下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七下丄业与丗丏丝丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PrivateGameInfo_InPause <>4__this; //Field offset: 0x20
-		public 丏丑世丄东丘丌丙丙 r; //Field offset: 0x28
+		public 丙东丐不丘丝丂丞上 r; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -23,7 +23,7 @@ internal sealed class PrivateGameInfo_InPause : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下一丞与一丏丁世下(int <>1__state) { }
+		public 七下丄业与丗丏丝丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,11 +46,11 @@ internal sealed class PrivateGameInfo_InPause : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void ReadRoom(丏丑世丄东丘丌丙丙 丂丞丈丁业丐下三丕) { }
+	public void ReadRoom(丙东丐不丘丝丂丞上 丌不丈丑七丁丘三丅) { }
 
-	public void ReadRoomNextFrame(丏丑世丄东丘丌丙丙 丂丞丈丁业丐下三丕) { }
+	public void ReadRoomNextFrame(丙东丐不丘丝丂丞上 丌不丈丑七丁丘三丅) { }
 
-	[IteratorStateMachine(typeof(下一丞与一丏丁世下))]
-	private IEnumerator 丑丏丄丟丏上丙丗专(丏丑世丄东丘丌丙丙 丂丞丈丁业丐下三丕) { }
+	[IteratorStateMachine(typeof(七下丄业与丗丏丝丟))]
+	private IEnumerator 专丒丕丝丏丅上且世(丙东丐不丘丝丂丞上 丌不丈丑七丁丘三丅) { }
 
 }

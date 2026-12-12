@@ -3,49 +3,7 @@
 internal sealed class FreePlayThematicSoundsController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万七东丆不丗丞世七 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public FreePlayThematicSoundsController <>4__this; //Field offset: 0x20
-		public string clipName; //Field offset: 0x28
-		private IEnumerator<专丒丂丝业丅丐丝丟> <request>5__2; //Field offset: 0x30
-		private BackgroundMusicController <backgroundMusicController>5__3; //Field offset: 0x38
-		private MenuBackgroundMusic <menuBackgroundMusic>5__4; //Field offset: 0x40
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 万七东丆不丗丞世七(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 专丐丁丈丘一下丌丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不万世丁丏丌丐上丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -66,7 +24,7 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丐丁丈丘一下丌丞(int <>1__state) { }
+		public 不万世丁丏丌丐上丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -85,14 +43,56 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static FreePlayThematicSoundsController <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
-	private string <不一丁丄东丄丄丕丛>k__BackingField; //Field offset: 0x50
-	private readonly string 丝业世一丟三且丐丐; //Field offset: 0x58
-	private float 丙丑丌丑丌上东丞一; //Field offset: 0x60
-	private Coroutine 且丕丄丂下丛三丅丄; //Field offset: 0x68
+	private sealed class 丞丘三丂一丕丗东丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public FreePlayThematicSoundsController <>4__this; //Field offset: 0x20
+		public string clipName; //Field offset: 0x28
+		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private BackgroundMusicController <backgroundMusicController>5__3; //Field offset: 0x38
+		private MenuBackgroundMusic <menuBackgroundMusic>5__4; //Field offset: 0x40
 
-	internal static FreePlayThematicSoundsController 丒丘丆丒丟丕万东东
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丞丘三丂一丕丗东丞(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private static FreePlayThematicSoundsController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
+	[CompilerGenerated]
+	private string <且上丘丙且东丗不丘>k__BackingField; //Field offset: 0x50
+	private readonly string 丑不专丁丏三丈丒丗; //Field offset: 0x58
+	private float 丆丝丏丙丑七丞三丒; //Field offset: 0x60
+	private Coroutine 丏世丘一且丙丈东专; //Field offset: 0x68
+
+	internal static FreePlayThematicSoundsController 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -100,7 +100,7 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 		private set { } //Length: 81
 	}
 
-	internal string 丙不丛上不三丑丘丝
+	internal string 丑丏丞丐丆万丈七丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -115,25 +115,25 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	internal string 下丁一世丂丞丙丕业() { }
+	internal string 丂丗丈一丂丟丛上丛() { }
 
-	[IteratorStateMachine(typeof(万七东丆不丗丞世七))]
-	private IEnumerator 不专丈上业世丛丏丌(string 丅丛丈丐丛丌丄丌丘) { }
+	internal void 丄与丙丄业丞不且与(string 丅东东万丄三丝丌丞) { }
 
-	internal void 与丝丗丙丌一丗丗丘(string 丅丛丈丐丛丌丄丌丘) { }
-
-	[CompilerGenerated]
-	internal static FreePlayThematicSoundsController 丑下与丕一丈丅丁丛() { }
+	internal void 丅丈且丏丕东丟丕丙() { }
 
 	[CompilerGenerated]
-	private void 丒丌丝丒丕上不丆下(string 丞丟丟上七丗不下丐) { }
-
-	[IteratorStateMachine(typeof(专丐丁丈丘一下丌丞))]
-	private IEnumerator 丒丐一一丗丂丆丘丄() { }
+	internal static FreePlayThematicSoundsController 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(FreePlayThematicSoundsController 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(FreePlayThematicSoundsController 丞丟丙丅下万丒丙七) { }
 
-	internal void 且丆丘万丛丐丕丄丝() { }
+	[IteratorStateMachine(typeof(不万世丁丏丌丐上丝))]
+	private IEnumerator 丕丈上下上丈东丑丆() { }
+
+	[IteratorStateMachine(typeof(丞丘三丂一丕丗东丞))]
+	private IEnumerator 丕丟与丅丈丑丈世专(string 丅东东万丄三丝丌丞) { }
+
+	[CompilerGenerated]
+	private void 丙东丌丐丈丅且上丈(string 丞丟丙丅下万丒丙七) { }
 
 }

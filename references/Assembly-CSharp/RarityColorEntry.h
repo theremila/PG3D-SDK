@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"RarityColorEntry"sv, "field"sv, "colorIndex"sv, "internal int colorIndex; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
     {"RarityColorEntry"sv, "field"sv, "colorRessivers"sv, "internal List<UIWidget> colorRessivers; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
     {"RarityColorEntry"sv, "method"sv, "RarityColorEntry"sv, "public RarityColorEntry() { }"sv, ""sv, 10, -1},
-    {"RarityColorEntry"sv, "method"sv, "丁丕丐丐下下专不丈"sv, "internal void 丁丕丐丐下下专不丈(ItemRarity 丟不世丕丗七丟丘丕) { }"sv, ""sv, 12, -1},
-    {"RarityColorEntry"sv, "method"sv, "丟与丙不丄丞丛丄与"sv, "internal static Color 丟与丙不丄丞丛丄与(ItemRarity 丟不世丕丗七丟丘丕, int 下万东丏一且丐丟上 = 0) { }"sv, ""sv, 14, -1},
+    {"RarityColorEntry"sv, "method"sv, "不业专丆世丄世七七"sv, "internal static Color 不业专丆世丄世七七(ItemRarity 下丐丆且丆与丝丁上, int 丒丄丗且专三万一丏 = 0) { }"sv, ""sv, 12, -1},
+    {"RarityColorEntry"sv, "method"sv, "与丁万业下丄七万东"sv, "internal void 与丁万业下丄七万东(ItemRarity 下丐丆且丆与丝丁上) { }"sv, ""sv, 14, -1},
 }};
 }

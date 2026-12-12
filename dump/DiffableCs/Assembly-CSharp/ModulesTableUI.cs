@@ -6,14 +6,14 @@ public class ModulesTableUI : MonoBehaviour
 	public UITexture[] monsterTypes; //Field offset: 0x28
 	public UILabel[] monsterTypesLevels; //Field offset: 0x30
 	public Texture[] mobModuleTypeIcons; //Field offset: 0x38
-	private bool 丂丝丞丈上丒丙丟上; //Field offset: 0x40
+	private bool 丐丙丅专下丁丄丟丒; //Field offset: 0x40
 
 	public ModulesTableUI() { }
 
 	private void LateUpdate() { }
 
-	public void UpdateModules(上业七东一丘丞丄丄 七丘七上丌三七丆丈, int 丗七丄丈丌丁万丒七) { }
+	public void UpdateModules(丙东三丙丁七丂专丏 七且万万丙七且丗丗, int 丁丆不丛下丘丑三与) { }
 
-	internal void 三上一丑丐三丌丅丞(bool 与下丙丘丁丘不丐与) { }
+	internal void 万万丟下丏且丙丛上(bool 丒丄丑丌丙与丝丑丛) { }
 
 }

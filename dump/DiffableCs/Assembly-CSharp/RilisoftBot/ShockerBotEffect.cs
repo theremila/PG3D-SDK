@@ -4,14 +4,14 @@ public class ShockerBotEffect : MonoBehaviour
 {
 	public float damageInRadius; //Field offset: 0x20
 	public float damageValue; //Field offset: 0x24
-	private BaseBot 丞三丑丏丆丛三东且; //Field offset: 0x28
-	private float 丘丈丌世业丆下丗业; //Field offset: 0x30
+	private BaseBot 丁七三丏不业丟且丝; //Field offset: 0x28
+	private float 丑一七丕且与七且丂; //Field offset: 0x30
 	[Header("Shocker damage settings")]
 	public float timeToRadiusDamage; //Field offset: 0x34
 	[CompilerGenerated]
-	private Action<东与一丈丄丅丒丟丁> 七丘丒专丕丗下万丗; //Field offset: 0x38
+	private Action<世一世丝三丅丗东丏> 七业丞上上七丟丞丟; //Field offset: 0x38
 
-	internal event Action<东与一丈丄丅丒丟丁> 七丘丒专丕丗下万丗
+	internal event Action<世一世丝三丅丗东丏> 七业丞上上七丟丞丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -26,13 +26,13 @@ public class ShockerBotEffect : MonoBehaviour
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal void 丈丞丌东丂一且丐三(Action<东与一丈丄丅丒丟丁> 丞丟丟上七丗不下丐) { }
+	internal void 上丝与丐不且丕丈丒(Action<世一世丝三丅丗东丏> 丞丟丙丅下万丒丙七) { }
+
+	private void 下不一万丙丁万丐丛(Transform 上世业且丁丝且丆丘) { }
+
+	private void 下不一万丙丁万丐丛(Player_move_c 上世业且丁丝且丆丘) { }
 
 	[CompilerGenerated]
-	internal void 三不丝一丌丂丕丗东(Action<东与一丈丄丅丒丟丁> 丞丟丟上七丗不下丐) { }
-
-	private void 丗丏万业丗丏丅丛丏(Transform 下丑丞丛丛丏世丐丆) { }
-
-	private void 丗丏万业丗丏丅丛丏(Player_move_c 下丑丞丛丛丏世丐丆) { }
+	internal void 丛上丏丂不下丌专业(Action<世一世丝三丅丗东丏> 丞丟丙丅下万丒丙七) { }
 
 }

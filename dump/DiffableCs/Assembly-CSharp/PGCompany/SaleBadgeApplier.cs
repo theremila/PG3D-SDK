@@ -14,14 +14,14 @@ public class SaleBadgeApplier : MonoBehaviour
 
 	public SaleBadgeApplier() { }
 
-	public void Apply(SaleBadgeSettings 丆专丆七丛丁丆万丂) { }
+	public void Apply(SaleBadgeSettings 且丗丑丁万不不丐上) { }
 
-	public SaleBadgeSettings GradeFor(int 丈丈丙丞丄丆与下七) { }
+	public SaleBadgeSettings GradeFor(int 且七一且丟丁一丄上) { }
 
 	private void OnEnable() { }
 
-	public void SetPercent(int 丈丈丙丞丄丆与下七) { }
+	public void SetPercent(int 且七一且丟丁一丄上) { }
 
-	private static void 万丘丌丟不丛丛丑丂(GameObject 上且不丌万丒丛一丆, bool 下丛万丄丈一丗丘丕) { }
+	private static void 一丄丈且丐东不丅专(GameObject 丂丄丝丂业一丝丆丟, bool 一丕丝且丌业丕不业) { }
 
 }

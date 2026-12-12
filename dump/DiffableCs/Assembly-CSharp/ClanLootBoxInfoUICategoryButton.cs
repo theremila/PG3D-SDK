@@ -2,12 +2,12 @@
 
 internal sealed class ClanLootBoxInfoUICategoryButton : PGBehaviour
 {
-	internal 丟丌七丏丐上丆丒丘 东上业丞丂丕一丕丌; //Field offset: 0x50
+	internal 且丑丙丘与专上丟丘 丒丞三丘且丗丕丂七; //Field offset: 0x50
 	public GameObject pressed; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action<ClanLootBoxInfoUICategoryButton> 丈与且下下东丒丗万; //Field offset: 0x60
+	private Action<ClanLootBoxInfoUICategoryButton> 业丅丞丗丁三丑三丗; //Field offset: 0x60
 
-	internal event Action<ClanLootBoxInfoUICategoryButton> 丈与且下下东丒丗万
+	internal event Action<ClanLootBoxInfoUICategoryButton> 业丅丞丗丁三丑三丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -17,14 +17,14 @@ internal sealed class ClanLootBoxInfoUICategoryButton : PGBehaviour
 
 	public ClanLootBoxInfoUICategoryButton() { }
 
-	private void OnPress(bool 上丘东丕且不丝下万) { }
+	private void OnPress(bool 且不丘丞七丞丐七丛) { }
 
 	public void U_OnClick() { }
 
 	[CompilerGenerated]
-	internal void 世三丐且丁三丏七东(Action<ClanLootBoxInfoUICategoryButton> 丞丟丟上七丗不下丐) { }
+	internal void 万一上丏世丕丑与丆(Action<ClanLootBoxInfoUICategoryButton> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丞专专丏且与丄专丙(Action<ClanLootBoxInfoUICategoryButton> 丞丟丟上七丗不下丐) { }
+	internal void 丗万三且专丄丛丄专(Action<ClanLootBoxInfoUICategoryButton> 丞丟丙丅下万丒丙七) { }
 
 }

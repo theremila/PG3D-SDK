@@ -31,9 +31,9 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "get_PlayerIds"sv, "public List<String> get_PlayerIds() { }"sv, ""sv, 43, -1},
     {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "get_SessionDayCount"sv, "public int get_SessionDayCount() { }"sv, ""sv, 45, -1},
     {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "get_TotalInapps"sv, "public int get_TotalInapps() { }"sv, ""sv, 47, -1},
-    {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "set_InGameSeconds"sv, "public void set_InGameSeconds(float 丞丟丟上七丗不下丐) { }"sv, ""sv, 49, -1},
-    {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "set_PlayerIds"sv, "public void set_PlayerIds(List<String> 丞丟丟上七丗不下丐) { }"sv, ""sv, 51, -1},
-    {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "set_SessionDayCount"sv, "public void set_SessionDayCount(int 丞丟丟上七丗不下丐) { }"sv, ""sv, 53, -1},
-    {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "set_TotalInapps"sv, "public void set_TotalInapps(int 丞丟丟上七丗不下丐) { }"sv, ""sv, 55, -1},
+    {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "set_InGameSeconds"sv, "public void set_InGameSeconds(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 49, -1},
+    {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "set_PlayerIds"sv, "public void set_PlayerIds(List<String> 丞丟丙丅下万丒丙七) { }"sv, ""sv, 51, -1},
+    {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "set_SessionDayCount"sv, "public void set_SessionDayCount(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 53, -1},
+    {"Rilisoft.TechnicalCloudInfo"sv, "method"sv, "set_TotalInapps"sv, "public void set_TotalInapps(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 55, -1},
 }};
 }

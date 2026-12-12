@@ -12,8 +12,8 @@ internal sealed class ConfrontationEventTutorial : PGBehaviour
 	private TimerUI timerUi; //Field offset: 0x68
 	[SerializeField]
 	private List<GameObject> reEnableInTutorState; //Field offset: 0x70
-	private bool 丝丁且丛丞丅三下下; //Field offset: 0x78
-	private IDisposable 丗丟丐七下不丆丅丕; //Field offset: 0x80
+	private bool 丌万与丄丈丁丑一专; //Field offset: 0x78
+	private IDisposable 下丞专一业丙世丝丂; //Field offset: 0x80
 
 	public ConfrontationEventTutorial() { }
 
@@ -25,12 +25,12 @@ internal sealed class ConfrontationEventTutorial : PGBehaviour
 
 	public void U_ShowComics() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 一万丏丟丗三丅下丙() { }
 
-	private void 下丌丗丒丞丞下东丟() { }
+	private void 丂东丕丝丕与世丂丝(bool 丈不下丆丂丞丅不与) { }
 
-	private void 丏丈丈丑业不丄丝三(bool 丝丌丞丄万丘丐东丝) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丑丟与丂丛且丙丟世() { }
+	private void 世七东丏业丕与丌丕() { }
 
 }

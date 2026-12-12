@@ -3,7 +3,7 @@
 public class StickerPackScroll : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丞丏七下丟丛丂丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄一业丘丛丟丐丂世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class StickerPackScroll : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丞丏七下丟丛丂丅(int <>1__state) { }
+		public 丄一业丘丛丟丐丂世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,11 +40,11 @@ public class StickerPackScroll : MonoBehaviour
 
 	}
 
-	public 丆丌丈与丆世丈下且 curShowPack; //Field offset: 0x20
+	public 丙丄丏与万下丗丛万 curShowPack; //Field offset: 0x20
 	public List<BtnPackItem> listButton; //Field offset: 0x28
-	public List<丆丌丈与丆世丈下且> listItemData; //Field offset: 0x30
+	public List<丙丄丏与万下丗丛万> listItemData; //Field offset: 0x30
 	public GameObject parentButton; //Field offset: 0x38
-	private UIGrid 且丘下业丘丕丏丂丕; //Field offset: 0x40
+	private UIGrid 丂丕东丟万丙丑丙上; //Field offset: 0x40
 
 	public StickerPackScroll() { }
 
@@ -54,13 +54,13 @@ public class StickerPackScroll : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void ShowPack(丆丌丈与丆世丈下且 世丑业丄东丁世丙丕) { }
+	public void ShowPack(丙丄丏与万下丗丛万 丟不丏丐三丈丏不业) { }
 
 	public void Sort() { }
 
 	public void UpdateListButton() { }
 
-	[IteratorStateMachine(typeof(丄丞丏七下丟丛丂丅))]
-	private IEnumerator 世七丏且三丏丈东不() { }
+	[IteratorStateMachine(typeof(丄一业丘丛丟丐丂世))]
+	private IEnumerator 丑丙丒且七专业世丒() { }
 
 }

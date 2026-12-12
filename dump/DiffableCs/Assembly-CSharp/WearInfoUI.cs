@@ -3,7 +3,7 @@
 internal sealed class WearInfoUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 专丘丝丅丘丄七丟世; //Field offset: 0x50
+	private Action 丆丈丟丅丏上丌万不; //Field offset: 0x50
 	[SerializeField]
 	private InventoryItemView itemView; //Field offset: 0x58
 	[SerializeField]
@@ -50,11 +50,11 @@ internal sealed class WearInfoUI : PGBehaviour
 	internal GameObject assetBundlesDownloadingContainer; //Field offset: 0x100
 	[SerializeField]
 	internal AssetBundlesStateMonitorView assetBundlesStateMonitorView; //Field offset: 0x108
-	private 丂七丙丟丛东丄丑丑 丆丁丞丟丏上不丟下; //Field offset: 0x110
-	private 专丟丝且丅东丈一丂 丈七丞丝丞丈东与丝; //Field offset: 0x150
-	private 丆东丛万七一丗与七 世万不与上丞上下丟; //Field offset: 0x158
+	private 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0x110
+	private 丝丁丐世上丟下丁丙 万一东业丒丒上与丂; //Field offset: 0x150
+	private 丟七世丄一世一丘上 丑业丙丁丐一丑丈丟; //Field offset: 0x158
 
-	internal event Action 专丘丝丅丘丄七丟世
+	internal event Action 丆丈丟丅丏上丌万不
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -62,12 +62,12 @@ internal sealed class WearInfoUI : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 丂七丙丟丛东丄丑丑 丂七丙丟丛东丄丑丑
+	internal 上丕丂业丈丐七丆上 上丕丂业丈丐七丆上
 	{
 		internal get { } //Length: 47
 	}
 
-	internal 丆东丛万七一丗与七 丆东丛万七一丗与七
+	internal 丟七世丄一世一丘上 丟七世丄一世一丘上
 	{
 		internal get { } //Length: 8
 	}
@@ -90,20 +90,20 @@ internal sealed class WearInfoUI : PGBehaviour
 
 	public void U_Upgrade() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal 丟七世丄一世一丘上 一东且丟与丂世丝七() { }
 
 	[CompilerGenerated]
-	internal void 三丏七丈丝丂七丌丏(Action 丞丟丟上七丗不下丐) { }
-
-	internal 丆东丛万七一丗与七 丑东丘业丞丅丙不丝() { }
-
-	internal void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	internal void 丂丁丕丂丌下下丁丝(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 业下丟丒东丐业丙业(Action 丞丟丟上七丗不下丐) { }
+	internal void 丐不丈丈丞丟丈丄与(Action 丞丟丙丅下万丒丙七) { }
 
-	internal 丂七丙丟丛东丄丑丑 业丌丕丑七七专丕丌() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丛下丄万丌丘一丟一() { }
+	private void 丗丘丈丈丐丂丂丅丌() { }
+
+	internal 上丕丂业丈丐七丆上 丕下且丄三万丂丅丒() { }
+
+	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 }

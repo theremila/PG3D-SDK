@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany"sv, "class"sv, "BatteryCapacityMonitor"sv, "internal sealed class BatteryCapacityMonitor : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.BatteryCapacityMonitor"sv, "method"sv, "BatteryCapacityMonitor"sv, "public BatteryCapacityMonitor() { }"sv, ""sv, 6, -1},
     {"PGCompany.BatteryCapacityMonitor"sv, "method"sv, "ToString"sv, "public string ToString(string deviceModel) { }"sv, ""sv, 8, -1},
-    {"PGCompany.BatteryCapacityMonitor"sv, "method"sv, "丑丄三专丛世下丝丘"sv, "internal static string 丑丄三专丛世下丝丘(string 与丈丟丁且丄上丅丛) { }"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PGCompany.BatteryCapacityMonitor"sv, "method"sv, "丛丞丂丂丅七丘专丛"sv, "private Byte[] 丛丞丂丂丅七丘专丛(string 下丏丐丅丂七丏丞且) { }"sv, ""sv, 13, -1},
+    {"PGCompany.BatteryCapacityMonitor"sv, "method"sv, "丛丙上丑业丏丑东丟"sv, "private Byte[] 丛丙上丑业丏丑东丟(string 专专不丌与丐丏丅一) { }"sv, ""sv, 10, -1},
+    {"PGCompany.BatteryCapacityMonitor"sv, "method"sv, "丞丐丕不丐万专下上"sv, "internal static string 丞丐丕不丐万专下上(string 下丑丙东丘且丙七丘) { }"sv, "[CompilerGenerated]"sv, 13, -1},
 }};
 }

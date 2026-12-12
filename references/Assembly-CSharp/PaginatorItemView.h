@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PaginatorItemView"sv, "field"sv, "selected"sv, "private GameObject selected; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PaginatorItemView"sv, "field"sv, "passed"sv, "private GameObject passed; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PaginatorItemView"sv, "method"sv, "PaginatorItemView"sv, "public PaginatorItemView() { }"sv, ""sv, 12, -1},
-    {"PaginatorItemView"sv, "method"sv, "丑丁七丙丙上丏丒丐"sv, "internal void 丑丁七丙丙上丏丒丐(bool 丄且丝丘丑丏丝丈丅, bool 一一丑一不东丐与下) { }"sv, ""sv, 14, -1},
+    {"PaginatorItemView"sv, "method"sv, "丏丆丒丘三丑丙不丑"sv, "internal void 丏丆丒丘三丑丙不丑(bool 丅丌丌丈万业丆且七, bool 万丐丆丞丂丈不丒丁) { }"sv, ""sv, 14, -1},
 }};
 }

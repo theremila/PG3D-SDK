@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/MobDamageModificator
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "MobDamageModificator"sv, "internal sealed class MobDamageModificator : PGBehaviour"sv, ""sv, 3, -1},
     {"MobDamageModificator"sv, "field"sv, "_damageModificator"sv, "private float _damageModificator; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"MobDamageModificator"sv, "property"sv, "丐一丐万丟丒丙丌不"sv, "internal float 丐一丐万丟丒丙丌不"sv, ""sv, 8, -1},
-    {"MobDamageModificator.丐一丐万丟丒丙丌不"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 10, -1},
+    {"MobDamageModificator"sv, "property"sv, "丘万丞丞丒七一三丙"sv, "internal float 丘万丞丞丒七一三丙"sv, ""sv, 8, -1},
+    {"MobDamageModificator.丘万丞丞丒七一三丙"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 10, -1},
     {"MobDamageModificator"sv, "method"sv, "MobDamageModificator"sv, "public MobDamageModificator() { }"sv, ""sv, 13, -1},
-    {"MobDamageModificator"sv, "method"sv, "专丘丙丟且丂丟丙丏"sv, "internal float 专丘丙丟且丂丟丙丏() { }"sv, ""sv, 15, -1},
+    {"MobDamageModificator"sv, "method"sv, "东丘与丕一丂丂丂丐"sv, "internal float 东丘与丕一丂丂丂丐() { }"sv, ""sv, 15, -1},
 }};
 }

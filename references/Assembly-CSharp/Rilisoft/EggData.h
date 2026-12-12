@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/EggData.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {"Rilisoft"sv, "class"sv, "EggData"sv, "public class EggData"sv, ""sv, 3, -1},
-    {"Rilisoft.EggData"sv, "field"sv, "_hatchedType"sv, "private Nullable<与丁丈世与丙丛七上> _hatchedType; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Rilisoft.EggData"sv, "field"sv, "_hatchedType"sv, "private Nullable<丞万丄丒东上万专丘> _hatchedType; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Rilisoft.EggData"sv, "field"sv, "_secs"sv, "private long _secs; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Rilisoft.EggData"sv, "field"sv, "serverID"sv, "public 丑丒万丈丐丘与丙一 serverID; //Field offset: 0x20"sv, "[Tooltip(\"уникальный идентификатор\")]"sv, 8, 32},
+    {"Rilisoft.EggData"sv, "field"sv, "serverID"sv, "public 丅且三世丁丒丂下丂 serverID; //Field offset: 0x20"sv, "[Tooltip(\"уникальный идентификатор\")]"sv, 8, 32},
     {"Rilisoft.EggData"sv, "field"sv, "DropEnabled"sv, "public bool DropEnabled; //Field offset: 0x24"sv, "[Tooltip(\"выдавать это яйцо в случайной выборке\")]"sv, 10, 36},
     {"Rilisoft.EggData"sv, "field"sv, "League"sv, "public RatingLeague League; //Field offset: 0x28"sv, "[Tooltip(\"яйцо вылупляется при достижении этой лиги\")]"sv, 12, 40},
     {"Rilisoft.EggData"sv, "field"sv, "Rare"sv, "public EggRarity Rare; //Field offset: 0x2C"sv, "[Tooltip(\"Рарность яйца\")]"sv, 14, 44},

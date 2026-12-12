@@ -14,18 +14,18 @@ public sealed class HealthBloodIndicator : PGBehaviour
 	private GameObject lowHealthLabel; //Field offset: 0x70
 	[SerializeField]
 	private float vignetteAlpha; //Field offset: 0x78
-	private bool 丂丒丄丐万一一七丕; //Field offset: 0x7C
-	private bool 丁上丂丟丟丟丅丘三; //Field offset: 0x7D
-	private float 七丐一三不三丙与丌; //Field offset: 0x80
-	private float 丞丏丝丒三丅丌丁丁; //Field offset: 0x84
+	private bool 丌不丁与三世丗丘东; //Field offset: 0x7C
+	private bool 且专丛丄丂万万丘且; //Field offset: 0x7D
+	private float 丆丞七丙丟丌丞丏三; //Field offset: 0x80
+	private float 丛丗下上下与上丁与; //Field offset: 0x84
 	[SerializeField]
 	private float alphaChangeMultiplier; //Field offset: 0x88
 	public UIPanel vignetteTextureForDamage; //Field offset: 0x90
 	public float timeChangeMultiplierForDamage; //Field offset: 0x98
 	public float alphaChangeMultiplierForDamage; //Field offset: 0x9C
 	public float timeBeforeChangeAlpha; //Field offset: 0xA0
-	private readonly 业下丌七丄上下丗丒 丕下三不上东丘专丑; //Field offset: 0xA8
-	private float 丆丕上不丕下上与丕; //Field offset: 0xB0
+	private readonly 不丛专丈丕丆一丅下 丙七东丙下东专丂丙; //Field offset: 0xA8
+	private float 万与万不丗丙丐丂与; //Field offset: 0xB0
 
 	public HealthBloodIndicator() { }
 
@@ -33,10 +33,10 @@ public sealed class HealthBloodIndicator : PGBehaviour
 
 	private void Update() { }
 
-	internal void 丂丈丗下与且专丅专() { }
+	internal void 丄丙世与三专万上丛(float 丂七业丂丆世丐丕丑 = -1) { }
 
-	internal void 丏丕且丂丗丌丛丙丙(float 丏丑且丆丒丌丂上丂 = -1) { }
+	internal void 三丒丅丆丈且七万丐() { }
 
-	private void 丙丄丒且丁七丏丒万() { }
+	private void 下丆专丏丄丅丂丅丝() { }
 
 }

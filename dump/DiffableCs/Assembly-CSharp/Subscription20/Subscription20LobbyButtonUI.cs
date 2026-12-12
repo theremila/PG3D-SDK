@@ -2,7 +2,7 @@ namespace Subscription20;
 
 internal sealed class Subscription20LobbyButtonUI : PGBehaviour
 {
-	internal const string 上东且不丁一丞上与; //Field offset: 0x0
+	internal const string 丝东丈业丑丏丝七丙; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _subscriptionGO; //Field offset: 0x50
 	[SerializeField]
@@ -16,22 +16,24 @@ internal sealed class Subscription20LobbyButtonUI : PGBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationFocus(bool 丐丆丅丕丛世丏丆上) { }
+	private void OnApplicationFocus(bool 万世丏专丆丟三不丌) { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	private void OnDestroy() { }
+
+	private void OnEnable() { }
 
 	private void Start() { }
 
 	public void U_GoToMainStore() { }
 
-	private void 丅丆一丛丒丈且丘三(丙世丈丂三丂丕与一 丕三丗丑一丁丟丒不) { }
+	private void 一丙丒丙七丅丂专丂(丞不丈万丞丗丏丐专 三丞业丗丟且万东丒, 东不业丕丞丙丏丛丁 丅丙与丈专丑丅丝业) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 三丄丕丟丕三业丞丝(丙世丈丂三丂丕与一 丕三丗丑一丁丟丒不) { }
+	private void 丒丁万丄与丕一专丆(丞不丈万丞丗丏丐专 三丞业丗丟且万东丒) { }
 
-	private void 丕丑丗丕下丞世专丕(丙世丈丂三丂丕与一 丕三丗丑一丁丟丒不, 丏丟七一丄丏丌丐丐 上东丄世丂丁七丈丝) { }
+	private void 丟三丛丁丞丒专丙丈(丞不丈万丞丗丏丐专 三丞业丗丟且万东丒) { }
 
 }

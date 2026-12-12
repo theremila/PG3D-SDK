@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"ClanBunnerSceneController"sv, "field"sv, "bunners"sv, "internal ClanLogoBunner[] bunners; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ClanBunnerSceneController"sv, "method"sv, "ClanBunnerSceneController"sv, "public ClanBunnerSceneController() { }"sv, ""sv, 8, -1},
     {"ClanBunnerSceneController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 10, -1},
-    {"ClanBunnerSceneController"sv, "method"sv, "与万丒一丟丂三丄丂"sv, "private void 与万丒一丟丂三丄丂(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 12, -1},
+    {"ClanBunnerSceneController"sv, "method"sv, "不丆一丒丂丗丛丛丕"sv, "private void 不丆一丒丂丗丛丛丕(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 12, -1},
 }};
 }

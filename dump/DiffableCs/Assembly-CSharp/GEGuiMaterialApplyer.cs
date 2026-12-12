@@ -5,17 +5,17 @@ public class GEGuiMaterialApplyer : GEGuiApplyer
 	[HideInInspector]
 	[SerializeField]
 	private Renderer ressiver; //Field offset: 0x68
-	private Material 与业下丅丟丒丏一丌; //Field offset: 0x70
-	private bool 丗万丆丅丄与丛一丈; //Field offset: 0x78
+	private Material 不丏一世七一丂丐丁; //Field offset: 0x70
+	private bool 不丘丂丏丑丅丒丌一; //Field offset: 0x78
 
 	public GEGuiMaterialApplyer() { }
 
-	internal virtual bool 丄丝丏下丕丅丁丝丝() { }
+	internal string 丆且丐丑丛丙丏丏专(string 丙丝不一且一七下丈) { }
 
-	internal virtual bool 丘七丈丁一丝丛丕丐() { }
+	internal virtual bool 丗丆丅且不下东丛丞() { }
 
-	internal virtual void 东不丞东丂不丄不丕() { }
+	internal virtual bool 世且不丕丟万世丐三() { }
 
-	internal string 东丐丙丘东一丐丆丁(string 上三丗业丟上丆三丌) { }
+	internal virtual void 丝丞丄下丝且丞丙丒() { }
 
 }

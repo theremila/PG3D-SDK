@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.ChangeLogView"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"PGCompany.ChangeLogView"sv, "field"sv, "_rewardContainer"sv, "private GameObject _rewardContainer; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"PGCompany.ChangeLogView"sv, "field"sv, "_buttonLabel"sv, "private UILabel _buttonLabel; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
-    {"PGCompany.ChangeLogView"sv, "field"sv, "丞丐专丕丗丁丁丌丁"sv, "private 丟丑业上下丟下丗丘 丞丐专丕丗丁丁丌丁; //Field offset: 0x88"sv, ""sv, 19, 136},
+    {"PGCompany.ChangeLogView"sv, "field"sv, "丙与丕不丛丛万丛世"sv, "private 丟专丂丌专丄丕七丁 丙与丕不丛丛万丛世; //Field offset: 0x88"sv, ""sv, 19, 136},
     {"PGCompany.ChangeLogView"sv, "method"sv, "ChangeLogView"sv, "public ChangeLogView() { }"sv, ""sv, 21, -1},
-    {"PGCompany.ChangeLogView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "private void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 23, -1},
-    {"PGCompany.ChangeLogView"sv, "method"sv, "且丂专丘丏一丝丅不"sv, "private void 且丂专丘丏一丝丅不(ChangeLogCollectUI 丁与丅丌专丂东丆东) { }"sv, "[CompilerGenerated]"sv, 26, -1},
-    {"PGCompany.ChangeLogView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丟丑业上下丟下丗丘 丗丛一丄丟丘且丁不) { }"sv, ""sv, 28, -1},
+    {"PGCompany.ChangeLogView"sv, "method"sv, "丏丏丛丐与丈世丑业"sv, "private void 丏丏丛丐与丈世丑业(ChangeLogCollectUI 且丈丞下七一丛丁丙) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"PGCompany.ChangeLogView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 26, -1},
+    {"PGCompany.ChangeLogView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丟专丂丌专丄丕七丁 且丕丄丟丁下丈丗丕) { }"sv, ""sv, 28, -1},
 }};
 }

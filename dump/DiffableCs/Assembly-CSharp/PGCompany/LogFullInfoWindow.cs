@@ -12,9 +12,9 @@ internal sealed class LogFullInfoWindow : PGBehaviour
 	internal UITable table; //Field offset: 0x68
 	[SerializeField]
 	internal DebugToggleComponent toggleComponent; //Field offset: 0x70
-	private bool 丅七丏业丏丁丌丄丑; //Field offset: 0x78
-	private 且万一丂业且丛上丌 丑丕丛丛且丌业丗丝; //Field offset: 0x80
-	private 万丕丟丗丘上丘丅丁 丛上一世丂丄不丛丐; //Field offset: 0x88
+	private bool 丕三丄丛丞东丁丛丁; //Field offset: 0x78
+	private 下丝世丛丟丙丈丆一 丞与东丟与丈丗与丒; //Field offset: 0x80
+	private 且丞三丁不丆丞丛丛 丒丐丕三丌丛丂一七; //Field offset: 0x88
 
 	public LogFullInfoWindow() { }
 
@@ -22,7 +22,7 @@ internal sealed class LogFullInfoWindow : PGBehaviour
 
 	public void SaveToBuffer() { }
 
-	public void Setup(且万一丂业且丛上丌 丆专七丂七七丐丈专) { }
+	public void Setup(下丝世丛丟丙丈丆一 丆丅三丞丝丟丄丘专) { }
 
 	public void SetVisibleStack() { }
 

@@ -14,14 +14,14 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"SelectClanBuilderUI"sv, "field"sv, "fortBuildLevel"sv, "private BuildLevelUI fortBuildLevel; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
     {"SelectClanBuilderUI"sv, "field"sv, "tankBuildEnegrgy"sv, "private EnergyLevelUI tankBuildEnegrgy; //Field offset: 0x60"sv, "[SerializeField]"sv, 11, 96},
     {"SelectClanBuilderUI"sv, "field"sv, "fortBuildEnegrgy"sv, "private EnergyLevelUI fortBuildEnegrgy; //Field offset: 0x68"sv, "[SerializeField]"sv, 13, 104},
-    {"SelectClanBuilderUI"sv, "field"sv, "丛专业丁不万丝三丞"sv, "private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x70"sv, ""sv, 14, 112},
+    {"SelectClanBuilderUI"sv, "field"sv, "丟一丟丒业丒丛丈丟"sv, "private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x70"sv, ""sv, 14, 112},
     {"SelectClanBuilderUI"sv, "field"sv, "tankBuildPower"sv, "private UILabel tankBuildPower; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"SelectClanBuilderUI"sv, "field"sv, "fortBuildPower"sv, "private UILabel fortBuildPower; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"SelectClanBuilderUI"sv, "method"sv, "SelectClanBuilderUI"sv, "public SelectClanBuilderUI() { }"sv, ""sv, 20, -1},
     {"SelectClanBuilderUI"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 22, -1},
     {"SelectClanBuilderUI"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 24, -1},
-    {"SelectClanBuilderUI"sv, "method"sv, "丌万一东丁丕丂丅上"sv, "private void 丌万一东丁丕丂丅上() { }"sv, ""sv, 26, -1},
-    {"SelectClanBuilderUI"sv, "method"sv, "与且与三一丞丁上东"sv, "private void 与且与三一丞丁上东() { }"sv, ""sv, 28, -1},
-    {"SelectClanBuilderUI"sv, "method"sv, "且丘丒世丗丆世丐东"sv, "private void 且丘丒世丗丆世丐东() { }"sv, ""sv, 30, -1},
+    {"SelectClanBuilderUI"sv, "method"sv, "上不丈世丞三下且下"sv, "private void 上不丈世丞三下且下() { }"sv, ""sv, 26, -1},
+    {"SelectClanBuilderUI"sv, "method"sv, "丙三丏丆丕万东丏丐"sv, "private void 丙三丏丆丕万东丏丐() { }"sv, ""sv, 28, -1},
+    {"SelectClanBuilderUI"sv, "method"sv, "丝丈丕丏丑世三业丁"sv, "private void 丝丈丕丏丑世三业丁() { }"sv, ""sv, 30, -1},
 }};
 }

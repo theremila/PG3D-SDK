@@ -2,55 +2,39 @@ namespace Rilisoft;
 
 public class Nest : MonoBehaviour
 {
-	public enum 三上丞丟丛丙丁一万 : int
+	public enum 丌丟丘丛丐不七丘丙 : int
 	{
 		Hidden = 0,
 		Shown = 1,
 	}
 
 	[CompilerGenerated]
-	private static Action 三不丂丗丁不不丆丝; //Field offset: 0x0
-	private const string 三三丘丆专丈丐丅业; //Field offset: 0x0
-	private const string 七丕东上丛丞丐丄三; //Field offset: 0x0
-	private const string 丛丛上不丈丝业丅世; //Field offset: 0x0
-	internal const string 上业丏丂丘下业下丅; //Field offset: 0x0
+	private static Action 丝丁丐与丏丌丟丘丈; //Field offset: 0x0
+	private const string 丒丝下丟业丁专丄丈; //Field offset: 0x0
+	private const string 丒且不丄且东丕丞丘; //Field offset: 0x0
+	private const string 丘丅七且东世万三丁; //Field offset: 0x0
+	internal const string 丗丒丘三丝丟丄丒丞; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丌且一业业上丌一丅; //Field offset: 0x8
-	internal static List<Int64> 丟丂丆七丘东专丝丆; //Field offset: 0x10
+	private static Action 丏丑三一专丌丁丕丂; //Field offset: 0x8
+	internal static List<Int64> 丑一业丟且丌丑丛丂; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Nest <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x18
+	private static Nest <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x18
 	[SerializeField]
 	private AnimationHandler _animationHandler; //Field offset: 0x20
 	[SerializeField]
 	private Animator _animator; //Field offset: 0x28
-	private 丁丕三丟业丟七专不 丞业丁专一三三世丄; //Field offset: 0x30
-	private 不丗丐丆上丄丕三业 且丒不丑下东上丛七; //Field offset: 0x38
-	private bool 丏丗丅万丘丞丏丗丐; //Field offset: 0x40
+	private 丑丑丗丂丝丗丕三专 业下三丌万东不下丘; //Field offset: 0x30
+	private 丕丄丐丝万且丗丝丌 七专丑丁丒丌丟丞万; //Field offset: 0x38
+	private bool 丙世丞丆丑丙丐丌专; //Field offset: 0x40
 	[SerializeField]
 	private NestLobbyHeader _header; //Field offset: 0x48
 	[SerializeField]
 	private GameObject NestGO; //Field offset: 0x50
 	[CompilerGenerated]
-	private Func<Boolean> 丈丈丏三业丛丟丈专; //Field offset: 0x58
-	private 三上丞丟丛丙丁一万 丟与丕万丏丑丛上七; //Field offset: 0x60
+	private Func<Boolean> 丐丂专丙万东不且不; //Field offset: 0x58
+	private 丌丟丘丛丐不七丘丙 世专与丒世丒业东万; //Field offset: 0x60
 
-	private event Func<Boolean> 丈丈丏三业丛丟丈专
-	{
-		[CompilerGenerated]
-		private add { } //Length: 172
-		[CompilerGenerated]
-		private remove { } //Length: 172
-	}
-
-	internal static event Action 三不丂丗丁不不丆丝
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 238
-		[CompilerGenerated]
-		internal remove { } //Length: 238
-	}
-
-	internal static event Action 丌且一业业上丌一丅
+	internal static event Action 丏丑三一专丌丁丕丂
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -58,40 +42,62 @@ public class Nest : MonoBehaviour
 		internal remove { } //Length: 242
 	}
 
-	private bool 一丅且丄丗丞丛丙丄
+	private event Func<Boolean> 丐丂专丙万东不且不
+	{
+		[CompilerGenerated]
+		private add { } //Length: 172
+		[CompilerGenerated]
+		private remove { } //Length: 172
+	}
+
+	internal static event Action 丝丁丐与丏丌丟丘丈
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 238
+		[CompilerGenerated]
+		internal remove { } //Length: 238
+	}
+
+	internal bool 丄丌丕下且业专丄丄
+	{
+		internal get { } //Length: 7
+	}
+
+	private bool 丅不与业下丂丅丗丕
 	{
 		private get { } //Length: 163
 		private set { } //Length: 134
 	}
 
-	internal static bool 丆一丂丌丑不丛且丘
-	{
-		internal get { } //Length: 646
-	}
-
-	public Nullable<Int64> 丆丆丅业丘且丑丈万
+	public Nullable<Int64> 万丟丒业丛不丝与丞
 	{
 		 get { } //Length: 192
 	}
 
-	private int 丆东业丐且与不万且
+	private 丕丄丐丝万且丗丝丌 下丄东万丅丘丛与丕
+	{
+		private get { } //Length: 385
+	}
+
+	internal static int 丏专丞三丛七丛丌丛
+	{
+		internal get { } //Length: 150
+		private set { } //Length: 177
+	}
+
+	private int 丐且丘丙丛丈丗丙丁
 	{
 		private get { } //Length: 159
 		private set { } //Length: 132
 	}
 
-	private int 丆丞丑业丏丏世丌丘
+	private int 丐丟丁丗丙七丛不上
 	{
 		private get { } //Length: 265
 		private set { } //Length: 51
 	}
 
-	private 不丗丐丆上丄丕三业 丈丝丆丕丂一丛丘与
-	{
-		private get { } //Length: 385
-	}
-
-	internal static Nest 丒丘丆丒丟丕万东东
+	internal static Nest 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -99,35 +105,29 @@ public class Nest : MonoBehaviour
 		private set { } //Length: 110
 	}
 
-	public GameObject 专丘丘丄丆丝丝丁丂
-	{
-		 get { } //Length: 5
-	}
-
-	internal static int 且丏丒丒丈丙丛三丒
-	{
-		internal get { } //Length: 150
-		private set { } //Length: 177
-	}
-
-	public bool 丕丗三丏世世与与上
-	{
-		 get { } //Length: 64
-	}
-
-	internal bool 东七丁上丈与丟丘丛
-	{
-		internal get { } //Length: 7
-	}
-
-	private long 丞丞丑丁丘丂丟丏丐
+	private long 丕与丘丅三丌丒丛丈
 	{
 		private get { } //Length: 297
 	}
 
-	private float 丟丌丛丘丒丄丅下丏
+	internal static bool 丙丌丁丑丟丆丏上三
+	{
+		internal get { } //Length: 646
+	}
+
+	private float 丙丗不专业丅七三丕
 	{
 		private get { } //Length: 85
+	}
+
+	public bool 丝丛丗与丗丘丕七丗
+	{
+		 get { } //Length: 64
+	}
+
+	public GameObject 丞丕丌丕万七世业专
+	{
+		 get { } //Length: 5
 	}
 
 	private static Nest() { }
@@ -144,7 +144,7 @@ public class Nest : MonoBehaviour
 
 	public static bool NestCanShow() { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	private void OnDestroy() { }
 
@@ -153,73 +153,73 @@ public class Nest : MonoBehaviour
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal static void 一丌丅丘丅丏且丗且(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丂不丆七与丁丙丂丁(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丂丗丅丂丄丆世丑业(string 丙东丛丅丙世且丄七, 丆丛丒丒丂上丕下丆 且丅东丄上与丁丝丄) { }
+
+	private float 七丙与上万专丌丅丅() { }
 
 	[CompilerGenerated]
-	internal static void 丂丏不丙丂丞丙东丐(Action 丞丟丟上七丗不下丐) { }
+	private void 丄丘一世丝丁丆丅业(Func<Boolean> 丞丟丙丅下万丒丙七) { }
 
-	internal static int 七丅且丟丟丕与丙丗() { }
+	internal static int 丅丆丆与专丟万丂且() { }
 
-	private int 丅丈且上丁业世丞丗() { }
+	private bool 万丕一七丞丁丗下丙() { }
 
-	private static void 丆与三专且丅丝丟三(int 丞丟丟上七丗不下丐) { }
-
-	[CompilerGenerated]
-	internal static void 丆丝丅业丘丌上与丑(Action 丞丟丟上七丗不下丐) { }
-
-	private void 万丂一丛上东业丂丌(int 丈且上上万丅丄与丈) { }
-
-	private int 万上丑丙丌丁丌丙业() { }
-
-	private bool 丈业丅丑丈不丙丞丕() { }
-
-	internal bool 三七下丛业万丁丄且() { }
-
-	private bool 三丙丛丒上东上丑丞() { }
+	private int 三丅丌世下丄不丅丙() { }
 
 	[CompilerGenerated]
-	private void 上丆丛丌专丁丑业丆(Func<Boolean> 丞丟丟上七丗不下丐) { }
+	private void 上不且丆丒丈下业与(Func<Boolean> 丞丟丙丅下万丒丙七) { }
 
-	private void 下一丐万丏丏丂丒一(int 丞丟丟上七丗不下丐) { }
+	private int 上不丕丛与上丒业丄() { }
 
-	private void 下与东丄丌丄丙丙万() { }
-
-	private void 下丞丗且世丒丅丟丒(bool 丞丟丟上七丗不下丐) { }
+	private static void 上丒丆业下丁一丂一(int 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 下丟丄丈丒丑东丝万(Action 丞丟丟上七丗不下丐) { }
-
-	internal static bool 丌一万一世专丄丝丌() { }
-
-	private void 丌丏丙丗丕丅世丁丆(bool 东丌上丑东世一一专) { }
+	internal static Nest 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private void 丌业三丝东且东丞丟(Func<Boolean> 丞丟丟上七丗不下丐) { }
-
-	private void 与万三丐东丂丏与丆(int 丞丟丟上七丗不下丐) { }
-
-	private int 丏丐丌丁专丄丞丕七() { }
-
-	private void 丑丂专丛丛丕三一丗(bool 丑丏丝业丈丂一丙上, long 丌丞丆专丒不丘丑丗 = 0) { }
+	private static void 丌且丏丗且丞丐丟东(Nest 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static Nest 丑下与丕一丈丅丁丛() { }
+	internal static void 与专且丝三且不丛丂(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丒丁丆丞七丂丒丗一() { }
+	private void 丑专丝上专不丛丞不() { }
+
+	private void 丒与万一丑丝丁丄丝(int 专丞丅丘东丂上丒丒) { }
+
+	internal void 专一下丙专上业丑业(BankBannersHolder 丝东丌下丛丕与上丐 = null) { }
+
+	internal static bool 丗丐下丂丘业丒下业() { }
+
+	private long 丕丂丞三一丛丁专丟() { }
+
+	private 丕丄丐丝万且丗丝丌 丕丐丗丁丌与丙丅丆() { }
+
+	private bool 丕丛丙丝丁与万丕三() { }
+
+	private void 世丅一丏丂与丛丟丒(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(Nest 丞丟丟上七丗不下丐) { }
+	internal static void 世丅世万丄不丄丈世(Action 丞丟丙丅下万丒丙七) { }
 
-	private 不丗丐丆上丄丕三业 丗丞丈丂丂与下不丛() { }
+	private void 世丐丞三且丘丗业丞() { }
 
-	internal void 丘丅世下一丑不丁七(BankBannersHolder 丂且世丙丟丗上丌丌 = null) { }
+	private void 丘丂万世丂丑三业业(int 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丛与丐丑丞上丗丟丕() { }
+	[CompilerGenerated]
+	internal static void 丙且丈专且一丄三丄(Action 丞丟丙丅下万丒丙七) { }
 
-	private long 东万丄且丐东不丛东() { }
+	private void 业七业丌丐丘且丌万(bool 东七七丙世不丙丑丗) { }
 
-	private float 丞不七丕丝丙丁上丌() { }
+	private void 丛丐丛下丙东丐丌丗(bool 三丂丆丐丌丛东丆与, long 丁上丙丌不业丆丒丗 = 0) { }
 
-	private void 丟丁丂丆世丐下丑上(string 丄三丕不七与丁丆丐, 丟三丑与丒丛专丕丘 上七三丒丛下丐上丂) { }
+	internal bool 丝上丏一丟不且丐丟() { }
+
+	internal static void 丞丟丌与不且丝丂不() { }
+
+	private int 丟专丞丐世丘不业丗() { }
+
+	private void 丟丙丐世丙丘丙丟丈(int 丞丟丙丅下万丒丙七) { }
 
 }

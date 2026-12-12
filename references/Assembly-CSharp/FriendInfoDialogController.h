@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FriendInfoDialogController.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "FriendInfoDialogController"sv, "internal sealed class FriendInfoDialogController : PGBehaviour"sv, ""sv, 3, -1},
-    {"FriendInfoDialogController"sv, "class"sv, "且丐丞东丄不丈三丙"sv, "public sealed class 且丐丞东丄不丈三丙 : MulticastDelegate"sv, ""sv, 5, -1},
-    {"FriendInfoDialogController.且丐丞东丄不丈三丙"sv, "method"sv, "且丐丞东丄不丈三丙"sv, "public 且丐丞东丄不丈三丙(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }"sv, ""sv, 8, -1},
-    {"FriendInfoDialogController.且丐丞东丄不丈三丙"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(bool 丙丐世丆丁丒与丅丂, string 丟丝万丏丟丑丈丗业, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }"sv, ""sv, 10, -1},
-    {"FriendInfoDialogController.且丐丞东丄不丈三丙"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }"sv, ""sv, 12, -1},
-    {"FriendInfoDialogController.且丐丞东丄不丈三丙"sv, "method"sv, "Invoke"sv, "public override void Invoke(bool 丙丐世丆丁丒与丅丂, string 丟丝万丏丟丑丈丗业) { }"sv, ""sv, 14, -1},
-    {"FriendInfoDialogController"sv, "field"sv, "不一丁丛丐丐与丞一"sv, "private const string 不一丁丛丐丐与丞一; //Field offset: 0x0"sv, ""sv, 18, 0},
+    {"FriendInfoDialogController"sv, "class"sv, "业丆丗丅一下三世丁"sv, "public sealed class 业丆丗丅一下三世丁 : MulticastDelegate"sv, ""sv, 5, -1},
+    {"FriendInfoDialogController.业丆丗丅一下三世丁"sv, "method"sv, "业丆丗丅一下三世丁"sv, "public 业丆丗丅一下三世丁(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }"sv, ""sv, 8, -1},
+    {"FriendInfoDialogController.业丆丗丅一下三世丁"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(bool 丆丂丙丑专丄丕丈上, string 三丄丛丛丌丂三丂丏, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }"sv, ""sv, 10, -1},
+    {"FriendInfoDialogController.业丆丗丅一下三世丁"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }"sv, ""sv, 12, -1},
+    {"FriendInfoDialogController.业丆丗丅一下三世丁"sv, "method"sv, "Invoke"sv, "public override void Invoke(bool 丆丂丙丑专丄丕丈上, string 三丄丛丛丌丂三丂丏) { }"sv, ""sv, 14, -1},
+    {"FriendInfoDialogController"sv, "field"sv, "七丌万万上丐三丗丒"sv, "private const string 七丌万万上丐三丗丒; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"FriendInfoDialogController"sv, "field"sv, "deleteFriendMessageLabel"sv, "private UILabel deleteFriendMessageLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 20, 80},
-    {"FriendInfoDialogController"sv, "field"sv, "丘万丆丑丐东不七下"sv, "private 且丐丞东丄不丈三丙 丘万丆丑丐东不七下; //Field offset: 0x58"sv, ""sv, 21, 88},
-    {"FriendInfoDialogController"sv, "field"sv, "与不丘丛与丟且丏三"sv, "private string 与不丘丛与丟且丏三; //Field offset: 0x60"sv, ""sv, 22, 96},
+    {"FriendInfoDialogController"sv, "field"sv, "丄丙丙丟与丄专丄丂"sv, "private 业丆丗丅一下三世丁 丄丙丙丟与丄专丄丂; //Field offset: 0x58"sv, ""sv, 21, 88},
+    {"FriendInfoDialogController"sv, "field"sv, "且三丒三丑丗下万业"sv, "private string 且三丒三丑丗下万业; //Field offset: 0x60"sv, ""sv, 22, 96},
     {"FriendInfoDialogController"sv, "method"sv, "FriendInfoDialogController"sv, "public FriendInfoDialogController() { }"sv, ""sv, 24, -1},
     {"FriendInfoDialogController"sv, "method"sv, "OnClickAgree"sv, "public void OnClickAgree() { }"sv, ""sv, 26, -1},
     {"FriendInfoDialogController"sv, "method"sv, "OnClickDisagree"sv, "public void OnClickDisagree() { }"sv, ""sv, 28, -1},
-    {"FriendInfoDialogController"sv, "method"sv, "下丗丒丐一丘丈不丈"sv, "internal void 下丗丒丐一丘丈不丈(string 丞丘下三丗且七丄丏, string 丑丏丝丛丌东丄丛丁, 且丐丞东丄不丈三丙 丑一丁丒丈丂丕丛丘 = null) { }"sv, ""sv, 30, -1},
+    {"FriendInfoDialogController"sv, "method"sv, "业丟丄万丟且丞东丌"sv, "internal void 业丟丄万丟且丞东丌(string 丙丁丆专丘丆与丌上, string 上丗一丄三一丂三丐, 业丆丗丅一下三世丁 东七下丆且丗东丏丞 = null) { }"sv, ""sv, 30, -1},
 }};
 }

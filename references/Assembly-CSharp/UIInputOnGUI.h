@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UIInputOnGUI.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "UIInputOnGUI"sv, "public class UIInputOnGUI : MonoBehaviour"sv, "[RequireComponent(typeof(UIInput))]"sv, 4, -1},
-    {"UIInputOnGUI"sv, "field"sv, "世一丕丝丗下专丈丅"sv, "private UIInput 世一丕丝丗下专丈丅; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"UIInputOnGUI"sv, "field"sv, "与丅世万丏丒七丞丒"sv, "private UIInput 与丅世万丏丒七丞丒; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"UIInputOnGUI"sv, "method"sv, "UIInputOnGUI"sv, "public UIInputOnGUI() { }"sv, ""sv, 8, -1},
     {"UIInputOnGUI"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"UIInputOnGUI"sv, "method"sv, "OnGUI"sv, "private void OnGUI() { }"sv, ""sv, 12, -1},

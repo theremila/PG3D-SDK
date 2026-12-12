@@ -2,8 +2,17 @@
 
 public class EggIncubatorController : MonoBehaviour
 {
+	internal enum 上专丘一一业丅万丑 : int
+	{
+		empty = 0,
+		needTimeStart = 1,
+		needTimePause = 2,
+		ready = 3,
+		noConnectionToServer = 4,
+	}
+
 	[CompilerGenerated]
-	private sealed class 七丙丞丕东丞业与且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丟与不丙七且丛业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +30,7 @@ public class EggIncubatorController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七丙丞丕东丞业与且(int <>1__state) { }
+		public 丐丟与不丙七且丛业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -39,16 +48,7 @@ public class EggIncubatorController : MonoBehaviour
 
 	}
 
-	internal enum 丏七丈与丐一丗不丕 : int
-	{
-		empty = 0,
-		needTimeStart = 1,
-		needTimePause = 2,
-		ready = 3,
-		noConnectionToServer = 4,
-	}
-
-	protected const string 且丌万丏专丑不业丞; //Field offset: 0x0
+	protected const string 丐丙丘上业下丙丏万; //Field offset: 0x0
 	[SerializeField]
 	private GameObject eggTexture; //Field offset: 0x20
 	[SerializeField]
@@ -77,12 +77,12 @@ public class EggIncubatorController : MonoBehaviour
 	private GameObject connectingWaiting; //Field offset: 0x80
 	[SerializeField]
 	private AudioClip eggSound; //Field offset: 0x88
-	private 丏七丈与丐一丗不丕 丑上万东业丐丅三丏; //Field offset: 0x90
-	private 丏七丈与丐一丗不丕 丁丝丆丝丝丘丅丈丝; //Field offset: 0x94
+	private 上专丘一一业丅万丑 丟丛丁丄一丗东七丁; //Field offset: 0x90
+	private 上专丘一一业丅万丑 丑丑七丕丗丆丅丑丙; //Field offset: 0x94
 	[SerializeField]
 	private UIBasicSprite icon; //Field offset: 0x98
 
-	public UIBasicSprite 丆下丐丗不丑丂丆丆
+	public UIBasicSprite 丒且丏丑七丂丒丗丐
 	{
 		 get { } //Length: 119
 	}
@@ -103,11 +103,11 @@ public class EggIncubatorController : MonoBehaviour
 
 	public void ShowCreate() { }
 
-	public void UpdateState(丏七丈与丐一丗不丕 丗丁丈丒丕三丗东丅) { }
+	public void UpdateState(上专丘一一业丅万丑 丒丕三丗七且丑丄且) { }
 
 	public void UpdateState() { }
 
-	[IteratorStateMachine(typeof(七丙丞丕东丞业与且))]
-	private IEnumerator 上专世丕丄专且丌丄() { }
+	[IteratorStateMachine(typeof(丐丟与不丙七且丛业))]
+	private IEnumerator 丘丈丟丒世业下丏丙() { }
 
 }

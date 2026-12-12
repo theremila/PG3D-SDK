@@ -3,21 +3,21 @@
 public class ClansLobbyMemberView : ClansMemberView
 {
 	[CompilerGenerated]
-	private sealed class 丆上与丆丞三七下七
+	private sealed class 七丌不丑与东丕与丄
 	{
-		public 与丙一丒丌专与丏丛 lobbyMember; //Field offset: 0x10
+		public 丅丝丞专丛丄丝业上 lobbyMember; //Field offset: 0x10
 
-		public 丆上与丆丞三七下七() { }
+		public 七丌不丑与东丕与丄() { }
 
-		internal bool 丑与丛丏下一万丑丟(丒三丒丄丞与丞丕三 x) { }
+		internal bool 丙七丒下专业丕丕丝(东上丁不不丐与万丑 x) { }
 
 	}
 
-	private const string 丄丆专丙且丗一丛三; //Field offset: 0x0
-	private const string 丄丅丟丌丄丘丞丟丑; //Field offset: 0x0
-	private const string 万万丘丘不丐一丁丒; //Field offset: 0x0
-	private const string 丑丁业丐丑丐不且上; //Field offset: 0x0
-	private const string 丝丄丆东丌万丕专丂; //Field offset: 0x0
+	private const string 丟丝丙丝三丟业丁专; //Field offset: 0x0
+	private const string 丝丈专丘丟万三专丗; //Field offset: 0x0
+	private const string 丅丟丏东丏与丆丏丏; //Field offset: 0x0
+	private const string 丟丒丏丁七丒丒上丌; //Field offset: 0x0
+	private const string 丗丆丟丐丅丘丄丙专; //Field offset: 0x0
 	[SerializeField]
 	private Transform _menuPoint; //Field offset: 0x60
 	[SerializeField]
@@ -34,24 +34,24 @@ public class ClansLobbyMemberView : ClansMemberView
 	private UISprite selectionSprite; //Field offset: 0x90
 	[SerializeField]
 	private UISprite clanNewRankSprite; //Field offset: 0x98
-	private 丒三丒丄丞与丞丕三 且三丒东丄丑丗七丁; //Field offset: 0xA0
+	private 东上丁不不丐与万丑 丙业丄丏上丟三丐且; //Field offset: 0xA0
 	public ContextMenuBase ContextMenu; //Field offset: 0xA8
 	public int wrapIndex; //Field offset: 0xB0
 
 	public ClansLobbyMemberView() { }
 
-	public 丒三丒丄丞与丞丕三 GetClanMember() { }
+	public 东上丁不不丐与万丑 GetClanMember() { }
 
 	public virtual void OnClick() { }
 
-	public void SetSelectionSprite(bool 七丈丟丗丛万丈丕万) { }
+	public void SetSelectionSprite(bool 东丐丐丗丝上丑东丁) { }
 
-	public void UpdateView(与丙一丒丌专与丏丛 业丞专丌丁丕东丄丘) { }
+	public void UpdateView(丅丝丞专丛丄丝业上 丙一万丛丆丟丌丒丁) { }
 
-	private void 丂丕丌丅丂丒丟丗丐(与丙一丒丌专与丏丛 业丞专丌丁丕东丄丘) { }
+	private void 丄七三与专业丗丐丒(丅丝丞专丛丄丝业上 丙一万丛丆丟丌丒丁) { }
 
-	private void 丄丕专丅专与业丐一(与丙一丒丌专与丏丛 业丞专丌丁丕东丄丘, int 丏丅下丏上专一世丆) { }
+	private void 不上丙不丞下三丟丆(丅丝丞专丛丄丝业上 丙一万丛丆丟丌丒丁, int 丘丕丆七丒丘世三丗) { }
 
-	private void 丆丛丟丞丞一丁丈丈(与丙一丒丌专与丏丛 业丞专丌丁丕东丄丘) { }
+	private void 丛丌一三一世世东丑(丅丝丞专丛丄丝业上 丙一万丛丆丟丌丒丁) { }
 
 }

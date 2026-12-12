@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "ParticleFromStack"sv, "public class ParticleFromStack : MonoBehaviour"sv, ""sv, 3, -1},
     {"ParticleFromStack"sv, "field"sv, "fromStack"sv, "public ParticleStackController fromStack; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ParticleFromStack"sv, "field"sv, "lifeTime"sv, "public float lifeTime; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ParticleFromStack"sv, "field"sv, "七丄三业七丑丅丏丕"sv, "private float 七丄三业七丑丅丏丕; //Field offset: 0x2C"sv, ""sv, 7, 44},
+    {"ParticleFromStack"sv, "field"sv, "专专丁万丕与东不丅"sv, "private float 专专丁万丕与东不丅; //Field offset: 0x2C"sv, ""sv, 7, 44},
     {"ParticleFromStack"sv, "method"sv, "ParticleFromStack"sv, "public ParticleFromStack() { }"sv, ""sv, 9, -1},
     {"ParticleFromStack"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},
     {"ParticleFromStack"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},

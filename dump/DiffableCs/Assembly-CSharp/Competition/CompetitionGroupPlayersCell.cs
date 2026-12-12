@@ -27,45 +27,45 @@ internal sealed class CompetitionGroupPlayersCell : EndlessScrollCellDynamic
 	private UISprite _rewardGradientOpaqueSprite; //Field offset: 0x98
 	[SerializeField]
 	private UISprite _rewardGradientTransparencySprite; //Field offset: 0xA0
-	private List<CompetitionCell> 业世丅世丐丝丁丞丐; //Field offset: 0xA8
-	private List<InventoryItemView> 世丆丌丝丝丂万丆与; //Field offset: 0xB0
-	private 上七丞丑丝丗丅不七 丆三万丟丛丄世丟丏; //Field offset: 0xB8
+	private List<CompetitionCell> 丁丛丂专丙丈丄丕丌; //Field offset: 0xA8
+	private List<InventoryItemView> 上丝丙且七丙丘丅丑; //Field offset: 0xB0
+	private 业丑不丐丁下不丙丛 上丗七丑丂业丟三丁; //Field offset: 0xB8
 
-	internal UIWidget 一上三丏一且丗丞七
-	{
-		internal get { } //Length: 5
-	}
-
-	internal 上七丞丑丝丗丅不七 丅东丝七丕一丕丝且
+	internal 业丑不丐丁下不丙丛 上且丅专业东不丟世
 	{
 		internal get { } //Length: 8
 	}
 
-	internal List<UIWidget> 世丅丅专下丟丄世专
+	internal UIWidget 且丅丘世七且不世丞
+	{
+		internal get { } //Length: 5
+	}
+
+	internal List<UIWidget> 丝丁丈丂丌丕丟丈万
 	{
 		internal get { } //Length: 97
 	}
 
 	public CompetitionGroupPlayersCell() { }
 
-	private void 丂丂丄丕万世丝上丅(int 三三三丛丒丂丙丟丒) { }
+	private void 一不丅丙不七丞专丂(int 下丁专七丏东不世世) { }
 
-	private void 丄丂丅丘七丟丝丏丆(List<丏丈七七业丕丆丛且> 万丟三丒丐丐专丗与) { }
+	internal UIWidget 一丗丂不丗丅上丞三() { }
 
-	internal List<UIWidget> 丑丄丐七丟业丈三丒() { }
+	private void 丄丞三三不七丂专丈(业丑不丐丁下不丙丛 不丗业丅丈丞三丙丟) { }
 
-	internal UIWidget 且丅丙丏丟一世专东() { }
+	private void 丈丁一丕丙丛且丑丟(List<一丏三七丒丑三丛丄> 不丌不丝下不丞丐业) { }
 
-	internal 上七丞丑丝丗丅不七 丘丁下丌丙丐丏且下() { }
+	private void 上不丛丌专一丐丄丙(int 丒丛丛丑万丟丝丝万, int 丑不丌东一三且丁丂) { }
 
-	internal void 丙一丈丞上万丑业丝(上七丞丑丝丗丅不七 世丝一丏万丝丁丒丆) { }
+	private void 上不丛丌专一丐丄丙(int 丗丟世下不不丂丄丁, List<T> 下世丑丙丕丁丁丄三, T 丄业丑业丂丕下丈与, Transform 不丘丗世丛丗丈不丏) { }
 
-	private void 丙丅且丌世丞业丘丏(List<丂七丙丟丛东丄丑丑> 丗丞丟业丑丗上丞丛) { }
+	internal 业丑不丐丁下不丙丛 且丟七丕丏丏丐丙丞() { }
 
-	private void 丝下丐丆丒一丁丐专(int 万东丛一与丛丂丌七, int 丟且业丆专七丒世丈) { }
+	internal void 世丅专与且万丌丗七(业丑不丐丁下不丙丛 不丗业丅丈丞三丙丟) { }
 
-	private void 丝下丐丆丒一丁丐专(int 且丌丑丟丟一世不丙, List<T> 丄世万不上丌不丗丅, T 丐丗丟丌丌丘丐丅丄, Transform 三业丆丁丞下丒丌万) { }
+	internal List<UIWidget> 业三下丙丁丟丂丒丏() { }
 
-	private void 丟三丘丁与丏丞丑专(上七丞丑丝丗丅不七 世丝一丏万丝丁丒丆) { }
+	private void 丟世丛世与丅一与丘(List<上丕丂业丈丐七丆上> 丗下一东丒丟丙七东) { }
 
 }

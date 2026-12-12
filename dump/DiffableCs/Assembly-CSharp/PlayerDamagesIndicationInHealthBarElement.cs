@@ -2,19 +2,19 @@
 
 internal sealed class PlayerDamagesIndicationInHealthBarElement : MonoBehaviour
 {
-	private const string 下丙丈丁丙下万丝且; //Field offset: 0x0
-	private const string 丏丏不丗丅丑丄丐丈; //Field offset: 0x0
-	private PlayerDamagesIndicationInHealthBar 丕业业丝丝丏丆东丄; //Field offset: 0x20
-	private Animation 丌丄上丌丄丞丙且丛; //Field offset: 0x28
+	private const string 丅丌丁丞丕且东三丘; //Field offset: 0x0
+	private const string 丁丒丁丄丘一东丘丙; //Field offset: 0x0
+	private PlayerDamagesIndicationInHealthBar 丏丈丆丘丁丒不丕万; //Field offset: 0x20
+	private Animation 丅世丆三丅一丁专丞; //Field offset: 0x28
 
 	public PlayerDamagesIndicationInHealthBarElement() { }
 
 	private void Awake() { }
 
-	internal void 丌专丒丘丅丙丐丙丑() { }
+	internal void 上丙东丕与丞下丒丏(bool 丆与东丟专丛与丂丅 = false) { }
 
-	internal void 丗丒丌三不丕丝不且(PlayerDamagesIndicationInHealthBar 丌丏与丂不丘专不丛) { }
+	internal void 下丝丐专丏丅上丒七() { }
 
-	internal void 世一丈丒丟丗丆丏一(bool 上且丝丒专丑丌丌丞 = false) { }
+	internal void 且专丗丑丁丅丏东丞(PlayerDamagesIndicationInHealthBar 丘丘丂世丄万丛丏世) { }
 
 }

@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/GiftSeasonMaterialCo
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GiftSeasonMaterialController"sv, "public class GiftSeasonMaterialController : MonoBehaviour"sv, ""sv, 3, -1},
     {"GiftSeasonMaterialController"sv, "field"sv, "GiftMaterial"sv, "public SkinnedMeshRenderer GiftMaterial; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GiftSeasonMaterialController"sv, "field"sv, "专丘与丁上丅三一丟"sv, "private readonly string 专丘与丁上丅三一丟; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"GiftSeasonMaterialController"sv, "field"sv, "丅下业万上世与世丌"sv, "private readonly string 丅下业万上世与世丌; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"GiftSeasonMaterialController"sv, "field"sv, "丌丌万丝三丙与丁专"sv, "private readonly string 丌丌万丝三丙与丁专; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"GiftSeasonMaterialController"sv, "field"sv, "上丄专三丟七丕专丝"sv, "private readonly string 上丄专三丟七丕专丝; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"GiftSeasonMaterialController"sv, "method"sv, "GiftSeasonMaterialController"sv, "public GiftSeasonMaterialController() { }"sv, ""sv, 9, -1},
     {"GiftSeasonMaterialController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"GiftSeasonMaterialController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
-    {"GiftSeasonMaterialController"sv, "method"sv, "丑丗七丁丁丐丒丛丑"sv, "private void 丑丗七丁丁丐丒丛丑() { }"sv, ""sv, 15, -1},
-    {"GiftSeasonMaterialController"sv, "method"sv, "且丘上丛丙丙丝丂丞"sv, "private void 且丘上丛丙丙丝丂丞(GiftSettingType 万与七丕丟丝万丒世, GiftSettingType 丛业丟丑丁与世东丄) { }"sv, ""sv, 17, -1},
+    {"GiftSeasonMaterialController"sv, "method"sv, "丗万上上丆丅丁丟丘"sv, "private void 丗万上上丆丅丁丟丘(GiftSettingType 丑世丌丛丐丝丈且七, GiftSettingType 丝丄丙七上丁丗业三) { }"sv, ""sv, 15, -1},
+    {"GiftSeasonMaterialController"sv, "method"sv, "世丗丕与丒丕丏丕万"sv, "private void 世丗丕与丒丕丏丕万() { }"sv, ""sv, 17, -1},
 }};
 }

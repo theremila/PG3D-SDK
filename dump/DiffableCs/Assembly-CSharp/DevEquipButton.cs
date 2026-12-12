@@ -3,12 +3,12 @@
 internal sealed class DevEquipButton : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<String> 丆一丗丏与上丐业一; //Field offset: 0x50
+	private Action<String> 丈上丌不丑且上丞丗; //Field offset: 0x50
 	[SerializeField]
 	private UILabel _nameLabel; //Field offset: 0x58
-	private string 丘东丄丗业东丏一丅; //Field offset: 0x60
+	private string 丂丕丅丗丑丘且丒专; //Field offset: 0x60
 
-	internal event Action<String> 丆一丗丏与上丐业一
+	internal event Action<String> 丈上丌不丑且上丞丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -21,11 +21,11 @@ internal sealed class DevEquipButton : PGBehaviour
 	public void U_Click() { }
 
 	[CompilerGenerated]
-	internal void 丁丄不丕万一不一一(Action<String> 丞丟丟上七丗不下丐) { }
+	internal void 下丑专上东业丏世万(Action<String> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丂丆不丑万业世丈与(Action<String> 丞丟丟上七丗不下丐) { }
+	internal void 丌丕丛世一下丗丁丙(Action<String> 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙一丈丞上万丑业丝(string 丛不丙丗专丅业丛不) { }
+	internal void 世丅专与且万丌丗七(string 丌丂丁丝七丒东世且) { }
 
 }

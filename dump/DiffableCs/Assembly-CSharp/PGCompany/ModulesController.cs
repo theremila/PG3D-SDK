@@ -6,101 +6,90 @@ internal class ModulesController : Singleton<ModulesController>
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<不下丛丝上丙丘丁万, Boolean> <>9__30_0; //Field offset: 0x8
-		public static Func<丗丞万丂且东丕丏丗, 丁丕三丟业丟七专不> <>9__43_0; //Field offset: 0x10
-		public static Func<丁丕三丟业丟七专不, Int32> <>9__43_1; //Field offset: 0x18
+		public static Func<东与丕丕丙丞丌丛且, Boolean> <>9__30_0; //Field offset: 0x8
+		public static Func<且丂丕丕专丁丘丈丏, 丑丑丗丂丝丗丕三专> <>9__43_0; //Field offset: 0x10
+		public static Func<丑丑丗丂丝丗丕三专, Int32> <>9__43_1; //Field offset: 0x18
 		public static Func<ItemRecord, Boolean> <>9__51_0; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 不丆世世丈丁丞丕丒(丁丕三丟业丟七专不 i) { }
+		internal int 丅且丕丟三丛与丕丛(丑丑丗丂丝丗丕三专 i) { }
 
-		internal bool 丑万丐且丞不上丛七(不下丛丝上丙丘丁万 c) { }
+		internal 丑丑丗丂丝丗丕三专 丆丘丗不且万丗上专(且丂丕丕专丁丘丈丏 e) { }
 
-		internal bool 丒世丄七世丟丛丅业(ItemRecord r) { }
+		internal bool 丈东丘丘丌一丏七丙(ItemRecord r) { }
 
-		internal 丁丕三丟业丟七专不 丟丗下丟丝与丒世丘(丗丞万丂且东丕丏丗 e) { }
+		internal bool 丐丄上下丂三丗世丟(东与丕丕丙丞丌丛且 c) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丗一且不丌业与丕
+	private sealed class 丂丌不丏丝下专丙三
+	{
+		public 不不东丗且丐上丗丄 setm; //Field offset: 0x10
+
+		public 丂丌不丏丝下专丙三() { }
+
+		internal bool 丅世专丛下世下丝丈(丞丙丄不东丘下丕丆 stm) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 万丏与丑下东丑丁丈
+	{
+		public 丞丙丄不东丘下丕丆 module; //Field offset: 0x10
+
+		public 万丏与丑下东丑丁丈() { }
+
+		internal bool 丗丄且与丅专丌丅丁(丞丙丄不东丘下丕丆 m) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌丐丟上东丈东且丒
+	{
+		public int level; //Field offset: 0x10
+
+		public 丌丐丟上东丈东且丒() { }
+
+		internal bool 丐一上上丏丝丈万且(且丂丕丕专丁丘丈丏 e) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 与丕且丏丘丕丆丄专
 	{
 		public ModuleCategory moduleCategory; //Field offset: 0x10
 
-		public 丂丗一且不丌业与丕() { }
+		public 与丕且丏丘丕丆丄专() { }
 
-		internal bool 一丟专三丈专七丐丄(ModuleData d) { }
+		internal bool 不下东万专专专一丙(ModuleData d) { }
 
-		internal bool 丘丅且与七丌丛丝丁(且丑一丄丄丁丌丆丕 m) { }
+		internal bool 丞东专与丗与丁丞东(丞丙丄不东丘下丕丆 m) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂且丐世下丗丏一丏
+	private sealed class 丒丄一丐丘丅丗下丐
 	{
-		public int level; //Field offset: 0x10
+		public List<丞丙丄不东丘下丕丆> modulesInStorage; //Field offset: 0x10
+		public 不不东丗且丐上丗丄 leadModule; //Field offset: 0x18
+		public Func<不不东丗且丐上丗丄, Boolean> <>9__2; //Field offset: 0x20
 
-		public 丂且丐世下丗丏一丏() { }
+		public 丒丄一丐丘丅丗下丐() { }
 
-		internal bool 丘丐丕丟丛丝丝丈丑(丗丞万丂且东丕丏丗 e) { }
+		internal bool 丐不丗专丗丙丛丘丑(业丕丏万丙且丐世丟 s) { }
 
-	}
+		internal bool 丕丗丐丗专丘专丘丐(丞丙丄不东丘下丕丆 m) { }
 
-	[CompilerGenerated]
-	private sealed class 丅与且三丏业上不东
-	{
-		public int level; //Field offset: 0x10
-
-		public 丅与且三丏业上不东() { }
-
-		internal bool 丐丂三丅一下丐丝丕(丗丞万丂且东丕丏丗 e) { }
+		internal bool 丛不丗业不一丘业丅(不不东丗且丐上丗丄 setm) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈东丂上与丅业丁丛
-	{
-		public 万丅一丅丗丗专丌丁 setm; //Field offset: 0x10
-
-		public 丈东丂上与丅业丁丛() { }
-
-		internal bool 丑丆丕丛不专上丛丒(且丑一丄丄丁丌丆丕 stm) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 且丘东不专七丒丕下
-	{
-		public List<且丑一丄丄丁丌丆丕> modulesInStorage; //Field offset: 0x10
-		public 万丅一丅丗丗专丌丁 leadModule; //Field offset: 0x18
-		public Func<万丅一丅丗丗专丌丁, Boolean> <>9__2; //Field offset: 0x20
-
-		public 且丘东不专七丒丕下() { }
-
-		internal bool 丁七丈东丟七与七丑(丈东三丁丒丈丕丛丏 s) { }
-
-		internal bool 世东丁丆丛丆上不万(且丑一丄丄丁丌丆丕 m) { }
-
-		internal bool 业丏丞东丅下万下且(万丅一丅丗丗专丌丁 setm) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东专丐丗万丗丂上丛
-	{
-		public 且丑一丄丄丁丌丆丕 module; //Field offset: 0x10
-
-		public 东专丐丗万丗丂上丛() { }
-
-		internal bool 丅丝丆丐丝丕世丝丘(且丑一丄丄丁丌丆丕 m) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丝不丝丈万丑丟丟丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且下丅丞下丂与丟业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -119,7 +108,7 @@ internal class ModulesController : Singleton<ModulesController>
 		}
 
 		[DebuggerHidden]
-		public 丝不丝丈万丑丟丟丟(int <>1__state) { }
+		public 且下丅丞下丂与丟业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -138,29 +127,32 @@ internal class ModulesController : Singleton<ModulesController>
 	}
 
 	[CompilerGenerated]
-	private static Action 丛丗东丅上一丛上丛; //Field offset: 0x0
-	private const int 丂且上丐丐丟丅丞七; //Field offset: 0x0
-	[CompilerGenerated]
-	private static Action 丗丙丒丌丘丙丌丞不; //Field offset: 0x8
-	private ModulesContainer 丙业三专丕且丒专不; //Field offset: 0x20
-	private Dictionary<String, ModuleData> 丂下三丌且丑丆丆上; //Field offset: 0x28
-	private Dictionary<String, ModulePointData> 丐丕丟丅业下丗且丕; //Field offset: 0x30
-	private List<且丑一丄丄丁丌丆丕> 丂丘丏与丒不万丈丈; //Field offset: 0x38
-	private List<丗丙丛一东丌三丁世> 世下丞世丏业七七丞; //Field offset: 0x40
-	internal Dictionary<String, 专丘丝丁不丈与丈业> 丁专专丏与丘丁丛丙; //Field offset: 0x48
-	internal 世丈丟丄丑业一丅丈<专丘丝丁不丈与丈业> 且丒丙三世东丅丒一; //Field offset: 0x50
-	private 丗丁丟丌上世不业不 万不丆丘丌业丆三三; //Field offset: 0x58
-	private Coroutine 业丙一丘世丒丁丏不; //Field offset: 0x60
-
-	internal static event Action 丗丙丒丌丘丙丌丞不
+	private sealed class 业丆丆丞丄丅丘丈与
 	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
+		public int level; //Field offset: 0x10
+
+		public 业丆丆丞丄丅丘丈与() { }
+
+		internal bool 与丟丆丁下丁世一七(且丂丕丕专丁丘丈丏 e) { }
+
 	}
 
-	internal static event Action 丛丗东丅上一丛上丛
+	[CompilerGenerated]
+	private static Action 丌世专下且一专下丄; //Field offset: 0x0
+	private const int 丕丕丑且丐丅世七丐; //Field offset: 0x0
+	[CompilerGenerated]
+	private static Action 丟三三万三东丈上丏; //Field offset: 0x8
+	private ModulesContainer 丗丁下三丁丕丏丈东; //Field offset: 0x20
+	private Dictionary<String, ModuleData> 丙上下丈丝丁丒万专; //Field offset: 0x28
+	private Dictionary<String, ModulePointData> 丘专丞丛七丄东丆东; //Field offset: 0x30
+	private List<丞丙丄不东丘下丕丆> 丈丝丗三丛丏专丞丐; //Field offset: 0x38
+	private List<丂上业丌丌丞专丄专> 业丕七丐丄丗业丑一; //Field offset: 0x40
+	internal Dictionary<String, 丐丞丗丕丛丘丐万不> 丒且万丄七丟丕丕东; //Field offset: 0x48
+	internal 下丙七世丞丅丆与丞<丐丞丗丕丛丘丐万不> 东且下专丂七世东丟; //Field offset: 0x50
+	private 丞七丌丛东下丈七丁 世专与丟与丗丈业丂; //Field offset: 0x58
+	private Coroutine 丑七丗丄且业丌丂丘; //Field offset: 0x60
+
+	internal static event Action 丌世专下且一专下丄
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -168,12 +160,20 @@ internal class ModulesController : Singleton<ModulesController>
 		internal remove { } //Length: 180
 	}
 
-	internal List<丗丙丛一东丌三丁世> 丂七业丈丏丏下专下
+	internal static event Action 丟三三万三东丈上丏
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	internal List<丂上业丌丌丞专丄专> 一丞丑丏丕丟丈且丑
 	{
 		internal get { } //Length: 58
 	}
 
-	internal List<且丑一丄丄丁丌丆丕> 丒丁丛丞丁丝世东丄
+	internal List<丞丙丄不东丘下丕丆> 丑丏丝下下丘丞三丁
 	{
 		internal get { } //Length: 58
 	}
@@ -186,85 +186,85 @@ internal class ModulesController : Singleton<ModulesController>
 
 	private void OnInstanceCreated() { }
 
-	[CompilerGenerated]
-	internal static void 一丘丌万丒专与且丗(Action 丞丟丟上七丗不下丐) { }
+	internal void 一丆丕专业业业专丏() { }
 
 	[CompilerGenerated]
-	internal static void 丁不东丗丅丘万世丟(Action 丞丟丟上七丗不下丐) { }
+	internal static void 一丌下丌丟丆东业一(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丁丗丂丞东业丁丈丆() { }
+	internal string 丁丄丑东丒丆丆丄丟(string 丕丝丑丕丞丙丈丙世, out ModuleGadgetRecord 不七丈丁丅丟上丘专) { }
 
-	internal 且丑一丄丄丁丌丆丕 丂与一上丕丞丌丒世(且丑一丄丄丁丌丆丕 世丂丛丂世上丂丂丂) { }
+	internal string 丁丅丙丒丝丗上丞丘(List<丞丙丄不东丘下丕丆> 与丌东丕业丕东丗与, out ModuleGadgetRecord 一丈丟丑且上丐丗与) { }
 
-	internal ModuleData 七丗东丈丁万丏与不(string 下丌万三丟丝丁丅丒) { }
+	private void 丂业东丏丈丁丆丙丈(与一丁丛丆且丁不专 丐丂丑丁且上一三丟) { }
 
-	private void 丄丒上丕丈东不东丏(ModuleCategory 丗丗一丕丏丅丌三丈) { }
+	private void 七丌丏丈三且丌丘上() { }
 
-	private void 丅三丂且丅丟丛丏丝() { }
-
-	internal int 丅丙业丟且不丑不不(int 专丗丘一丏丈丌东丌) { }
-
-	internal void 丈世丄专丝且世丂丆() { }
-
-	private 不下丛丝上丙丘丁万 丈丞丑丗丅丟丁上与() { }
-
-	private void 三丏丈专丏丌丝世七() { }
+	internal void 七丗三丗丅丆与丕丏(string 丕丝丑丕丞丙丈丙世) { }
 
 	[CompilerGenerated]
-	internal static void 三丟丛七丅丙与丞丟(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丄丗丗七丂东专丙业(Action 丞丟丙丅下万丒丙七) { }
+
+	internal ModulePointData 丄丘一丂丛专与丂丅(string 上丝丏丙丗七丑专丘) { }
+
+	internal bool 丆下丈三下丏丈丌上() { }
+
+	internal List<业丕丏万丙且丐世丟> 丈丅业七不丑丒且丂() { }
+
+	private 丐丞丗丕丛丘丐万不 三丁丗丂丝东丒丛丝(string 丂不七丄世万丁丆世, Nullable<Int32> 丘丈丑三丐丑上丞专 = null) { }
+
+	internal void 上丆与丝世一丅七丆() { }
+
+	internal float 上丟三东丆丂丅丝万() { }
+
+	internal List<丞丙丄不东丘下丕丆> 丌丁专东丁上丞丌丐() { }
+
+	internal List<丂上业丌丌丞专丄专> 不丆丛丅一下丐丄丏() { }
+
+	[IteratorStateMachine(typeof(且下丅丞下丂与丟业))]
+	private IEnumerator 不且丅万丒三专丁丘() { }
+
+	internal bool 与七丅丈丟三业东丄() { }
+
+	internal bool 与丗丁丝丙丏万万丞(string 三丌丗丝丄丗丄丏丅) { }
+
+	internal void 与东万一下丗丑上东() { }
+
+	internal void 与丝专丆丂丗丕丁丕() { }
+
+	private 东与丕丕丙丞丌丛且 丏东丈丞一丙丂丐不(ItemRecord 丌丒丟一丗丐丑丞丙) { }
+
+	internal 丐丞丗丕丛丘丐万不 丐丐万业丑丝丌丞丂(string 丂丑丐丙不丒丂丑万) { }
+
+	internal 丐丞丗丕丛丘丐万不 丐丐万业丑丝丌丞丂(int 东三丑丗丟丟丑丘与) { }
+
+	private void 丑丞丒丏丗业丆丂丕() { }
 
 	[CompilerGenerated]
-	internal static void 丌丒丟上上丈丄丑丅(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丒万丌丛丏且东丁东(Action 丞丟丙丅下万丒丙七) { }
 
-	internal List<丈东三丁丒丈丕丛丏> 丌业丘丑丏一丘丑丌() { }
+	private void 丒三与且丈一上丗东(ModuleCategory 丅丄且丄且丄业丑丁) { }
 
-	private void 不丌丙丁丛专世七与(丏丗且丟三丏丐不一 丌丗与丈丂下丂丛七) { }
+	[CompilerGenerated]
+	internal static void 丗万丞且业业与丆世(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 不不东丈丈丁丂上丏() { }
+	internal int 且丗丕与丅丐丐七丙(int 丝下丏丕丆丂万丑上) { }
 
-	internal bool 不与一下丕业丌丗丗() { }
+	private void 世丂不专丂丄一丁七() { }
 
-	internal List<且丑一丄丄丁丌丆丕> 丏上丆万与丈丝与下() { }
+	internal int 业丘七不与丝一丗且(int 丝下丏丕丆丂万丑上) { }
 
-	internal 专丘丝丁不丈与丈业 丐且丕业丟丂丈丝世(int 丏丛七专三丕丆世一) { }
+	private void 丛丈下万丛丄且丄七() { }
 
-	internal 专丘丝丁不丈与丈业 丐且丕业丟丂丈丝世(string 业七丛丕万丑丈且丌) { }
+	private 东与丕丕丙丞丌丛且 东且丅丟丞丘丛丁丁() { }
 
-	internal string 丑丌丂丘丏丌一下业(List<且丑一丄丄丁丌丆丕> 丆丑万丏万丛丗且不, out ModuleGadgetRecord 丕丛丂东丞丙丗丏东) { }
+	private void 东且上世丏下下丘七(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
 
-	internal void 丑不下世丈一丏不丞(string 丁丏丑上丏丅丘丆三) { }
+	internal List<OfferItem> 丝下丒丘一万丛不丗() { }
 
-	private void 丒丙万丐且丕丞下东() { }
+	internal ModuleData 丝丙丄丞丆丏丕专丘(string 三丌丗丝丄丗丄丏丅) { }
 
-	internal int 丗丂丒丙丅世专三东(int 专丗丘一丏丈丌东丌) { }
+	internal 丞丙丄不东丘下丕丆 丞丒丂丗丛丂专丗丛(丞丙丄不东丘下丕丆 下三丄丐丁与业丝丐) { }
 
-	internal void 丗七丙丄下丕七不丄() { }
-
-	internal ModulePointData 丗业丘丂世一丏丂一(string 丛下丂万与一世丅丕) { }
-
-	[IteratorStateMachine(typeof(丝不丝丈万丑丟丟丟))]
-	private IEnumerator 且上丗下丛丈丒丄丗() { }
-
-	internal List<丗丙丛一东丌三丁世> 丕丁丏丟上丂丐丘丈() { }
-
-	internal List<OfferItem> 丕丐与东丆万三丝七() { }
-
-	private void 世上一不丑丞丁丆三() { }
-
-	private 专丘丝丁不丈与丈业 世东丞三丄且丄七丗(string 丟东不万上不丌丆且, Nullable<Int32> 万丂丛业丌丆丈万丆 = null) { }
-
-	internal string 丘丙上丝丅丛丛专丒(string 丁丏丑上丏丅丘丆三, out ModuleGadgetRecord 丞下世丙丏丗与丏与) { }
-
-	internal bool 丙丙下丙万丌丗七丘(string 下丌万三丟丝丁丅丒) { }
-
-	internal bool 业丑业丟专丈丑丘丅() { }
-
-	internal 专丘丝丁不丈与丈业 东一丙丟丂一丛七七() { }
-
-	private 不下丛丝上丙丘丁万 丝万丈丂丟丒下七业(ItemRecord 不下丁丆丑与上丘丘) { }
-
-	private void 丞丝七上与专丑丟丆(object 丂且一丙丅丄丆丕下, 一丏丏丈东丒且上丂 三丆专丒丆丙丗丕上) { }
-
-	internal float 丟丗丞业丙丈丑丟三() { }
+	internal 丐丞丗丕丛丘丐万不 丟丆丄丑三丄丒东丌() { }
 
 }

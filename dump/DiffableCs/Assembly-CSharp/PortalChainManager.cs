@@ -2,22 +2,22 @@
 
 internal class PortalChainManager : MonoBehaviour
 {
-	public enum 上丄丏世丅丗丞丆丞 : int
+	public enum 丄一丅且世丅丞丙七 : int
 	{
 		DefaultPortal = 0,
 		LikeInPortal2 = 1,
 		RubyPortal = 2,
 	}
 
-	internal static PortalChainManager 下万丝丛业丁一丕丁; //Field offset: 0x0
-	private Dictionary<上丄丏世丅丗丞丆丞, List`1<Portal>> 丌业丌一七世丌东丏; //Field offset: 0x20
-	private Dictionary<Int32, Dictionary`2<上丄丏世丅丗丞丆丞, List`1<Portal>>> 丘丈万世万七七上丅; //Field offset: 0x28
-	internal int 三丛丄丝丆业丞丆丌; //Field offset: 0x30
-	private int 丝丈七丈丆丏丗三三; //Field offset: 0x34
+	internal static PortalChainManager 上业三三专丝世业世; //Field offset: 0x0
+	private Dictionary<丄一丅且世丅丞丙七, List`1<Portal>> 丁丝专东世七丄丕丘; //Field offset: 0x20
+	private Dictionary<Int32, Dictionary`2<丄一丅且世丅丞丙七, List`1<Portal>>> 下下下三丞不且丈万; //Field offset: 0x28
+	internal int 丂业丟东丗且丁丅三; //Field offset: 0x30
+	private int 丈丏与七下业丙丑丞; //Field offset: 0x34
 	public float radiusImpulse; //Field offset: 0x38
 	public float impulceForce; //Field offset: 0x3C
 
-	private int 专丛下与三万丝丙丗
+	private int 世丝丟丒万不丗东丌
 	{
 		private get { } //Length: 29
 	}
@@ -26,22 +26,22 @@ internal class PortalChainManager : MonoBehaviour
 
 	private void Awake() { }
 
-	public void InstantiateMyPlayerPortals(上丄丏世丅丗丞丆丞 东上一丝不丌世且三) { }
+	public void InstantiateMyPlayerPortals(丄一丅且世丅丞丙七 丕丒丆丙丕丏丒丕丌) { }
 
 	private void OnDestroy() { }
 
-	public void SetEnemyPortal(int 一与不丞丐下丌上丌, int 且丝东万丘丛丞上专, Vector3 三三丟丝丕丝上丕专, Quaternion 丞与丘丈丈丗丌丟丑, 上丄丏世丅丗丞丆丞 东上一丝不丌世且三 = 0, bool 世七丗且丕丑丞丐不 = false) { }
+	public void SetEnemyPortal(int 世丏丏不一丘万下丛, int 业专丘七丂不丝丅专, Vector3 上丁丄东专丅丂丏下, Quaternion 丆丗世世丟与一丁下, 丄一丅且世丅丞丙七 丕丒丆丙丕丏丒丕丌 = 0, bool 三不万与丁丆丁三丆 = false) { }
 
-	public void TrySetPortal(上丄丏世丅丗丞丆丞 东上一丝不丌世且三, Vector3 三三丟丝丕丝上丕专, Vector3 丌丘七丞丐丝丟丛世, GameObject 七丙业专丗东丗业三, Vector3 丘上丌万三丛丛一且, Gradient 丏丂丕七不丛丅上丙, Rocket 丕且丕丞丝上丙丘丅) { }
+	public void TrySetPortal(丄一丅且世丅丞丙七 丕丒丆丙丕丏丒丕丌, Vector3 上丁丄东专丅丂丏下, Vector3 丒丐丈丒丛专丙丘不, GameObject 丘丁七下且丆丝丁丛, Vector3 丂丐丗七丗丁专丂一, Gradient 万丗与东丏丞世丛一, Rocket 丐丒不上东丁丈上丁) { }
 
-	public void UnsetEnemyPortal(int 一与不丞丐下丌上丌, int 且丝东万丘丛丞上专, 上丄丏世丅丗丞丆丞 东上一丝不丌世且三) { }
+	public void UnsetEnemyPortal(int 世丏丏不一丘万下丛, int 业专丘七丂不丝丅专, 丄一丅且世丅丞丙七 丕丒丆丙丕丏丒丕丌) { }
 
-	private int 丅丑世丂且业上丅万() { }
+	internal bool 丆丞业一三丛一丌七(Vector3 丄丑一业专丌专丆丙, Vector3 丟丝专丑与丑丐万丌, float 丘丈与丕丆丑丆下丌) { }
 
-	private bool 与且丛丙丟不不丛业(Vector3 三三丟丝丕丝上丕专, Vector3 丌丘七丞丐丝丟丛世, GameObject 七丙业专丗东丗业三, Vector3 丘上丌万三丛丛一且) { }
+	private bool 上丏丏丙丙丞专世丄(Vector3 上丁丄东专丅丂丏下, Vector3 丒丐丈丒丛专丙丘不, GameObject 丘丁七下且丆丝丁丛, Vector3 丂丐丗七丗丁专丂一) { }
 
-	private List<Portal> 世丘专业丁丑世业一(上丄丏世丅丗丞丆丞 东上一丝不丌世且三, bool 且丞下丂丂丁丕丝业) { }
+	private int 丐世万丟丄丑丁丗七() { }
 
-	internal bool 丝丒丗丛一丕丂丂丛(Vector3 丑不丟七三丌丁东业, Vector3 丒丙丈下丐上丐丘丌, float 丆丙一世下丛丛丐丘) { }
+	private List<Portal> 业丕且丑丝丅丐丌丌(丄一丅且世丅丞丙七 丕丒丆丙丕丏丒丕丌, bool 下丟丞万丒丘丏丞丏) { }
 
 }

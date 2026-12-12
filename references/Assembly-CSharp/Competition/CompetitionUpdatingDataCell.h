@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Competition"sv, "class"sv, "CompetitionUpdatingDataCell"sv, "internal sealed class CompetitionUpdatingDataCell : PGBehaviour"sv, ""sv, 3, -1},
     {"Competition.CompetitionUpdatingDataCell"sv, "field"sv, "_placeLabel"sv, "private UILabel _placeLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"Competition.CompetitionUpdatingDataCell"sv, "method"sv, "CompetitionUpdatingDataCell"sv, "public CompetitionUpdatingDataCell() { }"sv, ""sv, 8, -1},
-    {"Competition.CompetitionUpdatingDataCell"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(int 三三三丛丒丂丙丟丒) { }"sv, ""sv, 10, -1},
+    {"Competition.CompetitionUpdatingDataCell"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 下丁专七丏东不世世) { }"sv, ""sv, 10, -1},
 }};
 }

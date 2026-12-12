@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"PopUpOneWeaponUin"sv, "field"sv, "_damageLowerArrow"sv, "private GameObject _damageLowerArrow; //Field offset: 0xE0"sv, "[SerializeField]"sv, 16, 224},
     {"PopUpOneWeaponUin"sv, "field"sv, "_fireRateHigherArrow"sv, "private GameObject _fireRateHigherArrow; //Field offset: 0xE8"sv, "[SerializeField]"sv, 18, 232},
     {"PopUpOneWeaponUin"sv, "field"sv, "_fireRateLowerArrow"sv, "private GameObject _fireRateLowerArrow; //Field offset: 0xF0"sv, "[SerializeField]"sv, 20, 240},
-    {"PopUpOneWeaponUin"sv, "field"sv, "一丘丒丙丑丟世丂丄"sv, "private ItemRecord 一丘丒丙丑丟世丂丄; //Field offset: 0xF8"sv, ""sv, 21, 248},
+    {"PopUpOneWeaponUin"sv, "field"sv, "丅东丁七丝丏不一丈"sv, "private ItemRecord 丅东丁七丝丏不一丈; //Field offset: 0xF8"sv, ""sv, 21, 248},
     {"PopUpOneWeaponUin"sv, "method"sv, "PopUpOneWeaponUin"sv, "public PopUpOneWeaponUin() { }"sv, ""sv, 23, -1},
     {"PopUpOneWeaponUin"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 25, -1},
-    {"PopUpOneWeaponUin"sv, "method"sv, "下世丒不东丙丁丐丁"sv, "internal virtual void 下世丒不东丙丁丐丁(int 丕七东丒丟万丆丟丘, int 专丞丆与专丙丄一丌, bool 丛丈下一丗丈丁三丟) { }"sv, ""sv, 27, -1},
-    {"PopUpOneWeaponUin"sv, "method"sv, "东不丞东丂不丄不丕"sv, "protected virtual void 东不丞东丂不丄不丕(string 东与丛专丑世七上专) { }"sv, ""sv, 29, -1},
+    {"PopUpOneWeaponUin"sv, "method"sv, "专丂业丙下下世丛丈"sv, "internal virtual void 专丂业丙下下世丛丈(int 丕丄丏上丝丛丈且丑, int 且丘丛丕丒与丕丑丗, bool 丒不三与三上下不丒) { }"sv, ""sv, 27, -1},
+    {"PopUpOneWeaponUin"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "protected virtual void 丝丞丄下丝且丞丙丒(string 丕丕万七丅业丆丐丝) { }"sv, ""sv, 29, -1},
 }};
 }

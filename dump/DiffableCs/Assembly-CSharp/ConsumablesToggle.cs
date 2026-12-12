@@ -3,7 +3,7 @@
 internal sealed class ConsumablesToggle : PGBehaviour
 {
 	[SerializeField]
-	private 丛丆丕业不三丂专丁 type; //Field offset: 0x50
+	private 与七丞下丐丑丆丂且 type; //Field offset: 0x50
 	[SerializeField]
 	private GameObject stateUsing; //Field offset: 0x58
 	[SerializeField]
@@ -18,8 +18,8 @@ internal sealed class ConsumablesToggle : PGBehaviour
 	private UITexture usingProgress; //Field offset: 0x80
 	[SerializeField]
 	private UILabel amountLabel; //Field offset: 0x88
-	private UIButton 不丌丕三丛丘万丙丐; //Field offset: 0x90
-	private UIBasicSprite 万一专丁丄一与不丄; //Field offset: 0x98
+	private UIButton 丑丑东且上不丅丛丙; //Field offset: 0x90
+	private UIBasicSprite 丒东丑丅且丘下专丄; //Field offset: 0x98
 
 	public ConsumablesToggle() { }
 

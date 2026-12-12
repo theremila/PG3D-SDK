@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "AutoAimTurretRocket"sv, "internal sealed class AutoAimTurretRocket : BaseMovementTurretRocket"sv, ""sv, 3, -1},
     {"AutoAimTurretRocket"sv, "method"sv, "AutoAimTurretRocket"sv, "public AutoAimTurretRocket() { }"sv, ""sv, 6, -1},
     {"AutoAimTurretRocket"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 8, -1},
-    {"AutoAimTurretRocket"sv, "method"sv, "丆且丝丗丕丏丑丆丘"sv, "protected virtual void 丆且丝丗丕丏丑丆丘() { }"sv, ""sv, 10, -1},
+    {"AutoAimTurretRocket"sv, "method"sv, "丐丟丞丅丂丞丅业丒"sv, "protected virtual void 丐丟丞丅丂丞丅业丒() { }"sv, ""sv, 10, -1},
 }};
 }

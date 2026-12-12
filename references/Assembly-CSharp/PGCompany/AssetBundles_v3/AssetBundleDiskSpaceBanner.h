@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "U_Close"sv, "public void U_Close() { }"sv, ""sv, 20, -1},
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "U_DeviceMemory"sv, "public void U_DeviceMemory() { }"sv, ""sv, 22, -1},
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "U_TryAgain"sv, "public void U_TryAgain() { }"sv, ""sv, 24, -1},
-    {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "三东上丆丗与丌丈丂"sv, "private static void 三东上丆丗与丌丈丂() { }"sv, ""sv, 26, -1},
+    {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "丛且丌丟一丏丂丌丁"sv, "private static void 丛且丌丟一丏丂丌丁() { }"sv, ""sv, 26, -1},
 }};
 }

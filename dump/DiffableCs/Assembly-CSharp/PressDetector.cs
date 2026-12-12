@@ -2,10 +2,10 @@
 
 internal sealed class PressDetector : MonoBehaviour
 {
-	internal static EventHandler<EventArgs> 丟一丏丄丕不上丗丈; //Field offset: 0x0
+	internal static EventHandler<EventArgs> 丏专丁万下丂不世且; //Field offset: 0x0
 
 	public PressDetector() { }
 
-	private void OnPress(bool 丆世丆丒不丟丝不丌) { }
+	private void OnPress(bool 丘东丌丌丌万丕丗丝) { }
 
 }

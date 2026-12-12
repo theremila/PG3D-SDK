@@ -16,59 +16,59 @@ internal sealed class TemplateEventColumnModulesView : TemplateEventViewComonent
 
 		public <>c() { }
 
-		internal bool 丂丈七专丕丐丆丂丕(KeyValuePair<String, GameObject> pair) { }
+		internal bool 丂丆丟丌丏丞与丆丝(KeyValuePair<String, GameObject> pair) { }
 
-		internal Vector3 丅丗专一丙丘下专不(GameObject block) { }
+		internal bool 万丕丟且一丆丕下丌(GameObject block) { }
 
-		internal string 上丝丒丈丙丞丑三世(KeyValuePair<String, GameObject> pair) { }
+		internal string 万业三业上且世丞丟(KeyValuePair<String, GameObject> pair) { }
 
-		internal bool 业丌丒丐丙丕东丟万(GameObject block) { }
+		internal Vector3 丈丂丟丝丂丈与且丘(GameObject block) { }
 
-		internal bool 丛东丟丐丅丞丒丙世(string module) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丅丅丙世业万丈专专
-	{
-		public string name; //Field offset: 0x10
-
-		public 丅丅丙世业万丈专专() { }
-
-		internal bool 万丈三上丏且丅丕丕(string module) { }
+		internal bool 不东丐丈丛丈丂丅丄(string module) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万七上丂丝丑丄丂下
+	private sealed class 丐万专丄东丁下三丆
 	{
 		public string module; //Field offset: 0x10
 
-		public 万七上丂丝丑丄丂下() { }
+		public 丐万专丄东丁下三丆() { }
 
-		internal bool 下丆丂东万丛专不万(string name) { }
+		internal bool 丘东东丌丞与丄上一(string name) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丁万一丏下丐丛丈
+	private sealed class 丕与东世丒丆丑一丄
 	{
 		public ICollection<String> available; //Field offset: 0x10
 
-		public 业丁万一丏下丐丛丈() { }
+		public 丕与东世丒丆丑一丄() { }
 
-		internal string 万丘上三丁丑丂丝下(string name) { }
+		internal string 丈下丁东上丞丆与丈(string name) { }
 
 	}
 
-	internal const string 丗业丛万上不丒丙丐; //Field offset: 0x0
-	internal const string 丈丐丏丐专丘上丕丏; //Field offset: 0x0
-	internal const string 业丒世不万丘三丌丙; //Field offset: 0x0
-	internal const string 东业丏丞丙丟下丝丗; //Field offset: 0x0
-	internal const string 不三三下与丑丑七丌; //Field offset: 0x0
-	internal const string 上上丈丘丅丂丝世丘; //Field offset: 0x0
-	private const int 丕丕下丕世业专且丏; //Field offset: 0x0
-	private static readonly List<String> 丂丂三专丙三业丛丌; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 丘业一丒丝与丛丅丕
+	{
+		public string name; //Field offset: 0x10
+
+		public 丘业一丒丝与丛丅丕() { }
+
+		internal bool 丂丘丗丕一一丌专丅(string module) { }
+
+	}
+
+	internal const string 丞丗丟与丟丗丗一丂; //Field offset: 0x0
+	internal const string 丁一丛丝丄丘七丆业; //Field offset: 0x0
+	internal const string 丑与丈丐丅丟丂与丒; //Field offset: 0x0
+	internal const string 丈丘万丕丗与万七丆; //Field offset: 0x0
+	internal const string 丙世丘丝三三丐专丁; //Field offset: 0x0
+	internal const string 三丅丘丞丏丕丗与一; //Field offset: 0x0
+	private const int 且上丒万丌世丌丕上; //Field offset: 0x0
+	private static readonly List<String> 丑丗丘与丟上与丄丈; //Field offset: 0x0
 	[SerializeField]
 	private List<String> defaultModules; //Field offset: 0x70
 	[SerializeField]
@@ -77,18 +77,18 @@ internal sealed class TemplateEventColumnModulesView : TemplateEventViewComonent
 	private GameObject tasksBlock; //Field offset: 0x80
 	[SerializeField]
 	private GameObject shopBlock; //Field offset: 0x88
-	private List<Vector3> 丘东丆丄丐丟丘一丑; //Field offset: 0x90
+	private List<Vector3> 丂丙世与丝不丌丆业; //Field offset: 0x90
 
 	private static TemplateEventColumnModulesView() { }
 
 	public TemplateEventColumnModulesView() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal static List<String> 三七丁业丁丆丐丆丅(List<String> 丌丁丕七专丙丏丝丒, ICollection<String> 丘七世丅丏东万与丐, int 丌丞专丆不丌丆丟万) { }
 
-	internal static List<String> 三丅专七丅丛下七丄(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, List<String> 上丅丕丅丙丝丛丕丑 = null) { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	internal static bool 丑丂丆丟丕丈丘且丛(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, string 世丂丛丂世上丂丂丂) { }
+	internal static List<String> 丗丗丝丟丕丌一丝业(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, List<String> 丒丈丄下且上世丒丁 = null) { }
 
-	internal static List<String> 世丅七与丌万丐丟专(List<String> 丝专东丂丟丕丞丂丆, ICollection<String> 专三丗与丐丒上丘丈, int 东丟丂丒且三三丛丅) { }
+	internal static bool 且丛一丐丄丏三丏丞(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, string 下三丄丐丁与业丝丐) { }
 
 }

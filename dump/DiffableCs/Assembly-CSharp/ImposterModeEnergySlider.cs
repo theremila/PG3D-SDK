@@ -2,7 +2,7 @@
 
 internal sealed class ImposterModeEnergySlider : PGBehaviour
 {
-	internal Action<ImposterModeEnergySlider> 丒丆东专专专三丗专; //Field offset: 0x50
+	internal Action<ImposterModeEnergySlider> 丐与丌丌丞业丞与且; //Field offset: 0x50
 	[SerializeField]
 	private UILabel name; //Field offset: 0x58
 	[SerializeField]
@@ -14,9 +14,9 @@ internal sealed class ImposterModeEnergySlider : PGBehaviour
 	[SerializeField]
 	private float barRandom; //Field offset: 0x78
 	public string _roomLocalization; //Field offset: 0x80
-	internal PlayerTaskImposterMode 丝不丌业东三且丏丕; //Field offset: 0x88
+	internal PlayerTaskImposterMode 丒丙丁世丈一不世专; //Field offset: 0x88
 
-	internal float 丕丒丘丈丟三丄丘不
+	internal float 三下下丐丄七丏上下
 	{
 		internal get { } //Length: 29
 		internal set { } //Length: 30
@@ -28,12 +28,12 @@ internal sealed class ImposterModeEnergySlider : PGBehaviour
 
 	private void Update() { }
 
-	internal float 丄丌世丈丗丝丐丈一() { }
+	internal void 丕丆与丂丝丕且七丄(float 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙一丈丞上万丑业丝(PlayerTaskImposterMode 一专丂丏丝丞与不丐, string 丅丅丛丑丏与丂丕丑) { }
+	internal float 丕丗不上一丛下丛丙() { }
 
-	internal void 业三与丏万丄丘万丗(bool 丞丟丟上七丗不下丐) { }
+	internal void 世丅专与且万丌丗七(PlayerTaskImposterMode 丒丘丙丘丏丒丕丒丐, string 丕丅丗丅丁与丌业不) { }
 
-	internal void 业丒丄丈世世丌三丞(float 丞丟丟上七丗不下丐) { }
+	internal void 丞丟丞丛下丄丘与不(bool 丞丟丙丅下万丒丙七) { }
 
 }

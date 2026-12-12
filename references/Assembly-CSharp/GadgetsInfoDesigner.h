@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GadgetsInfoDesigner.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {""sv, "class"sv, "GadgetsInfoDesigner"sv, "public class GadgetsInfoDesigner : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GadgetsInfoDesigner"sv, "field"sv, "killStreakType"sv, "public 万专世七丙丅与丙丂 killStreakType; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GadgetsInfoDesigner"sv, "field"sv, "parameters"sv, "public List<丛上一丛世丅与业一> parameters; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"GadgetsInfoDesigner"sv, "field"sv, "effects"sv, "public List<不上丗丞七丟丛万丄> effects; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"GadgetsInfoDesigner"sv, "field"sv, "killStreakType"sv, "public 丄丒丙不丞丁丆丅丗 killStreakType; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"GadgetsInfoDesigner"sv, "field"sv, "parameters"sv, "public List<丝丆丂丌丅专上丗世> parameters; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"GadgetsInfoDesigner"sv, "field"sv, "effects"sv, "public List<丑不七丐万三业七丟> effects; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"GadgetsInfoDesigner"sv, "field"sv, "Lkey"sv, "public string Lkey; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"GadgetsInfoDesigner"sv, "field"sv, "category"sv, "public GadgetCategory category; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"GadgetsInfoDesigner"sv, "field"sv, "tier_FROM_1"sv, "public int tier_FROM_1; //Field offset: 0x44"sv, ""sv, 10, 68},

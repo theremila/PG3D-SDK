@@ -12,7 +12,7 @@ internal sealed class ViewByAspectRatio : PGBehaviour
 	private List<GameObject> AR_2x1; //Field offset: 0x68
 	[SerializeField]
 	private List<GameObject> AR_iPhoneX; //Field offset: 0x70
-	private 丘丑丘万丟万丂丏丘 万与七丕丟丝万丒世; //Field offset: 0x78
+	private 丁丞丗丐丟丛丂丅丟 丑世丌丛丐丝丈且七; //Field offset: 0x78
 
 	public ViewByAspectRatio() { }
 
@@ -20,6 +20,6 @@ internal sealed class ViewByAspectRatio : PGBehaviour
 
 	private void Update() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

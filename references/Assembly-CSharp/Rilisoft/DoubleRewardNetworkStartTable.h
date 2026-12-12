@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/DoubleRewar
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Rilisoft"sv, "class"sv, "DoubleRewardNetworkStartTable"sv, "internal sealed class DoubleRewardNetworkStartTable : MonoBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.DoubleRewardNetworkStartTable"sv, "field"sv, "_doubleRewardLabel"sv, "private UILabel _doubleRewardLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"Rilisoft.DoubleRewardNetworkStartTable"sv, "property"sv, "与丞丙业丁丟丒世三"sv, "public UILabel 与丞丙业丁丟丒世三"sv, ""sv, 8, -1},
-    {"Rilisoft.DoubleRewardNetworkStartTable.与丞丙业丁丟丒世三"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
+    {"Rilisoft.DoubleRewardNetworkStartTable"sv, "property"sv, "丞丗丑丁世专丝丘丂"sv, "public UILabel 丞丗丑丁世专丝丘丂"sv, ""sv, 8, -1},
+    {"Rilisoft.DoubleRewardNetworkStartTable.丞丗丑丁世专丝丘丂"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"Rilisoft.DoubleRewardNetworkStartTable"sv, "method"sv, "DoubleRewardNetworkStartTable"sv, "public DoubleRewardNetworkStartTable() { }"sv, ""sv, 13, -1},
     {"Rilisoft.DoubleRewardNetworkStartTable"sv, "method"sv, "get_DoubleRewardLabel"sv, "public UILabel get_DoubleRewardLabel() { }"sv, ""sv, 15, -1},
-    {"Rilisoft.DoubleRewardNetworkStartTable"sv, "method"sv, "一且丙丅七丟丞丁丈"sv, "internal void 一且丙丅七丟丞丁丈(bool 与丐丑业丑丁世丞东, 专丞丝丒丛三专丄丟 丐丄丗丑丗丁丆万丁) { }"sv, ""sv, 17, -1},
-    {"Rilisoft.DoubleRewardNetworkStartTable"sv, "method"sv, "丑世丒丟丂丑丗且七"sv, "private void 丑世丒丟丂丑丗且七(专丞丝丒丛三专丄丟 丐丄丗丑丗丁丆万丁) { }"sv, ""sv, 19, -1},
+    {"Rilisoft.DoubleRewardNetworkStartTable"sv, "method"sv, "不七且且丌丄丘丞丌"sv, "internal void 不七且且丌丄丘丞丌(bool 丟东丏世不丐丑丛丝, 丗七万丒丗丁万上万 与丟丒下上世丒丗上) { }"sv, ""sv, 17, -1},
+    {"Rilisoft.DoubleRewardNetworkStartTable"sv, "method"sv, "业专与专丈丐丐丅下"sv, "private void 业专与专丈丐丐丅下(丗七万丒丗丁万上万 与丟丒下上世丒丗上) { }"sv, ""sv, 19, -1},
 }};
 }

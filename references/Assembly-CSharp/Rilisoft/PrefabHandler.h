@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Rilisoft.PrefabHandler"sv, "method"sv, "get_Prefab"sv, "public GameObject get_Prefab() { }"sv, ""sv, 27, -1},
     {"Rilisoft.PrefabHandler"sv, "method"sv, "get_PrefabIsLoaded"sv, "public bool get_PrefabIsLoaded() { }"sv, ""sv, 29, -1},
     {"Rilisoft.PrefabHandler"sv, "method"sv, "get_ResourcePath"sv, "public string get_ResourcePath() { }"sv, ""sv, 31, -1},
-    {"Rilisoft.PrefabHandler"sv, "method"sv, "set_PrefabIsLoaded"sv, "public void set_PrefabIsLoaded(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 33, -1},
-    {"Rilisoft.PrefabHandler"sv, "method"sv, "丟丞一丄且丛业丟丗"sv, "internal static string 丟丞一丄且丛业丟丗(string 丟丛丐丏丘三业丘丐) { }"sv, ""sv, 35, -1},
+    {"Rilisoft.PrefabHandler"sv, "method"sv, "set_PrefabIsLoaded"sv, "public void set_PrefabIsLoaded(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 33, -1},
+    {"Rilisoft.PrefabHandler"sv, "method"sv, "丌丝丆丙不丄丆丅不"sv, "internal static string 丌丝丆丙不丄丆丅不(string 与业丈不丙丐丞业不) { }"sv, ""sv, 35, -1},
 }};
 }

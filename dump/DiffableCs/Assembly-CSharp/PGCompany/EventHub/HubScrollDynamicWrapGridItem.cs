@@ -5,9 +5,9 @@ public class HubScrollDynamicWrapGridItem : DynamicWrapGridItem
 	[SerializeField]
 	private InventoryItemView _itemView; //Field offset: 0x30
 	[CompilerGenerated]
-	private 丆东丛万七一丗与七 <丁丆丛丒丛万丈万万>k__BackingField; //Field offset: 0x38
+	private 丟七世丄一世一丘上 <丅且丘丅上丘丏万且>k__BackingField; //Field offset: 0x38
 
-	internal 丆东丛万七一丗与七 丗丕一且丕丂一专丟
+	internal 丟七世丄一世一丘上 世丄丞万上丞丞丄丆
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -17,12 +17,12 @@ public class HubScrollDynamicWrapGridItem : DynamicWrapGridItem
 
 	public HubScrollDynamicWrapGridItem() { }
 
-	public virtual void UpdateContent(object 且丒丒且丛丐丈丘不) { }
+	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
 
 	[CompilerGenerated]
-	internal void 丄世丗丐且丒丛万上(丆东丛万七一丗与七 丞丟丟上七丗不下丐) { }
+	internal 丟七世丄一世一丘上 丌丁丌丒丈三丐三丒() { }
 
 	[CompilerGenerated]
-	internal 丆东丛万七一丗与七 与丅丗丗一丕万丕丝() { }
+	internal void 丑丌丝万丝上且且丁(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }
 
 }

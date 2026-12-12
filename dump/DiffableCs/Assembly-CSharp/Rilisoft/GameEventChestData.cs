@@ -4,18 +4,18 @@ public class GameEventChestData
 {
 	[JsonProperty(PropertyName = "gci", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public List<Int32> generateChestsIntervals; //Field offset: 0x10
-	[JsonConverter(typeof(丅世丂丁万丁万丟丘))]
+	[JsonConverter(typeof(世七丟丘丙丞丒丞丝))]
 	[JsonProperty(PropertyName = "ei", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丁丕三丟业丟七专不 _excludeItemsAmount; //Field offset: 0x18
-	[JsonConverter(typeof(丅世丂丁万丁万丟丘))]
+	internal 丑丑丗丂丝丗丕三专 _excludeItemsAmount; //Field offset: 0x18
+	[JsonConverter(typeof(世七丟丘丙丞丒丞丝))]
 	[JsonProperty(PropertyName = "bet", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丁丕三丟业丟七专不 _gemsBet; //Field offset: 0x20
+	internal 丑丑丗丂丝丗丕三专 _gemsBet; //Field offset: 0x20
 	[JsonProperty(PropertyName = "bi", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public string BindedItem; //Field offset: 0x28
-	[JsonConverter(typeof(丒丒丙丘七不东丞丏))]
+	[JsonConverter(typeof(丏丝且三与东丆丏万))]
 	[JsonProperty(PropertyName = "bip", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	[SerializeField]
-	internal 丂七丙丟丛东丄丑丑 BindedItemParams; //Field offset: 0x30
+	internal 上丕丂业丈丐七丆上 BindedItemParams; //Field offset: 0x30
 	[JsonProperty(PropertyName = "ci", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public int ChestId; //Field offset: 0x70
 	[JsonIgnore]
@@ -27,7 +27,7 @@ public class GameEventChestData
 	[JsonIgnore]
 	public string EventId; //Field offset: 0x98
 	[JsonProperty(PropertyName = "fsi", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丁丕三丟业丟七专不 FreeSpinIntervalInt; //Field offset: 0xA0
+	internal 丑丑丗丂丝丗丕三专 FreeSpinIntervalInt; //Field offset: 0xA0
 	[JsonProperty(PropertyName = "fdq", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public int FullDropQueueLength; //Field offset: 0xA8
 	[JsonProperty(PropertyName = "cont", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
@@ -36,14 +36,14 @@ public class GameEventChestData
 	public int LapSize; //Field offset: 0xB8
 	[JsonProperty(PropertyName = "llr", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public GameEventItemData LastLapReward; //Field offset: 0xC0
-	[JsonConverter(typeof(下丑丕丈丘丁丕一三))]
+	[JsonConverter(typeof(丏且丝丛下丒下丏万))]
 	[JsonProperty(PropertyName = "sp", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 七丈丂专丐丒丄专东 OpenPrice; //Field offset: 0xC8
-	[JsonProperty(PropertyName = "op", ItemConverterType = typeof(丄东丙七丒丗万上专), DefaultValueHandling = DefaultValueHandling::Ignore (1))]
+	internal 丘丒七万丁丅下且丆 OpenPrice; //Field offset: 0xC8
+	[JsonProperty(PropertyName = "op", ItemConverterType = typeof(丂丛丈丌丅丙丌丂丈), DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public List<GameEventChestPriceContainer> OpenPrices; //Field offset: 0xD0
 	[JsonIgnore]
 	public List<Int32> ResetIntervals; //Field offset: 0xD8
-	[JsonConverter(typeof(丄东丙七丒丗万上专))]
+	[JsonConverter(typeof(丂丛丈丌丅丙丌丂丈))]
 	[JsonProperty(PropertyName = "rp", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public GameEventChestPriceContainer ResetPrice; //Field offset: 0xE0
 	[JsonIgnore]
@@ -60,9 +60,9 @@ public class GameEventChestData
 	public string PityFallbackPoolId; //Field offset: 0x110
 	[JsonProperty(PropertyName = "v", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public string ViewType; //Field offset: 0x118
-	[JsonConverter(typeof(下丑丕丈丘丁丕一三))]
+	[JsonConverter(typeof(丏且丝丛下丒下丏万))]
 	[JsonProperty(PropertyName = "betp", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 七丈丂专丐丒丄专东 Bet; //Field offset: 0x120
+	internal 丘丒七万丁丅下且丆 Bet; //Field offset: 0x120
 
 	[JsonIgnore]
 	public int ConfigChestId
@@ -101,12 +101,12 @@ public class GameEventChestData
 
 	public int get_GemsBet() { }
 
-	public void set_ConfigChestId(int 丞丟丟上七丗不下丐) { }
+	public void set_ConfigChestId(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_ExcludeItemsAmount(int 丞丟丟上七丗不下丐) { }
+	public void set_ExcludeItemsAmount(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_GemsBet(int 丞丟丟上七丗不下丐) { }
+	public void set_GemsBet(int 丞丟丙丅下万丒丙七) { }
 
-	public GameEventChestData 丅七万丈下丄丗丗丈(int 丄丝专世丝三与丗丌) { }
+	public GameEventChestData 上丑专丑丛丂丟专七(int 丞丗丐丅世七丟东丐) { }
 
 }

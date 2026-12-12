@@ -1,28 +1,28 @@
 //Type is in global namespace
 
-internal sealed class LootBoxPresentationView : MonoBehaviour, 七丟东专丄丈且与一
+internal sealed class LootBoxPresentationView : MonoBehaviour, 丄丁业丈丗世丛丛丐
 {
 	[CompilerGenerated]
-	private static Action<LootBoxPresentationView> 专丅丑丐专且万丞丗; //Field offset: 0x0
+	private static Action<LootBoxPresentationView> 丈丆丛下下丞丅下且; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<LootBoxPresentationView> 丏丝丈丟丁丆专丂专; //Field offset: 0x8
-	private PresentationView 且丏丗上丄万且丗七; //Field offset: 0x20
-	protected IDisposable 丁丌业丌万丌丗丗丑; //Field offset: 0x28
+	private static Action<LootBoxPresentationView> 丗丗丐丈丗丅业上一; //Field offset: 0x8
+	private PresentationView 丁丌丗世下丘丄专与; //Field offset: 0x20
+	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x28
 
-	internal static event Action<LootBoxPresentationView> 丏丝丈丟丁丆专丂专
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 223
-		[CompilerGenerated]
-		internal remove { } //Length: 223
-	}
-
-	internal static event Action<LootBoxPresentationView> 专丅丑丐专且万丞丗
+	internal static event Action<LootBoxPresentationView> 丈丆丛下下丞丅下且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
 		[CompilerGenerated]
 		internal remove { } //Length: 215
+	}
+
+	internal static event Action<LootBoxPresentationView> 丗丗丐丈丗丅业上一
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 223
+		[CompilerGenerated]
+		internal remove { } //Length: 223
 	}
 
 	public LootBoxPresentationView() { }
@@ -39,22 +39,22 @@ internal sealed class LootBoxPresentationView : MonoBehaviour, 七丟东专丄�
 
 	public override void OnPresentationStart() { }
 
-	public override void SetPresentationView(PresentationView 不丄丑专丝丟三丛丐) { }
+	public override void SetPresentationView(PresentationView 丏丙丙三七丗丐丌丁) { }
 
-	public bool Setup(丐上万世丆丕丌上且 丝丈丝丝丄丐丛上丒) { }
+	public bool Setup(与与丂丝丝下丌丅上 丏丐丄丟丝丏专丌丟) { }
 
 	public void ShowPresentation() { }
 
 	[CompilerGenerated]
-	internal static void 丁丂丘且与一世丛丒(Action<LootBoxPresentationView> 丞丟丟上七丗不下丐) { }
+	internal static void 丂上不丕丛不上丅丐(Action<LootBoxPresentationView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丁丕丗丕且丘丐丆业(Action<LootBoxPresentationView> 丞丟丟上七丗不下丐) { }
+	internal static void 与丁不丛丙丆一万丁(Action<LootBoxPresentationView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丆上东下且丐丅丑世(Action<LootBoxPresentationView> 丞丟丟上七丗不下丐) { }
+	internal static void 丞丂业不丒丆丗与丛(Action<LootBoxPresentationView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丙丒七一一丗丝丞三(Action<LootBoxPresentationView> 丞丟丟上七丗不下丐) { }
+	internal static void 丟丐丒丘丄丝丆丟丟(Action<LootBoxPresentationView> 丞丟丙丅下万丒丙七) { }
 
 }

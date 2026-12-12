@@ -13,18 +13,18 @@ internal static class OutsideResourceManagerUpdate
 
 		public <>c() { }
 
-		internal void 且专不丅丒丟丛丅万(object _) { }
+		internal void 丑万丟丝丕丄上不三(object _) { }
 
-		internal void 丙丂不丟丌丌万丝与(object _) { }
+		internal void 丙丌丑丞丈世下丈不(object _) { }
 
 	}
 
-	private static readonly FieldInfo 丏丝丌丝专丒丘丌且; //Field offset: 0x0
-	private static readonly Queue<Action> 丙三丐丟丞丂丅专七; //Field offset: 0x8
-	private static bool 丕丞丘丂下丁丛丞一; //Field offset: 0x10
-	private static bool 丏与丆且丕上下丏丞; //Field offset: 0x11
+	private static readonly FieldInfo 专丝三丑东丛丅丆丌; //Field offset: 0x0
+	private static readonly Queue<Action> 丗七万上上丂丞专丌; //Field offset: 0x8
+	private static bool 丌丅丛世一且丄专三; //Field offset: 0x10
+	private static bool 丞不丟不专丆丛与三; //Field offset: 0x11
 
-	internal static int 不丟丘丂丌丏丂丅上
+	internal static int 丁且丗丟不丟丁丞专
 	{
 		internal get { } //Length: 281
 	}
@@ -34,14 +34,14 @@ internal static class OutsideResourceManagerUpdate
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void ResetRun() { }
 
-	private static void 丄丑业一丒丟专丁丈() { }
+	internal static void 一丞三丞丘丅丆丐丂(Action 丛专丂七上丙丂丗丝) { }
 
-	internal static void 丏万丛丄丗丄与专上(Action 丘丟七丐不丟丏丏下) { }
+	internal static bool 丁丏下与三丟上东且() { }
 
-	internal static bool 丐世丈业丒丕丒丏丆() { }
+	private static void 丑丟丂专丛与专丕七() { }
 
-	private static void 丗世丁一下业业丕丙() { }
+	internal static int 丒丑丁丞不且丆丏丄() { }
 
-	internal static int 且丒丗丘丏丏丙三丅() { }
+	private static void 世丄三丆丅丐丟且三() { }
 
 }

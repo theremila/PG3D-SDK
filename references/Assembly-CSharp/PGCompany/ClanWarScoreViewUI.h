@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9e7bfc345d1a5ab7f260 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanWarScoreViewUI.cs"sv;
 inline constexpr std::array<Declaration, 32> declarations{{
-    {"PGCompany"sv, "class"sv, "ClanWarScoreViewUI"sv, "public class ClanWarScoreViewUI : BannerWindow, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "class"sv, "ClanWarScoreViewUI"sv, "public class ClanWarScoreViewUI : BannerWindow, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "_timer"sv, "private TimerUI _timer; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
     {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "_clanPlaceObj"sv, "private ClanWarScoreViewContainerUI _clanPlaceObj; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 8, 424},
     {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "_clansPlacesPositions"sv, "private List<Vector3> _clansPlacesPositions; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 10, 432},
@@ -22,9 +22,9 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "_rewardChest"sv, "internal ClanWarScoreViewRewardChestUI _rewardChest; //Field offset: 0x210"sv, "[SerializeField]"sv, 26, 528},
     {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "fewWarScoresContainer"sv, "private GameObject fewWarScoresContainer; //Field offset: 0x218"sv, "[SerializeField]"sv, 28, 536},
     {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "fewWarScoresLabel"sv, "private UILabel fewWarScoresLabel; //Field offset: 0x220"sv, "[SerializeField]"sv, 30, 544},
-    {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "丂下万丆三丙东丞丛"sv, "private List<GameObject> 丂下万丆三丙东丞丛; //Field offset: 0x228"sv, ""sv, 31, 552},
-    {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "丈丏丙万丒丝丛万专"sv, "private GameObject 丈丏丙万丒丝丛万专; //Field offset: 0x230"sv, ""sv, 32, 560},
-    {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "丛专业丁不万丝三丞"sv, "private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x238"sv, ""sv, 33, 568},
+    {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "丞丐七与丝丙且不丞"sv, "private List<GameObject> 丞丐七与丝丙且不丞; //Field offset: 0x228"sv, ""sv, 31, 552},
+    {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "一万东丞万丗丞丙丗"sv, "private GameObject 一万东丞万丗丞丙丗; //Field offset: 0x230"sv, ""sv, 32, 560},
+    {"PGCompany.ClanWarScoreViewUI"sv, "field"sv, "丟一丟丒业丒丛丈丟"sv, "private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x238"sv, ""sv, 33, 568},
     {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "ClanWarScoreViewUI"sv, "public ClanWarScoreViewUI() { }"sv, ""sv, 35, -1},
     {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 37, -1},
     {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 39, -1},
@@ -35,10 +35,10 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 49, -1},
     {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 51, -1},
     {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "U_Back"sv, "public void U_Back() { }"sv, ""sv, 53, -1},
-    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "丌丆丕丟一专丁与与"sv, "private void 丌丆丕丟一专丁与与(StorePromotionInfoUIAbstract 丘丁丝丏丕丅东丑丗) { }"sv, ""sv, 55, -1},
-    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "专业与丄丕丐专且丒"sv, "private 丌与丁丆丞丂下一丙 专业与丄丕丐专且丒(丆东丛万七一丗与七 世丅丐丆丘业丂丒丂) { }"sv, ""sv, 57, -1},
-    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "丗丝丅与丑三丞丅丏"sv, "internal static void 丗丝丅与丑三丞丅丏() { }"sv, ""sv, 59, -1},
-    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "且不东下丟丐万丌上"sv, "private void 且不东下丟丐万丌上(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 61, -1},
-    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "且丘丒世丗丆世丐东"sv, "private void 且丘丒世丗丆世丐东() { }"sv, ""sv, 63, -1},
+    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "万不七丏丙丑与且三"sv, "private void 万不七丏丙丑与且三(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 55, -1},
+    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "丗与丐丏东丙丆下一"sv, "private 丁万丟丒丒丕一丂丝 丗与丐丏东丙丆下一(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }"sv, ""sv, 57, -1},
+    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "丕丄丂丙与丐一丌不"sv, "private void 丕丄丂丙与丐一丌不(StorePromotionInfoUIAbstract 不丗丘丁万丁丅不丏) { }"sv, ""sv, 59, -1},
+    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "丕丑东丝东万与丅下"sv, "internal static void 丕丑东丝东万与丅下() { }"sv, ""sv, 61, -1},
+    {"PGCompany.ClanWarScoreViewUI"sv, "method"sv, "丙三丏丆丕万东丏丐"sv, "private void 丙三丏丆丕万东丏丐() { }"sv, ""sv, 63, -1},
 }};
 }

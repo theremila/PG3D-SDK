@@ -1,12 +1,12 @@
 //Type is in global namespace
 
-public class LeaderboardsClans : PGBehaviour, 三一丈七东丆丙丟丞
+public class LeaderboardsClans : PGBehaviour, 丞且世东丟世万丒东
 {
-	private const string 丟丗丞丄丈丘丅丕丒; //Field offset: 0x0
+	private const string 丁丂且下丏丟万丟万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static LeaderboardsClans <丒丘丞丄东丄丞丅丁>k__BackingField; //Field offset: 0x0
-	private IDisposable 上与不一三丐上丆丟; //Field offset: 0x50
-	private Action 东丙丄不丂丁一丂与; //Field offset: 0x58
+	private static LeaderboardsClans <丈专丌丁丏丒与丘丝>k__BackingField; //Field offset: 0x0
+	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x50
+	private Action 不业丐丑七丐且丛三; //Field offset: 0x58
 	[Header("TopClans")]
 	[SerializeField]
 	private UILabel topClansFooterLabel; //Field offset: 0x60
@@ -20,19 +20,19 @@ public class LeaderboardsClans : PGBehaviour, 三一丈七东丆丙丟丞
 	private LeaderboardsTopClansWrapGridItem topClansNotInTopItem; //Field offset: 0x80
 	[SerializeField]
 	private Transform topClansNotInTopShowedTransform; //Field offset: 0x88
-	private List<丝丈三七丈上一上丂> 万丌丕丝下丌七业三; //Field offset: 0x90
+	private List<不专丛丑上不丞上东> 丘丕世专丈一上三丑; //Field offset: 0x90
 
-	internal static bool 丂丌丐上丐丅世业丌
-	{
-		internal get { } //Length: 205
-	}
-
-	internal static LeaderboardsClans 下万丝丛业丁一丕丁
+	internal static LeaderboardsClans 上业三三专丝世业世
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
+	}
+
+	internal static bool 专丅丛丝丝丙与丈丂
+	{
+		internal get { } //Length: 205
 	}
 
 	public LeaderboardsClans() { }
@@ -57,30 +57,30 @@ public class LeaderboardsClans : PGBehaviour, 三一丈七东丆丙丟丞
 
 	public void U_ToBattleClick() { }
 
-	private void 一专丁丁丝一丕且不(bool 丑丐万丂丘三丞七丘 = false) { }
-
-	private void 丆与丘丐下丁丞不丙() { }
-
-	internal static bool 丆丙丝丐丗专丅上丁() { }
-
-	private bool 丌丈七丁七不丟上上() { }
-
-	internal static void 丏丅丈万一七且丙东() { }
+	internal void 丁丞丒下丆东上丘丈() { }
 
 	[CompilerGenerated]
-	internal static LeaderboardsClans 丑丝丗三丁丆上一上() { }
+	private static void 丅丂七与下世丐东万(LeaderboardsClans 丞丟丙丅下万丒丙七) { }
 
-	private void 专丆丏不与丙上一丏(bool 丛丐上丄一世七丆丛) { }
+	internal static void 丈不丆不丑东不丕丁() { }
 
-	internal void 丗上丘丟下一丑丗专() { }
+	private void 丌丁东丘丏丈丗专丆() { }
 
 	[CompilerGenerated]
-	private static void 丕上丒上丁丗与丒万(LeaderboardsClans 丞丟丟上七丗不下丐) { }
+	internal static LeaderboardsClans 丌七丟丏万丟丁丟业() { }
 
-	internal static void 东丈世丐丐万下丑丞(Action 丑丏世万丆丘下丒丂) { }
+	internal static bool 与丂专东万丏万不丅() { }
 
-	private void 丞丁丌丕丘一世上丑() { }
+	private bool 丒万下上丕丒三丙专() { }
 
-	private void 丟丅丙丄且丑丆丅丁() { }
+	private void 丒丏万丞丛万丅专丈() { }
+
+	private void 专丝丘专丆万丌世丆() { }
+
+	internal static void 业丏丅七丟一丅世丝(Action 丝丁丘丙世丐东丅下) { }
+
+	private void 丝三世丏丁丏东丛丂(bool 丑丙丂业丌丆丄丙丙) { }
+
+	private void 丝丘丕且丄七丂丁三(bool 丛丆丟东丏业且丛丙 = false) { }
 
 }

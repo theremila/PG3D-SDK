@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SPViewComponentAllRewards.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "SPViewComponentAllRewards"sv, "internal sealed class SPViewComponentAllRewards : SPViewComponentBase"sv, ""sv, 3, -1},
-    {"SPViewComponentAllRewards"sv, "field"sv, "丑丑丘丌丛世万世一"sv, "private static readonly String[] 丑丑丘丌丛世万世一; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"SPViewComponentAllRewards"sv, "field"sv, "丕丆丂丈丘丙丕七专"sv, "private static readonly String[] 丕丆丂丈丘丙丕七专; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"SPViewComponentAllRewards"sv, "field"sv, "mainTexture"sv, "private UIBasicSprite mainTexture; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"SPViewComponentAllRewards"sv, "field"sv, "allItemListUI"sv, "private ItemListUI allItemListUI; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"SPViewComponentAllRewards"sv, "field"sv, "maxCount"sv, "private int maxCount; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"SPViewComponentAllRewards"sv, "field"sv, "disableIfRewarded"sv, "private List<GameObject> disableIfRewarded; //Field offset: 0x80"sv, "[SerializeField]"sv, 17, 128},
     {"SPViewComponentAllRewards"sv, "method"sv, "SPViewComponentAllRewards"sv, "private static SPViewComponentAllRewards() { }"sv, ""sv, 19, -1},
     {"SPViewComponentAllRewards"sv, "method"sv, "SPViewComponentAllRewards"sv, "public SPViewComponentAllRewards() { }"sv, ""sv, 21, -1},
-    {"SPViewComponentAllRewards"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 23, -1},
-    {"SPViewComponentAllRewards"sv, "method"sv, "丘丈丅丟且下一丗三"sv, "private static bool 丘丈丅丟且下一丗三(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 25, -1},
-    {"SPViewComponentAllRewards"sv, "method"sv, "丟丐丅丞丁丄丅七世"sv, "private void 丟丐丅丞丁丄丅七世(bool 下丛万丄丈一丗丘丕) { }"sv, ""sv, 27, -1},
+    {"SPViewComponentAllRewards"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 23, -1},
+    {"SPViewComponentAllRewards"sv, "method"sv, "万丙丆丂且丘丘丘七"sv, "private void 万丙丆丂且丘丘丘七(bool 一丕丝且丌业丕不业) { }"sv, ""sv, 25, -1},
+    {"SPViewComponentAllRewards"sv, "method"sv, "下丐丂丗丛丂丗丝丁"sv, "private static bool 下丐丂丗丛丂丗丝丁(string 丞七专万丞丐一三丒) { }"sv, ""sv, 27, -1},
 }};
 }

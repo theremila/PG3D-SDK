@@ -10,9 +10,9 @@ public class CraftArmoryCell : BaseArmoryCell
 	public List<UILabel> tapeCount; //Field offset: 0xB0
 	public List<UILabel> uniqueDetailCount; //Field offset: 0xB8
 	[CompilerGenerated]
-	private 丂丁丕丟丗专丙丞业 <丒东丁下东丐东丕且>k__BackingField; //Field offset: 0xC0
+	private 业专业丝丂万丞丄丘 <与丌丈丄丆丆上丏不>k__BackingField; //Field offset: 0xC0
 
-	private 丂丁丕丟丗专丙丞业 丘丂丐丌东专丈丛专
+	private 业专业丝丂万丞丄丘 丌丟不与世丂一丑丅
 	{
 		[CompilerGenerated]
 		private get { } //Length: 8
@@ -32,16 +32,16 @@ public class CraftArmoryCell : BaseArmoryCell
 
 	protected virtual void OnClick() { }
 
-	public virtual void Setup(丆丛丅业丕丆丛一丁 世丅丐丆丘业丂丒丂, bool 业三丛丞丌万七东丄, bool 丏丟丐丘丛丈上丙丑, bool 与丂丛一丐丙业专丁) { }
+	public virtual void Setup(丄万丈世丄业丂丅与 万丙且丕丑丛丕下下, bool 丝丂丙丗丟丞丕丐丅, bool 不丌丞上丅丘丆丐与, bool 丘丝丂丛丄不丗丞业) { }
 
 	public virtual void UnloadIcons() { }
 
-	private void 丈世丆万丄且专丟丁(string 丈专丕丙丝七丈丕丏) { }
+	private void 丌一七丆三七丈丆丏(string 丏丂与丑丅下丑东丙) { }
 
 	[CompilerGenerated]
-	private 丂丁丕丟丗专丙丞业 丒上东万与万万丄上() { }
+	private 业专业丝丂万丞丄丘 丙下丟丒专一与丒丐() { }
 
 	[CompilerGenerated]
-	private void 业丛东丝万丁丁丙丙(丂丁丕丟丗专丙丞业 丞丟丟上七丗不下丐) { }
+	private void 丛不一丐上万丐上丌(业专业丝丂万丞丄丘 丞丟丙丅下万丒丙七) { }
 
 }

@@ -10,7 +10,7 @@ public class InGameGUIPart_DeathEscape : InGameGUIPartContainer
 	public UILabel recordLabel; //Field offset: 0x50
 	public UIButton lapFinishButton; //Field offset: 0x58
 	public UIButton newLapButton; //Field offset: 0x60
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x68
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x68
 
 	public InGameGUIPart_DeathEscape() { }
 
@@ -18,10 +18,10 @@ public class InGameGUIPart_DeathEscape : InGameGUIPartContainer
 
 	public void DeathEscape_NewLapButtonClick() { }
 
-	public void ShowLapFinishedInterface(int 七不上七丟万丈丏与, int 丒不丄与世丌丘丕下, int 丌世丘丑丁丙丝丒业, bool 专世七上与世业下与) { }
+	public void ShowLapFinishedInterface(int 丈丂丛丄丑七丙丄不, int 三丒丒丅丄七丛丆一, int 丙丆丈丟丂丁丟与世, bool 丒丆东东丗专七丂七) { }
 
-	private void 不丅丂丒丝世丌下丞(bool 丑丏丝业丈丂一丙上) { }
+	private void 丗丗丆下丈丁业与三(bool 三丂丆丐丌丛东丆与) { }
 
-	private void 世丈丗丈丈丗专丑丅() { }
+	private void 丝丂业丟业丄丝丕丘() { }
 
 }

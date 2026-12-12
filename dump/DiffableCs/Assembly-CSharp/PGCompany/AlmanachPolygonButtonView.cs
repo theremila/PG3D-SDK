@@ -14,8 +14,8 @@ internal sealed class AlmanachPolygonButtonView : PGBehaviour
 	private GameObject _adsContainer; //Field offset: 0x70
 	[SerializeField]
 	private TimerUI _timerUi; //Field offset: 0x78
-	private 丑万丌丟七丙丈丕万 专与丗丞丌丏丏丒下; //Field offset: 0x80
-	private Coroutine 丙不专上万世一丟东; //Field offset: 0x88
+	private 且七丗丑丒万业丒业 丙不业丄一丅三世东; //Field offset: 0x80
+	private Coroutine 丐不丗七丛且东业丌; //Field offset: 0x88
 
 	public AlmanachPolygonButtonView() { }
 
@@ -29,10 +29,10 @@ internal sealed class AlmanachPolygonButtonView : PGBehaviour
 
 	public void U_ViewAdvert() { }
 
-	private void 上丞世丏丌丑丏丞且() { }
+	private void 七下丘专丐丕上丒上() { }
 
-	internal void 丙一丈丞上万丑业丝(丑万丌丟七丙丈丕万 丌丝丘一丛世丘丌业) { }
+	internal void 世丅专与且万丌丗七(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }
 
-	private void 丙一丈丞上万丑业丝() { }
+	private void 世丅专与且万丌丗七() { }
 
 }

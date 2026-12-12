@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "state_Default"sv, "private List<GameObject> state_Default; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "state_CanCollect"sv, "private List<GameObject> state_CanCollect; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "state_Collected"sv, "private List<GameObject> state_Collected; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
-    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "丑丄丝三丛丁丐丌上"sv, "private 专一丒丁一丘丗专一 丑丄丝三丛丁丐丌上; //Field offset: 0x78"sv, ""sv, 13, 120},
+    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "七专丆丕专七丑丌下"sv, "private 三七与丘丆丐丞丒丄 七专丆丕专七丑丌下; //Field offset: 0x78"sv, ""sv, 13, 120},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "TemplateEventProgressViewComponentAdditionalMainReward"sv, "public TemplateEventProgressViewComponentAdditionalMainReward() { }"sv, ""sv, 15, -1},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "OnDisable"sv, "public void OnDisable() { }"sv, ""sv, 17, -1},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "U_TryGiveMainRewards"sv, "public void U_TryGiveMainRewards() { }"sv, ""sv, 19, -1},
-    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }"sv, ""sv, 21, -1},
-    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "业丕丗世与世专与丞"sv, "private void 业丕丗世与世专与丞() { }"sv, ""sv, 23, -1},
+    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 21, -1},
+    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }"sv, ""sv, 23, -1},
 }};
 }

@@ -3,7 +3,7 @@
 internal sealed class GeneratorControllerScene_DamageBuff : GeneratorControllerScene
 {
 	[CompilerGenerated]
-	private sealed class 上丈专丗丞七且七丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丄丗丗丛丛丁丕丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class GeneratorControllerScene_DamageBuff : GeneratorControllerS
 		}
 
 		[DebuggerHidden]
-		public 上丈专丗丞七且七丝(int <>1__state) { }
+		public 丄丄丗丗丛丛丁丕丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,16 +40,16 @@ internal sealed class GeneratorControllerScene_DamageBuff : GeneratorControllerS
 
 	}
 
-	private Transform 丟不丐三且丒且丙丕; //Field offset: 0xD8
-	private float 丁三丒丏丒一上专丂; //Field offset: 0xE0
+	private Transform 上丅丟丂丌东丛下丝; //Field offset: 0xD8
+	private float 东丌丏丁丆七丐七东; //Field offset: 0xE0
 
 	public GeneratorControllerScene_DamageBuff() { }
 
 	private void Start() { }
 
-	internal void 丐丆下丆丝丘与丑丅(Transform 丟不丐三且丒且丙丕) { }
+	[IteratorStateMachine(typeof(丄丄丗丗丛丛丁丕丐))]
+	private IEnumerator 丅丗丒不一丌丑丞丘() { }
 
-	[IteratorStateMachine(typeof(上丈专丗丞七且七丝))]
-	private IEnumerator 丒东七丈下七一三丝() { }
+	internal void 丗业丙三丝丁七丕丅(Transform 上丅丟丂丌东丛下丝) { }
 
 }

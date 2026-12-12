@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TestControlSpeedrun.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "TestControlSpeedrun"sv, "public class TestControlSpeedrun : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TestControlSpeedrun"sv, "field"sv, "丛上一世丂丄不丛丐"sv, "private SettingsToggleButtons 丛上一世丂丄不丛丐; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"TestControlSpeedrun"sv, "field"sv, "丌万一专不丆且丑丈"sv, "private bool 丌万一专不丆且丑丈; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"TestControlSpeedrun"sv, "field"sv, "丒丐丕三丌丛丂一七"sv, "private SettingsToggleButtons 丒丐丕三丌丛丂一七; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"TestControlSpeedrun"sv, "field"sv, "丂丏丛丐且与三与丝"sv, "private bool 丂丏丛丐且与三与丝; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"TestControlSpeedrun"sv, "method"sv, "TestControlSpeedrun"sv, "public TestControlSpeedrun() { }"sv, ""sv, 8, -1},
     {"TestControlSpeedrun"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"TestControlSpeedrun"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},

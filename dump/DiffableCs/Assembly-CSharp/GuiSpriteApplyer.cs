@@ -3,35 +3,35 @@
 public class GuiSpriteApplyer : GuiApplyer
 {
 	[CompilerGenerated]
-	private sealed class 七丛专业丗丝一三且
+	private sealed class 丆世丂丒东丙丙上丄
 	{
 		public string newSpriteName; //Field offset: 0x10
 
-		public 七丛专业丗丝一三且() { }
+		public 丆世丂丒东丙丙上丄() { }
 
-		internal bool 丒上丁丐且不丞丑丌(UISpriteData x) { }
+		internal bool 丐七丒丂丐丘万丌且(UISpriteData x) { }
 
 	}
 
 	[HideInInspector]
 	[SerializeField]
 	private UISprite ressiver; //Field offset: 0x30
-	private string 与业下丅丟丒丏一丌; //Field offset: 0x38
-	private bool 丗万丆丅丄与丛一丈; //Field offset: 0x40
-	private string 丄丑七丂丝丁丝丅丆; //Field offset: 0x48
+	private string 不丏一世七一丂丐丁; //Field offset: 0x38
+	private bool 不丘丂丏丑丅丒丌一; //Field offset: 0x40
+	private string 丛丞丘丞三且丘世丝; //Field offset: 0x48
 
 	public GuiSpriteApplyer() { }
 
-	internal virtual bool 丄丝丏下丕丅丁丝丝() { }
+	protected virtual void 丁一丟丁不丙丙七丗() { }
 
-	protected virtual void 丏三丙上且一与三丙() { }
+	internal string 与与世丘丙万丟丄一() { }
 
-	internal string 丗丛丝下丑与丅业七() { }
+	internal virtual bool 丗丆丅且不下东丛丞() { }
 
-	internal void 且丘丏丕丁与七丅与(string 不丟丅上丒丄丛丐丆) { }
+	internal void 且不不丙专上丆丁丈(string 丕东丟专且丁丒丁丑) { }
 
-	internal virtual bool 丘七丈丁一丝丛丕丐() { }
+	internal virtual void 世丅专与且万丌丗七(GuiApplyersGroup 丌下三丟丁三丕丛丌) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(GuiApplyersGroup 丞丟丒不丕七业丛七) { }
+	internal virtual bool 世且不丕丟万世丐三() { }
 
 }

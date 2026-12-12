@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TimerBox.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {""sv, "class"sv, "TimerBox"sv, "internal sealed class TimerBox : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TimerBox"sv, "field"sv, "丑丁上万丗三世且与"sv, "private string 丑丁上万丗三世且与; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"TimerBox"sv, "field"sv, "丏丑丁丑丞丅东万专"sv, "private int 丏丑丁丑丞丅东万专; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"TimerBox"sv, "field"sv, "_oneSecondAccumulator"sv, "private float _oneSecondAccumulator; //Field offset: 0x2C"sv, "[SerializeField] [七世与丄专丌丁七东]"sv, 9, 44},
+    {"TimerBox"sv, "field"sv, "丈丄丈丗丄丘七丐丕"sv, "private string 丈丄丈丗丄丘七丐丕; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"TimerBox"sv, "field"sv, "东与丁丗专且七与丅"sv, "private int 东与丁丗专且七与丅; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"TimerBox"sv, "field"sv, "_oneSecondAccumulator"sv, "private float _oneSecondAccumulator; //Field offset: 0x2C"sv, "[SerializeField] [丐丂丅东东丂丂丄丆]"sv, 9, 44},
     {"TimerBox"sv, "field"sv, "ObjectsForTimerEnabled"sv, "public GameObject[] ObjectsForTimerEnabled; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"TimerBox"sv, "field"sv, "ObjectsForTimerDisabled"sv, "public GameObject[] ObjectsForTimerDisabled; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"TimerBox"sv, "field"sv, "Time"sv, "public int Time; //Field offset: 0x40"sv, ""sv, 12, 64},
@@ -20,10 +20,10 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"TimerBox"sv, "field"sv, "TitleLarge"sv, "public TextGroup TitleLarge; //Field offset: 0x58"sv, ""sv, 15, 88},
     {"TimerBox"sv, "method"sv, "TimerBox"sv, "public TimerBox() { }"sv, ""sv, 17, -1},
     {"TimerBox"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"TimerBox"sv, "method"sv, "丆七丘丘丛丒下丗下"sv, "internal void 丆七丘丘丛丒下丗下(float 与丒丘一丌不万万丘) { }"sv, ""sv, 21, -1},
-    {"TimerBox"sv, "method"sv, "丆七丘丘丛丒下丗下"sv, "internal void 丆七丘丘丛丒下丗下(float 与丒丘一丌不万万丘, string 丏丛丕丞一不世一丏) { }"sv, ""sv, 23, -1},
-    {"TimerBox"sv, "method"sv, "丏丕丐上丞丂丂七世"sv, "internal void 丏丕丐上丞丂丂七世(bool 丟且且丙丑丌业丄丄) { }"sv, ""sv, 25, -1},
-    {"TimerBox"sv, "method"sv, "丑且丂丆万世世丄丅"sv, "private void 丑且丂丆万世世丄丅() { }"sv, ""sv, 27, -1},
-    {"TimerBox"sv, "method"sv, "东丆业万丅与专不丕"sv, "internal void 东丆业万丅与专不丕(string 三上上丒东丘丝一丅) { }"sv, ""sv, 29, -1},
+    {"TimerBox"sv, "method"sv, "丅三丏丂且丘丒丁丘"sv, "private void 丅三丏丂且丘丒丁丘() { }"sv, ""sv, 21, -1},
+    {"TimerBox"sv, "method"sv, "与下上丐丁上七不三"sv, "internal void 与下上丐丁上七不三(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 23, -1},
+    {"TimerBox"sv, "method"sv, "丐上丛三下专丟丁丘"sv, "internal void 丐上丛三下专丟丁丘(float 丏一丒上丛丝丏三丌) { }"sv, ""sv, 25, -1},
+    {"TimerBox"sv, "method"sv, "丐上丛三下专丟丁丘"sv, "internal void 丐上丛三下专丟丁丘(float 丏一丒上丛丝丏三丌, string 丗专丌丑一丛且丐丗) { }"sv, ""sv, 27, -1},
+    {"TimerBox"sv, "method"sv, "丛三丗丑业丆三且三"sv, "internal void 丛三丗丑业丆三且三(bool 丟丈下丗丆三万丂丆) { }"sv, ""sv, 29, -1},
 }};
 }

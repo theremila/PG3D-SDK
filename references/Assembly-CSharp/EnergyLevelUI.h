@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"EnergyLevelUI"sv, "field"sv, "energyLabel"sv, "private UILabel energyLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"EnergyLevelUI"sv, "field"sv, "energyBar"sv, "private UISprite energyBar; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"EnergyLevelUI"sv, "method"sv, "EnergyLevelUI"sv, "public EnergyLevelUI() { }"sv, ""sv, 10, -1},
-    {"EnergyLevelUI"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(int 专丐丟丘丂丐业业世, int 丝且丁丈上丑丕世丅) { }"sv, ""sv, 12, -1},
+    {"EnergyLevelUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 上一丞七丄与一丁且, int 三丘丙上丅丂丟丄三) { }"sv, ""sv, 12, -1},
 }};
 }

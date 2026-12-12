@@ -11,6 +11,6 @@ internal sealed class TemplateEventViewComonentProgressSelector : TemplateEventV
 
 	public TemplateEventViewComonentProgressSelector() { }
 
-	internal virtual void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, 与丗且七丌一丐丗丅 上世丆一丞丘丛丏丆) { }
+	internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }
 
 }

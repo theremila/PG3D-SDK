@@ -11,15 +11,15 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "MonsterProgressBarMutationPoint"sv, "internal sealed class MonsterProgressBarMutationPoint : PGBehaviour"sv, ""sv, 3, -1},
     {"MonsterProgressBarMutationPoint"sv, "field"sv, "enabledStatus"sv, "private GameObject enabledStatus; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"MonsterProgressBarMutationPoint"sv, "field"sv, "enableTime"sv, "public float enableTime; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"MonsterProgressBarMutationPoint"sv, "field"sv, "万丈下丐丄且丈丒三"sv, "private bool 万丈下丐丄且丈丒三; //Field offset: 0x5C"sv, ""sv, 8, 92},
+    {"MonsterProgressBarMutationPoint"sv, "field"sv, "丄丗且丘一一与世丑"sv, "private bool 丄丗且丘一一与世丑; //Field offset: 0x5C"sv, ""sv, 8, 92},
     {"MonsterProgressBarMutationPoint"sv, "field"sv, "iconHolder"sv, "public UITexture iconHolder; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"MonsterProgressBarMutationPoint"sv, "field"sv, "superVisionIcon"sv, "public Texture superVisionIcon; //Field offset: 0x68"sv, ""sv, 10, 104},
     {"MonsterProgressBarMutationPoint"sv, "field"sv, "superHearingIcon"sv, "public Texture superHearingIcon; //Field offset: 0x70"sv, ""sv, 11, 112},
     {"MonsterProgressBarMutationPoint"sv, "field"sv, "superSpeedIcon"sv, "public Texture superSpeedIcon; //Field offset: 0x78"sv, ""sv, 12, 120},
     {"MonsterProgressBarMutationPoint"sv, "method"sv, "MonsterProgressBarMutationPoint"sv, "public MonsterProgressBarMutationPoint() { }"sv, ""sv, 14, -1},
     {"MonsterProgressBarMutationPoint"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
-    {"MonsterProgressBarMutationPoint"sv, "method"sv, "SetMutationType"sv, "public void SetMutationType(与丑三万丟七三三丌 且丅丌与且七丒丂丙) { }"sv, ""sv, 18, -1},
-    {"MonsterProgressBarMutationPoint"sv, "method"sv, "SetStatus"sv, "public void SetStatus(bool 丒丌丌万与丒丏下丛) { }"sv, ""sv, 20, -1},
+    {"MonsterProgressBarMutationPoint"sv, "method"sv, "SetMutationType"sv, "public void SetMutationType(丒丒丐丆且丈丈丆七 世且万不丌东下丄不) { }"sv, ""sv, 18, -1},
+    {"MonsterProgressBarMutationPoint"sv, "method"sv, "SetStatus"sv, "public void SetStatus(bool 丙丌三丏丙丘丆丗丁) { }"sv, ""sv, 20, -1},
     {"MonsterProgressBarMutationPoint"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 22, -1},
 }};
 }

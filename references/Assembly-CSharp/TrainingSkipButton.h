@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TrainingSkipButton.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TrainingSkipButton"sv, "internal sealed class TrainingSkipButton : PGBehaviour"sv, ""sv, 3, -1},
-    {"TrainingSkipButton"sv, "field"sv, "七丑丅丏丛下丈丒丞"sv, "private float 七丑丅丏丛下丈丒丞; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"TrainingSkipButton"sv, "field"sv, "丁一不丌丄丏丛丂世"sv, "private float 丁一不丌丄丏丛丂世; //Field offset: 0x54"sv, ""sv, 6, 84},
-    {"TrainingSkipButton"sv, "field"sv, "丕一世东丑丄丕丂世"sv, "private UIButton 丕一世东丑丄丕丂世; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TrainingSkipButton"sv, "field"sv, "上丄三丏丒专丄丂业"sv, "private bool 上丄三丏丒专丄丂业; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"TrainingSkipButton"sv, "field"sv, "丐丗专丘丁丟丝丞丝"sv, "private float 丐丗专丘丁丟丝丞丝; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TrainingSkipButton"sv, "field"sv, "一丁丏世丒丆不丟业"sv, "private float 一丁丏世丒丆不丟业; //Field offset: 0x54"sv, ""sv, 6, 84},
+    {"TrainingSkipButton"sv, "field"sv, "专下三丕三一丘丛且"sv, "private UIButton 专下三丕三一丘丛且; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TrainingSkipButton"sv, "field"sv, "丂丐丟丛丕丆丈东世"sv, "private bool 丂丐丟丛丕丆丈东世; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"TrainingSkipButton"sv, "field"sv, "fillSprite"sv, "private UISprite fillSprite; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"TrainingSkipButton"sv, "method"sv, "TrainingSkipButton"sv, "public TrainingSkipButton() { }"sv, ""sv, 12, -1},
     {"TrainingSkipButton"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"TrainingSkipButton"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"TrainingSkipButton"sv, "method"sv, "丑不不专丕丆丗丗万"sv, "private void 丑不不专丕丆丗丗万() { }"sv, ""sv, 18, -1},
+    {"TrainingSkipButton"sv, "method"sv, "丏丂三三丘七且丂丙"sv, "private void 丏丂三三丘七且丂丙() { }"sv, ""sv, 18, -1},
 }};
 }

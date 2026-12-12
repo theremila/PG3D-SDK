@@ -3,32 +3,32 @@
 internal sealed class TaskHubTabListView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆上与丆丞三七下七
+	private sealed class 七丌不丑与东丕与丄
 	{
-		public 丆三丟三丙下下且丟 tabToSelect; //Field offset: 0x10
-		public 三丘丁不丘东下丄丗 lockParams; //Field offset: 0x18
+		public 七世七上下万丛不不 tabToSelect; //Field offset: 0x10
+		public 下丒丞丐丝且业丅下 lockParams; //Field offset: 0x18
 
-		public 丆上与丆丞三七下七() { }
+		public 七丌不丑与东丕与丄() { }
 
-		internal bool 一丂丐丝业丛业丄丁(TaskHubTabViewBase x) { }
+		internal bool 丁专七上丛不上丌万(TaskHubTabViewBase x) { }
 
-		internal bool 世丐丘一七一丌丛丟(TaskHubTabViewBase x) { }
+		internal bool 与丗且丆东丈丏下三(TaskHubTabViewBase x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<TaskHubTabViewBase> 且丌丐丝丐丆业且三; //Field offset: 0x0
+	private static Action<TaskHubTabViewBase> 丁丄专丘丙丂丒丂不; //Field offset: 0x0
 	[SerializeField]
 	internal MiniPoolGroup poolGroup; //Field offset: 0x20
 	[SerializeField]
 	private SelectableButtonController selectableButtonController; //Field offset: 0x28
 	[SerializeField]
 	private WidgetLayout layout; //Field offset: 0x30
-	private List<丗丅丐下专丗丂世丗> 丑丁专丁一丕丙丐下; //Field offset: 0x38
-	private TaskHubTabViewBase 丈丞万丈丁丌丞下业; //Field offset: 0x40
-	private List<TaskHubTabViewBase> 丐七丕丂丆东上丆丈; //Field offset: 0x48
+	private List<不丏丈丈丛专丏三丒> 丗七丝丑一上丕丄丟; //Field offset: 0x38
+	private TaskHubTabViewBase 下七丕丒上丕上丙丞; //Field offset: 0x40
+	private List<TaskHubTabViewBase> 且世丒三专丒丈丆丑; //Field offset: 0x48
 
-	internal static event Action<TaskHubTabViewBase> 且丌丐丝丐丆业且三
+	internal static event Action<TaskHubTabViewBase> 丁丄专丘丙丂丒丂不
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -36,12 +36,12 @@ internal sealed class TaskHubTabListView : MonoBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal TaskHubTabViewBase 上丞丅丂上丑丌丗丑
+	internal TaskHubTabViewBase 丁丝丌与丑丆丆一丗
 	{
 		internal get { } //Length: 5
 	}
 
-	internal List<丗丅丐下专丗丂世丗> 丑一丁丌丕丕下丄与
+	internal List<不丏丈丈丛专丏三丒> 丝丘丗丛七下丘不专
 	{
 		internal get { } //Length: 5
 	}
@@ -52,24 +52,24 @@ internal sealed class TaskHubTabListView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal List<不丏丈丈丛专丏三丒> 一东丆万丂丅丙世丙() { }
+
+	internal TaskHubTabViewBase 丄丘丄与丁丑专万上() { }
 
 	[CompilerGenerated]
-	internal static void 丏丁丅业丈不万上一(Action<TaskHubTabViewBase> 丞丟丟上七丗不下丐) { }
+	internal static void 三丘丈丕丆一丏丌丁(Action<TaskHubTabViewBase> 丞丟丙丅下万丒丙七) { }
+
+	private void 丐且世万丏世丘一丌() { }
+
+	internal void 丒丁万丄与丕一专丆() { }
+
+	internal void 专丞丁东与专不丄丏() { }
+
+	private void 丕万且业丆丛三丟丗() { }
+
+	internal void 世丅专与且万丌丗七(List<不丏丈丈丛专丏三丒> 万丈与丈丈丆丟万丁, 七世七上下万丛不不 上专下丛一专万丙世) { }
 
 	[CompilerGenerated]
-	internal static void 专丏一业丌丘东丘丄(Action<TaskHubTabViewBase> 丞丟丟上七丗不下丐) { }
-
-	internal void 专丛与丝七东丛不一() { }
-
-	internal List<丗丅丐下专丗丂世丗> 世一下上与丄丕丆丛() { }
-
-	internal TaskHubTabViewBase 丘一与七且与丛丕丙() { }
-
-	internal void 丙一丈丞上万丑业丝(List<丗丅丐下专丗丂世丗> 丛丅丘七丅七丄七丙, 丆三丟三丙下下且丟 世丏丌东三丈万丄丒) { }
-
-	private void 业丁丞上丅丕专三丄() { }
-
-	private void 东万丆丁丑下丅一世() { }
+	internal static void 东业丐七丕且丘丂一(Action<TaskHubTabViewBase> 丞丟丙丅下万丒丙七) { }
 
 }

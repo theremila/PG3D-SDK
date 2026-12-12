@@ -13,57 +13,57 @@ public class PetInfoController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丏丐丆丌丘丞丆丂丒() { }
+		internal void 一丄丐且与丝七丒丙(GameLoopSpriteOnButton x) { }
 
-		internal void 丛与下丟专丛丅下东(GameLoopSpriteOnButton x) { }
+		internal void 一东丂丟丞业与丆丁() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丅丅专丟七丙万丞
+	private sealed class 丒与丏丛丆下万丐丟
 	{
 		public Color frameSpritesColor; //Field offset: 0x10
 
-		public 丆丅丅专丟七丙万丞() { }
+		public 丒与丏丛丆下万丐丟() { }
 
-		internal void 一业丘丗丕丝不丌丞(UISprite x) { }
+		internal void 业上丞上专丁丑专丄(UISprite x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下且丏丘一与丂不丕
+	private sealed class 丒丗三万与丘丑专丌
+	{
+		public PetInfoController <>4__this; //Field offset: 0x10
+		public 丘丒七万丁丅下且丆 price; //Field offset: 0x18
+
+		public 丒丗三万与丘丑专丌() { }
+
+		internal void 丈丌业丌丁丕且丑丝() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丗东三三丁丙丒专丏
 	{
 		public PetInfoController <>4__this; //Field offset: 0x10
 		public Action<Boolean> onBuyCraftDetailsWindowVisibilityStateChanged; //Field offset: 0x18
 
-		public 下且丏丘一与丂不丕() { }
+		public 丗东三三丁丙丒专丏() { }
 
-		internal void 丐丄专丛上丐丟丅丑(bool state) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丟丒与下丛丑丅丌下
-	{
-		public PetInfoController <>4__this; //Field offset: 0x10
-		public 七丈丂专丐丒丄专东 price; //Field offset: 0x18
-
-		public 丟丒与下丛丑丅丌下() { }
-
-		internal void 丟丄丛丗丗丅丆不一() { }
+		internal void 丕丛七丕一丞丝专丞(bool state) { }
 
 	}
 
 	[CompilerGenerated]
-	private static PetInfoController <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
-	private const string 不业丕世丑三东丞丟; //Field offset: 0x0
-	private const string 丟七丅丅丆七一丑世; //Field offset: 0x0
+	private static PetInfoController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
+	private const string 丝七七且且七丄上丆; //Field offset: 0x0
+	private const string 丌丕丒三万丅业丝专; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丝丗丂一一丌不丐下; //Field offset: 0x8
+	private static Action 丝三丂丐丝丝丅丝丙; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 丙丈丐丘丒丒万丟丘; //Field offset: 0x10
+	private static Action 不万业丂万与上丑丂; //Field offset: 0x10
 	[CompilerGenerated]
-	private Action 专丙丌业万丑丐丑七; //Field offset: 0x20
+	private Action 丕与下丏丛丛丆一丁; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _infoPanel; //Field offset: 0x28
 	[SerializeField]
@@ -162,19 +162,27 @@ public class PetInfoController : MonoBehaviour
 	[Header("Efficiency bar")]
 	[SerializeField]
 	private EfficiencyBar _efficiencyBar; //Field offset: 0x198
-	private GameObject 丘一丙丙丐下不丘丌; //Field offset: 0x1A0
-	private bool 上丈且丅丕七丐三一; //Field offset: 0x1A8
-	private PetInfo 丟丘丗丛丈东丐上且; //Field offset: 0x1B0
-	private GameObject 丝丛业丄不丝下丌世; //Field offset: 0x1B8
-	private AudioClip 上下丌三丞丒业丗丏; //Field offset: 0x1C0
-	private bool 与丗丕三上丕与丂上; //Field offset: 0x1C8
-	private string 一三丐且万业世东丘; //Field offset: 0x1D0
-	private bool 丑丗丌丌且丄丙丛丗; //Field offset: 0x1D8
-	private IDisposable 上与不一三丐上丆丟; //Field offset: 0x1E0
-	private string 丂一下丝丅与三丆不; //Field offset: 0x1E8
-	private AudioSource 丛丅丙丕丄三丗万丈; //Field offset: 0x1F0
+	private GameObject 丞丗三且七丟丕丒丝; //Field offset: 0x1A0
+	private bool 丘一业丛丟丛东万三; //Field offset: 0x1A8
+	private PetInfo 业丑下丘不丑丆七丞; //Field offset: 0x1B0
+	private GameObject 丈丕三一丑世丙丝业; //Field offset: 0x1B8
+	private AudioClip 不七与丑丈丁丈丈不; //Field offset: 0x1C0
+	private bool 三东丙七丘丅丐丝业; //Field offset: 0x1C8
+	private string 万与丌不上上丗丟业; //Field offset: 0x1D0
+	private bool 丁丝且丝丈丄世丕丄; //Field offset: 0x1D8
+	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x1E0
+	private string 丟丏且丝世不一上不; //Field offset: 0x1E8
+	private AudioSource 丘东万丙上业东丘丗; //Field offset: 0x1F0
 
-	internal event Action 专丙丌业万丑丐丑七
+	internal static event Action 不万业丂万与上丑丂
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	internal event Action 丕与下丏丛丛丆一丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -182,7 +190,7 @@ public class PetInfoController : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal static event Action 丙丈丐丘丒丒万丟丘
+	internal static event Action 丝三丂丐丝丝丅丝丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -190,26 +198,12 @@ public class PetInfoController : MonoBehaviour
 		internal remove { } //Length: 184
 	}
 
-	internal static event Action 丝丗丂一一丌不丐下
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	private string 丌丌且丌且丅丘下丛
+	private string 下丐七丕丄不丒与业
 	{
 		private get { } //Length: 72
 	}
 
-	public bool 不丙万丗丂三万东丄
-	{
-		 get { } //Length: 8
-		 set { } //Length: 7
-	}
-
-	public private static PetInfoController 丒丘丆丒丟丕万东东
+	public private static PetInfoController 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -217,9 +211,15 @@ public class PetInfoController : MonoBehaviour
 		private set { } //Length: 81
 	}
 
-	public GameObject 丞丄丈东万丆丌丟业
+	public GameObject 世一丆丛丘七丏丐丙
 	{
 		 get { } //Length: 8
+	}
+
+	public bool 丟丐丝丒专一与万下
+	{
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	public PetInfoController() { }
@@ -253,9 +253,9 @@ public class PetInfoController : MonoBehaviour
 
 	public void PlayTapAnimation() { }
 
-	public void set_WasCreated(bool 丞丟丟上七丗不下丐) { }
+	public void set_WasCreated(bool 丞丟丙丅下万丒丙七) { }
 
-	public void Show(string 丘且万东丕丏丑三丁, 一丄一丕丏丙且七丝 丟丑丕丌三丈丑三上 = 0, bool 专三丑丄一丁丐下丂 = true, int 万丆不丘丄丒三不丆 = -1, bool 丅丅丂专丂丕丂专东 = true) { }
+	public void Show(string 丒专一丗万丈丗不东, 丞丕丄丟丈丞丁丕丑 丅丘丟丆丑丈丝丟丞 = 0, bool 不丏不丝丁世三与七 = true, int 东世三万丁丆不丐丞 = -1, bool 丈丁下丘丂东丆三业 = true) { }
 
 	public void U_BuyCards() { }
 
@@ -269,73 +269,73 @@ public class PetInfoController : MonoBehaviour
 
 	public void UpdateState() { }
 
-	private void 丁下丈丕丐一下丁七() { }
+	private void 一丅丞三丄丁万丁丗() { }
 
-	private void 丂下丘丏丛丕七上丙() { }
-
-	private void 丂与世丘丈丒三丐丂() { }
+	private string 丁丙丞丝世七丂丁丒() { }
 
 	[CompilerGenerated]
-	private void 七丆丞三丛与丕上丒() { }
+	private void 丅丑且丝一丆专一丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private int 丈七丒丒专丌丒上丛() { }
+
+	private void 丈丞丆世丅丄专丝丑() { }
 
 	[CompilerGenerated]
-	internal static void 丄丙丝上丛专丐丒一(Action 丞丟丟上七丗不下丐) { }
+	private void 三丝丝丛丕且丂万丁(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丌丂丙且丄与万东丈() { }
 
 	[CompilerGenerated]
-	internal static void 丄业丒丑丏三丛三丑(Action 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(PetInfoController 丞丟丙丅下万丒丙七) { }
 
-	private string 丅业丙丐下丝丟且丘() { }
+	private void 丌业与东与下业丒丑(string 丅东东万丄三丝丌丞, Action 一丝丙一丅三不丒丞 = null) { }
 
-	private void 丆七一丏丒且下丁丁() { }
-
-	private void 丆万丈丅且丑下世且() { }
+	private void 与丁丅业丆丗三一丑() { }
 
 	[CompilerGenerated]
-	internal void 丈丌不丟丘世丌东丝(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丈丌丝东专丐丅丗上() { }
-
-	private void 丈丙丆丕丌丈东丕丗(bool 丅丅丂专丂丕丂专东 = true) { }
-
-	private int 下丗丑丄丈一下丁丄() { }
+	internal void 与丌下丌丟丂七丑一(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丌业丁三丕丆上下丘(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丐一一丞丅一东丑下(bool 丅丅丂专丂丕丂专东 = true) { }
+	internal static void 丐丕丝丗上七三丏丅(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丐丁业丛业丘丈七丕(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal static void 丑七丕丗丟三不丝专(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 丐丒丆丘世三丘下丆(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丒上丑三丏丒丈业丞() { }
+
+	private void 丒专丂丐丘业丞丏丄() { }
 
 	[CompilerGenerated]
-	private void 丑丄且丒丙丞丐丂东(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal static void 专丝丟丌一丟一丞丑(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丗丅一丕且丐丘世丕(bool 丈丁下丘丂东丆三业 = true) { }
 
 	[CompilerGenerated]
-	private void 丒丙丈丘丞与丑与东(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丗丅丅丕上丈丗丟世(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(PetInfoController 丞丟丟上七丗不下丐) { }
+	internal void 且丙三世丅七丙丙丁(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丕万世丒丙万丙与丙() { }
+
+	private void 丘一丏丛一丂丌丏上(bool 丈丁下丘丂东丆三业 = true) { }
 
 	[CompilerGenerated]
-	internal void 且丅丆丑丙丕不不丁(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丘下丌丕丅丅丘丁丅(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 且丒上三且且丁丛丄() { }
+	private void 丘丕丗丄丂丞丌丙三() { }
 
-	private void 且且一丕丞丄不丛丒() { }
+	private GameObject 丙七丁丑三专丟且丈() { }
 
-	private GameObject 业丅且万丝丌业丁七() { }
-
-	[CompilerGenerated]
-	private void 业丛业丞丌与丘丂丒(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丙世丆丗丐业世专下() { }
 
 	[CompilerGenerated]
-	internal static void 丞丌上七三下丝丄一(Action 丞丟丟上七丗不下丐) { }
+	private void 丙世丝丆丟丞丟丈丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丟丌丟丂丟丁丆与丕() { }
+	[CompilerGenerated]
+	private void 东一业下丕丟与丙丁(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丟丏丅且丒上丑不丒(string 丅丛丈丐丛丌丄丌丘, Action 丙下丝丒丌下丛七丌 = null) { }
+	private void 东不丐专丒万专丄丗() { }
 
 }

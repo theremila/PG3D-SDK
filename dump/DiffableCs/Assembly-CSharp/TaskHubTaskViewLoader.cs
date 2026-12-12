@@ -4,10 +4,10 @@ internal sealed class TaskHubTaskViewLoader : PGBehaviour
 {
 	[SerializeField]
 	private MiniPoolGroup poolGroup; //Field offset: 0x50
-	private TaskHubTaskViewMain 不丒丁丗丆下丆丑丕; //Field offset: 0x58
+	private TaskHubTaskViewMain 丝丟丌丟且业丑丆万; //Field offset: 0x58
 
 	public TaskHubTaskViewLoader() { }
 
-	internal void 丙一丈丞上万丑业丝(丌万上丐专丅丈一丂 一专丂丏丝丞与不丐) { }
+	internal void 世丅专与且万丌丗七(万下丏与与不万世丞 丒丘丙丘丏丒丕丒丐) { }
 
 }

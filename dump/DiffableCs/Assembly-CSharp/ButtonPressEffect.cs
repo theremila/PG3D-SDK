@@ -15,6 +15,6 @@ internal sealed class ButtonPressEffect : PGBehaviour
 
 	public ButtonPressEffect() { }
 
-	private void OnPress(bool 丏不七丁丑丞东丁下) { }
+	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
 
 }

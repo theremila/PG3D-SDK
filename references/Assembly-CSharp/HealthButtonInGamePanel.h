@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"HealthButtonInGamePanel.<>c"sv, "field"sv, "<>9__8_0"sv, "public static Action <>9__8_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"HealthButtonInGamePanel.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"HealthButtonInGamePanel.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"HealthButtonInGamePanel.<>c"sv, "method"sv, "丅与丙丝一万丙丏丂"sv, "internal void 丅与丙丝一万丙丏丂() { }"sv, ""sv, 15, -1},
+    {"HealthButtonInGamePanel.<>c"sv, "method"sv, "与上业丑丄丅丌丈丌"sv, "internal void 与上业丑丄丅丌丈丌() { }"sv, ""sv, 15, -1},
     {"HealthButtonInGamePanel"sv, "field"sv, "fullLabel"sv, "public GameObject fullLabel; //Field offset: 0x20"sv, ""sv, 19, 32},
     {"HealthButtonInGamePanel"sv, "field"sv, "myButton"sv, "public UIButton myButton; //Field offset: 0x28"sv, ""sv, 20, 40},
     {"HealthButtonInGamePanel"sv, "field"sv, "priceLabel"sv, "public UILabel priceLabel; //Field offset: 0x30"sv, ""sv, 21, 48},
@@ -24,6 +24,6 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"HealthButtonInGamePanel"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 28, -1},
     {"HealthButtonInGamePanel"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 30, -1},
     {"HealthButtonInGamePanel"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 32, -1},
-    {"HealthButtonInGamePanel"sv, "method"sv, "业丕丗世与世专与丞"sv, "private void 业丕丗世与世专与丞(bool 丄不丈丕丙丏丐丐上 = true) { }"sv, ""sv, 34, -1},
+    {"HealthButtonInGamePanel"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一(bool 一下丏业丁一丁丆上 = true) { }"sv, ""sv, 34, -1},
 }};
 }

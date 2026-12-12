@@ -4,50 +4,50 @@ internal class CellSelectorView : SelectableButtonController
 {
 	[SerializeField]
 	private MiniPoolMonoBehaviour buttonsPool; //Field offset: 0x68
-	private List<CellSelectableButton> 丞万丂丂七丒万丏与; //Field offset: 0x70
-	private List<丟丛丐丂与业丈丘下> 业丄东丈世丄丈专下; //Field offset: 0x78
+	private List<CellSelectableButton> 世丐丁专下丗丈丗丝; //Field offset: 0x70
+	private List<丆丞丟上丌丞七丂丘> 丘一丐与业丌一不专; //Field offset: 0x78
 
-	internal CellSelectableButton 丁丒世专丁东丝东世
+	internal List<CellSelectableButton> 丂专万一万下丌且丂
+	{
+		internal get { } //Length: 5
+	}
+
+	internal List<丆丞丟上丌丞七丂丘> 下丞丟丁万丞东丏丞
+	{
+		internal get { } //Length: 5
+	}
+
+	internal CellSelectableButton 丌下丏东丒专丈丟世
 	{
 		internal get { } //Length: 190
 	}
 
-	internal 丆东丛万七一丗与七 七且丞丕三丘丟专丏
+	internal 丟七世丄一世一丘上 丕万丌丌丏丞丕丞丌
 	{
 		internal get { } //Length: 593
 	}
 
-	internal 丟丛丐丂与业丈丘下 上丆丐丒且一丏东专
+	internal 丆丞丟上丌丞七丂丘 业丁业丄丌七与专丂
 	{
 		internal get { } //Length: 143
 	}
 
-	internal List<CellSelectableButton> 丑丒丁丁丌一专七三
-	{
-		internal get { } //Length: 5
-	}
-
-	internal List<丟丛丐丂与业丈丘下> 世丆丐丒丑丞丞丆丑
-	{
-		internal get { } //Length: 5
-	}
-
 	public CellSelectorView() { }
 
-	internal List<丟丛丐丂与业丈丘下> 丄丂且丌且与丆丗丅() { }
+	private void 丂丝丒丙丆丞丂丗丘() { }
 
-	internal 丆东丛万七一丗与七 丈世上与丅世且一丘() { }
+	internal List<CellSelectableButton> 丅下业丁业丁与丄东() { }
 
-	internal 丟丛丐丂与业丈丘下 三丒丈丐专丈丛世与() { }
+	internal List<丆丞丟上丌丞七丂丘> 丈丈丂上丕丙丑上丆() { }
 
-	internal List<CellSelectableButton> 上七一丈丂丁万丑业() { }
+	internal 丟七世丄一世一丘上 丏丘丗世一不业不丄() { }
 
-	internal void 不东丕东东丞丂丝丒() { }
+	internal void 丐万一与丑世丅且世() { }
 
-	internal CellSelectableButton 丏且万三丕丁丌丘丞() { }
+	internal CellSelectableButton 专万东一丂丕丌丅丘() { }
 
-	internal void 丙一丈丞上万丑业丝(List<丟丛丐丂与业丈丘下> 丐丆七一一七七丒丐, 丟丛丐丂与业丈丘下 丑上七丁万丙不丈丟) { }
+	internal void 世丅专与且万丌丗七(List<丆丞丟上丌丞七丂丘> 丈丛东丟业丘丛丗丕, 丆丞丟上丌丞七丂丘 不业业丏不丅下丌七) { }
 
-	private void 东丂丗丘世丁不丐丘() { }
+	internal 丆丞丟上丌丞七丂丘 东丈丆丘东与上丅丐() { }
 
 }

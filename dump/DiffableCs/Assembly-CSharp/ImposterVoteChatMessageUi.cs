@@ -21,8 +21,8 @@ public class ImposterVoteChatMessageUi : PGBehaviour
 
 	public ImposterVoteChatMessageUi() { }
 
-	internal UIWidget 下不丘下东丂丕丆丅() { }
+	internal UIWidget 丐丘一七业丏世丆丅() { }
 
-	internal void 丐且丑丕与丛三三万(丟东且丕丗丄专且丙 东丌下专专丑丝专业) { }
+	internal void 业万丝不一东丝世万(丁丆下且丐上丛丌上 丑业东丅丞丙万丘业) { }
 
 }

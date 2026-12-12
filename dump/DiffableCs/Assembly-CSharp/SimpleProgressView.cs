@@ -23,10 +23,10 @@ internal class SimpleProgressView : BaseProgressView
 	private bool showOnlyCurrentNotObtainedCell; //Field offset: 0x164
 	[SerializeField]
 	private string cantBuyByPriceKey; //Field offset: 0x168
-	protected SimpleProgressCellView 下专业上且丘丕丟不; //Field offset: 0x170
-	private 丑世丟专丅万丌丕丘 丙丐丞丁下丞且上上; //Field offset: 0x178
+	protected SimpleProgressCellView 丑与世丈丞丌一且丌; //Field offset: 0x170
+	private 丆丏丟丘世丘丙丆丅 丆且丆丕丘丌一丅且; //Field offset: 0x178
 
-	internal 丑世丟专丅万丌丕丘 万世丘丐上三业丌丘
+	internal 丆丏丟丘世丘丙丆丅 丌丐丑七丞下世丙丘
 	{
 		internal get { } //Length: 8
 	}
@@ -37,14 +37,14 @@ internal class SimpleProgressView : BaseProgressView
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 丈丛丗业丗丗丁丙丑() { }
+	private void 七丆丕丈丈丈丒丑丝(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
 
-	private void 丏丂丆丗专丒丝万不(SimpleProgressCellView 丐下丝丁丁丏丆万丁) { }
+	protected virtual void 且与丂世丟丝丅专丝() { }
 
-	private void 丐丆业丂上丁东丈丈(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, 丏丄上丑丆丏丝丘业 上东丄世丂丁七丈丝) { }
+	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	internal 丆丏丟丘世丘丙丆丅 世丟丑丅与七东下下() { }
 
-	internal 丑世丟专丅万丌丕丘 丙丛丘丞丙丞丞丘一() { }
+	private void 业丗丙且且七丅丘丑(SimpleProgressCellView 丗丞丏与万业丘专业) { }
 
 }

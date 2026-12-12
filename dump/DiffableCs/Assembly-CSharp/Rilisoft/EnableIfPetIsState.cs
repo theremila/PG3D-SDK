@@ -7,8 +7,8 @@ public class EnableIfPetIsState : PetStateMonitor
 
 	public EnableIfPetIsState() { }
 
-	protected virtual void 丅丙丟世丗丘万业丈() { }
+	protected virtual void 上丐与丁丌下三丐不() { }
 
-	protected virtual void 丙且丗下丆丕一丙丕() { }
+	protected virtual void 丏不丝专丝丑专七丅() { }
 
 }

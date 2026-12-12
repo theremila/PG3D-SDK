@@ -12,18 +12,18 @@ internal sealed class GMHCustomViewTournament : GMHCustomViewBase
 
 		public <>c() { }
 
-		internal void 丄丞万丘七丏上丈丕() { }
+		internal void 丁丛下世世上丑东丁() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丑不丞丕丛一丈丞 : IEnumerable<KeyValuePair`2<String, IntInterval>>, IEnumerable, IEnumerator<KeyValuePair`2<String, IntInterval>>, IEnumerator, IDisposable
+	private sealed class 丘世丞丛万世丑专丁 : IEnumerable<KeyValuePair`2<String, IntInterval>>, IEnumerable, IEnumerator<KeyValuePair`2<String, IntInterval>>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private KeyValuePair<String, IntInterval> <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x28
 		public GMHCustomViewTournament <>4__this; //Field offset: 0x30
-		private Enumerator<业与东丞七丛万且丝> <>7__wrap1; //Field offset: 0x38
+		private Enumerator<与丁东一丛丕不丄丞> <>7__wrap1; //Field offset: 0x38
 
 		private override KeyValuePair<String, IntInterval> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,PGCompany.DataObjects.IntInterval>>.Current
 		{
@@ -38,7 +38,7 @@ internal sealed class GMHCustomViewTournament : GMHCustomViewBase
 		}
 
 		[DebuggerHidden]
-		public 且丑不丞丕丛一丈丞(int <>1__state) { }
+		public 丘世丞丛万世丑专丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,11 +60,11 @@ internal sealed class GMHCustomViewTournament : GMHCustomViewBase
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
-	private static bool 丆丕丅丑丏丈丁丘丌; //Field offset: 0x0
+	private static bool 三一万丟丕业丞丐丟; //Field offset: 0x0
 	[SerializeField]
 	private GMHTournamentTrophyRoadView trophyRoadView; //Field offset: 0x80
 	[SerializeField]
@@ -127,22 +127,22 @@ internal sealed class GMHCustomViewTournament : GMHCustomViewBase
 	private Color _timerEndingColor; //Field offset: 0x16C
 	[SerializeField]
 	private int _timerEndingSeconds; //Field offset: 0x17C
-	private 丁丕世丗丏一丞上丌 丅专丁丕业丂丌丌三; //Field offset: 0x180
-	private ConnectionControl 丂丆丘不丙丙丟丈世; //Field offset: 0x188
-	private bool 世东丞万丘丞上丑业; //Field offset: 0x190
-	private GMHTournamentModeScoresView[] 丕丁丂上七丗丕丝世; //Field offset: 0x198
-	private readonly 七不东不下丁丞丘丒 丕一专丟万丘丂下与; //Field offset: 0x1A0
-	private Vector4 东丂丛丈世丆丝丄与; //Field offset: 0x1A8
-	private bool 丈丈丘三丐万丅下丁; //Field offset: 0x1B8
+	private 上下丏丁且丏且丆丅 丏丌上丆上丐三丞东; //Field offset: 0x180
+	private ConnectionControl 专丒丗丟丟业丑且丕; //Field offset: 0x188
+	private bool 丈丏丗世不丆三且丂; //Field offset: 0x190
+	private GMHTournamentModeScoresView[] 丙丐丆且丌业丘下丑; //Field offset: 0x198
+	private readonly 世丌丒丕丂下专且专 丗丌丏丒下万下丝丐; //Field offset: 0x1A0
+	private Vector4 世上丈丒丗丙万丒丗; //Field offset: 0x1A8
+	private bool 丅业丘丗丄不丑丄与; //Field offset: 0x1B8
 
-	internal bool 一业上丈丄一丅丏丟
-	{
-		internal get { } //Length: 131
-	}
-
-	internal static bool 万世业下丑世下业东
+	internal static bool 丁不七且丞世一三与
 	{
 		internal get { } //Length: 54
+	}
+
+	internal bool 与丝丛丒丁丁丁丈专
+	{
+		internal get { } //Length: 131
 	}
 
 	public GMHCustomViewTournament() { }
@@ -173,69 +173,69 @@ internal sealed class GMHCustomViewTournament : GMHCustomViewBase
 
 	public void U_UpdateGame() { }
 
-	private void 丁七丐丄下丈下专万() { }
+	private void 一丏世世丏与丆丒上(丅一下三三三丈丄丝 丐丂丑丁且上一三丟) { }
 
-	private void 丁东丌丌东丐丐丗丛() { }
+	private void 七丕不丗丒丕丄丑丒(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
 
-	private static void 丄丕专丛丛丙丌丏丝(UIWidget 东丟丏业丅且丞一一, float 万丟一专一下与下下) { }
+	private void 丅七丙丅世丟一专丅() { }
 
-	private void 丅专丂不丅丐丟不丝(东丞不丄丅丞丄丒丏 丌丗与丈丂下丂丛七) { }
+	private void 丅东专下丙世丙丈与() { }
 
-	[CompilerGenerated]
-	private void 丅东东丅不丄丄世万() { }
+	[IteratorStateMachine(typeof(丘世丞丛万世丑专丁))]
+	private IEnumerable<KeyValuePair`2<String, IntInterval>> 丆世丅丕丙七不且丞() { }
 
-	private void 丆丁万不不七世丟丆() { }
+	private void 万业丁丙丄丅东丌业(RadioButton 万万丁丝丄丕不且一, bool 丒丕三丗七且丑丄且) { }
 
-	private static void 万丅专丟丕专丈丘上() { }
+	private void 丈一丒世丝下下丘丞() { }
 
-	private void 丈七丗且丑丑丗丗且(丆丝丌丌丁丗东东丝 丌丏不丛丗丕丆丁丁) { }
+	private void 三丂丄丄世丙业丆丘(InventoryItemView 且丈丅丕丐上丅丟万) { }
 
-	private void 三一下上丝丏东丅丂() { }
-
-	private void 三一丟丅与东不上丝(丂下丆业丟且与专丈 丗东丛丌丌丙且丞丟) { }
-
-	private void 三丄丕丟丕三业丞丝() { }
-
-	private void 下丌丑业上丁上丈丅() { }
-
-	private void 丌丌一丙且不丕一丆() { }
-
-	private Vector4 不丁上下丗专丞世且() { }
+	private void 三且与万三与丕专丄(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑) { }
 
 	[CompilerGenerated]
-	private void 不丂丙专万丘丅丘丟() { }
+	private void 上丁与丕丆丒丞丌下() { }
 
-	private void 与丝丈且且丅丙下丏() { }
+	private static void 上东万一丑三丗业且() { }
 
-	internal bool 丏丂丛丕丛丆丕丁业(object 丘业丑万丑丌丁丘专) { }
+	internal bool 不七七丗丗丈丘三丄() { }
 
-	[IteratorStateMachine(typeof(且丑不丞丕丛一丈丞))]
-	private IEnumerable<KeyValuePair`2<String, IntInterval>> 丏丕丞且三丞丂上世() { }
+	private void 丐丂丕丟丑丘丕东丈() { }
 
-	private void 丏丝丐丐丆一东不丝() { }
+	private void 丑丁三丒上丌丏三业(bool 三丂丆丐丌丛东丆与) { }
 
-	private void 丐万一丂丏丗丘七丂() { }
+	private void 丑丄下且上丟专丞丝(RadioButton 万万丁丝丄丕不且一, bool 丒丕三丗七且丑丄且) { }
 
-	internal static bool 丐丕且丞丅与丄上万() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 丒丅丒丁与丕丈丕丘(RadioButton 丌丏不丛丗丕丆丁丁, bool 丗丁丈丒丕三丗东丅) { }
+	private static void 丒下丝丛丏业丒丐丈(UIWidget 一丟业丝七丕与三东, float 丅丄丆且丑丕七丂丞) { }
 
-	private void 专一下丙丄专丅且下(bool 丑丏丝业丈丂一丙上) { }
+	internal static bool 且丕丕丈一下业下丅() { }
 
-	private void 丕业丆丞丈丑东丞丐(业与东丞七丛万且丝 与下丝专丒上丅业丙) { }
+	private void 丕丆业与与三下丟丒(int 丈丞上万丈丁东专丐) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(丄丑丄丂丞下丄丅不 丝丏七一丅上与丙丂) { }
+	private string 丕丗上丙丗丘丞丟丈(int 丝三丘丂丛丙专丛丏) { }
 
-	private void 丙不丘丕丕东东下丙(RadioButton 丌丏不丛丗丕丆丁丁, bool 丗丁丈丒丕三丗东丅) { }
+	private void 丕且丗丒东与丑丘七() { }
 
-	private void 东丛三丛万丁丙东丛(InventoryItemView 丅丙丌一丝丒丐专丌) { }
+	internal virtual void 世丅专与且万丌丗七(丐下丐丒专丘丄丁丒 万一丒三东业丕丑丒) { }
 
-	internal bool 丞七丙丌丘丟丝不丞() { }
+	internal bool 丙一丁与丛丘与丝三(object 丝丘丙下丄丗专七一) { }
 
-	private string 丞丆丞业一三丄丙七(int 丘三丘万丐与丐丂丗) { }
+	[CompilerGenerated]
+	private void 业一东丂丒丕丑万丟() { }
 
-	private void 丞丝丘丁且丞丛丞上(int 丈丟丌丞丕丛东丛丄) { }
+	private void 业丙与丆丟七七丄世() { }
 
-	private void 丟上丟上丛丑业专丙() { }
+	private void 业丛东丒丝丕一下丏() { }
+
+	private void 丛七下万七三与上不() { }
+
+	private void 丛上丐丒东丝专丟丛() { }
+
+	private void 东且丝与下丏下丛且() { }
+
+	private void 丟丄丙下丝丛万丁丟(与丆七丕丒且丐丞与 万万丁丝丄丕不且一) { }
+
+	private Vector4 丟丒专丒丕丕万丘上() { }
 
 }

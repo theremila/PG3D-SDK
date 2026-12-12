@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GuiElementHandler.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft"sv, "class"sv, "GuiElementHandler"sv, "public class GuiElementHandler : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.GuiElementHandler"sv, "field"sv, "_element"sv, "private GuiElementBase _element; //Field offset: 0x20"sv, "[SerializeField] [七世与丄专丌丁七东]"sv, 7, 32},
+    {"Rilisoft.GuiElementHandler"sv, "field"sv, "_element"sv, "private GuiElementBase _element; //Field offset: 0x20"sv, "[SerializeField] [丐丂丅东东丂丂丄丆]"sv, 7, 32},
     {"Rilisoft.GuiElementHandler"sv, "field"sv, "_prefabHandler"sv, "private PrefabHandler _prefabHandler; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"Rilisoft.GuiElementHandler"sv, "field"sv, "_showOnScene"sv, "private string _showOnScene; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
     {"Rilisoft.GuiElementHandler"sv, "method"sv, "GuiElementHandler"sv, "public GuiElementHandler() { }"sv, ""sv, 13, -1},
@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft.GuiElementHandler"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 17, -1},
     {"Rilisoft.GuiElementHandler"sv, "method"sv, "ShowElement"sv, "public override void ShowElement() { }"sv, "[ContextMenu(\"UpdateView\")]"sv, 20, -1},
     {"Rilisoft.GuiElementHandler"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 22, -1},
-    {"Rilisoft.GuiElementHandler"sv, "method"sv, "下上且丕丝丕丆丐丛"sv, "private void 下上且丕丝丕丆丐丛(东丆丟丕三万丄丑丝 一丏三丅丆与不丈且) { }"sv, ""sv, 24, -1},
-    {"Rilisoft.GuiElementHandler"sv, "method"sv, "丛丗丌丘丌丄丂世丙"sv, "private void 丛丗丌丘丌丄丂世丙(东丆丟丕三万丄丑丝 一丏三丅丆与不丈且) { }"sv, ""sv, 26, -1},
+    {"Rilisoft.GuiElementHandler"sv, "method"sv, "一丏丈丟东三丌丌丐"sv, "private void 一丏丈丟东三丌丌丐(上丕丞丒丄丈专专丏 丕与七丝且丞丒三丟) { }"sv, ""sv, 24, -1},
+    {"Rilisoft.GuiElementHandler"sv, "method"sv, "丛丗丄丂丗丒丌丈与"sv, "private void 丛丗丄丂丗丒丌丈与(上丕丞丒丄丈专专丏 丕与七丝且丞丒三丟) { }"sv, ""sv, 26, -1},
 }};
 }

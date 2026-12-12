@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "FortFieldShowCategoryUtility"sv, "internal sealed class FortFieldShowCategoryUtility : PGBehaviour"sv, ""sv, 3, -1},
     {"FortFieldShowCategoryUtility"sv, "field"sv, "category"sv, "private string category; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"FortFieldShowCategoryUtility"sv, "field"sv, "subcategory"sv, "private string subcategory; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"FortFieldShowCategoryUtility"sv, "field"sv, "三丑七丕丂丒丗丞丂"sv, "private float 三丑七丕丂丒丗丞丂; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"FortFieldShowCategoryUtility"sv, "field"sv, "丞丄七七丌丟丝丑丄"sv, "private float 丞丄七七丌丟丝丑丄; //Field offset: 0x64"sv, ""sv, 10, 100},
-    {"FortFieldShowCategoryUtility"sv, "field"sv, "丌丅万丗与世上丟丅"sv, "private float 丌丅万丗与世上丟丅; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"FortFieldShowCategoryUtility"sv, "field"sv, "丘丆丛万一丛丟丁丄"sv, "private float 丘丆丛万一丛丟丁丄; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"FortFieldShowCategoryUtility"sv, "field"sv, "万业丟丙丒丟丈丟丞"sv, "private float 万业丟丙丒丟丈丟丞; //Field offset: 0x64"sv, ""sv, 10, 100},
+    {"FortFieldShowCategoryUtility"sv, "field"sv, "业丁丑万丐丌丌东专"sv, "private float 业丁丑万丐丌丌东专; //Field offset: 0x68"sv, ""sv, 11, 104},
     {"FortFieldShowCategoryUtility"sv, "method"sv, "FortFieldShowCategoryUtility"sv, "public FortFieldShowCategoryUtility() { }"sv, ""sv, 13, -1},
     {"FortFieldShowCategoryUtility"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"FortFieldShowCategoryUtility"sv, "method"sv, "OnMouseDown"sv, "private void OnMouseDown() { }"sv, ""sv, 17, -1},
     {"FortFieldShowCategoryUtility"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"FortFieldShowCategoryUtility"sv, "method"sv, "丂下丒与世且不丅丛"sv, "internal void 丂下丒与世且不丅丛(string 丛丄丏丛丟丐不丞丐, string 丗丞与丅丑丒丐丂丒) { }"sv, ""sv, 21, -1},
+    {"FortFieldShowCategoryUtility"sv, "method"sv, "丐丑丄丕丟万丈三丞"sv, "internal void 丐丑丄丕丟万丈三丞(string 丗一专丁不丘下丞东, string 丈丑丏丕业专不万下) { }"sv, ""sv, 21, -1},
 }};
 }

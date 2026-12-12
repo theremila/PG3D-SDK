@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"CameraMoverForDirectory"sv, "field"sv, "useTopDownViewLogic"sv, "internal bool useTopDownViewLogic; //Field offset: 0x44"sv, "[SerializeField]"sv, 24, 68},
     {"CameraMoverForDirectory"sv, "field"sv, "playerCanControlCamera"sv, "internal bool playerCanControlCamera; //Field offset: 0x45"sv, "[SerializeField]"sv, 26, 69},
     {"CameraMoverForDirectory"sv, "method"sv, "CameraMoverForDirectory"sv, "public CameraMoverForDirectory() { }"sv, ""sv, 28, -1},
-    {"CameraMoverForDirectory"sv, "method"sv, "世丒丛丏丒丆丛且下"sv, "internal void 世丒丛丏丒丆丛且下() { }"sv, ""sv, 30, -1},
+    {"CameraMoverForDirectory"sv, "method"sv, "丈丛丁丗三丘丝七丛"sv, "internal void 丈丛丁丗三丘丝七丛() { }"sv, ""sv, 30, -1},
 }};
 }

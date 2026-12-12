@@ -7,7 +7,7 @@ internal class ClanLootBoxCommonData
 	[JsonProperty("promotions")]
 	internal List<StorePromotionSettings> Promotions; //Field offset: 0x18
 	[JsonProperty("o")]
-	internal List<丗丘与三七万丈下与> Offers; //Field offset: 0x20
+	internal List<七业丙东不与丞上丏> Offers; //Field offset: 0x20
 
 	public ClanLootBoxCommonData() { }
 

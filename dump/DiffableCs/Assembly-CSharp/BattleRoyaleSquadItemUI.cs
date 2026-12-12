@@ -14,12 +14,12 @@ public class BattleRoyaleSquadItemUI : MonoBehaviour
 	public UITexture onRevivalBar; //Field offset: 0x68
 	public GameObject onDeathDoorHolder; //Field offset: 0x70
 	public UITexture onDeathDoorBar; //Field offset: 0x78
-	private Shader 丑丆丝下丑丙丈丟与; //Field offset: 0x80
-	private Shader 丌三丆丕万丏不业专; //Field offset: 0x88
-	private bool 丁业上丒丗业丌丑丝; //Field offset: 0x90
-	private float 一丗丕丄丛丒丈丌丆; //Field offset: 0x94
+	private Shader 丒丘丄与丐丌丒一丙; //Field offset: 0x80
+	private Shader 且丗丌一下丁且不丅; //Field offset: 0x88
+	private bool 丝世丑丅丁不且丛一; //Field offset: 0x90
+	private float 七与丄丟东万丆下丕; //Field offset: 0x94
 
-	private bool 丌丟丝世丐丕丞丐丌
+	private bool 丁丙丏丈世丌丐丅丅
 	{
 		private get { } //Length: 80
 	}
@@ -30,8 +30,8 @@ public class BattleRoyaleSquadItemUI : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private bool 且一丈丑业业一世一() { }
+	private bool 下丕丂一世七丏且丂() { }
 
-	internal void 业丅丒丗一丈丌东丑(丂世东且上丝丆一不 世丐丗丙丙丒丒丏丄) { }
+	internal void 丞丈下丑丝丄与世上(业丒丕一丝丐丄丝丆 丄丞专且世丞丗丘万) { }
 
 }

@@ -2,28 +2,28 @@
 
 internal sealed class HatchEggUI : PGBehaviour
 {
-	internal static readonly List<世丟与丁七世丙世不> 专世世丈丌下丘专丝; //Field offset: 0x0
+	internal static readonly List<丌丗丈下丟丈丙世丙> 且丄专上丘丕一丙丐; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丕丂万丆丕丂专下下; //Field offset: 0x50
+	private Action 丈丌丐万丞丂丌丟专; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丝业不一丗下东东丞; //Field offset: 0x58
+	private Action 丁丝三丝丐丆三丐丄; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 丞万业与三下一业丟; //Field offset: 0x60
+	private Action 丟丌不丘丙丟与丟丕; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action 丝一丈丘世丛丛且丏; //Field offset: 0x68
+	private Action 业丐丒不丛丝丅丈丐; //Field offset: 0x68
 	[CompilerGenerated]
-	private Action 业不丘丄丐丟下丟世; //Field offset: 0x70
+	private Action 万丞三不上丒丌丆丄; //Field offset: 0x70
 	[CompilerGenerated]
-	private Action 万上万一丌丆丕丌丘; //Field offset: 0x78
+	private Action 七不东三丄丟且下丞; //Field offset: 0x78
 	[CompilerGenerated]
-	private Action 专一且丙丕丄丒丏丂; //Field offset: 0x80
+	private Action 丆且丆丅丒丂七丞丏; //Field offset: 0x80
 	[CompilerGenerated]
-	private Action 丛丞丆丟一与丄丒丑; //Field offset: 0x88
+	private Action 丈上丙东七七世一东; //Field offset: 0x88
 	[CompilerGenerated]
-	private Action 丐且丈丕丂丆丛丁不; //Field offset: 0x90
+	private Action 丒丛与丟丂万丗丟三; //Field offset: 0x90
 	[CompilerGenerated]
-	private Action 丝丅丕专丁不上上丞; //Field offset: 0x98
-	private 丈东且与上丕丅丟丄 丏三下丗丅丁丂丌丙; //Field offset: 0xA0
+	private Action 丈专丕丞丄上丂丆丗; //Field offset: 0x98
+	private 世丘下丅不丗丂丗丌 丁东丂东丘丄世一丞; //Field offset: 0xA0
 	[SerializeField]
 	internal EggInfoView eggInfoView; //Field offset: 0xA8
 	[SerializeField]
@@ -31,7 +31,7 @@ internal sealed class HatchEggUI : PGBehaviour
 	[SerializeField]
 	private List<GameObject> dev_UI; //Field offset: 0xB8
 
-	internal event Action 万上万一丌丆丕丌丘
+	internal event Action 丁丝三丝丐丆三丐丄
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -39,7 +39,15 @@ internal sealed class HatchEggUI : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丐且丈丕丂丆丛丁不
+	internal event Action 七不东三丄丟且下丞
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 158
+		[CompilerGenerated]
+		internal remove { } //Length: 158
+	}
+
+	internal event Action 丆且丆丅丒丂七丞丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -47,7 +55,15 @@ internal sealed class HatchEggUI : PGBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 专一且丙丕丄丒丏丂
+	internal event Action 万丞三不上丒丌丆丄
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 158
+		[CompilerGenerated]
+		internal remove { } //Length: 158
+	}
+
+	internal event Action 丈上丙东七七世一东
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -55,7 +71,7 @@ internal sealed class HatchEggUI : PGBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丕丂万丆丕丂专下下
+	internal event Action 丈丌丐万丞丂丌丟专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -63,15 +79,7 @@ internal sealed class HatchEggUI : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 业不丘丄丐丟下丟世
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
-	internal event Action 丛丞丆丟一与丄丒丑
+	internal event Action 丈专丕丞丄上丂丆丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -79,15 +87,7 @@ internal sealed class HatchEggUI : PGBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丝一丈丘世丛丛且丏
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
-	internal event Action 丝丅丕专丁不上上丞
+	internal event Action 丒丛与丟丂万丗丟三
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -95,7 +95,7 @@ internal sealed class HatchEggUI : PGBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丝业不一丗下东东丞
+	internal event Action 业丐丒不丛丝丅丈丐
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -103,7 +103,7 @@ internal sealed class HatchEggUI : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丞万业与三下一业丟
+	internal event Action 丟丌不丘丙丟与丟丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -111,112 +111,112 @@ internal sealed class HatchEggUI : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	public 丈东且与上丕丅丟丄 丈东且与上丕丅丟丄
-	{
-		 get { } //Length: 8
-	}
-
-	public 世与下东丛丞专东丝 丞丒丝丕丞丅下丘丛
+	public 业丝丘丗东丞丐万丅 丄丑业与丁七丁丈业
 	{
 		 get { } //Length: 33
+	}
+
+	public 世丘下丅不丗丂丗丌 世丘下丅不丗丂丗丌
+	{
+		 get { } //Length: 8
 	}
 
 	private static HatchEggUI() { }
 
 	public HatchEggUI() { }
 
-	public 世与下东丛丞专东丝 get_HatchResult() { }
+	public 业丝丘丗东丞丐万丅 get_HatchResult() { }
 
-	public 丈东且与上丕丅丟丄 get_ItemEgg() { }
+	public 世丘下丅不丗丂丗丌 get_ItemEgg() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	private void 丁丙一丄丙一丟万三() { }
+	[CompilerGenerated]
+	internal void 一丏一丝丝丁丟且上(Action 丞丟丙丅下万丒丙七) { }
+
+	internal void 一丐上东丘上不不丂(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗) { }
+
+	private void 一丗业丞业丂丈万一() { }
 
 	[CompilerGenerated]
-	internal void 七七世丂不丕丟与丆(Action 丞丟丟上七丗不下丐) { }
+	internal void 七丅丆丄东一丒丄东(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丄丕丁丑丁不世丑丟() { }
 
 	[CompilerGenerated]
-	internal void 七丑丛丟丞不丘丐丏(Action 丞丟丟上七丗不下丐) { }
+	internal void 丄丙丌丛丌丞丙且不(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丆丅丛与丕丌世丛丙(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丆丗丐丙业一不一丟() { }
-
-	internal void 万丅与东丙丄丆丏世() { }
+	internal void 丆丞丛三业上丘专丈(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丈丞七万丁下业丝不(Action 丞丟丟上七丗不下丐) { }
-
-	private void 三丆丟丒丂丌丒且丈() { }
+	internal void 万与丐不丙世丈下万(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 三万丝东世丕一丁丛(Action 丞丟丟上七丗不下丐) { }
+	internal void 上不与世丛丟三丌丌(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 上丐丒丛丛丛一业丒() { }
 
 	[CompilerGenerated]
-	internal void 三丈丟丁一丈丙丌七(Action 丞丟丟上七丗不下丐) { }
+	internal void 上丑丟丏丐下丈一丑(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 三且万丐丘丂三七丒(Action 丞丟丟上七丗不下丐) { }
+	internal void 上丝且丂丗业上与丌(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 下丏丙丌且丕丆下丌(Action 丞丟丟上七丗不下丐) { }
+	internal void 下三丞万三丅世丑三(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 不下一丏丟丟丝丌不() { }
 
 	[CompilerGenerated]
-	internal void 丌丕专业丏丆三丈丗(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丌业万丆七丏与七丌() { }
+	internal void 不与丏丏丂丐丒丘下(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 不七与东丝下丄丄丛(Action 丞丟丟上七丗不下丐) { }
+	internal void 与丞丂专不不丞丟丘(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 与上丁丂丏下丟一丅(丂七丙丟丛东丄丑丑 丄丅业丌丙丅上丏丆, bool 丗一丁丅丘丛丏丌下) { }
+	private void 丏丙不丅三丗丆丝不() { }
 
-	private void 丐丁丌丟专东业丑业() { }
-
-	internal void 丐丈三上丅丂丒丛业(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝) { }
-
-	private void 丑与与丆万七且丏丆() { }
+	private void 丐万丅下下丗丒世丝() { }
 
 	[CompilerGenerated]
-	internal void 丒三东下丝丅丌丝丒(Action 丞丟丟上七丗不下丐) { }
+	internal void 丑一不东丄丝东专七(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丒丏上东丟丄专下下(Action 丞丟丟上七丗不下丐) { }
+	internal void 丑下丌丈丟丛丛万一(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 专丅丕一丘丙丌丞丗() { }
-
-	[CompilerGenerated]
-	internal void 专万且下与万丈且丄(Action 丞丟丟上七丗不下丐) { }
+	internal void 丒与一丒与丆丛专丌(上丕丂业丈丐七丆上 丑与丝七业丈东七下, bool 万丂丆且不下下与与) { }
 
 	[CompilerGenerated]
-	internal void 丗不业丐东丘下丈下(Action 丞丟丟上七丗不下丐) { }
+	internal void 丒丘丁与丝丄丁丂丂(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 且丑不丁专与丞丛丒(Action 丞丟丟上七丗不下丐) { }
+	internal void 丗万丕丗专上且丐丙(Action 丞丟丙丅下万丒丙七) { }
+
+	internal void 丗不丞丟丒三三丂丁() { }
+
+	internal void 世一丄三三不业丞东(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗, 丌一一丄三丕丘丄丌 丘丆丞丈丌丛丆万丁) { }
+
+	private void 世丅专与且万丌丗七(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗) { }
 
 	[CompilerGenerated]
-	internal void 且且七丕下丌丅丅七(Action 丞丟丟上七丗不下丐) { }
-
-	internal void 世丗丂丕丈且东万丄(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝, 丙丌专三丙业丒丗丏 丕丞上丑丙且丒丟世) { }
+	internal void 世世且丗上万专与丝(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 世丙丂丄不丒丏三下(Action 丞丟丟上七丗不下丐) { }
+	internal void 世东上万一不万丝丕(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丙丝丄一上丐丕丗丙() { }
 
 	[CompilerGenerated]
-	internal void 丘丁业丗丙丗不丛下(Action 丞丟丟上七丗不下丐) { }
+	internal void 丛丄丟丒丞丛丛业万(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丙一丈丞上万丑业丝(丈东且与上丕丅丟丄 丆丐丐丁丏丟丕专丝) { }
-
-	[CompilerGenerated]
-	internal void 丙下业丂丌一上丅丌(Action 丞丟丟上七丗不下丐) { }
-
-	private void 东与丌丘丗丙丁丙丈() { }
+	private void 东丁丁万丂与丆三丈() { }
 
 	[CompilerGenerated]
-	internal void 丞丅丌丅丝丝丙丗下(Action 丞丟丟上七丗不下丐) { }
+	internal void 东东丏丌丘丄丏下下(Action 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 丟东丟丞世丅丑丆七(Action 丞丟丙丅下万丒丙七) { }
 
 }

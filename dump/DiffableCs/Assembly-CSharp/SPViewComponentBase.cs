@@ -1,11 +1,11 @@
 //Type is in global namespace
 
-internal abstract class SPViewComponentBase : PGBehaviour, 丟丒且下丄七丌下东
+internal abstract class SPViewComponentBase : PGBehaviour, 下不丌万东上一丘丐
 {
 	[CompilerGenerated]
-	private 丌与丁丆丞丂下一丙 <上丐七丟世丄丘丑丙>k__BackingField; //Field offset: 0x50
+	private 丁万丟丒丒丕一丂丝 <丗东丘三下东东万丐>k__BackingField; //Field offset: 0x50
 
-	protected private 丌与丁丆丞丂下一丙 丐丁丘七万丒七丌且
+	protected private 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,12 +15,12 @@ internal abstract class SPViewComponentBase : PGBehaviour, 丟丒且下丄七丌
 
 	protected SPViewComponentBase() { }
 
-	public override void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public override void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 	[CompilerGenerated]
-	protected 丌与丁丆丞丂下一丙 丌丈丝三丅上丐丟上() { }
+	protected 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }
 
 	[CompilerGenerated]
-	private void 丘丘三丁丅丞与上丌(丌与丁丆丞丂下一丙 丞丟丟上七丗不下丐) { }
+	private void 丕丐丏上东丒且丌丄(丁万丟丒丒丕一丂丝 丞丟丙丅下万丒丙七) { }
 
 }

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NewWeaponSystem/Components/WeaponComponent.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.NewWeaponSystem.Components"sv, "class"sv, "WeaponComponent"sv, "public class WeaponComponent : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.NewWeaponSystem.Components.WeaponComponent"sv, "field"sv, "丂丈丌不世业丂与丏"sv, "private bool 丂丈丌不世业丂与丏; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"PGCompany.NewWeaponSystem.Components.WeaponComponent"sv, "property"sv, "丂丞万不丟丂下丂丆"sv, "public bool 丂丞万不丟丂下丂丆"sv, ""sv, 7, -1},
-    {"PGCompany.NewWeaponSystem.Components.WeaponComponent.丂丞万不丟丂下丂丆"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
+    {"PGCompany.NewWeaponSystem.Components.WeaponComponent"sv, "field"sv, "丒不丞丗丗下丟丁东"sv, "private bool 丒不丞丗丗下丟丁东; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.NewWeaponSystem.Components.WeaponComponent"sv, "property"sv, "且业丆丂丁上不七下"sv, "public bool 且业丆丂丁上不七下"sv, ""sv, 7, -1},
+    {"PGCompany.NewWeaponSystem.Components.WeaponComponent.且业丆丂丁上不七下"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"PGCompany.NewWeaponSystem.Components.WeaponComponent"sv, "method"sv, "WeaponComponent"sv, "public WeaponComponent() { }"sv, ""sv, 12, -1},
     {"PGCompany.NewWeaponSystem.Components.WeaponComponent"sv, "method"sv, "get_IsInited"sv, "public bool get_IsInited() { }"sv, ""sv, 14, -1},
 }};

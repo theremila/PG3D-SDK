@@ -3,7 +3,7 @@
 internal sealed class WeaponReloadExplosionEffect : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 专丗业丟丅丁世丈丗 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丙一丄丁下下丒丗 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class WeaponReloadExplosionEffect : WeaponReloadEffect
 		}
 
 		[DebuggerHidden]
-		public 专丗业丟丅丁世丈丗(int <>1__state) { }
+		public 上丙一丄丁下下丒丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -52,9 +52,9 @@ internal sealed class WeaponReloadExplosionEffect : WeaponReloadEffect
 
 	public WeaponReloadExplosionEffect() { }
 
-	[IteratorStateMachine(typeof(专丗业丟丅丁世丈丗))]
-	private IEnumerable 七丌三丆万一丝东丕() { }
+	internal virtual void 一丞三丞丘丅丆丐丂() { }
 
-	internal virtual void 丏万丛丄丗丄与专上() { }
+	[IteratorStateMachine(typeof(上丙一丄丁下下丒丗))]
+	private IEnumerable 丟且丕业与丁丕七丅() { }
 
 }

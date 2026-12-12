@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"TemplateEventViewComonentProgressSelector"sv, "field"sv, "progressSelectorSimpleView"sv, "private TrmplateEventProgressSelectorSimpleView progressSelectorSimpleView; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"TemplateEventViewComonentProgressSelector"sv, "field"sv, "progressPageSelectorView"sv, "private TemplateEventProgressPageSelectorView progressPageSelectorView; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"TemplateEventViewComonentProgressSelector"sv, "method"sv, "TemplateEventViewComonentProgressSelector"sv, "public TemplateEventViewComonentProgressSelector() { }"sv, ""sv, 12, -1},
-    {"TemplateEventViewComonentProgressSelector"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal virtual void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三, 与丗且七丌一丐丗丅 上世丆一丞丘丛丏丆) { }"sv, ""sv, 14, -1},
+    {"TemplateEventViewComonentProgressSelector"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }"sv, ""sv, 14, -1},
 }};
 }

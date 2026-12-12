@@ -2,15 +2,15 @@
 
 public class FollowWidgetDepth : MonoBehaviour
 {
-	internal static List<String> 世丑丛丏世世丌丂丆; //Field offset: 0x0
-	internal static List<Int32> 丄丒丞丆丗丅七丐丙; //Field offset: 0x8
+	internal static List<String> 丞丘丂丛丘三丝一与; //Field offset: 0x0
+	internal static List<Int32> 七丈下丙丈专下上丌; //Field offset: 0x8
 	public bool keepSharedMaterial; //Field offset: 0x20
 	public UISprite sprite; //Field offset: 0x28
-	private ParticleSystem 丞一丈丟不业丈上丌; //Field offset: 0x30
-	private int 与丐丌世世丌下且与; //Field offset: 0x38
-	private bool 下三丄丁且丆丑丈且; //Field offset: 0x3C
+	private ParticleSystem 丝丝业丕东一丕三丞; //Field offset: 0x30
+	private int 丘丒与丆丝业专丏丙; //Field offset: 0x38
+	private bool 万东丌三丌丏三丅丛; //Field offset: 0x3C
 
-	private ParticleSystem 丅丙丂丗专丈丛一丏
+	private ParticleSystem 丈与丌丆丆丟一丛丂
 	{
 		private get { } //Length: 141
 	}
@@ -23,10 +23,10 @@ public class FollowWidgetDepth : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丏东丟丕业丕丏丑丗(string 丕丆丟丙万丁丂丐与, int 丒丑丛且一丈丐不丝) { }
+	private void 不丆东一东三丂丒丄(string 丌下丛丈丈东丏业丝, int 丂七丒且丕丅业万万) { }
 
-	private ParticleSystem 且丝丛丐世丘丙丐丂() { }
+	private ParticleSystem 丐丄万丕丒七专上丘() { }
 
-	private int 丘东丝丂不三丗丅丗(string 丕丆丟丙万丁丂丐与) { }
+	private int 丕丌丑丒丑三丄丟业(string 丌下丛丈丈东丏业丝) { }
 
 }

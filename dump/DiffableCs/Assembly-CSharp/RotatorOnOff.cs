@@ -16,8 +16,8 @@ internal sealed class RotatorOnOff : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丄上丈丏业三丏丂世() { }
+	internal void 丈丂丁丈丆丈丙东丒() { }
 
-	internal void 不丂丒丘丗丆与业七() { }
+	internal void 不丐丁不东丘丘丟专() { }
 
 }

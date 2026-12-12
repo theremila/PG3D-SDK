@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/HFMCrewIcon.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "HFMCrewIcon"sv, "internal sealed class HFMCrewIcon : MonoBehaviour"sv, ""sv, 3, -1},
     {"HFMCrewIcon"sv, "field"sv, "diedStateActivator"sv, "private GameObject diedStateActivator; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"HFMCrewIcon"sv, "field"sv, "下丕丞丐丁丙丛丘世"sv, "private bool 下丕丞丐丁丙丛丘世; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"HFMCrewIcon"sv, "field"sv, "七丞丆丕七东上与丈"sv, "private bool 七丞丆丕七东上与丈; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"HFMCrewIcon"sv, "method"sv, "HFMCrewIcon"sv, "public HFMCrewIcon() { }"sv, ""sv, 9, -1},
     {"HFMCrewIcon"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
     {"HFMCrewIcon"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
-    {"HFMCrewIcon"sv, "method"sv, "丈丂丗丙丆丘万下三"sv, "internal void 丈丂丗丙丆丘万下三() { }"sv, ""sv, 15, -1},
-    {"HFMCrewIcon"sv, "method"sv, "且丌三丞丕丘丞丗丆"sv, "internal void 且丌三丞丕丘丞丗丆() { }"sv, ""sv, 17, -1},
+    {"HFMCrewIcon"sv, "method"sv, "三丕丕丐丙丕丌丒丏"sv, "internal void 三丕丕丐丙丕丌丒丏() { }"sv, ""sv, 15, -1},
+    {"HFMCrewIcon"sv, "method"sv, "上上与丛专丏丒丆业"sv, "internal void 上上与丛专丏丒丆业() { }"sv, ""sv, 17, -1},
 }};
 }

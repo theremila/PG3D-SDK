@@ -16,7 +16,7 @@ public class PlayerUi : PGBehaviour
 	private GameObject _canInviteContainer; //Field offset: 0x78
 	[SerializeField]
 	private GameObject _tooFarContainer; //Field offset: 0x80
-	private string 与不丘丛与丟且丏三; //Field offset: 0x88
+	private string 且三丒三丑丗下万业; //Field offset: 0x88
 	public Action<String> InviteClicked; //Field offset: 0x90
 
 	public PlayerUi() { }
@@ -25,7 +25,7 @@ public class PlayerUi : PGBehaviour
 
 	public void SetCanInvite() { }
 
-	public void SetData(string 丞丘下三丗且七丄丏) { }
+	public void SetData(string 丙丁丆专丘丆与丌上) { }
 
 	public void SetInMySquad() { }
 
@@ -35,7 +35,7 @@ public class PlayerUi : PGBehaviour
 
 	public void SetMyPlayer() { }
 
-	public void SetName(string 丑丏丝丛丌东丄丛丁) { }
+	public void SetName(string 上丗一丄三一丂三丐) { }
 
 	public void SetTooFar() { }
 

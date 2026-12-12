@@ -6,10 +6,10 @@ public class PresentationContainer : PGBehaviour
 	private Transform container; //Field offset: 0x50
 	[SerializeField]
 	private List<GameObject> disableInPrecentation; //Field offset: 0x58
-	private readonly Dictionary<String, PresentationView> 七丒上东丘丒丙东丆; //Field offset: 0x60
-	private 丕丝丙七且丝丐业一 丘丆丏丗下丘丟业丗; //Field offset: 0x68
+	private readonly Dictionary<String, PresentationView> 世丅丞丗丌丝丐丐业; //Field offset: 0x60
+	private 丈丐丑丐丞丄世丞丕 丆专丗丘丗丐丙丌丐; //Field offset: 0x68
 
-	private 且世丄三丈世上不一 丝丌丆丕一丅丐丞东
+	private 丈丞丑三丄东一丑丐 与丕三丌丈丞丝丄丏
 	{
 		private get { } //Length: 216
 	}
@@ -18,18 +18,18 @@ public class PresentationContainer : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丌东三丛丁丝专丅七() { }
+	private void 一丄丌上丏世丙业丂() { }
 
-	private PresentationView 丑七丕丝丁丛丞业丈(string 丛与丆与丞东业丅丙) { }
+	private 丈丞丑三丄东一丑丐 丅下丅丙丄一三世与() { }
 
-	internal bool 丗下丙丕一丏丑上且(string 丛与丆与丞东业丅丙, bool 丝丛三万丒一七不丘 = false) { }
+	private void 上丙丘丘丑丄上下丄() { }
 
-	private void 且丌丞丄丑不丅万七() { }
+	private PresentationView 丐三丞丛三丗下不丄(string 丞丂丘丘丌丗丘丛丂) { }
 
-	private 且世丄三丈世上不一 丘专不不丄丗世东丕() { }
+	internal bool 丑丛丒七七专且三丞(string 丒丗东丞丟不丄丝丅, string 丞丂丘丘丌丗丘丛丂, Action 丗丗丐丈丗丅业上一 = null, Action 丝万丟三东丘丞专不 = null) { }
 
-	internal bool 丟专下上专丛丕丆专(string 下丙丝丙不丈丌丙上, string 丛与丆与丞东业丅丙, Action 丏丝丈丟丁丆专丂专 = null, Action 丌丁且上且丆不丟七 = null) { }
+	internal bool 丑丛丒七七专且三丞(string 丞丂丘丘丌丗丘丛丂, Action 丗丗丐丈丗丅业上一 = null, Action 丝万丟三东丘丞专不 = null) { }
 
-	internal bool 丟专下上专丛丕丆专(string 丛与丆与丞东业丅丙, Action 丏丝丈丟丁丆专丂专 = null, Action 丌丁且上且丆不丟七 = null) { }
+	internal bool 丕东丅丁丘丝丗丆业(string 丞丂丘丘丌丗丘丛丂, bool 世专丙丗专上丑一丛 = false) { }
 
 }

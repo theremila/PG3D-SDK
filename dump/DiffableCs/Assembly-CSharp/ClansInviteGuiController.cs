@@ -6,14 +6,14 @@ public class ClansInviteGuiController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丟丈一丗专丟丞丈七, String> <>9__47_0; //Field offset: 0x8
-		public static Func<丝丐上与三丆丂三上, Int32> <>9__47_1; //Field offset: 0x10
-		public static Func<丝丐上与三丆丂三上, Int32> <>9__47_2; //Field offset: 0x18
+		public static Func<丛丟丙丏丒业东丐不, String> <>9__47_0; //Field offset: 0x8
+		public static Func<丕丄丕七丂不丂丁丁, Int32> <>9__47_1; //Field offset: 0x10
+		public static Func<丕丄丕七丂不丂丁丁, Int32> <>9__47_2; //Field offset: 0x18
 		public static Action<UIToggle> <>9__48_0; //Field offset: 0x20
 		public static Action<UIToggle> <>9__64_0; //Field offset: 0x28
 		public static Action<UIToggle> <>9__65_0; //Field offset: 0x30
 		public static Action<UIToggle> <>9__67_0; //Field offset: 0x38
-		public static Func<丟丈一丗专丟丞丈七, String> <>9__69_0; //Field offset: 0x40
+		public static Func<丛丟丙丏丒业东丐不, String> <>9__69_0; //Field offset: 0x40
 		public static Action<UIToggle> <>9__72_0; //Field offset: 0x48
 		public static Action<UIToggle> <>9__72_1; //Field offset: 0x50
 		public static Action<UIToggle> <>9__72_2; //Field offset: 0x58
@@ -23,34 +23,34 @@ public class ClansInviteGuiController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丁丏丏丒上丑一丗丆(UIToggle x) { }
+		internal void 一三一丘丈丏且丕下(UIToggle x) { }
 
-		internal string 丁丘丝丏下丕丌丕业(丟丈一丗专丟丞丈七 x) { }
+		internal void 七与丑三丆业丛一世(UIToggle x) { }
 
-		internal void 丂丆下一万丄丂专丑(UIToggle x) { }
+		internal string 丆七下东丙三下丞世(丛丟丙丏丒业东丐不 x) { }
 
-		internal string 丄下业丞丟一丄不丁(丟丈一丗专丟丞丈七 x) { }
+		internal void 上丗一丑七三丐丁丏(UIToggle x) { }
 
-		internal void 丅丐丕丟丝东三且与(UIToggle x) { }
+		internal int 下丆丂专丐丒丕下丛(丕丄丕七丂不丂丁丁 x) { }
 
-		internal void 万业丘丅下世专上东(UIToggle x) { }
+		internal void 丏业世丅与丐丄世丝(UIToggle x) { }
 
-		internal void 丈丆丘丙丁丂丆三丂(UIToggle x) { }
+		internal string 专丐丐丄专丐东下丅(丛丟丙丏丒业东丐不 x) { }
 
-		internal void 丐丁三丌不丗丘上丄(UIToggle x) { }
+		internal void 丕丂丆丏丏丌丑上丘(UIToggle x) { }
 
-		internal int 丗上专丏且丂丒丙丒(丝丐上与三丆丂三上 x) { }
+		internal void 丕东专丁丙丌业丂丙(UIToggle x) { }
 
-		internal void 且下丁三丗丈丆业丐(UIToggle x) { }
+		internal void 世三七专丕丗且丝丛(UIToggle x) { }
 
-		internal int 东七万与丕丁丐上丁(丝丐上与三丆丂三上 x) { }
+		internal void 丘丝万万丈上丆世丑(UIToggle x) { }
 
-		internal void 丟丆丛丑与七丛丟丑(UIToggle x) { }
+		internal int 东丄丒丛三世丁与丞(丕丄丕七丂不丂丁丁 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丄丞丝丗丂世丒丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄世丕丆丛不丝万丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -69,7 +69,7 @@ public class ClansInviteGuiController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丄丞丝丗丂世丒丈(int <>1__state) { }
+		public 丄世丕丆丛不丝万丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -87,41 +87,28 @@ public class ClansInviteGuiController : MonoBehaviour
 
 	}
 
-	internal class 专丌上丂丌丅丑丈万
-	{
-		public int 丌万丏丆丛上丝丅丁; //Field offset: 0x10
-		public string 不丄丙万丒世丆丐七; //Field offset: 0x18
-		public string 丑丏丝丛丌东丄丛丁; //Field offset: 0x20
-		public int 丞不丟丛丁世业丒与; //Field offset: 0x28
-		public 业丞丅丙丐丆丐丄丟 专丂丘与下丕专一东; //Field offset: 0x2C
-		public 丞丄丕丄业丞丄丒丁 专万丁丌且丌万丟丘; //Field offset: 0x30
-
-		public 专丌上丂丌丅丑丈万(string 不丄丙万丒世丆丐七, 丞丄丕丄业丞丄丒丁 专万丁丌且丌万丟丘) { }
-
-	}
-
-	internal class 丝丐上与三丆丂三上
+	internal class 丕丄丕七丂不丂丁丁
 	{
 		[CompilerGenerated]
-		private readonly string <丑丒丄一专丆不丗东>k__BackingField; //Field offset: 0x10
+		private readonly string <万世丏丁丗丅丈丞丞>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private string <丘丌且丌丗万下下不>k__BackingField; //Field offset: 0x18
+		private string <且丆丂万三丈丑丛丅>k__BackingField; //Field offset: 0x18
 		[CompilerGenerated]
-		private int <丄世不丏东世丙丆丗>k__BackingField; //Field offset: 0x20
+		private int <东丞万丛丛丛且万丑>k__BackingField; //Field offset: 0x20
 		[CompilerGenerated]
-		private int <丒不不一万丕丒专万>k__BackingField; //Field offset: 0x24
+		private int <下丏七七万丆七丆丌>k__BackingField; //Field offset: 0x24
 		[CompilerGenerated]
-		private int <万丌丟上丞丅丆丂七>k__BackingField; //Field offset: 0x28
+		private int <丈东丘丗东丆丑丘一>k__BackingField; //Field offset: 0x28
 		[CompilerGenerated]
-		private readonly string <丗丈不丌上丛丅丑丛>k__BackingField; //Field offset: 0x30
+		private readonly string <东丕丟不一丄且上上>k__BackingField; //Field offset: 0x30
 
-		public string 七丗不下丒七七业丐
+		public string 三丄丛丛丌丂三丂丏
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
 		}
 
-		public int 不上七丐三不丄丑不
+		public int 上万丈与且专下丟东
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -129,7 +116,23 @@ public class ClansInviteGuiController : MonoBehaviour
 			 set { } //Length: 4
 		}
 
-		public string 丐下丄丆丏世丁一一
+		public int 丕且丁丈丅丈丞与三
+		{
+			[CompilerGenerated]
+			 get { } //Length: 4
+			[CompilerGenerated]
+			 set { } //Length: 4
+		}
+
+		public int 丝下丏丕丆丂万丑上
+		{
+			[CompilerGenerated]
+			 get { } //Length: 4
+			[CompilerGenerated]
+			 set { } //Length: 4
+		}
+
+		public string 丞七专万丞丐一三丒
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -137,63 +140,60 @@ public class ClansInviteGuiController : MonoBehaviour
 			 set { } //Length: 13
 		}
 
-		public int 专丗丘一丏丈丌东丌
-		{
-			[CompilerGenerated]
-			 get { } //Length: 4
-			[CompilerGenerated]
-			 set { } //Length: 4
-		}
-
-		public int 丙丗丞丐丘丅东东丘
-		{
-			[CompilerGenerated]
-			 get { } //Length: 4
-			[CompilerGenerated]
-			 set { } //Length: 4
-		}
-
-		public string 丟丝万丏丟丑丈丗业
+		public string 丟东东丟丗丛丝世丐
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
 		}
 
-		public 丝丐上与三丆丂三上(string 丟丝万丏丟丑丈丗业, string 七丗不下丒七七业丐) { }
+		public 丕丄丕七丂不丂丁丁(string 三丄丛丛丌丂三丂丏, string 丟东东丟丗丛丝世丐) { }
 
 		[CompilerGenerated]
-		public int 丂丕丑丕丘业万丁丕() { }
+		public string 丁丕一丟丈与丁上丛() { }
 
 		[CompilerGenerated]
-		public void 七一七业丟且丌丒丈(string 丞丟丟上七丗不下丐) { }
+		public int 丄一不丅专业世且丞() { }
 
 		[CompilerGenerated]
-		public string 丅丄丝丘东业丄丙丈() { }
+		public void 丅与丆丏丟丛七一与(string 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		public string 万七东丏丆三一丆丐() { }
+		public void 丅且丁三万丁东丌丌(int 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		public string 与与丁丞三丂丏丏丆() { }
+		public int 丐东一一丟且丁丂丝() { }
 
 		[CompilerGenerated]
-		public void 丐丂三丗丐丌丏丆丈(int 丞丟丟上七丗不下丐) { }
+		public string 丑与专丞丞丄七丘丗() { }
 
 		[CompilerGenerated]
-		public void 丑丏丄丛丄丝专丄下(int 丞丟丟上七丗不下丐) { }
+		public void 丗丒丘下丑七丄丟世(int 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		public int 丗丑丑世丏丒与丗丕() { }
+		public int 丘下丏丏东万七世丙() { }
 
 		[CompilerGenerated]
-		public void 丛与丝丑丈丐丄丐丑(int 丞丟丟上七丗不下丐) { }
+		public string 丟与丌专且丐丐丈丆() { }
 
 		[CompilerGenerated]
-		public int 丛丕丆丘丁与丑丈下() { }
+		public void 丟且三下七丁世上丈(int 丞丟丙丅下万丒丙七) { }
 
 	}
 
-	internal enum 丞丄丕丄业丞丄丒丁 : int
+	internal class 丕与三丞且世丝丌上
+	{
+		public int 丐丆业且丛专不三丛; //Field offset: 0x10
+		public string 丘丁丟一一专丏下三; //Field offset: 0x18
+		public string 上丗一丄三一丂三丐; //Field offset: 0x20
+		public int 世丌业丘且万丐丛丗; //Field offset: 0x28
+		public 丆不丞东丏丞丅丄丒 上丈丂丒丒丆丑丝东; //Field offset: 0x2C
+		public 丘不丗业丌丄丗下丘 丐丄丈业丆七丆不丕; //Field offset: 0x30
+
+		public 丕与三丞且世丝丌上(string 丘丁丟一一专丏下三, 丘不丗业丌丄丗下丘 丐丄丈业丆七丆不丕) { }
+
+	}
+
+	internal enum 丘不丗业丌丄丗下丘 : int
 	{
 		FriendList = 0,
 		SearchPlayers = 1,
@@ -202,22 +202,22 @@ public class ClansInviteGuiController : MonoBehaviour
 		Gifts = 4,
 	}
 
-	internal static ClansInviteGuiController 丒丘丆丒丟丕万东东; //Field offset: 0x0
-	private static bool 丘丟上丂丝下丗东丁; //Field offset: 0x8
+	internal static ClansInviteGuiController 丑一三丏不丞上丅万; //Field offset: 0x0
+	private static bool 丗丗丈丑丛丂七丗丟; //Field offset: 0x8
 	[SerializeField]
-	private 丞丄丕丄业丞丄丒丁 _currentMode; //Field offset: 0x20
-	private IDisposable 上与不一三丐上丆丟; //Field offset: 0x28
-	private IDisposable 与丞丗丙世丌且上丗; //Field offset: 0x30
-	private bool 且丟丟万不不丝丆丝; //Field offset: 0x38
-	private List<String> 丑丕丝丈下丛与下世; //Field offset: 0x40
-	private readonly List<String> 丒丞世丛专三业万丝; //Field offset: 0x48
-	private readonly List<丝丐上与三丆丂三上> 丛不丑上三丟业丏且; //Field offset: 0x50
+	private 丘不丗业丌丄丗下丘 _currentMode; //Field offset: 0x20
+	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x28
+	private IDisposable 且上丗万丌丞且东丞; //Field offset: 0x30
+	private bool 丈且三丛下丙丈丈丟; //Field offset: 0x38
+	private List<String> 丁不丐丄东三丏与世; //Field offset: 0x40
+	private readonly List<String> 专丄不丞丙世丌丌万; //Field offset: 0x48
+	private readonly List<丕丄丕七丂不丂丁丁> 丂万丟丐东丈丗丐丆; //Field offset: 0x50
 	public ButtonHandler backBtn; //Field offset: 0x58
 	public int minCellCountForDisableScroll; //Field offset: 0x60
 	[SerializeField]
 	private MyUIInput findFriendInput; //Field offset: 0x68
 	[SerializeField]
-	private List<专丌上丂丌丅丑丈万> friendsList; //Field offset: 0x70
+	private List<丕与三丞且世丝丌上> friendsList; //Field offset: 0x70
 	[SerializeField]
 	private ClansInfoInviteContainer infoItem; //Field offset: 0x78
 	[SerializeField]
@@ -251,7 +251,7 @@ public class ClansInviteGuiController : MonoBehaviour
 	private List<UIToggle> giftsToggle; //Field offset: 0xE0
 	[SerializeField]
 	private GameObject giftsDescription; //Field offset: 0xE8
-	private 丆上丏丐一丈丆丈东 万丒丟丈七世丕丅专; //Field offset: 0xF0
+	private 不业丐丌一不丛丏下 丘丂丝丞丛丁一丞专; //Field offset: 0xF0
 	[Header("Search")]
 	[SerializeField]
 	private GameObject searchContainer; //Field offset: 0xF8
@@ -265,11 +265,11 @@ public class ClansInviteGuiController : MonoBehaviour
 	[SerializeField]
 	private GameObject fourTabs; //Field offset: 0x118
 	[CompilerGenerated]
-	private bool <丟丂丑丌丟世且专丏>k__BackingField; //Field offset: 0x120
+	private bool <丕丑下丌丁万丐三丌>k__BackingField; //Field offset: 0x120
 	[CompilerGenerated]
-	private Action 专丙丌业万丑丐丑七; //Field offset: 0x128
+	private Action 丕与下丏丛丛丆一丁; //Field offset: 0x128
 
-	public event Action 专丙丌业万丑丐丑七
+	public event Action 丕与下丏丛丛丆一丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -277,7 +277,7 @@ public class ClansInviteGuiController : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	public bool 丐业丌三一丝与专丁
+	public bool 丞丐丗丐下七下丐丈
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -290,7 +290,7 @@ public class ClansInviteGuiController : MonoBehaviour
 	public ClansInviteGuiController() { }
 
 	[CompilerGenerated]
-	public void add_OnClose(Action 丞丟丟上七丗不下丐) { }
+	public void add_OnClose(Action 丞丟丙丅下万丒丙七) { }
 
 	private void Awake() { }
 
@@ -320,56 +320,56 @@ public class ClansInviteGuiController : MonoBehaviour
 	public void OpenTab_Requests() { }
 
 	[CompilerGenerated]
-	public void remove_OnClose(Action 丞丟丟上七丗不下丐) { }
+	public void remove_OnClose(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void set_IsFindFriendByIdStateActivate(bool 丞丟丟上七丗不下丐) { }
+	public void set_IsFindFriendByIdStateActivate(bool 丞丟丙丅下万丒丙七) { }
 
-	public void ShowResultFindPlayer(string 丝丛业丅丄且丏丑丏) { }
+	public void ShowResultFindPlayer(string 七丒不世万三与丙丌) { }
 
 	private void Start() { }
 
 	public void U_RemoveAllRequests() { }
 
-	private void 一丄东丈与丂上丅东() { }
+	private void 七丘三丝丂三丗丞东() { }
 
-	private void 一上丌丗三丐东丛丗() { }
+	private void 丆丕丑丒上丅丄丞丈() { }
 
-	private void 丁丈丕丗丕丆丛世丑() { }
+	private void 丈丅丂一丝丏业丗丏() { }
 
-	private void 丁丈丕丗丕丆丛世丑(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丈丌丁丞丌丐丞丗丝() { }
 
-	private void 丂三上丛丂世七专万(int 且丄丐丄丒丌东丙万) { }
-
-	private void 丂丏且且丆丝世三丂() { }
-
-	private void 丄丂丂丈丏丏丄丁丘() { }
-
-	private void 丄丕业万丛与一万东() { }
-
-	private void 三万丆万丐丕丒东丂() { }
-
-	private void 丌丆七丙世丝丕丕三() { }
-
-	private void 不且业丟丄与上丒与() { }
-
-	private void 不世上丆丞下丞丌丈() { }
-
-	private void 与世不丈丆丁丒世丘() { }
-
-	[IteratorStateMachine(typeof(专丄丞丝丗丂世丒丈))]
-	private IEnumerator 丏丂丞东丐万上丙不() { }
+	private void 丈丕业丈丞丟七三且() { }
 
 	[CompilerGenerated]
-	private void 丐丂上丌丝丆丞丞且() { }
-
-	private void 丗上专丝丈专七丟丘(ClansInfoInviteContainer 七不三丈与丁丗丐与) { }
-
-	internal static int 丙万丈七七不丄专丞(GameObject 三业丆丁丞下丒丌万, Action 且丅不业丝东丒丙专, 丞丄丕丄业丞丄丒丁 丝丁业丂与丏丅丙丝) { }
-
-	private void 业东上业丈丗丕下丁(GameObject 上且不丌万丒丛一丆, int 三下丂丐丟丝丅一丙, int 丅丕万丈且丂下专世) { }
+	private void 三世万上上丘丆丗东() { }
 
 	[CompilerGenerated]
-	private void 丞丟丕专万丝且万丝() { }
+	private void 丑丘丞丈七专世丝丑() { }
+
+	private void 专东丛万丛丆东丈丐() { }
+
+	private void 且丗丘业丄三世三丌() { }
+
+	private void 世丂丞业丝丛且丁不(ClansInfoInviteContainer 丌业东三丑丝业丗三) { }
+
+	private void 丙丞专与丈丞上东丙() { }
+
+	internal static int 业七丗丂上业丄一世(GameObject 不丘丗世丛丗丈不丏, Action 丄丟上丘丗下丟丁一, 丘不丗业丌丄丗下丘 丞东三丈丏不与丟丛) { }
+
+	[IteratorStateMachine(typeof(丄世丕丆丛不丝万丈))]
+	private IEnumerator 丛世丙下一上丁万丛() { }
+
+	private void 东丂一丁专丟与且丏(int 丕世上丌丆丌丑丆且) { }
+
+	private void 东专丅七万丛丕丒丁() { }
+
+	private void 东专丅七万丛丕丒丁(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 丝三丗上丌丆丑丌丒() { }
+
+	private void 丞丈不丞一丑丂业万(GameObject 丂丄丝丂业一丝丆丟, int 丌丂丟丁不丕万丆丙, int 与丞丙丟丁丄且丄丕) { }
+
+	private void 丟丏三丒业丑丈丂丐() { }
 
 }

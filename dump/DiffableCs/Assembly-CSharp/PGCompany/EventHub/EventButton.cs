@@ -16,16 +16,16 @@ public sealed class EventButton : PGBehaviour
 	private UILabel[] _eventName; //Field offset: 0x78
 	[SerializeField]
 	private AssetBundlesStateMonitorView _resourcesMonitorView; //Field offset: 0x80
-	private 丝且丑丝丙一丙丂七 丄丞丂丕三丕丅东丞; //Field offset: 0x88
-	private 且三上且专丝丄丐万 且丑丙丁丁万丂万专; //Field offset: 0x90
-	private 丝丕丂世且且丌三丁 一专且业三东专丕丏; //Field offset: 0x98
-	private 专丟丝且丅东丈一丂 丑三丅丆丂万专与下; //Field offset: 0xA0
-	private bool 丘且且与上世丈丐丄; //Field offset: 0xA8
-	private float 丈三与丛丆业丏丒丄; //Field offset: 0xAC
+	private 丌丕丞上丟丕丒上丐 丅丅丏丆丁与丝上丕; //Field offset: 0x88
+	private 丈专丂且世一业上且 下丁丄丗丕丟上丅丑; //Field offset: 0x90
+	private 丕丁丝丑丟业丈丐三 东专丟与七不东且三; //Field offset: 0x98
+	private 丝丁丐世上丟下丁丙 业三上一世丐丙丈丒; //Field offset: 0xA0
+	private bool 丝丙丒丞丑丏丗上上; //Field offset: 0xA8
+	private float 丗丁丁丈丅丂专丟丟; //Field offset: 0xAC
 	[CompilerGenerated]
-	private 丏丒专下东丂丟丗丄 <丞丆东下丁丝丌丑丒>k__BackingField; //Field offset: 0xB0
+	private 万世丝七丁丌且丅丏 <丞丐丁丕丆丝丅丞丏>k__BackingField; //Field offset: 0xB0
 
-	internal 丏丒专下东丂丟丗丄 丗七丈三东丏丈丒万
+	internal 万世丝七丁丌且丅丏 一丌丆丒业丗丛丂上
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -37,26 +37,26 @@ public sealed class EventButton : PGBehaviour
 
 	private void Update() { }
 
-	internal bool 丆万丞丗一上一丏专() { }
+	private void 一丛丘丘丙丄专丗且() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
-
-	private void 上专世丕丄专且丌丄() { }
-
-	private string 上丕丈丛丗丅万三下(int 丏七丒专丘丈丞上丒) { }
+	internal bool 丁且世丈与丞丂丕丐() { }
 
 	[CompilerGenerated]
-	internal void 下丒丝丟丒丘丗上丒(丏丒专下东丂丟丗丄 丞丟丟上七丗不下丐) { }
+	internal void 七丄不业丝七且丒东(万世丝七丁丌且丅丏 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal 丏丒专下东丂丟丗丄 不丘一丞丌业一业七() { }
+	internal 万世丝七丁丌且丅丏 上专丛丐丐且丕万丝() { }
 
-	internal bool 丑丘上与万丆丏丄东() { }
+	private void 丑一丐丂丛一业丄丐() { }
 
-	private void 世不七丙丁与丂业丛() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(丝且丑丝丙一丙丂七 丗不专下丒丗丞丝丄, 丝丕丂世且且丌三丁 一丞丆不丗不丑丐丁, 且三上且专丝丄丐万 一一三丙且下专东丏) { }
+	internal bool 专丄丐丗专丅丈与丘() { }
 
-	private void 丝世下丅丘丘不世不() { }
+	internal void 世丅专与且万丌丗七(丌丕丞上丟丕丒上丐 上丗丝万七丅丏万且, 丕丁丝丑丟业丈丐三 与与丛丄丞三丗丆丞, 丈专丂且世一业上且 世不丅丅丒丆世世丈) { }
+
+	private string 丘丄丟丟丂丒丝丏丘(int 七万专丂丐丘丒丏丟) { }
+
+	private void 丘丈丟丒世业下丏丙() { }
 
 }

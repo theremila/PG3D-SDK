@@ -2,7 +2,7 @@
 
 internal sealed class VeteranLootBoxUI_RouletteListener : LootBoxUI_RouletteListener
 {
-	public enum 与丝世丏丂丝丈丌丗 : int
+	public enum 丂世丈丆丏万七下丈 : int
 	{
 		None = 0,
 		CanOpen = 1,
@@ -24,24 +24,24 @@ internal sealed class VeteranLootBoxUI_RouletteListener : LootBoxUI_RouletteList
 	private GameObject State_CantOpen; //Field offset: 0x140
 	[SerializeField]
 	private GameObject State_Unavailable; //Field offset: 0x148
-	private 与丝世丏丂丝丈丌丗 丐上专丗丙世三丕上; //Field offset: 0x150
+	private 丂世丈丆丏万七下丈 世丗丒下东丏下一三; //Field offset: 0x150
 
 	public VeteranLootBoxUI_RouletteListener() { }
 
-	private void 丆一下丂且世丂丞丗() { }
+	private void 一丆丑与业丄丒丙丞() { }
 
-	private 与丝世丏丂丝丈丌丗 三丂丛丒丂丑丏东三() { }
+	protected virtual void 与丞不丙丂不东七业() { }
 
-	private void 三丌专且丝丁专丕丘() { }
+	private void 丑丂丅丐七下丈丕丁() { }
 
-	protected virtual void 上世且丘丗丈丈丟丆() { }
+	private void 丑且上丗下一丅丐丁() { }
 
-	private void 不东与世丅专丞东丟() { }
+	protected virtual void 丕丂一下业丘丙丈七() { }
 
-	protected virtual void 丐丌丙不丄下丄丟丈() { }
+	private void 世七丘丅丐丒一丕三() { }
 
-	private void 专一丘丙丞丘丕丝丝() { }
+	private 丂世丈丆丏万七下丈 世七东丟七丈丁世东() { }
 
-	private void 业丌上丗世丈业丕不() { }
+	private void 丟丛东丅专丌丆与丄() { }
 
 }

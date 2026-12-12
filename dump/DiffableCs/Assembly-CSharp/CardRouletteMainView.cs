@@ -2,9 +2,9 @@
 
 internal sealed class CardRouletteMainView : PGBehaviour
 {
-	private static int 丕丂三三专丏不丕丆; //Field offset: 0x0
+	private static int 下世万丑丈一丁七丁; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丕丒三丞一与丌丁东; //Field offset: 0x50
+	private Action 且且一下下万不丙丆; //Field offset: 0x50
 	[SerializeField]
 	private CardRouletteChestPreviewScroll chestPreviewScroll; //Field offset: 0x58
 	[SerializeField]
@@ -21,11 +21,11 @@ internal sealed class CardRouletteMainView : PGBehaviour
 	private CardRouletteEndingBanner endingBanner; //Field offset: 0x88
 	[SerializeField]
 	private bool insideEventCenter; //Field offset: 0x90
-	private 丏丗丅丑丏丂丗丙与 一七丄丆丏专三且且; //Field offset: 0x98
-	private IDisposable 万与专丘丘七丁丏三; //Field offset: 0xA0
-	private 七丌丙七丘世丝丗丛 不万丑丅丕万丝丒丙; //Field offset: 0xA8
+	private 丙世丂丏丈丒业丘丌 丏丈丁丕丌上丟专一; //Field offset: 0x98
+	private IDisposable 丆丏专且专丝丕丆丑; //Field offset: 0xA0
+	private 业丗丙丝丛丐七丕丌 上三上专一专丞丐丈; //Field offset: 0xA8
 
-	internal event Action 丕丒三丞一与丌丁东
+	internal event Action 且且一下下万不丙丆
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -33,14 +33,14 @@ internal sealed class CardRouletteMainView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal static bool 丄丘且丞丑业丐丁与
-	{
-		internal get { } //Length: 57
-	}
-
-	private 丏丗丅丑丏丂丗丙与 不东丐丙不世上丛丟
+	private 丙世丂丏丈丒业丘丌 不丂丑丘丄丕业上万
 	{
 		private get { } //Length: 8
+	}
+
+	internal static bool 不丅丒丛丅与丅丂丗
+	{
+		internal get { } //Length: 57
 	}
 
 	public CardRouletteMainView() { }
@@ -57,42 +57,42 @@ internal sealed class CardRouletteMainView : PGBehaviour
 
 	public void U_ShowSelectedChest() { }
 
-	private void 七上丄一专不丄丐三(int 丏丙下下万世丒丏七, 上丌丛世下丅丘丟东 丘业丟丐下东丏丕下) { }
+	private void 丁丅下丛世丄且东丕() { }
 
-	private void 丅上上丅丒丏丈七一() { }
+	internal static bool 丂丁丈丒丈丐下丆三() { }
 
-	private void 丅上丑丞丛业丒专丙() { }
+	private void 七丏丟万丟丛不世丁() { }
 
-	private void 丆专不丕万世与丞丄(七丌丙七丘世丝丗丛 丏丆一丌专丁丙东丞) { }
+	private void 三一七东业一且丄丆(int 且下世丛东丝丟丘丂, 不不不三且七与丈七 丆不丂丂不三丙丅一) { }
 
-	private void 丈一下丛下且三不丏() { }
+	private void 上一丅丆七丘万与丂(业丗丙丝丛丐七丕丌 丑且丁世丙下七丏丝) { }
 
-	private void 三丘丏上丙丘且丙丆() { }
+	private void 上与丕丈世七三与七() { }
 
-	[CompilerGenerated]
-	internal void 不丁丂丄七丌丈丂丂(Action 丞丟丟上七丗不下丐) { }
-
-	private void 不丞丈与丙七丌上一(与万业下七世七万丗 丏丙下下万世丒丏七) { }
-
-	internal static bool 丒丘丆丒下丌丗丏丏() { }
-
-	private 丏丗丅丑丏丂丗丙与 丒丙东丘丞丆丝丞丛() { }
-
-	private void 专不丙专丌丅丒丝丄(List<三七丙丟丆丒丐丛丄> 丆丝丁一丄与丞丈万) { }
-
-	private string 专世丁三丟丝丑丗世() { }
-
-	private void 丘世丏七丐与丙丁丒() { }
+	private void 上丛丁东下丁一丂丙(List<东业丞丝一丝丑丈丞> 丏万丙业丐丐丞丛丘) { }
 
 	[CompilerGenerated]
-	internal void 丘丙丝丈丐丈丅丛七(Action 丞丟丟上七丗不下丐) { }
+	internal void 丏万丏下丈丐丒丄万(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙一丈丞上万丑业丝(丏丗丅丑丏丂丗丙与 七丛丁下业丑丂且丈, 七丌丙七丘世丝丗丛 丏丆一丌专丁丙东丞) { }
+	private void 丏世丈且丐东丆丈丞() { }
 
-	private void 丙与世下业丕丏一丕() { }
+	private void 专七业七丐专世丅丄(丗丛东丒丝丌一七丛 且下世丛东丝丟丘丂) { }
 
-	private void 东丆不丈丁且丏丆丆() { }
+	private void 且丟丙丁丗丏与七丒() { }
 
-	private void 丟丄且与丟丁丏七丑(七丌丙七丘世丝丗丛 丏丆一丌专丁丙东丞) { }
+	internal void 世丅专与且万丌丗七(丙世丂丏丈丒业丘丌 专丅丐丑丆丕三丅丐, 业丗丙丝丛丐七丕丌 丑且丁世丙下七丏丝) { }
+
+	private void 世丏不丛丟丆丅丕丐() { }
+
+	private 丙世丂丏丈丒业丘丌 丘丙丂丆万丒三丁丅() { }
+
+	private void 业丌东丛一且丘丁七(业丗丙丝丛丐七丕丌 丑且丁世丙下七丏丝) { }
+
+	private string 东万世丛丙丑丙丈丝() { }
+
+	private void 丟丆且丏丟丑丏丙世() { }
+
+	[CompilerGenerated]
+	internal void 丟丛且上丒与丗丘丆(Action 丞丟丙丅下万丒丙七) { }
 
 }

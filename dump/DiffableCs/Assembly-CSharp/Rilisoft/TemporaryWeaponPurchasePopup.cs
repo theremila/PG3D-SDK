@@ -2,22 +2,22 @@ namespace Rilisoft;
 
 internal sealed class TemporaryWeaponPurchasePopup : MonoBehaviour
 {
-	internal const string 丆东丞丙业一丄丌丙; //Field offset: 0x0
-	internal const string 与丐丌丛不丛丂丐丁; //Field offset: 0x0
-	internal const string 丕与丑丟丄丟与不业; //Field offset: 0x0
-	internal const string 与丆东三三丞下不与; //Field offset: 0x0
-	internal const string 丗不丌丌丒丄丘万三; //Field offset: 0x0
-	internal const string 丆与上七丂丑丝丄丁; //Field offset: 0x0
-	internal const string 专丒丘一东万七丗丌; //Field offset: 0x0
-	internal const string 下丘丁丅一万丝丈专; //Field offset: 0x0
-	internal const string 丗丙丅丆七且丑丈丁; //Field offset: 0x0
-	private const string 丐不丗丘与丟丟丗七; //Field offset: 0x0
-	private const string 丕丟不丛专丟丛不丐; //Field offset: 0x0
-	private const long 丏丈丄与世不且且丞; //Field offset: 0x0
-	private static TemporaryWeaponPurchasePopup 丄丘下丄不万丕七丏; //Field offset: 0x0
-	private Action 丐七丝丏东丝世丅丙; //Field offset: 0x20
-	private IDisposable 丞丙丅丐业且丁丑丅; //Field offset: 0x28
-	private bool 丈丟丛业丛丙丄三世; //Field offset: 0x30
+	internal const string 丗不下下丙三不丑丝; //Field offset: 0x0
+	internal const string 丅丏丏丁丒丒七丅丄; //Field offset: 0x0
+	internal const string 七且丏丐丟丑丐业专; //Field offset: 0x0
+	internal const string 东丙业且丘丝丞上丙; //Field offset: 0x0
+	internal const string 丘上万不与丞丂与丞; //Field offset: 0x0
+	internal const string 丑不丝丑万不世专丗; //Field offset: 0x0
+	internal const string 丑丙且丙丂丅一丛与; //Field offset: 0x0
+	internal const string 上不一丝东业丆与丁; //Field offset: 0x0
+	internal const string 上丒丛丙一丆丂丟丙; //Field offset: 0x0
+	private const string 丙专丂专丁下丏丅且; //Field offset: 0x0
+	private const string 丘丘丗世三丒丐丗下; //Field offset: 0x0
+	private const long 七专丆丛东业丌丗丝; //Field offset: 0x0
+	private static TemporaryWeaponPurchasePopup 丏丒丗丞万丅专专丛; //Field offset: 0x0
+	private Action 丘不丐丁丒丂丙三七; //Field offset: 0x20
+	private IDisposable 丞一丝丑丙丒七丐丞; //Field offset: 0x28
+	private bool 万丗上丆东世丏上丞; //Field offset: 0x30
 
 	public TemporaryWeaponPurchasePopup() { }
 
@@ -26,36 +26,36 @@ internal sealed class TemporaryWeaponPurchasePopup : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 一七丐上不丘丗丙丁() { }
+	internal static string 丂丙上与专丄丘丞丁(丄丁且丑下丗丏丌丛 上下丕丁丕丁万丁世) { }
 
-	private void 一丘丞丆丈丐下丑丙(string 丞丝丒万丄上丒丅丑, string 丞丟丟上七丗不下丐) { }
+	private void 丅东三万丑丑丟东不(Action 世三丑丌丟丒丒丘丛) { }
 
-	private static int 丂上丑上丅与丝上丄(UIPanel 丙且丛丞丛丌且上丝) { }
+	internal static string 丆万业东丝东业业与(丄丁且丑下丗丏丌丛 上下丕丁丕丁万丁世) { }
 
-	internal static bool 七不一丑不丛业丏上(丅丒七与丅丘丂丂丘 丏丒与丗丟三不三丛, int 东业丒丌丐上东丝丅) { }
+	private static int 丆丈七丙且丏东丐上(UIPanel 世专七丟丅万不丟下) { }
 
-	internal static bool 丄丕丝丘且七三丙丏(UIButton 不丌丕三丛丘万丙丐) { }
+	private void 丈不丆不丑东不丕丁() { }
 
-	private static long 丄丘丞丅东丝丕丐七(int 东业丒丌丐上东丝丅, long 丑丁一丝丆丝世专下) { }
+	private static TemporaryWeaponPurchasePopup 丌不七丈丞丐丈丞三(string 不丗丕专丅丟丙丛丂, Action 世三丑丌丟丒丒丘丛) { }
 
-	private void 丅丂一丐丙丅丟丄丙(Action 丅东丝丒丁丆丛下丈) { }
+	private void 与一丅丆丟丝丕东万() { }
 
-	internal static void 丈万丒丞万丄丄万上(int 东业丒丌丐上东丝丅, Action 丅东丝丒丁丆丛下丈) { }
+	internal static bool 与丕业专丅丕丄丌万(UIButton 丑丑东且上不丅丛丙) { }
 
-	private void 下丒丒上万与丐丝丟() { }
+	private void 丏与万丟丝丁丙七丕(string 丁丑上丌下专丈一丆, string 丞丟丙丅下万丒丙七) { }
 
-	private void 丏丅丈万一七且丙东() { }
+	internal static bool 丏丒丗丏下丈丌与丟(丄丁且丑下丗丏丌丛 上下丕丁丕丁万丁世, int 不丒下丕丑七丈丘下) { }
 
-	internal static string 且东丂丆丟丗丙丟上(丅丒七与丅丘丂丂丘 丏丒与丗丟三不三丛) { }
+	private void 丏丕丛不丒专丗丗丑(string 丁丑上丌下专丈一丆) { }
 
-	private static TemporaryWeaponPurchasePopup 世丄丅丄七三不丅且(string 七丕万丛丒丗丟丝丑, Action 丅东丝丒丁丆丛下丈) { }
+	private static long 专丂业丌丒丈东世丏(int 不丒下丕丑七丈丘下, long 与丂不万丅丒丗丙世) { }
 
-	private void 丘下丘世丒丞丝丙与(string 丞丝丒万丄上丒丅丑) { }
+	internal static void 丕丝丝丈丁业丄世丑(int 不丒下丕丑七丈丘下, long 丒不丁丏丅业且丅丘, Action 世三丑丌丟丒丒丘丛) { }
 
-	internal static string 业丆丂且专专丝业一(丅丒七与丅丘丂丂丘 丏丒与丗丟三不三丛) { }
+	internal static void 东不丏丐丄东业丄丕(Transform 东万丝丁不不专丈不, Transform 下丑丆丘专丙丌与丆) { }
 
-	internal static string 业万丈丙丈丞东专丛(long 丅丝丝丕世丟丝丞丆) { }
+	internal static string 丞丐丟下且东与专丝(long 丒丙世丗万丑东下七) { }
 
-	internal static void 丞与上丅下丕丌丅万(Transform 七丁丆与丏丝业丗丒, Transform 世丆七丆丐丝丗七丁) { }
+	private void 丞丞丌世世丕世七与() { }
 
 }

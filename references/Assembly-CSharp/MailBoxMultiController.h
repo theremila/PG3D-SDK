@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MailBoxMultiController.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "MailBoxMultiController"sv, "public class MailBoxMultiController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MailBoxMultiController"sv, "field"sv, "业丅业万世丐万三上"sv, "internal static MailBoxMultiController 业丅业万世丐万三上; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"MailBoxMultiController"sv, "field"sv, "专丂万丂三丈丁世世"sv, "private static readonly string 专丂万丂三丈丁世世; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"MailBoxMultiController"sv, "field"sv, "上下丛万上丑丙丐丐"sv, "internal static readonly string 上下丛万上丑丙丐丐; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"MailBoxMultiController"sv, "field"sv, "丛世与一不东丑业上"sv, "internal static readonly string 丛世与一不东丑业上; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"MailBoxMultiController"sv, "field"sv, "丐下丑世丂下丄丕丞"sv, "internal static readonly string 丐下丑世丂下丄丕丞; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"MailBoxMultiController"sv, "field"sv, "丘下一丐丕丑与东丝"sv, "internal static MailBoxMultiController 丘下一丐丕丑与东丝; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"MailBoxMultiController"sv, "field"sv, "丆且与丏丈七丞丕丂"sv, "private static readonly string 丆且与丏丈七丞丕丂; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"MailBoxMultiController"sv, "field"sv, "丙丗专且丒与丁丏丒"sv, "internal static readonly string 丙丗专且丒与丁丏丒; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"MailBoxMultiController"sv, "field"sv, "丝不专三七且丕且丙"sv, "internal static readonly string 丝不专三七且丕且丙; //Field offset: 0x18"sv, ""sv, 8, 24},
+    {"MailBoxMultiController"sv, "field"sv, "丈丅三世世丁丙丏丞"sv, "internal static readonly string 丈丅三世世丁丙丏丞; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"MailBoxMultiController"sv, "method"sv, "MailBoxMultiController"sv, "private static MailBoxMultiController() { }"sv, ""sv, 11, -1},
     {"MailBoxMultiController"sv, "method"sv, "MailBoxMultiController"sv, "public MailBoxMultiController() { }"sv, ""sv, 13, -1},
     {"MailBoxMultiController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
-    {"MailBoxMultiController"sv, "method"sv, "丑丞下三丏七丑丏东"sv, "internal void 丑丞下三丏七丑丏东(string 东丕丛丐与上丑与下, object 丞丟丟上七丗不下丐) { }"sv, ""sv, 17, -1},
-    {"MailBoxMultiController"sv, "method"sv, "丝丘丆丝丄丘万丆丟"sv, "internal object 丝丘丆丝丄丘万丆丟(string 东丕丛丐与上丑与下) { }"sv, ""sv, 19, -1},
+    {"MailBoxMultiController"sv, "method"sv, "不丏丐丝业不七七丐"sv, "internal object 不丏丐丝业不七七丐(string 丝丅七丟上丅一丗丑) { }"sv, ""sv, 17, -1},
+    {"MailBoxMultiController"sv, "method"sv, "丛丌业一与丏与丐丅"sv, "internal void 丛丌业一与丏与丐丅(string 丝丅七丟上丅一丗丑, object 丞丟丙丅下万丒丙七) { }"sv, ""sv, 19, -1},
 }};
 }

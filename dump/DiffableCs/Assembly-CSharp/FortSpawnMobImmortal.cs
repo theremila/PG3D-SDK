@@ -12,12 +12,12 @@ internal sealed class FortSpawnMobImmortal : FortEquipObject
 
 		public <>c() { }
 
-		internal bool 且丒万专丛业丄丅丙(BaseBot x) { }
+		internal bool 丙丈丏丐丈丟东丘丙(BaseBot x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丌业丒丆丗丑不丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丗丒丂业丛丁七上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ internal sealed class FortSpawnMobImmortal : FortEquipObject
 		}
 
 		[DebuggerHidden]
-		public 业丌业丒丆丗丑不丕(int <>1__state) { }
+		public 丏丗丒丂业丛丁七上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,15 +55,15 @@ internal sealed class FortSpawnMobImmortal : FortEquipObject
 
 	}
 
-	private const string 丐专下三业业三东与; //Field offset: 0x0
+	private const string 丄三丆东丐丙上东丁; //Field offset: 0x0
 	[SerializeField]
 	private List<String> _spawnBot; //Field offset: 0xD8
 	public int maxCountSpawnMob; //Field offset: 0xE0
 	public float timeForSpawnMob; //Field offset: 0xE4
 	[SerializeField]
 	private float _patrolRadius; //Field offset: 0xE8
-	private List<BaseBot> 世七丑丟丗丘丛专丝; //Field offset: 0xF0
-	private Coroutine 丞丙丁与丑业丏丑丌; //Field offset: 0xF8
+	private List<BaseBot> 丁下丈丁丛丁丕七丑; //Field offset: 0xF0
+	private Coroutine 七业丆三不与丌不丙; //Field offset: 0xF8
 
 	public FortSpawnMobImmortal() { }
 
@@ -73,21 +73,21 @@ internal sealed class FortSpawnMobImmortal : FortEquipObject
 
 	private void Start() { }
 
-	private void 丆世七世丛丅万丛上() { }
+	private void 丈下一丑三丆丟上一(string 世丅上东东下丒万丟) { }
 
-	private void 丌丁世下丒丂丈业下(BotAiController 丙万丆专丟丟丒上丒) { }
+	private void 丐丙东丟且丛丘不丒(BotAiController 与丐一丏丌丄业丄一) { }
 
-	private void 与丌丒丝丁丒丁丅下(BotAiController 丙万丆专丟丟丒上丒) { }
+	private void 丑丝丝丑丂下丈三丟(BotAiController 与丐一丏丌丄业丄一) { }
 
-	internal void 丗一下下丅丅丞不丑() { }
+	internal void 专七丁丄万丒丛三一() { }
 
-	private void 丘丆丙丘丄丄丝且丄(string 丐丛丘丏丈万丗丛且) { }
+	internal bool 专丟丟丛专专丗丛且(string 世丅上东东下丒万丟) { }
 
-	private void 丛丈丑丁丒丘丈一丗(BotAiController 丙万丆专丟丟丒上丒) { }
+	private void 丕丈下丘丆且与丄丏(BotAiController 与丐一丏丌丄业丄一) { }
 
-	internal bool 丝与丕丂丙丛下丙丏(string 丐丛丘丏丈万丗丛且) { }
+	[IteratorStateMachine(typeof(丏丗丒丂业丛丁七上))]
+	private IEnumerator 丙三丄丑不丅丌丝丞() { }
 
-	[IteratorStateMachine(typeof(业丌业丒丆丗丑不丕))]
-	private IEnumerator 丝与丟业下丟丒下丑() { }
+	private void 丞丛丟与丟丄丘丌与() { }
 
 }

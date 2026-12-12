@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/AdventuresMenuController.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Rilisoft"sv, "class"sv, "AdventuresMenuController"sv, "internal sealed class AdventuresMenuController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.AdventuresMenuController"sv, "field"sv, "丛丐丆东与东专丟丝"sv, "private float 丛丐丆东与东专丟丝; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.AdventuresMenuController"sv, "field"sv, "且万丝丁丑丒万上与"sv, "private float 且万丝丁丑丒万上与; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.AdventuresMenuController"sv, "field"sv, "sandboxButton"sv, "private UIButton sandboxButton; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"Rilisoft.AdventuresMenuController"sv, "field"sv, "period"sv, "private float period; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"Rilisoft.AdventuresMenuController"sv, "method"sv, "AdventuresMenuController"sv, "public AdventuresMenuController() { }"sv, ""sv, 11, -1},
     {"Rilisoft.AdventuresMenuController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"Rilisoft.AdventuresMenuController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
-    {"Rilisoft.AdventuresMenuController"sv, "method"sv, "七丟丘丙世东丐上丕"sv, "private bool 七丟丘丙世东丐上丕() { }"sv, ""sv, 17, -1},
-    {"Rilisoft.AdventuresMenuController"sv, "method"sv, "丄一下丙丆丂专丛丕"sv, "private void 丄一下丙丆丂专丛丕() { }"sv, ""sv, 19, -1},
+    {"Rilisoft.AdventuresMenuController"sv, "method"sv, "七专丕丝丅下一丟丆"sv, "private void 七专丕丝丅下一丟丆() { }"sv, ""sv, 17, -1},
+    {"Rilisoft.AdventuresMenuController"sv, "method"sv, "丌丑丈不丑丞业与丑"sv, "private bool 丌丑丈不丑丞业与丑() { }"sv, ""sv, 19, -1},
 }};
 }

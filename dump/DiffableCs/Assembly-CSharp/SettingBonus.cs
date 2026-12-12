@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class SettingBonus : MonoBehaviour, 三上丏丆东丙下丂丐
+internal sealed class SettingBonus : MonoBehaviour, 丌三业丗丞与丕下丅
 {
 	public int numberSpawnZone; //Field offset: 0x28
 	public int typeOfMass; //Field offset: 0x2C
@@ -9,12 +9,12 @@ internal sealed class SettingBonus : MonoBehaviour, 三上丏丆东丙下丂丐
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丞丌七丄丝丈与且且, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 丌世七业丅丏丞丄丘, Object[] 丐丂丑丁且上一三丟) { }
 
-	public void SetNumberSpawnZone(int 且丞丞丆丙丐上东丆) { }
+	public void SetNumberSpawnZone(int 丄丗与东丈丝丁丏不) { }
 
 	private void Start() { }
 
-	private void 东世丌下丞三不丗不(int 且丞丞丆丙丐上东丆) { }
+	private void 丅万丒丈七丙不与丐(int 丄丗与东丈丝丁丏不) { }
 
 }

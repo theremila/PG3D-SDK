@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class Scroll3dOfferItemCellView : BaseOfferItemCellView
 {
 	[CompilerGenerated]
-	private sealed class 丅丗丏丙业丅万丁丛
+	private sealed class 丌丙丌丌丄业丛丞丕
 	{
 		public Scroll3dOfferItemCellView <>4__this; //Field offset: 0x10
 		public ItemRecord weaponRecord; //Field offset: 0x18
@@ -12,36 +12,36 @@ public class Scroll3dOfferItemCellView : BaseOfferItemCellView
 		public WeaponSounds ws; //Field offset: 0x30
 		public Func<Boolean> isCurrent; //Field offset: 0x38
 
-		public 丅丗丏丙业丅万丁丛() { }
+		public 丌丙丌丌丄业丛丞丕() { }
 
-		internal void 七丅七不丐业丗丛丐(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, float scaleCoefShop) { }
+		internal void 七丌丐上业丄丛丂万(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
 
-		internal void 丄丞七丐丈万专丒丛(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
+		internal void 丆丕丁万丞丄丑三丞(GameObject pref) { }
 
-		internal void 下丛世下丐下丅丅丟(GameObject pref) { }
+		internal void 东丐丙东丈一丒丆不(GameObject ready) { }
 
-		internal void 丙丙丛七丛七下业丕(GameObject ready) { }
+		internal void 丞丐业世七丑丝与七(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, float scaleCoefShop) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丙一丄下业丈东丘
+	private sealed class 专丌七与下丛丘丘丌
 	{
 		public Scroll3dOfferItemCellView <>4__this; //Field offset: 0x10
 		public int binding; //Field offset: 0x18
 		public string itemId; //Field offset: 0x20
 		public ItemRecord weaponRecord; //Field offset: 0x28
 
-		public 丏丙一丄下业丈东丘() { }
+		public 专丌七与下丛丘丘丌() { }
 
-		internal bool 丁七丟丞丘丝东丂丂() { }
+		internal bool 下丈且东丒丁丂丝丞() { }
 
-		internal void 下丆下万丒丆丑三丞(GameObject loaded) { }
+		internal void 不丝丝一丘丑且丐世(GameObject loaded) { }
 
 	}
 
-	private const float 业丏丗下丞丘东丄丑; //Field offset: 0x0
-	private const float 上丄丌业业世东丄业; //Field offset: 0x0
+	private const float 丈丈丌丗丘世丄丏一; //Field offset: 0x0
+	private const float 下三丂下丒丟业丁东; //Field offset: 0x0
 	[SerializeField]
 	private Transform _body; //Field offset: 0x38
 	[SerializeField]
@@ -50,50 +50,50 @@ public class Scroll3dOfferItemCellView : BaseOfferItemCellView
 	private ButtonHandler _clickHandler; //Field offset: 0x48
 	[SerializeField]
 	private GameObject _modelHandler; //Field offset: 0x50
-	private UIPanel 世与三丛丅业丄丕下; //Field offset: 0x58
+	private UIPanel 丂丈丛丌东东万丑丈; //Field offset: 0x58
 	[SerializeField]
 	private AnimationCurve _scaleCurve; //Field offset: 0x60
 	[SerializeField]
 	private UIWidget _sizeBounds; //Field offset: 0x68
 	[SerializeField]
 	private UIBasicSprite _texture; //Field offset: 0x70
-	private int 丞丌东万与丛一丅丁; //Field offset: 0x78
+	private int 丝一丏且上丗丆丘丛; //Field offset: 0x78
 
-	protected virtual ButtonHandler 万丞丐丕丑三丙丈丌
+	protected virtual ButtonHandler 三一丑丗丁丞丞丛丐
 	{
 		 get { } //Length: 5
 	}
 
-	private UIBasicSprite 世丟东丗三丐丄三丛
-	{
-		private get { } //Length: 107
-	}
-
-	private UIPanel 丞丑丏丒专丄丞且丕
+	private UIPanel 上丑东丏专丐七丄丗
 	{
 		private get { } //Length: 187
 	}
 
+	private UIBasicSprite 丌丕丅丄且丙下且一
+	{
+		private get { } //Length: 107
+	}
+
 	public Scroll3dOfferItemCellView() { }
 
-	public virtual void Set(OfferItem 世丅丐丆丘业丂丒丂, Action<BaseOfferItemCellView> 丆一丗丏与上丐业一) { }
+	public virtual void Set(OfferItem 万丙且丕丑丛丕下下, Action<BaseOfferItemCellView> 丈上丌不丑且上丞丗) { }
 
-	public virtual void SetSelected(bool 丄且丝丘丑丏丝丈丅) { }
+	public virtual void SetSelected(bool 丅丌丌丈万业丆且七) { }
 
 	protected virtual void Update() { }
 
-	private void 丆专丏上丄丛丌丝且() { }
+	private void 丂且丙下丞且世丛下(ItemRecord 丅东丁七丝丏不一丈, GameObject 上业下专丅三丄与丐, Func<Boolean> 丐不东万不丅丄业丏) { }
 
-	private void 万且丆丘万丛丑丁丙() { }
+	private UIPanel 万三丌丙丟丄丅世丑() { }
 
-	private UIBasicSprite 上丁丝三丗且三下上() { }
+	private void 上不丄丗丗丕丈且丛() { }
 
-	private UIPanel 丒丏三上业一丏丈丕() { }
+	private UIBasicSprite 丑丁丒专且丐丐三专() { }
 
-	private void 且丆丐丁丛且东丒丌() { }
+	private void 丒万丗专业与丈东丑() { }
 
-	protected virtual ButtonHandler 世万上丞丒丘丅丒专() { }
+	protected virtual ButtonHandler 东丒东三丐世丙丌且() { }
 
-	private void 世东丙丏丂丞丒丏丘(ItemRecord 一丘丒丙丑丟世丂丄, GameObject 且丅丆丆上丘万丏下, Func<Boolean> 上丂丞下七万丞丆丂) { }
+	private void 丝丆不万下丆丝丐专() { }
 
 }

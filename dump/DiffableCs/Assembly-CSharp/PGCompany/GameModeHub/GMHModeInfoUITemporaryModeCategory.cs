@@ -3,9 +3,9 @@ namespace PGCompany.GameModeHub;
 internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 {
 	[CompilerGenerated]
-	private static bool <不万丝丑七丏丘与丏>k__BackingField; //Field offset: 0x0
+	private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x0
 	[SerializeField]
-	private 丌丂丙七丗一丙丐丝 gameMode; //Field offset: 0x98
+	private 一且丈丐丗三丏丂丏 gameMode; //Field offset: 0x98
 	[SerializeField]
 	private GameObject _finishedState; //Field offset: 0xA0
 	[SerializeField]
@@ -17,7 +17,7 @@ internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 	[SerializeField]
 	private ArmRaceModeInfoView _armRaceInfo; //Field offset: 0xC0
 
-	internal static bool 万世业下丑世下业东
+	internal static bool 丁不七且丞世一三与
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -25,7 +25,7 @@ internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 		private set { } //Length: 59
 	}
 
-	private 丆丛丟丅丄专丙丄丞 世丈丅三丂万丌丝丙
+	private 丐丗一丑丞丞下丑丏 下丁世丏丆丆丅丛且
 	{
 		private get { } //Length: 36
 	}
@@ -45,24 +45,24 @@ internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 	public void U_ToTeam() { }
 
 	[CompilerGenerated]
-	private static void 丁与丕丑上万一丗丌(bool 丞丟丟上七丗不下丐) { }
+	private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 七业东丝业与丐丛专(丟上丟丞丈丌丅丗且 不丞丅丅世丈丘与丕) { }
+	private bool 上三东丘丘丏上丛丙(out int 丒一东一丙不三丈东) { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
-
-	private 丆丛丟丅丄专丙丄丞 丐丈丑丅丅丂业丟丑() { }
-
-	[CompilerGenerated]
-	internal static bool 丐丕且丞丅与丄上万() { }
-
-	private bool 丒一上专丘丅丈世丛() { }
-
-	private bool 丗丒专丁七七丄丑业(out int 丝丄丅丗丁丑丟与丄) { }
-
-	internal static bool 业丒世丁丌且一丐与(丆丛丟丅丄专丙丄丞 东业丞丏丘且丄丁与) { }
+	private bool 不下专丐丆丟丄专丒() { }
 
 	[Conditional("RILISOFT_DEBUG")]
-	private void 丝丂丘丁丗不丒丛丒(丆丛丟丅丄专丙丄丞 东业丞丏丘且丄丁与) { }
+	private void 丐业丏与丁丐丂下丞(丐丗一丑丞丞下丑丏 丐世专业业丂且专丂) { }
+
+	internal virtual void 丒丁万丄与丕一专丆() { }
+
+	internal static bool 丗万万丟丟丟丂丑万(丐丗一丑丞丞下丑丏 丐世专业业丂且专丂) { }
+
+	[CompilerGenerated]
+	internal static bool 且丕丕丈一下业下丅() { }
+
+	private 丐丗一丑丞丞下丑丏 丛三丝丟丁丟丄且丈() { }
+
+	private void 东万三丄丐丘丈丂丗(不丒丌专七丄丄下丗 七丐丛丞丑丞东丌七) { }
 
 }

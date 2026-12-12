@@ -3,7 +3,7 @@
 internal class NotificationMessageHandler : PGBehaviour
 {
 	public ClanNotificationType notificationType; //Field offset: 0x50
-	private NotificationMessageController 丛丏上丕三丁丌一丑; //Field offset: 0x58
+	private NotificationMessageController 上且不丄丞三丂丙不; //Field offset: 0x58
 	public GameObject newMessageSprite; //Field offset: 0x60
 	public UILabel countLabel; //Field offset: 0x68
 
@@ -13,6 +13,6 @@ internal class NotificationMessageHandler : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丌丑丐且专丞与丑丝(ClanNotificationType 且丄丐丄丒丌东丙万, NotificationResponseStruct 丛丗一七下业上丄丞) { }
+	private void 丝丛丁丙丏业丂且丙(ClanNotificationType 丕世上丌丆丌丑丆且, NotificationResponseStruct 丂丂业丏丆且万丛丞) { }
 
 }

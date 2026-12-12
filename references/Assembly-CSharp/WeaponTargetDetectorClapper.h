@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"WeaponTargetDetectorClapper"sv, "field"sv, "listActiveTwins"sv, "public List<TweenRotation> listActiveTwins; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"WeaponTargetDetectorClapper"sv, "field"sv, "minDuaration"sv, "public float minDuaration; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"WeaponTargetDetectorClapper"sv, "field"sv, "maxDuaration"sv, "public float maxDuaration; //Field offset: 0x3C"sv, ""sv, 7, 60},
-    {"WeaponTargetDetectorClapper"sv, "field"sv, "丁东丆丐丂世丛丐丌"sv, "private float 丁东丆丐丂世丛丐丌; //Field offset: 0x40"sv, ""sv, 8, 64},
-    {"WeaponTargetDetectorClapper"sv, "field"sv, "丅专上丒下丈上丈且"sv, "private bool 丅专上丒下丈上丈且; //Field offset: 0x44"sv, ""sv, 9, 68},
-    {"WeaponTargetDetectorClapper"sv, "property"sv, "业丟丘丈丄下万七三"sv, "private float 业丟丘丈丄下万七三"sv, ""sv, 11, -1},
-    {"WeaponTargetDetectorClapper.业丟丘丈丄下万七三"sv, "accessor"sv, "get"sv, "private get { } //Length: 24"sv, ""sv, 13, -1},
+    {"WeaponTargetDetectorClapper"sv, "field"sv, "丐一丘且丂丑世七丏"sv, "private float 丐一丘且丂丑世七丏; //Field offset: 0x40"sv, ""sv, 8, 64},
+    {"WeaponTargetDetectorClapper"sv, "field"sv, "丈世丈丈丟丂专丈丙"sv, "private bool 丈世丈丈丟丂专丈丙; //Field offset: 0x44"sv, ""sv, 9, 68},
+    {"WeaponTargetDetectorClapper"sv, "property"sv, "万丄丈丕丐下丒下且"sv, "private float 万丄丈丕丐下丒下且"sv, ""sv, 11, -1},
+    {"WeaponTargetDetectorClapper.万丄丈丕丐下丒下且"sv, "accessor"sv, "get"sv, "private get { } //Length: 24"sv, ""sv, 13, -1},
     {"WeaponTargetDetectorClapper"sv, "method"sv, "WeaponTargetDetectorClapper"sv, "public WeaponTargetDetectorClapper() { }"sv, ""sv, 16, -1},
-    {"WeaponTargetDetectorClapper"sv, "method"sv, "丄丆专东丙丗专且丙"sv, "internal virtual void 丄丆专东丙丗专且丙(Transform 下丑丞丛丛丏世丐丆, float 丅丘业丌丐丞丁世不) { }"sv, ""sv, 18, -1},
-    {"WeaponTargetDetectorClapper"sv, "method"sv, "专丙丕丝丁三丁丗丙"sv, "private float 专丙丕丝丁三丁丗丙() { }"sv, ""sv, 20, -1},
+    {"WeaponTargetDetectorClapper"sv, "method"sv, "丏丙万丈万丈上下丗"sv, "internal virtual void 丏丙万丈万丈上下丗(Transform 上世业且丁丝且丆丘, float 且七丄东业丌丑且丄) { }"sv, ""sv, 18, -1},
+    {"WeaponTargetDetectorClapper"sv, "method"sv, "业丞上丈三丁丄且丂"sv, "private float 业丞上丈三丁丄且丂() { }"sv, ""sv, 20, -1},
 }};
 }

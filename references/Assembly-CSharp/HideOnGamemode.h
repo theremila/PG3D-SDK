@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HideOnGamemode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "HideOnGamemode"sv, "internal sealed class HideOnGamemode : PGBehaviour"sv, ""sv, 3, -1},
-    {"HideOnGamemode"sv, "field"sv, "mode"sv, "public 业与东丞七丛万且丝 mode; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"HideOnGamemode"sv, "field"sv, "mode"sv, "public 与丁东一丛丕不丄丞 mode; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"HideOnGamemode"sv, "method"sv, "HideOnGamemode"sv, "public HideOnGamemode() { }"sv, ""sv, 7, -1},
     {"HideOnGamemode"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 9, -1},
 }};

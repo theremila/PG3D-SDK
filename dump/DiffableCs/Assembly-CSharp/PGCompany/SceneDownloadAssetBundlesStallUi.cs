@@ -2,13 +2,13 @@ namespace PGCompany;
 
 internal class SceneDownloadAssetBundlesStallUi : PGBehaviour
 {
-	private const string 三丆丌丕专丄丐丙丆; //Field offset: 0x0
-	private const string 上丟丂丑世丕丒七丐; //Field offset: 0x0
-	private const string 丁丛东七丂下丘丟下; //Field offset: 0x0
-	private const string 丌万不一丆丆丁七且; //Field offset: 0x0
-	private const string 不丅丈不东丙不丐三; //Field offset: 0x0
-	private const string 万东丅丙万丘与下丑; //Field offset: 0x0
-	private const float 万不丁不丟丈丏丙下; //Field offset: 0x0
+	private const string 丕业业丗下丕一丙丐; //Field offset: 0x0
+	private const string 七丄丐上丑世丒与下; //Field offset: 0x0
+	private const string 世业东丐三丕上丞业; //Field offset: 0x0
+	private const string 丘丝丒丂七丂上下丏; //Field offset: 0x0
+	private const string 丟七丏丝丐七丆万东; //Field offset: 0x0
+	private const string 丈丗丐丟丏丟业业丂; //Field offset: 0x0
+	private const float 丞丗不丞丑丄丒上丅; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _container; //Field offset: 0x50
 	[SerializeField]
@@ -19,7 +19,7 @@ internal class SceneDownloadAssetBundlesStallUi : PGBehaviour
 	private UIButton _playWithoutButton; //Field offset: 0x68
 	[SerializeField]
 	private UILabel _playWithoutLabel; //Field offset: 0x70
-	private float 与丝丟丝下丗丞七专; //Field offset: 0x78
+	private float 且丒丕丆七且丐下丘; //Field offset: 0x78
 
 	public SceneDownloadAssetBundlesStallUi() { }
 
@@ -29,12 +29,12 @@ internal class SceneDownloadAssetBundlesStallUi : PGBehaviour
 
 	private void Update() { }
 
-	private void 一丂丌与三上上业不() { }
+	private void 七专丕丝丅下一丟丆() { }
 
-	private void 丄一下丙丆丂专丛丕() { }
+	private void 丆专丗丒下业业丂一() { }
 
-	private void 上丐丐丗丐万下丘世() { }
+	private void 三丁丄东丌丂丆丛下() { }
 
-	private static string 且丁丑七丕世世丝丒(string 丞丝丒万丄上丒丅丑, string 丆与丅丌丂丝丙业丈) { }
+	private static string 世下且丘业不丂丗丆(string 丁丑上丌下专丈一丆, string 世丐丑丂丆专专与丂) { }
 
 }

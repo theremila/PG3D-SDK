@@ -4,9 +4,9 @@
 internal sealed class WavesSurvivedStat : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static int <丒丏专下下丛丁丌世>k__BackingField; //Field offset: 0x0
+	private static int <专一世丕不与丒丏丏>k__BackingField; //Field offset: 0x0
 
-	internal static int 丏与丙东丈丕且丑三
+	internal static int 丙东下一万丑且丆丛
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 53
@@ -19,9 +19,9 @@ internal sealed class WavesSurvivedStat : MonoBehaviour
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal static int 万丗世丑丗丞世业三() { }
+	internal static void 丂丒丘丈业丁丑东万(int 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 世且丟丞下世丙丁丒(int 丞丟丟上七丗不下丐) { }
+	internal static int 下丞丑丂不丅专且丕() { }
 
 }

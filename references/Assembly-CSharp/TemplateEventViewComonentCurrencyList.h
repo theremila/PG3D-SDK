@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"TemplateEventViewComonentCurrencyList"sv, "field"sv, "currencyList"sv, "private ItemListFromInventoryUI currencyList; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
     {"TemplateEventViewComonentCurrencyList"sv, "field"sv, "currencyAnimatedView"sv, "private ItemFromInventoryAnimatedUI currencyAnimatedView; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"TemplateEventViewComonentCurrencyList"sv, "method"sv, "TemplateEventViewComonentCurrencyList"sv, "public TemplateEventViewComonentCurrencyList() { }"sv, ""sv, 10, -1},
-    {"TemplateEventViewComonentCurrencyList"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 12, -1},
+    {"TemplateEventViewComonentCurrencyList"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -30,21 +30,21 @@ internal sealed class ClanWarV2AttackInfoView : PGBehaviour
 	private List<GameObject> state_Competed; //Field offset: 0xB0
 	[SerializeField]
 	private List<GameObject> state_MyClan; //Field offset: 0xB8
-	private 丕丈丕丆与丅丅专丛 与上丂丌丕一丞业业; //Field offset: 0xC0
-	private 丝丈三七丈上一上丂 丑下专与东与丈丈丆; //Field offset: 0xC8
-	internal int 一丆丒丈丐万丝丐丟; //Field offset: 0xD0
+	private 不丆丙上丝丄丐下世 丙一上三业上不丘且; //Field offset: 0xC0
+	private 不专丛丑上不丞上东 丐上丗丞丏丙丗且东; //Field offset: 0xC8
+	internal int 丟丑丙丕下丟丌世丆; //Field offset: 0xD0
 
-	internal bool 七与且丁专一一业丟
+	internal bool 万丂业七一丑与丛丞
 	{
 		internal get { } //Length: 125
 	}
 
-	internal 丕丈丕丆与丅丅专丛 丏丞丁与丑丄丑专丐
+	internal 不专丛丑上不丞上东 不专丛丑上不丞上东
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 丝丈三七丈上一上丂 丝丈三七丈上一上丂
+	internal 不丆丙上丝丄丐下世 丗七丝丝丘丄不业丟
 	{
 		internal get { } //Length: 8
 	}
@@ -57,18 +57,18 @@ internal sealed class ClanWarV2AttackInfoView : PGBehaviour
 
 	public void U_CollectRewar() { }
 
-	internal bool 丁业专七上与七丘上() { }
+	internal 不丆丙上丝丄丐下世 丁丂丛专丈世丒丙丈() { }
 
-	internal void 丂丅丝丟与不丂万且(丝丈三七丈上一上丂 一丘世丑丟专七不一) { }
+	internal 不专丛丑上不丞上东 三三丆丂丅丁丂丒世() { }
 
-	private void 丅丟丝丘丄丗不丞丟(丕丈丕丆与丅丅专丛 不丝万丝与七业丌丒) { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 且丆丐丄丙丟丄且丟(不丆丙上丝丄丐下世 一东与与不丞丞丁丟) { }
 
-	internal 丝丈三七丈上一上丂 专丆丒丕丝丂丙丟丒() { }
+	internal void 世丅专与且万丌丗七(不丆丙上丝丄丐下世 一东与与不丞丞丁丟) { }
 
-	internal void 丙一丈丞上万丑业丝(丕丈丕丆与丅丅专丛 不丝万丝与七业丌丒) { }
+	internal void 业丁丟丆丘丑一万丈(不专丛丑上不丞上东 丁丟丕七丌万丘业丆) { }
 
-	internal 丕丈丕丆与丅丅专丛 丝丒不丙丘丂丒丌且() { }
+	internal bool 丝丟丌丗三一下且且() { }
 
 }

@@ -12,7 +12,7 @@ internal sealed class MailBoxSettingsWindow : PGBehaviour
 	private UIToggle Upcoming; //Field offset: 0x68
 	[SerializeField]
 	private UIToggle Updates; //Field offset: 0x70
-	private Int32[] 丘丐专与不且七不万; //Field offset: 0x78
+	private Int32[] 东丛东一丐丄丙丌丏; //Field offset: 0x78
 
 	public MailBoxSettingsWindow() { }
 
@@ -22,6 +22,6 @@ internal sealed class MailBoxSettingsWindow : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 与丒一三丘丄专丘丏(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丛与丑丕不东丂丞三(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

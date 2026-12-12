@@ -4,8 +4,8 @@ public class ChooseLanguage : MonoBehaviour
 {
 	public UIButton[] languageButtons; //Field offset: 0x20
 	public GameObject[] languageSelectors; //Field offset: 0x28
-	private UIButton 东下丌东业丌丕丒丙; //Field offset: 0x30
-	private int 七丕万业丘丟一丐丙; //Field offset: 0x38
+	private UIButton 丌丐与丙丝丝专丗七; //Field offset: 0x30
+	private int 业丂上上东一不丐丌; //Field offset: 0x38
 
 	public ChooseLanguage() { }
 
@@ -35,8 +35,8 @@ public class ChooseLanguage : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丗与丛丙丞三丞丆上() { }
+	private void 七丆一丏丗业七丌丅(string 上上丝丁一不丛丌东) { }
 
-	private void 丕上三丆丌丐万丒丐(string 丏丑丝丗丈丏丞丏一) { }
+	private void 丝丏丟下不丕丐丐丟() { }
 
 }

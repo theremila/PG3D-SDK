@@ -3,7 +3,7 @@
 public class InnerWeaponPars : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下专与丟丏丑丐三专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丁丒丞丂丟与下丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class InnerWeaponPars : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下专与丟丏丑丐三专(int <>1__state) { }
+		public 与丁丒丞丂丟与下丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,7 +44,7 @@ public class InnerWeaponPars : MonoBehaviour
 
 	}
 
-	internal WeaponSounds 世世丈下丆丟丆业下; //Field offset: 0x20
+	internal WeaponSounds 丙一下丒丗万一三丐; //Field offset: 0x20
 	public GameObject animationObject; //Field offset: 0x28
 	[Header("For shop shooting scaling fix")]
 	public Transform[] bonesRoot; //Field offset: 0x30
@@ -88,7 +88,7 @@ public class InnerWeaponPars : MonoBehaviour
 	[Header("Trail effect")]
 	public bool trailShowEffect; //Field offset: 0x140
 	public bool trailShowEffectInShop; //Field offset: 0x141
-	private float 丄丄不丐世丙丅丅三; //Field offset: 0x144
+	private float 丄丕丞丞业丅丈丂不; //Field offset: 0x144
 	[Header("Fade idle effect")]
 	[SerializeField]
 	private bool isFade; //Field offset: 0x148
@@ -107,9 +107,9 @@ public class InnerWeaponPars : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 丏专与丒上七七丑丂(Material[] 丟丗丐不上丝丅丂万, bool 丅且丕丌世丒丈世丛 = false) { }
+	internal void 三丆丙丝丘丒下三丕(Material[] 丑不上丗丂丙世不丏, bool 业丏丆丐丑万丘专七 = false) { }
 
-	[IteratorStateMachine(typeof(下专与丟丏丑丐三专))]
-	private IEnumerator 专丈且丅且业丕下丛(float 丐丅万丄丘丕且丁丒, float 上丆丗丙丐丘丅丄丈) { }
+	[IteratorStateMachine(typeof(与丁丒丞丂丟与下丄))]
+	private IEnumerator 世下丏且专上下世世(float 业东东与一上业丐一, float 丆丒丂上丌万丟丗丗) { }
 
 }

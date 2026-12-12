@@ -7,73 +7,73 @@ internal sealed class ConnectScenePanelModeInfo : MonoBehaviour
 	[SerializeField]
 	private Transform popupHolder; //Field offset: 0x28
 
-	private string 万丈丕七丑与丒七丝
+	private string 万万丌丁丐上丟与世
 	{
 		private get { } //Length: 44
 	}
 
-	private string 丈丞丑丘业丙不下丗
+	private string 三丁丗丝下丞丂丈且
 	{
 		private get { } //Length: 44
 	}
 
-	private string 上丌与丆东丗丘丆万
+	private string 三且上丑世丁世丄丏
 	{
 		private get { } //Length: 44
 	}
 
-	private string 丌丌丗丗丒丞丌上丅
+	private string 丑下不丙丛丞丞丄不
 	{
 		private get { } //Length: 44
 	}
 
-	private string 丒丑丏东丌且丅且丈
+	private string 且业丆丏丟丌丄丗业
 	{
 		private get { } //Length: 44
 	}
 
-	private string 世丌万东丄与丁三丑
+	private string 丙丘丅下三且丆丙丅
 	{
 		private get { } //Length: 44
 	}
 
-	private string 丛丛丝丌上七丗上丙
+	private string 东丟丅丕丑丑丑丒丅
 	{
 		private get { } //Length: 44
 	}
 
 	public ConnectScenePanelModeInfo() { }
 
-	private string 丂丏丞丁丅丙丑丙三() { }
+	private string 一七一丐丂丐丞且丘() { }
 
-	private string 丂东世三世丞丞丂丘() { }
+	internal void 丄丛世丙丂东丌丟丕(下丕丈与丅且东丄丟 丗一专丁不丘下丞东) { }
 
-	private string 七丄丂与世丙丛丆丕() { }
+	internal void 丄丞丕丛七丐丏丁七(三丅丈业丁专丟丟丄 丞东三丈丏不与丟丛) { }
 
-	private string 七世丙丏三丄下与丕() { }
+	internal void 丅丞丏丛东与丅一业(与丁东一丛丕不丄丞 丝丄丈丒丏与与丈丌) { }
 
-	private void 丄万丄上丆丑东丒丕(GMHModeInfoHint 业丈一丈丆丘丆一且) { }
+	private string 上丈东万丅三万丟丟() { }
 
-	internal void 丅丝丗丝与一万丝上(业与东丞七丛万且丝 丘一丑丙丙丗一一丙) { }
+	private string 上丕上丕丙万丂不丌() { }
 
-	internal void 万丈丐东丑丌业丘丐(不丕丏丞世七东丁丘 东丂三丑不东一丛丙) { }
+	internal void 丐丈东丗丆下不专一(丒下一世丗丕与丅万 丐且丈丑丏丌专丂不) { }
 
-	internal void 丈丏丁丆丏下丝丝丟(上一七丟且丗丟世丗 丛丄丏丛丟丐不丞丐) { }
+	private void 丐丑丘丄丛一与丐丁(GMHModeInfoHint 丗一丙丄万世丆且业) { }
 
-	private GMHModeInfoHint 下丘丌上丙且下丂丙() { }
+	internal void 丒且丕丒丑丁专丘三(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }
 
-	private string 不丒丞丝丕丛丄丟专() { }
+	internal void 丒丙万与且万下丑丙(下丕丈与丅且东丄丟 丗一专丁不丘下丞东) { }
 
-	internal void 与丛与丟世丌专不丐(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }
+	private string 丗世一丏三东且丞丄() { }
 
-	private string 丑七丌东专业丞一丏() { }
+	private string 且万丁专东七东一且() { }
 
-	internal void 丕丗三丝万丈与世下(上一七丟且丗丟世丗 丛丄丏丛丟丐不丞丐) { }
+	private string 世丙丒丈丈丕与丁且() { }
 
-	private string 丕丟一丅三丗丗丘丛() { }
+	internal void 业丌上丛三丁一丑丄(Nullable<Vector3> 世丕丆丐丌不与丕丞) { }
 
-	internal void 丝下丘下丅东且丆丌(且丟不丝丐业东丘不 丝丁业丂与丏丅丙丝) { }
+	private GMHModeInfoHint 业丙丙丏丐万丛丙丁() { }
 
-	internal void 丞丛丏世丂丘一不专(Nullable<Vector3> 丒丂丅与与丂世丁丞) { }
+	private string 丞三丁丝专业丟丈丆() { }
 
 }

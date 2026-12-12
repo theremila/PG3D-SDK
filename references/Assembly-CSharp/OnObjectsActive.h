@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/OnObjectsActive.cs"s
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "OnObjectsActive"sv, "public class OnObjectsActive : MonoBehaviour"sv, ""sv, 3, -1},
     {"OnObjectsActive"sv, "field"sv, "objects"sv, "public GameObject[] objects; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"OnObjectsActive"sv, "field"sv, "丁万丅七丟上丗丕丄"sv, "private int 丁万丅七丟上丗丕丄; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"OnObjectsActive"sv, "field"sv, "万丟丅丟丏业下丘丕"sv, "private int 万丟丅丟丏业下丘丕; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"OnObjectsActive"sv, "field"sv, "objectToEnable"sv, "public MonoBehaviour objectToEnable; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"OnObjectsActive"sv, "method"sv, "OnObjectsActive"sv, "public OnObjectsActive() { }"sv, ""sv, 9, -1},
     {"OnObjectsActive"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},

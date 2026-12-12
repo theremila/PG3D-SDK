@@ -1,9 +1,9 @@
 namespace Rilisoft;
 
-public class CraftScrollItemView : MonoBehaviour, 丄七丟且丕与丅专世
+public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
 {
 	[CompilerGenerated]
-	private sealed class 上七丛东不丂丗七丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐七万万与丗丅七丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class CraftScrollItemView : MonoBehaviour, 丄七丟且丕与丅专世
 		}
 
 		[DebuggerHidden]
-		public 上七丛东不丂丗七丙(int <>1__state) { }
+		public 丐七万万与丗丅七丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,11 +41,11 @@ public class CraftScrollItemView : MonoBehaviour, 丄七丟且丕与丅专世
 
 	}
 
-	private bool 丄专丏下丄且万丘下; //Field offset: 0x20
+	private bool 丂丘上丞东丐上丙不; //Field offset: 0x20
 	[SerializeField]
-	[七世与丄专丌丁七东]
-	private 上丝与丘丅丕丄丝一 _item; //Field offset: 0x28
-	private UIWidget 且不丂万丕一丌丐丕; //Field offset: 0x30
+	[丐丂丅东东丂丂丄丆]
+	private 丁下丝丕丞丈不丘与 _item; //Field offset: 0x28
+	private UIWidget 丛且丞七丈丑七东业; //Field offset: 0x30
 	[SerializeField]
 	private UILabel _labelName; //Field offset: 0x38
 	[SerializeField]
@@ -91,29 +91,16 @@ public class CraftScrollItemView : MonoBehaviour, 丄七丟且丕与丅专世
 	[SerializeField]
 	private UILabel _itemsCountLabel; //Field offset: 0xE0
 	[CompilerGenerated]
-	private bool <上丗专丘一丒丙不丘>k__BackingField; //Field offset: 0xE8
+	private bool <丘与丈丈丁丂丟丐丝>k__BackingField; //Field offset: 0xE8
 	[CompilerGenerated]
-	private bool <丒丁丈丁丈丁丒下丒>k__BackingField; //Field offset: 0xE9
+	private bool <丌丗丒丝专丗丟丂丄>k__BackingField; //Field offset: 0xE9
 
-	public override bool 一与丏丄丕丆丂丛且
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	private UIWidget 丂丛丛七丈丌丕业丐
-	{
-		private get { } //Length: 141
-	}
-
-	public override 上丝与丘丅丕丄丝一 上丝与丘丅丕丄丝一
+	public override 丁下丝丕丞丈不丘与 丁下丝丕丞丈不丘与
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool 丒专专业世业丅与丄
+	public override bool 丆与且与丌丕专丐丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -121,9 +108,22 @@ public class CraftScrollItemView : MonoBehaviour, 丄七丟且丕与丅专世
 		 set { } //Length: 7
 	}
 
-	private UIBasicSprite 世丟东丗三丐丄三丛
+	public override bool 丈丈上丟丁与一与丙
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 7
+	}
+
+	private UIBasicSprite 丌丕丅丄且丙下且一
 	{
 		private get { } //Length: 107
+	}
+
+	private UIWidget 丟丒下业且丐上丌丂
+	{
+		private get { } //Length: 141
 	}
 
 	public CraftScrollItemView() { }
@@ -134,7 +134,7 @@ public class CraftScrollItemView : MonoBehaviour, 丄七丟且丕与丅专世
 	[CompilerGenerated]
 	public override bool get_IsSelected() { }
 
-	public override 上丝与丘丅丕丄丝一 get_LobbyItem() { }
+	public override 丁下丝丕丞丈不丘与 get_LobbyItem() { }
 
 	public override void Hide() { }
 
@@ -149,32 +149,32 @@ public class CraftScrollItemView : MonoBehaviour, 丄七丟且丕与丅专世
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void set_IsCrafting(bool 丞丟丟上七丗不下丐) { }
+	public override void set_IsCrafting(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public override void set_IsSelected(bool 丞丟丟上七丗不下丐) { }
+	public override void set_IsSelected(bool 丞丟丙丅下万丒丙七) { }
 
-	public override void Setup(Transform 世丆七丆丐丝丗七丁, 上丝与丘丅丕丄丝一 世丅丐丆丘业丂丒丂) { }
+	public override void Setup(Transform 下丑丆丘专丙丌与丆, 丁下丝丕丞丈不丘与 万丙且丕丑丛丕下下) { }
 
 	public override void UpdateView() { }
 
-	[IteratorStateMachine(typeof(上七丛东不丂丗七丙))]
-	private IEnumerator 丂丝下丐丕丆丌不业() { }
+	private void 丂丅丐专下东东东丌() { }
 
-	private void 万一丆丆上丄丘专东() { }
+	private void 丄丐与一丑不丟丟万() { }
 
-	private UIBasicSprite 上丁丝三丗且三下上() { }
+	[IteratorStateMachine(typeof(丐七万万与丗丅七丝))]
+	private IEnumerator 下丐东下不丅丛丁世() { }
 
-	private void 上丗丈上丒丐丙丕上() { }
+	private UIWidget 丌丘丞七专丌东世丅() { }
 
-	private void 丒专丆丕丆丝丛三丅() { }
+	private UIBasicSprite 丑丁丒专且丐丐三专() { }
 
-	private UIWidget 业丒一业丙丅丆丙一() { }
+	private void 且丛丐上丄且丄不丂() { }
 
-	private void 业丗丘丙且三七上丂() { }
+	private void 业一丒丗万丘丑丅且() { }
 
-	private void 业丕上丒不丝下万丙() { }
+	private void 丛万世丘丝丕丛丕丆() { }
 
-	private void 业业丟七丟丒上万不() { }
+	private void 东丗丈不一不丁下丒() { }
 
 }

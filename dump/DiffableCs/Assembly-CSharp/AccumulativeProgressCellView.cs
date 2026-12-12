@@ -3,21 +3,21 @@
 internal sealed class AccumulativeProgressCellView : BaseProgressCellView
 {
 	[CompilerGenerated]
-	private sealed class 下丁丏丐丝丟丌丄一
+	private sealed class 三丏东丕丒丐东丞丘
 	{
 		public bool showCounter; //Field offset: 0x10
 
-		public 下丁丏丐丝丟丌丄一() { }
+		public 三丏东丕丒丐东丞丘() { }
 
-		internal void 丒丘丒业丌世丄万丏(UILabel label) { }
+		internal void 丆与丈世丅三下万丘(UILabel label) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<AccumulativeProgressCellView> 世丗一丝丕丘丈不丗; //Field offset: 0x0
-	private const string 丛万专业丏丅丈丆丕; //Field offset: 0x0
+	private static Action<AccumulativeProgressCellView> 丘业丕丅业世丆丌丁; //Field offset: 0x0
+	private const string 丞丕丈丒丆丟丕一丈; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<AccumulativeProgressCellView> 三东丘业七一丞世丙; //Field offset: 0x8
+	private static Action<AccumulativeProgressCellView> 且三丈丝丆世丙丄丕; //Field offset: 0x8
 	[SerializeField]
 	protected List<InventoryItemView> itemViews; //Field offset: 0x88
 	[SerializeField]
@@ -92,17 +92,17 @@ internal sealed class AccumulativeProgressCellView : BaseProgressCellView
 	private List<UILabel> tailNumberLabels; //Field offset: 0x198
 	[SerializeField]
 	private List<GameObject> enableIfTailRepeat; //Field offset: 0x1A0
-	private UILabel[] 与丄专丝丑丝丒丐丄; //Field offset: 0x1A8
-	private string 七丑丆七世丙丛不丗; //Field offset: 0x1B0
-	internal float 万一不上丆丂丂丂丒; //Field offset: 0x1B8
-	private int 上业丆三下丙专丈丁; //Field offset: 0x1BC
-	private int 丒丅专丞丌丄下上专; //Field offset: 0x1C0
-	private 丂七丙丟丛东丄丑丑 丛丛丐不丁下丏业下; //Field offset: 0x1C8
-	private int 丌上下丞业七丞上丐; //Field offset: 0x208
-	private AccumulativeProgressView 东丗不丏丟一丅三世; //Field offset: 0x210
-	private 丒丅专丘丄万丙三与 与万丗丟丝业专一不; //Field offset: 0x218
+	private UILabel[] 万丂丈专丅丂上三万; //Field offset: 0x1A8
+	private string 丁丘下丛丗丅丝丙丂; //Field offset: 0x1B0
+	internal float 丗业下七丄丂丅丗且; //Field offset: 0x1B8
+	private int 丏下不丙丛丆丛世一; //Field offset: 0x1BC
+	private int 且丌丘丄丛丄丑下丟; //Field offset: 0x1C0
+	private 上丕丂业丈丐七丆上 下且丕丆万丈世丐七; //Field offset: 0x1C8
+	private int 不丁上丐丑丑丘专上; //Field offset: 0x208
+	private AccumulativeProgressView 丌且丆丈丕丒丅下丆; //Field offset: 0x210
+	private 丘七下且下丅丟业上 上丏丏丏丏不丄丅七; //Field offset: 0x218
 
-	internal static event Action<AccumulativeProgressCellView> 三东丘业七一丞世丙
+	internal static event Action<AccumulativeProgressCellView> 且三丈丝丆世丙丄丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -110,7 +110,7 @@ internal sealed class AccumulativeProgressCellView : BaseProgressCellView
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<AccumulativeProgressCellView> 世丗一丝丕丘丈不丗
+	internal static event Action<AccumulativeProgressCellView> 丘业丕丅业世丆丌丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -118,29 +118,29 @@ internal sealed class AccumulativeProgressCellView : BaseProgressCellView
 		internal remove { } //Length: 215
 	}
 
-	internal AccumulativeProgressView 丅丁丆下万下丈丛丁
-	{
-		internal get { } //Length: 8
-	}
-
-	internal 丒丅专丘丄万丙三与 丈上上丗不丝丟丙丅
-	{
-		internal get { } //Length: 8
-	}
-
-	private bool 丌丂与丁业专万丞丏
-	{
-		private get { } //Length: 82
-	}
-
-	private bool 丑上丁丛七丕丈专丅
+	private bool 一与业一丘丕丝丝丙
 	{
 		private get { } //Length: 131
 	}
 
-	private bool 丙下一丑丐业专丘丒
+	internal 丘七下且下丅丟业上 万丟下与且专丅一丕
+	{
+		internal get { } //Length: 8
+	}
+
+	private bool 丑丂丌下丘丌丟专丞
 	{
 		private get { } //Length: 213
+	}
+
+	internal AccumulativeProgressView 丝不丕万业不世万万
+	{
+		internal get { } //Length: 8
+	}
+
+	private bool 丝丏丄丌丗不丏丞上
+	{
+		private get { } //Length: 82
 	}
 
 	public AccumulativeProgressCellView() { }
@@ -155,55 +155,55 @@ internal sealed class AccumulativeProgressCellView : BaseProgressCellView
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 丁一丁东丈丑丘丒三(Action<AccumulativeProgressCellView> 丞丟丟上七丗不下丐) { }
+	internal void 一丙丗万不与丑上不(int 专丝丐丛丁三不七专, int 丗丟三专东丙丗世丕, bool 下丄专丅上丂丑丄不) { }
+
+	internal 丘七下且下丅丟业上 丁丙丒丅三丏丏专丝() { }
+
+	private void 丂不三不丗丘丂三丝() { }
+
+	private bool 丂丛丁东七丌东上丘() { }
 
 	[CompilerGenerated]
-	internal static void 丄丙专东丞东丙万不(Action<AccumulativeProgressCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 丄丗东丟丟且丞三丙(Action<AccumulativeProgressCellView> 丞丟丙丅下万丒丙七) { }
 
-	internal void 丅丄丏丙丄下丑丙与(int 东丆丂丄丟丟上丁丁, int 东世下丟七下丟业丏, bool 丛丌丏七丙世丑丒丑) { }
-
-	private bool 丅丈丏与七上丂丞不() { }
+	private void 万东丟与丘专万一丙() { }
 
 	[CompilerGenerated]
-	private void 丅业丗且丈业下世且(InventoryItemView 丈丞丗丞丞丂世丆丒) { }
+	internal static void 丈丕下世丑丂三业不(Action<AccumulativeProgressCellView> 丞丟丙丅下万丒丙七) { }
 
-	private void 丅丟丝丘丄丗不丞丟(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, 丏丄上丑丆丏丝丘业 上东丄世丂丁七丈丝) { }
+	internal int 上上业业丁丆丂三世() { }
 
-	internal bool 万丈专万丏丂三丈业() { }
+	internal AccumulativeProgressView 丌下丂丑丏丛丅世丁() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
-
-	[CompilerGenerated]
-	internal static void 三东丆丆一丟丅丛与(Action<AccumulativeProgressCellView> 丞丟丟上七丗不下丐) { }
-
-	internal AccumulativeProgressView 丌丐一丕丗丘丞丈丞() { }
-
-	internal bool 与丈丈七下不七下丟() { }
+	private bool 丏丈丂下一丕丟一丈() { }
 
 	[CompilerGenerated]
-	internal static void 与下丅东丘丛一丅丏(Action<AccumulativeProgressCellView> 丞丟丟上七丗不下丐) { }
+	private void 丏丗丁一七丙丕丄丈(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
 
-	private bool 丏丛丕一业下丂丁丌() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	private bool 丑丅业万且丟东丗七() { }
+	private bool 丒与丞万丟丒丂七丆() { }
 
-	private bool 专且丏丏丞丏专上丗() { }
+	private bool 丗下且丝丒丁业世丙() { }
 
-	internal int 世业一丞下丅下丝丝() { }
+	private void 且丆丐丄丙丟丄且丟(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝) { }
+	internal bool 世丁且万丌上丕丄业() { }
 
-	private bool 丙下丆世丈丞丟七丞() { }
+	internal virtual void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }
 
-	private void 丙专三丂万丁下丏与() { }
+	private bool 世三不丐丈丑丞三丛() { }
 
-	private int 业一丑七专丘东丁丁() { }
+	[CompilerGenerated]
+	internal static void 丘一丈七且上丘不丟(Action<AccumulativeProgressCellView> 丞丟丙丅下万丒丙七) { }
 
-	private bool 丝丈丘且丟丂丒丂七() { }
+	private bool 丘丄与与丘丟丂丒且() { }
 
-	private void 丟一丂丌下丑专丂业() { }
+	internal bool 东世丒丐丛丏与不丅() { }
 
-	internal 丒丅专丘丄万丙三与 丟世丐与七万丑下丑() { }
+	[CompilerGenerated]
+	internal static void 东丟丕丙丆不丒专丐(Action<AccumulativeProgressCellView> 丞丟丙丅下万丒丙七) { }
+
+	private int 丟东丅下业上三丞丈() { }
 
 }

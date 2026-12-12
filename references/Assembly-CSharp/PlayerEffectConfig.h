@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PlayerEffectConfig.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 273"sv, ""sv, 13, -1},
     {"PlayerEffectConfig"sv, "method"sv, "PlayerEffectConfig"sv, "public PlayerEffectConfig() { }"sv, ""sv, 16, -1},
     {"PlayerEffectConfig"sv, "method"sv, "get_Instance"sv, "internal static PlayerEffectConfig get_Instance() { }"sv, ""sv, 18, -1},
-    {"PlayerEffectConfig"sv, "method"sv, "东不丞东丂不丄不丕"sv, "private void 东不丞东丂不丄不丕() { }"sv, ""sv, 20, -1},
+    {"PlayerEffectConfig"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 20, -1},
 }};
 }

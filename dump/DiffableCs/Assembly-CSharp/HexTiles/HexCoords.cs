@@ -5,28 +5,28 @@ public class HexCoords
 	public int Q; //Field offset: 0x10
 	public int R; //Field offset: 0x14
 
-	public HexCoords(int 丗丕丕丞丂丝丆丐丂, int 丂丞丈丁业丐下三丕) { }
+	public HexCoords(int 丏丑丛丙且丝下丂丟, int 丌不丈丑七丁丘三丅) { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 	public virtual int GetHashCode() { }
 
 	public virtual string ToString() { }
 
-	public bool 丅丏丕丗丘七丒丞下(HexCoords 丛一丑三一下丌世与, HexCoords 丆丅专一丑世丕丞丟) { }
+	public int 丂丐丟丘丗丆丗丗丅(HexCoords 丙丁不下下丅东丄三) { }
 
-	public Vector2 上丝世丆三下丒丑丁() { }
+	public HexCoords[] 上丂专与丝丑东丘丒(int 丌丈丈丑丗三且三丂) { }
 
-	public HexCoords[] 丏丄丑不与一丙且丕(int 与七七丁丛东东丆丞) { }
+	public Vector2 丐丂丆丛专一丁丙丈() { }
 
-	public static HexCoords 丑丛丄丑东丟丂丗一(HexCoords 丛一丑三一下丌世与, HexCoords 丆丅专一丑世丕丞丟) { }
+	public bool 丑专丏世丝万七丒七(HexCoords 专丈且七世丐不三丕, HexCoords 丂业上丁七丆丐七且) { }
 
-	public static bool 专丛丌专丁丙丟世丙(HexCoords 丛一丑三一下丌世与, HexCoords 丆丅专一丑世丕丞丟) { }
+	public static bool 且东专丈丐万上与丛(HexCoords 专丈且七世丐不三丕, HexCoords 丂业上丁七丆丐七且) { }
 
-	public static HexCoords 世丅丘下上丘丞世万(HexCoords 丛一丑三一下丌世与, HexCoords 丆丅专一丑世丕丞丟) { }
+	public static HexCoords 世丅东世丑丈专丂专(HexCoords 专丈且七世丐不三丕, HexCoords 丂业上丁七丆丐七且) { }
 
-	public static bool 丙七东业丕一丙世世(HexCoords 丛一丑三一下丌世与, HexCoords 丆丅专一丑世丕丞丟) { }
+	public static HexCoords 丙丞丒丝不七丅丒专(HexCoords 专丈且七世丐不三丕, HexCoords 丂业上丁七丆丐七且) { }
 
-	public int 东与丒丕丞丈专业丏(HexCoords 东丙丘丘万七且专丗) { }
+	public static bool 丝丛东丅业丁上丏三(HexCoords 专丈且七世丐不三丕, HexCoords 丂业上丁七丆丐七且) { }
 
 }

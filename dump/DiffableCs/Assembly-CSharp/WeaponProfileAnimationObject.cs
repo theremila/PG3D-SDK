@@ -3,13 +3,13 @@
 public class WeaponProfileAnimationObject : ScriptableObject
 {
 	[CompilerGenerated]
-	private sealed class 丙万丒不丞丁丁丛丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丅丈丆丌不丁万丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string path; //Field offset: 0x20
 		public Action<AnimationClip> onLoaded; //Field offset: 0x28
-		private IEnumerator<专丒丂丝业丅丐丝丟> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -24,7 +24,7 @@ public class WeaponProfileAnimationObject : ScriptableObject
 		}
 
 		[DebuggerHidden]
-		public 丙万丒不丞丁丁丛丞(int <>1__state) { }
+		public 七丅丈丆丌不丁万丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,11 +46,11 @@ public class WeaponProfileAnimationObject : ScriptableObject
 
 	public WeaponProfileAnimationObject() { }
 
-	[IteratorStateMachine(typeof(丙万丒不丞丁丁丛丞))]
-	private static IEnumerator 丑丕七丐一不丆上丂(string 丄上业丆丑七且丞不, Action<AnimationClip> 上丂丛丏丒丐丂七业) { }
+	[IteratorStateMachine(typeof(七丅丈丆丌不丁万丝))]
+	private static IEnumerator 丒丏丞丐丁业下丁一(string 丟丆丙丁丗上丄东丆, Action<AnimationClip> 丑丝东与丗丈丈丄丞) { }
 
-	internal static AnimationClip 丘东世丙丏丅丐与丄(string 丄上业丆丑七且丞不) { }
+	internal static void 丛丅丕丆且且丈丄业(string 丟丆丙丁丗上丄东丆, Action<AnimationClip> 丑丝东与丗丈丈丄丞) { }
 
-	internal static void 丟丄上丝世丅且丌丅(string 丄上业丆丑七且丞不, Action<AnimationClip> 上丂丛丏丒丐丂七业) { }
+	internal static AnimationClip 丞丕丁丂不世丙丑丞(string 丟丆丙丁丗上丄东丆) { }
 
 }

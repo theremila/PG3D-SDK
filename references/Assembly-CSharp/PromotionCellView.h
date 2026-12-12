@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PromotionCellView"sv, "field"sv, "replacmentItemView"sv, "private InventoryItemView replacmentItemView; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PromotionCellView"sv, "field"sv, "locked"sv, "private GameObject locked; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PromotionCellView"sv, "field"sv, "selectionPanel"sv, "private GameObject selectionPanel; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"PromotionCellView"sv, "field"sv, "业三丁丘七丒专丘专"sv, "private 丟丛丐丂与业丈丘下 业三丁丘七丒专丘专; //Field offset: 0x70"sv, ""sv, 13, 112},
-    {"PromotionCellView"sv, "property"sv, "丗专丕世七丞丘丙丐"sv, "internal 丟丛丐丂与业丈丘下 丗专丕世七丞丘丙丐"sv, ""sv, 15, -1},
-    {"PromotionCellView.丗专丕世七丞丘丙丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 17, -1},
+    {"PromotionCellView"sv, "field"sv, "业丙七丙丌丝丐七世"sv, "private 丆丞丟上丌丞七丂丘 业丙七丙丌丝丐七世; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"PromotionCellView"sv, "property"sv, "丘丞丞丐万丙东丅丙"sv, "internal 丆丞丟上丌丞七丂丘 丘丞丞丐万丙东丅丙"sv, ""sv, 15, -1},
+    {"PromotionCellView.丘丞丞丐万丙东丅丙"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 17, -1},
     {"PromotionCellView"sv, "method"sv, "PromotionCellView"sv, "public PromotionCellView() { }"sv, ""sv, 20, -1},
-    {"PromotionCellView"sv, "method"sv, "万丕业三丂东七丂丑"sv, "internal 丟丛丐丂与业丈丘下 万丕业三丂东七丂丑() { }"sv, ""sv, 22, -1},
-    {"PromotionCellView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丟丛丐丂与业丈丘下 丐下丝丁丁丏丆万丁) { }"sv, ""sv, 24, -1},
+    {"PromotionCellView"sv, "method"sv, "丑丐丙丙一丟丌丁专"sv, "internal 丆丞丟上丌丞七丂丘 丑丐丙丙一丟丌丁专() { }"sv, ""sv, 22, -1},
+    {"PromotionCellView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丆丞丟上丌丞七丂丘 丗丞丏与万业丘专业) { }"sv, ""sv, 24, -1},
 }};
 }

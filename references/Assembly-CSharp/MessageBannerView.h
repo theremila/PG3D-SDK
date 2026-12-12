@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"MessageBannerView"sv, "field"sv, "messageBannerLabel"sv, "private UILabel messageBannerLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"MessageBannerView"sv, "field"sv, "messageBanner"sv, "private SimpleBunner messageBanner; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"MessageBannerView"sv, "method"sv, "MessageBannerView"sv, "public MessageBannerView() { }"sv, ""sv, 10, -1},
-    {"MessageBannerView"sv, "method"sv, "丆丑丒丄丐下丏一七"sv, "internal void 丆丑丒丄丐下丏一七(string 三上上丒东丘丝一丅) { }"sv, ""sv, 12, -1},
+    {"MessageBannerView"sv, "method"sv, "丄丐东一下丄丈丞东"sv, "internal void 丄丐东一下丄丈丞东(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 12, -1},
 }};
 }

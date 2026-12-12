@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventFakeDropView.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventFakeDropView"sv, "public class GameEventFakeDropView : GameEventItemScrollRewardGui"sv, ""sv, 3, -1},
-    {"Rilisoft.GameEventFakeDropView"sv, "field"sv, "丞丌丙丞丏丞丘三世"sv, "private float 丞丌丙丞丏丞丘三世; //Field offset: 0xA8"sv, ""sv, 5, 168},
+    {"Rilisoft.GameEventFakeDropView"sv, "field"sv, "丂东世丕且一丞丁丈"sv, "private float 丂东世丕且一丞丁丈; //Field offset: 0xA8"sv, ""sv, 5, 168},
     {"Rilisoft.GameEventFakeDropView"sv, "field"sv, "AutoHideDelay"sv, "public float AutoHideDelay; //Field offset: 0xAC"sv, ""sv, 6, 172},
     {"Rilisoft.GameEventFakeDropView"sv, "method"sv, "GameEventFakeDropView"sv, "public GameEventFakeDropView() { }"sv, ""sv, 8, -1},
-    {"Rilisoft.GameEventFakeDropView"sv, "method"sv, "Show"sv, "public void Show(GameEventItemData 世丅丐丆丘业丂丒丂) { }"sv, ""sv, 10, -1},
+    {"Rilisoft.GameEventFakeDropView"sv, "method"sv, "Show"sv, "public void Show(GameEventItemData 万丙且丕丑丛丕下下) { }"sv, ""sv, 10, -1},
     {"Rilisoft.GameEventFakeDropView"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
 }};
 }

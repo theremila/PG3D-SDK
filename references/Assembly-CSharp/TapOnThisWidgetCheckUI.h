@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TapOnThisWidgetCheck
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TapOnThisWidgetCheckUI"sv, "internal sealed class TapOnThisWidgetCheckUI : PGBehaviour"sv, ""sv, 3, -1},
     {"TapOnThisWidgetCheckUI"sv, "field"sv, "widget"sv, "private UIWidget widget; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TapOnThisWidgetCheckUI"sv, "field"sv, "丗丅丒丑业丝且不丁"sv, "private Vector4 丗丅丒丑业丝且不丁; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TapOnThisWidgetCheckUI"sv, "field"sv, "东专下丏丈丈东丆丌"sv, "private bool 东专下丏丈丈东丆丌; //Field offset: 0x68"sv, ""sv, 8, 104},
-    {"TapOnThisWidgetCheckUI"sv, "field"sv, "且万东七万业三丗丞"sv, "private Vector3 且万东七万业三丗丞; //Field offset: 0x6C"sv, ""sv, 9, 108},
-    {"TapOnThisWidgetCheckUI"sv, "property"sv, "下丙万且世与丞丈七"sv, "private Vector4 下丙万且世与丞丈七"sv, ""sv, 11, -1},
-    {"TapOnThisWidgetCheckUI.下丙万且世与丞丈七"sv, "accessor"sv, "get"sv, "private get { } //Length: 557"sv, ""sv, 13, -1},
+    {"TapOnThisWidgetCheckUI"sv, "field"sv, "丌万丈丙七上业丟丕"sv, "private Vector4 丌万丈丙七上业丟丕; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TapOnThisWidgetCheckUI"sv, "field"sv, "东世丆丄丘丟万丙丞"sv, "private bool 东世丆丄丘丟万丙丞; //Field offset: 0x68"sv, ""sv, 8, 104},
+    {"TapOnThisWidgetCheckUI"sv, "field"sv, "丐丈七丈丑与丌世丌"sv, "private Vector3 丐丈七丈丑与丌世丌; //Field offset: 0x6C"sv, ""sv, 9, 108},
+    {"TapOnThisWidgetCheckUI"sv, "property"sv, "丈丐一丂一与丂上丗"sv, "private Vector4 丈丐一丂一与丂上丗"sv, ""sv, 11, -1},
+    {"TapOnThisWidgetCheckUI.丈丐一丂一与丂上丗"sv, "accessor"sv, "get"sv, "private get { } //Length: 557"sv, ""sv, 13, -1},
     {"TapOnThisWidgetCheckUI"sv, "method"sv, "TapOnThisWidgetCheckUI"sv, "public TapOnThisWidgetCheckUI() { }"sv, ""sv, 16, -1},
-    {"TapOnThisWidgetCheckUI"sv, "method"sv, "丆一万丈万不丞丐丁"sv, "private Vector4 丆一万丈万不丞丐丁() { }"sv, ""sv, 18, -1},
-    {"TapOnThisWidgetCheckUI"sv, "method"sv, "东万丌且且丕且七丅"sv, "internal bool 东万丌且且丕且七丅(Vector3 上下上三丞丞七丁一) { }"sv, ""sv, 20, -1},
+    {"TapOnThisWidgetCheckUI"sv, "method"sv, "丞丏丒丆丒专丑丟丏"sv, "internal bool 丞丏丒丆丒专丑丟丏(Vector3 丑丅丝丈丝丛万丕业) { }"sv, ""sv, 18, -1},
+    {"TapOnThisWidgetCheckUI"sv, "method"sv, "丟东且与丂丄东三专"sv, "private Vector4 丟东且与丂丄东三专() { }"sv, ""sv, 20, -1},
 }};
 }

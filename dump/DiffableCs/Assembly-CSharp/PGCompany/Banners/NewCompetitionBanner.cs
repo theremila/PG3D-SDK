@@ -12,12 +12,12 @@ public sealed class NewCompetitionBanner : BannerWindow
 
 		public <>c() { }
 
-		internal void 下上下丆一丅三丁三(FrameResizer x) { }
+		internal void 且下专专丏一丛业丞(FrameResizer x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static bool <丕丑丆与丒一丛丐丏>k__BackingField; //Field offset: 0x0
+	private static bool <且且不丝且三丂丑丙>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _migrationSlide; //Field offset: 0x1A0
 	[SerializeField]
@@ -30,19 +30,19 @@ public sealed class NewCompetitionBanner : BannerWindow
 	private List<InventoryItemView> _itemViews; //Field offset: 0x1C0
 	[SerializeField]
 	private FrameResizer[] _frameResizers; //Field offset: 0x1C8
-	private Nullable<Boolean> 丗丐丑丕丁三丂丛丕; //Field offset: 0x1D0
+	private Nullable<Boolean> 不丛一七丛上七丅丄; //Field offset: 0x1D0
 
-	internal static bool 丂专丘丐一丑且丛丂
+	internal static bool 丆不丕丄七丕专下丗
+	{
+		internal get { } //Length: 446
+	}
+
+	internal static bool 上丂业丂且世丘上七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 59
-	}
-
-	internal static bool 丅且丝丆丈与丘东下
-	{
-		internal get { } //Length: 446
 	}
 
 	public NewCompetitionBanner() { }
@@ -53,28 +53,28 @@ public sealed class NewCompetitionBanner : BannerWindow
 
 	public void U_Claim() { }
 
-	private void 丅丛丕丆一且丘与丘(丆丞且东丅专业丝不 丐丄丗丑丗丁丆万丁) { }
+	[CompilerGenerated]
+	internal static bool 丁一上七世丑丒下丌() { }
 
-	private void 丈三丘丒丙丅丛丂丏() { }
+	private void 七丌丒丕一世丐丁一(List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅) { }
 
-	private void 三丛东下七丝业丅丕() { }
-
-	private void 下七专丞丅丌三下丅(List<丂七丙丟丛东丄丑丑> 下专万丞丌丘不不丂) { }
+	private void 下世丏丈上丈丏上丒() { }
 
 	[CompilerGenerated]
-	private static void 专上丂丝丌丆丑丑专(bool 丞丟丟上七丗不下丐) { }
+	private static void 不丒丕丑业丂丝七一(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 丗丁丘丆七丅丏丂上() { }
+	private void 世丈业上丕万万与丂() { }
 
-	[CompilerGenerated]
-	internal static bool 丗丌丛丒丆丑丙丗下() { }
+	private void 世丏且专一下东与丙() { }
 
-	private void 业丘丆丆丅丑不上丅() { }
+	private void 丘丆不丑丄不专下七(丒丘丙丈丏一丌丟且 与丟丒下上世丒丗上) { }
 
-	internal static bool 东丈且专万万丞丛丏() { }
+	internal static bool 丘不丂与三丕丅业与() { }
 
-	private void 丝七专丘丗丕七丁丝() { }
+	private void 丛上且丑七东丅丕丅() { }
 
-	private void 丝丈丒丟三世丄丗丂() { }
+	private void 丝且丄丆且丕上与丞() { }
+
+	private void 丝世丒东丑一丄丘丄() { }
 
 }

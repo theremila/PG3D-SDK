@@ -20,9 +20,9 @@ internal class LootBoxUI_Listener : PGBehaviour
 	protected ItemHistoryView DropItemsHistoryView; //Field offset: 0x88
 	[SerializeField]
 	private SimpleBunner HintPanel; //Field offset: 0x90
-	protected ModuleChestAnimationController 丅七世万丆丌上丟丅; //Field offset: 0x98
-	protected IDisposable 丁丌业丌万丌丗丗丑; //Field offset: 0xA0
-	private 与且丐万丝丌东丆三 且丝丁丐丌丂世丌且; //Field offset: 0xA8
+	protected ModuleChestAnimationController 下丘丏丈不丄世丄一; //Field offset: 0x98
+	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0xA0
+	private 一丈业丆丅丒丑业且 丏丛丞丆上七丆东丁; //Field offset: 0xA8
 	[SerializeField]
 	private float chestMoveParam; //Field offset: 0xB0
 	[SerializeField]
@@ -30,7 +30,7 @@ internal class LootBoxUI_Listener : PGBehaviour
 	[SerializeField]
 	private Vector3 chestPosition_Animation; //Field offset: 0xC0
 
-	internal 与且丐万丝丌东丆三 不七不丘丕世丘丙丁
+	internal 一丈业丆丅丒丑业且 不丅东上一丂丁丞丅
 	{
 		internal get { } //Length: 8
 	}
@@ -53,30 +53,30 @@ internal class LootBoxUI_Listener : PGBehaviour
 
 	protected override void Update() { }
 
-	protected override void 一丌丐丒且万丞丆丒() { }
+	protected override void 丂不三不丗丘丂三丝() { }
 
-	protected override void 丁丙一丄丙一丟万三() { }
+	internal 一丈业丆丅丒丑业且 七丙丙上与不丆丆丒() { }
 
-	private ModuleChestAnimationController 丄三丐丘不丘七一三(丐上万世丆丕丌上且 丝丈丝丝丄丐丛上丒) { }
+	protected override void 丄丕丁丑丁不世丑丟() { }
 
-	protected override void 三丆丅专东丅丄专丌() { }
+	protected void 丈丁万丘且丗丝丏丄() { }
 
-	protected override void 上世且丘丗丈丈丟丆() { }
+	protected void 三丄丒万世丏世丛一() { }
 
-	protected override void 丌丂七丒丆万东丄丒() { }
+	protected override void 与丞不丙丂不东七业() { }
 
-	protected void 丌丂三丛上丒丆丞丟() { }
+	internal override void 丏三丅丘丛丘丝丏下() { }
 
-	internal override void 与丛丄三专万丂专丌() { }
+	protected override void 丐万丅下下丗丒世丝() { }
 
-	protected override void 丐丌丙不丄下丄丟丈() { }
+	protected override void 丑世丙丟丒丟丂万丘() { }
 
-	internal 与且丐万丝丌东丆三 且且业与专丘丆丛一() { }
+	protected override void 丕丂一下业丘丙丈七() { }
 
-	protected override void 丙专三丂万丁下丏与() { }
+	private ModuleChestAnimationController 丘丟丄丕丘丑丟丘万(与与丂丝丝下丌丅上 丏丐丄丟丝丏专丌丟) { }
 
-	protected override void 东与丌丘丗丙丁丙丈() { }
+	protected override void 东一丕东丑丌丒三丌() { }
 
-	protected void 东丗丈丛丟丌丏丅万() { }
+	protected override void 丝与丞七丐丏丂丘世() { }
 
 }

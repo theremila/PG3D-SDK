@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/HitStackController.c
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "HitStackController"sv, "public class HitStackController : MonoBehaviour"sv, ""sv, 3, -1},
     {"HitStackController"sv, "field"sv, "particles"sv, "public HitParticle[] particles; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"HitStackController"sv, "field"sv, "丁丂一丛丟丝下丂上"sv, "private int 丁丂一丛丟丝下丂上; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"HitStackController"sv, "field"sv, "专丑下丒一丆丑丈丏"sv, "private int 专丑下丒一丆丑丈丏; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"HitStackController"sv, "method"sv, "HitStackController"sv, "public HitStackController() { }"sv, ""sv, 8, -1},
-    {"HitStackController"sv, "method"sv, "GetCurrentParticle"sv, "public HitParticle GetCurrentParticle(bool 一东丙丙丛东上丝丗) { }"sv, ""sv, 10, -1},
+    {"HitStackController"sv, "method"sv, "GetCurrentParticle"sv, "public HitParticle GetCurrentParticle(bool 丏万不丙丕丈不丅三) { }"sv, ""sv, 10, -1},
     {"HitStackController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
 }};
 }

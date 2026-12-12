@@ -4,8 +4,8 @@ public class ParticleStackController : MonoBehaviour
 {
 	public GameObject prefab; //Field offset: 0x20
 	public int capacity; //Field offset: 0x28
-	private int 且丌丑丟丟一世不丙; //Field offset: 0x2C
-	private GameObject[] 丕丆丞丏丏世丐丝丌; //Field offset: 0x30
+	private int 丗丟世下不不丂丄丁; //Field offset: 0x2C
+	private GameObject[] 业丆万丈丅且专丑丌; //Field offset: 0x30
 
 	public ParticleStackController() { }
 
@@ -13,6 +13,6 @@ public class ParticleStackController : MonoBehaviour
 
 	public GameObject GetParticle() { }
 
-	public void ReturnParticle(GameObject 且丗丄东不丏丆丒世) { }
+	public void ReturnParticle(GameObject 丅丛丛专丘丗丘不万) { }
 
 }

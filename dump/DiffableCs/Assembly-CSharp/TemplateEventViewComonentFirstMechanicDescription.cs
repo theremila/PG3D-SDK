@@ -7,6 +7,6 @@ internal sealed class TemplateEventViewComonentFirstMechanicDescription : Templa
 
 	public TemplateEventViewComonentFirstMechanicDescription() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
 }

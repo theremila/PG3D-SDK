@@ -3,7 +3,7 @@
 public class InGameGUIPart_Campaign_Farm_campaign5 : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 业丑东丘丁丏东丛丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丈七且丘专丕丙七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class InGameGUIPart_Campaign_Farm_campaign5 : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 业丑东丘丁丏东丛丞(int <>1__state) { }
+		public 丁丈七且丘专丕丙七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -48,7 +48,7 @@ public class InGameGUIPart_Campaign_Farm_campaign5 : InGameGUIPartContainer
 	private SimpleTweenePlayer holderNotifAttack; //Field offset: 0x38
 	[SerializeField]
 	private float notifsHideDelay; //Field offset: 0x40
-	private float 丆东丗丄丗丕世七专; //Field offset: 0x44
+	private float 丆不不与丝丟丗一丕; //Field offset: 0x44
 
 	public InGameGUIPart_Campaign_Farm_campaign5() { }
 
@@ -56,13 +56,13 @@ public class InGameGUIPart_Campaign_Farm_campaign5 : InGameGUIPartContainer
 
 	public void HideBossHealth() { }
 
-	public void SetBossMaxHealth(float 七丘世丙丗丑丟东丛) { }
+	public void SetBossMaxHealth(float 丟丂丞业业下丅东不) { }
 
 	public void ShowStartNotif() { }
 
-	public void UpdateBossHealth(float 丁丛丆东上丄丁七丟) { }
+	public void UpdateBossHealth(float 丁丒丞三上丙丘上专) { }
 
-	[IteratorStateMachine(typeof(业丑东丘丁丏东丛丞))]
-	private IEnumerator 丙东丁丛丅世丙东万() { }
+	[IteratorStateMachine(typeof(丁丈七且丘专丕丙七))]
+	private IEnumerator 三丝与丂丟丂世与七() { }
 
 }

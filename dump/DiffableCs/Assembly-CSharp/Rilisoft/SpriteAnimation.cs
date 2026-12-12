@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal sealed class SpriteAnimation : UISpriteAnimation
 {
 
-	public bool 丛三丑丒丒丘三丞丙
+	public bool 丝上丄东丅一丆上丙
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -13,7 +13,7 @@ internal sealed class SpriteAnimation : UISpriteAnimation
 
 	public bool get_SnapPixels() { }
 
-	public void set_SnapPixels(bool 丞丟丟上七丗不下丐) { }
+	public void set_SnapPixels(bool 丞丟丙丅下万丒丙七) { }
 
 	protected virtual void Update() { }
 

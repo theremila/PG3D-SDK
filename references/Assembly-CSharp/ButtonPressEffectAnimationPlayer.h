@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "field"sv, "pressAnimationName"sv, "private string pressAnimationName; //Field offset: 0x18"sv, "[SerializeField]"sv, 10, 24},
     {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "field"sv, "releaseAnimationName"sv, "private string releaseAnimationName; //Field offset: 0x20"sv, "[SerializeField]"sv, 12, 32},
     {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "ButtonPressEffectAnimation"sv, "public ButtonPressEffectAnimation() { }"sv, ""sv, 14, -1},
-    {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "万万丒丄下丑丞丈丐"sv, "public void 万万丒丄下丑丞丈丐() { }"sv, ""sv, 16, -1},
-    {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "下丂不丑丁不丏丂丟"sv, "public void 下丂不丑丁不丏丂丟() { }"sv, ""sv, 18, -1},
+    {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "丅丒丛丅业不丒丑三"sv, "public void 丅丒丛丅业不丒丑三() { }"sv, ""sv, 16, -1},
+    {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "丆东丐上丗丈丞丕万"sv, "public void 丆东丐上丗丈丞丕万() { }"sv, ""sv, 18, -1},
     {"ButtonPressEffectAnimationPlayer"sv, "field"sv, "animations"sv, "private List<ButtonPressEffectAnimation> animations; //Field offset: 0x10"sv, "[SerializeField]"sv, 23, 16},
     {"ButtonPressEffectAnimationPlayer"sv, "method"sv, "ButtonPressEffectAnimationPlayer"sv, "public ButtonPressEffectAnimationPlayer() { }"sv, ""sv, 25, -1},
-    {"ButtonPressEffectAnimationPlayer"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal void 不丆与丅丟丑七下丝(bool 丏不七丁丑丞东丁下) { }"sv, ""sv, 27, -1},
+    {"ButtonPressEffectAnimationPlayer"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal void 丈不万丟东专丟业丒(bool 上丝上丏丟丑万丘丂) { }"sv, ""sv, 27, -1},
 }};
 }

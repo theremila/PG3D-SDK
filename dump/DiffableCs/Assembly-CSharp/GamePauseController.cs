@@ -3,7 +3,7 @@
 public class GamePauseController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七三世丝丈丐万与丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘三东一七丌下丞丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ public class GamePauseController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七三世丝丈丐万与丂(int <>1__state) { }
+		public 丘三东一七丌下丞丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +40,7 @@ public class GamePauseController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 三丏七世丝丂一丈丆 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丗下丌丐丙丌丌与 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ public class GamePauseController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 三丏七世丝丂一丈丆(int <>1__state) { }
+		public 丛丗下丌丐丙丌丌与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -84,23 +84,23 @@ public class GamePauseController : MonoBehaviour
 
 	}
 
-	internal static GamePauseController 下万丝丛业丁一丕丁; //Field offset: 0x0
-	internal bool 丕一丐丈上丕丟丘丞; //Field offset: 0x20
-	private long 丗一丒七丕专丈丕丂; //Field offset: 0x28
-	private bool 丈丆丄丛上且丌丁丞; //Field offset: 0x30
-	private bool 与丞一丞七丕专七丛; //Field offset: 0x31
-	private bool 丂丗丘丝丑世丆东丞; //Field offset: 0x32
-	private double 丄上世世丞丌世丆丒; //Field offset: 0x38
-	private float 丅丛一丏不专万东万; //Field offset: 0x40
+	internal static GamePauseController 上业三三专丝世业世; //Field offset: 0x0
+	internal bool 丁丏三下丕万三丌丅; //Field offset: 0x20
+	private long 一上一三丑丈丆丌东; //Field offset: 0x28
+	private bool 三丄丁丞丗丛上丁业; //Field offset: 0x30
+	private bool 不专丑丏世丏丄丕一; //Field offset: 0x31
+	private bool 丟丆丅且丄丆丌万丄; //Field offset: 0x32
+	private double 丕丌丁丛不不与丝丕; //Field offset: 0x38
+	private float 丂一丌三丒万丞丈丄; //Field offset: 0x40
 
-	private bool 丏丗丝世上不丂上丅
+	private bool 丒三下万世业丄丌丆
 	{
 		private get { } //Length: 71
 	}
 
 	public GamePauseController() { }
 
-	public void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	public void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	private void OnDisable() { }
 
@@ -110,20 +110,20 @@ public class GamePauseController : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(七三世丝丈丐万与丂))]
-	private IEnumerator 丁万业丟丐丗且丟丟() { }
+	internal void 万丆一丁丝丑上丘丕(bool 且丙七与丝丞丘丟三) { }
 
-	[IteratorStateMachine(typeof(三丏七世丝丂一丈丆))]
-	private IEnumerable 七丒丁丞丙一丏丐丞() { }
+	private bool 与东丕丕丑专丌丆且() { }
 
-	private bool 丄丘一与丙丗丆丟下() { }
+	[IteratorStateMachine(typeof(丛丗下丌丐丙丌丌与))]
+	private IEnumerable 丗上七丟丅世丁且专() { }
 
-	private void 上丐丒丂七丒丈七且() { }
+	private void 且丈丛丕且且三与丆() { }
 
-	private void 不丑世上上丂上一丌() { }
+	private bool 丘丂丕丙丐专丞丒丕() { }
 
-	internal void 与业业丟东丗世七东(bool 丟专丕不丁丁三丑一) { }
+	private void 丘丛丈三七丟丒丅丏() { }
 
-	private bool 业专上丘且丑丐丕丛() { }
+	[IteratorStateMachine(typeof(丘三东一七丌下丞丏))]
+	private IEnumerator 丛丒丘丙丟丏丄一且() { }
 
 }

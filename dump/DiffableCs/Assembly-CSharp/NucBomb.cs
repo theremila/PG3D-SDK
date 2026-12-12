@@ -3,7 +3,7 @@
 public class NucBomb : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丛丁世丌丂丗丙业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丁业丁丞上丌专丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class NucBomb : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒丛丁世丌丂丗丙业(int <>1__state) { }
+		public 丙丁业丁丞上丌专丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,13 +42,13 @@ public class NucBomb : MonoBehaviour
 
 	public float BeforeActivate; //Field offset: 0x20
 	public float BeforeDestroy; //Field offset: 0x24
-	private AudioSource 丏丁东下丈丗不不一; //Field offset: 0x28
+	private AudioSource 且丟丄丘丐不丞一丞; //Field offset: 0x28
 
 	public NucBomb() { }
 
 	private void FixedUpdate() { }
 
-	[IteratorStateMachine(typeof(丒丛丁世丌丂丗丙业))]
+	[IteratorStateMachine(typeof(丙丁业丁丞上丌专丑))]
 	private IEnumerator Start() { }
 
 }

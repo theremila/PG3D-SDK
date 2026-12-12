@@ -7,7 +7,7 @@ public class LobbyItemPlayerLockerInfo
 	[SerializeField]
 	public int PointsGained; //Field offset: 0x14
 	[SerializeField]
-	public 且丂丄万丂与下丗丒 Type; //Field offset: 0x18
+	public 丐七丏与丁上世丁丌 Type; //Field offset: 0x18
 
 	public LobbyItemPlayerLockerInfo() { }
 

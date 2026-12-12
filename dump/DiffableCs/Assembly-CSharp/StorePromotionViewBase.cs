@@ -2,23 +2,23 @@
 
 internal class StorePromotionViewBase : PromotionViewAbstract
 {
-	private readonly List<丟丒且下丄七丌下东> 不丄丞丁一丆丂不丌; //Field offset: 0x60
-	private readonly List<丈三专丈东万丄丁且> 丞丛万与东且丑丏丅; //Field offset: 0x68
+	private readonly List<下不丌万东上一丘丐> 丐丅丗丌丂丏东上专; //Field offset: 0x60
+	private readonly List<万上东专丆且丘丒丂> 丐下丈业世丈丆丌专; //Field offset: 0x68
 
 	public StorePromotionViewBase() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	internal virtual void 丆丄丟世丑东丑且业() { }
+	internal virtual void 丄专三上世丗丐丞丟() { }
 
-	internal virtual bool 三丄丕丟丕三业丞丝() { }
+	private void 三丕万丕万丛三专万() { }
 
-	private void 丑万丝业丐不东与丄() { }
+	internal virtual void 下丘丑三且丐丅丒丙() { }
 
-	private void 丒丂丕丂丛丁丝丙丒() { }
+	private void 丌丛一丅丁一丛丅丐() { }
 
-	internal virtual void 丗专丘丈丆且三世丘() { }
+	internal virtual bool 丒丁万丄与丕一专丆() { }
 
-	internal virtual void 丞丐丅丐丟丄丘丌三() { }
+	internal virtual void 丕丈丛世世东丏丑七() { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NotificationBannerContent.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "NotificationBannerContent"sv, "public class NotificationBannerContent"sv, ""sv, 3, -1},
-    {"NotificationBannerContent"sv, "field"sv, "bunnerType"sv, "public 丞上丄丛丅万不丒丛 bunnerType; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"NotificationBannerContent"sv, "field"sv, "bunnerType"sv, "public 丁丝与丑丏丒丆丕与 bunnerType; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"NotificationBannerContent"sv, "field"sv, "texture"sv, "public Texture2D texture; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"NotificationBannerContent"sv, "field"sv, "lKey"sv, "public string lKey; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"NotificationBannerContent"sv, "method"sv, "NotificationBannerContent"sv, "public NotificationBannerContent() { }"sv, ""sv, 9, -1},

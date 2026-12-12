@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BlackMarketEmptyCell.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "BlackMarketEmptyCell"sv, "internal sealed class BlackMarketEmptyCell : PGBehaviour"sv, ""sv, 3, -1},
-    {"BlackMarketEmptyCell"sv, "field"sv, "丈专世丘丂丟丌东丌"sv, "private 专下丛丘三丌丆不与 丈专世丘丂丟丌东丌; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"BlackMarketEmptyCell"sv, "field"sv, "业专丑丅丒丆与丙一"sv, "private 专下丛丘三丌丆不与 业专丑丅丒丆与丙一; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"BlackMarketEmptyCell"sv, "field"sv, "东丝不上丛丆下丁东"sv, "private 丟丗七丛不万丟下业 东丝不上丛丆下丁东; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"BlackMarketEmptyCell"sv, "field"sv, "丙丟丄丄世七与丁丈"sv, "private 丟丗七丛不万丟下业 丙丟丄丄世七与丁丈; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"BlackMarketEmptyCell"sv, "method"sv, "BlackMarketEmptyCell"sv, "public BlackMarketEmptyCell() { }"sv, ""sv, 8, -1},
-    {"BlackMarketEmptyCell"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(专下丛丘三丌丆不与 丈专世丘丂丟丌东丌, 专下丛丘三丌丆不与 业专丑丅丒丆与丙一) { }"sv, ""sv, 10, -1},
+    {"BlackMarketEmptyCell"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丟丗七丛不万丟下业 东丝不上丛丆下丁东, 丟丗七丛不万丟下业 丙丟丄丄世七与丁丈) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -4,7 +4,7 @@ public class NewWeaponCraftDetailsIndicatorController : MonoBehaviour
 {
 	public UILabel label; //Field offset: 0x20
 	public UILabel label3digit; //Field offset: 0x28
-	private float 丝丛丄丄不万丈丌丈; //Field offset: 0x30
+	private float 世丞下世万丐丕且七; //Field offset: 0x30
 
 	public NewWeaponCraftDetailsIndicatorController() { }
 
@@ -12,6 +12,6 @@ public class NewWeaponCraftDetailsIndicatorController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁东三丄丙丑且丈丏() { }
+	private void 世丞丈丞丞丈丕丘丟() { }
 
 }

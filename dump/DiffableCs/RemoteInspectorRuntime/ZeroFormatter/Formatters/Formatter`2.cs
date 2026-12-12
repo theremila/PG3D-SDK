@@ -7,7 +7,7 @@ internal abstract class Formatter : IFormatter
 	public private static Formatter<TTypeResolver, T> Default
 	{
 		 get { } //Length: 153
-		private set { } //Length: 336
+		private set { } //Length: 594
 	}
 
 	public override bool NoUseDirtyTracker

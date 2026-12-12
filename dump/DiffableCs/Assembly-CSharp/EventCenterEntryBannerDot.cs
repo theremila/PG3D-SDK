@@ -6,19 +6,19 @@ internal sealed class EventCenterEntryBannerDot : PGBehaviour
 	private GameObject state_Selected; //Field offset: 0x50
 	[SerializeField]
 	private GameObject state_NotSelected; //Field offset: 0x58
-	private EventCenterEntryBaseView 丙一业万丛丂上丛丛; //Field offset: 0x60
+	private EventCenterEntryBaseView 东丗下七丕上业世丝; //Field offset: 0x60
 
-	internal EventCenterEntryBaseView 专丄丑丑丌丛上丈不
+	internal EventCenterEntryBaseView 世且上七丘丒丌东东
 	{
 		internal get { } //Length: 5
 	}
 
 	public EventCenterEntryBannerDot() { }
 
-	internal void 不专东丒丕丈一与丅(bool 丞丟丟上七丗不下丐) { }
+	internal EventCenterEntryBaseView 丗丑丐丆丕丟丆专丗() { }
 
-	internal EventCenterEntryBaseView 不丞丒丏丅与与丛专() { }
+	internal void 世丅专与且万丌丗七(EventCenterEntryBaseView 丂丝丈世丅丄丅业与) { }
 
-	internal void 丙一丈丞上万丑业丝(EventCenterEntryBaseView 丈专与丟丒专上丝丝) { }
+	internal void 世丞丈丁丛七丘上丅(bool 丞丟丙丅下万丒丙七) { }
 
 }

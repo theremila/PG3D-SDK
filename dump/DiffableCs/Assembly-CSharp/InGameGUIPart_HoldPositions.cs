@@ -10,16 +10,16 @@ internal sealed class InGameGUIPart_HoldPositions : InGameGUIPartContainer
 	public HoldPositions_TimerUI HoldPositions_TimerUI; //Field offset: 0x50
 	public GameObject NotificationContainer; //Field offset: 0x58
 	public UILabel NotificationLabel; //Field offset: 0x60
-	private DisableObjectFromTimer 世丙下丛业且丌下丞; //Field offset: 0x68
+	private DisableObjectFromTimer 业七丑丘丗丕丏三丛; //Field offset: 0x68
 
 	public InGameGUIPart_HoldPositions() { }
 
 	private void Awake() { }
 
-	internal void 万下丄丝丕丏丒万七() { }
+	private void 下东丗丐丕世丕丈丌() { }
 
-	internal void 业万丌丌丌丌丞丏上() { }
+	internal void 世丟丈万七丂丝上丒() { }
 
-	private void 丞丆丆丛世丂万丛丝() { }
+	internal void 丝丗三丅东一丕专业() { }
 
 }

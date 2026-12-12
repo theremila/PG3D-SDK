@@ -9,8 +9,8 @@ public class setupGadgetPanel : MonoBehaviour
 
 	private void Awake() { }
 
-	public void thresholdInputChanged(UIInputRilisoft 丁丌万丑丁且三丁丒) { }
+	public void thresholdInputChanged(UIInputRilisoft 万丐丑丛丘业不上丑) { }
 
-	public void timeInputChanged(UIInputRilisoft 丁丌万丑丁且三丁丒) { }
+	public void timeInputChanged(UIInputRilisoft 万丐丑丛丘业不上丑) { }
 
 }

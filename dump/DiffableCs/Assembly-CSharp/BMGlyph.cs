@@ -15,10 +15,10 @@ public class BMGlyph
 
 	public BMGlyph() { }
 
-	public void 丈丒丗万丑与丅丆丏(int 且下丞丌丙丏丝世业, int 专丆丛丄丕丏与七丌, int 丐丈七东丙专丂丕丁, int 一下万且且七丏丑丐) { }
+	public void 一东丁万三丙丝业丁(int 丄丛丛丁丈上丆下丂, int 三丗丑下丒丅丌不丕) { }
 
-	public void 丑丆丕丒丄万上三丙(int 丆上丌丏丕丄丑专专, int 下业丕上世一丛丆丘) { }
+	public int 丄一丄丄与与与丑一(int 丄丛丛丁丈上丆下丂) { }
 
-	public int 丗世下七丁上丐丆丂(int 丆上丌丏丕丄丑专专) { }
+	public void 东丒丞丁丘丈且丒丏(int 上丙不三丆不丆七丅, int 丁不丁万丄丗下丝世, int 上丆上与丟丛丒不丐, int 丁丄丑丐丕东三丛丙) { }
 
 }

@@ -2,8 +2,18 @@
 
 public class DuelUIController : MonoBehaviour
 {
+	private struct 不丈下丅下丗丞不业
+	{
+		internal float 丑丆丐丟丁专业丕一; //Field offset: 0x0
+		internal string 丘业丑丕丕丅丙与不; //Field offset: 0x8
+		internal int 万下丗不专丒东丛丛; //Field offset: 0x10
+
+		internal 不丈下丅下丗丞不业(float 丑丆丐丟丁专业丕一, string 丘业丑丕丕丅丙与不, int 万下丗不专丒东丛丛) { }
+
+	}
+
 	[CompilerGenerated]
-	private sealed class 丆七东丐丗丙一东丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专且不丗丅丐丌七丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +32,7 @@ public class DuelUIController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆七东丐丗丙一东丄(int <>1__state) { }
+		public 专且不丗丅丐丌七丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -37,16 +47,6 @@ public class DuelUIController : MonoBehaviour
 
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private struct 世专丄丅与丙丙丞不
-	{
-		internal float 丗丗丟丞丗丗丝丒与; //Field offset: 0x0
-		internal string 三上上丒东丘丝一丅; //Field offset: 0x8
-		internal int 与丝丞丅东丆专丅丏; //Field offset: 0x10
-
-		internal 世专丄丅与丙丙丞不(float 丗丗丟丞丗丗丝丒与, string 三上上丒东丘丝一丅, int 与丝丞丅东丆专丅丏) { }
 
 	}
 
@@ -105,37 +105,37 @@ public class DuelUIController : MonoBehaviour
 	public DuelBetItem[] betItems; //Field offset: 0x1B8
 	public GameObject versionConflictLabel; //Field offset: 0x1C0
 	public GameObject defaultBetLabels; //Field offset: 0x1C8
-	private string 下专丁世下三丝上丌; //Field offset: 0x1D0
-	private UIButton 且丑丟丙丝与丝丛丕; //Field offset: 0x1D8
-	private bool 丌与丞丐与专上丏丈; //Field offset: 0x1E0
-	private bool 且丂丁下丐丒丘丐丞; //Field offset: 0x1E1
-	private float 丂三丟丂丐且丘且三; //Field offset: 0x1E4
-	private bool 丁丈丕丞丏丌丈上且; //Field offset: 0x1E8
-	private bool 东丅业丟丛一万丁一; //Field offset: 0x1E9
+	private string 不丆丞一七丁丑丆丌; //Field offset: 0x1D0
+	private UIButton 丒万丏丄且丗丝专丝; //Field offset: 0x1D8
+	private bool 丏一丆专与丆下专世; //Field offset: 0x1E0
+	private bool 与丙世丄专一丕上一; //Field offset: 0x1E1
+	private float 丆一上上世专业丗丛; //Field offset: 0x1E4
+	private bool 丟丈丒专一丙丙且丗; //Field offset: 0x1E8
+	private bool 七一丐丟丈丙丈丑上; //Field offset: 0x1E9
 	public UILabel[] searchForOpponentLabels; //Field offset: 0x1F0
 	public string competitionSearchOpponentsKey; //Field offset: 0x1F8
-	private GameEventExtendedEventInfoView 业万且三万丈丈下丑; //Field offset: 0x200
-	private GameEventRewardView 丒不下业丘丙丄丕丝; //Field offset: 0x208
-	private bool 丐丟东丅丆丑丒与一; //Field offset: 0x210
-	private string 丙丂丂一丐上且丑东; //Field offset: 0x218
-	private List<世专丄丅与丙丙丞不> 丞丏丛丅东丒专丞丐; //Field offset: 0x220
+	private GameEventExtendedEventInfoView 丑不丏专丒专丛万不; //Field offset: 0x200
+	private GameEventRewardView 业万三丈丕不与丈三; //Field offset: 0x208
+	private bool 业丛丙丛下上丌丑丗; //Field offset: 0x210
+	private string 丛丅丅丁七丒不丈世; //Field offset: 0x218
+	private List<不丈下丅下丗丞不业> 七丐丅丛一丒丞业丂; //Field offset: 0x220
 	public bool makeBetScrollResetOnEnable; //Field offset: 0x228
 	public bool resetScrollNow; //Field offset: 0x229
-	private Color 丈丁且丏丌丌丘丛与; //Field offset: 0x22C
+	private Color 丄上丙七丞七丏且业; //Field offset: 0x22C
 
-	private GameEventExtendedEventInfoView 三上丌三万丟三丁丗
+	private GameEventExtendedEventInfoView 万丐三七一业丌一上
 	{
 		private get { } //Length: 375
 	}
 
-	internal DuelController 丒丄不丏丒丆一丏丄
-	{
-		internal get { } //Length: 79
-	}
-
-	private GameEventRewardView 东一丂丅丛丁丐丞丛
+	private GameEventRewardView 下世且丞丁不世丘丞
 	{
 		private get { } //Length: 497
+	}
+
+	internal DuelController 与丄丗三丌丝丏丙三
+	{
+		internal get { } //Length: 79
 	}
 
 	public DuelUIController() { }
@@ -150,73 +150,73 @@ public class DuelUIController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丟与丟万丛七丞丛(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 一七丐业与专与丛丟() { }
 
-	private void 丁丄下上丞丕业丞丙(上上世丏丟丁丝一三 丏丆一丌专丁丙东丞) { }
+	private void 一三专丒专丁上东丁(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 丅专丕丘丒丄七丈丆() { }
+	private GameEventRewardView 一丌丑下下丏下丆丞() { }
 
-	internal void 丅东丑丝丑业一与东() { }
+	private void 丁丌世与丛丈丑丅丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private GameEventExtendedEventInfoView 丆一丈丟不业丅丞与() { }
+	private void 丁专丗丞丟丐丘专东() { }
 
-	private void 丆丄下万丆丛且三下() { }
+	internal void 丂专丐丁丒丗丆丁世() { }
 
-	internal void 丆东丈丂丄一丑丄且(bool 万东东丐丌丁业丅丕, int 不且上与七三丝丑上, int 丛丘丌丙丈不丄丗丙, int 丕业丐丐且丆丌三丌, bool 丌丞万丘万业一专不, bool 丐丏丙丂丗世丕东万) { }
+	internal void 丂丟上丙下丝七丛丝() { }
 
-	private void 万丁丐丙七东丗下丞() { }
+	internal void 丄丂丘专七专丑丂丝() { }
 
-	private void 上丆万下丈丐业不上() { }
+	private void 丄与三丂丛七丛丑丙(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 下丂丟一丞丅不丈丝() { }
+	private void 丄丑丞上丑丏且不丙() { }
 
-	internal void 丌丄丙世世七丌丑丞(int 三丅与丘丞丒万丄专, bool 下丕一丌丟不三丙且, bool 丑丝丑上丌丄不与一) { }
+	internal void 丅丝丏丘丗业丐丐丐(bool 专丛三一丘七丅丛且, int 丏下丝丄丏丗东世丛, int 丑丌丒丏丘丐丅不东, int 丙丈丝丌丒丄世丝与, bool 下七三七与七业丕丘, bool 专丌专丗丟丁七丄下) { }
 
-	private void 丌东专与丕丟万丒专(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 万三丐丆三丕上丅丟() { }
 
-	internal void 不世丘丆丆丟专丘丒() { }
+	internal void 上丏七一丄丆与世七(string 丙丂丝上丅且丈丒丙) { }
 
-	private void 丏丆上丈丙丛一丄不() { }
+	[IteratorStateMachine(typeof(专且不丗丅丐丌七丞))]
+	private IEnumerator 下七丏丐丌丙丄丂丌() { }
 
-	internal void 丏世丘丁丗不且万业(bool 下丛万丄丈一丗丘丕, int 三丅与丘丞丒万丄专) { }
+	private void 丌丗专丟丕三丄下丈() { }
 
-	internal void 丐专七丝下万丟丒下(string 七不丕丏丈丟丑丅丘) { }
+	internal void 与丐丟丑东丝丏丕与(bool 七七丗世丏七东与丗, bool 丙丘东丕东与丈上丌) { }
 
-	private void 丐丟三丂且丛与下丌() { }
+	private void 丏丛丅丌上丛丈上丈(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丒万七专丘丕丆丙上(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丏丟丙专不丌且专丏(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丒且与下七业一下丟(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 丐丄万丘丅丘丒世丗(int 丕丈三丝丂上万专丅, bool 丛丌丒丏丏丟丙下且, bool 东且东业丆七丏丆一) { }
 
-	internal void 丒丙丘丐丄丝东丄业(object 世丑丆世丁丌七与专) { }
+	internal DuelController 专丂丁丝丑丏三上丝() { }
 
-	private void 丒东丅上且世东丑丆() { }
+	private GameEventExtendedEventInfoView 专丟丘不业专丁万丅() { }
 
-	private void 丗丑丄丘业丏丅上丆() { }
+	private void 丗丆丕丏丁丘丕丅丁() { }
 
-	internal void 丗东丞且丒丞丏下三(bool 丒不丘丅丕上丝丂丅, bool 丘业下丄丘世业丗丟) { }
+	private void 丗万丗丒且丂丆丅不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	internal void 且且丝丝专丁丞不万(bool 丘业下丄丘世业丗丟 = false) { }
+	private void 世丏世丙丕丐丞一专() { }
 
-	private void 且丟一世一丐丈丟世() { }
+	private void 世东专丆丙丂东专丅(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丘丆丂丁业与且丁丟(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 丘丕丁丄下丌丛丟丂(bool 丙丘东丕东与丈上丌 = false) { }
 
-	internal DuelController 丘丗一丞丅业上丘一() { }
+	private void 丙万七丈不丄丏丁丝() { }
 
-	private void 丘丟世不不丗丌上丌(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丙下丑丞丕上七丙丛() { }
 
-	private void 业丑七丅且丑万东丆() { }
+	internal void 业丛丒丂东万东丈丏(object 丞一专下丝业丐下丒) { }
 
-	private void 丛七不丁丟丝专丞东() { }
+	private void 丛万丈万下三上与丝() { }
 
-	private GameEventRewardView 东万丄丆与丕丘丝丅() { }
+	private void 丛丙丝丟丏东丘丄三(丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝) { }
 
-	private void 丝丐丛丒七丛世且丏(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丝万丏三专丄丁丄业() { }
 
-	internal void 丟与丁丈丆丏万丌一(bool 世丟丘丅不丒丒丌七, bool 丁且丘一下专丐上上) { }
+	internal void 丞丟与下丏丞丙东下(bool 世丅丘不丟丟丅丁东, bool 三丑与丏业万业丞丅) { }
 
-	[IteratorStateMachine(typeof(丆七东丐丗丙一东丄))]
-	private IEnumerator 丟丙世丑丌丟丌丑丗() { }
+	internal void 丟丌世丈丒与丅丈专(bool 一丕丝且丌业丕不业, int 丕丈三丝丂上万专丅) { }
 
 }

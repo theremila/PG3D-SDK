@@ -2,21 +2,21 @@
 
 internal sealed class BulletForBot : MonoBehaviour
 {
-	internal sealed class 丄丆丘丄下一一丅专 : MulticastDelegate
+	internal sealed class 丑丑丂丗且专万丈丄 : MulticastDelegate
 	{
 
-		public 丄丆丘丄下一一丅专(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丑丑丂丗且专万丈丄(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(GameObject 丂专丏丅丗丐丒下丑, Vector3 丂丟与丝丁丛丈不丏, bool 与丁丄丑丘不丗一丏, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(GameObject 丛丅丂不丁七下不丆, Vector3 丒丘丘丘丕丌丐丁丛, bool 丏且东丂业专丝丁与, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
-		public override void Invoke(GameObject 丂专丏丅丗丐丒下丑, Vector3 丂丟与丝丁丛丈不丏, bool 与丁丄丑丘不丗一丏) { }
+		public override void Invoke(GameObject 丛丅丂不丁七下不丆, Vector3 丒丘丘丘丕丌丐丁丛, bool 丏且东丂业专丝丁与) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丆丘丂丄与丗世丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丟丁丈丘且丟下不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class BulletForBot : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丆丘丂丄与丗世丟(int <>1__state) { }
+		public 且丟丁丈丘且丟下不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,14 +54,14 @@ internal sealed class BulletForBot : MonoBehaviour
 
 	}
 
-	private float 丟丗丄丛丟丕上专丟; //Field offset: 0x20
-	private Vector3 万丒与专丒丝与丂丌; //Field offset: 0x24
-	private bool 世万丑丏丆三丁不丆; //Field offset: 0x30
+	private float 丌丟丆丂丈一丝专丑; //Field offset: 0x20
+	private Vector3 且上丕丝上丄东上丙; //Field offset: 0x24
+	private bool 丆七丒丆不丙不丂七; //Field offset: 0x30
 	public string explosionName; //Field offset: 0x38
-	private bool 丁东万丒丝丑丈不丕; //Field offset: 0x40
-	private float 丗丟丞三丗丁丛丂世; //Field offset: 0x44
-	private Vector3 丐丝丌不丙丌丑下丈; //Field offset: 0x48
-	private bool 与丁丄丑丘不丗一丏; //Field offset: 0x54
+	private bool 丅丈丞丅专丞三丁一; //Field offset: 0x40
+	private float 丑丄七世东丏丅丆丑; //Field offset: 0x44
+	private Vector3 不七与丆七丟丂丒丄; //Field offset: 0x48
+	private bool 丏且东丂业专丝丁与; //Field offset: 0x54
 	[Header("Impulse")]
 	public float radius; //Field offset: 0x58
 	public float forceImpulse; //Field offset: 0x5C
@@ -73,19 +73,19 @@ internal sealed class BulletForBot : MonoBehaviour
 	public float gravitrapDps; //Field offset: 0x6C
 	public float gravitrapRadius; //Field offset: 0x70
 	public float gravitrapDuration; //Field offset: 0x74
-	private Transform 专丆与一丒丄丞丘丕; //Field offset: 0x78
+	private Transform 一丞且下七三丄丑丒; //Field offset: 0x78
 	[CompilerGenerated]
-	private bool <丁丞丕丄业丄丐丒且>k__BackingField; //Field offset: 0x80
+	private bool <丕业一丞丞丘七一丆>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
-	private bool <丐丆丏不专丘下丕世>k__BackingField; //Field offset: 0x81
+	private bool <丞东丂丛丙丐与且万>k__BackingField; //Field offset: 0x81
 	[SerializeField]
 	private bool isCollisionWithSameTypeOfBulletEnabled; //Field offset: 0x82
 	[CompilerGenerated]
-	private 丄丆丘丄下一一丅专 丒丄丙且丙下上业丕; //Field offset: 0x88
-	private Rigidbody 丄上丂三丟丒东不丑; //Field offset: 0x90
-	private BaseBot 专丏丗下丈与上丑丕; //Field offset: 0x98
+	private 丑丑丂丗且专万丈丄 上一丘丐丌世与业丗; //Field offset: 0x88
+	private Rigidbody 七丌丛丅与下丙丒不; //Field offset: 0x90
+	private BaseBot 丂丕下丝丁丐丒东丐; //Field offset: 0x98
 
-	public event 丄丆丘丄下一一丅专 丒丄丙且丙下上业丕
+	public event 丑丑丂丗且专万丈丄 上一丘丐丌世与业丗
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -93,15 +93,7 @@ internal sealed class BulletForBot : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	public bool 下丒丂丒丄业世丁丄
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	public private bool 丕丅丗丂丟丄丈丗丂
+	public private bool 丅一丙不七丟不专与
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -109,17 +101,25 @@ internal sealed class BulletForBot : MonoBehaviour
 		private set { } //Length: 7
 	}
 
-	private Transform 丝丕专丆丁且丆丛万
+	private Transform 丅世世丐三万世三三
 	{
 		private get { } //Length: 124
+	}
+
+	public bool 丞丈丆业丌下万丈丗
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 7
 	}
 
 	public BulletForBot() { }
 
 	[CompilerGenerated]
-	public void add_OnBulletDamage(丄丆丘丄下一一丅专 丞丟丟上七丗不下丐) { }
+	public void add_OnBulletDamage(丑丑丂丗且专万丈丄 丞丟丙丅下万丒丙七) { }
 
-	public void ApplyForceFroBullet(Vector3 万丐三丑丁东业七不, Vector3 丗丘丟丝丛丑三不丙, bool 丂专丑丗万七上东上, float 万丐丝丛丂丞丌东且, Vector3 丂一丒不世丛丟丅丒, bool 与丁丄丑丘不丗一丏) { }
+	public void ApplyForceFroBullet(Vector3 世东丌与丕丕三下万, Vector3 三业东丕丙一丛丂丙, bool 七丆且丟三丂七与丗, float 丕下丄丄丘丝丗上丗, Vector3 丞与丞下与丌丝丛丘, bool 丏且东丂业专丝丁与) { }
 
 	[CompilerGenerated]
 	public bool get_IsUse() { }
@@ -127,44 +127,44 @@ internal sealed class BulletForBot : MonoBehaviour
 	[CompilerGenerated]
 	public bool get_needDestroyByStop() { }
 
-	private void OnCollisionEnter(Collision 丌世丏丗丒业丙丘丙) { }
+	private void OnCollisionEnter(Collision 丛不丌丐丕丕东丌丘) { }
 
-	private void OnTriggerEnter(Collider 丌世丏丗丒业丙丘丙) { }
-
-	[CompilerGenerated]
-	public void remove_OnBulletDamage(丄丆丘丄下一一丅专 丞丟丟上七丗不下丐) { }
+	private void OnTriggerEnter(Collider 丛不丌丐丕丕东丌丘) { }
 
 	[CompilerGenerated]
-	public void set_needDestroyByStop(bool 丞丟丟上七丗不下丐) { }
+	public void remove_OnBulletDamage(丑丑丂丗且专万丈丄 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	public void set_needDestroyByStop(bool 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
-	public void StartBullet(Vector3 万丐三丑丁东业七不, Vector3 丗丘丟丝丛丑三不丙, float 专丛丕丙万丕丗丌业, bool 丂专丑丗万七上东上, bool 与丁丄丑丘不丗一丏) { }
+	public void StartBullet(Vector3 世东丌与丕丕三下万, Vector3 三业东丕丙一丛丂丙, float 丘世丅丞不丟不丁丘, bool 七丆且丟三丂七与丗, bool 丏且东丂业专丝丁与) { }
 
 	private void Update() { }
 
-	private void 丂丈丈上下下与下一(GameObject 下丑丞丛丛丏世丐丆) { }
-
-	internal void 丅丈丄丒丕丄东丁丞(BaseBot 丈丝七三业丄丑丁丙) { }
-
-	private void 丈丗一丘丆丗不丘丈(bool 丈丅丘丈丏且东下丑) { }
-
-	private void 丈丘丏丂东下丕丘一(GameObject 丌世丏丗丒业丙丘丙) { }
-
-	private static string 上一三丈三丙与一专(string 丐下丄丆丏世丁一一) { }
-
-	private void 上三丒丒丗东丌丅丁() { }
-
-	private void 下不丛丌丗丐丙丞丘(bool 丈丅丘丈丏且东下丑) { }
-
-	private void 丐七七丏三丏丌丂丑() { }
-
-	[IteratorStateMachine(typeof(万丆丘丂丄与丗世丟))]
-	private IEnumerator 专三不丄丂丝上丘丝(Vector3 丈丌丞丂上不丌丐下) { }
-
-	private Transform 丘丐且丈丈丅上丌七() { }
-
 	[CompilerGenerated]
-	private void 东与东与丛万丑丅丑(bool 丞丟丟上七丗不下丐) { }
+	private void 一丕世丌丂丐上丞世(bool 丞丟丙丅下万丒丙七) { }
+
+	private void 丂丌不丌丑丅丌丄万() { }
+
+	internal void 丄丈且丆丝丐东丑七(BaseBot 丗三丌世一丑丒七三) { }
+
+	private static string 丆丄下丑七丙丝丗业(string 丞七专万丞丐一三丒) { }
+
+	private void 丈丁丝丗丌丅丁丕丕(bool 丂东丛丂上业一丘丛) { }
+
+	private void 下上丒一丕上丁上丟(bool 丂东丛丂上业一丘丛) { }
+
+	private void 与丈丛丑不且丘东丆(GameObject 上世业且丁丝且丆丘) { }
+
+	private Transform 与丕世且丞丄丝七丗() { }
+
+	[IteratorStateMachine(typeof(且丟丁丈丘且丟下不))]
+	private IEnumerator 丑丅丙丌丞业专万丘(Vector3 丛丝丄丄丅万一不与) { }
+
+	private void 丙丕丒且业丄万下丅() { }
+
+	private void 丝且且丛丅丛丆下与(GameObject 丛不丌丐丕丕东丌丘) { }
 
 }

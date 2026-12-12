@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GamepadUiController.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "GamepadUiController"sv, "public class GamepadUiController : PGBehaviour"sv, ""sv, 3, -1},
-    {"GamepadUiController"sv, "field"sv, "丒丘丆丒丟丕万东东"sv, "internal static GamepadUiController 丒丘丆丒丟丕万东东; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"GamepadUiController"sv, "field"sv, "丑一三丏不丞上丅万"sv, "internal static GamepadUiController 丑一三丏不丞上丅万; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"GamepadUiController"sv, "field"sv, "RendererCamera"sv, "internal Camera RendererCamera; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"GamepadUiController"sv, "field"sv, "DisconnectedIndicator"sv, "internal GamepadDisconnectIndicator DisconnectedIndicator; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
     {"GamepadUiController"sv, "method"sv, "GamepadUiController"sv, "private static GamepadUiController() { }"sv, ""sv, 11, -1},

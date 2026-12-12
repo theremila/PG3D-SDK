@@ -3,13 +3,13 @@ namespace Rilisoft;
 internal sealed class LotteryPityScaleView : LotteryPityViewBase
 {
 	[CompilerGenerated]
-	private sealed class 且丒丒丁世丐万丝丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万三专丆丙丕且丅丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 丐三世三丄丞丛丘万 show; //Field offset: 0x20
+		public 与丑万丙丒丟丑丒丟 show; //Field offset: 0x20
 		public LotteryPityScaleView <>4__this; //Field offset: 0x28
-		public 丘丌丑专七专七世丈 gameEvent; //Field offset: 0x30
+		public 丝丒七不丟丄丕下丄 gameEvent; //Field offset: 0x30
 		private int <i>5__2; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -25,7 +25,7 @@ internal sealed class LotteryPityScaleView : LotteryPityViewBase
 		}
 
 		[DebuggerHidden]
-		public 且丒丒丁世丐万丝丅(int <>1__state) { }
+		public 万三专丆丙丕且丅丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -63,7 +63,7 @@ internal sealed class LotteryPityScaleView : LotteryPityViewBase
 	private GameObject _nextGunTag; //Field offset: 0x78
 	[SerializeField]
 	private GameObject _markMoveFx; //Field offset: 0x80
-	private readonly HashSet<Int32> 丂丛东丏丄丛丆丐与; //Field offset: 0x88
+	private readonly HashSet<Int32> 上丗丒丑丙丑丏世丅; //Field offset: 0x88
 
 	public LotteryPityScaleView() { }
 
@@ -71,13 +71,13 @@ internal sealed class LotteryPityScaleView : LotteryPityViewBase
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 丄一下丙丆丂专丛丕(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丗丐丝丘丄丗丂丅丘 丗丁丈丒丕三丗东丅) { }
+	protected virtual void 七专丕丝丅下一丟丆(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
 
-	private bool 丒丝丅丅丈万丂世下(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丗丐丝丘丄丗丂丅丘 丗丁丈丒丕三丗东丅) { }
+	private bool 万丙一丒丗丒三丆丁(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
 
-	private static string 丟万丈专下业世丐一(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丗丐丝丘丄丗丂丅丘 丗丁丈丒丕三丗东丅) { }
+	[IteratorStateMachine(typeof(万三专丆丙丕且丅丏))]
+	protected virtual IEnumerator 专下上东丒丘丕丘业(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 与丑万丙丒丟丑丒丟 专丙丏丒不三三三与) { }
 
-	[IteratorStateMachine(typeof(且丒丒丁世丐万丝丅))]
-	protected virtual IEnumerator 丟丒丙一丞丛与丘丏(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丐三世三丄丞丛丘万 且三丆丈丙丏东丏业) { }
+	private static string 丞丄丛丕丟丒万丛下(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
 
 }

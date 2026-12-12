@@ -2,39 +2,39 @@ namespace Rilisoft;
 
 public class FortCraftLikeGui : MonoBehaviour
 {
-	internal class 七丟丝丝丅七丕且丈
+	internal class 七专丆三丈丕一东丏
 	{
-		public int 丛丗丂丗丐丗丆一丒; //Field offset: 0x10
-		public string 丕与万三世丆丙丛丕; //Field offset: 0x18
-		public string 丝世丘丝东业丙丝丌; //Field offset: 0x20
-		public int 专丈丅业不丒丅丂一; //Field offset: 0x28
+		public int 业且丅丘丛专丛丆丛; //Field offset: 0x10
+		public string 世丐丏专丝七七丄丐; //Field offset: 0x18
+		public string 丆下且与下丐七丅三; //Field offset: 0x20
+		public int 下与上丌三丌七丐丕; //Field offset: 0x28
 
-		public 七丟丝丝丅七丕且丈() { }
+		public 七专丆三丈丕一东丏() { }
 
 	}
 
-	private List<七丟丝丝丅七丕且丈> 丗丙丞世业下丏业下; //Field offset: 0x20
+	private List<七专丆三丈丕一东丏> 三丐丂三丂丝丄上上; //Field offset: 0x20
 	[SerializeField]
 	private BetterWrapContent _wrap; //Field offset: 0x28
 
 	public FortCraftLikeGui() { }
 
-	public void ClickToCell(LikeCell 丐下丝丁丁丏丆万丁) { }
+	public void ClickToCell(LikeCell 丗丞丏与万业丘专业) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	private void 三上丄丕丆专丌七丆() { }
-
-	private void 丏丛丑不下丟七业业(List<七丟丝丝丅七丕且丈> 专三丄丐丟七丝万业) { }
-
-	private void 丗东丟与三丙丁丒丘(GameObject 丝世一业丐丁丂七丙, int 专上不丞丕丝丄丄不) { }
+	private void 丆下上专丆丛丈不丗(List<七专丆三丈丕一东丏> 丛七丘丄丏丂下丘丈) { }
 
 	[CompilerGenerated]
-	private int 世世丈丙业丝三丕丆() { }
+	private void 丏丟丛丅万丏丌丙一(bool 丂业上丁七丆丐七且) { }
+
+	private void 丗丛丁与丙丁不上且(GameObject 不三丗丞下万丛丕丟, int 丌与下丁丛三丒业一) { }
+
+	private void 丛下专三万下丟丏丄() { }
 
 	[CompilerGenerated]
-	private void 丞万丆丙丕丈万下丑(bool 丆丅专一丑世丕丞丟) { }
+	private int 东万世丗丝丁丁丏丕() { }
 
 }

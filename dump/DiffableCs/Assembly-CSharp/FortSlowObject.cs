@@ -4,18 +4,18 @@ internal sealed class FortSlowObject : FortEquipObject
 {
 	public float distance; //Field offset: 0xD8
 	public float slowdownTime; //Field offset: 0xDC
-	private bool 丁且丑专丝三不下业; //Field offset: 0xE0
-	private float 世丒且业丙下丄丞丕; //Field offset: 0xE4
-	private bool 丙万专丟世丗丝丛丟; //Field offset: 0xE8
+	private bool 丌丞丛专丙丝丗万丗; //Field offset: 0xE0
+	private float 上且丌业丂不七丏专; //Field offset: 0xE4
+	private bool 丄业丕丛丕丁丂丗三; //Field offset: 0xE8
 
 	public FortSlowObject() { }
 
-	private void OnTriggerEnter(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }
 
-	private void OnTriggerExit(Collider 一东上上丐与丘丐东) { }
+	private void OnTriggerExit(Collider 丌丝丅丈丛丑下丕丐) { }
 
 	private void Update() { }
 
-	internal virtual void 丈丂丗丙丆丘万下三(byte 丟丝万丏丟丑丈丗业, BaseEquipmentController 丌丏与丂不丘专不丛) { }
+	internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }
 
 }

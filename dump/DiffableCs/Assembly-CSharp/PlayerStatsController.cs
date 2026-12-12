@@ -2,24 +2,13 @@
 
 internal sealed class PlayerStatsController : Singleton<PlayerStatsController>
 {
-	public struct 三丈上不三业丕丙丌
-	{
-		private int 不七丄丟丒丙丟丟丛; //Field offset: 0x0
-		private int 专且丏丕东丝丞业下; //Field offset: 0x4
-
-		internal void 上三丂丐七丒丄且不() { }
-
-		internal bool 与业丅东丘三丄丟丂() { }
-
-	}
-
 	[CompilerGenerated]
-	private sealed class 丐丐业丕东万专丗不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三不不丕三丌东丙丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PlayerStatsController <>4__this; //Field offset: 0x20
-		public 业与东丞七丛万且丝 mode; //Field offset: 0x28
+		public 与丁东一丛丕不丄丞 mode; //Field offset: 0x28
 		public bool isWinner; //Field offset: 0x2C
 		public bool isGmhTournament; //Field offset: 0x2D
 		public bool isCompetition; //Field offset: 0x2E
@@ -38,7 +27,7 @@ internal sealed class PlayerStatsController : Singleton<PlayerStatsController>
 		}
 
 		[DebuggerHidden]
-		public 丐丐业丕东万专丗不(int <>1__state) { }
+		public 三不不丕三丌东丙丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,14 +45,25 @@ internal sealed class PlayerStatsController : Singleton<PlayerStatsController>
 
 	}
 
-	internal KillRateObject 丌万丐丅丕不丆丐世; //Field offset: 0x20
-	private 丁丕三丟业丟七专不 不丂丆丅专丒丑丐丒; //Field offset: 0x28
-	private 丁丕三丟业丟七专不 业丑三丒丌业下与丅; //Field offset: 0x30
-	private 丁丕三丟业丟七专不 万丌丄丛丂丘丞东丁; //Field offset: 0x38
-	private 丁丕三丟业丟七专不 东丙七丈且丑不且丛; //Field offset: 0x40
-	private 三丈上不三业丕丙丌 丗一一丏丁一七世业; //Field offset: 0x48
+	public struct 丛丝丌丄丘丂丄一世
+	{
+		private int 东业丕下丘上丕东丗; //Field offset: 0x0
+		private int 丆一业一丝丑一丝丂; //Field offset: 0x4
 
-	internal KillRateObject 世七丒丄丌专丂丘上
+		internal bool 丄丝丁丛万丞专丅丐() { }
+
+		internal void 且丑世丙丆丑丑丘丂() { }
+
+	}
+
+	internal KillRateObject 丐不丑丝丟丁丛上丌; //Field offset: 0x20
+	private 丑丑丗丂丝丗丕三专 七上丈与丟丂七世丆; //Field offset: 0x28
+	private 丑丑丗丂丝丗丕三专 丑东一丌一上专丈与; //Field offset: 0x30
+	private 丑丑丗丂丝丗丕三专 丁丐丌丗丏丐丄世丕; //Field offset: 0x38
+	private 丑丑丗丂丝丗丕三专 万丏一丕丗下丒东丘; //Field offset: 0x40
+	private 丛丝丌丄丘丂丄一世 东丁丙上丙丌丘丗丒; //Field offset: 0x48
+
+	internal KillRateObject 丈丁丂丕万丆丅丆万
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 13
@@ -75,35 +75,35 @@ internal sealed class PlayerStatsController : Singleton<PlayerStatsController>
 
 	private void OnEnable() { }
 
-	private void 一丈丒丌不丟三且万(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝, bool 丁上一上丙丝丛上与, bool 世业世丏下丅丙且丘, bool 丌丞万丘万业一专不) { }
+	private void 丄丄丙丛丐且下丒丘(object 丑丝东不且丂七且丞, 丙三丘丛丄丛一丗七 丝一丒丙丕丄一丙丙) { }
 
-	internal void 一上上丞丘丞丕丘丙(KillRateObject 丞丟丟上七丗不下丐) { }
+	private bool 丄丛业丂七丌与丌且(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, bool 一一丆世东丟下丏丂 = false) { }
 
-	internal void 丂丁上不丄万丝业世() { }
+	internal void 丅丟丌丕上丒丟丛万(object 丑丝东不且丂七且丞, 丛丌丄丗下且丘万丗 丝一丒丙丕丄一丙丙) { }
 
-	[IteratorStateMachine(typeof(丐丐业丕东万专丗不))]
-	private IEnumerator 七丝丝丟业丏东三丞(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝, bool 丁上一上丙丝丛上与, bool 世业世丏下丅丙且丘, bool 丌丞万丘万业一专不) { }
+	internal void 三丅丌丕丈不丛丏丟() { }
 
-	internal void 丈丂丗丙丆丘万下三() { }
+	private void 三丈丄丂与丛丆丅专(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, bool 丏且丄丑丛丟丟丆东, bool 七丙且丒丏丁三且丐, bool 下七三七与七业丕丘) { }
 
-	private void 丈丏业与丒万丂丐与(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 上上与丛专丏丒丆业() { }
 
-	internal void 三丅丕一丟丄丂万三(object 丂且一丙丅丄丆丕下, 七不丕世丈三丄丐丞 三丆专丒丆丙丗丕上) { }
+	private void 丌丂丁丂丗丂七丌丙(object 丑丝东不且丂七且丞, 丛丕丟丒专丈丆东丏 丝一丒丙丕丄一丙丙) { }
 
-	private bool 上丙丁丌与与东东与(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝, bool 世一下东丟丁丌丙丐 = false) { }
+	internal void 丑七丐专丐七丅专丐(KillRateObject 丞丟丙丅下万丒丙七) { }
 
-	private void 上丟丅万丛且丘丅丏(object 丂且一丙丅丄丆丕下, 丆七世三且东丅丝丐 三丆专丒丆丙丗丕上) { }
+	private void 丒上下业丅专一丆丁(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	private void 且上世丈东七丙且丒(object 丂且一丙丅丄丆丕下, 丈下丄七丌业丙东万 三丆专丒丆丙丗丕上) { }
+	private void 且丅丛丑丛业一上丏(object 丑丝东不且丂七且丞, 丛丕丟丒专丈丆东丏 丝一丒丙丕丄一丙丙) { }
 
-	internal void 且丒丗丅万丟丆下丈(bool 丈业丅丏丌七一且丗) { }
+	[IteratorStateMachine(typeof(三不不丕三丌东丙丈))]
+	private IEnumerator 且三与丆丐丒丙不丂(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, bool 丏且丄丑丛丟丟丆东, bool 七丙且丒丏丁三且丐, bool 下七三七与七业丕丘) { }
 
-	internal KillRateObject 丘东丄世与丏丟丁丌() { }
+	internal void 世丞且丑丁丙一丑丄() { }
 
-	private void 业一丗世丆丄丅丙丅(object 丂且一丙丅丄丆丕下, 丈下丄七丌业丙东万 三丆专丒丆丙丗丕上) { }
+	private void 丘且丝丅丁丒且丒丕(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丝业丂三丆一下丕丕(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
+	internal void 丝七上丛上业且丄丝(bool 丝下专丄丙一下不世) { }
 
-	internal void 丟丛丗不丒丁与丅丗() { }
+	internal KillRateObject 丝丗专三丕丘丞业世() { }
 
 }

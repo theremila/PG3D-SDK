@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_6dec1cba8a2d76373ff4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/OnAwakeUsePhotonView.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {""sv, "class"sv, "OnAwakeUsePhotonView"sv, "public class OnAwakeUsePhotonView : MonoBehaviour, 三上丏丆东丙下丂丐"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
+    {""sv, "class"sv, "OnAwakeUsePhotonView"sv, "public class OnAwakeUsePhotonView : MonoBehaviour, 丌三业丗丞与丕下丅"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
     {"OnAwakeUsePhotonView"sv, "method"sv, "OnAwakeUsePhotonView"sv, "public OnAwakeUsePhotonView() { }"sv, ""sv, 7, -1},
     {"OnAwakeUsePhotonView"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
-    {"OnAwakeUsePhotonView"sv, "method"sv, "OnAwakeRPC"sv, "internal void OnAwakeRPC() { }"sv, "[丗不丐丟一丏一专万]"sv, 12, -1},
-    {"OnAwakeUsePhotonView"sv, "method"sv, "OnAwakeRPC"sv, "internal void OnAwakeRPC(byte 丄丛丈丁丛万丑下丌) { }"sv, "[丗不丐丟一丏一专万]"sv, 15, -1},
-    {"OnAwakeUsePhotonView"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }"sv, ""sv, 17, -1},
+    {"OnAwakeUsePhotonView"sv, "method"sv, "OnAwakeRPC"sv, "internal void OnAwakeRPC() { }"sv, "[业丟世丏丈丆东丐丒]"sv, 12, -1},
+    {"OnAwakeUsePhotonView"sv, "method"sv, "OnAwakeRPC"sv, "internal void OnAwakeRPC(byte 世丑万且三不丑丘丂) { }"sv, "[业丟世丏丈丆东丐丒]"sv, 15, -1},
+    {"OnAwakeUsePhotonView"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 17, -1},
     {"OnAwakeUsePhotonView"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
 }};
 }

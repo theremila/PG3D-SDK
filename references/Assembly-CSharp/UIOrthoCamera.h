@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UIOrthoCamera.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "UIOrthoCamera"sv, "public class UIOrthoCamera : MonoBehaviour"sv, "[AddComponentMenu(\"NGUI/UI/Orthographic Camera\")] [ExecuteInEditMode] [RequireComponent(typeof(Camera))]"sv, 6, -1},
-    {"UIOrthoCamera"sv, "field"sv, "丁丞丁七丂丈东丅业"sv, "private Camera 丁丞丁七丂丈东丅业; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"UIOrthoCamera"sv, "field"sv, "七丘七丘丁丁专丄七"sv, "private Transform 七丘七丘丁丁专丄七; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"UIOrthoCamera"sv, "field"sv, "丄丄丌东丝丏丙丄丛"sv, "private Camera 丄丄丌东丝丏丙丄丛; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"UIOrthoCamera"sv, "field"sv, "七三业专丙丄丝上丈"sv, "private Transform 七三业专丙丄丝上丈; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UIOrthoCamera"sv, "method"sv, "UIOrthoCamera"sv, "public UIOrthoCamera() { }"sv, ""sv, 11, -1},
     {"UIOrthoCamera"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 13, -1},
     {"UIOrthoCamera"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},

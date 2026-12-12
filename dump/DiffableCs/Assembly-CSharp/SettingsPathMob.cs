@@ -5,17 +5,17 @@ internal sealed class SettingsPathMob : PGBehaviour
 	[SerializeField]
 	private List<Vector3> _listPath; //Field offset: 0x50
 
-	internal List<Vector3> 上且丆不丄丅且且与
+	internal List<Vector3> 丘丝丏丌丂且丏世三
 	{
 		internal get { } //Length: 5
 	}
 
 	public SettingsPathMob() { }
 
-	internal List<Vector3> 丂丒东丑丏上东丙丂() { }
+	private void 万不丟专世东丒丄丟() { }
 
-	private void 三丗丈丞丛万丄一东() { }
+	private void 与丌专且丝丗上专业() { }
 
-	private void 且专业丌丆七一丟与() { }
+	internal List<Vector3> 丝丐丌一丅丝丏丌上() { }
 
 }

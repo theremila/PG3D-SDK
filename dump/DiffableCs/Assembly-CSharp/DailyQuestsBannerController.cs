@@ -2,8 +2,8 @@
 
 internal sealed class DailyQuestsBannerController : BannerWindow
 {
-	internal static DailyQuestsBannerController 丒丘丆丒丟丕万东东; //Field offset: 0x0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A0
+	internal static DailyQuestsBannerController 丑一三丏不丞上丅万; //Field offset: 0x0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0
 	public UISprite blockingFon; //Field offset: 0x1A8
 	public DailyQuestItem[] DailyQuests; //Field offset: 0x1B0
 	public bool inBannerSystem; //Field offset: 0x1B8
@@ -29,8 +29,8 @@ internal sealed class DailyQuestsBannerController : BannerWindow
 
 	public void UpdateItems() { }
 
-	private void 万丏丟丑丗丘上不专() { }
+	private void 丂丒丑丗世业丟丒丙() { }
 
-	private void 丈且一丐一丅一不业(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丑丙丛丆三专丌专丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

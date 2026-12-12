@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "AlphaSetter"sv, "public class AlphaSetter : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
     {"AlphaSetter"sv, "field"sv, "mat"sv, "public Material mat; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"AlphaSetter"sv, "field"sv, "alpha"sv, "public float alpha; //Field offset: 0x28"sv, "[Range(0, 1)]"sv, 8, 40},
-    {"AlphaSetter"sv, "field"sv, "丛一丑三一下丌世与"sv, "private string 丛一丑三一下丌世与; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"AlphaSetter"sv, "field"sv, "专丈且七世丐不三丕"sv, "private string 专丈且七世丐不三丕; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"AlphaSetter"sv, "method"sv, "AlphaSetter"sv, "public AlphaSetter() { }"sv, ""sv, 11, -1},
     {"AlphaSetter"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},
 }};

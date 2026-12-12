@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.BoostersViewBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
     {"PGCompany.BoostersViewBanner"sv, "method"sv, "HideSelf"sv, "public virtual void HideSelf() { }"sv, ""sv, 12, -1},
     {"PGCompany.BoostersViewBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 14, -1},
-    {"PGCompany.BoostersViewBanner"sv, "method"sv, "七七丟丄丐丆丁丄丞"sv, "private void 七七丟丄丐丆丁丄丞(int 丏丛七专三丕丆世一) { }"sv, ""sv, 16, -1},
+    {"PGCompany.BoostersViewBanner"sv, "method"sv, "丂丙丌世丕丂丞七万"sv, "private void 丂丙丌世丕丂丞七万(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -13,8 +13,8 @@ internal sealed class TaskUIImposterModeFillCanister : TaskUIImposterModeFillAbs
 
 	protected virtual void OnDisable() { }
 
-	protected virtual void 丕丌丏上丘不下丈七(bool 丅丅丏丟七丐下丘丘) { }
+	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
 
-	protected virtual void 丕丙七万丛业丑万万() { }
+	protected virtual void 专丘专下下下业世丁(bool 丁丟丗丏丑丙七丑不) { }
 
 }

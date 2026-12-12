@@ -2,10 +2,10 @@
 
 internal sealed class TimerBox : MonoBehaviour
 {
-	private string 丑丁上万丗三世且与; //Field offset: 0x20
-	private int 丏丑丁丑丞丅东万专; //Field offset: 0x28
+	private string 丈丄丈丗丄丘七丐丕; //Field offset: 0x20
+	private int 东与丁丗专且七与丅; //Field offset: 0x28
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private float _oneSecondAccumulator; //Field offset: 0x2C
 	public GameObject[] ObjectsForTimerEnabled; //Field offset: 0x30
 	public GameObject[] ObjectsForTimerDisabled; //Field offset: 0x38
@@ -18,14 +18,14 @@ internal sealed class TimerBox : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丆七丘丘丛丒下丗下(float 与丒丘一丌不万万丘) { }
+	private void 丅三丏丂且丘丒丁丘() { }
 
-	internal void 丆七丘丘丛丒下丗下(float 与丒丘一丌不万万丘, string 丏丛丕丞一不世一丏) { }
+	internal void 与下上丐丁上七不三(string 丘业丑丕丕丅丙与不) { }
 
-	internal void 丏丕丐上丞丂丂七世(bool 丟且且丙丑丌业丄丄) { }
+	internal void 丐上丛三下专丟丁丘(float 丏一丒上丛丝丏三丌) { }
 
-	private void 丑且丂丆万世世丄丅() { }
+	internal void 丐上丛三下专丟丁丘(float 丏一丒上丛丝丏三丌, string 丗专丌丑一丛且丐丗) { }
 
-	internal void 东丆业万丅与专不丕(string 三上上丒东丘丝一丅) { }
+	internal void 丛三丗丑业丆三且三(bool 丟丈下丗丆三万丂丆) { }
 
 }

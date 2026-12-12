@@ -17,16 +17,16 @@ internal sealed class ItemCountView : ItemViewComponent
 
 	public ItemCountView() { }
 
-	private bool 七业丅丏丄丁三且东() { }
+	private void 一丑下世丕世业专丘() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	private bool 丅万丘万丐丟丁丐下() { }
 
-	private void 与下丁下业一东丈丘() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	private void 丗丈丒世丝丝丙丟丙() { }
+	private void 专上丙丆丐上丛上丏() { }
 
-	private void 丝丘业丄丕与丁世丑() { }
+	internal void 专上丙丆丐上丛上丏(string 丘业丑丕丕丅丙与不) { }
 
-	internal void 丝丘业丄丕与丁世丑(string 三上上丒东丘丝一丅) { }
+	private void 且丑三丒万不丌上一() { }
 
 }

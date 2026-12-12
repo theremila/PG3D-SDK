@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TrophiesPenaltyBannerWindow.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TrophiesPenaltyBannerWindow"sv, "internal sealed class TrophiesPenaltyBannerWindow : BannerWindow"sv, ""sv, 3, -1},
-    {"TrophiesPenaltyBannerWindow"sv, "field"sv, "万七丛万丑一丏专业"sv, "internal const string 万七丛万丑一丏专业; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"TrophiesPenaltyBannerWindow"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A0"sv, ""sv, 6, 416},
+    {"TrophiesPenaltyBannerWindow"sv, "field"sv, "专上下上且东丕世下"sv, "internal const string 专上下上且东丕世下; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TrophiesPenaltyBannerWindow"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0"sv, ""sv, 6, 416},
     {"TrophiesPenaltyBannerWindow"sv, "field"sv, "_penalty"sv, "private UILabel _penalty; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 8, 424},
     {"TrophiesPenaltyBannerWindow"sv, "method"sv, "TrophiesPenaltyBannerWindow"sv, "public TrophiesPenaltyBannerWindow() { }"sv, ""sv, 10, -1},
     {"TrophiesPenaltyBannerWindow"sv, "method"sv, "HideButtonAction"sv, "public void HideButtonAction() { }"sv, ""sv, 12, -1},
     {"TrophiesPenaltyBannerWindow"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"TrophiesPenaltyBannerWindow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"TrophiesPenaltyBannerWindow"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 18, -1},
-    {"TrophiesPenaltyBannerWindow"sv, "method"sv, "丄丅东且业专丆丂下"sv, "private void 丄丅东且业专丆丂下() { }"sv, ""sv, 20, -1},
+    {"TrophiesPenaltyBannerWindow"sv, "method"sv, "丒丈不且东丅下丐丂"sv, "private void 丒丈不且东丅下丐丂() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -2,7 +2,7 @@
 
 public class InviteToSquadMenuItem : ContextMenuItemBase
 {
-	private UIButton 丄不丟且丘丂丄一不; //Field offset: 0x28
+	private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28
 	[SerializeField]
 	private UILabel[] text; //Field offset: 0x30
 
@@ -14,6 +14,6 @@ public class InviteToSquadMenuItem : ContextMenuItemBase
 
 	public virtual void UpdateSelf() { }
 
-	private void 丑丁七丙丙上丏丒丐(bool 东丌上丑东世一一专) { }
+	private void 丏丆丒丘三丑丙不丑(bool 东七七丙世不丙丑丗) { }
 
 }

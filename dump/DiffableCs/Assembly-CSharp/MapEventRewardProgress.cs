@@ -12,14 +12,14 @@ public class MapEventRewardProgress : PGBehaviour
 	public UISprite specialProgress; //Field offset: 0x88
 	public GameObject progressSeparator; //Field offset: 0x90
 	public GameObject progressSeparatorContainer; //Field offset: 0x98
-	private List<GameObject> 世丙东七丐丆丈丂丒; //Field offset: 0xA0
+	private List<GameObject> 丗世七丟丝丘丝丝丞; //Field offset: 0xA0
 	public UILabel attemptsLeftLabel; //Field offset: 0xA8
 	public UILabel specalRewardDescription; //Field offset: 0xB0
 	public ButtonHandler specialItemBtn; //Field offset: 0xB8
-	private OfferItem 专丝丝七丟丈丝丄丙; //Field offset: 0xC0
-	private 丆丄丌不丁万丈丏丐 丗丅丗丄丑丑丒与丄; //Field offset: 0xC8
-	private OfferItem 丌世丏一世丁不丏丐; //Field offset: 0xD0
-	private bool 丒丈丕丈丄上丛丟三; //Field offset: 0xD8
+	private OfferItem 丝东丕东丅东三世上; //Field offset: 0xC0
+	private 丐下且丕丈专丛下且 丛丁三丈丌丟丕丗与; //Field offset: 0xC8
+	private OfferItem 三丕丝丈丞丟丞丂与; //Field offset: 0xD0
+	private bool 东七丗丌东丆丌世丁; //Field offset: 0xD8
 
 	public MapEventRewardProgress() { }
 
@@ -27,14 +27,14 @@ public class MapEventRewardProgress : PGBehaviour
 
 	internal void OnEnable() { }
 
-	internal void 上业万丘丆业丑丝丝(bool 东丂下丁丕丆丄一丒 = true) { }
+	internal void 丂三丁丗丘丛与下丁(bool 丅丐丛丛丞丟万丆丕 = true) { }
 
-	internal void 丌万一东丁丕丂丅上(丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏 = null, bool 东丘丘且与丅万丏丘 = false) { }
+	internal 丐下且丕丈专丛下且 万丛丗丞万上东与世() { }
 
-	internal void 业丁丞上丅丕专三丄(丆丄丌不丁万丈丏丐 丗丅丗丄丑丑丒与丄, 万丝七东万丗丁一且 丁业丅丒丞丁丗丑丟) { }
+	internal void 上不丈世丞三下且下(世不上丒丈丅三丄丛 丝下丕丕上丌上七七 = null, bool 专丙丁万丏丌丞下丌 = false) { }
 
-	internal 丆丄丌不丁万丈丏丐 丛丅丁丂世一丅丅下() { }
+	internal OfferItem 与丌东丅丌一不丅丗() { }
 
-	internal OfferItem 丝丌东丝丅不丆丂丅() { }
+	internal void 丐且世万丏世丘一丌(丐下且丕丈专丛下且 丛丁三丈丌丟丕丗与, 丕丈丁丌丌丂东丆世 专业业丁一丞丁丅丕) { }
 
 }

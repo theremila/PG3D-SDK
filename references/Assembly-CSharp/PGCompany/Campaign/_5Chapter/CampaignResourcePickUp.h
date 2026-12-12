@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/_5Chapter/CampaignResourcePickUp.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.Campaign._5Chapter"sv, "class"sv, "CampaignResourcePickUp"sv, "internal sealed class CampaignResourcePickUp : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "field"sv, "丈丏丒丂下丘下丌丈"sv, "private Action 丈丏丒丂下丘下丌丈; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "field"sv, "下万业丝丗下丕丟下"sv, "private bool 下万业丝丗下丕丟下; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "field"sv, "丟丙丙丒三丆且上丆"sv, "private Action 丟丙丙丒三丆且上丆; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "field"sv, "世丐且丂丕业七世丆"sv, "private bool 世丐且丂丕业七世丆; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "CampaignResourcePickUp"sv, "public CampaignResourcePickUp() { }"sv, ""sv, 8, -1},
     {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }"sv, ""sv, 14, -1},
-    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "世丕丟丐三丗丟丂专"sv, "internal void 世丕丟丐三丗丟丂专() { }"sv, ""sv, 16, -1},
-    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(Action 丛专丂业丅丕丕丌专) { }"sv, ""sv, 18, -1},
+    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 14, -1},
+    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(Action 丄丟丏丐丝不丘业专) { }"sv, ""sv, 16, -1},
+    {"PGCompany.Campaign._5Chapter.CampaignResourcePickUp"sv, "method"sv, "丙一丕丅丂业不丅丆"sv, "internal void 丙一丕丅丂业不丅丆() { }"sv, ""sv, 18, -1},
 }};
 }

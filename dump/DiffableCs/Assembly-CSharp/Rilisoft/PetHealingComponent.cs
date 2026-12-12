@@ -2,11 +2,11 @@ namespace Rilisoft;
 
 public class PetHealingComponent : MonoBehaviour
 {
-	private 丞丅世且丐丞丁丆且 丈不专丝专丈丕丅三; //Field offset: 0x20
-	private PetEngine 世丞丂三上丘丑丘不; //Field offset: 0x28
-	private float 专丒丁丏丁丑上丒下; //Field offset: 0x30
+	private 下丒世丂丒丁丌不下 业丑专丛三世丈丞丟; //Field offset: 0x20
+	private PetEngine 上丙丗业不丁丝丐上; //Field offset: 0x28
+	private float 丘丈丗丐丒丁丕丐世; //Field offset: 0x30
 
-	private float 且三一不丙丝上万东
+	private float 丐丛专一上七丐丘丞
 	{
 		private get { } //Length: 7
 	}
@@ -17,10 +17,10 @@ public class PetHealingComponent : MonoBehaviour
 
 	private void Update() { }
 
-	private float 丁丟一丌丂下丘丗丏() { }
+	private float 下丆七东丞丑丏丝下() { }
 
-	private void 丄世一丄丞丞丂丑不(丞丅世且丐丞丁丆且 丅不下与不丙丘丒世, 丞丅世且丐丞丁丆且 上丌专丅丑丏丅丘业) { }
+	private void 丏丙丅万与三丕丕丟(下丒世丂丒丁丌不下 下专世三三专丛丌丑, 下丒世丂丒丁丌不下 丌三丅丝丕丟丁与丘) { }
 
-	internal void 三丗丁丗东丗丑不丞() { }
+	internal void 丐与丈丆丆东且丈不() { }
 
 }

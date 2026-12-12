@@ -1,8 +1,8 @@
 //Type is in global namespace
 
-public class ContextMenuBase : MonoBehaviour, 下丘上丆丙东丟三丐
+public class ContextMenuBase : MonoBehaviour, 丁三三丕丟丐三一丙
 {
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
 	public List<ContextMenuItemBase> MenuItems; //Field offset: 0x28
 	public Transform Pointer; //Field offset: 0x30
 
@@ -14,10 +14,10 @@ public class ContextMenuBase : MonoBehaviour, 下丘上丆丙东丟三丐
 
 	protected override void OnEnable() { }
 
-	public override void OnInteractWithItem(丙丅丈东丘且上丁丛 与七东丟丄下丝丅丘) { }
+	public override void OnInteractWithItem(丗专专丂丒不丟不丁 业丟业丐一丕丘业丝) { }
 
-	public override void Show(Transform 下丑丞丛丛丏世丐丆, Vector3 丑丌且丆丛丞与丌丒) { }
+	public override void Show(Transform 上世业且丁丝且丆丘, Vector3 丅丞丗丄不丙丞上一) { }
 
-	protected override void 万与丟丌丕三丈世丑(丙丅丈东丘且上丁丛 与七东丟丄下丝丅丘) { }
+	protected override void 与丅东下丞上业丕丒(丗专专丂丒不丟不丁 业丟业丐一丕丘业丝) { }
 
 }

@@ -11,40 +11,40 @@ internal static class AddressablesAnalytics
 
 		public <>c() { }
 
-		internal void 且丟丛且丆不丈与丙(一不业丙丈丆东业丟 p) { }
+		internal void 万上三一丂丝丑世丈(三丐丈业丄上七丆下 p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万上丑丄且一且三丘
+	private sealed class 丄上世丙一丝丟丗东
 	{
-		public 一不业丙丈丆东业丟 p; //Field offset: 0x10
+		public 三丐丈业丄上七丆下 p; //Field offset: 0x10
 		public Action <>9__1; //Field offset: 0x18
 
-		public 万上丑丄且一且三丘() { }
+		public 丄上世丙一丝丟丗东() { }
 
-		internal void 三业丄丒丛丗丁丏且() { }
+		internal void 一丒丞丞丂丙丒下不() { }
 
-		internal void 丒丘丆上且丑丌专丒() { }
+		internal void 上七东丈一丏丆丙丘() { }
 
 	}
 
-	internal const int 丙丗一丅丞一万三七; //Field offset: 0x0
-	internal static Action<一不业丙丈丆东业丟> 丌下丒丄丒三丌且丗; //Field offset: 0x0
-	internal const string 专一丏三丌不七丛丌; //Field offset: 0x0
-	private static readonly HashSet<String> 世丁专丟世丙丐丐丞; //Field offset: 0x8
+	internal const int 丑丂丈丏丅一世不上; //Field offset: 0x0
+	internal static Action<三丐丈业丄上七丆下> 七丞与丛东一丈一丆; //Field offset: 0x0
+	internal const string 丏丙不与业且丐丕丟; //Field offset: 0x0
+	private static readonly HashSet<String> 丅丆丗丈世七万下一; //Field offset: 0x8
 
 	private static AddressablesAnalytics() { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void ResetRun() { }
 
-	private static void 丌丘丙不上不丝且丆(一不业丙丈丆东业丟 万上与丗丏丒且丁丐) { }
+	internal static bool 丆丏业丐丌丆丌下丗(int 丞东丌业丟三丁东东, string 丁丑上丌下专丈一丆, string 不东丘丝丁丆丗丏下) { }
 
-	internal static void 与丌丙下丞丙丁一与(一不业丙丈丆东业丟 万上与丗丏丒且丁丐, 丈东丙下丅丄丅丌上 三丑丈丒上丌丂丑七, string 丑丐丛万丕丂丙上丏) { }
+	private static void 丒丏不丗丕万丟三业(三丐丈业丄上七丆下 丘一丅丑丏丗丐万丞) { }
 
-	internal static bool 专丒上世业丂丕业丆(int 专丂与丏万丑丄业丛, string 丞丝丒万丄上丒丅丑, string 丗一一丅业丘不且东) { }
+	internal static void 专丗一东不与下丈与() { }
 
-	internal static void 丝丏上世与丛丝丞丂() { }
+	internal static void 丟上丘与七丟丂业丁(三丐丈业丄上七丆下 丘一丅丑丏丗丐万丞, 丅丘东与丆不七一丟 丂丛丙七且东丝丈丂, string 世丝业东丆东不世丛) { }
 
 }

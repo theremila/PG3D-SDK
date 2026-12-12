@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/BlindSettings.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "BlindSettings"sv, "internal class BlindSettings : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"BlindSettings\", menuName = \"ScriptableObjects/BlindSettings\", order = 0)]"sv, 4, -1},
     {"BlindSettings"sv, "field"sv, "_instance"sv, "private static BlindSettings _instance; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"BlindSettings"sv, "field"sv, "names"sv, "private List<丄与下丞下下丄丏丟> names; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
+    {"BlindSettings"sv, "field"sv, "names"sv, "private List<丙不丄丗丐丗东与三> names; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
     {"BlindSettings"sv, "field"sv, "effectPaths"sv, "private List<String> effectPaths; //Field offset: 0x20"sv, "[SerializeField]"sv, 10, 32},
     {"BlindSettings"sv, "property"sv, "Instance"sv, "internal static BlindSettings Instance"sv, ""sv, 12, -1},
     {"BlindSettings.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 206"sv, ""sv, 14, -1},
     {"BlindSettings"sv, "method"sv, "BlindSettings"sv, "public BlindSettings() { }"sv, ""sv, 17, -1},
     {"BlindSettings"sv, "method"sv, "get_Instance"sv, "internal static BlindSettings get_Instance() { }"sv, ""sv, 19, -1},
-    {"BlindSettings"sv, "method"sv, "一丌且且不一专专丕"sv, "internal string 一丌且且不一专专丕(丄与下丞下下丄丏丟 丂丙丟丞丈丆丄丟丄) { }"sv, ""sv, 21, -1},
-    {"BlindSettings"sv, "method"sv, "下丌东东世丗与丙丌"sv, "internal bool 下丌东东世丗与丙丌(丄与下丞下下丄丏丟 丘丄且丌丁丐丝丂丅) { }"sv, ""sv, 23, -1},
+    {"BlindSettings"sv, "method"sv, "一丆专丟丞丘业七万"sv, "internal string 一丆专丟丞丘业七万(丙不丄丗丐丗东与三 丐丌丏丈丝专丕丗丘) { }"sv, ""sv, 21, -1},
+    {"BlindSettings"sv, "method"sv, "丑专一丐业七七丕丄"sv, "internal bool 丑专一丐业七七丕丄(丙不丄丗丐丗东与三 七不与丅丛丌下东三) { }"sv, ""sv, 23, -1},
 }};
 }

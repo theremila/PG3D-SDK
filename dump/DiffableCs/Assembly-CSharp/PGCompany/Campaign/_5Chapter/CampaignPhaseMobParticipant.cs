@@ -2,22 +2,22 @@ namespace PGCompany.Campaign._5Chapter;
 
 internal sealed class CampaignPhaseMobParticipant : PGBehaviour
 {
-	internal static Action<Vector3> 丏丏下三丘丄丗业丕; //Field offset: 0x0
+	internal static Action<Vector3> 丒丘丞丁丝下丝丑丙; //Field offset: 0x0
 	[CompilerGenerated]
-	private bool <丑丑万丝丞七一且丄>k__BackingField; //Field offset: 0x50
+	private bool <丁丐丐丟丌下丘下丄>k__BackingField; //Field offset: 0x50
 	[SerializeField]
 	private int _spawnPhase; //Field offset: 0x54
-	private BaseBot 丒三业且丌丄丕一丌; //Field offset: 0x58
-	private BotAiController 丘七且丒丙丈上与丒; //Field offset: 0x60
-	private bool 丕丙丈丞丙丗丛丟丌; //Field offset: 0x68
-	private bool 丏丅丅下世丞七丒丗; //Field offset: 0x69
+	private BaseBot 不与专丁丒与丈丕下; //Field offset: 0x58
+	private BotAiController 不丂不丂丗一丒下丘; //Field offset: 0x60
+	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x68
+	private bool 丑丑东丘丕丒丒丌世; //Field offset: 0x69
 
-	internal int 不丘业丁业三不且丞
+	internal int 丅丗丄专下世世丄丞
 	{
 		internal get { } //Length: 4
 	}
 
-	internal bool 丙丝七业且丘七丒丈
+	internal bool 丙丙七丏世丘东丈丝
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -31,18 +31,18 @@ internal sealed class CampaignPhaseMobParticipant : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 一丆上业丆东三丙业() { }
+	private void 下丙东丞丈与丂丝丈(int 丕一业丁丛业丑丏三) { }
+
+	internal void 丌专丏丂丅丄丞丒丌() { }
 
 	[CompilerGenerated]
-	internal void 丂丁丏丙丛世世业七(bool 丞丟丟上七丗不下丐) { }
+	internal bool 丑与丌丕世且一业上() { }
 
-	internal void 丐丘三万下丟万丑丐() { }
+	internal int 丙业丗东与且丝丗丟() { }
 
-	private void 丘丁丏丘丄一下丙且(int 且三丆丝下且丆专一) { }
-
-	internal int 东丁丑专丏丕不丅丙() { }
+	internal void 丞丅丝丗丑丆一一丝() { }
 
 	[CompilerGenerated]
-	internal bool 丝丈丄丁丘丐丗丟丘() { }
+	internal void 丞万丞丐丑丞下下丆(bool 丞丟丙丅下万丒丙七) { }
 
 }

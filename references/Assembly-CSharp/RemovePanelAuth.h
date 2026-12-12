@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/RemovePanelAuth.cs"s
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "RemovePanelAuth"sv, "public class RemovePanelAuth : MonoBehaviour"sv, ""sv, 3, -1},
     {"RemovePanelAuth"sv, "field"sv, "lifetime"sv, "public float lifetime; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"RemovePanelAuth"sv, "field"sv, "与三一上丆不丞丑东"sv, "private float 与三一上丆不丞丑东; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"RemovePanelAuth"sv, "field"sv, "上一不一丘一东七丝"sv, "private bool 上一不一丘一东七丝; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"RemovePanelAuth"sv, "field"sv, "丙丝丟一七世丕三丙"sv, "private float 丙丝丟一七世丕三丙; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"RemovePanelAuth"sv, "field"sv, "丂且且与丂丗丟丗下"sv, "private bool 丂且且与丂丗丟丗下; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"RemovePanelAuth"sv, "method"sv, "RemovePanelAuth"sv, "public RemovePanelAuth() { }"sv, ""sv, 9, -1},
     {"RemovePanelAuth"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
     {"RemovePanelAuth"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},

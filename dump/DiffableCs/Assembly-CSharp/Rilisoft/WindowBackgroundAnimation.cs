@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class WindowBackgroundAnimation : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不七丁丅东下丌世丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘世丛丛丞丝上丏丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class WindowBackgroundAnimation : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不七丁丅东下丌世丑(int <>1__state) { }
+		public 丘世丛丛丞丝上丏丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,14 +40,14 @@ public class WindowBackgroundAnimation : MonoBehaviour
 
 	}
 
-	private GameObject[] 丆丑丙下丈东下丘一; //Field offset: 0x20
-	private int 七与世下丞专丌丂且; //Field offset: 0x28
+	private GameObject[] 丑专丒且丘一不丞丂; //Field offset: 0x20
+	private int 丕丈丐丟丘丅丞丁丞; //Field offset: 0x28
 	public GameObject[] Arrows; //Field offset: 0x30
-	private UIRoot 丆丌不丁丛上一丑一; //Field offset: 0x38
+	private UIRoot 丌业丒上丑专丘世丏; //Field offset: 0x38
 	public bool PlayOnEnable; //Field offset: 0x40
 	public GameObject[] ShineNodes; //Field offset: 0x48
 
-	private UIRoot 丝丗且丗且丄丑丑丈
+	private UIRoot 丙丆丛七丌丒丅丂三
 	{
 		private get { } //Length: 187
 	}
@@ -58,11 +58,11 @@ public class WindowBackgroundAnimation : MonoBehaviour
 
 	public void Play() { }
 
-	private UIRoot 丁丘下丙丂三丝丁丏() { }
+	private UIRoot 丁业七丒丗专丁丅一() { }
 
-	[IteratorStateMachine(typeof(不七丁丅东下丌世丑))]
-	private IEnumerator 万丏丛七丒一三丘不() { }
+	private void 丂七丞丂业下万丘丞(Transform 上世业且丁丝且丆丘) { }
 
-	private void 丕丐丄丑丏七与业世(Transform 下丑丞丛丛丏世丐丆) { }
+	[IteratorStateMachine(typeof(丘世丛丛丞丝上丏丁))]
+	private IEnumerator 丄丈一东丄一专丕丁() { }
 
 }

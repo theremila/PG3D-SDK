@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.ShowItemInfoScreenOnClick"sv, "field"sv, "_possibleStackViewers"sv, "private bool _possibleStackViewers; //Field offset: 0x6A"sv, "[SerializeField]"sv, 16, 106},
     {"PGCompany.ShowItemInfoScreenOnClick"sv, "method"sv, "ShowItemInfoScreenOnClick"sv, "public ShowItemInfoScreenOnClick() { }"sv, ""sv, 18, -1},
     {"PGCompany.ShowItemInfoScreenOnClick"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 20, -1},
-    {"PGCompany.ShowItemInfoScreenOnClick"sv, "method"sv, "丑丑丅丌万一丗丛丞"sv, "internal void 丑丑丅丌万一丗丛丞(Transform 丄下丐丆下下丗三丗) { }"sv, ""sv, 22, -1},
+    {"PGCompany.ShowItemInfoScreenOnClick"sv, "method"sv, "丅丆一七丁丙三不丕"sv, "internal void 丅丆一七丁丙三不丕(Transform 丆丕丞万丁丗东且丝) { }"sv, ""sv, 22, -1},
 }};
 }

@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "LayautOfLayoutsProgressView"sv, "internal class LayautOfLayoutsProgressView : BaseProgressView"sv, ""sv, 3, -1},
     {"LayautOfLayoutsProgressView"sv, "field"sv, "maxLayoutSize"sv, "internal int maxLayoutSize; //Field offset: 0x130"sv, "[SerializeField]"sv, 6, 304},
     {"LayautOfLayoutsProgressView"sv, "field"sv, "poolGroup"sv, "internal MiniPoolGroup poolGroup; //Field offset: 0x138"sv, "[SerializeField]"sv, 8, 312},
-    {"LayautOfLayoutsProgressView"sv, "field"sv, "丆丒七世丌丕丏丁丁"sv, "private List<SimpleProgressCellsLayout> 丆丒七世丌丕丏丁丁; //Field offset: 0x140"sv, ""sv, 9, 320},
+    {"LayautOfLayoutsProgressView"sv, "field"sv, "丛七世丙三丒一万丘"sv, "private List<SimpleProgressCellsLayout> 丛七世丙三丒一万丘; //Field offset: 0x140"sv, ""sv, 9, 320},
     {"LayautOfLayoutsProgressView"sv, "method"sv, "LayautOfLayoutsProgressView"sv, "public LayautOfLayoutsProgressView() { }"sv, ""sv, 11, -1},
-    {"LayautOfLayoutsProgressView"sv, "method"sv, "丂丗丗三一与丆七丂"sv, "private void 丂丗丗三一与丆七丂(List<七世丒丂不万上丅东> 丐丆七一一七七丒丐) { }"sv, ""sv, 13, -1},
-    {"LayautOfLayoutsProgressView"sv, "method"sv, "专丛与丝七东丛不一"sv, "protected virtual void 专丛与丝七东丛不一() { }"sv, ""sv, 15, -1},
-    {"LayautOfLayoutsProgressView"sv, "method"sv, "业丁丞上丅丕专三丄"sv, "protected virtual void 业丁丞上丅丕专三丄() { }"sv, ""sv, 17, -1},
+    {"LayautOfLayoutsProgressView"sv, "method"sv, "丐且世万丏世丘一丌"sv, "protected virtual void 丐且世万丏世丘一丌() { }"sv, ""sv, 13, -1},
+    {"LayautOfLayoutsProgressView"sv, "method"sv, "专丞丁东与专不丄丏"sv, "protected virtual void 专丞丁东与专不丄丏() { }"sv, ""sv, 15, -1},
+    {"LayautOfLayoutsProgressView"sv, "method"sv, "丘丂丆丗丂世丈丏下"sv, "private void 丘丂丆丗丂世丈丏下(List<与丙丐丄丟万丏专东> 丈丛东丟业丘丛丗丕) { }"sv, ""sv, 17, -1},
 }};
 }

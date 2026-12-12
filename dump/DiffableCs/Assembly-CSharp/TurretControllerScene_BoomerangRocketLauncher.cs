@@ -2,15 +2,8 @@
 
 internal sealed class TurretControllerScene_BoomerangRocketLauncher : TurretControllerScene_Tower
 {
-	private enum 丐丞丕丘丟丘不丑世 : int
-	{
-		ReadyForShot = 0,
-		Shooting = 1,
-		Reloading = 2,
-	}
-
 	[CompilerGenerated]
-	private sealed class 丝丕一丕丂丑丐丑丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丏丘不丑丗且且丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -29,7 +22,7 @@ internal sealed class TurretControllerScene_BoomerangRocketLauncher : TurretCont
 		}
 
 		[DebuggerHidden]
-		public 丝丕一丕丂丑丐丑丛(int <>1__state) { }
+		public 丌丏丘不丑丗且且丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,6 +40,13 @@ internal sealed class TurretControllerScene_BoomerangRocketLauncher : TurretCont
 
 	}
 
+	private enum 丕丌世丏丕丘丘丁世 : int
+	{
+		ReadyForShot = 0,
+		Shooting = 1,
+		Reloading = 2,
+	}
+
 	[Header("Boomerang Rocketslauncher settings")]
 	[SerializeField]
 	private AudioClip shotClip; //Field offset: 0x2A0
@@ -58,40 +58,40 @@ internal sealed class TurretControllerScene_BoomerangRocketLauncher : TurretCont
 	private GameObject currentRocket; //Field offset: 0x2B8
 	[SerializeField]
 	internal float deltaY; //Field offset: 0x2C0
-	private ShurikenMovementTurretRocket 丑业丐世丒丙下丆三; //Field offset: 0x2C8
-	private ShurikenAttackTurretRocket 业业丗世丅与且丕丑; //Field offset: 0x2D0
-	private Vector3 丒丂丅与与丂世丁丞; //Field offset: 0x2D8
+	private ShurikenMovementTurretRocket 世万与丆七丛丌世一; //Field offset: 0x2C8
+	private ShurikenAttackTurretRocket 丟丘上丘丁不丐专三; //Field offset: 0x2D0
+	private Vector3 世丕丆丐丌不与丕丞; //Field offset: 0x2D8
 	[SerializeField]
-	private 丐丞丕丘丟丘不丑世 currentState; //Field offset: 0x2E4
-	private bool 丝与丐丏丑丛七丁上; //Field offset: 0x2E8
+	private 丕丌世丏丕丘丘丁世 currentState; //Field offset: 0x2E4
+	private bool 世丐下丟丐丏世上东; //Field offset: 0x2E8
 
 	public TurretControllerScene_BoomerangRocketLauncher() { }
 
 	protected virtual void Start() { }
 
-	public virtual void StartDeactivate(bool 东丁世不不万丑七专) { }
+	public virtual void StartDeactivate(bool 上丈丈丐丗不世且世) { }
 
 	protected virtual void Update() { }
 
-	private void 一丛丑丈丕丕丈丛下() { }
+	private float 一与下丑丈丛丗七东() { }
 
-	[IteratorStateMachine(typeof(丝丕一丕丂丑丐丑丛))]
-	private IEnumerator 丆东业丅万丐世丈三() { }
+	[IteratorStateMachine(typeof(丌丏丘不丑丗且且丝))]
+	private IEnumerator 丄丁丙业丝不上丝丘() { }
 
-	protected virtual void 上丈且丞丙丟且丙丕() { }
+	protected virtual void 丄万丒丈丝丁业一丄() { }
 
-	internal void 与丄与丙下业丞丒下() { }
+	protected virtual void 三丟丟丄丅专与业丕() { }
 
-	protected virtual void 丑下丘业丐丑丈丑丂() { }
+	protected virtual void 不丘上不丄不东丘丅() { }
 
-	internal void 丘丁丁丏且专丅丞丄() { }
+	internal void 与丛丒丕世上丕丁丙() { }
 
-	protected virtual void 业丛丏丂丏丆丕上上() { }
+	private void 丐业丒丐业上丘三丛() { }
 
-	private float 东不丅丐不丙上不业() { }
+	internal void 丘丘不丑丛丕丐丂业() { }
 
-	private void 丝丟丒丙万世丕丞万() { }
+	private void 丛丘上上丒丙丛业丅() { }
 
-	protected virtual void 丟丗丁丒丑一丏丟不() { }
+	protected virtual void 丝丁世丘世上七丙丑() { }
 
 }

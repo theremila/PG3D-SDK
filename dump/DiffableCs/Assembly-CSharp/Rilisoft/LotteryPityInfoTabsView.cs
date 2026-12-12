@@ -10,7 +10,7 @@ internal sealed class LotteryPityInfoTabsView : LotteryPityViewBase
 	private GameObject _guaranteeNote; //Field offset: 0x48
 	[SerializeField]
 	private UILabel _guaranteeNoteLabel; //Field offset: 0x50
-	private EventDelegate 丏万丗专丞与丞丛丟; //Field offset: 0x58
+	private EventDelegate 丟丒一丈丗东且丗业; //Field offset: 0x58
 
 	public LotteryPityInfoTabsView() { }
 
@@ -18,10 +18,10 @@ internal sealed class LotteryPityInfoTabsView : LotteryPityViewBase
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 丄一下丙丆丂专丛丕(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丗丐丝丘丄丗丂丅丘 丗丁丈丒丕三丗东丅) { }
+	protected virtual void 七专丕丝丅下一丟丆(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
 
-	private static string 丛七东丕下丐丐丞与(丘丌丑专七专七世丈 丘下丘丘一上丌且丕, 丗丐丝丘丄丗丂丅丘 丗丁丈丒丕三丗东丅, 上上世丏丟丁丝一三 丏丆一丌专丁丙东丞) { }
+	private static string 丅丕丙丙万三丐一丗(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且, 丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝) { }
 
-	private void 丝且世丏丆三丈丏丌() { }
+	private void 丑七丒丟丙且东世上() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_df80649ae03a7b3d8991 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Modes/PumpkinHunting/PumpkinHuntingTutorialBanner.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"Modes.PumpkinHunting"sv, "class"sv, "PumpkinHuntingTutorialBanner"sv, "internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 三一丈七东丆丙丟丞"sv, ""sv, 3, -1},
+    {"Modes.PumpkinHunting"sv, "class"sv, "PumpkinHuntingTutorialBanner"sv, "internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
     {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "PumpkinHuntingTutorialBanner"sv, "public PumpkinHuntingTutorialBanner() { }"sv, ""sv, 6, -1},
     {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
     {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 10, -1},
@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 20, -1},
     {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 22, -1},
     {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 24, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "不丅三丘一不丏丏不"sv, "internal static void 不丅三丘一不丏丏不() { }"sv, ""sv, 26, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "丁丄丟丅世丂丄七丛"sv, "internal static void 丁丄丟丅世丂丄七丛() { }"sv, ""sv, 26, -1},
 }};
 }

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/ItemPreviewInArmoryD
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "ItemPreviewInArmoryDrag"sv, "public class ItemPreviewInArmoryDrag : MonoBehaviour"sv, ""sv, 3, -1},
     {"ItemPreviewInArmoryDrag"sv, "method"sv, "ItemPreviewInArmoryDrag"sv, "public ItemPreviewInArmoryDrag() { }"sv, ""sv, 6, -1},
-    {"ItemPreviewInArmoryDrag"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 丏丟七东上上且丑且) { }"sv, ""sv, 8, -1},
+    {"ItemPreviewInArmoryDrag"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }"sv, ""sv, 8, -1},
 }};
 }

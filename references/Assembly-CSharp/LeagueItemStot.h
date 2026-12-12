@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LeagueItemStot.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "LeagueItemStot"sv, "public class LeagueItemStot : MonoBehaviour"sv, ""sv, 3, -1},
-    {"LeagueItemStot"sv, "field"sv, "下丛丙专且丛丛专丟"sv, "private Color 下丛丙专且丛丛专丟; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"LeagueItemStot"sv, "field"sv, "丄丂与不世不丈一丞"sv, "private Color 丄丂与不世不丈一丞; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"LeagueItemStot"sv, "field"sv, "_lockIndicator"sv, "private GameObject _lockIndicator; //Field offset: 0x30"sv, "[SerializeField]"sv, 7, 48},
     {"LeagueItemStot"sv, "field"sv, "_texture"sv, "private UIBasicSprite _texture; //Field offset: 0x38"sv, "[SerializeField]"sv, 9, 56},
     {"LeagueItemStot"sv, "method"sv, "LeagueItemStot"sv, "public LeagueItemStot() { }"sv, ""sv, 11, -1},
     {"LeagueItemStot"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"LeagueItemStot"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 15, -1},
-    {"LeagueItemStot"sv, "method"sv, "Set"sv, "public void Set(Texture 丅东不丄与丕丗一丌, bool 不世丒丁丌且丄丁丑, bool 三世丆丈丈丌丏七丌) { }"sv, ""sv, 17, -1},
-    {"LeagueItemStot"sv, "method"sv, "丂丁不丂丆丕丕丞丆"sv, "private UIBasicSprite 丂丁不丂丆丕丕丞丆() { }"sv, ""sv, 19, -1},
-    {"LeagueItemStot"sv, "method"sv, "丅专丗丏丏丞东丅丌"sv, "private void 丅专丗丏丏丞东丅丌(Texture 丅东不丄与丕丗一丌, Color 下三东上丆三丘丟丈) { }"sv, ""sv, 21, -1},
+    {"LeagueItemStot"sv, "method"sv, "Set"sv, "public void Set(Texture 丈丐丑业丘东丆不丒, bool 丅且且上丆丘七丁万, bool 丐丑七丒丙且丏丞丙) { }"sv, ""sv, 17, -1},
+    {"LeagueItemStot"sv, "method"sv, "丄东下丙丕丒三万丆"sv, "private UIBasicSprite 丄东下丙丕丒三万丆() { }"sv, ""sv, 19, -1},
+    {"LeagueItemStot"sv, "method"sv, "丗世世丌丂丟业且丕"sv, "private void 丗世世丌丂丟业且丕(Texture 丈丐丑业丘东丆不丒, Color 丘东专丑七丗丌业世) { }"sv, ""sv, 21, -1},
 }};
 }

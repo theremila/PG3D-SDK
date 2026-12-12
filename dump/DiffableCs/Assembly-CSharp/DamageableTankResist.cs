@@ -2,14 +2,14 @@
 
 internal sealed class DamageableTankResist : DamageableObjectResist
 {
-	private float 七丄丕丅丐丈丝下丗; //Field offset: 0x50
+	private float 不业专丑丛丒且丗丐; //Field offset: 0x50
 
 	public DamageableTankResist() { }
 
-	internal void 一且不丄丏丅丕丝丈(float 丐三丙不丆业业三万) { }
+	internal virtual float 丂三丒丌丝丈世丑丟(世一世丝三丅丗东丏 业丒不七丂丄丒丝丆) { }
 
-	internal float 丂上世七丁丛丟业丑() { }
+	internal void 不东丈不丄与丛丄七(float 下世丛一丈世丂丆丁) { }
 
-	internal virtual float 东专丘上丌丝丈与丁(东与一丈丄丅丒丟丁 丞专丌东世丄万与丑) { }
+	internal float 且丅且丌丙丏丘丌一() { }
 
 }

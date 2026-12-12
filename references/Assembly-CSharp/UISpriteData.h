@@ -29,10 +29,10 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UISpriteData"sv, "method"sv, "UISpriteData"sv, "public UISpriteData() { }"sv, ""sv, 29, -1},
     {"UISpriteData"sv, "method"sv, "get_hasBorder"sv, "public bool get_hasBorder() { }"sv, ""sv, 31, -1},
     {"UISpriteData"sv, "method"sv, "get_hasPadding"sv, "public bool get_hasPadding() { }"sv, ""sv, 33, -1},
-    {"UISpriteData"sv, "method"sv, "三丌丌万七丕丐丂丅"sv, "public void 三丌丌万七丕丐丂丅(int 丈丞丗丞丞丂世丆丒, int 丅三丟丌不丙丙丆世, int 丘丒下丛丒丂丅丄丐, int 丂丈丛世丒丟丐一不) { }"sv, ""sv, 35, -1},
-    {"UISpriteData"sv, "method"sv, "三丐丂丘丐丈世丙丐"sv, "public void 三丐丂丘丐丈世丙丐(UISpriteData 世丏丛丕万丝且丝丁) { }"sv, ""sv, 37, -1},
-    {"UISpriteData"sv, "method"sv, "上丐不专且七丏丕下"sv, "public void 上丐不专且七丏丕下(int 万丟一专一下与下下, int 下丛丞丞丆丐丌丈丞, int 业万丑东不丗丆下七, int 丆一丞下丁不丒不世) { }"sv, ""sv, 39, -1},
-    {"UISpriteData"sv, "method"sv, "丑业三丕下丒上丗万"sv, "public void 丑业三丕下丒上丗万(UISpriteData 世丏丛丕万丝且丝丁) { }"sv, ""sv, 41, -1},
-    {"UISpriteData"sv, "method"sv, "丕上丙丞世丛一丟丈"sv, "public void 丕上丙丞世丛一丟丈(int 万丟一专一下与下下, int 下丛丞丞丆丐丌丈丞, int 业万丑东不丗丆下七, int 丆一丞下丁不丒不世) { }"sv, ""sv, 43, -1},
+    {"UISpriteData"sv, "method"sv, "一丗七世丌丕丝丑丄"sv, "public void 一丗七世丌丕丝丑丄(UISpriteData 丆一下丟丕且丐丘丙) { }"sv, ""sv, 35, -1},
+    {"UISpriteData"sv, "method"sv, "三万下丐丌丅丈丄丘"sv, "public void 三万下丐丌丅丈丄丘(UISpriteData 丆一下丟丕且丐丘丙) { }"sv, ""sv, 37, -1},
+    {"UISpriteData"sv, "method"sv, "与丝丈不丒丄丁丌丏"sv, "public void 与丝丈不丒丄丁丌丏(int 丅丄丆且丑丕七丂丞, int 丂丒不下丂丞丗丂一, int 七丅与东与丌与丌丒, int 丘丈专东丕世三丛丅) { }"sv, ""sv, 39, -1},
+    {"UISpriteData"sv, "method"sv, "丕东七丄丏三丘丁丆"sv, "public void 丕东七丄丏三丘丁丆(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂, int 丗丅不丝万丝丂丁上, int 丟且丗与丙丛七丗万) { }"sv, ""sv, 41, -1},
+    {"UISpriteData"sv, "method"sv, "丙丒一下且丒且丞不"sv, "public void 丙丒一下且丒且丞不(int 丅丄丆且丑丕七丂丞, int 丂丒不下丂丞丗丂一, int 七丅与东与丌与丌丒, int 丘丈专东丕世三丛丅) { }"sv, ""sv, 43, -1},
 }};
 }

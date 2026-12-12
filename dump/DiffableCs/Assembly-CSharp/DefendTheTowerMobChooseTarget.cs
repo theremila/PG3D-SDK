@@ -2,47 +2,47 @@
 
 internal sealed class DefendTheTowerMobChooseTarget : MobChooseNewTarget
 {
-	internal DefendTheTowerCurrentAiState 与万丙丕丕丆丞上丆; //Field offset: 0x68
-	internal List<丌三丗世丞三丆丒丘> 东丘丏且丙丙丟丞丏; //Field offset: 0x70
-	internal List<DamageableObject> 丕丁丘丆丕专且丆丗; //Field offset: 0x78
-	private Dictionary<东与一丈丄丅丒丟丁, Single> 万丏丗丗丆丒丏下且; //Field offset: 0x80
-	private NavMeshPath 丙与丛与东七且丝丙; //Field offset: 0x88
-	private bool 世东与丁东且丈专丏; //Field offset: 0x90
-	private float 东丛专三与丟丂丈丂; //Field offset: 0x94
-	private Vector3 业三上不丞专丕丁丐; //Field offset: 0x98
-	private bool 丛与丐东上不丁丐丄; //Field offset: 0xA4
-	private float 丒丒丒业丈三丗上三; //Field offset: 0xA8
-	private float 业与东丈丑不三丟丅; //Field offset: 0xAC
-	private float 世丅不丝丘东专丈与; //Field offset: 0xB0
-	private NavMeshAgent 丌丐丆且丅丝万东丙; //Field offset: 0xB8
-	private NavMeshHit 与丕丅丂丆丞丅万丟; //Field offset: 0xC0
-	private float 丞业丒且东丄世丈三; //Field offset: 0xE4
-	private bool 丏且丘一丅丑与丟丈; //Field offset: 0xE8
-	private bool 丟丘世丅东丈下下丕; //Field offset: 0xE9
-	private float 丕丁东专丛丅丙丌万; //Field offset: 0xEC
+	internal DefendTheTowerCurrentAiState 不不丅丟丅不东丒不; //Field offset: 0x68
+	internal List<万丙丑丞不丞与丗丝> 与三丒七丄不丑丞七; //Field offset: 0x70
+	internal List<DamageableObject> 三且丅丂世七丅不七; //Field offset: 0x78
+	private Dictionary<世一世丝三丅丗东丏, Single> 丆三丞丁丞世丐丘丗; //Field offset: 0x80
+	private NavMeshPath 丄丕与丞丈丗丂专上; //Field offset: 0x88
+	private bool 丘丕丐丂丄丐丆一丙; //Field offset: 0x90
+	private float 丂与丈丟三丙丂丏丞; //Field offset: 0x94
+	private Vector3 丁丘丒业丞七万丘丆; //Field offset: 0x98
+	private bool 且专下丒丐上丆丛丂; //Field offset: 0xA4
+	private float 与丆专丏丒下丄世世; //Field offset: 0xA8
+	private float 丛丆东丏丙丄上东丄; //Field offset: 0xAC
+	private float 丁与丌三与丕三七丞; //Field offset: 0xB0
+	private NavMeshAgent 丟下万丛且丌一万丝; //Field offset: 0xB8
+	private NavMeshHit 业丗丂上东下与一丝; //Field offset: 0xC0
+	private float 万且下丟丑上丘丂丗; //Field offset: 0xE4
+	private bool 且三丄丂东丑三丙东; //Field offset: 0xE8
+	private bool 丆丘丟万一丞丕丏丂; //Field offset: 0xE9
+	private float 丕丕上三丗丛丈专丟; //Field offset: 0xEC
 
 	public DefendTheTowerMobChooseTarget() { }
 
 	private void Awake() { }
 
-	public static float GetPathSqrLength(NavMeshPath 丄上业丆丑七且丞不) { }
+	public static float GetPathSqrLength(NavMeshPath 丟丆丙丁丗上丄东丆) { }
 
-	private void SetTarget(东与一丈丄丅丒丟丁 下丑丞丛丛丏世丐丆) { }
+	private void SetTarget(世一世丝三丅丗东丏 上世业且丁丝且丆丘) { }
 
 	private void Update() { }
 
-	private void 丂丑世丟丘七丛不且() { }
+	private bool 七丈丐东东丏且专上(Vector3 世丕丆丐丌不与丕丞, NavMeshPath 丟丆丙丁丗上丄东丆) { }
 
-	private void 万与东一丗丝丙三不() { }
+	private void 三丂东世丘丄丈丕三() { }
 
-	internal virtual void 三丐丁万丗丌丈丛万(BaseBot 丈丝七三业丄丑丁丙, BotAiController 丙万丆专丟丟丒上丒) { }
+	private 世一世丝三丅丗东丏 三下丗丆世世丆丅丕(float 丈不万丄下世且丙丐, float 且下上业丞丁专七上) { }
 
-	private bool 丒业丐三丐丕业丑三(Vector3 丒丂丅与与丂世丁丞, NavMeshPath 丄上业丆丑七且丞不) { }
+	private void 上丂且下一丛丒下丁() { }
 
-	private void 丛不丈丄东丝丈丕丐() { }
+	private void 专丏万丛七世丘丑不() { }
 
-	private 东与一丈丄丅丒丟丁 丛丕丄与丆上丛一丈(float 丏不上丕丈丆下丞丒, float 一世丕丛丅丝且丞三) { }
+	protected virtual void 丕丝万丙丈丘丞丏丈(BaseBot 丗三丌世一丑丒七三, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, float 丛东丁业丅一东七丐) { }
 
-	protected virtual void 东丂东丗丟丝丈与专(BaseBot 丈丝七三业丄丑丁丙, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, float 丙世上丂业万丅丝丛) { }
+	internal virtual void 丘丘上东七与丆丂与(BaseBot 丗三丌世一丑丒七三, BotAiController 与丐一丏丌丄业丄一) { }
 
 }

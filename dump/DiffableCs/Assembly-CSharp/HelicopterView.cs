@@ -3,7 +3,7 @@
 public class HelicopterView : TransportViewBase
 {
 	[CompilerGenerated]
-	private sealed class 下丛下专不丂世万丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丏丄东丝不丄专丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class HelicopterView : TransportViewBase
 		}
 
 		[DebuggerHidden]
-		public 下丛下专不丂世万丏(int <>1__state) { }
+		public 丝丏丄东丝不丄专丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,17 +49,17 @@ public class HelicopterView : TransportViewBase
 	public Material material; //Field offset: 0xC0
 	public Renderer[] renderers; //Field offset: 0xC8
 	public Transform cameraPivot; //Field offset: 0xD0
-	private bool 丕丑下且丏丄丏与丌; //Field offset: 0xD8
-	private Material 丗东丌且东专丒且丄; //Field offset: 0xE0
+	private bool 万丄一三不与东专丐; //Field offset: 0xD8
+	private Material 三丒一丄丐丒世丒丝; //Field offset: 0xE0
 	[CompilerGenerated]
-	private HelicopterController <且一万且与丑丅丞丈>k__BackingField; //Field offset: 0xE8
+	private HelicopterController <丞丟三下一七万丈东>k__BackingField; //Field offset: 0xE8
 
-	internal virtual Material 丑丘下世丂丟万丆丞
+	internal virtual Material 丝丏丏且万丛丂东丕
 	{
 		internal get { } //Length: 311
 	}
 
-	internal HelicopterController 丘丄业七丁丙三丝且
+	internal HelicopterController 丞丘丝不丑丞丟丅丁
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -69,17 +69,17 @@ public class HelicopterView : TransportViewBase
 
 	public HelicopterView() { }
 
-	[IteratorStateMachine(typeof(下丛下专不丂世万丏))]
-	protected virtual IEnumerator 丆七东丐丞万丅专丐() { }
+	[IteratorStateMachine(typeof(丝丏丄东丝不丄专丕))]
+	protected virtual IEnumerator 不丘与丆丒万丅下且() { }
+
+	private void 不丝东七不丝丒丛丗() { }
+
+	internal virtual Material 丒丝丂丕且丏世丒丆() { }
 
 	[CompilerGenerated]
-	internal HelicopterController 万丑丙万七丈且丛世() { }
+	internal void 且专丈丞丟丕丒专三(HelicopterController 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 下丈丞专上丏丅东下(HelicopterController 丞丟丟上七丗不下丐) { }
-
-	internal virtual Material 丕世丆丕上丅丕世一() { }
-
-	private void 丝丁丆三丅丘丙丛丙() { }
+	internal HelicopterController 丞丑且三丏丙丘上丅() { }
 
 }

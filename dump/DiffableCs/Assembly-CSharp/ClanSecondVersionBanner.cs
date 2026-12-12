@@ -3,7 +3,7 @@
 internal sealed class ClanSecondVersionBanner : PGBehaviour
 {
 	[CompilerGenerated]
-	private static bool <丘丄丞丁丒三东丗世>k__BackingField; //Field offset: 0x0
+	private static bool <丌丄丑业丐下且业丐>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private List<UIButton> _closeButtons; //Field offset: 0x50
 	[SerializeField]
@@ -13,7 +13,7 @@ internal sealed class ClanSecondVersionBanner : PGBehaviour
 	[SerializeField]
 	private GameObject _oneButtonContainer; //Field offset: 0x68
 
-	internal static bool 专业业丕丈丄丈世丘
+	internal static bool 丑丏且丑丄与丅上七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -29,12 +29,12 @@ internal sealed class ClanSecondVersionBanner : PGBehaviour
 
 	public void U_Update() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	[CompilerGenerated]
+	internal static void 丌丏丗丆丆东丒丈丄(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static bool 上丏丈丁丆上东丏下() { }
+	internal static bool 丌丝不业丆丛丐丝丝() { }
 
-	[CompilerGenerated]
-	internal static void 世七七万一且东丙丟(bool 丞丟丟上七丗不下丐) { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

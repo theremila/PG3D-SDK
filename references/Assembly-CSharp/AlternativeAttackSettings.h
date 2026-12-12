@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlternativeAttackSettings.cs"sv;
 inline constexpr std::array<Declaration, 31> declarations{{
     {""sv, "class"sv, "AlternativeAttackSettings"sv, "public class AlternativeAttackSettings"sv, ""sv, 3, -1},
-    {"AlternativeAttackSettings"sv, "field"sv, "typeAlternativeAttack"sv, "public 世下丞丏万业丆东丟 typeAlternativeAttack; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"AlternativeAttackSettings"sv, "field"sv, "typeAlternativeAttack"sv, "public 丙丌丞丁专且丐丆丗 typeAlternativeAttack; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"AlternativeAttackSettings"sv, "field"sv, "damage"sv, "public float damage; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"AlternativeAttackSettings"sv, "field"sv, "radiusDamageable"sv, "public float radiusDamageable; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"AlternativeAttackSettings"sv, "field"sv, "pointForShoot"sv, "public List<Transform> pointForShoot; //Field offset: 0x20"sv, ""sv, 8, 32},

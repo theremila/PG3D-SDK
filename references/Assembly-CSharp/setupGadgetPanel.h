@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"setupGadgetPanel"sv, "field"sv, "thresholdLabel"sv, "public UIInputRilisoft thresholdLabel; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"setupGadgetPanel"sv, "method"sv, "setupGadgetPanel"sv, "public setupGadgetPanel() { }"sv, ""sv, 8, -1},
     {"setupGadgetPanel"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
-    {"setupGadgetPanel"sv, "method"sv, "thresholdInputChanged"sv, "public void thresholdInputChanged(UIInputRilisoft 丁丌万丑丁且三丁丒) { }"sv, ""sv, 12, -1},
-    {"setupGadgetPanel"sv, "method"sv, "timeInputChanged"sv, "public void timeInputChanged(UIInputRilisoft 丁丌万丑丁且三丁丒) { }"sv, ""sv, 14, -1},
+    {"setupGadgetPanel"sv, "method"sv, "thresholdInputChanged"sv, "public void thresholdInputChanged(UIInputRilisoft 万丐丑丛丘业不上丑) { }"sv, ""sv, 12, -1},
+    {"setupGadgetPanel"sv, "method"sv, "timeInputChanged"sv, "public void timeInputChanged(UIInputRilisoft 万丐丑丛丘业不上丑) { }"sv, ""sv, 14, -1},
 }};
 }

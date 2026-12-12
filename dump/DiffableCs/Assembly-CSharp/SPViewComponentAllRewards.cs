@@ -2,7 +2,7 @@
 
 internal sealed class SPViewComponentAllRewards : SPViewComponentBase
 {
-	private static readonly String[] 丑丑丘丌丛世万世一; //Field offset: 0x0
+	private static readonly String[] 丕丆丂丈丘丙丕七专; //Field offset: 0x0
 	[SerializeField]
 	private UIBasicSprite mainTexture; //Field offset: 0x58
 	[SerializeField]
@@ -20,10 +20,10 @@ internal sealed class SPViewComponentAllRewards : SPViewComponentBase
 
 	public SPViewComponentAllRewards() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private static bool 丘丈丅丟且下一丗三(string 丐下丄丆丏世丁一一) { }
+	private void 万丙丆丂且丘丘丘七(bool 一丕丝且丌业丕不业) { }
 
-	private void 丟丐丅丞丁丄丅七世(bool 下丛万丄丈一丗丘丕) { }
+	private static bool 下丐丂丗丛丂丗丝丁(string 丞七专万丞丐一三丒) { }
 
 }

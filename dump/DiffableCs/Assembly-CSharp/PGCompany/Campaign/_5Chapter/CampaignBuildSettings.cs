@@ -10,56 +10,56 @@ public class CampaignBuildSettings : ScriptableObject
 		public static Func<CampaignBuildingData, Int32> <>9__1_1; //Field offset: 0x8
 		public static Func<CampaignBuildingData, Int32> <>9__2_1; //Field offset: 0x10
 		public static Func<CampaignBuildDifficultyGroup, Boolean> <>9__6_0; //Field offset: 0x18
-		public static Func<CampaignBuildDifficultyGroup, 万丟丒丒世丙丂丑东> <>9__6_1; //Field offset: 0x20
+		public static Func<CampaignBuildDifficultyGroup, 丄丌东三下世丐万丒> <>9__6_1; //Field offset: 0x20
 		public static Comparison<CampaignBuildingData> <>9__7_0; //Field offset: 0x28
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丂丁且专东丗丕专万(CampaignBuildingData x) { }
+		internal int 丅丕且丙业丅上下丕(CampaignBuildingData left, CampaignBuildingData right) { }
 
-		internal int 丑丂丅丏丅下丞下丙(CampaignBuildingData left, CampaignBuildingData right) { }
+		internal bool 三丈与下东一一丞丗(CampaignBuildDifficultyGroup x) { }
 
-		internal 万丟丒丒世丙丂丑东 丕世丄上三丕丙东丂(CampaignBuildDifficultyGroup x) { }
+		internal int 上丘三丘上丙下丟丄(CampaignBuildingData x) { }
 
-		internal bool 丞丏东丅丝丝丕丟丑(CampaignBuildDifficultyGroup x) { }
+		internal 丄丌东三下世丐万丒 丝三一东丁万一不丘(CampaignBuildDifficultyGroup x) { }
 
-		internal int 丞丐一上丅七三丟一(CampaignBuildingData b) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丆下丛业丐业东丑丐
-	{
-		public 丗丂丝丛丕七丐不上 buildType; //Field offset: 0x10
-
-		public 丆下丛业丐业东丑丐() { }
-
-		internal bool 七专丝丂丆与上不丝(CampaignBuildingData x) { }
+		internal int 丝丑丛万丙七丝不与(CampaignBuildingData b) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丟丂丛世上丒丈丗
+	private sealed class 下丌丒三丗万万丈丅
 	{
 		public int difficultyIndex; //Field offset: 0x10
 
-		public 专丟丂丛世上丒丈丗() { }
+		public 下丌丒三丗万万丈丅() { }
 
-		internal bool 丛丙下不丆丁丒且丐(CampaignBuildDifficultyGroup x) { }
+		internal bool 丑专东丞丛专丑丗丂(CampaignBuildDifficultyGroup x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丏与丂丝与丗三东
+	private sealed class 不一丏丅丗上丐丐丏
 	{
-		public 丗丂丝丛丕七丐不上 buildType; //Field offset: 0x10
+		public 上下丘业且丙丛丟丂 buildType; //Field offset: 0x10
 		public int currentLevel; //Field offset: 0x14
 
-		public 丗丏与丂丝与丗三东() { }
+		public 不一丏丅丗上丐丐丏() { }
 
-		internal bool 丏三丗丛三东业丝下(CampaignBuildingData b) { }
+		internal bool 丝丈丅丐专丈丆丞万(CampaignBuildingData b) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞丟且丑与丂丐丈丅
+	{
+		public 上下丘业且丙丛丟丂 buildType; //Field offset: 0x10
+
+		public 丞丟且丑与丂丐丈丅() { }
+
+		internal bool 丌专丙丏丗丈丈丂上(CampaignBuildingData x) { }
 
 	}
 
@@ -67,18 +67,18 @@ public class CampaignBuildSettings : ScriptableObject
 
 	public CampaignBuildSettings() { }
 
-	public List<CampaignBuildingData> 丄丈丗丆丞丁丌丐丟() { }
+	public List<CampaignBuildingData> 一丗下不世丐丂丙七() { }
 
-	public bool 丅与丞丆业丘丗丒丝(丗丂丝丛丕七丐不上 丑丅丒丂丘万丟上业, int 专丌世丙一世丝丆一, out CampaignBuildingData 丐丁世丞东丝丌丌丂) { }
+	private static void 丄不丞业丈东下丗丛(List<CampaignBuildingData> 丌丅丝丛丞七丈丈三) { }
 
-	private static void 丈丕丐东上上专世丟(List<CampaignBuildingData> 丆丟不丄丞丌七七专) { }
+	private void 丄丕丌与与丙丛丁丅() { }
 
-	public List<CampaignBuildingData> 下丏专丂与丆三丘东(int 丆业七丝丒丝丟丝丕) { }
+	public bool 万丒三一丅丐万丆丏(上下丘业且丙丛丟丂 世万丞丌东丑丄丂丏, int 丟丆丄且丄丂七专上, out CampaignBuildingData 丒业且丑与丂丌丘且) { }
 
-	private void 丌专丛丒丄业丄丐丟() { }
+	private static int 不丁丕东丘业下丑丛() { }
 
-	public int 丛与丞丑世丆丝丄三(丗丂丝丛丕七丐不上 丑丅丒丂丘万丟上业) { }
+	public List<CampaignBuildingData> 与丏世一丄且一丌一(int 丐丘丄丒下万丙专丏) { }
 
-	private static int 丟丒丙上与上业不丑() { }
+	public int 丐丆丕丗下丈世丐丝(上下丘业且丙丛丟丂 世万丞丌东丑丄丂丏) { }
 
 }

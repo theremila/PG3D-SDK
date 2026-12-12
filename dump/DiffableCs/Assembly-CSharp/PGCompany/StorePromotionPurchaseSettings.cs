@@ -3,27 +3,27 @@ namespace PGCompany;
 internal class StorePromotionPurchaseSettings : ICloneable
 {
 	[JsonProperty("t", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丌万七不一丟丁丄不 Type; //Field offset: 0x10
-	[JsonConverter(typeof(丒丒丙丘七不东丞丏))]
+	internal 下丘丛丝且丆丐下三 Type; //Field offset: 0x10
+	[JsonConverter(typeof(丏丝且三与东丆丏万))]
 	[JsonProperty("p", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	[Obsolete("use Price field")]
-	private 丂七丙丟丛东丄丑丑 _p; //Field offset: 0x18
-	[JsonProperty("ps", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3), ItemConverterType = typeof(丒丒丙丘七不东丞丏))]
-	private List<丂七丙丟丛东丄丑丑> _price; //Field offset: 0x58
+	private 上丕丂业丈丐七丆上 _p; //Field offset: 0x18
+	[JsonProperty("ps", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3), ItemConverterType = typeof(丏丝且三与东丆丏万))]
+	private List<上丕丂业丈丐七丆上> _price; //Field offset: 0x58
 	[JsonProperty("s", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	[Obsolete("use Profit field")]
-	internal 丁丕三丟业丟七专不 Sale; //Field offset: 0x60
+	internal 丑丑丗丂丝丗丕三专 Sale; //Field offset: 0x60
 	[JsonProperty("pr", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 与上一专且万丟上丑 Profit; //Field offset: 0x68
+	internal 不专七丛上丆丛丄专 Profit; //Field offset: 0x68
 	[JsonProperty("ii", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string InAppId; //Field offset: 0x80
 	[JsonProperty("wc", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丁丕三丟业丟七专不 FriendGift; //Field offset: 0x88
+	internal 丑丑丗丂丝丗丕三专 FriendGift; //Field offset: 0x88
 	[JsonProperty("wchn", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal bool FriendGiftHideNick; //Field offset: 0x90
 
 	[JsonIgnore]
-	internal List<丂七丙丟丛东丄丑丑> Price
+	internal List<上丕丂业丈丐七丆上> Price
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 13
@@ -33,10 +33,10 @@ internal class StorePromotionPurchaseSettings : ICloneable
 
 	public override object Clone() { }
 
-	internal List<丂七丙丟丛东丄丑丑> get_Price() { }
+	internal List<上丕丂业丈丐七丆上> get_Price() { }
 
-	internal void set_Price(List<丂七丙丟丛东丄丑丑> 丞丟丟上七丗不下丐) { }
+	internal void set_Price(List<上丕丂业丈丐七丆上> 丞丟丙丅下万丒丙七) { }
 
-	internal 丂七丙丟丛东丄丑丑 三丐丈七丅丈丛丟世() { }
+	internal 上丕丂业丈丐七丆上 丛丏丈东丏丞丕且丞() { }
 
 }

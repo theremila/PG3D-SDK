@@ -15,17 +15,17 @@ internal sealed class GMHTournamentRandomPickCard : SelectableButton
 	[SerializeField]
 	private float fadedAlpha; //Field offset: 0xB8
 
-	internal float 丒下东业下与丘丅专
+	internal float 丝丏丙不专下丈丝丑
 	{
 		internal get { } //Length: 45
 	}
 
 	public GMHTournamentRandomPickCard() { }
 
-	internal float 丂丘丗万丌丏万丕专() { }
+	internal void 丂丐丁且且丙不丞丏(bool 丛丅三丑丄丏丏不丐) { }
 
-	internal void 丙一丈丞上万丑业丝(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }
+	internal float 丏不三业丒丗丕丞丙() { }
 
-	internal void 丛丄丑一上丟且丙一(bool 专丘万七上丑上丐万) { }
+	internal void 世丅专与且万丌丗七(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }
 
 }

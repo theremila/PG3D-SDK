@@ -12,42 +12,42 @@ internal sealed class TemporaryWeaponRentTagView : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 万丘丟丐丞三七一丁(TemporaryWeaponRentTagView view) { }
+		internal bool 三丟丂与丐下东丅七(TemporaryWeaponRentTagView view) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 不一业东上且丅丌丁
+	private sealed class 丟丙七业上不丕三万
 	{
 		public Action onClick; //Field offset: 0x10
 
-		public 不一业东上且丅丌丁() { }
+		public 丟丙七业上不丕三万() { }
 
-		internal void 丌丘丆上丑丏不丘丟(GameObject _) { }
+		internal void 丁丘丛丏七丒丞业不(GameObject _) { }
 
 	}
 
-	internal const string 与丒专丞丒丈丙世与; //Field offset: 0x0
-	private const int 不世丞丐业丒世丂专; //Field offset: 0x0
-	private const int 丆丂三丌世丈丙丛丄; //Field offset: 0x0
-	private const int 丁丙丂丁丂丈专专丑; //Field offset: 0x0
-	private const int 下丂丄业世下丆三世; //Field offset: 0x0
-	private static readonly List<TemporaryWeaponRentTagView> 丌丒上一丗丐丕上上; //Field offset: 0x0
-	private const string 丞丒世丏与世丈世丌; //Field offset: 0x0
-	private const string 丞万东丛下丞下世世; //Field offset: 0x0
-	internal const string 世丁丑丂万丞丐丙上; //Field offset: 0x0
-	internal const string 不一丞丕世三丒丗万; //Field offset: 0x0
-	private const float 丑业世丑不且丗丒不; //Field offset: 0x0
-	private static bool 一丛丄丘七丐三丂且; //Field offset: 0x8
-	private static Transform 丛丕一丈丐世丆万上; //Field offset: 0x10
-	private UILabel 丟下丌专丂与上丛丄; //Field offset: 0x20
-	private UILabel 丌丝万丗丐丑丕丛丄; //Field offset: 0x28
-	private UIWidget 与专丘七一丘丆丞与; //Field offset: 0x30
-	private bool 丄一丑丏不丝与丒丙; //Field offset: 0x38
-	private int 三丐下丈丟丏丑三丄; //Field offset: 0x3C
-	private string 丑丅与一丐丆万丒与; //Field offset: 0x40
-	private Transform 丗业丘丘丁丞三下上; //Field offset: 0x48
-	private float 丏不丕东七丛东万丟; //Field offset: 0x50
+	internal const string 丕丟专丞丐专丐丗丙; //Field offset: 0x0
+	private const int 三丅丟丝三丘一丈三; //Field offset: 0x0
+	private const int 世丕丈丙丄丟丏丆丅; //Field offset: 0x0
+	private const int 丂丘丏不丙东丒丑丌; //Field offset: 0x0
+	private const int 万丛丟七且丌业与七; //Field offset: 0x0
+	private static readonly List<TemporaryWeaponRentTagView> 世下丏专万不丅丛丏; //Field offset: 0x0
+	private const string 丑丅下丕丘且东丐不; //Field offset: 0x0
+	private const string 丗世不上丛丑丌丆丗; //Field offset: 0x0
+	internal const string 上丙业下东丕上一丕; //Field offset: 0x0
+	internal const string 三丅丙丟丕丑丈不丘; //Field offset: 0x0
+	private const float 丕丂七专丙三三丐上; //Field offset: 0x0
+	private static bool 丛丘丌下万丌丝丐七; //Field offset: 0x8
+	private static Transform 专丒业万不丈丂世七; //Field offset: 0x10
+	private UILabel 丏不丁丂丕上丗三东; //Field offset: 0x20
+	private UILabel 丝丛世不世世丌万且; //Field offset: 0x28
+	private UIWidget 丕丏七一万专丈东三; //Field offset: 0x30
+	private bool 丛世不上七七丏丐丄; //Field offset: 0x38
+	private int 丛丂丝丝丂丈丟与上; //Field offset: 0x3C
+	private string 世丐丝丄丁上丁万丛; //Field offset: 0x40
+	private Transform 且丁与东三三丆丒丝; //Field offset: 0x48
+	private float 丕世丌丌一不丅一东; //Field offset: 0x50
 
 	private static TemporaryWeaponRentTagView() { }
 
@@ -59,36 +59,36 @@ internal sealed class TemporaryWeaponRentTagView : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丄一下丙丆丂专丛丕() { }
+	internal static void 丁丛丞丒丈丗东丂世(int 不丒下丕丑七丈丘下) { }
 
-	internal static void 丅丂一丐丙丅丟丄丙(Transform 世丆七丆丐丝丗七丁, string 丄丈一万丈不与下上, string 丁丏丑上丏丅丘丆三) { }
+	internal void 丁东丆丐专专丄丛万(int 不丒下丕丑七丈丘下) { }
 
-	private static void 丅丂一丐丙丅丟丄丙(Transform 丐丑丝丁三丕不上丕, Transform 世丆七丆丐丝丗七丁, string 丄丈一万丈不与下上, string 丁丏丑上丏丅丘丆三) { }
+	private static Transform 丂丙丙三丞上丏丏丈(Transform 下丑丆丘专丙丌与丆, string 丞七专万丞丐一三丒) { }
 
-	internal static void 上世丛丂丐七丗与丑(Transform 世丆七丆丐丝丗七丁, string 丁丏丑上丏丅丘丆三) { }
+	private void 七专丕丝丅下一丟丆() { }
 
-	internal static UILabel 丌不世丑与丂丂下丝(Transform 丐丑丝丁三丕不上丕) { }
+	internal static Transform 丅业丄丛与上丘专丛(Transform 丁下丄丄世七丁丅丐, Transform 下丑丆丘专丙丌与丆) { }
 
-	private static bool 不丗丂丑下七丁业丑(Transform 一万丄与与丟下丕丂, Transform 丐丑丝丁三丕不上丕) { }
+	internal static void 丅东三万丑丑丟东不(Transform 下丑丆丘专丙丌与丆, string 丅丗下丙丟东丈三丛, string 丕丝丑丕丞丙丈丙世) { }
 
-	internal static void 与且丏丌丙丕丕丒一(int 东业丒丌丐上东丝丅) { }
+	private static void 丅东三万丑丑丟东不(Transform 丁下丄丄世七丁丅丐, Transform 下丑丆丘专丙丌与丆, string 丅丗下丙丟东丈三丛, string 丕丝丑丕丞丙丈丙世) { }
 
-	internal static UILabel 丏一东东丝不丅丞业(UILabel 丝下丐丂丅与业丆与) { }
+	internal static void 丈丂丏三丛丌不丙丟(Transform 下丑丆丘专丙丌与丆, string 丕丝丑丕丞丙丈丙世) { }
 
-	internal void 丏丟丒丏且上下七丄(int 东业丒丌丐上东丝丅) { }
+	internal static UILabel 三万丂丈万丈七七不(UILabel 丂且世丘丞丑与三丄) { }
 
-	internal static bool 丗一丗丄不丈丈三丒(Transform 丐丑丝丁三丕不上丕, Action 丈与且下下东丒丗万) { }
+	internal static void 与下上丐丁上七不三(UILabel 丏丂与下一丏上丑丒, string 丘业丑丕丕丅丙与不, int 丗业丗丈东丂东世一) { }
 
-	private static bool 丕丅丕业丝七丂丑丟(Transform 一万丄与与丟下丕丂, Transform 世丆七丆丐丝丗七丁) { }
+	private static bool 丑万丞丆丛丐且丌丐(Transform 丂丁三万丗万东七丞, Transform 下丑丆丘专丙丌与丆) { }
 
-	internal static Transform 丕丅丟丞三不丝丏丗(Transform 世丆七丆丐丝丗七丁) { }
+	private static bool 专丑丞丅丆丐丝丅世(Transform 丂丁三万丗万东七丞, Transform 丁下丄丄世七丁丅丐) { }
 
-	internal static void 丕丕业且业业丁丈东(UILabel 下丈丒世丐上且丄丙, UILabel 与丙丄丞业丆丆七丁, int 丂与丝丂业世丗丒丄) { }
+	internal static void 业丅丗东七东丑上丆(UILabel 丏丂与下一丏上丑丒, UILabel 丛三且一丈丈丂丕丛, int 与丑七丞丆不丐一下) { }
 
-	internal static Transform 丛丁丈一丛丗丟丄万(Transform 丐丑丝丁三丕不上丕, Transform 世丆七丆丐丝丗七丁) { }
+	internal static bool 业丘丈丄三丂丙且上(Transform 丁下丄丄世七丁丅丐, Action 业丅丞丗丁三丑三丗) { }
 
-	internal static void 东丆业万丅与专不丕(UILabel 下丈丒世丐上且丄丙, string 三上上丒东丘丝一丅, int 与丏丌丅业丙丆丅丄) { }
+	internal static Transform 丞丛世丏不不丈丑上(Transform 下丑丆丘专丙丌与丆) { }
 
-	private static Transform 东业丅丈业与丘世丂(Transform 世丆七丆丐丝丗七丁, string 丐下丄丆丏世丁一一) { }
+	internal static UILabel 丟丏下且丁丂丗与丁(Transform 丁下丄丄世七丁丅丐) { }
 
 }

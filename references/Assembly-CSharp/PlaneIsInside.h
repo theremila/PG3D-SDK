@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PlaneIsInside"sv, "field"sv, "_listCollider"sv, "private List<BoxCollider> _listCollider; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PlaneIsInside"sv, "method"sv, "PlaneIsInside"sv, "public PlaneIsInside() { }"sv, ""sv, 10, -1},
     {"PlaneIsInside"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
-    {"PlaneIsInside"sv, "method"sv, "IsInside"sv, "public virtual bool IsInside(Vector3 丟不丐三且丒且丙丕) { }"sv, ""sv, 14, -1},
-    {"PlaneIsInside"sv, "method"sv, "IsInsideBox"sv, "public bool IsInsideBox(BoxCollider 丕丈丞丝丝丞丆丌且, Vector3 丟不丐三且丒且丙丕) { }"sv, ""sv, 16, -1},
+    {"PlaneIsInside"sv, "method"sv, "IsInside"sv, "public virtual bool IsInside(Vector3 上丅丟丂丌东丛下丝) { }"sv, ""sv, 14, -1},
+    {"PlaneIsInside"sv, "method"sv, "IsInsideBox"sv, "public bool IsInsideBox(BoxCollider 丙丅丝一一丈丝上下, Vector3 上丅丟丂丌东丛下丝) { }"sv, ""sv, 16, -1},
 }};
 }

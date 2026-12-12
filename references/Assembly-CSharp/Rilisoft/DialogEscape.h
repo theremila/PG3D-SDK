@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/DialogEscape.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Rilisoft"sv, "class"sv, "DialogEscape"sv, "internal sealed class DialogEscape : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.DialogEscape"sv, "field"sv, "三丗丆丟世世万万七"sv, "private readonly 世丟七丐丕上专万丘<ButtonHandler> 三丗丆丟世世万万七; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.DialogEscape"sv, "field"sv, "上与不一三丐上丆丟"sv, "private IDisposable 上与不一三丐上丆丟; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"Rilisoft.DialogEscape"sv, "field"sv, "<与丌丄专东业上丐丑>k__BackingField"sv, "private string <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 8, 48},
-    {"Rilisoft.DialogEscape"sv, "property"sv, "与丐七与下丞丘丘丐"sv, "public string 与丐七与下丞丘丘丐"sv, ""sv, 10, -1},
-    {"Rilisoft.DialogEscape.与丐七与下丞丘丘丐"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"Rilisoft.DialogEscape.与丐七与下丞丘丘丐"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"Rilisoft.DialogEscape"sv, "field"sv, "丂丕与丒与丛丁丑且"sv, "private readonly 丅专丈万七丝下东专<ButtonHandler> 丂丕与丒与丛丁丑且; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.DialogEscape"sv, "field"sv, "丗业且东东丆丒七丅"sv, "private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.DialogEscape"sv, "field"sv, "<三丛上万丗丆专与七>k__BackingField"sv, "private string <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 8, 48},
+    {"Rilisoft.DialogEscape"sv, "property"sv, "东三丕东丟万世专丆"sv, "public string 东三丕东丟万世专丆"sv, ""sv, 10, -1},
+    {"Rilisoft.DialogEscape.东三丕东丟万世专丆"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Rilisoft.DialogEscape.东三丕东丟万世专丆"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"Rilisoft.DialogEscape"sv, "method"sv, "DialogEscape"sv, "public DialogEscape() { }"sv, ""sv, 18, -1},
     {"Rilisoft.DialogEscape"sv, "method"sv, "get_Context"sv, "public string get_Context() { }"sv, "[CompilerGenerated]"sv, 21, -1},
     {"Rilisoft.DialogEscape"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 23, -1},
     {"Rilisoft.DialogEscape"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 25, -1},
-    {"Rilisoft.DialogEscape"sv, "method"sv, "set_Context"sv, "public void set_Context(string 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"Rilisoft.DialogEscape"sv, "method"sv, "丄丅东且业专丆丂下"sv, "private void 丄丅东且业专丆丂下() { }"sv, ""sv, 30, -1},
+    {"Rilisoft.DialogEscape"sv, "method"sv, "set_Context"sv, "public void set_Context(string 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"Rilisoft.DialogEscape"sv, "method"sv, "丒丈不且东丅下丐丂"sv, "private void 丒丈不且东丅下丐丂() { }"sv, ""sv, 30, -1},
 }};
 }

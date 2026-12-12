@@ -1,6 +1,6 @@
 namespace PGCompany.Campaign.SubViews;
 
-internal class ViewCampaignMatchResultUpgradeCell : ViewComponent<丆业丄业丆丘丟丈专>
+internal class ViewCampaignMatchResultUpgradeCell : ViewComponent<丟丆丞丕丝上丅业丈>
 {
 	[SerializeField]
 	private InventoryItemView _itemView; //Field offset: 0x30
@@ -15,6 +15,6 @@ internal class ViewCampaignMatchResultUpgradeCell : ViewComponent<丆业丄业�
 
 	public void U_Upgrade() { }
 
-	protected virtual void 一专丘东且丁丕丗丛() { }
+	protected virtual void 丒世丕丞丛丂三丒丆() { }
 
 }

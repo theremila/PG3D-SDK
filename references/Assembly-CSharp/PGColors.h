@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGColors.instance"sv, "accessor"sv, "get"sv, "get { } //Length: 246"sv, ""sv, 13, -1},
     {"PGColors"sv, "method"sv, "PGColors"sv, "public PGColors() { }"sv, ""sv, 16, -1},
     {"PGColors"sv, "method"sv, "get_instance"sv, "public static PGColors get_instance() { }"sv, ""sv, 18, -1},
-    {"PGColors"sv, "method"sv, "一丗且丟丗且丁丌丕"sv, "public static bool 一丗且丟丗且丁丌丕(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 20, -1},
-    {"PGColors"sv, "method"sv, "与与万不丏丗丘丏东"sv, "public static Color 与与万不丏丗丘丏东(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 22, -1},
-    {"PGColors"sv, "method"sv, "丛丄丅丟丅丘丛世与"sv, "private static void 丛丄丅丟丅丘丛世与() { }"sv, ""sv, 24, -1},
+    {"PGColors"sv, "method"sv, "一丐丁丄丌丑丞丐不"sv, "private static void 一丐丁丄丌丑丞丐不() { }"sv, ""sv, 20, -1},
+    {"PGColors"sv, "method"sv, "一丘丁丝丗不丅丟丙"sv, "public static Color 一丘丁丝丗不丅丟丙(string 丞七专万丞丐一三丒) { }"sv, ""sv, 22, -1},
+    {"PGColors"sv, "method"sv, "丂丝业丁丝丞丌上丗"sv, "public static bool 丂丝业丁丝丞丌上丗(string 丞七专万丞丐一三丒) { }"sv, ""sv, 24, -1},
 }};
 }

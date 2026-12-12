@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/FreePlayTa
 inline constexpr std::array<Declaration, 26> declarations{{
     {"PGCompany"sv, "class"sv, "FreePlayTaskConfig"sv, "internal class FreePlayTaskConfig"sv, ""sv, 3, -1},
     {"PGCompany.FreePlayTaskConfig"sv, "class"sv, "TaskConfig"sv, "public class TaskConfig"sv, ""sv, 5, -1},
-    {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "field"sv, "_idContainer"sv, "private 丁丕三丟业丟七专不 _idContainer; //Field offset: 0x10"sv, "[JsonProperty(\"id\")]"sv, 8, 16},
+    {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "field"sv, "_idContainer"sv, "private 丑丑丗丂丝丗丕三专 _idContainer; //Field offset: 0x10"sv, "[JsonProperty(\"id\")]"sv, 8, 16},
     {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "field"sv, "Description"sv, "internal string Description; //Field offset: 0x18"sv, "[JsonProperty(\"d\")]"sv, 10, 24},
     {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "field"sv, "Hardness"sv, "internal int Hardness; //Field offset: 0x20"sv, "[JsonProperty(\"h\")]"sv, 12, 32},
     {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "field"sv, "ConditionSettings"sv, "internal GameConditionSettings ConditionSettings; //Field offset: 0x28"sv, "[JsonProperty(\"cs\")]"sv, 14, 40},
@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"PGCompany.FreePlayTaskConfig.TaskConfig.Id"sv, "accessor"sv, "set"sv, "internal set { } //Length: 30"sv, ""sv, 25, -1},
     {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "method"sv, "TaskConfig"sv, "public TaskConfig() { }"sv, ""sv, 28, -1},
     {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "method"sv, "get_Id"sv, "internal int get_Id() { }"sv, ""sv, 30, -1},
-    {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "method"sv, "set_Id"sv, "internal void set_Id(int 丞丟丟上七丗不下丐) { }"sv, ""sv, 32, -1},
+    {"PGCompany.FreePlayTaskConfig.TaskConfig"sv, "method"sv, "set_Id"sv, "internal void set_Id(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 32, -1},
     {"PGCompany.FreePlayTaskConfig"sv, "field"sv, "Tasks"sv, "internal Dictionary<String, List`1<TaskConfig>> Tasks; //Field offset: 0x10"sv, "[JsonProperty(\"tasks\")]"sv, 37, 16},
     {"PGCompany.FreePlayTaskConfig"sv, "field"sv, "enabled"sv, "public bool enabled; //Field offset: 0x18"sv, "[JsonProperty(\"enabled\")]"sv, 39, 24},
     {"PGCompany.FreePlayTaskConfig"sv, "field"sv, "maxActiveTask"sv, "internal int maxActiveTask; //Field offset: 0x1C"sv, "[JsonProperty(\"mat\")]"sv, 41, 28},

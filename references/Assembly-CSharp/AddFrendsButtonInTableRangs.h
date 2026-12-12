@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "AddFrendsButtonInTableRangs"sv, "internal sealed class AddFrendsButtonInTableRangs : MonoBehaviour"sv, ""sv, 3, -1},
     {"AddFrendsButtonInTableRangs"sv, "field"sv, "ID"sv, "public int ID; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AddFrendsButtonInTableRangs"sv, "method"sv, "AddFrendsButtonInTableRangs"sv, "public AddFrendsButtonInTableRangs() { }"sv, ""sv, 7, -1},
-    {"AddFrendsButtonInTableRangs"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丆世丆丒不丟丝不丌) { }"sv, ""sv, 9, -1},
+    {"AddFrendsButtonInTableRangs"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丘东丌丌丌万丕丗丝) { }"sv, ""sv, 9, -1},
 }};
 }

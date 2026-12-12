@@ -3,20 +3,20 @@
 public class BannerWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<BannerWindow> 一丛丑丟与丅丑丘丗; //Field offset: 0x0
+	private static Action<BannerWindow> 且丐丏不丞专下不业; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<BannerWindow> 七丑世丁业东万丗一; //Field offset: 0x8
-	private bool 丒丝丙三丄丞丗七丐; //Field offset: 0x50
+	private static Action<BannerWindow> 丞丒不不丞与丗丗与; //Field offset: 0x8
+	private bool 三不丘且东丆丕不东; //Field offset: 0x50
 	public UITexture Background; //Field offset: 0x58
 	public UIButton ExitButton; //Field offset: 0x60
 	[SerializeField]
 	private bool _needAmbientLightSwitcher; //Field offset: 0x68
 	[CompilerGenerated]
-	private BannerWindowType <丂世丆丘上丐丁专一>k__BackingField; //Field offset: 0x6C
+	private BannerWindowType <与丟一专丟丏三丏不>k__BackingField; //Field offset: 0x6C
 	[CompilerGenerated]
-	private 丕丅丅丒丒万丗丏丅 <丝且七业丌业丘丅丆>k__BackingField; //Field offset: 0x70
+	private 丛专世丗不世且丛专 <丐丙丆丄一不三丁上>k__BackingField; //Field offset: 0x70
 
-	internal static event Action<BannerWindow> 一丛丑丟与丅丑丘丗
+	internal static event Action<BannerWindow> 且丐丏不丞专下不业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -24,7 +24,7 @@ public class BannerWindow : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal static event Action<BannerWindow> 七丑世丁业东万丗一
+	internal static event Action<BannerWindow> 丞丒不不丞与丗丗与
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -32,31 +32,31 @@ public class BannerWindow : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal override bool 一丒丅丛业万丅万丑
-	{
-		internal get { } //Length: 3
-	}
-
-	public private bool 丒且丐三上丄不丙丆
-	{
-		 get { } //Length: 5
-		private set { } //Length: 4
-	}
-
-	public BannerWindowType 专万丁丌且丌万丟丘
-	{
-		[CompilerGenerated]
-		 get { } //Length: 4
-		[CompilerGenerated]
-		 set { } //Length: 4
-	}
-
-	internal 丕丅丅丒丒万丗丏丅 丗丟与丁一三丅下丕
+	internal 丛专世丗不世且丛专 丁丏与与下丝丐丏三
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 136
 		[CompilerGenerated]
 		internal set { } //Length: 132
+	}
+
+	public private bool 上三丅丌丐丛丂丅丘
+	{
+		 get { } //Length: 5
+		private set { } //Length: 4
+	}
+
+	internal override bool 丏丑丕上上丟专七丕
+	{
+		internal get { } //Length: 3
+	}
+
+	public BannerWindowType 丐丄丈业丆七丆不丕
+	{
+		[CompilerGenerated]
+		 get { } //Length: 4
+		[CompilerGenerated]
+		 set { } //Length: 4
 	}
 
 	public BannerWindow() { }
@@ -83,11 +83,11 @@ public class BannerWindow : PGBehaviour
 	protected override void OnEnable() { }
 
 	[CompilerGenerated]
-	public void set_type(BannerWindowType 丞丟丟上七丗不下丐) { }
+	public void set_type(BannerWindowType 丞丟丙丅下万丒丙七) { }
 
-	public void SetBackgroundImage(Texture2D 丅丁上丘丏丂丒丑丛) { }
+	public void SetBackgroundImage(Texture2D 丏三丄丏丈丆丑丆丅) { }
 
-	public void SetEnableExitButton(bool 丈丅丘丈丏且东下丑) { }
+	public void SetEnableExitButton(bool 丂东丛丂上业一丘丛) { }
 
 	public override void Show() { }
 
@@ -95,32 +95,32 @@ public class BannerWindow : PGBehaviour
 
 	public void U__HideSelf() { }
 
-	protected override void 七丟丁丞丆丏丐与丈() { }
+	protected override void 丁下丒东上丗丅世一() { }
+
+	private void 七世丙丐业上丘丅丏(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丅且丅丝丅丗不世丑(Action<BannerWindow> 丞丟丟上七丗不下丐) { }
-
-	internal override void 不七丄东七丌丛丐丐() { }
+	internal static void 丅丂且丂与不丒丂且(Action<BannerWindow> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丏丕上丆丁丟上丐与(Action<BannerWindow> 丞丟丟上七丗不下丐) { }
+	internal static void 万专丁丝世一丗丐丏(Action<BannerWindow> 丞丟丙丅下万丒丙七) { }
+
+	protected override void 丈丙且世万丁丌丄东(BannerWindowType 丌与丆丂丁世丁三丒) { }
+
+	internal override void 丈业丈上丒丁丏丞一() { }
 
 	[CompilerGenerated]
-	internal static void 丐丄丘丁丙丒业丆丞(Action<BannerWindow> 丞丟丟上七丗不下丐) { }
-
-	protected override void 专上丝丝不下丗不万(BannerWindowType 东丞丏丂且七不业三) { }
+	internal 丛专世丗不世且丛专 三丏丁丂丘万且东丐() { }
 
 	[CompilerGenerated]
-	internal void 专业丝上丁丒丁丐丒(丕丅丅丒丒万丗丏丅 丞丟丟上七丗不下丐) { }
+	internal void 下与丁丈万丏丒世世(丛专世丗不世且丛专 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal 丕丅丅丒丒万丗丏丅 世三丑丙丗丂丗丘专() { }
+	internal static void 下丐丞丄丝丒不丁丈(Action<BannerWindow> 丞丟丙丅下万丒丙七) { }
 
-	internal override bool 丘丗丘丕丛丄丙丈丌() { }
+	internal override bool 丑丕丗丕丐七丕上丅() { }
 
 	[CompilerGenerated]
-	internal static void 东丐丅万丒丙丘且丆(Action<BannerWindow> 丞丟丟上七丗不下丐) { }
-
-	private void 丟丝丞丛丘丈丂七下(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丕丂丕业丛丘丄丒丏(Action<BannerWindow> 丞丟丙丅下万丒丙七) { }
 
 }

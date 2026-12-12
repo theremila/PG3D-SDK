@@ -1,9 +1,9 @@
 namespace Rilisoft;
 
-public class WindowAnimatorSlave : MonoBehaviour, 丕丘一丅丄且丕下丟
+public class WindowAnimatorSlave : MonoBehaviour, 丛七上专丄七丁与丈
 {
 	[CompilerGenerated]
-	private sealed class 世且业丐一且丝丂丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄万丄丘丞世丕三丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class WindowAnimatorSlave : MonoBehaviour, 丕丘一丅丄且丕下丟
 		}
 
 		[DebuggerHidden]
-		public 世且业丐一且丝丂丛(int <>1__state) { }
+		public 丄万丄丘丞世丕三丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,17 +42,17 @@ public class WindowAnimatorSlave : MonoBehaviour, 丕丘一丅丄且丕下丟
 
 	[SerializeField]
 	private FogSettings _fogSettings; //Field offset: 0x20
-	private WindowAnimator 专七丟世不丄丂丌万; //Field offset: 0x28
+	private WindowAnimator 丄专丂不丂七万丝丒; //Field offset: 0x28
 	[SerializeField]
 	private UIViewport uiCameraScaler; //Field offset: 0x30
 
 	public WindowAnimatorSlave() { }
 
-	public override void AnimationStarting(WindowAnimator 业丂丄且丞丁七丒下) { }
+	public override void AnimationStarting(WindowAnimator 丂且丈丙且丑丏丗上) { }
 
 	public override void AnimationStopped() { }
 
-	[IteratorStateMachine(typeof(世且业丐一且丝丂丛))]
-	private IEnumerator 且丛丕下世专丏丅世() { }
+	[IteratorStateMachine(typeof(丄万丄丘丞世丕三丏))]
+	private IEnumerator 丘丂丌丏丁不丈三一() { }
 
 }

@@ -3,14 +3,14 @@
 internal sealed class PixelPassLevelUpViewControllerInRewardsView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专丟丂丛世上丒丈丗
+	private sealed class 下丌丒三丗万万丈丅
 	{
 		public PixelPassLevelUpViewControllerInRewardsView <>4__this; //Field offset: 0x10
-		public 丝万丗丆丂丐丂丏丟 data; //Field offset: 0x18
+		public 丈丆丒丑丅下丁丝丛 data; //Field offset: 0x18
 
-		public 专丟丂丛世上丒丈丗() { }
+		public 下丌丒三丗万万丈丅() { }
 
-		internal void 世丗丁万万丌丁丗且() { }
+		internal void 丂三丘丐一丒丛一丟() { }
 
 	}
 
@@ -23,8 +23,8 @@ internal sealed class PixelPassLevelUpViewControllerInRewardsView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丅丑一且三丈万三丘(丝万丗丆丂丐丂丏丟 丗不专下丒丗丞丝丄) { }
+	private void 一丛与丏丙不丌丈丙(丈丆丒丑丅下丁丝丛 上丗丝万七丅丏万且) { }
 
-	private void 丗丏且专丁丏丟业业(丝万丗丆丂丐丂丏丟 丗不专下丒丗丞丝丄) { }
+	private void 丟七丌与丄丙三丌且(丈丆丒丑丅下丁丝丛 上丗丝万七丅丏万且) { }
 
 }

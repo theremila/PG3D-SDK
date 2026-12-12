@@ -4,14 +4,14 @@ internal sealed class MiniPoolGroup : PGBehaviour
 {
 	[SerializeField]
 	internal bool addExampleToThePool; //Field offset: 0x50
-	private Dictionary<String, MiniPoolMonoBehaviour> 丁丆专业丌丗丞丛丄; //Field offset: 0x58
+	private Dictionary<String, MiniPoolMonoBehaviour> 丝东三丝下万丙业下; //Field offset: 0x58
 
 	public MiniPoolGroup() { }
 
 	public void ClearPools() { }
 
-	public T Get(string 丄上业丆丑七且丞不) { }
+	public T Get(string 丟丆丙丁丗上丄东丆) { }
 
-	public void Return(string 丄上业丆丑七且丞不, MonoBehaviour 且丄丐丄丒丌东丙万) { }
+	public void Return(string 丟丆丙丁丗上丄东丆, MonoBehaviour 丕世上丌丆丌丑丆且) { }
 
 }

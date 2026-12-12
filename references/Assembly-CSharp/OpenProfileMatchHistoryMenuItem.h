@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/OpenProfileMatchHistoryMenuItem.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "OpenProfileMatchHistoryMenuItem"sv, "public class OpenProfileMatchHistoryMenuItem : ContextMenuItemBase"sv, ""sv, 3, -1},
-    {"OpenProfileMatchHistoryMenuItem"sv, "field"sv, "丄不丟且丘丂丄一不"sv, "private UIButton 丄不丟且丘丂丄一不; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"OpenProfileMatchHistoryMenuItem"sv, "field"sv, "丁丝万丏万东丗丑世"sv, "private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"OpenProfileMatchHistoryMenuItem"sv, "method"sv, "OpenProfileMatchHistoryMenuItem"sv, "public OpenProfileMatchHistoryMenuItem() { }"sv, ""sv, 7, -1},
     {"OpenProfileMatchHistoryMenuItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"OpenProfileMatchHistoryMenuItem"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 11, -1},
-    {"OpenProfileMatchHistoryMenuItem"sv, "method"sv, "丑丁七丙丙上丏丒丐"sv, "private void 丑丁七丙丙上丏丒丐(bool 东丌上丑东世一一专) { }"sv, ""sv, 13, -1},
-    {"OpenProfileMatchHistoryMenuItem"sv, "method"sv, "业丗丕丘业丙丘一丟"sv, "internal static void 业丗丕丘业丙丘一丟(bool 丏丙下下万世丒丏七) { }"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"OpenProfileMatchHistoryMenuItem"sv, "method"sv, "丏丆丒丘三丑丙不丑"sv, "private void 丏丆丒丘三丑丙不丑(bool 东七七丙世不丙丑丗) { }"sv, ""sv, 13, -1},
+    {"OpenProfileMatchHistoryMenuItem"sv, "method"sv, "且丕丄与丈丆东上丌"sv, "internal static void 且丕丄与丈丆东上丌(bool 且下世丛东丝丟丘丂) { }"sv, "[CompilerGenerated]"sv, 16, -1},
 }};
 }

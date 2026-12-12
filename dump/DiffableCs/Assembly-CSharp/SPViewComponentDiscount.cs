@@ -11,8 +11,8 @@ internal sealed class SPViewComponentDiscount : SPViewComponentBase
 
 	public SPViewComponentDiscount() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private decimal 丟丌三丁丟上一丘丅(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	private decimal 丈丏与东与下专专丅(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 }

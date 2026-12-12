@@ -18,12 +18,12 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"MapEventModifItem"sv, "field"sv, "n3_icons"sv, "public UISprite[] n3_icons; //Field offset: 0x50"sv, ""sv, 11, 80},
     {"MapEventModifItem"sv, "field"sv, "multiplierLabel"sv, "public UILabel multiplierLabel; //Field offset: 0x58"sv, ""sv, 12, 88},
     {"MapEventModifItem"sv, "field"sv, "multiplier"sv, "public GameObject multiplier; //Field offset: 0x60"sv, ""sv, 13, 96},
-    {"MapEventModifItem"sv, "field"sv, "东丝世丅丏丛丒不七"sv, "private int 东丝世丅丏丛丒不七; //Field offset: 0x68"sv, ""sv, 14, 104},
+    {"MapEventModifItem"sv, "field"sv, "丕丕一专丕丈丘七丈"sv, "private int 丕丕一专丕丈丘七丈; //Field offset: 0x68"sv, ""sv, 14, 104},
     {"MapEventModifItem"sv, "method"sv, "MapEventModifItem"sv, "public MapEventModifItem() { }"sv, ""sv, 16, -1},
-    {"MapEventModifItem"sv, "method"sv, "七业丐丂业不丞丄丝"sv, "private void 七业丐丂业不丞丄丝(int 丏丛七专三丕丆世一, string 不丟丅上丒丄丛丐丆) { }"sv, ""sv, 18, -1},
-    {"MapEventModifItem"sv, "method"sv, "丏丄且丏业七业丝专"sv, "internal void 丏丄且丏业七业丝专(且丕丝不丐七一一丂 且丘世世丗专丌七丈, KeyValuePair<CategoryNames, Single> 一丆丘丑丁一与丄七) { }"sv, ""sv, 20, -1},
-    {"MapEventModifItem"sv, "method"sv, "世丝七业三且丆三丁"sv, "internal static string 世丝七业三且丆三丁(且丕丝不丐七一一丂 上丆丘丟下与丟丛世) { }"sv, ""sv, 22, -1},
-    {"MapEventModifItem"sv, "method"sv, "业丁丞上丅丕专三丄"sv, "internal void 业丁丞上丅丕专三丄(且丕丝不丐七一一丂 且丘世世丗专丌七丈) { }"sv, ""sv, 24, -1},
-    {"MapEventModifItem"sv, "method"sv, "业丕且丐丁业且世丏"sv, "private void 业丕且丐丁业且世丏(int 且丌丑丟丟一世不丙) { }"sv, ""sv, 26, -1},
+    {"MapEventModifItem"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(三丞丙丒丐丐丛世一 丁且上与东七丐丒丄) { }"sv, ""sv, 18, -1},
+    {"MapEventModifItem"sv, "method"sv, "世丝万丌丐且东世且"sv, "internal static string 世丝万丌丐且东世且(三丞丙丒丐丐丛世一 丞与东丝下万丒丈丌) { }"sv, ""sv, 20, -1},
+    {"MapEventModifItem"sv, "method"sv, "丙丁东且丛丞丅一丝"sv, "private void 丙丁东且丛丞丅一丝(int 丗丟世下不不丂丄丁) { }"sv, ""sv, 22, -1},
+    {"MapEventModifItem"sv, "method"sv, "业丝与不不丕丁七专"sv, "internal void 业丝与不不丕丁七专(三丞丙丒丐丐丛世一 丁且上与东七丐丒丄, KeyValuePair<CategoryNames, Single> 丘专丅三丝丞世丒丄) { }"sv, ""sv, 24, -1},
+    {"MapEventModifItem"sv, "method"sv, "丟丅一丂与丟丂丏丕"sv, "private void 丟丅一丂与丟丂丏丕(int 东三丑丗丟丟丑丘与, string 丕东丟专且丁丒丁丑) { }"sv, ""sv, 26, -1},
 }};
 }

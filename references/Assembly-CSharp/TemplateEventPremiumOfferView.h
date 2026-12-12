@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventPremium
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "TemplateEventPremiumOfferView"sv, "internal sealed class TemplateEventPremiumOfferView : PGBehaviour"sv, ""sv, 3, -1},
     {"TemplateEventPremiumOfferView"sv, "field"sv, "promotionView"sv, "private PromotionViewAbstract promotionView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TemplateEventPremiumOfferView"sv, "field"sv, "丈专与东丄丘丂一上"sv, "private 东丝丐与丑与丞上丆 丈专与东丄丘丂一上; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TemplateEventPremiumOfferView"sv, "field"sv, "丝丝七丆上上丒且一"sv, "private 一丟且不一丑丂丙专 丝丝七丆上上丒且一; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"TemplateEventPremiumOfferView"sv, "method"sv, "TemplateEventPremiumOfferView"sv, "public TemplateEventPremiumOfferView() { }"sv, ""sv, 9, -1},
-    {"TemplateEventPremiumOfferView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(东丝丐与丑与丞上丆 丘丄下七业七丕东世) { }"sv, ""sv, 11, -1},
+    {"TemplateEventPremiumOfferView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(一丟且不一丑丂丙专 下与丐七丞丅业丛不) { }"sv, ""sv, 11, -1},
 }};
 }

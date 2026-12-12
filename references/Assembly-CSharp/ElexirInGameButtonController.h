@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"ElexirInGameButtonController"sv, "field"sv, "myPotion"sv, "public GameObject myPotion; //Field offset: 0x50"sv, ""sv, 11, 80},
     {"ElexirInGameButtonController"sv, "field"sv, "priceLabel"sv, "public GameObject priceLabel; //Field offset: 0x58"sv, ""sv, 12, 88},
     {"ElexirInGameButtonController"sv, "field"sv, "lockSprite"sv, "public GameObject lockSprite; //Field offset: 0x60"sv, ""sv, 13, 96},
-    {"ElexirInGameButtonController"sv, "field"sv, "丟丂丝不丄三上丐丑"sv, "private bool 丟丂丝不丄三上丐丑; //Field offset: 0x68"sv, ""sv, 14, 104},
+    {"ElexirInGameButtonController"sv, "field"sv, "上三不三不万上丛丑"sv, "private bool 上三不三不万上丛丑; //Field offset: 0x68"sv, ""sv, 14, 104},
     {"ElexirInGameButtonController"sv, "field"sv, "idForPriceInDaterRegim"sv, "public string idForPriceInDaterRegim; //Field offset: 0x70"sv, ""sv, 15, 112},
     {"ElexirInGameButtonController"sv, "method"sv, "ElexirInGameButtonController"sv, "public ElexirInGameButtonController() { }"sv, ""sv, 17, -1},
     {"ElexirInGameButtonController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
@@ -26,9 +26,9 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"ElexirInGameButtonController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 23, -1},
     {"ElexirInGameButtonController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 25, -1},
     {"ElexirInGameButtonController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 27, -1},
-    {"ElexirInGameButtonController"sv, "method"sv, "丅丑世丂丄上丟丆三"sv, "private void 丅丑世丂丄上丟丆三(string 且丄丐丄丒丌东丙万) { }"sv, ""sv, 29, -1},
-    {"ElexirInGameButtonController"sv, "method"sv, "万三丄丛丁且丏丆丟"sv, "private void 万三丄丛丁且丏丆丟() { }"sv, ""sv, 31, -1},
-    {"ElexirInGameButtonController"sv, "method"sv, "上丅丏丄丄丐不东不"sv, "private void 上丅丏丄丄丐不东不() { }"sv, ""sv, 33, -1},
-    {"ElexirInGameButtonController"sv, "method"sv, "世专丌上丅与丂七丗"sv, "private void 世专丌上丅与丂七丗() { }"sv, ""sv, 35, -1},
+    {"ElexirInGameButtonController"sv, "method"sv, "不丐丛丕下丝丒世三"sv, "private void 不丐丛丕下丝丒世三(string 丕世上丌丆丌丑丆且) { }"sv, ""sv, 29, -1},
+    {"ElexirInGameButtonController"sv, "method"sv, "丐东世丐丏丕不一丑"sv, "private void 丐东世丐丏丕不一丑() { }"sv, ""sv, 31, -1},
+    {"ElexirInGameButtonController"sv, "method"sv, "丛丛丏东丐七丄丌丙"sv, "private void 丛丛丏东丐七丄丌丙() { }"sv, ""sv, 33, -1},
+    {"ElexirInGameButtonController"sv, "method"sv, "丞不与万丘丙丞万世"sv, "private void 丞不与万丘丙丞万世() { }"sv, ""sv, 35, -1},
 }};
 }

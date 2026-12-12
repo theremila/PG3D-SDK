@@ -3,13 +3,13 @@ namespace PGCompany;
 internal sealed class ItemPropertiesLayout : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗丏与丂丝与丗三东
+	private sealed class 不一丏丅丗上丐丐丏
 	{
-		public 专丗上丘丈丑东丁丛 tPropertyId; //Field offset: 0x10
+		public 丌丐丙丝与丈丛丕七 tPropertyId; //Field offset: 0x10
 
-		public 丗丏与丂丝与丗三东() { }
+		public 不一丏丅丗上丐丐丏() { }
 
-		internal bool 一丂丐丝业丛业丄丁(丘专丅丕丁丁丌丆丒 x) { }
+		internal bool 与丗且丆东丈丏下三(丁丝且丞丅与一丗下 x) { }
 
 	}
 
@@ -18,8 +18,8 @@ internal sealed class ItemPropertiesLayout : PGBehaviour
 
 	public ItemPropertiesLayout() { }
 
-	internal void 丙一丈丞上万丑业丝(List<丘专丅丕丁丁丌丆丒> 万业东上丆丛不三丙) { }
+	internal void 世丅专与且万丌丗七(List<丁丝且丞丅与一丗下> 上专丙世丏丙丈丟专) { }
 
-	internal void 丙一丈丞上万丑业丝(List<专丗上丘丈丑东丁丛> 一丑万丈丒下丞东丛, List<丘专丅丕丁丁丌丆丒> 万业东上丆丛不三丙) { }
+	internal void 世丅专与且万丌丗七(List<丌丐丙丝与丈丛丕七> 丞丟丄丕丞丞下丝丞, List<丁丝且丞丅与一丗下> 上专丙世丏丙丈丟专) { }
 
 }

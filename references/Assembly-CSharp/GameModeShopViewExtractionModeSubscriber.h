@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"GameModeShopViewExtractionModeSubscriber"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"GameModeShopViewExtractionModeSubscriber"sv, "method"sv, "U_HideInfo"sv, "public void U_HideInfo() { }"sv, ""sv, 18, -1},
     {"GameModeShopViewExtractionModeSubscriber"sv, "method"sv, "U_ShowInfo"sv, "public void U_ShowInfo() { }"sv, ""sv, 20, -1},
-    {"GameModeShopViewExtractionModeSubscriber"sv, "method"sv, "丛且与专三丛东丟专"sv, "private void 丛且与专三丛东丟专(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }"sv, ""sv, 22, -1},
+    {"GameModeShopViewExtractionModeSubscriber"sv, "method"sv, "上业丕丌丈丘丑丟丘"sv, "private void 上业丕丌丈丘丑丟丘(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }"sv, ""sv, 22, -1},
 }};
 }

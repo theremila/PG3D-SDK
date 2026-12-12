@@ -14,6 +14,6 @@ internal class FortBearTrapsController : FortTrap
 
 	public virtual void StartDeactivate() { }
 
-	private void 丌且丁丈世丕世上丁() { }
+	private void 丒丏不丁一不上东一() { }
 
 }

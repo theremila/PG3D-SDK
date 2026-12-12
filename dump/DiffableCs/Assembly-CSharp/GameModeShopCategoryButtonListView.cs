@@ -3,18 +3,18 @@
 internal sealed class GameModeShopCategoryButtonListView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅丗丏丙业丅万丁丛
+	private sealed class 丌丙丌丌丄业丛丞丕
 	{
-		public 丏与丂丗丒丌丈专丑 categoryToSelect; //Field offset: 0x10
+		public 一丘丞丑丑与丅丄丆 categoryToSelect; //Field offset: 0x10
 
-		public 丅丗丏丙业丅万丁丛() { }
+		public 丌丙丌丌丄业丛丞丕() { }
 
-		internal bool 丄丗丑丐丈丕丑与七(GameModeShopCategoryButtonView x) { }
+		internal bool 丞丑七丐一不丗东丂(GameModeShopCategoryButtonView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 丟不丁丌不世丏丌丌; //Field offset: 0x50
+	private Action 丛一东与世丙丐丅丄; //Field offset: 0x50
 	[SerializeField]
 	private MiniPoolMonoBehaviour viewPool; //Field offset: 0x58
 	[SerializeField]
@@ -23,12 +23,12 @@ internal sealed class GameModeShopCategoryButtonListView : PGBehaviour
 	internal SelectableButtonController selectableButtonController; //Field offset: 0x68
 	[SerializeField]
 	internal GameModeShopCategoryView selectedCategoryView; //Field offset: 0x70
-	private List<丏与丂丗丒丌丈专丑> 业丈丅丌丟丄专丐丁; //Field offset: 0x78
-	private 丏与丂丗丒丌丈专丑 丛丁业七丟东上丟与; //Field offset: 0x80
-	private GameModeShopCategoryButtonView 上且丘业丝专一业上; //Field offset: 0x88
-	private List<GameModeShopCategoryButtonView> 丝万丄与万一丟世丟; //Field offset: 0x90
+	private List<一丘丞丑丑与丅丄丆> 丘丟与丛七丒丗七东; //Field offset: 0x78
+	private 一丘丞丑丑与丅丄丆 丈丘七七丙丅万丈丟; //Field offset: 0x80
+	private GameModeShopCategoryButtonView 丈万丛世丕丝丈七丐; //Field offset: 0x88
+	private List<GameModeShopCategoryButtonView> 丕一与丅一丛万业东; //Field offset: 0x90
 
-	internal event Action 丟不丁丌不世丏丌丌
+	internal event Action 丛一东与世丙丐丅丄
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -36,17 +36,17 @@ internal sealed class GameModeShopCategoryButtonListView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal GameModeShopCategoryButtonView 丁丒世专丁东丝东世
+	internal GameModeShopCategoryButtonView 丌下丏东丒专丈丟世
 	{
 		internal get { } //Length: 8
 	}
 
-	internal List<丏与丂丗丒丌丈专丑> 丒且丑丒东万丆丈下
+	internal List<一丘丞丑丑与丅丄丆> 专丘丙丛丒丙且且七
 	{
 		internal get { } //Length: 5
 	}
 
-	internal 丏与丂丗丒丌丈专丑 业一不丏丁一丕丁丏
+	internal 一丘丞丑丑与丅丄丆 业丐与丝三与且业专
 	{
 		internal get { } //Length: 8
 	}
@@ -59,29 +59,29 @@ internal sealed class GameModeShopCategoryButtonListView : PGBehaviour
 
 	private void OnSelect() { }
 
+	internal List<一丘丞丑丑与丅丄丆> 与丙丐丘三丑下丏丑() { }
+
+	private void 丐且世万丏世丘一丌() { }
+
+	private void 丒丁万丄与丕一专丆() { }
+
+	internal GameModeShopCategoryButtonView 专万东一丂丕丌丅丘() { }
+
+	internal 一丘丞丑丑与丅丄丆 专丑专丂不丟丑且丒() { }
+
+	private void 专丞丁东与专不丄丏() { }
+
+	internal void 且丝丄丌丁下丌七一(一丘丞丑丑与丅丄丆 丘丐上丁万与万丟丞) { }
+
 	[CompilerGenerated]
-	internal void 一丞丟丗专万丗上丞(Action 丞丟丟上七丗不下丐) { }
+	private bool 丕丐丟一丘丁业丂一(GameModeShopCategoryButtonView 丛丟丆丅丆丞丟丗丁) { }
 
-	internal void 丄丅丛丘丁丌丌丅丛(丏与丂丗丒丌丈专丑 与丗东丁东丙下丑丑) { }
-
-	[CompilerGenerated]
-	private bool 丄丐丌且丁丗七丑丘(GameModeShopCategoryButtonView 丈丞丗丞丞丂世丆丒) { }
-
-	internal List<丏与丂丗丒丌丈专丑> 丆上业丂丑不丂东下() { }
-
-	private void 三丄丕丟丕三业丞丝() { }
-
-	internal GameModeShopCategoryButtonView 丏且万三丕丁丌丘丞() { }
+	internal void 世丅专与且万丌丗七(List<一丘丞丑丑与丅丄丆> 丅七与丕丄丙丛一丈, 一丘丞丑丑与丅丄丆 东丒丂丂丁丘上下丘, 世丙业丌丕丙丘下上 丐丂丈下丏丘丆不丏) { }
 
 	[CompilerGenerated]
-	internal void 丐丞丙东三丄东业七(Action 丞丟丟上七丗不下丐) { }
+	internal void 世丞丝丌丟丘业丏丙(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 专丛与丝七东丛不一() { }
-
-	internal 丏与丂丗丒丌丈专丑 且丅上丛一丁万不丌() { }
-
-	internal void 丙一丈丞上万丑业丝(List<丏与丂丗丒丌丈专丑> 丄丆丑丅丈丕丂不丛, 丏与丂丗丒丌丈专丑 丟与一业世丏丅与丒, 丟丁丑丆专丏丌下丄 三丅丁丝三丝丒丗下) { }
-
-	private void 业丁丞上丅丕专三丄() { }
+	[CompilerGenerated]
+	internal void 东丕三丕丁专丆不万(Action 丞丟丙丅下万丒丙七) { }
 
 }

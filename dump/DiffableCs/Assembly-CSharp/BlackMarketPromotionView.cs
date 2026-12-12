@@ -2,7 +2,7 @@
 
 internal sealed class BlackMarketPromotionView : StorePromotionView
 {
-	internal enum 丟与丙三丙丁业丞丆 : int
+	internal enum 丟东一一且丑丅丂丁 : int
 	{
 		None = 0,
 		Purchased = 1,
@@ -14,9 +14,9 @@ internal sealed class BlackMarketPromotionView : StorePromotionView
 	}
 
 	[CompilerGenerated]
-	private static Action<BlackMarketPromotionView> 丕世丐丁丟丛东丙不; //Field offset: 0x0
+	private static Action<BlackMarketPromotionView> 东东丙东一丛世丗丝; //Field offset: 0x0
 	[CompilerGenerated]
-	private 专下丛丘三丌丆不与 <三丐下丙丟丐七丞上>k__BackingField; //Field offset: 0x110
+	private 丟丗七丛不万丟下业 <七丙丞丈丛丑三丛丌>k__BackingField; //Field offset: 0x110
 	[Header("Black Market View Settings")]
 	[SerializeField]
 	private BlackMarketPromorionLinkView link_BottomForward; //Field offset: 0x118
@@ -59,10 +59,10 @@ internal sealed class BlackMarketPromotionView : StorePromotionView
 	private GameObject state_LockedByLinks; //Field offset: 0x198
 	[SerializeField]
 	private UILabel lokedByLinksLabel; //Field offset: 0x1A0
-	private 丟与丙三丙丁业丞丆 与业丆丟丆丝世东业; //Field offset: 0x1A8
-	private 丟与丙三丙丁业丞丆 丁丏丟丕万丝与丒丟; //Field offset: 0x1AC
+	private 丟东一一且丑丅丂丁 不丗丕丁一世与丑丕; //Field offset: 0x1A8
+	private 丟东一一且丑丅丂丁 丙且丙三世丐丙业东; //Field offset: 0x1AC
 
-	internal static event Action<BlackMarketPromotionView> 丕世丐丁丟丛东丙不
+	internal static event Action<BlackMarketPromotionView> 东东丙东一丛世丗丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -70,7 +70,7 @@ internal sealed class BlackMarketPromotionView : StorePromotionView
 		internal remove { } //Length: 215
 	}
 
-	internal 专下丛丘三丌丆不与 下丝不丑丏丄丙丕丝
+	internal 丟丗七丛不万丟下业 丝三一丅丏丙丗丝丂
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -80,44 +80,44 @@ internal sealed class BlackMarketPromotionView : StorePromotionView
 
 	public BlackMarketPromotionView() { }
 
-	public 丟与丙三丙丁业丞丆 GetCurrentUiState() { }
+	public 丟东一一且丑丅丂丁 GetCurrentUiState() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 	public void StupLinksView() { }
 
-	public void ToggleRefreshGlow(bool 下丛万丄丈一丗丘丕) { }
+	public void ToggleRefreshGlow(bool 一丕丝且丌业丕不业) { }
 
 	public void U_ShowLockedByRank() { }
 
-	private void 一业丟与与丘业世不() { }
+	[CompilerGenerated]
+	internal 丟丗七丛不万丟下业 丂丘丅丝丒七丟下丙() { }
 
 	[CompilerGenerated]
-	internal static void 七三丑丌上丘丈丆丐(Action<BlackMarketPromotionView> 丞丟丟上七丗不下丐) { }
+	internal static void 丆丌上丞丑万丄专丐(Action<BlackMarketPromotionView> 丞丟丙丅下万丒丙七) { }
 
-	private void 万丏丄不且与丒丄丛() { }
+	private void 上且与丙三七万世丞(InventoryItemView 丕世上丌丆丌丑丆且) { }
 
-	internal virtual bool 三丄丕丟丕三业丞丝() { }
-
-	private void 三东丒三万三丕业世() { }
-
-	private void 下世专丄丏不且世丗() { }
-
-	private void 丌丗七专丟丈丘丌业() { }
+	private void 上丙丁不丅三丒丛丗() { }
 
 	[CompilerGenerated]
-	internal 专下丛丘三丌丆不与 与丒丒专与业丆丝世() { }
+	private void 下丁丒丛七东丄专不(丟丗七丛不万丟下业 丞丟丙丅下万丒丙七) { }
 
-	private void 专一丘丙丞丘丕丝丝() { }
+	private void 下丝与丙丄七丛上丛() { }
 
-	private void 丕世丆东一且万丞丁() { }
+	private void 丐丄上业丞丐丏丄一() { }
+
+	private void 丑丂丅丐七下丈丕丁() { }
+
+	private void 丑丈丘丛三丏下丅七() { }
+
+	internal virtual bool 丒丁万丄与丕一专丆() { }
 
 	[CompilerGenerated]
-	internal static void 世上三丞与丟万上丐(Action<BlackMarketPromotionView> 丞丟丟上七丗不下丐) { }
+	internal static void 丕与三丁七丕丅丄且(Action<BlackMarketPromotionView> 丞丟丙丅下万丒丙七) { }
 
-	[CompilerGenerated]
-	private void 业丒丈丐业世丟丌业(专下丛丘三丌丆不与 丞丟丟上七丗不下丐) { }
+	private void 丝业丛丈下丄丅丅丏() { }
 
-	private void 东丕丏丅不丕丒丁业(InventoryItemView 且丄丐丄丒丌东丙万) { }
+	private void 丞丝丟丒世世丈三丒() { }
 
 }

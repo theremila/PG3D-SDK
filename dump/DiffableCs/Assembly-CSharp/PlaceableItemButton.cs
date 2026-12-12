@@ -13,25 +13,25 @@ public class PlaceableItemButton : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丌一七上丂丞与丛下(UIWidget x) { }
+		internal void 丁业丛丒与三七世丆(UIWidget x) { }
 
-		internal void 丕丅丘丝丐丕业丙专(UIWidget x) { }
+		internal void 丛七丛丄七丐丛与丆(UIWidget x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业世丒万丏专万丂丐
+	private sealed class 丛丂上丗丕丐丝丑与
 	{
-		public 丂七丙丟丛东丄丑丑 itemParams; //Field offset: 0x10
-		public 丆东丛万七一丗与七 itemToBuy; //Field offset: 0x50
+		public 上丕丂业丈丐七丆上 itemParams; //Field offset: 0x10
+		public 丟七世丄一世一丘上 itemToBuy; //Field offset: 0x50
 
-		public 业世丒万丏专万丂丐() { }
+		public 丛丂上丗丕丐丝丑与() { }
 
-		internal void 丌三丞一丒丂万丁丅() { }
+		internal void 下七上专丄丈丞丙丏() { }
 
 	}
 
-	private PlaceableItemSettings 丁三业业丘万丑丁一; //Field offset: 0x50
+	private PlaceableItemSettings 下丄一一丆丆丅丕丘; //Field offset: 0x50
 	public SelectableButton selectableButton; //Field offset: 0x58
 	[SerializeField]
 	protected UILabel title; //Field offset: 0x60
@@ -60,23 +60,23 @@ public class PlaceableItemButton : PGBehaviour
 	[SerializeField]
 	private GameObject unknownItemUI; //Field offset: 0xC0
 
-	public bool 上丛东丘东一万丟丛
+	public bool 一丑七丕丂丅不丕丆
+	{
+		 get { } //Length: 27
+	}
+
+	public bool 业丆业丒专丂丑下万
 	{
 		 get { } //Length: 32
 	}
 
-	public PlaceableItemSettings 丒不三上丒丛且一不
+	public PlaceableItemSettings 东丌丈丒丐丐下丛与
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public bool 东丂丕丝丑丌丂丅七
-	{
-		 get { } //Length: 27
-	}
-
-	private bool 东丗丗丅丕丙丝丘丆
+	private bool 东专丘丆丑丅丆丅丗
 	{
 		private get { } //Length: 153
 	}
@@ -101,7 +101,7 @@ public class PlaceableItemButton : PGBehaviour
 
 	public override void RemoveButtonPressed() { }
 
-	public void set_ItemSettings(PlaceableItemSettings 丞丟丟上七丗不下丐) { }
+	public void set_ItemSettings(PlaceableItemSettings 丞丟丙丅下万丒丙七) { }
 
 	public void ShowClanDivisionPromo() { }
 
@@ -109,16 +109,16 @@ public class PlaceableItemButton : PGBehaviour
 
 	public override void UpgrdeButtonPressed() { }
 
-	private bool 一万丟丈业丘丑东丈() { }
+	private bool 一一丛丝丗万丁不丝() { }
 
-	private int 丄丝不世丈与丄丌七() { }
+	private void 丆丐专不丛丅万不丑(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
 
-	internal override void 丌万一东丁丕丂丅上() { }
+	protected override void 万丙丙世七丐丐上丙() { }
 
-	internal override void 丙一丈丞上万丑业丝(PlaceableItemSettings 丏丆业业丘东下三丁, bool 世七丙专世丙万丘丒 = false) { }
+	internal override void 上不丈世丞三下且下() { }
 
-	protected override void 业专下丑丂丟丒下丈() { }
+	private int 丐东三丈丅丂丂丑业() { }
 
-	private void 丟丒与丙上丝丈东专(PlaceableItemSettings 丏丆业业丘东下三丁) { }
+	internal override void 世丅专与且万丌丗七(PlaceableItemSettings 丏丂丈丂三丑丁丛丆, bool 下下万丝专丛下丕上 = false) { }
 
 }

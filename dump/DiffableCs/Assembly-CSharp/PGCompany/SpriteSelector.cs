@@ -10,6 +10,6 @@ internal sealed class SpriteSelector : MonoBehaviour
 
 	public SpriteSelector() { }
 
-	internal void 丞丅万丄且丂丙丟丗(int 丛世丈丘丏业东丐丏) { }
+	internal void 丘丗丛与丟丝丆丛不(int 丅丁丈不且专东丝丝) { }
 
 }

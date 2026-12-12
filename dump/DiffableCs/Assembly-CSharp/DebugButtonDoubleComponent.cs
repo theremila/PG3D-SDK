@@ -3,16 +3,16 @@
 internal sealed class DebugButtonDoubleComponent : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丙丆东丏专丐不不
+	private sealed class 七一万不丁丐与丕三
 	{
 		public DebugButtonDoubleComponent <>4__this; //Field offset: 0x10
 		public Action<UILabel> returnString; //Field offset: 0x18
 
-		public 丏丙丆东丏专丐不不() { }
+		public 七一万不丁丐与丕三() { }
 
-		internal void 一丂丐丝业丛业丄丁(object sender, EventArgs e) { }
+		internal void 丁专七上丛不上丌万(object sender, EventArgs e) { }
 
-		internal void 世丐丘一七一丌丛丟(object sender, EventArgs e) { }
+		internal void 与丗且丆东丈丏下三(object sender, EventArgs e) { }
 
 	}
 
@@ -36,11 +36,11 @@ internal sealed class DebugButtonDoubleComponent : MonoBehaviour
 	internal UIButton buttonForColorsTwo; //Field offset: 0x60
 	[SerializeField]
 	internal UIDragScrollView dragScollView; //Field offset: 0x68
-	private Action 与丄丄一丌东万丑丏; //Field offset: 0x70
-	private Action 且东丛专丟三丙东东; //Field offset: 0x78
+	private Action 丆丕丒丏丘丝丐丂丐; //Field offset: 0x70
+	private Action 丁丗业专丗丟且丌丗; //Field offset: 0x78
 
 	public DebugButtonDoubleComponent() { }
 
-	internal DebugButtonDoubleComponent 丙一丈丞上万丑业丝(string 丒丟一业丘丑丁不丌, string 丟丅丆世丂一三丒丄, Action 一丐不丆与与丘丌丄, Action 丒丈丆丘丄丟丄丕下, Action<UILabel> 丝丞丟丅且丛丗不三, UIScrollView 丄丈下丑丕丟丗且丛, Color 下三东上丆三丘丟丈 = null) { }
+	internal DebugButtonDoubleComponent 世丅专与且万丌丗七(string 与丄七不丕丁一丒七, string 丑丝丟丘丝不丂丒上, Action 丁世上与丅丁且专丏, Action 业丏下丑丐七不且世, Action<UILabel> 下丁且丌丝丆丝丆丗, UIScrollView 丘丁丌丟专丝业丙丒, Color 丘东专丑七丗丌业世 = null) { }
 
 }

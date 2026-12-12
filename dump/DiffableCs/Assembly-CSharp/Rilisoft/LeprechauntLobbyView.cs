@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class LeprechauntLobbyView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丞上丛一七丌丘丈上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上上东专业世丁东丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class LeprechauntLobbyView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞上丛一七丌丘丈上(int <>1__state) { }
+		public 上上东专业世丁东丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,19 +41,19 @@ public class LeprechauntLobbyView : MonoBehaviour
 
 	}
 
-	private const string 丅业七丌丏丄丞与下; //Field offset: 0x0
-	private const string 上丞与丄三丕丘且丟; //Field offset: 0x0
-	private const string 丟专丟丘丁世丅丅丑; //Field offset: 0x0
-	internal static LeprechauntLobbyView 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	private const string 一丌丄丑七丒世丗丗; //Field offset: 0x0
+	private const string 丑一一丘丅丁丈丞丕; //Field offset: 0x0
+	private const string 丈丈丁丆丈丌且丈下; //Field offset: 0x0
+	internal static LeprechauntLobbyView 丑一三丏不丞上丅万; //Field offset: 0x0
 	[SerializeField]
 	private Animator _animator; //Field offset: 0x20
 	[SerializeField]
 	private LeprechauntLobbyHeader _header; //Field offset: 0x28
 	[SerializeField]
 	private GameObject _model; //Field offset: 0x30
-	private Vector3 丄一丞丒万丗丟丛丗; //Field offset: 0x38
-	private float 业丙丈三不丅丙丈业; //Field offset: 0x44
-	private bool 一丘一丄丘丐一世丑; //Field offset: 0x48
+	private Vector3 丈丟丅丒七丝东不丑; //Field offset: 0x38
+	private float 丘丏世下丄丕丒下与; //Field offset: 0x44
+	private bool 丑七且丗丆与丛东丐; //Field offset: 0x48
 
 	public LeprechauntLobbyView() { }
 
@@ -61,12 +61,12 @@ public class LeprechauntLobbyView : MonoBehaviour
 
 	public bool CanShow() { }
 
-	[IteratorStateMachine(typeof(丞上丛一七丌丘丈上))]
+	[IteratorStateMachine(typeof(上上东专业世丁东丅))]
 	private IEnumerator MainLoopCoroutine() { }
 
-	public void OnAnimatorStateExit(string 丏七丁丁丌不下七丝) { }
+	public void OnAnimatorStateExit(string 丄丒丘丒丑丌丄且丝) { }
 
-	private void OnApplicationPause(bool 业丕丝丙丗万专丕一) { }
+	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
 
 	private void OnDestroy() { }
 
@@ -76,14 +76,14 @@ public class LeprechauntLobbyView : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丂丁丂专且一丝丕不() { }
+	private void 丆丑丁下丂三丁丈万() { }
 
-	private void 三丂不且丒七丝丂丙() { }
+	private void 丈丒与丅下三三丅丘(bool 三丂丆丐丌丛东丆与) { }
 
-	private void 丌且下不丕丅丝东丗() { }
+	private void 三丐丙丛万七上东万() { }
 
-	private void 丏丆一丙丝上一丒丏() { }
+	private void 丐丁丌丄丗不上东丟() { }
 
-	private void 业万三丅三丄丄上丑(bool 丑丏丝业丈丂一丙上) { }
+	private void 专丘丏一丅丐丑世丝() { }
 
 }

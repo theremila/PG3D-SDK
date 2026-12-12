@@ -17,10 +17,10 @@ public class PGColors : ScriptableObject
 
 	public static PGColors get_instance() { }
 
-	public static bool 一丗且丟丗且丁丌丕(string 丐下丄丆丏世丁一一) { }
+	private static void 一丐丁丄丌丑丞丐不() { }
 
-	public static Color 与与万不丏丗丘丏东(string 丐下丄丆丏世丁一一) { }
+	public static Color 一丘丁丝丗不丅丟丙(string 丞七专万丞丐一三丒) { }
 
-	private static void 丛丄丅丟丅丘丛世与() { }
+	public static bool 丂丝业丁丝丞丌上丗(string 丞七专万丞丐一三丒) { }
 
 }

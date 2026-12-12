@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"TrainingFinger"sv, "field"sv, "AngleX"sv, "public float AngleX; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"TrainingFinger"sv, "field"sv, "AngleY"sv, "public float AngleY; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"TrainingFinger"sv, "field"sv, "initialPosition"sv, "public Vector3 initialPosition; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"TrainingFinger"sv, "field"sv, "与丑三与丞上丄下丐"sv, "private RectTransform 与丑三与丞上丄下丐; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"TrainingFinger"sv, "field"sv, "丈上世丐且三丌下世"sv, "private RectTransform 丈上世丐且三丌下世; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"TrainingFinger"sv, "method"sv, "TrainingFinger"sv, "public TrainingFinger() { }"sv, ""sv, 10, -1},
     {"TrainingFinger"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"TrainingFinger"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},

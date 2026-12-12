@@ -2,7 +2,7 @@
 
 public class ElixirSprite : MonoBehaviour
 {
-	private UISprite 丅丂三丘丗丆且丁丁; //Field offset: 0x20
+	private UISprite 世专丙不业丞丞丈三; //Field offset: 0x20
 
 	public ElixirSprite() { }
 

@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"FortFieldObjectMover"sv, "field"sv, "secondY"sv, "public float secondY; //Field offset: 0x5C"sv, ""sv, 8, 92},
     {"FortFieldObjectMover"sv, "method"sv, "FortFieldObjectMover"sv, "public FortFieldObjectMover() { }"sv, ""sv, 10, -1},
     {"FortFieldObjectMover"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
-    {"FortFieldObjectMover"sv, "method"sv, "且丗业七丒专万一专"sv, "private void 且丗业七丒专万一专() { }"sv, ""sv, 14, -1},
+    {"FortFieldObjectMover"sv, "method"sv, "上丄丘丂万丞丝下丒"sv, "private void 上丄丘丂万丞丝下丒() { }"sv, ""sv, 14, -1},
 }};
 }

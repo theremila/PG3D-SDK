@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.LoadoutButtonInShopNgui"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"PGCompany.LoadoutButtonInShopNgui"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"PGCompany.LoadoutButtonInShopNgui"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
-    {"PGCompany.LoadoutButtonInShopNgui"sv, "method"sv, "不一丅世世丒丅七丌"sv, "private void 不一丅世世丒丅七丌() { }"sv, ""sv, 20, -1},
-    {"PGCompany.LoadoutButtonInShopNgui"sv, "method"sv, "业丕丗世与世专与丞"sv, "private void 业丕丗世与世专与丞() { }"sv, ""sv, 22, -1},
+    {"PGCompany.LoadoutButtonInShopNgui"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 20, -1},
+    {"PGCompany.LoadoutButtonInShopNgui"sv, "method"sv, "丏一丘丟丒丗上与丗"sv, "private void 丏一丘丟丒丗上与丗() { }"sv, ""sv, 22, -1},
 }};
 }

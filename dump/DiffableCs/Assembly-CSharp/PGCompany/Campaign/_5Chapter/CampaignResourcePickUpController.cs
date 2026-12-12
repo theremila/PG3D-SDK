@@ -3,9 +3,9 @@ namespace PGCompany.Campaign._5Chapter;
 internal sealed class CampaignResourcePickUpController : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 世且丘丄丆丗万丐专; //Field offset: 0x0
+	private static Action 世丂丏丟丄丅丏丆一; //Field offset: 0x0
 	[CompilerGenerated]
-	private static bool <丂上万且丆丄丛与丘>k__BackingField; //Field offset: 0x8
+	private static bool <且丂丛丌专丟丝丆且>k__BackingField; //Field offset: 0x8
 	[SerializeField]
 	private CampaignBuildController buildController; //Field offset: 0x50
 	[SerializeField]
@@ -13,7 +13,7 @@ internal sealed class CampaignResourcePickUpController : PGBehaviour
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0x60
 
-	internal static event Action 世且丘丄丆丗万丐专
+	internal static event Action 世丂丏丟丄丅丏丆一
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -21,7 +21,7 @@ internal sealed class CampaignResourcePickUpController : PGBehaviour
 		internal remove { } //Length: 238
 	}
 
-	internal static bool 丏丛丙丛丙东东上世
+	internal static bool 下不丗世丛丝丞万丒
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -38,25 +38,25 @@ internal sealed class CampaignResourcePickUpController : PGBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	internal static void 丁丌七七丑丄下丁下(Action 丞丟丟上七丗不下丐) { }
+	private static void 丁丏丏专丐上业丑丙(bool 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private static void 丂与下丞专丕一丕不(bool 丞丟丟上七丗不下丐) { }
+	internal static void 丁丏专丗丅丘丐丐丝(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 七丒丁丗七丛丁专东() { }
+	private void 下丂且丝七丘丝丐丙(Vector3 上丁丄东专丅丂丏下) { }
 
-	[CompilerGenerated]
-	internal static bool 不丝一且七一丂三万() { }
+	private void 丑丈丈世丂业下丑不() { }
 
-	private void 与不丅一与丗专丏丂(Vector3 三三丟丝丕丝上丕专) { }
-
-	internal static void 与丟丒七丒东丐丘丂() { }
-
-	internal static void 丕世丆丄东下丛丛三() { }
+	internal static void 丒丘万丅且丆世业丑() { }
 
 	[CompilerGenerated]
-	internal static void 世丗丌三丐上丌七一(Action 丞丟丟上七丗不下丐) { }
+	internal static void 专丘业丞丂且丌且与(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丞丛丐丆上丟丂专丛() { }
+	internal static void 且丅上一丟七丄万东() { }
+
+	[CompilerGenerated]
+	internal static bool 丙丆丛万丒丒丁丕世() { }
+
+	internal static void 丝不丄下下丂丗丆世() { }
 
 }

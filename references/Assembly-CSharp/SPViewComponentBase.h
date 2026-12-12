@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_a03d68cc5371bf1abb0a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SPViewComponentBase.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {""sv, "class"sv, "SPViewComponentBase"sv, "internal abstract class SPViewComponentBase : PGBehaviour, 丟丒且下丄七丌下东"sv, ""sv, 3, -1},
-    {"SPViewComponentBase"sv, "field"sv, "<上丐七丟世丄丘丑丙>k__BackingField"sv, "private 丌与丁丆丞丂下一丙 <上丐七丟世丄丘丑丙>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"SPViewComponentBase"sv, "property"sv, "丐丁丘七万丒七丌且"sv, "protected private 丌与丁丆丞丂下一丙 丐丁丘七万丒七丌且"sv, ""sv, 8, -1},
-    {"SPViewComponentBase.丐丁丘七万丒七丌且"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"SPViewComponentBase.丐丁丘七万丒七丌且"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
+    {""sv, "class"sv, "SPViewComponentBase"sv, "internal abstract class SPViewComponentBase : PGBehaviour, 下不丌万东上一丘丐"sv, ""sv, 3, -1},
+    {"SPViewComponentBase"sv, "field"sv, "<丗东丘三下东东万丐>k__BackingField"sv, "private 丁万丟丒丒丕一丂丝 <丗东丘三下东东万丐>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
+    {"SPViewComponentBase"sv, "property"sv, "丅丐丘不世上三丌不"sv, "protected private 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不"sv, ""sv, 8, -1},
+    {"SPViewComponentBase.丅丐丘不世上三丌不"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"SPViewComponentBase.丅丐丘不世上三丌不"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"SPViewComponentBase"sv, "method"sv, "SPViewComponentBase"sv, "protected SPViewComponentBase() { }"sv, ""sv, 16, -1},
-    {"SPViewComponentBase"sv, "method"sv, "Setup"sv, "public override void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }"sv, ""sv, 18, -1},
-    {"SPViewComponentBase"sv, "method"sv, "丌丈丝三丅上丐丟上"sv, "protected 丌与丁丆丞丂下一丙 丌丈丝三丅上丐丟上() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"SPViewComponentBase"sv, "method"sv, "丘丘三丁丅丞与上丌"sv, "private void 丘丘三丁丅丞与上丌(丌与丁丆丞丂下一丙 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"SPViewComponentBase"sv, "method"sv, "Setup"sv, "public override void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 18, -1},
+    {"SPViewComponentBase"sv, "method"sv, "不丑丐丝丂丞丈丘业"sv, "protected 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"SPViewComponentBase"sv, "method"sv, "丕丐丏上东丒且丌丄"sv, "private void 丕丐丏上东丒且丌丄(丁万丟丒丒丕一丂丝 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

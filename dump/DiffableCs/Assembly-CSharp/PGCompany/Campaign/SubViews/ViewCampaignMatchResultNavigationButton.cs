@@ -1,9 +1,9 @@
 namespace PGCompany.Campaign.SubViews;
 
-internal class ViewCampaignMatchResultNavigationButton : ViewComponent<丝三丛丑丘丛丌不七>
+internal class ViewCampaignMatchResultNavigationButton : ViewComponent<且上丌丄世业专东丈>
 {
 	[CompilerGenerated]
-	private sealed class 万丕东丁丆丙与七丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丂丛丈丕上三一丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class ViewCampaignMatchResultNavigationButton : ViewComponent<丝三丛
 		}
 
 		[DebuggerHidden]
-		public 万丕东丁丆丙与七丂(int <>1__state) { }
+		public 丂丂丛丈丕上三一丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,15 +41,15 @@ internal class ViewCampaignMatchResultNavigationButton : ViewComponent<丝三丛
 	}
 
 	[SerializeField]
-	private 丂且不丞丘丐东三与 _direction; //Field offset: 0x30
+	private 不与与专丕丙丆丒专 _direction; //Field offset: 0x30
 
 	public ViewCampaignMatchResultNavigationButton() { }
 
 	public void U_Click() { }
 
-	protected virtual void 一专丘东且丁丕丗丛() { }
+	protected virtual void 丒世丕丞丛丂三丒丆() { }
 
-	[IteratorStateMachine(typeof(万丕东丁丆丙与七丂))]
-	private IEnumerator 丝丑丒业丕丟东丆丐() { }
+	[IteratorStateMachine(typeof(丂丂丛丈丕上三一丕))]
+	private IEnumerator 丛丁丕且不丏万丐世() { }
 
 }

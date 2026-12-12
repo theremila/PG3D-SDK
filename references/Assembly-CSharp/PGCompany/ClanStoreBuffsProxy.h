@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanStoreB
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "ClanStoreBuffsProxy"sv, "public class ClanStoreBuffsProxy : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.ClanStoreBuffsProxy"sv, "method"sv, "ClanStoreBuffsProxy"sv, "public ClanStoreBuffsProxy() { }"sv, ""sv, 6, -1},
-    {"PGCompany.ClanStoreBuffsProxy"sv, "method"sv, "ConvertDataToItemIndexes"sv, "public static Dictionary<String, Int32> ConvertDataToItemIndexes(string 三上上丒东丘丝一丅, OfferItemType 专万丁丌且丌万丟丘) { }"sv, ""sv, 8, -1},
+    {"PGCompany.ClanStoreBuffsProxy"sv, "method"sv, "ConvertDataToItemIndexes"sv, "public static Dictionary<String, Int32> ConvertDataToItemIndexes(string 丘业丑丕丕丅丙与不, OfferItemType 丐丄丈业丆七丆不丕) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -16,12 +16,12 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"HoldPositionsLargeTable"sv, "field"sv, "teamTwoWinner"sv, "private GameObject teamTwoWinner; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
     {"HoldPositionsLargeTable"sv, "field"sv, "teamOneLabel"sv, "private UILabel teamOneLabel; //Field offset: 0x48"sv, "[SerializeField]"sv, 16, 72},
     {"HoldPositionsLargeTable"sv, "field"sv, "teamTwoLabel"sv, "private UILabel teamTwoLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 18, 80},
-    {"HoldPositionsLargeTable"sv, "field"sv, "万不丑丑专丌丙丟丝"sv, "private Vector3 万不丑丑专丌丙丟丝; //Field offset: 0x58"sv, ""sv, 19, 88},
-    {"HoldPositionsLargeTable"sv, "field"sv, "丏万与丙丒丏丏七丁"sv, "private Vector3 丏万与丙丒丏丏七丁; //Field offset: 0x64"sv, ""sv, 20, 100},
-    {"HoldPositionsLargeTable"sv, "property"sv, "丁不业业丈不下丏与"sv, "internal ActionInTableButton[] 丁不业业丈不下丏与"sv, ""sv, 22, -1},
-    {"HoldPositionsLargeTable.丁不业业丈不下丏与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 24, -1},
+    {"HoldPositionsLargeTable"sv, "field"sv, "丈三一丅丆丂丕万丗"sv, "private Vector3 丈三一丅丆丂丕万丗; //Field offset: 0x58"sv, ""sv, 19, 88},
+    {"HoldPositionsLargeTable"sv, "field"sv, "一且专丌与丄丙丈且"sv, "private Vector3 一且专丌与丄丙丈且; //Field offset: 0x64"sv, ""sv, 20, 100},
+    {"HoldPositionsLargeTable"sv, "property"sv, "三丏七丛丞丙世丙丌"sv, "internal ActionInTableButton[] 三丏七丛丞丙世丙丌"sv, ""sv, 22, -1},
+    {"HoldPositionsLargeTable.三丏七丛丞丙世丙丌"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 24, -1},
     {"HoldPositionsLargeTable"sv, "method"sv, "HoldPositionsLargeTable"sv, "public HoldPositionsLargeTable() { }"sv, ""sv, 27, -1},
-    {"HoldPositionsLargeTable"sv, "method"sv, "下丟下东丂专世丑万"sv, "internal void 下丟下东丂专世丑万(bool 下丛万丄丈一丗丘丕, int 丏丗丛一丝丏业丟丈 = 0) { }"sv, ""sv, 29, -1},
-    {"HoldPositionsLargeTable"sv, "method"sv, "且丏且丟丗丝丘丏一"sv, "internal ActionInTableButton[] 且丏且丟丗丝丘丏一() { }"sv, ""sv, 31, -1},
+    {"HoldPositionsLargeTable"sv, "method"sv, "丄一丐一万丐业且丁"sv, "internal void 丄一丐一万丐业且丁(bool 一丕丝且丌业丕不业, int 不丑世丅丝丐丏丘丂 = 0) { }"sv, ""sv, 29, -1},
+    {"HoldPositionsLargeTable"sv, "method"sv, "丞丁丟丙上且七七丕"sv, "internal ActionInTableButton[] 丞丁丟丙上且七七丕() { }"sv, ""sv, 31, -1},
 }};
 }

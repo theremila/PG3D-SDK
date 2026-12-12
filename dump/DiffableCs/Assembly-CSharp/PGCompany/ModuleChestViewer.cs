@@ -1,9 +1,9 @@
 namespace PGCompany;
 
-internal class ModuleChestViewer : MonoBehaviour, 丞业丐不丙丙丒丏东<七不丒东一丐万丞东>
+internal class ModuleChestViewer : MonoBehaviour, 丕世丆丐万丆三业丒<丈丑丏世一丆丒丝丁>
 {
-	internal static Action 专业专上万世丏丂丘; //Field offset: 0x0
-	private static ModuleChestViewer 丑丝丈下下下丁丗丒; //Field offset: 0x8
+	internal static Action 丝世丑丝不丝且一丏; //Field offset: 0x0
+	private static ModuleChestViewer 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
 	[SerializeField]
 	private List<UILabel> _chestName; //Field offset: 0x20
 	[SerializeField]
@@ -17,10 +17,10 @@ internal class ModuleChestViewer : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 	[SerializeField]
 	private UILabel _craftCurrencyCount; //Field offset: 0x48
 	[CompilerGenerated]
-	private 七不丒东一丐万丞东 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x50
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x58
+	private 丈丑丏世一丆丒丝丁 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x50
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x58
 
-	public private override 七不丒东一丐万丞东 与丐七与下丞丘丘丐
+	public private override 丈丑丏世一丆丒丝丁 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,23 +31,23 @@ internal class ModuleChestViewer : MonoBehaviour, 丞业丐不丙丙丒丏东<�
 	public ModuleChestViewer() { }
 
 	[CompilerGenerated]
-	public override 七不丒东一丐万丞东 get_Context() { }
+	public override 丈丑丏世一丆丒丝丁 get_Context() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public override void Setup(七不丒东一丐万丞东 丁与丆丞且丄七下与) { }
+	public override void Setup(丈丑丏世一丆丒丝丁 丁丝七丟丅丑丁丛丌) { }
 
 	public void U_Hide() { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(七不丒东一丐万丞东 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(丈丑丏世一丆丒丝丁 丞丟丙丅下万丒丙七) { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal static ModuleChestViewer 丂三丁丗丘丛与下丁(丈丑丏世一丆丒丝丁 丑且丁世丙下七丏丝, Transform 万丛丄丝且丅丒丂丑) { }
 
-	internal static ModuleChestViewer 上业万丘丆业丑丝丝(七不丒东一丐万丞东 丏丆一丌专丁丙东丞, Transform 丒丆东丆丒七丐丅万) { }
+	internal void 丅三丏丂且丘丒丁丘() { }
 
-	internal void 丑且丂丆万世世丄丅() { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

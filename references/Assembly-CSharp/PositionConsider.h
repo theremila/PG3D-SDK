@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PositionConsider.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "PositionConsider"sv, "internal class PositionConsider : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PositionConsider"sv, "field"sv, "业丏不丛丙丛一丟三"sv, "private bool 业丏不丛丙丛一丟三; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PositionConsider"sv, "field"sv, "上丑丅丗且东世业万"sv, "private bool 上丑丅丗且东世业万; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PositionConsider"sv, "field"sv, "transformToConsider"sv, "public Transform transformToConsider; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PositionConsider"sv, "field"sv, "offset"sv, "public Vector3 offset; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"PositionConsider"sv, "field"sv, "业丂一丄三世丟且丛"sv, "private Vector3 业丂一丄三世丟且丛; //Field offset: 0x3C"sv, ""sv, 8, 60},
-    {"PositionConsider"sv, "property"sv, "丆丝东丐丕丏且七丈"sv, "internal bool 丆丝东丐丕丏且七丈"sv, ""sv, 10, -1},
-    {"PositionConsider.丆丝东丐丕丏且七丈"sv, "accessor"sv, "set"sv, "internal set { } //Length: 91"sv, ""sv, 12, -1},
+    {"PositionConsider"sv, "field"sv, "世专且三丙业三丄与"sv, "private Vector3 世专且三丙业三丄与; //Field offset: 0x3C"sv, ""sv, 8, 60},
+    {"PositionConsider"sv, "property"sv, "丕丂一丒万丂七丌丑"sv, "internal bool 丕丂一丒万丂七丌丑"sv, ""sv, 10, -1},
+    {"PositionConsider.丕丂一丒万丂七丌丑"sv, "accessor"sv, "set"sv, "internal set { } //Length: 91"sv, ""sv, 12, -1},
     {"PositionConsider"sv, "method"sv, "PositionConsider"sv, "public PositionConsider() { }"sv, ""sv, 15, -1},
     {"PositionConsider"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"PositionConsider"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"PositionConsider"sv, "method"sv, "丘丟专且业丝丆丙丝"sv, "internal void 丘丟专且业丝丆丙丝(bool 丞丟丟上七丗不下丐) { }"sv, ""sv, 21, -1},
+    {"PositionConsider"sv, "method"sv, "不与东丌丅下丏丘丌"sv, "internal void 不与东丌丅下丏丘丌(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 21, -1},
 }};
 }

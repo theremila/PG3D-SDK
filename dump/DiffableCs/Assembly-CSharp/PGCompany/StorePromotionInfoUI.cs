@@ -10,7 +10,7 @@ internal class StorePromotionInfoUI : StorePromotionInfoUIAbstract
 	private InventoryItemView _itemView; //Field offset: 0x98
 	[SerializeField]
 	private MainStorePromotionView _mainStorePromotionView; //Field offset: 0xA0
-	private IDisposable 丛专业丁不万丝三丞; //Field offset: 0xA8
+	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0xA8
 
 	public StorePromotionInfoUI() { }
 
@@ -18,8 +18,8 @@ internal class StorePromotionInfoUI : StorePromotionInfoUIAbstract
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 三丄丕丟丕三业丞丝() { }
+	private void 丁丗丄业丞东丐万且(丁万丟丒丒丕一丂丝 丘丁丁与丟丟丞下三) { }
 
-	private void 且丙万上万丈且且世(丌与丁丆丞丂下一丙 丙丐丝丒丑三丅不丅) { }
+	protected virtual void 丒丁万丄与丕一专丆() { }
 
 }

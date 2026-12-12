@@ -10,7 +10,7 @@ internal sealed class NotificationMonitorView : PGBehaviour
 	protected List<GameObject> _enableIfAny; //Field offset: 0x60
 	[SerializeField]
 	protected List<GameObject> _disableIfAny; //Field offset: 0x68
-	private 专不且三丘丅丂丈不 上丕丒丌丗上丗丄丄; //Field offset: 0x70
+	private 丑丛丏三丏丅丁丏丑 业专丙丄丘且丒丗不; //Field offset: 0x70
 
 	public NotificationMonitorView() { }
 
@@ -18,8 +18,8 @@ internal sealed class NotificationMonitorView : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(专不且三丘丅丂丈不 业丂东世丐丒丑上丘) { }
+	internal void 世丅专与且万丌丗七(丑丛丏三丏丅丁丏丑 丄东东丝丛丏万丞业) { }
 
 }

@@ -7,9 +7,9 @@ public class ExecuteOnDisable : MonoBehaviour
 	public bool lateUpdate; //Field offset: 0x29
 	public bool forIphoneX; //Field offset: 0x2A
 	public bool forWideScreen; //Field offset: 0x2B
-	private bool 丆东丛万丌丒丗丙一; //Field offset: 0x2C
-	private bool 下丘丝丄且丞一丏丆; //Field offset: 0x2D
-	private bool 丞丂丞丌丅一世东丛; //Field offset: 0x2E
+	private bool 丕丄下业万丗丅不不; //Field offset: 0x2C
+	private bool 上东丂丈丅一丆丅不; //Field offset: 0x2D
+	private bool 世丌三世不丁丅且三; //Field offset: 0x2E
 
 	public ExecuteOnDisable() { }
 
@@ -19,6 +19,6 @@ public class ExecuteOnDisable : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private void 丆丒万三专不丞丟万() { }
+	private void 丈不丁丘丕丐丈世下() { }
 
 }

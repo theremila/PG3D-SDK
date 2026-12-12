@@ -9,26 +9,26 @@ internal sealed class MutationModeController : OnlineModeController
 
 	public virtual void Initialize() { }
 
-	protected virtual 业丒丐且不丏且一万 一丑丅与不世一丘丞(丁七丁丌丛丒丛丑丒 丐丈丗丗丟丟三丅丌) { }
+	private void 一丁丆丆丒丝丗不丄() { }
 
-	private void 万丟丐丐丈七丐丆七() { }
+	internal void 丂不丅一丆丟丕七与() { }
 
-	internal virtual void 三丄丐下丑丒三业丂() { }
+	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
 
-	protected virtual void 不丏丐业丄丈专丏丌(bool 万丁丝丝丄且丆不业) { }
+	private void 七世丌丏且万专丞且() { }
 
-	internal virtual bool 丐不丄丅七万东三丆() { }
+	internal virtual void 三上三丛丂丛丂专丟() { }
 
-	protected virtual void 丑丙且丏丐丘丟三七() { }
+	internal virtual void 上丝丆三丅七万丞丄(丂七丗下与丌丌万丌 上丕丆世丁三世丘丙) { }
 
-	internal virtual void 专丗丑丞丕万三丙专(丗丙下业丄与丄专丈 三丌丌丗丅万与万且) { }
+	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
 
-	internal virtual bool 世丘与丕丐世丒丁丁() { }
+	internal virtual bool 不丌丗丙下东丗丄丒() { }
 
-	private void 东丈世不与丁专东丗() { }
+	internal virtual bool 与丅丒丕丘专不丝丄() { }
 
-	internal void 丝丐七丑上丑东丑丁() { }
+	internal virtual bool 丐丛丈万丙丅七丏丝() { }
 
-	internal virtual bool 丟业丒丒丌丗丈且丗() { }
+	protected virtual void 丕丝丒七丝丗东业专() { }
 
 }

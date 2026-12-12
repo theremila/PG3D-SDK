@@ -2,16 +2,16 @@
 
 internal sealed class ExplosionAttackTurretRocket : BaseAttackTurretRocket
 {
-	private bool 下丅下丏丕丐丟丟丂; //Field offset: 0xB0
+	private bool 丅与丞一丁丏三丏丒; //Field offset: 0xB0
 
 	public ExplosionAttackTurretRocket() { }
 
-	protected virtual void 不丑丘丝丙丅不丘丕(Collider 东丙丘丘万七且专丗) { }
+	private void 七丞专万丛与丅丌丕(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
 
-	protected virtual void 丏丗丒丌业丞丕丒丆(Collision 丁丛东不丁丙下丞丝) { }
+	protected virtual void 丄丝丅丈与丟丏丘丘(Vector3 上丁丄东专丅丂丏下) { }
 
-	protected virtual void 丏丕东丏一丗丒与专(Vector3 三三丟丝丕丝上丕专) { }
+	protected virtual void 不丟且三专业业丗丝(Collider 丙丁不下下丅东丄三) { }
 
-	private void 丛且一丒不丐且丐丌(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑) { }
+	protected virtual void 丗丞东世世世丏丌丞(Collision 丞丒丅丞三丝丅丆与) { }
 
 }

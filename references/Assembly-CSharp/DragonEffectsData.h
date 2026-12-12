@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DragonEffectsData.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DragonEffectsData"sv, "internal class DragonEffectsData : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"DragonEffectsData\", menuName = \"ScriptableObjects/Campaign_5chapter/DragonEffectsData\")]"sv, 4, -1},
-    {"DragonEffectsData"sv, "field"sv, "blindEffect"sv, "public 丄与下丞下下丄丏丟 blindEffect; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"DragonEffectsData"sv, "field"sv, "blindEffect"sv, "public 丙不丄丗丐丗东与三 blindEffect; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"DragonEffectsData"sv, "field"sv, "minDelayTime"sv, "public float minDelayTime; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"DragonEffectsData"sv, "field"sv, "maxDelayTime"sv, "public float maxDelayTime; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"DragonEffectsData"sv, "field"sv, "effectime"sv, "public float effectime; //Field offset: 0x24"sv, ""sv, 9, 36},

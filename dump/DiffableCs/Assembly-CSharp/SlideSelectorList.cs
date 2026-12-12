@@ -12,7 +12,7 @@ internal sealed class SlideSelectorList : PGBehaviour
 	private MyCenterOnChild _myCenterOnChild; //Field offset: 0x68
 	[SerializeField]
 	private bool showOnePoint; //Field offset: 0x70
-	private List<SlideSelector> 东且丆业丈专世丂万; //Field offset: 0x78
+	private List<SlideSelector> 专丐丄一专丅丝丁不; //Field offset: 0x78
 
 	public SlideSelectorList() { }
 
@@ -20,14 +20,14 @@ internal sealed class SlideSelectorList : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Select(int 丏丛七专三丕丆世一) { }
+	public void Select(int 东三丑丗丟丟丑丘与) { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	private void 丐且世万丏世丘一丌() { }
 
-	private void 丌丞丘丄丕丝丈与丂(GameObject 丝丛丒不丂万七丄丌) { }
+	private void 丑世丝丏丛丞丝与万(GameObject 丐不一丂丒丐万丈七) { }
 
-	private void 专丛与丝七东丛不一() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	private void 业丁丞上丅丕专三丄() { }
+	private void 专丞丁东与专不丄丏() { }
 
 }

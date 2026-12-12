@@ -6,8 +6,8 @@ internal sealed class ChooseLevel : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丂与世丌三世丞丝万> <>9__34_0; //Field offset: 0x8
-		public static Func<丝丞丏丈不七丏丂丅, Boolean> <>9__39_0; //Field offset: 0x10
+		public static Predicate<丐丛丁七丁下丒业丐> <>9__34_0; //Field offset: 0x8
+		public static Func<业丕万上东丛丑一丒, Boolean> <>9__39_0; //Field offset: 0x10
 		public static Action <>9__45_0; //Field offset: 0x18
 		public static Action<BonusPromotionsView> <>9__51_0; //Field offset: 0x20
 
@@ -15,89 +15,85 @@ internal sealed class ChooseLevel : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 七东七丒丒且丙上万(BonusPromotionsView view) { }
+		internal void 七业且丙丌丙丄丛丟() { }
 
-		internal bool 丌丈与丐丆且丅东丙(丂与世丌三世丞丝万 b) { }
+		internal bool 不丁且丑丕丄丛丅业(丐丛丁七丁下丒业丐 b) { }
 
-		internal bool 专丛下业丞丟东丐丘(丝丞丏丈不七丏丂丅 l) { }
+		internal void 专一上丛丗丟丏丙丙(BonusPromotionsView view) { }
 
-		internal void 丟且丆三一世丁丝丘() { }
+		internal bool 丘丗三不丅丁丐丗丈(业丕万上东丛丑一丒 l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丗一且不丌业与丕
+	private sealed class 丄丑丆业东丗七万丑
+	{
+		public 业丕万上东丛丑一丒 levelInfo; //Field offset: 0x10
+		public ChooseLevel <>4__this; //Field offset: 0x18
+
+		public 丄丑丆业东丗七万丑() { }
+
+		internal void 丙与丙丈丟且东丙丕(object sender, EventArgs e) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 与丕且丏丘丕丆丄专
 	{
 		public string boxName; //Field offset: 0x10
 
-		public 丂丗一且不丌业与丕() { }
+		public 与丕且丏丘丕丆丄专() { }
 
-		internal bool 万丏且丆不丛丗丁丕(丂与世丌三世丞丝万 b) { }
+		internal bool 万丑丈万丈丞世与业(丐丛丁七丁下丒业丐 b) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丕丙上丅丛世丛丘
+	private sealed class 专与丑丑上丒丈业丁
 	{
 		public UITexture backgroundTexture; //Field offset: 0x10
 
-		public 丈丕丙上丅丛世丛丘() { }
+		public 专与丑丑上丒丈业丁() { }
 
-		internal void 丞丛丈且丗且丏丌丟(Texture texture) { }
+		internal void 丆丕上世下丐东一丐(Texture texture) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌七丙丈东丞丛一丅
+	private sealed class 丗丂丟丒丐世丁且一
+	{
+		public ChooseLevel <>4__this; //Field offset: 0x10
+		public 业丕万上东丛丑一丒 level; //Field offset: 0x18
+
+		public 丗丂丟丒丐世丁且一() { }
+
+		internal void 丕丟东业丕不丄丗丕(object sender, EventArgs e) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘丕丞丑且丘丘专上
 	{
 		public int levelIndex; //Field offset: 0x10
 
-		public 丌七丙丈东丞丛一丅() { }
+		public 丘丕丞丑且丘丘专上() { }
 
-		internal bool 丄丂丘丏丆上丆丅丗(且七七东丘专丆专丙 inst) { }
+		internal bool 专上丗丒丂丂丙丒上(一丟上丂丏丞上丂丕 inst) { }
 
-		internal bool 不三丆一七一丙三丛(且七七东丘专丆专丙 inst) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘丈不不丝丞且三丌
-	{
-		public 丝丞丏丈不七丏丂丅 levelInfo; //Field offset: 0x10
-		public ChooseLevel <>4__this; //Field offset: 0x18
-
-		public 丘丈不不丝丞且三丌() { }
-
-		internal void 三世丞一不丛丗与丌(object sender, EventArgs e) { }
+		internal bool 丕上丁下下丟万丛丗(一丟上丂丏丞上丂丕 inst) { }
 
 	}
 
-	public sealed class 丝丞丏丈不七丏丂丅
+	public sealed class 业丕万上东丛丑一丒
 	{
 		[CompilerGenerated]
-		private bool <与丗且世丝丐丕不业>k__BackingField; //Field offset: 0x10
+		private bool <不丄三丂不丌丏丌三>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private string <下丑与丙丈世上且丟>k__BackingField; //Field offset: 0x18
+		private string <丙丄丅丈丙三丞丕丗>k__BackingField; //Field offset: 0x18
 		[CompilerGenerated]
-		private int <丞丞丐下丁丑上丅万>k__BackingField; //Field offset: 0x20
+		private int <东与丈丘丑丙丙丒七>k__BackingField; //Field offset: 0x20
 
-		public bool 与丘丝上丈丕丐丌且
-		{
-			[CompilerGenerated]
-			 get { } //Length: 5
-			[CompilerGenerated]
-			 set { } //Length: 4
-		}
-
-		public int 与丞丏三且丐且三丁
-		{
-			[CompilerGenerated]
-			 get { } //Length: 4
-			[CompilerGenerated]
-			 set { } //Length: 4
-		}
-
-		public string 世丘丙万丞丟七丁丑
+		public string 丁七且与一丏丒丒丘
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -105,44 +101,48 @@ internal sealed class ChooseLevel : MonoBehaviour
 			 set { } //Length: 13
 		}
 
-		public 丝丞丏丈不七丏丂丅() { }
+		public bool 丌丏不上丐世丅丏丝
+		{
+			[CompilerGenerated]
+			 get { } //Length: 5
+			[CompilerGenerated]
+			 set { } //Length: 4
+		}
+
+		public int 丐丐丑丁丙世丑丁丛
+		{
+			[CompilerGenerated]
+			 get { } //Length: 4
+			[CompilerGenerated]
+			 set { } //Length: 4
+		}
+
+		public 业丕万上东丛丑一丒() { }
 
 		[CompilerGenerated]
-		public void 一丛丘丅专丐丘丁丗(int 丞丟丟上七丗不下丐) { }
+		public void 丁丙万上一七世丏下(int 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		public void 丂一东七丗丄一丑丁(string 丞丟丟上七丗不下丐) { }
+		public bool 七丕七丕丏丛丁丌三() { }
 
 		[CompilerGenerated]
-		public void 丂丑丙下丙不世七三(bool 丞丟丟上七丗不下丐) { }
+		public void 三丐上丗丝丗丅一丏(bool 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		public bool 下丄丁丈丒丛丘丘丌() { }
+		public void 丒七丑丞丄上七且业(string 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		public string 丕专万专下丑丌丁丂() { }
+		public string 丘丐七丞世丕丕丝丄() { }
 
 		[CompilerGenerated]
-		public int 丛万三万不丕丘世丝() { }
+		public int 丞专丒丈万不丝丁丄() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞三丂丆上且丈与丘
-	{
-		public ChooseLevel <>4__this; //Field offset: 0x10
-		public 丝丞丏丈不七丏丂丅 level; //Field offset: 0x18
-
-		public 丞三丂丆上且丈与丘() { }
-
-		internal void 丘丑丏万世丄上世万(object sender, EventArgs e) { }
-
-	}
-
-	[CompilerGenerated]
-	private static Action 丟业丛丒丘一下下七; //Field offset: 0x0
-	internal static bool 三丐专丝丛丛下丕专; //Field offset: 0x8
-	internal static ChooseLevel 丞下丏丄业丟丂丗丁; //Field offset: 0x10
+	private static Action 丒丗丝上丗丒下丟丕; //Field offset: 0x0
+	internal static bool 下丕丘七丂丟丏万东; //Field offset: 0x8
+	internal static ChooseLevel 丂丑丈丕一丐不与丌; //Field offset: 0x10
 	public GameObject BonusGun3Box; //Field offset: 0x20
 	public GameObject BonusHead4Box; //Field offset: 0x28
 	public GameObject panel; //Field offset: 0x30
@@ -168,16 +168,16 @@ internal sealed class ChooseLevel : MonoBehaviour
 	public CampaignStartWindowModernView startWindowModernView; //Field offset: 0xD0
 	public BonusPromotionsView[] bonusPromotionsViews; //Field offset: 0xD8
 	public LoadingAnimation loadingAnimation; //Field offset: 0xE0
-	private float 丟丂丆丙丈下丌丟丞; //Field offset: 0xE8
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0xF0
-	private int 专丑丈丅丗丁上上上; //Field offset: 0xF8
-	private GameObject[] 丝丒上万丆七丗丞专; //Field offset: 0x100
-	private string 丅不丒丕三丏东丒丅; //Field offset: 0x108
-	private IList<丝丞丏丈不七丏丂丅> 丘与丌且丝丂丕万下; //Field offset: 0x110
+	private float 世与上丁且万丙丂丂; //Field offset: 0xE8
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0xF0
+	private int 丘丌专丅丂丝世万丄; //Field offset: 0xF8
+	private GameObject[] 三专不丑七丕丝丌三; //Field offset: 0x100
+	private string 丞世与专与下丐丁丄; //Field offset: 0x108
+	private IList<业丕万上东丛丑一丒> 东一丅丁丅三丟业丕; //Field offset: 0x110
 	public ShopNGUIController _shopInstance; //Field offset: 0x118
-	private float 丝业三丆世下与七丗; //Field offset: 0x120
+	private float 丙丛丐七上丕东丏丛; //Field offset: 0x120
 
-	internal static event Action 丟业丛丒丘一下下七
+	internal static event Action 丒丗丝上丗丒下丟丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -199,47 +199,47 @@ internal sealed class ChooseLevel : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丄与丏丟丕且专七丏() { }
+	private static IList<业丕万上东丛丑一丒> 七丆丗万丌专且丗上(bool 上专万丂丕且业万丗 = false) { }
+
+	private void 丆上丁丐丏丒丌丁世() { }
+
+	internal void 丆不丒与丆丌一丞丁() { }
+
+	private void 丆丐丒丄世七一丒业() { }
+
+	private void 丈丘丅丕丑一丕专一(IList<业丕万上东丛丑一丒> 丟业上丑七万万丟丞, ButtonHandler 东丌丞一丁三专丗下) { }
+
+	private void 三丆丑丒且丄丞丈丞(object 丑丝东不且丂七且丞, EventArgs 丐丂丑丁且上一三丟) { }
 
 	[CompilerGenerated]
-	private void 万丕且丐丄丅丙下业() { }
+	private void 三下丑与丗一三丙丄() { }
 
-	internal void 丈丆且东丂丘丆专丗() { }
+	private static string 丌丄丄丙丂世三且丐(IList<业丕万上东丛丑一丒> 丟丟世且世丆丙丛丐) { }
 
-	private void 三丈丁与且丙一七丒() { }
+	private void 不丆丕丏一丞世丕三() { }
+
+	private void 不丈丞丛世丑丑丗丈(object 丑丝东不且丂七且丞, EventArgs 丐丂丑丁且上一三丟) { }
+
+	internal static void 与丂丕万且上专与丅() { }
+
+	private void 丒丗丄丛丏丁且上下(GameObject 丁下丄丄世七丁丅丐, string 丟丆丙丁丗上丄东丆) { }
+
+	private void 丒丛专万世丆七丕丁(业丕万上东丛丑一丒 丅且丁不丞丗七丛一) { }
 
 	[CompilerGenerated]
-	internal static void 上丘丗丗丏丂丙丗丁(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丗丑不丂丝万丅丈且(Action 丞丟丙丅下万丒丙七) { }
 
-	internal static void 丌丄丛丌丞丗丐丄一(丝丞丏丈不七丏丂丅 下丌丝丈上丟与丟上) { }
-
-	private void 丌丐业业丅三丟丕丏(object 丂且一丙丅丄丆丕下, EventArgs 丌丗与丈丂下丂丛七) { }
-
-	private void 丌丞丒丘东七丘三下(bool 丞丟丟上七丗不下丐) { }
+	private static IList<业丕万上东丛丑一丒> 且丛丞与与丒丏业业(bool 上专万丂丕且业万丗 = false) { }
 
 	[CompilerGenerated]
-	internal static void 不丈丙丙丝丆丐丗丒(Action 丞丟丟上七丗不下丐) { }
+	internal static void 丕上上一一丆丑不东(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 与丕下世三万上丟且() { }
+	internal static void 业丕不且世丏丟三丛(业丕万上东丛丑一丒 丅且丁不丞丗七丛一) { }
 
-	internal static void 丏丄三丂上七世丟丗() { }
+	private void 丛东三丒专且丐丄业() { }
 
-	private void 丏丄业世世丒专丙万(object 丂且一丙丅丄丆丕下, EventArgs 丌丗与丈丂下丂丛七) { }
+	private void 丞丅下丐万七丟下丂(bool 丞丟丙丅下万丒丙七) { }
 
-	internal static string 丑丘上专丑丙三丟上() { }
-
-	private static IList<丝丞丏丈不七丏丂丅> 丕丐丌丏专丕丑丝丝(bool 丙万丏丁上世世丐且 = false) { }
-
-	private static string 世丈丐三专丑专七万(IList<丝丞丏丈不七丏丂丅> 丐丄世不丏丞丑丕丌) { }
-
-	private void 丘丒一丕丛丈丏丞丏(丝丞丏丈不七丏丂丅 下丌丝丈上丟与丟上) { }
-
-	private static IList<丝丞丏丈不七丏丂丅> 业万且丑专丆丁丙丄(bool 丙万丏丁上世世丐且 = false) { }
-
-	private void 丝丈丆丘丙丅三丄业(GameObject 丐丑丝丁三丕不上丕, string 丄上业丆丑七且丞不) { }
-
-	private void 丟丆七丞丒下丅下下(IList<丝丞丏丈不七丏丂丅> 专丗丈七丏丝上东丕, ButtonHandler 丞丝丏世世专丂丈丄) { }
-
-	private void 丟与一丆业丐丒丌七() { }
+	internal static string 丞丐上下丂丈世丛丟() { }
 
 }

@@ -60,7 +60,7 @@ public sealed class WebSocket
 
 	public int Latency
 	{
-		 get { } //Length: 196
+		 get { } //Length: 194
 	}
 
 	public int PingFrequency

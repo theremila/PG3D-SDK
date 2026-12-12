@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "field"sv, "statusTextureSuccess"sv, "private Texture statusTextureSuccess; //Field offset: 0x80"sv, "[SerializeField]"sv, 14, 128},
     {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "field"sv, "statusTextureFailed"sv, "private Texture statusTextureFailed; //Field offset: 0x88"sv, "[SerializeField]"sv, 16, 136},
     {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "method"sv, "ClanWarTaskDoneAchieveBox"sv, "public ClanWarTaskDoneAchieveBox() { }"sv, ""sv, 18, -1},
-    {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "method"sv, "万丑与丒丞丒丛丁丗"sv, "internal void 万丑与丒丞丒丛丁丗(string 丟丝万丏丟丑丈丗业) { }"sv, ""sv, 20, -1},
-    {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "method"sv, "且丂丈丁下且丝丕世"sv, "internal void 且丂丈丁下且丝丕世(bool 丏丝丆丞万丛三丅丙) { }"sv, ""sv, 22, -1},
-    {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "method"sv, "丝业专丏丞业丝丕东"sv, "internal void 丝业专丏丞业丝丕东(string 三上上丒东丘丝一丅) { }"sv, ""sv, 24, -1},
+    {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "method"sv, "丅下丘丞丐丁丏专丌"sv, "internal void 丅下丘丞丐丁丏专丌(string 三丄丛丛丌丂三丂丏) { }"sv, ""sv, 20, -1},
+    {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "method"sv, "万丐专丄丝东丗三与"sv, "internal void 万丐专丄丝东丗三与(bool 丘丂丌不丝丅世万丁) { }"sv, ""sv, 22, -1},
+    {"PGCompany.ClanWarTaskDoneAchieveBox"sv, "method"sv, "丌丌丏且与丝丗丗丁"sv, "internal void 丌丌丏且与丝丗丗丁(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 24, -1},
 }};
 }

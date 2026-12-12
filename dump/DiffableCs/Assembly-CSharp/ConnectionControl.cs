@@ -3,21 +3,21 @@
 public class ConnectionControl : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂且丐世下丗丏一丏
+	private sealed class 丌丐丟上东丈东且丒
 	{
 		public ConnectionControl <>4__this; //Field offset: 0x10
 		public bool tournamentModeResolved; //Field offset: 0x18
 
-		public 丂且丐世下丗丏一丏() { }
+		public 丌丐丟上东丈东且丒() { }
 
-		internal bool 不丘业丂丝东且丐丝() { }
+		internal void 一一与丙丆丌丆与丆() { }
 
-		internal void 丑不丌丞且丒东丈丘() { }
+		internal bool 万丘丄丂丅丁丏丅下() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上一丗丛丘丅东丆不 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且世一且丟丁丑且丁 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ public class ConnectionControl : MonoBehaviour
 		public ConnectionControl <>4__this; //Field offset: 0x28
 		private float delay; //Field offset: 0x30
 		public float <>3__delay; //Field offset: 0x34
-		private 丂且丐世下丗丏一丏 <>8__1; //Field offset: 0x38
+		private 丌丐丟上东丈东且丒 <>8__1; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -40,7 +40,7 @@ public class ConnectionControl : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上一丗丛丘丅东丆不(int <>1__state) { }
+		public 且世一且丟丁丑且丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -64,32 +64,32 @@ public class ConnectionControl : MonoBehaviour
 
 	}
 
-	private static readonly List<ConnectionControl> 世丛丕下东业业且丌; //Field offset: 0x0
+	private static readonly List<ConnectionControl> 三丆丙上东丈丌丑专; //Field offset: 0x0
 	public ConnectPanel connectionPanel; //Field offset: 0x20
 	public bool cantCancel; //Field offset: 0x28
 	public bool dontResetGameMode; //Field offset: 0x29
-	private bool 一一不丟丛丌丁万世; //Field offset: 0x2A
-	private bool 丐业七丄丂丝丅上下; //Field offset: 0x2B
+	private bool 丐丐世七三丗丐丈丘; //Field offset: 0x2A
+	private bool 丗丕且丝一丝七与且; //Field offset: 0x2B
 	public bool canShowStubLoading; //Field offset: 0x2C
-	private bool 丙丐业丏丈一丐丑下; //Field offset: 0x2D
-	private bool 丁丂丒丆丁丄世丞不; //Field offset: 0x2E
-	private bool 丗丌一丈丈丘丞丟丂; //Field offset: 0x2F
-	private string 与丅丌丞丙七东东丂; //Field offset: 0x30
-	private IDisposable 与丞丗丙世丌且上丗; //Field offset: 0x38
-	private Action 不丛丁与业丏丘丑丆; //Field offset: 0x40
-	private Action 丙且且丅与丄丝三丟; //Field offset: 0x48
-	private Action 丏丐丑丞丅七专丅上; //Field offset: 0x50
-	internal Action 丐且丂丆丐专丆丄丙; //Field offset: 0x58
-	private SceneInfo 丂丛丞东与丂专丁丈; //Field offset: 0x60
-	private bool 丅丐丛丈丒丕丐业丏; //Field offset: 0x68
-	private bool 丕一丝万丝丒上丝丝; //Field offset: 0x69
-	private bool 丌丛丆丌下丅七三七; //Field offset: 0x6A
-	private bool 丘七丙七丕下丈七万; //Field offset: 0x6B
-	private 丂丐丒专丗不丛不不 丗丑三丙丗不丕丌万; //Field offset: 0x70
-	private int 且丌丝丄万且丂万且; //Field offset: 0x78
-	private bool 丒丕丙不丘世不世下; //Field offset: 0x7C
+	private bool 下丄丟专不三丈丛不; //Field offset: 0x2D
+	private bool 丗且丈丑丛上丟丝丂; //Field offset: 0x2E
+	private bool 上丗丈丁丛丄丗丞丁; //Field offset: 0x2F
+	private string 丑七且丁上丙丌一丌; //Field offset: 0x30
+	private IDisposable 且上丗万丌丞且东丞; //Field offset: 0x38
+	private Action 丄与丈且丐丄下三丁; //Field offset: 0x40
+	private Action 丈七业丑丕丏丕丁丞; //Field offset: 0x48
+	private Action 丞丙丟丝万丙三一万; //Field offset: 0x50
+	internal Action 丌丄东丞丌且三上丄; //Field offset: 0x58
+	private SceneInfo 丒下世业世一丞不丐; //Field offset: 0x60
+	private bool 专丛七丗三丏丗东与; //Field offset: 0x68
+	private bool 丂丗丕丏七丌专丁丑; //Field offset: 0x69
+	private bool 丙丞世丐丟下丆一丒; //Field offset: 0x6A
+	private bool 丛丂丕丌丐下丛丈与; //Field offset: 0x6B
+	private 世不上丒丈丅三丄丛 丂丄且丅世与七丙丒; //Field offset: 0x70
+	private int 丗业丙三专三丘丐丁; //Field offset: 0x78
+	private bool 丒丛丞万不一丛丏万; //Field offset: 0x7C
 
-	public bool 下丙丗丝与上一与下
+	public bool 丄七七丗丕丈一不丅
 	{
 		 get { } //Length: 140
 	}
@@ -98,13 +98,13 @@ public class ConnectionControl : MonoBehaviour
 
 	public ConnectionControl() { }
 
-	public void CancelBtn(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	public void CancelBtn(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	public void CancelBtn() { }
 
 	public bool get_panelVisible() { }
 
-	public void JoinRoom(string 丛丙丐下三三三丝丗, Action 丙丆丌丝下丁丘专与) { }
+	public void JoinRoom(string 丞丘丌专丑上丕下丐, Action 下丞丌丘丞丆业丈丟) { }
 
 	public void OnConnectedToMaster() { }
 
@@ -114,49 +114,49 @@ public class ConnectionControl : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private void OnFailedToConnect(int 丑丆专丗丝丙一丝业) { }
+	private void OnFailedToConnect(int 万丈且不世业不丌丕) { }
 
 	private void OnJoinedRoom() { }
 
-	public void SetConnectPanel(ConnectPanel 三丄上丁丛七丝丄丛) { }
+	public void SetConnectPanel(ConnectPanel 与丛丆丌与丞丂丗丐) { }
 
 	private void Update() { }
 
-	private void 一丒与丅丌世丌丄世(string 丏业万丙丝丕丈丙下) { }
+	private void 一丛丞丁丅丂丘业丞(bool 业且业且三丕丝丁丛) { }
 
-	internal void 丅丂东丞丁东丙丒丞() { }
+	internal void 七且丈丗上丐丕丏世() { }
 
-	private void 万一与丈丁上丒丛丟() { }
+	private void 七业丙丑丐一丄丅丑() { }
 
-	private void 万不下丕丐丄丂丁东() { }
+	private void 丅三丄丐丆丘丌七丞(string 丙丟丆丕丅丐丛七丈) { }
 
-	internal void 万丐与丛下丌三东三(Action 丁丈丏丝万丒丟七丂, bool 丟丌丘万东丕丕丆上 = false, bool 丕一丝万丝丒上丝丝 = false, bool 丘七丙七丕下丈七万 = false, bool 丌丛丆丌下丅七三七 = false, 丂丐丒专丗不丛不不 丗丑三丙丗不丕丌万 = null, int 且丌丝丄万且丂万且 = -1, bool 丒丐丏丙与丞丗丗丞 = false) { }
+	internal static bool 丅丕东丗七丆丁丙丆(string 丝丏世丁丅丙丘且丑) { }
 
-	private void 万丐与丛下丌三东三() { }
+	internal void 丆丟丗丘上丕与丆专(Action 下丞丌丘丞丆业丈丟, SceneInfo 丐东丕且东丑万丑丆 = null, 世不上丒丈丅三丄丛 丝下丕丕上丌上七七 = null) { }
 
-	[IteratorStateMachine(typeof(上一丗丛丘丅东丆不))]
-	private IEnumerable 万丐与丛下丌三东三(float 丄专丄世与与丆丏丙) { }
+	private void 万七丙丂业丄丄丘万() { }
 
-	private void 上丟丛丏世丘丝丟丆() { }
+	private void 万丗丗丞业不丕丙丝() { }
 
-	private void 不且业丟丄与上丒与() { }
+	private void 与与东东丆业丁万专() { }
 
-	internal void 与丁业丁丏不丁丗丝(bool 丒与丝丘丌一且丒丟) { }
+	private void 专丗丑丒丑丈与丆丘() { }
 
-	internal static bool 丏丗东与一丂丛丕丐(string 丄丙丛上丈三且与世) { }
+	internal void 且丏丑丅与丟下东丆(bool 一下丕丝丒且一丞与) { }
 
-	private void 专丁丌丒丌丏丝丆丄() { }
+	private void 且丗丘下一万丝丌专() { }
 
-	private void 专丝丗丘丈七丝七丞() { }
+	private void 丕丒丈丆丐丁丞世上() { }
 
-	private void 专丞且丆三丘东七丞(bool 丙丄丁专丏丕丏与东) { }
+	internal void 业丅万专七丌丛不丈(Action 东丑丏丅丝三丁丒业, bool 丛丁丘上丒万业万丞 = false, bool 丂丗丕丏七丌专丁丑 = false, bool 丛丂丕丌丐下丛丈与 = false, bool 丙丞世丐丟下丆一丒 = false, 世不上丒丈丅三丄丛 丂丄且丅世与七丙丒 = null, int 丗业丙三专三丘丐丁 = -1, bool 丈丛业丌东丟丛与丁 = false) { }
 
-	private void 丛丗上专上三不丛三() { }
+	private void 业丅万专七丌丛不丈() { }
 
-	private void 丝丄丁下一丟且丕万() { }
+	[IteratorStateMachine(typeof(且世一且丟丁丑且丁))]
+	private IEnumerable 业丅万专七丌丛不丈(float 丘丗丙上且三丒丏丛) { }
 
-	internal void 丟万下三东一丁不丘(Action 丙丆丌丝下丁丘专与, SceneInfo 与丙丄丄万专丈丄丅 = null, 丂丐丒专丗不丛不不 丟丙丗三丝业上丕丏 = null) { }
+	private void 东丁丞业丏丟一下丑() { }
 
-	private void 丟上丕与万七一丈丛() { }
+	private void 丝三丗上丌丆丑丌丒() { }
 
 }

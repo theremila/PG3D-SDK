@@ -13,13 +13,13 @@ public class MultButton : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 不万丆七丒丂丄上一(GameObject x) { }
+		internal bool 丕下丙丐丛一丌丏丈(GameObject x) { }
 
-		internal bool 丒专丈一丈丝丕丅一(GameObject x) { }
+		internal bool 丞丐丂下丒丄专丌丆(GameObject x) { }
 
 	}
 
-	private enum 丞丕世且丂丄丙且丅 : int
+	private enum 丙丒丅丒丄丙丏丒丛 : int
 	{
 		normal = 0,
 		pressed = 1,
@@ -28,9 +28,9 @@ public class MultButton : MonoBehaviour
 
 	[SerializeField]
 	private GameObject[] _objects; //Field offset: 0x20
-	private 丞丕世且丂丄丙且丅 丗丁丈丒丕三丗东丅; //Field offset: 0x28
-	[Header("Colors")]
+	private 丙丒丅丒丄丙丏丒丛 丒丕三丗七且丑丄且; //Field offset: 0x28
 	[Header("normal")]
+	[Header("Colors")]
 	public Color normal; //Field offset: 0x2C
 	[Header("pressed")]
 	public Color pressed; //Field offset: 0x3C
@@ -43,19 +43,19 @@ public class MultButton : MonoBehaviour
 	[SerializeField]
 	private string _disabledSpriteName; //Field offset: 0x70
 
-	public string 上丏丁丘丄丟丛上丏
-	{
-		 get { } //Length: 5
-		 set { } //Length: 13
-	}
-
-	public string 丏世丞丟与世世丕丂
+	public string 丁与丙东丅三丟丕丟
 	{
 		 get { } //Length: 5
 		 set { } //Length: 73
 	}
 
-	public string 且不丈丏丟丛丆不丅
+	public string 世业丆世丏丏丝七丌
+	{
+		 get { } //Length: 5
+		 set { } //Length: 13
+	}
+
+	public string 丞丌丘三丙丒一丏丙
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -63,7 +63,7 @@ public class MultButton : MonoBehaviour
 
 	public MultButton() { }
 
-	public void AddTargetObject(GameObject 上且不丌万丒丛一丆) { }
+	public void AddTargetObject(GameObject 丂丄丝丂业一丝丆丟) { }
 
 	public string get_disabledSpriteName() { }
 
@@ -71,20 +71,20 @@ public class MultButton : MonoBehaviour
 
 	public string get_pressedSpriteName() { }
 
-	private void OnPress(bool 丏不七丁丑丞东丁下) { }
+	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
 
-	public void set_disabledSpriteName(string 丞丟丟上七丗不下丐) { }
+	public void set_disabledSpriteName(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_normalSpriteName(string 丞丟丟上七丗不下丐) { }
+	public void set_normalSpriteName(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_pressedSpriteName(string 丞丟丟上七丗不下丐) { }
+	public void set_pressedSpriteName(string 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
-	private void 丑丁七丙丙上丏丒丐(丞丕世且丂丄丙且丅 丗丁丈丒丕三丗东丅) { }
+	private void 丏丆丒丘三丑丙不丑(丙丒丅丒丄丙丏丒丛 丒丕三丗七且丑丄且) { }
 
-	private void 丗三丙丄专丝三丒丝(string 不丟丅上丒丄丛丐丆) { }
+	private void 丒上丂丑不三丗东丁(string 丕东丟专且丁丒丁丑) { }
 
-	private void 业丆丗丒三丌七万丏(Color 一东上上丐与丘丐东) { }
+	private void 业下丆丈下专丟丞丑(Color 丌丝丅丈丛丑下丕丐) { }
 
 }

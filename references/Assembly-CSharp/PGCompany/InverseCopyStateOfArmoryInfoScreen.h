@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/InverseCopyStateOfArmoryInfoScreen.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"PGCompany"sv, "class"sv, "InverseCopyStateOfArmoryInfoScreen"sv, "internal sealed class InverseCopyStateOfArmoryInfoScreen : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "field"sv, "万下丗丐专丁丞丕丛"sv, "private GameObject 万下丗丐专丁丞丕丛; //Field offset: 0x20"sv, "[CanBeNull]"sv, 6, 32},
-    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "field"sv, "丆业七丘丂丅世丑丒"sv, "private Func<Boolean> 丆业七丘丂丅世丑丒; //Field offset: 0x28"sv, "[CanBeNull]"sv, 8, 40},
-    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "field"sv, "一与丏业丁一丁丏上"sv, "private Nullable<Boolean> 一与丏业丁一丁丏上; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "field"sv, "丐一七万丘丗专且丘"sv, "private GameObject 丐一七万丘丗专且丘; //Field offset: 0x20"sv, "[CanBeNull]"sv, 6, 32},
+    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "field"sv, "且不丕丏不下且丕丄"sv, "private Func<Boolean> 且不丕丏不下且丕丄; //Field offset: 0x28"sv, "[CanBeNull]"sv, 8, 40},
+    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "field"sv, "丙丂丈世丏不丈万业"sv, "private Nullable<Boolean> 丙丂丈世丏不丈万业; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "InverseCopyStateOfArmoryInfoScreen"sv, "public InverseCopyStateOfArmoryInfoScreen() { }"sv, ""sv, 11, -1},
     {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
     {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
     {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "丂丛业业且丞丄七丏"sv, "private bool 丂丛业业且丞丄七丏() { }"sv, ""sv, 21, -1},
-    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "丈丞丘业与丌丗丅丁"sv, "private bool 丈丞丘业与丌丗丅丁() { }"sv, ""sv, 23, -1},
-    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "与且且丒丕万丅一丞"sv, "internal void 与且且丒丕万丅一丞(GameObject 世丑不丂丐万丝不业) { }"sv, ""sv, 25, -1},
-    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "丏东丑丙丛丂丛丅不"sv, "private void 丏东丑丙丛丂丛丅不(bool 丗丁丈丒丕三丗东丅) { }"sv, ""sv, 27, -1},
-    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "丝世与丄丆东不丅万"sv, "internal void 丝世与丄丆东不丅万(Func<Boolean> 丄丕丁丈丏丁丗丈丒) { }"sv, ""sv, 29, -1},
+    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "且七丕丈丅世不专下"sv, "private void 且七丕丈丅世不专下(bool 丒丕三丗七且丑丄且) { }"sv, ""sv, 21, -1},
+    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "丕丆丌世丌丑丅丌东"sv, "private bool 丕丆丌世丌丑丅丌东() { }"sv, ""sv, 23, -1},
+    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "世丑丏不上丁丕丐一"sv, "internal void 世丑丏不上丁丕丐一(Func<Boolean> 上东七丅业丐丏丟丂) { }"sv, ""sv, 25, -1},
+    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "丘与不七丐不世丘丒"sv, "private bool 丘与不七丐不世丘丒() { }"sv, ""sv, 27, -1},
+    {"PGCompany.InverseCopyStateOfArmoryInfoScreen"sv, "method"sv, "丝丐且三世七与丞且"sv, "internal void 丝丐且三世七与丞且(GameObject 东且丌丙丄业七下专) { }"sv, ""sv, 29, -1},
 }};
 }

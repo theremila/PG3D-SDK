@@ -2,25 +2,25 @@
 
 public class JKeepCharOnPlatform : MonoBehaviour
 {
-	internal struct 丒丑三一丗专丒丗与
+	internal struct 丈丄丐业一下丝一且
 	{
-		public CharacterController 丒上且丈与丅世上丁; //Field offset: 0x0
-		public Transform 丑世万丝与上七丗丗; //Field offset: 0x8
-		public float 万上丙丌七下万丛丅; //Field offset: 0x10
+		public CharacterController 丈下下世丏丛丞丞万; //Field offset: 0x0
+		public Transform 丝丟丟下七丟三且丞; //Field offset: 0x8
+		public float 不上下万丗丆丆丌丁; //Field offset: 0x10
 
-		public 丒丑三一丗专丒丗与(CharacterController 丒上且丈与丅世上丁, Transform 丑世万丝与上七丗丗, float 万上丙丌七下万丛丅) { }
+		public 丈丄丐业一下丝一且(CharacterController 丈下下世丏丛丞丞万, Transform 丝丟丟下七丟三且丞, float 不上下万丗丆丆丌丁) { }
 
 	}
 
 	public float verticalOffset; //Field offset: 0x20
-	private Hashtable 业丄一丈丕丌丏七东; //Field offset: 0x28
-	private Vector3 一世丝与业专七丛丈; //Field offset: 0x30
+	private Hashtable 丘与丑丟不丏丅业丄; //Field offset: 0x28
+	private Vector3 丑丒与丕专丏七丏丈; //Field offset: 0x30
 
 	public JKeepCharOnPlatform() { }
 
-	private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
 
-	private void OnTriggerExit(Collider 东丙丘丘万七且专丗) { }
+	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
 
 	private void Start() { }
 

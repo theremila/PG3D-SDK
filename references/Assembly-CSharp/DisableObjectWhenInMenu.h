@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"DisableObjectWhenInMenu"sv, "field"sv, "disabledObjects"sv, "private List<GameObject> disabledObjects; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"DisableObjectWhenInMenu"sv, "method"sv, "DisableObjectWhenInMenu"sv, "public DisableObjectWhenInMenu() { }"sv, ""sv, 8, -1},
     {"DisableObjectWhenInMenu"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 10, -1},
-    {"DisableObjectWhenInMenu"sv, "method"sv, "丁丐世七一丞丏丅丏"sv, "private void 丁丐世七一丞丏丅丏() { }"sv, ""sv, 12, -1},
-    {"DisableObjectWhenInMenu"sv, "method"sv, "业下丅下与丑丒丗丄"sv, "private void 业下丅下与丑丒丗丄(bool 丕东丆丟不丄丑业且) { }"sv, ""sv, 14, -1},
-    {"DisableObjectWhenInMenu"sv, "method"sv, "丟且七七丁丙丈丕丑"sv, "private void 丟且七七丁丙丈丕丑() { }"sv, ""sv, 16, -1},
+    {"DisableObjectWhenInMenu"sv, "method"sv, "上丝丘丑专丄下与上"sv, "private void 上丝丘丑专丄下与上(bool 丑一专与万万丅下丗) { }"sv, ""sv, 12, -1},
+    {"DisableObjectWhenInMenu"sv, "method"sv, "世丏丏七丒丘丄东丏"sv, "private void 世丏丏七丒丘丄东丏() { }"sv, ""sv, 14, -1},
+    {"DisableObjectWhenInMenu"sv, "method"sv, "丝世丆与不万丛丄且"sv, "private void 丝世丆与不万丛丄且() { }"sv, ""sv, 16, -1},
 }};
 }

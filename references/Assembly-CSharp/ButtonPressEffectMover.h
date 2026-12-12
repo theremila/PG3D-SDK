@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"ButtonPressEffectMover"sv, "field"sv, "notPressedPosition"sv, "private Vector3 notPressedPosition; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
     {"ButtonPressEffectMover"sv, "field"sv, "pressedPosition"sv, "private Vector3 pressedPosition; //Field offset: 0x24"sv, "[SerializeField]"sv, 10, 36},
     {"ButtonPressEffectMover"sv, "method"sv, "ButtonPressEffectMover"sv, "public ButtonPressEffectMover() { }"sv, ""sv, 12, -1},
-    {"ButtonPressEffectMover"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal void 不丆与丅丟丑七下丝(bool 丏不七丁丑丞东丁下) { }"sv, ""sv, 14, -1},
+    {"ButtonPressEffectMover"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal void 丈不万丟东专丟业丒(bool 上丝上丏丟丑万丘丂) { }"sv, ""sv, 14, -1},
 }};
 }

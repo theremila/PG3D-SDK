@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"GMHTournamentSideTabs"sv, "field"sv, "_trophiesLabel"sv, "private UILabel _trophiesLabel; //Field offset: 0xA8"sv, "[SerializeField]"sv, 24, 168},
     {"GMHTournamentSideTabs"sv, "field"sv, "_trophiesBadge"sv, "private UIKitPriceBadgeApplier _trophiesBadge; //Field offset: 0xB0"sv, "[SerializeField]"sv, 26, 176},
     {"GMHTournamentSideTabs"sv, "method"sv, "GMHTournamentSideTabs"sv, "public GMHTournamentSideTabs() { }"sv, ""sv, 28, -1},
-    {"GMHTournamentSideTabs"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }"sv, ""sv, 30, -1},
-    {"GMHTournamentSideTabs"sv, "method"sv, "丞丒七丆丌下丏且七"sv, "internal void 丞丒七丆丌下丏且七(bool 丄且丝丘丑丏丝丈丅) { }"sv, ""sv, 32, -1},
+    {"GMHTournamentSideTabs"sv, "method"sv, "三丙丒丏丏丞丏丈与"sv, "internal void 三丙丒丏丏丞丏丈与(bool 丅丌丌丈万业丆且七) { }"sv, ""sv, 30, -1},
+    {"GMHTournamentSideTabs"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }"sv, ""sv, 32, -1},
 }};
 }

@@ -11,10 +11,10 @@ internal sealed class BoxIsInside : BaseIsInside
 
 	private void Awake() { }
 
-	public virtual bool IsInside(Vector3 丟不丐三且丒且丙丕) { }
+	public virtual bool IsInside(Vector3 上丅丟丂丌东丛下丝) { }
 
-	public bool IsInsideBox(BoxCollider 丕丈丞丝丝丞丆丌且, Vector3 丟不丐三且丒且丙丕) { }
+	public bool IsInsideBox(BoxCollider 丙丅丝一一丈丝上下, Vector3 上丅丟丂丌东丛下丝) { }
 
-	public void SetRadius(float 丂丘丟丂丁丐三不丕) { }
+	public void SetRadius(float 万丘三一丕万业丂不) { }
 
 }

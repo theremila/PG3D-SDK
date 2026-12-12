@@ -12,7 +12,7 @@ internal class ModulesSetGadgetsStorage : ScriptableObject
 
 		public <>c() { }
 
-		internal ModulesSetGadgetsStorage 丌七不一丁丒丌丐上() { }
+		internal ModulesSetGadgetsStorage 丌且七丛一丞丝世丟() { }
 
 	}
 
@@ -82,7 +82,7 @@ internal class ModulesSetGadgetsStorage : ScriptableObject
 
 	}
 
-	private static 世丟七丐丕上专万丘<ModulesSetGadgetsStorage> _instance; //Field offset: 0x0
+	private static 丅专丈万七丝下东专<ModulesSetGadgetsStorage> _instance; //Field offset: 0x0
 	private static bool _initialized; //Field offset: 0x8
 	public AudioClip defaultSoundOnUseGadget; //Field offset: 0x18
 	[SerializeField]
@@ -121,36 +121,36 @@ internal class ModulesSetGadgetsStorage : ScriptableObject
 
 	internal Dictionary<GadgetProperty, PropertyLocalization> get_PropertiesDependencies() { }
 
-	internal float 丂不业不丏丁丆万丄(string 丆万七世丈丕丏世丒, GadgetProperty 丌丞丄丙丑三丌三丝) { }
+	internal string 一丛丆丐一丟业丅丁(GadgetProperty 丙丄丄且丈与七东丁) { }
 
-	internal static float 七丘丂丆丘专丆世万(string 丑七丆东万丂丛丏不) { }
+	private void 七七丞丅丐一丏丐丁() { }
 
-	internal static float 丄上丄丐丗丌三丒丑(string 丏且与丈丝下业世丁) { }
+	internal static void 万且下丅丗一丆丞三(string 丙丙丆下丛一丂丂世) { }
 
-	internal string 丄东丏丒业丅丑丏一(GadgetProperty 丌丞丄丙丑三丌三丝) { }
+	internal static float 三丁丂丁不下丝丅不(string 丝丗丗丛东丏丗丙丌) { }
 
-	internal static float 三东丝世丐世丏丑不(string 丏且与丈丝下业世丁) { }
+	internal static float 三东丗且下丟丗丄丄(string 丝丗丗丛东丏丗丙丌) { }
 
-	internal string 上丆业丝一且丛丛与(GadgetProperty 丌丞丄丙丑三丌三丝) { }
+	internal float 上丅三丙丛丘丒丈丂(string 丕业丈丟丈与丛上丁, GadgetProperty 丙丄丄且丈与七东丁) { }
 
-	internal string 丌丘丑不专与万一丂(GadgetProperty 丌丞丄丙丑三丌三丝) { }
+	internal string 上丌下不丗一业丏不(string 丕业丈丟丈与丛上丁, GadgetProperty 丙丄丄且丈与七东丁) { }
 
-	internal static bool 与丌丏东丕丗上不丏(string 丝世丘丕一丆丅丆一) { }
+	internal static bool 上丞不三丁东丈与丕(GadgetModuleType 丐丄丈业丆七丆不丕) { }
 
-	internal static float 业丐不丞丂专丂世丘(string 丏且与丈丝下业世丁) { }
+	internal static float 丌丕丌东丒业丑一丁(string 且丞丙丗丙三丟三且) { }
 
-	internal static bool 业专丗东万与世丗万(GadgetModuleType 专万丁丌且丌万丟丘) { }
+	internal ModuleGadgetRecord 不丘下丟世七下业丆(string 丕业丈丟丈与丛上丁) { }
 
-	internal static 世丈专三丑专下下世 业丕丌丕丑丟丝丅丌(string 东丆丏东三丁下专丕, ModuleGadgetRecord 不下丁丆丑与上丘丘) { }
+	internal string 专丈丟与丑丟丏丗丁(GadgetProperty 丙丄丄且丈与七东丁) { }
 
-	private void 丛丏丗丈丐不丟丗丑() { }
+	internal string 专丒一三丙与世东丘(GadgetProperty 丙丄丄且丈与七东丁) { }
 
-	internal static void 丝丒不东丅七丈丛丆(string 丝世丘丕一丆丅丆一) { }
+	internal static float 且丞世丞丌丅丘丈丐(string 丝丗丗丛东丏丗丙丌) { }
 
-	internal string 丝丕丑丆丅万丐与丕(string 丆万七世丈丕丏世丒, GadgetProperty 丌丞丄丙丑三丌三丝) { }
+	internal static 丒下世世丆丑丑丗丟 丘丈业东丈业三丗丂(string 丂丂不专丙丞一丘东, ModuleGadgetRecord 丌丒丟一丗丐丑丞丙) { }
 
-	internal static float 丞与丟丒且丝万丈丛(string 丏且与丈丝下业世丁) { }
+	internal static float 业丄丛丐业三世丁与(string 丝丗丗丛东丏丗丙丌) { }
 
-	internal ModuleGadgetRecord 丞丙丟三丛不丁丈丝(string 丆万七世丈丕丏世丒) { }
+	internal static bool 丛丈丁万丝丆丐专丘(string 丙丙丆下丛一丂丂世) { }
 
 }

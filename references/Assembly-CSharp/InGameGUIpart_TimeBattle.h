@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"InGameGUIpart_TimeBattle"sv, "field"sv, "avalibleWeaponCategoryTexture"sv, "public UITexture avalibleWeaponCategoryTexture; //Field offset: 0x38"sv, ""sv, 7, 56},
     {"InGameGUIpart_TimeBattle"sv, "field"sv, "weaponCategoryTextures"sv, "public Texture2D[] weaponCategoryTextures; //Field offset: 0x40"sv, ""sv, 8, 64},
     {"InGameGUIpart_TimeBattle"sv, "field"sv, "avalibleWeaponCategoryLabel"sv, "public UILabel avalibleWeaponCategoryLabel; //Field offset: 0x48"sv, ""sv, 9, 72},
-    {"InGameGUIpart_TimeBattle"sv, "field"sv, "一不与丏丝万丏丈丈"sv, "private int 一不与丏丝万丏丈丈; //Field offset: 0x50"sv, ""sv, 10, 80},
-    {"InGameGUIpart_TimeBattle"sv, "field"sv, "丙丒丗丝下丞七下丅"sv, "private float 丙丒丗丝下丞七下丅; //Field offset: 0x54"sv, ""sv, 11, 84},
+    {"InGameGUIpart_TimeBattle"sv, "field"sv, "业丈七丅丗丄丑丕专"sv, "private int 业丈七丅丗丄丑丕专; //Field offset: 0x50"sv, ""sv, 10, 80},
+    {"InGameGUIpart_TimeBattle"sv, "field"sv, "万东丄丐丕不七丟丆"sv, "private float 万东丄丐丕不七丟丆; //Field offset: 0x54"sv, ""sv, 11, 84},
     {"InGameGUIpart_TimeBattle"sv, "method"sv, "InGameGUIpart_TimeBattle"sv, "public InGameGUIpart_TimeBattle() { }"sv, ""sv, 13, -1},
     {"InGameGUIpart_TimeBattle"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"InGameGUIpart_TimeBattle"sv, "method"sv, "丌且丗一丄丄丄丗丂"sv, "private void 丌且丗一丄丄丄丗丂() { }"sv, ""sv, 17, -1},
+    {"InGameGUIpart_TimeBattle"sv, "method"sv, "万丘下丏三丄丈丄丝"sv, "private void 万丘下丏三丄丈丄丝() { }"sv, ""sv, 17, -1},
 }};
 }

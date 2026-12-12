@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "TemplateEventDisableIfNoBoosterAndCompleted"sv, "public TemplateEventDisableIfNoBoosterAndCompleted() { }"sv, ""sv, 6, -1},
     {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 8, -1},
     {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 10, -1},
-    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 12, -1},
-    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "业丛丒一且丗丈七专"sv, "private void 业丛丒一且丗丈七专(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三) { }"sv, ""sv, 14, -1},
+    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 12, -1},
+    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "丛丒丄丏丁世丌丝丒"sv, "private void 丛丒丄丏丁世丌丝丒(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }"sv, ""sv, 14, -1},
 }};
 }

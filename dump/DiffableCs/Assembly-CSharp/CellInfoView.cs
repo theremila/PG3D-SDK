@@ -8,15 +8,15 @@ internal sealed class CellInfoView : PGBehaviour
 	private InventoryItemView mainItemView; //Field offset: 0x58
 	[SerializeField]
 	private InventoryItemView alternativeItemView; //Field offset: 0x60
-	private 丂七丙丟丛东丄丑丑 丗下丈丘且一七一丟; //Field offset: 0x68
-	private 丂七丙丟丛东丄丑丑 不丏丄丒丆丒丛丘丗; //Field offset: 0xA8
+	private 上丕丂业丈丐七丆上 丑丒丘丙丝一丘世丈; //Field offset: 0x68
+	private 上丕丂业丈丐七丆上 上不一丘丆丕且与丕; //Field offset: 0xA8
 
 	public CellInfoView() { }
 
 	public void Hide() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	internal void 丂三丁丗丘丛与下丁(上丕丂业丈丐七丆上 业丝丙万专上下下丗, 上丕丂业丈丐七丆上 丟丅丅三业丟三一丙, Transform 上丅丟丂丌东丛下丝) { }
 
-	internal void 上业万丘丆业丑丝丝(丂七丙丟丛东丄丑丑 丈丝下三七丌且七丌, 丂七丙丟丛东丄丑丑 丙一且专三丟丕专丁, Transform 丟不丐三且丒且丙丕) { }
+	private void 丒丁万丄与丕一专丆() { }
 
 }

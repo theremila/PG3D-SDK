@@ -3,20 +3,20 @@ namespace Rilisoft;
 internal class ScrollOfferPackItemExtendedView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丛专业丗丝一三且
+	private sealed class 丆世丂丒东丙丙上丄
 	{
 		public ScrollOfferPackItemExtendedView <>4__this; //Field offset: 0x10
 		public ItemRecord weaponRecord; //Field offset: 0x18
 		public CategoryNames category; //Field offset: 0x20
 		public ItemPreviewInArmoryInfoScreen itemController; //Field offset: 0x28
 
-		public 七丛专业丗丝一三且() { }
+		public 丆世丂丒东丙丙上丄() { }
 
-		internal void 七且丟不丑丙丌丆且(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
+		internal void 七丝丟丝丌专世丞下(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
 
 	}
 
-	private OfferItem 丌丆上且丗专丙丗丒; //Field offset: 0x20
+	private OfferItem 三且丄丐业丄一东下; //Field offset: 0x20
 	public bool DoNotSetItemsViews; //Field offset: 0x28
 	[SerializeField]
 	private PropertiesArmoryItemContainer _propertiesArmoryItemContainer; //Field offset: 0x30
@@ -41,19 +41,19 @@ internal class ScrollOfferPackItemExtendedView : MonoBehaviour
 	[SerializeField]
 	private UILabel _partsCountLabel; //Field offset: 0x80
 
-	private UIBasicSprite 世丟东丗三丐丄三丛
+	private UIBasicSprite 丌丕丅丄且丙下且一
 	{
 		private get { } //Length: 107
 	}
 
 	public ScrollOfferPackItemExtendedView() { }
 
-	public void SetItem(OfferItem 丈丘丁丐一东且东丐) { }
+	public void SetItem(OfferItem 丁丒丛专丒丂专下丏) { }
 
-	private UIBasicSprite 上丁丝三丗且三下上() { }
+	private void 丂丏丝丐丞丆丝丒丒() { }
 
-	private void 丏一丂丙七丏丈丌丗() { }
+	private UIBasicSprite 丑丁丒专且丐丐三专() { }
 
-	private void 且丆丐丁丛且东丒丌(ItemRecord 一丘丒丙丑丟世丂丄) { }
+	private void 丝丆不万下丆丝丐专(ItemRecord 丅东丁七丝丏不一丈) { }
 
 }

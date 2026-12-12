@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UIDragCamera"sv, "field"sv, "draggableCamera"sv, "public UIDraggableCamera draggableCamera; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UIDragCamera"sv, "method"sv, "UIDragCamera"sv, "public UIDragCamera() { }"sv, ""sv, 9, -1},
     {"UIDragCamera"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"UIDragCamera"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 丏丟七东上上且丑且) { }"sv, ""sv, 13, -1},
-    {"UIDragCamera"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丅丅丏丟七丐下丘丘) { }"sv, ""sv, 15, -1},
-    {"UIDragCamera"sv, "method"sv, "OnScroll"sv, "private void OnScroll(float 丏丟七东上上且丑且) { }"sv, ""sv, 17, -1},
+    {"UIDragCamera"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }"sv, ""sv, 13, -1},
+    {"UIDragCamera"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丁丟丗丏丑丙七丑不) { }"sv, ""sv, 15, -1},
+    {"UIDragCamera"sv, "method"sv, "OnScroll"sv, "private void OnScroll(float 一丏上丌丈丈丘万丁) { }"sv, ""sv, 17, -1},
 }};
 }

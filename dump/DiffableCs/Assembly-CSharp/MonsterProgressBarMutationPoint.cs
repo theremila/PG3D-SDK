@@ -5,7 +5,7 @@ internal sealed class MonsterProgressBarMutationPoint : PGBehaviour
 	[SerializeField]
 	private GameObject enabledStatus; //Field offset: 0x50
 	public float enableTime; //Field offset: 0x58
-	private bool 万丈下丐丄且丈丒三; //Field offset: 0x5C
+	private bool 丄丗且丘一一与世丑; //Field offset: 0x5C
 	public UITexture iconHolder; //Field offset: 0x60
 	public Texture superVisionIcon; //Field offset: 0x68
 	public Texture superHearingIcon; //Field offset: 0x70
@@ -15,9 +15,9 @@ internal sealed class MonsterProgressBarMutationPoint : PGBehaviour
 
 	private void Awake() { }
 
-	public void SetMutationType(与丑三万丟七三三丌 且丅丌与且七丒丂丙) { }
+	public void SetMutationType(丒丒丐丆且丈丈丆七 世且万不丌东下丄不) { }
 
-	public void SetStatus(bool 丒丌丌万与丒丏下丛) { }
+	public void SetStatus(bool 丙丌三丏丙丘丆丗丁) { }
 
 	private void Update() { }
 

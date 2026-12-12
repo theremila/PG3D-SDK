@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventOp
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventOpenChest"sv, "internal sealed class GameEventOpenChest : GameEventOpenChestBase"sv, ""sv, 3, -1},
     {"Rilisoft.GameEventOpenChest"sv, "field"sv, "_camera"sv, "private Camera _camera; //Field offset: 0x208"sv, "[SerializeField]"sv, 6, 520},
-    {"Rilisoft.GameEventOpenChest"sv, "property"sv, "丅且丝丆丈与丘东下"sv, "internal static bool 丅且丝丆丈与丘东下"sv, ""sv, 8, -1},
-    {"Rilisoft.GameEventOpenChest.丅且丝丆丈与丘东下"sv, "accessor"sv, "get"sv, "internal get { } //Length: 208"sv, ""sv, 10, -1},
+    {"Rilisoft.GameEventOpenChest"sv, "property"sv, "丆不丕丄七丕专下丗"sv, "internal static bool 丆不丕丄七丕专下丗"sv, ""sv, 8, -1},
+    {"Rilisoft.GameEventOpenChest.丆不丕丄七丕专下丗"sv, "accessor"sv, "get"sv, "internal get { } //Length: 208"sv, ""sv, 10, -1},
     {"Rilisoft.GameEventOpenChest"sv, "method"sv, "GameEventOpenChest"sv, "public GameEventOpenChest() { }"sv, ""sv, 13, -1},
     {"Rilisoft.GameEventOpenChest"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 15, -1},
-    {"Rilisoft.GameEventOpenChest"sv, "method"sv, "一丗丛专下世业丑丐"sv, "protected virtual void 一丗丛专下世业丑丐() { }"sv, ""sv, 17, -1},
-    {"Rilisoft.GameEventOpenChest"sv, "method"sv, "东丈且专万万丞丛丏"sv, "internal static bool 东丈且专万万丞丛丏() { }"sv, ""sv, 19, -1},
+    {"Rilisoft.GameEventOpenChest"sv, "method"sv, "上世丟丐丈丘丛丝丝"sv, "protected virtual void 上世丟丐丈丘丛丝丝() { }"sv, ""sv, 17, -1},
+    {"Rilisoft.GameEventOpenChest"sv, "method"sv, "丘不丂与三丕丅业与"sv, "internal static bool 丘不丂与三丕丅业与() { }"sv, ""sv, 19, -1},
 }};
 }

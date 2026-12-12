@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐丕七丞专丁三且上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业三丐一丒与丐下业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丐丕七丞专丁三且上(int <>1__state) { }
+		public 业三丐一丒与丐下业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -67,7 +67,7 @@ internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 	[SerializeField]
 	private UILabel _rewardLabel; //Field offset: 0x78
 
-	internal event EventHandler 世世丌不三业东丞丐
+	internal event EventHandler 丆丒丛世东丌丒丞丐
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -75,7 +75,7 @@ internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event EventHandler 东丙上与丐丛丅与丂
+	internal event EventHandler 丙丅丗业东丆七上七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -124,22 +124,22 @@ internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 	public void OnWatch() { }
 
 	[CompilerGenerated]
-	internal void 丆下丝丙上丑且丆丅(EventHandler 丞丟丟上七丗不下丐) { }
-
-	private void 丆且三万丌丅丐下丏() { }
+	internal void 丆万与丝丄丒丕七七(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丐丗业丛丁与丂丐丑(EventHandler 丞丟丟上七丗不下丐) { }
-
-	private void 丗专丁业且世丏丌丛(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
-
-	[IteratorStateMachine(typeof(丐丕七丞专丁三且上))]
-	private IEnumerator 且三七丒丒丅与丆丝() { }
+	internal void 万一业丈丑不丈丗与(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丝丄丗丌专丁丄不丈(EventHandler 丞丟丟上七丗不下丐) { }
+	internal void 万丌丕与丂世丒东丞(EventHandler 丞丟丙丅下万丒丙七) { }
+
+	[IteratorStateMachine(typeof(业三丐一丒与丐下业))]
+	private IEnumerator 万专世丅上上丟丟丂() { }
+
+	private void 专丂专一丕丄丘丒丘(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+
+	private void 且丌下丙丄丒业丁丁() { }
 
 	[CompilerGenerated]
-	internal void 丝专专一丁丝丂丁东(EventHandler 丞丟丟上七丗不下丐) { }
+	internal void 丟丞丆专丂丌丗三丂(EventHandler 丞丟丙丅下万丒丙七) { }
 
 }

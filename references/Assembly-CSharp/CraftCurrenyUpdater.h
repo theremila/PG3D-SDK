@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"CraftCurrenyUpdater"sv, "method"sv, "CraftCurrenyUpdater"sv, "public CraftCurrenyUpdater() { }"sv, ""sv, 8, -1},
     {"CraftCurrenyUpdater"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"CraftCurrenyUpdater"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"CraftCurrenyUpdater"sv, "method"sv, "三一丟业丙丏丒业上"sv, "private void 三一丟业丙丏丒业上() { }"sv, ""sv, 14, -1},
+    {"CraftCurrenyUpdater"sv, "method"sv, "业三丞丕丛丆东下下"sv, "private void 业三丞丕丛丆东下下() { }"sv, ""sv, 14, -1},
 }};
 }

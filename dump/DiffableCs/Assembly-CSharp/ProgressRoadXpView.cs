@@ -13,6 +13,6 @@ internal sealed class ProgressRoadXpView : MonoBehaviour
 
 	public ProgressRoadXpView() { }
 
-	internal void 丙一丈丞上万丑业丝(int 万丞世丞丅上丅七上) { }
+	internal void 世丅专与且万丌丗七(int 东专丕下丕七七且丏) { }
 
 }

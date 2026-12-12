@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(PhotonView))]
-public class PickupItem : MonoBehaviour, 业丞专与丗丁不丏上, 三上丏丆东丙下丂丐
+public class PickupItem : MonoBehaviour, 业丅丌万下丞丁丅丅, 丌三业丗丞与丕下丅
 {
 	public static HashSet<PickupItem> DisabledPickupItems; //Field offset: 0x0
 	public float SecondsBeforeRespawn; //Field offset: 0x28
@@ -11,7 +11,7 @@ public class PickupItem : MonoBehaviour, 业丞专与丗丁不丏上, 三上丏�
 	public bool SentPickup; //Field offset: 0x38
 	public double TimeOfRespawn; //Field offset: 0x40
 
-	public int 丂丛丑丏丑丝万丞丘
+	public int 七不丙丈丘上丟丞丗
 	{
 		 get { } //Length: 29
 	}
@@ -22,27 +22,27 @@ public class PickupItem : MonoBehaviour, 业丞专与丗丁不丏上, 三上丏�
 
 	public void Drop() { }
 
-	public void Drop(Vector3 丛丌丄且专丐丞七一) { }
+	public void Drop(Vector3 丂丕上上且丕上七丟) { }
 
 	public int get_ViewID() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	public override void OnPhotonSerializeView(万万丐专世丟七丝丏 丁万丟丐与丌丒丒丅, 丙专三丏丌丒业一且 世丐丗丙丙丒丒丏丄) { }
+	public override void OnPhotonSerializeView(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗, 业且东丕三丁丟与世 丄丞专且世丞丗丘万) { }
 
-	public void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }
+	public void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
 
 	public void Pickup() { }
 
-	[丗不丐丟一丏一专万]
-	internal void PunPickup(丙专三丏丌丒业一且 丒专下丝丄丛丈七丟) { }
+	[业丟世丏丈丆东丐丒]
+	internal void PunPickup(业且东丕三丁丟与世 专三丛丈丈丕丆丗专) { }
 
-	[丗不丐丟一丏一专万]
-	internal void PunRespawn(Vector3 丝不丗丙丏丌万丌丂) { }
+	[业丟世丏丈丆东丐丒]
+	internal void PunRespawn(Vector3 丌丅与丙丈三丟不三) { }
 
-	[丗不丐丟一丏一专万]
+	[业丟世丏丈丆东丐丒]
 	internal void PunRespawn() { }
 
-	internal void 丗丑丌下丞业丞万专(float 业丂下七万东下丆丕) { }
+	internal void 三世丂丆下丑丝丅丛(float 丆东三专下丛且丘三) { }
 
 }

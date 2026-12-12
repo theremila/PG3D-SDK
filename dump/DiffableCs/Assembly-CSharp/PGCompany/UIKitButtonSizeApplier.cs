@@ -17,18 +17,18 @@ public class UIKitButtonSizeApplier : MonoBehaviour
 
 	public UIKitButtonSizeApplier() { }
 
-	public void Apply(UIKitButtonSizeSettings 丆专丆七丛丁丆万丂) { }
+	public void Apply(UIKitButtonSizeSettings 且丗丑丁万不不丐上) { }
 
 	private void OnEnable() { }
 
 	public void Relayout() { }
 
-	public void SetSize(int 丏丛七专三丕丆世一) { }
+	public void SetSize(int 东三丑丗丟丟丑丘与) { }
 
-	internal bool 丄下丟丑世丛丘与丞(UILabel 下丑丞丛丛丏世丐丆) { }
+	internal static bool 不下丒丐上丄丙万丁(GameObject 丑丑东且上不丅丛丙, UILabel 上世业且丁丝且丆丘) { }
 
-	internal static bool 丄下丟丑世丛丘与丞(UILabel 下丑丞丛丛丏世丐丆, int 丕丏三与丑丞丝一下, int 三丄丏丏丙世丑丆丈, float 专与丛七丈与丌不丘) { }
+	internal bool 丐与一丐一世丌丅丈(UILabel 上世业且丁丝且丆丘) { }
 
-	internal static bool 专丆且且丅丒丗不东(GameObject 不丌丕三丛丘万丙丐, UILabel 下丑丞丛丛丏世丐丆) { }
+	internal static bool 丐与一丐一世丌丅丈(UILabel 上世业且丁丝且丆丘, int 丏丆东丁东丗下丆七, int 丙丑丘丌专丆丞丛丌, float 且丂丛且丟一万丑丄) { }
 
 }

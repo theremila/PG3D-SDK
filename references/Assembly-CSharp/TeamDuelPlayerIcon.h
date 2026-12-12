@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"TeamDuelPlayerIcon"sv, "field"sv, "deadIcon"sv, "public GameObject deadIcon; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"TeamDuelPlayerIcon"sv, "field"sv, "killAnim"sv, "public GameObject killAnim; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"TeamDuelPlayerIcon"sv, "field"sv, "emojiPoint"sv, "public Transform emojiPoint; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"TeamDuelPlayerIcon"sv, "field"sv, "丌上丅丝一业丅丌业"sv, "private bool 丌上丅丝一业丅丌业; //Field offset: 0x48"sv, ""sv, 10, 72},
-    {"TeamDuelPlayerIcon"sv, "field"sv, "丐七专丈丝丈丆丒专"sv, "private bool 丐七专丈丝丈丆丒专; //Field offset: 0x49"sv, ""sv, 11, 73},
+    {"TeamDuelPlayerIcon"sv, "field"sv, "丛丞一业丗业丘下世"sv, "private bool 丛丞一业丗业丘下世; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"TeamDuelPlayerIcon"sv, "field"sv, "丆上丛七丅东不丝丌"sv, "private bool 丆上丛七丅东不丝丌; //Field offset: 0x49"sv, ""sv, 11, 73},
     {"TeamDuelPlayerIcon"sv, "field"sv, "pixelbookID"sv, "public string pixelbookID; //Field offset: 0x50"sv, "[HideInInspector]"sv, 13, 80},
     {"TeamDuelPlayerIcon"sv, "method"sv, "TeamDuelPlayerIcon"sv, "public TeamDuelPlayerIcon() { }"sv, ""sv, 15, -1},
     {"TeamDuelPlayerIcon"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
     {"TeamDuelPlayerIcon"sv, "method"sv, "UpdateState"sv, "public void UpdateState() { }"sv, ""sv, 19, -1},
-    {"TeamDuelPlayerIcon"sv, "method"sv, "下上七丄丌上丟丝丁"sv, "internal void 下上七丄丌上丟丝丁(NetworkStartTable 上不丝三丟丟上丟业) { }"sv, ""sv, 21, -1},
+    {"TeamDuelPlayerIcon"sv, "method"sv, "丐且丞不丐丈丆业丄"sv, "internal void 丐且丞不丐丈丆业丄(NetworkStartTable 丅丙丅丑上丂东丑丝) { }"sv, ""sv, 21, -1},
 }};
 }

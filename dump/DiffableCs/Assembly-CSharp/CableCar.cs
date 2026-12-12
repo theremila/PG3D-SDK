@@ -8,26 +8,26 @@ public class CableCar : PGBehaviour
 	public float cableAcceleration; //Field offset: 0x64
 	public float cableTopSpeed; //Field offset: 0x68
 	public LineRenderer ropeLine; //Field offset: 0x70
-	private Vector3 丕业丑丙丗丟丏丂丁; //Field offset: 0x78
+	private Vector3 丗七东丘丆丙丂丌丂; //Field offset: 0x78
 
-	public Vector3 万丐三丑丁东业七不
+	public float 七丏丈丅丝丌且丂下
 	{
-		 get { } //Length: 123
+		 get { } //Length: 340
 	}
 
-	public Vector3 下七丈下丕丁上丙丝
-	{
-		 get { } //Length: 194
-	}
-
-	public Vector3 丗丘丟丝丛丑三不丙
+	public Vector3 三业东丕丙一丛丂丙
 	{
 		 get { } //Length: 352
 	}
 
-	public float 业下不三丐上丘丈万
+	public Vector3 不上丂丛下丗东上丕
 	{
-		 get { } //Length: 340
+		 get { } //Length: 194
+	}
+
+	public Vector3 世东丌与丕丕三下万
+	{
+		 get { } //Length: 123
 	}
 
 	public CableCar() { }
@@ -42,6 +42,6 @@ public class CableCar : PGBehaviour
 
 	private void Start() { }
 
-	private void 丒丂丁丅丕下与不不() { }
+	private void 丗业且一丏且丗丝丌() { }
 
 }

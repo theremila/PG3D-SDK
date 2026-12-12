@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventTailPrizeCardView.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "TemplateEventTailPrizeCardView"sv, "internal sealed class TemplateEventTailPrizeCardView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventTailPrizeCardView"sv, "class"sv, "丗丌下上丅丟世丒丛"sv, "private sealed class 丗丌下上丅丟世丒丛"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"TemplateEventTailPrizeCardView.丗丌下上丅丟世丒丛"sv, "field"sv, "reward"sv, "public 丂七丙丟丛东丄丑丑 reward; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"TemplateEventTailPrizeCardView.丗丌下上丅丟世丒丛"sv, "method"sv, "丗丌下上丅丟世丒丛"sv, "public 丗丌下上丅丟世丒丛() { }"sv, ""sv, 10, -1},
-    {"TemplateEventTailPrizeCardView.丗丌下上丅丟世丒丛"sv, "method"sv, "一丂丐丝业丛业丄丁"sv, "internal void 一丂丐丝业丛业丄丁(UILabel label) { }"sv, ""sv, 12, -1},
+    {"TemplateEventTailPrizeCardView"sv, "class"sv, "不丁丟上专丄与丈丞"sv, "private sealed class 不丁丟上专丄与丈丞"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"TemplateEventTailPrizeCardView.不丁丟上专丄与丈丞"sv, "field"sv, "reward"sv, "public 上丕丂业丈丐七丆上 reward; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"TemplateEventTailPrizeCardView.不丁丟上专丄与丈丞"sv, "method"sv, "不丁丟上专丄与丈丞"sv, "public 不丁丟上专丄与丈丞() { }"sv, ""sv, 10, -1},
+    {"TemplateEventTailPrizeCardView.不丁丟上专丄与丈丞"sv, "method"sv, "与丗且丆东丈丏下三"sv, "internal void 与丗且丆东丈丏下三(UILabel label) { }"sv, ""sv, 12, -1},
     {"TemplateEventTailPrizeCardView"sv, "field"sv, "itemView"sv, "private InventoryItemView itemView; //Field offset: 0x20"sv, "[SerializeField]"sv, 17, 32},
     {"TemplateEventTailPrizeCardView"sv, "field"sv, "numberLabels"sv, "private List<UILabel> numberLabels; //Field offset: 0x28"sv, "[SerializeField]"sv, 19, 40},
     {"TemplateEventTailPrizeCardView"sv, "field"sv, "numberFormat"sv, "private string numberFormat; //Field offset: 0x30"sv, "[SerializeField]"sv, 21, 48},
@@ -25,6 +25,6 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"TemplateEventTailPrizeCardView"sv, "field"sv, "enableIfRepeatable"sv, "private List<GameObject> enableIfRepeatable; //Field offset: 0x68"sv, "[SerializeField]"sv, 35, 104},
     {"TemplateEventTailPrizeCardView"sv, "field"sv, "disableIfRepeatable"sv, "private List<GameObject> disableIfRepeatable; //Field offset: 0x70"sv, "[SerializeField]"sv, 37, 112},
     {"TemplateEventTailPrizeCardView"sv, "method"sv, "TemplateEventTailPrizeCardView"sv, "public TemplateEventTailPrizeCardView() { }"sv, ""sv, 39, -1},
-    {"TemplateEventTailPrizeCardView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(东丗不丒不东丞与且 丅丐不丛丂丟丐一下, int 且丄东丛一专丆丘业) { }"sv, ""sv, 41, -1},
+    {"TemplateEventTailPrizeCardView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丛与丁丁世一专丕且 且下丗丟丅丐丘丐万, int 丄丗丅下丈丘三丛丏) { }"sv, ""sv, 41, -1},
 }};
 }

@@ -3,7 +3,7 @@
 internal sealed class MiniBannerViewPiggy : UniversalMiniBannerView
 {
 
-	protected virtual Func<Int32, String> 丐丄且上丏丟万且七
+	protected virtual Func<Int32, String> 丞丌丈丗一丏一丂且
 	{
 		 get { } //Length: 90
 	}
@@ -12,6 +12,6 @@ internal sealed class MiniBannerViewPiggy : UniversalMiniBannerView
 
 	public void U_ShowPiggy() { }
 
-	protected virtual Func<Int32, String> 丄丒七丆下丞丆丒三() { }
+	protected virtual Func<Int32, String> 上丗业丌丛丂下丕丘() { }
 
 }

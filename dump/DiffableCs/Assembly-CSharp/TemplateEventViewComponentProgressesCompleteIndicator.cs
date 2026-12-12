@@ -13,7 +13,7 @@ internal sealed class TemplateEventViewComponentProgressesCompleteIndicator : Te
 
 		public ProgressCompleteIndicator() { }
 
-		public void 丙一丈丞上万丑业丝(Texture 丅东不丄与丕丗一丌, bool 上三且七丆丌丐专东) { }
+		public void 世丅专与且万丌丗七(Texture 丈丐丑业丘东丆不丒, bool 万丞丛业丁丟与丘丈) { }
 
 	}
 
@@ -22,6 +22,6 @@ internal sealed class TemplateEventViewComponentProgressesCompleteIndicator : Te
 
 	public TemplateEventViewComponentProgressesCompleteIndicator() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
 }

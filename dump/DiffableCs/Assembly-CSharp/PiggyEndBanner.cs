@@ -3,7 +3,7 @@
 internal sealed class PiggyEndBanner : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且丏丟丈东丐丟上丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆三丟专与丐下丏丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class PiggyEndBanner : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丏丟丈东丐丟上丕(int <>1__state) { }
+		public 丆三丟专与丐下丏丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,34 +60,34 @@ internal sealed class PiggyEndBanner : PGBehaviour
 	private GameObject _timerContainer; //Field offset: 0x90
 	[SerializeField]
 	private TimerUI _timerUi; //Field offset: 0x98
-	private List<PiggyLevelSectionView> 不丟丒三且丐丅丅丞; //Field offset: 0xA0
-	private 丁丝丙与且业丏上且 不丒世丛丝万丈丏丝; //Field offset: 0xA8
-	private Nullable<Vector3> 一三且丞丛世三下世; //Field offset: 0xB0
+	private List<PiggyLevelSectionView> 业丆丏丈丆丐世不丄; //Field offset: 0xA0
+	private 且丘丘且丄丝与下专 丛三丟丑东一丅丕丌; //Field offset: 0xA8
+	private Nullable<Vector3> 一丝东丄丘丑丕丝一; //Field offset: 0xB0
 
 	public PiggyEndBanner() { }
 
 	private void OnEnable() { }
 
+	private void 丂万丕丛下上丅丞且() { }
+
+	internal void 丂三丁丗丘丛与下丁(且丘丘且丄丝与下专 丅专三与丌三丝七上, MonoBehaviour 丏丕丏丐三与丟丅丘) { }
+
+	private void 七丝丄丆一丆与三世() { }
+
+	private Dictionary<Int32, List`1<不丟丄三丞丑丛丏丘>> 三丌丙世与丕丑东丁(List<不丟丄三丞丑丛丏丘> 丗丂下丐东下一三丅) { }
+
+	private void 丌不万丕丝丟不上丕(MonoBehaviour 丏丕丏丐三与丟丅丘) { }
+
+	private void 丒丁万丄与丕一专丆() { }
+
 	[CompilerGenerated]
-	private void 丂丂不业上丝与丗万() { }
+	private void 且丐七且丙上丑丗业() { }
 
-	private Dictionary<Int32, List`1<丁丁专丙丐东与丛丅>> 七丑丘与丐丁丝丑丁(List<丁丁专丙丐东与丛丅> 下专万丞丌丘不不丂) { }
+	[IteratorStateMachine(typeof(丆三丟专与丐下丏丆))]
+	private IEnumerator 且丙且丙丅东三丝丙() { }
 
-	private void 万下丂业丕丘业东丈() { }
+	private void 丘专丟丈丂一丏丐万() { }
 
-	[IteratorStateMachine(typeof(且丏丟丈东丐丟上丕))]
-	private IEnumerator 丈丏丘不东下丌不东() { }
-
-	private void 三丄丕丟丕三业丞丝() { }
-
-	internal void 上业万丘丆业丑丝丝(丁丝丙与且业丏上且 丙与丄丄万丁丘下丆, MonoBehaviour 丝丁七一丝丌专丐丞) { }
-
-	private void 丌且丄丟丅丗丈丘东(MonoBehaviour 丝丁七一丝丌专丐丞) { }
-
-	private void 与丈业丙丁三丗丄丕() { }
-
-	private void 丑三丂丄且三丕丆丆() { }
-
-	private void 东丕万不一一万丐丙() { }
+	private void 东万丙丁三丙七丈丑() { }
 
 }

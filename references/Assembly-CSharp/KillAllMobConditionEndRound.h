@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/KillAllMobConditionEndRound.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "KillAllMobConditionEndRound"sv, "internal sealed class KillAllMobConditionEndRound : BaseConditionEndRound"sv, ""sv, 3, -1},
-    {"KillAllMobConditionEndRound"sv, "field"sv, "七不与不不丑丕不丟"sv, "private int 七不与不不丑丕不丟; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"KillAllMobConditionEndRound"sv, "field"sv, "丁世万丟丛世丙丏丞"sv, "private int 丁世万丟丛世丙丏丞; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"KillAllMobConditionEndRound"sv, "method"sv, "KillAllMobConditionEndRound"sv, "public KillAllMobConditionEndRound() { }"sv, ""sv, 7, -1},
     {"KillAllMobConditionEndRound"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 9, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal virtual void 不丆与丅丟丑七下丝(Object[] 一万丒下丑丕丗丙丙) { }"sv, ""sv, 11, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "丑丗一专丗丘业丆丄"sv, "private void 丑丗一专丗丘业丆丄(BaseBot 丛丌丆丗三丑丆下东) { }"sv, ""sv, 13, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "且不丆丒丑一丑下丞"sv, "internal virtual void 且不丆丒丑一丑下丞() { }"sv, ""sv, 15, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "丘且专与丑丐丗业丏"sv, "internal virtual void 丘且专与丑丐丗业丏() { }"sv, ""sv, 17, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }"sv, ""sv, 11, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "三丛丑丈丘世专丈下"sv, "internal virtual void 三丛丑丈丘世专丈下() { }"sv, ""sv, 13, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "丛丏与丟丁七丐东丙"sv, "private void 丛丏与丟丁七丐东丙(BaseBot 丗上丟丙丏且七丒万) { }"sv, ""sv, 15, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "丝丝丙万一丏丛丁世"sv, "internal virtual void 丝丝丙万一丏丛丁世() { }"sv, ""sv, 17, -1},
 }};
 }

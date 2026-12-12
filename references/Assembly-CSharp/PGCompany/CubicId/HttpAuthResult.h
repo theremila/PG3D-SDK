@@ -25,6 +25,6 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PGCompany.CubicId.HttpAuthResult"sv, "field"sv, "status"sv, "public string status; //Field offset: 0x68"sv, "[JsonProperty(\"status\")]"sv, 32, 104},
     {"PGCompany.CubicId.HttpAuthResult"sv, "field"sv, "namespaceName"sv, "public string namespaceName; //Field offset: 0x70"sv, "[JsonProperty(\"namespace\")]"sv, 34, 112},
     {"PGCompany.CubicId.HttpAuthResult"sv, "field"sv, "reqId"sv, "public int reqId; //Field offset: 0x78"sv, "[JsonProperty(\"req_id\")]"sv, 36, 120},
-    {"PGCompany.CubicId.HttpAuthResult"sv, "method"sv, "下下一三丘丐且丘下"sv, "internal Dictionary<String, Object> 下下一三丘丐且丘下() { }"sv, ""sv, 38, -1},
+    {"PGCompany.CubicId.HttpAuthResult"sv, "method"sv, "业丙下丟世丈丗丙丐"sv, "internal Dictionary<String, Object> 业丙下丟世丈丗丙丐() { }"sv, ""sv, 38, -1},
 }};
 }

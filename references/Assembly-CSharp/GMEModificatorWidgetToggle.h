@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"GMEModificatorWidgetToggle"sv, "field"sv, "toggleYesIcon"sv, "private GameObject toggleYesIcon; //Field offset: 0x40"sv, "[SerializeField]"sv, 6, 64},
     {"GMEModificatorWidgetToggle"sv, "field"sv, "toggleNoIcon"sv, "private GameObject toggleNoIcon; //Field offset: 0x48"sv, "[SerializeField]"sv, 8, 72},
     {"GMEModificatorWidgetToggle"sv, "method"sv, "GMEModificatorWidgetToggle"sv, "public GMEModificatorWidgetToggle() { }"sv, ""sv, 10, -1},
-    {"GMEModificatorWidgetToggle"sv, "method"sv, "丄且丛三三丟丄丆与"sv, "protected virtual void 丄且丛三三丟丄丆与() { }"sv, ""sv, 12, -1},
-    {"GMEModificatorWidgetToggle"sv, "method"sv, "丅丗丞丁丆丟且七三"sv, "private void 丅丗丞丁丆丟且七三(bool 丈丞丗丞丞丂世丆丒) { }"sv, ""sv, 14, -1},
-    {"GMEModificatorWidgetToggle"sv, "method"sv, "与丕丆万丏不丘丒丘"sv, "protected virtual void 与丕丆万丏不丘丒丘() { }"sv, ""sv, 16, -1},
+    {"GMEModificatorWidgetToggle"sv, "method"sv, "丅丞丞丗丂丘丆丂丝"sv, "private void 丅丞丞丗丂丘丆丂丝(bool 丛丟丆丅丆丞丟丗丁) { }"sv, ""sv, 12, -1},
+    {"GMEModificatorWidgetToggle"sv, "method"sv, "下丞丗业丙丘丌上丗"sv, "protected virtual void 下丞丗业丙丘丌上丗() { }"sv, ""sv, 14, -1},
+    {"GMEModificatorWidgetToggle"sv, "method"sv, "丐丄丌不且丁丛丛世"sv, "protected virtual void 丐丄丌不且丁丛丛世() { }"sv, ""sv, 16, -1},
 }};
 }

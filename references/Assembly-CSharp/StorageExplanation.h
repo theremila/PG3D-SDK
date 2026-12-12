@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"StorageExplanation"sv, "method"sv, "get_Instance"sv, "internal static StorageExplanation get_Instance() { }"sv, ""sv, 20, -1},
     {"StorageExplanation"sv, "method"sv, "HandleContinue"sv, "public void HandleContinue() { }"sv, ""sv, 22, -1},
     {"StorageExplanation"sv, "method"sv, "HandleQuit"sv, "public void HandleQuit() { }"sv, ""sv, 24, -1},
-    {"StorageExplanation"sv, "method"sv, "SetContinueCallback"sv, "public void SetContinueCallback(Action 且万丘丘丈丕丅丈且) { }"sv, ""sv, 26, -1},
-    {"StorageExplanation"sv, "method"sv, "SetVisibiliity"sv, "public void SetVisibiliity(bool 丄世丈七不丙丂丂丘) { }"sv, ""sv, 28, -1},
+    {"StorageExplanation"sv, "method"sv, "SetContinueCallback"sv, "public void SetContinueCallback(Action 一不丝一丂丕丕丟一) { }"sv, ""sv, 26, -1},
+    {"StorageExplanation"sv, "method"sv, "SetVisibiliity"sv, "public void SetVisibiliity(bool 丕丕丙专丟七丁丏三) { }"sv, ""sv, 28, -1},
 }};
 }

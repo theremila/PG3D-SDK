@@ -3,11 +3,11 @@
 internal abstract class WheelSpinnerBase : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丏丄世丆七丟丆丅丌; //Field offset: 0x50
+	private Action 丑一东丟七且丙丈丗; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丌丁丛丄丘且丑业丏; //Field offset: 0x58
+	private Action 三丙丌丑丟丅丂丌丘; //Field offset: 0x58
 
-	internal event Action 丌丁丛丄丘且丑业丏
+	internal event Action 三丙丌丑丟丅丂丌丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -15,7 +15,7 @@ internal abstract class WheelSpinnerBase : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丏丄世丆七丟丆丅丌
+	internal event Action 丑一东丟七且丙丈丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -25,28 +25,28 @@ internal abstract class WheelSpinnerBase : PGBehaviour
 
 	protected WheelSpinnerBase() { }
 
-	internal override void 三丈下丙世上业七上() { }
+	internal override void 丁且上丈丗与丈业东() { }
+
+	protected void 七丅丒丙七丆丒丁丏() { }
+
+	internal abstract void 丄业丅一一丙丝丘丗(WheelProgressCellView 丗丞丏与万业丘专业) { }
 
 	[CompilerGenerated]
-	internal void 丌丂丈丄丒一丏丏且(Action 丞丟丟上七丗不下丐) { }
+	internal void 丄丟丌东丐专专一丗(Action 丞丟丙丅下万丒丙七) { }
 
-	protected void 丌丅丈下专丐丑三丄() { }
-
-	[CompilerGenerated]
-	internal void 丗丌丌世丙东丈三东(Action 丞丟丟上七丗不下丐) { }
+	protected void 万不专丈丏丆万丝丏() { }
 
 	[CompilerGenerated]
-	internal void 丕丄丑丛与丐专且丄(Action 丞丟丟上七丗不下丐) { }
+	internal void 丏丟专七丒不不丏丌(Action 丞丟丙丅下万丒丙七) { }
 
-	protected void 丕不丂丁丅丒丁与世() { }
-
-	internal override void 世东丗丌上丒三与丙() { }
-
-	internal override void 丛丄丝上丂丅东业不() { }
+	internal override void 丕丁丆上三丂丝下专() { }
 
 	[CompilerGenerated]
-	internal void 丛丏下丏与丙世丄丗(Action 丞丟丟上七丗不下丐) { }
+	internal void 丘世丕与七业业丐丄(Action 丞丟丙丅下万丒丙七) { }
 
-	internal abstract void 丟七丆丘东丝东丘与(WheelProgressCellView 丐下丝丁丁丏丆万丁) { }
+	internal override void 业东专世丌丟三丌丅() { }
+
+	[CompilerGenerated]
+	internal void 东丁丝丟且丛下一且(Action 丞丟丙丅下万丒丙七) { }
 
 }

@@ -34,11 +34,11 @@ public class PropertyReference
 
 	private static PropertyReference() { }
 
-	public PropertyReference(Component 下丑丞丛丛丏世丐丆, string 丗丑不世丈上与丟东) { }
+	public PropertyReference(Component 上世业且丁丝且丆丘, string 丗丞下东丈丒与与一) { }
 
 	public PropertyReference() { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 	public bool get_isEnabled() { }
 
@@ -50,40 +50,40 @@ public class PropertyReference
 
 	public virtual int GetHashCode() { }
 
-	public void set_name(string 丞丟丟上七丗不下丐) { }
+	public void set_name(string 丞丟丙丅下万丒丙七) { }
 
-	public void set_target(Component 丞丟丟上七丗不下丐) { }
+	public void set_target(Component 丞丟丙丅下万丒丙七) { }
 
 	public virtual string ToString() { }
 
-	public static string ToString(Component 与丟一丅下丅丙丕丂, string 丌丞丄丙丑三丌三丝) { }
+	public static string ToString(Component 下三丟丂万丒丕丈万, string 丙丄丄且丈与七东丁) { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public bool 不丆与丅丟丑七下丝(object 丞丟丟上七丗不下丐) { }
-
-	public void 不丆与丅丟丑七下丝(Component 下丑丞丛丛丏世丐丆, string 丒丌不一万丒丛丈丈) { }
+	public object 一丘丁丝丗不丅丟丙() { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public object 与与万不丏丗丘丏东() { }
+	private bool 七丝下丏丂丆丛东丄() { }
 
-	public Type 丑专丌专世专丛业丁() { }
-
-	public void 专丛与丝七东丛不一() { }
-
-	public static bool 丗丞下丛丆丞丄丑上(ref object 丞丟丟上七丗不下丐, Type 七丆业专丒丌丌丏丄, Type 丄丗丈万丆丅丅丏不) { }
-
-	private bool 丗丞下丛丆丞丄丑上(ref object 丞丟丟上七丗不下丐) { }
-
-	public static bool 丗丞下丛丆丞丄丑上(Type 七丆业专丒丌丌丏丄, Type 丄丗丈万丆丅丅丏不) { }
-
-	public static bool 丗丞下丛丆丞丄丑上(object 丞丟丟上七丗不下丐, Type 丄丗丈万丆丅丅丏不) { }
-
-	public void 丕丁丄七东丛东三丒() { }
+	public Type 万丕丈且丌丝东业七() { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	private bool 丟丟一一东东丟丘丏() { }
+	public bool 丈不万丟东专丟业丒(object 丞丟丙丅下万丒丙七) { }
+
+	public void 丈不万丟东专丟业丒(Component 上世业且丁丝且丆丘, string 丏丑与东丁丘万三不) { }
+
+	public static bool 专丅与丙一丈丝丗东(ref object 丞丟丙丅下万丒丙七, Type 且丆丑不丄且丂东与, Type 丌丆丆丘丞丁一丘且) { }
+
+	private bool 专丅与丙一丈丝丗东(ref object 丞丟丙丅下万丒丙七) { }
+
+	public static bool 专丅与丙一丈丝丗东(Type 且丆丑不丄且丂东与, Type 丌丆丆丘丞丁一丘且) { }
+
+	public static bool 专丅与丙一丈丝丗东(object 丞丟丙丅下万丒丙七, Type 丌丆丆丘丞丁一丘且) { }
+
+	public void 专丞丁东与专不丄丏() { }
+
+	public void 丛丈丛丈丟丘东丕一() { }
 
 }

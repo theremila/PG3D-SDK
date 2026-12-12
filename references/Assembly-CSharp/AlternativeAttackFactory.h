@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlternativeAttackFactory.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "AlternativeAttackFactory"sv, "internal class AlternativeAttackFactory : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AlternativeAttackFactory"sv, "field"sv, "丙业三专丕且丒专不"sv, "private static Dictionary<世下丞丏万业丆东丟, Type> 丙业三专丕且丒专不; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"AlternativeAttackFactory"sv, "field"sv, "丗丁下三丁丕丏丈东"sv, "private static Dictionary<丙丌丞丁专且丐丆丗, Type> 丗丁下三丁丕丏丈东; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"AlternativeAttackFactory"sv, "method"sv, "AlternativeAttackFactory"sv, "private static AlternativeAttackFactory() { }"sv, ""sv, 7, -1},
     {"AlternativeAttackFactory"sv, "method"sv, "AlternativeAttackFactory"sv, "public AlternativeAttackFactory() { }"sv, ""sv, 9, -1},
-    {"AlternativeAttackFactory"sv, "method"sv, "GetHandler"sv, "public static 业丏且与丟东丂丛专 GetHandler(世下丞丏万业丆东丟 丗东丘下三丁与丄丐, Object[] 丌丗与丈丂下丂丛七) { }"sv, ""sv, 11, -1},
+    {"AlternativeAttackFactory"sv, "method"sv, "GetHandler"sv, "public static 万丘丏丌下万丐丒下 GetHandler(丙丌丞丁专且丐丆丗 丛丛丛且丐丙丌丑丏, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 11, -1},
 }};
 }

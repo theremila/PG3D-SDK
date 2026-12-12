@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"StandaloneAction"sv, "field"sv, "instruction"sv, "private UnityEvent instruction; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"StandaloneAction"sv, "field"sv, "nonStandaloneInstruction"sv, "private UnityEvent nonStandaloneInstruction; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"StandaloneAction"sv, "field"sv, "executeOnAwake"sv, "private bool executeOnAwake; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"StandaloneAction"sv, "property"sv, "且七下丏与与丈一下"sv, "private bool 且七下丏与与丈一下"sv, ""sv, 12, -1},
-    {"StandaloneAction.且七下丏与与丈一下"sv, "accessor"sv, "get"sv, "private get { } //Length: 3"sv, ""sv, 14, -1},
+    {"StandaloneAction"sv, "property"sv, "丂丞七不丝丘丞丌丝"sv, "private bool 丂丞七不丝丘丞丌丝"sv, ""sv, 12, -1},
+    {"StandaloneAction.丂丞七不丝丘丞丌丝"sv, "accessor"sv, "get"sv, "private get { } //Length: 3"sv, ""sv, 14, -1},
     {"StandaloneAction"sv, "method"sv, "StandaloneAction"sv, "public StandaloneAction() { }"sv, ""sv, 17, -1},
     {"StandaloneAction"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
     {"StandaloneAction"sv, "method"sv, "Execute"sv, "public void Execute() { }"sv, "[UsedImplicitly]"sv, 22, -1},
-    {"StandaloneAction"sv, "method"sv, "丁且三丏世丅不东丗"sv, "private bool 丁且三丏世丅不东丗() { }"sv, ""sv, 24, -1},
+    {"StandaloneAction"sv, "method"sv, "丟丒丆丆丅一东下业"sv, "private bool 丟丒丆丆丅一东下业() { }"sv, ""sv, 24, -1},
 }};
 }

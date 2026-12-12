@@ -12,7 +12,7 @@ internal sealed class VeteranBadgeView : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丈丑丆丗丟三丗丒丛() { }
+		internal void 丑丁三丏丁丟业丛下() { }
 
 	}
 
@@ -27,12 +27,12 @@ internal sealed class VeteranBadgeView : MonoBehaviour
 
 	public VeteranBadgeView() { }
 
-	internal void 丂丛专上丐丐丟丗丄() { }
+	internal void 七丈世丅丆丈丟与丌(bool 丙三丄丄丒专丘万世, int 万丐万丕丅丏丂下不) { }
 
-	internal void 上丈丝专丄万丛丁丕(bool 丐丁丑丌三丏丕丝业, int 丕丏且丏七丆专东丂) { }
+	private Texture 与世丕丕丝七专丛丂(int 与丏丆丕丒丏丒丄丟) { }
 
-	internal void 丙一丈丞上万丑业丝(PlayerData 丙丄丄丏万丏丑业丘, string 一世丕丝丒上丒上下) { }
+	internal void 世丅专与且万丌丗七(PlayerData 丐丏丅上丟丂丘丏业, string 万丒丁丒东下一丁丑) { }
 
-	private Texture 丟丂上业专业丘丌丘(int 三丞丁一丂丆上丄万) { }
+	internal void 丙七丂丌专世与丈上() { }
 
 }

@@ -12,12 +12,12 @@ internal sealed class VIPNotificationController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 不丕丟丒丂丙丏丙丄() { }
+		internal bool 丑丝丌丂丟丂丝丈专() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛丘丂丆丙专丕丅丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丌丒丕不丈丄万丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class VIPNotificationController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛丘丂丆丙专丕丅丘(int <>1__state) { }
+		public 丘丌丒丕不丈丄万丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,13 +54,13 @@ internal sealed class VIPNotificationController : MonoBehaviour
 
 	}
 
-	private const string 丁不丘丟丄丅世丏丏; //Field offset: 0x0
-	private const string 丘七丅世三丆丘三丁; //Field offset: 0x0
-	private const string 丄丑丕丈丂丆丐丛一; //Field offset: 0x0
-	private const string 且丟丑丕下丝专丄业; //Field offset: 0x0
-	internal const int 丞七丑丘丆丘丁丛丙; //Field offset: 0x0
-	private static Texture 丄下专一不业下专专; //Field offset: 0x0
-	private static AudioClip 世丘世丈丈丞下丗丂; //Field offset: 0x8
+	private const string 世专东丕丆世丒七丁; //Field offset: 0x0
+	private const string 丞丈丞上与业丞不七; //Field offset: 0x0
+	private const string 上丕下丞丗丐万丙丙; //Field offset: 0x0
+	private const string 上丌且丑丒七丄丗丈; //Field offset: 0x0
+	internal const int 丘丒丈与丈丄丑专丁; //Field offset: 0x0
+	private static Texture 丂丗东丕丈丒下东东; //Field offset: 0x0
+	private static AudioClip 丕丆东专丞上不丁丆; //Field offset: 0x8
 
 	public VIPNotificationController() { }
 
@@ -74,13 +74,13 @@ internal sealed class VIPNotificationController : MonoBehaviour
 
 	private void Update() { }
 
-	internal static void 丂不丛业专丐丗下丏(int 丘三丘万丐与丐丂丗) { }
+	internal static void 丄丕丝丝丂丏一丄丑(int 丝三丘丂丛丙专丛丏) { }
 
-	internal static void 丅世与丐东不三世丙() { }
+	internal static void 下丏丌丙三上丝且丐() { }
 
-	[IteratorStateMachine(typeof(丛丘丂丆丙专丕丅丘))]
-	private IEnumerator 丒专且丈世丝七丆丑() { }
+	internal static void 丐丗下丅丛丒丆丒上() { }
 
-	internal static void 丙不且业丗世丞丑丆() { }
+	[IteratorStateMachine(typeof(丘丌丒丕不丈丄万丑))]
+	private IEnumerator 丒七且丑上七丐丗丌() { }
 
 }

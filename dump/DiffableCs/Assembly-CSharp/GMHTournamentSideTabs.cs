@@ -27,8 +27,8 @@ internal sealed class GMHTournamentSideTabs : PGBehaviour
 
 	public GMHTournamentSideTabs() { }
 
-	internal void 丙一丈丞上万丑业丝(丁丕世丗丏一丞上丌 专丏一丅三丄下七丙) { }
+	internal void 三丙丒丏丏丞丏丈与(bool 丅丌丌丈万业丆且七) { }
 
-	internal void 丞丒七丆丌下丏且七(bool 丄且丝丘丑丏丝丈丅) { }
+	internal void 世丅专与且万丌丗七(上下丏丁且丏且丆丅 世与丄丅丈世三丅不) { }
 
 }

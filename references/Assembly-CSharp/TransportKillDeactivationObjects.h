@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TransportKillDeactivationObjects.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "TransportKillDeactivationObjects"sv, "internal class TransportKillDeactivationObjects : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TransportKillDeactivationObjects"sv, "field"sv, "丕丂丂丗不丆丒三丗"sv, "private static readonly int 丕丂丂丗不丆丒三丗; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"TransportKillDeactivationObjects"sv, "field"sv, "与下丒丅丛世丗下丛"sv, "private static readonly int 与下丒丅丛世丗下丛; //Field offset: 0x4"sv, ""sv, 6, 4},
+    {"TransportKillDeactivationObjects"sv, "field"sv, "与丌三丆丅三丕丘丂"sv, "private static readonly int 与丌三丆丅三丕丘丂; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TransportKillDeactivationObjects"sv, "field"sv, "丝丑丘下不三万丈不"sv, "private static readonly int 丝丑丘下不三万丈不; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"TransportKillDeactivationObjects"sv, "field"sv, "objects"sv, "private GameObject[] objects; //Field offset: 0x20"sv, "[SerializeField]"sv, 8, 32},
     {"TransportKillDeactivationObjects"sv, "field"sv, "components"sv, "private Behaviour[] components; //Field offset: 0x28"sv, "[SerializeField]"sv, 10, 40},
     {"TransportKillDeactivationObjects"sv, "field"sv, "scrollRenders"sv, "private Renderer[] scrollRenders; //Field offset: 0x30"sv, "[SerializeField]"sv, 12, 48},
     {"TransportKillDeactivationObjects"sv, "method"sv, "TransportKillDeactivationObjects"sv, "private static TransportKillDeactivationObjects() { }"sv, ""sv, 14, -1},
     {"TransportKillDeactivationObjects"sv, "method"sv, "TransportKillDeactivationObjects"sv, "public TransportKillDeactivationObjects() { }"sv, ""sv, 16, -1},
-    {"TransportKillDeactivationObjects"sv, "method"sv, "不丐三丛东业东专上"sv, "internal void 不丐三丛东业东专上(bool 东丂下丁丕丆丄一丒) { }"sv, ""sv, 18, -1},
+    {"TransportKillDeactivationObjects"sv, "method"sv, "丏丐丅丙一一与下丛"sv, "internal void 丏丐丅丙一一与下丛(bool 丅丐丛丛丞丟万丆丕) { }"sv, ""sv, 18, -1},
 }};
 }

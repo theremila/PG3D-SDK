@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"KeyMappingViewData.KeyMappingTabData"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
     {"KeyMappingViewData"sv, "method"sv, "KeyMappingViewData"sv, "public KeyMappingViewData() { }"sv, ""sv, 14, -1},
     {"KeyMappingViewData"sv, "method"sv, "get_KeyMappingTabData"sv, "internal List<KeyMappingTabData> get_KeyMappingTabData() { }"sv, ""sv, 16, -1},
-    {"KeyMappingViewData"sv, "method"sv, "丈丁丘丄丟丐丌与上"sv, "internal Dictionary<KeyMappingTabData, List`1<KeyActionData>> 丈丁丘丄丟丐丌与上(List<七丐世下丑丆丁丛丕> 上丕上丒丌丘丞丏丌) { }"sv, ""sv, 18, -1},
-    {"KeyMappingViewData"sv, "method"sv, "丏丘三丝东丏丘七丈"sv, "internal List<KeyActionData> 丏丘三丝东丏丘七丈(List<七丐世下丑丆丁丛丕> 上丕上丒丌丘丞丏丌) { }"sv, ""sv, 20, -1},
+    {"KeyMappingViewData"sv, "method"sv, "七不东业上丒下丝专"sv, "internal Dictionary<KeyMappingTabData, List`1<KeyActionData>> 七不东业上丒下丝专(List<与万世下丒丙业丝丌> 丐丐丝且丅不丐丒且) { }"sv, ""sv, 18, -1},
+    {"KeyMappingViewData"sv, "method"sv, "丈丏丏丟丁丒七丛三"sv, "internal List<KeyActionData> 丈丏丏丟丁丒七丛三(List<与万世下丒丙业丝丌> 丐丐丝且丅不丐丒且) { }"sv, ""sv, 20, -1},
 }};
 }

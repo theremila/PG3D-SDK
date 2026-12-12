@@ -34,10 +34,10 @@ public class ColorStorage : ScriptableObject
 
 	public static ColorStorage get_Instance() { }
 
-	public static bool 一丗且丟丗且丁丌丕(string 丐下丄丆丏世丁一一) { }
+	public static Color 一丘丁丝丗不丅丟丙(string 丞七专万丞丐一三丒) { }
 
-	public void 三丟丆丕丅丆丆丄丑() { }
+	public static bool 丂丝业丁丝丞丌上丗(string 丞七专万丞丐一三丒) { }
 
-	public static Color 与与万不丏丗丘丏东(string 丐下丄丆丏世丁一一) { }
+	public void 丅丄丁专丝丛丙三丞() { }
 
 }

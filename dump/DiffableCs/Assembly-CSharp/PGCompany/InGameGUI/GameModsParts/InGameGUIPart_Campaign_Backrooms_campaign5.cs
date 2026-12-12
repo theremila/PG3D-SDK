@@ -3,7 +3,7 @@ namespace PGCompany.InGameGUI.GameModsParts;
 public class InGameGUIPart_Campaign_Backrooms_campaign5 : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 三丕丒丞丈丏世丅不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三下三不丛下下丐世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class InGameGUIPart_Campaign_Backrooms_campaign5 : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 三丕丒丞丈丏世丅不(int <>1__state) { }
+		public 三下三不丛下下丐世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ public class InGameGUIPart_Campaign_Backrooms_campaign5 : InGameGUIPartContainer
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丒丒下东与丘丝万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丌下丂丒丄上三东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -61,7 +61,7 @@ public class InGameGUIPart_Campaign_Backrooms_campaign5 : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 丏丒丒下东与丘丝万(int <>1__state) { }
+		public 丌丌下丂丒丄上三东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -79,7 +79,7 @@ public class InGameGUIPart_Campaign_Backrooms_campaign5 : InGameGUIPartContainer
 
 	}
 
-	private const string 丘东丒丟一万丘丌丈; //Field offset: 0x0
+	private const string 七且丌丗丌丑丙丝丛; //Field offset: 0x0
 	[SerializeField]
 	private SimpleTweenePlayer holderNotif; //Field offset: 0x28
 	[SerializeField]
@@ -91,14 +91,14 @@ public class InGameGUIPart_Campaign_Backrooms_campaign5 : InGameGUIPartContainer
 
 	private void Awake() { }
 
-	public void ShowNotif(string 丅不丁丝丆丞三丄丂) { }
+	public void ShowNotif(string 丂与丈与丘三丁丒丏) { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丏丒丒下东与丘丝万))]
-	private IEnumerator 丐七丗丙丏且七丒丐() { }
+	[IteratorStateMachine(typeof(三下三不丛下下丐世))]
+	private IEnumerator 下丂不专丒丞三丁不(SimpleTweenePlayer 丒丗万丟丑世丂丒丛) { }
 
-	[IteratorStateMachine(typeof(三丕丒丞丈丏世丅不))]
-	private IEnumerator 丕与七丆一丏丌丟丛(SimpleTweenePlayer 丄丐与丆丕丟下丗丆) { }
+	[IteratorStateMachine(typeof(丌丌下丂丒丄上三东))]
+	private IEnumerator 丐丗丒丑业丘丌不丏() { }
 
 }

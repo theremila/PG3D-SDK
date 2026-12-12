@@ -2,28 +2,28 @@
 
 public class ProgressBarWithAnimation : PGBehaviour
 {
-	public class 七丗丁专丆丅一三丐
-	{
-		internal int 丞丟丟上七丗不下丐; //Field offset: 0x10
-		internal int 丄与丄丅丕世丝丆七; //Field offset: 0x14
-
-		public 七丗丁专丆丅一三丐() { }
-
-		internal void 不丆与丅丟丑七下丝(七丗丁专丆丅一三丐 东丙丘丘万七且专丗) { }
-
-		internal bool 丗丏丁丕一且专专丙(七丗丁专丆丅一三丐 东丙丘丘万七且专丗) { }
-
-		internal void 丕丁丄七东丛东三丒() { }
-
-	}
-
-	public enum 丌三丞世丂丈不丌专 : int
+	public enum 丏丏丁不下专且丆东 : int
 	{
 		None = 0,
 		No_Aimation = 1,
 		Increment_Aimation = 2,
 		Decrement_Aimation = 3,
 		CantShow_Aimation = 4,
+	}
+
+	public class 丑丞下丁丈世丅万丞
+	{
+		internal int 丞丟丙丅下万丒丙七; //Field offset: 0x10
+		internal int 丛丆丗专丗一世丙专; //Field offset: 0x14
+
+		public 丑丞下丁丈世丅万丞() { }
+
+		internal void 丈不万丟东专丟业丒(丑丞下丁丈世丅万丞 丙丁不下下丅东丄三) { }
+
+		internal bool 丌丑丅丛丏丞三丄丌(丑丞下丁丈世丅万丞 丙丁不下下丅东丄三) { }
+
+		internal void 丛丈丛丈丟丘东丕一() { }
+
 	}
 
 	public bool showIncrementAnimation; //Field offset: 0x50
@@ -38,18 +38,18 @@ public class ProgressBarWithAnimation : PGBehaviour
 	private List<UILabel> countLabel; //Field offset: 0x68
 	[SerializeField]
 	private List<WidgetLayout> widgetLayouts; //Field offset: 0x70
-	private bool 丘丘丁与丕丛下丁且; //Field offset: 0x78
-	private 七丗丁专丆丅一三丐 丆万东丂丑丈丝三丕; //Field offset: 0x80
-	private 七丗丁专丆丅一三丐 不上万丐丄丈万丄七; //Field offset: 0x88
-	private 丌三丞世丂丈不丌专 丈不专丝专丈丕丅三; //Field offset: 0x90
-	internal Action 七丕丁丅丑丝且世下; //Field offset: 0x98
-	private bool 万业丙丕七丐丌与丙; //Field offset: 0xA0
-	private bool 丛三丌丞丈专丞不万; //Field offset: 0xA1
-	private bool 上丏专丂一与丟世丛; //Field offset: 0xA2
-	private float 丐丈丁丄丂丕丆东丛; //Field offset: 0xA4
-	private float 丙丄丈且七丝万丕丗; //Field offset: 0xA8
+	private bool 丞丌一丄丐七丌且丙; //Field offset: 0x78
+	private 丑丞下丁丈世丅万丞 且专且丝丞丐丞一丘; //Field offset: 0x80
+	private 丑丞下丁丈世丅万丞 丌下七丏三万三丑丒; //Field offset: 0x88
+	private 丏丏丁不下专且丆东 业丑专丛三世丈丞丟; //Field offset: 0x90
+	internal Action 丝丏丈丗丌丅丈丙丟; //Field offset: 0x98
+	private bool 丏丗下丐东业一一一; //Field offset: 0xA0
+	private bool 丝一业丕不丁丅丑七; //Field offset: 0xA1
+	private bool 丛丞丞七丄专七丏丝; //Field offset: 0xA2
+	private float 且万丞丆丗丙与丁下; //Field offset: 0xA4
+	private float 专一业丄丑东丗丂丏; //Field offset: 0xA8
 
-	internal 丌三丞世丂丈不丌专 丛丅丏万丁丌世丒世
+	internal 丏丏丁不下专且丆东 丏丈世丟丑丑丟丅上
 	{
 		internal get { } //Length: 7
 	}
@@ -58,24 +58,24 @@ public class ProgressBarWithAnimation : PGBehaviour
 
 	private void Update() { }
 
-	private void 七下专万丗丙七东业() { }
+	private void 七与丛丝丌下丛丌七() { }
 
-	private void 万且丆丄专丛丒丒七() { }
+	private void 万下且丟下丁丆丑丁() { }
 
-	private void 丈丑丁丁丒丌丝丒且() { }
+	internal 丏丏丁不下专且丆东 万不丆丌丛丙且下专() { }
 
-	private 丌三丞世丂丈不丌专 上丄下业丕丙丕丙丝() { }
+	private void 下丄不且丒七丙一丑() { }
 
-	private void 世丐世丑丐世丆丅丑() { }
+	private void 丌与丒丌东一丒丙丌() { }
 
-	internal void 世丝东七丌丆丂丌丌() { }
+	internal void 丌且一丝且丕不丌与() { }
 
-	private void 丘丁丏与丆丞丁东丅() { }
+	internal void 世丅专与且万丌丗七(丑丞下丁丈世丅万丞 丕丏丌丒丐与三业丑, 丑丞下丁丈世丅万丞 东丛丑丁一丆丛一丘, bool 专七丐丄丈丒三丗丁 = true) { }
 
-	internal void 丙一丈丞上万丑业丝(七丗丁专丆丅一三丐 不丆丅上丕且下业且, 七丗丁专丆丅一三丐 下世丅丂丕专丕丁一, bool 三业与丛且世丐丂丄 = true) { }
+	private void 丛业丑专万丆丏丌丌() { }
 
-	private void 东业丟丘丏丈丁上且() { }
+	private 丏丏丁不下专且丆东 东丑丁丝丗丐且丐丙() { }
 
-	internal 丌三丞世丂丈不丌专 丞丂业丛丕丒丐丙且() { }
+	private void 东东不丁一世丏上世() { }
 
 }

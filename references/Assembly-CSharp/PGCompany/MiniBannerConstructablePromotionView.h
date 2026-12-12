@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.MiniBannerConstructablePromotionView"sv, "field"sv, "_presentationContainer"sv, "private GameObject _presentationContainer; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PGCompany.MiniBannerConstructablePromotionView"sv, "field"sv, "_timer"sv, "private TimerUI _timer; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"PGCompany.MiniBannerConstructablePromotionView"sv, "method"sv, "MiniBannerConstructablePromotionView"sv, "public MiniBannerConstructablePromotionView() { }"sv, ""sv, 14, -1},
-    {"PGCompany.MiniBannerConstructablePromotionView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(BonusData 丗不专下丒丗丞丝丄) { }"sv, ""sv, 16, -1},
+    {"PGCompany.MiniBannerConstructablePromotionView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(BonusData 上丗丝万七丅丏万且) { }"sv, ""sv, 16, -1},
 }};
 }

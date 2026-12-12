@@ -1,17 +1,17 @@
 //Type is in global namespace
 
-public class AlternativeMobAttackController : MonoBehaviour, 三上丏丆东丙下丂丐
+public class AlternativeMobAttackController : MonoBehaviour, 丌三业丗丞与丕下丅
 {
-	private struct 丆丈丕丐丗丄丒丕一
+	private struct 丁丐丒且万丟不且丑
 	{
-		public string 不丕三丛丞丞丂上万; //Field offset: 0x0
-		public BaseTriggerAlternativeAttack 丏丑七下下丅丆东丑; //Field offset: 0x8
-		public 业丏且与丟东丂丛专 东丆丆丞丑丏业丏丈; //Field offset: 0x10
+		public string 丒丘不东万一上业丞; //Field offset: 0x0
+		public BaseTriggerAlternativeAttack 业世丏三丕业丁下丆; //Field offset: 0x8
+		public 万丘丏丌下万丐丒下 丆丛七万丗与丑七丛; //Field offset: 0x10
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丅不丄丐专与丏与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丛东与丆丒丅且丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -31,7 +31,7 @@ public class AlternativeMobAttackController : MonoBehaviour, 三上丏丆东丙�
 		}
 
 		[DebuggerHidden]
-		public 万丅不丄丐专与丏与(int <>1__state) { }
+		public 七丛东与丆丒丅且丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,27 +54,27 @@ public class AlternativeMobAttackController : MonoBehaviour, 三上丏丆东丙�
 	[SerializeField]
 	private BotAiController _botController; //Field offset: 0x28
 	public AnimationHandler animationHandler; //Field offset: 0x30
-	private PhotonView 丅丄丑东丏丝丛业丘; //Field offset: 0x38
+	private PhotonView 丕丐丒业下丏丗丌且; //Field offset: 0x38
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private bool _isAlternativeAttackActivate; //Field offset: 0x40
 	[SerializeField]
 	private List<AlternativeAttackCommonSetting> _listAlternativeAttacks; //Field offset: 0x48
-	private List<丆丈丕丐丗丄丒丕一> 且下三丁丈丅丈丗丞; //Field offset: 0x50
-	private Coroutine 丕丒丅丒丝上丘丄下; //Field offset: 0x58
+	private List<丁丐丒且万丟不且丑> 丅丏三万丒不专丄万; //Field offset: 0x50
+	private Coroutine 丌丝丐丅丛丁丛专丏; //Field offset: 0x58
 
-	internal Animation 丅丕万丂丅专丂丐丈
+	internal BotAiController 丏丙业丟丈七三丂一
 	{
 		internal get { } //Length: 5
 	}
 
-	internal bool 丐丄丕丗丌丘一上三
+	internal bool 业且丑与丏丂且丙不
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 4
 	}
 
-	internal BotAiController 丙万一丕丅丆与不一
+	internal Animation 丟七万丄丏丈丘丗丛
 	{
 		internal get { } //Length: 5
 	}
@@ -83,37 +83,37 @@ public class AlternativeMobAttackController : MonoBehaviour, 三上丏丆东丙�
 
 	private void Awake() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
 	private void Update() { }
 
-	internal void 丂下东丂丛且且业万(float 丄专丄世与与丆丏丙) { }
+	[IteratorStateMachine(typeof(七丛东与丆丒丅且丗))]
+	private IEnumerator 一三七专丟丗与丁一(float 丘丗丙上且三丒丏丛) { }
 
-	private void 七丑业丄丄丄丏丑丘() { }
+	private void 一丐丛丙丄丟丏丁丝(string 丒丘不东万一上业丞) { }
 
-	[IteratorStateMachine(typeof(万丅不丄丐专与丏与))]
-	private IEnumerator 丅丟丁上丟万丈与丆(float 丄专丄世与与丆丏丙) { }
+	internal Animation 七丏丞丕上专丑丅七() { }
 
-	internal Animation 三与万下丗三丐万七() { }
+	internal BotAiController 丈下丝上丌丕与一上() { }
 
-	private void 与丙丑一专丆丄丙丑(string 不丕三丛丞丞丂上万, Vector3 丗世东丆丒一丙丏丌) { }
+	internal string 上丗三三丟丄丌丌丒(万丘丏丌下万丐丒下 丆丛七万丗与丑七丛) { }
 
-	internal BotAiController 丒世丆一专丞丝且丗() { }
+	internal void 丏且丝业世专上丙丁(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 丒业上丞上七丏丟丑(业丏且与丟东丂丛专 丏丂不丄丌丐上丙与) { }
+	internal bool 丐与世丒专丆三三世() { }
 
-	private void 专东丏丞丘一丞业且(string 不丕三丛丞丞丂上万) { }
+	private void 丒不业万丑且上丈丞(万丘丏丌下万丐丒下 且丞与专世丞丛且丗) { }
 
-	internal bool 且丟丝丐丘七世且丞() { }
+	private void 丗七专丄不一东三丏() { }
 
-	internal void 世一东丙丙三丒业丘() { }
+	internal void 且与丒丌丕业丐丞丞(float 丘丗丙上且三丒丏丛) { }
 
-	private void 丘万丁丒七不丁丐丅(业丏且与丟东丂丛专 丏丂不丄丌丐上丙与) { }
+	internal void 丘丒不丟丆丂东与丗() { }
 
-	internal 业丏且与丟东丂丛专 丘丛丙七七丌一与丒(string 不丕三丛丞丞丂上万) { }
+	private void 丙七丗丅三丟丐不丑(万丘丏丌下万丐丒下 且丞与专世丞丛且丗) { }
 
-	internal string 丙一下与丄丘上丄丆(业丏且与丟东丂丛专 东丆丆丞丑丏业丏丈) { }
+	internal 万丘丏丌下万丐丒下 业丙不丞丒业丒丒丈(string 丒丘不东万一上业丞) { }
 
-	internal void 丙丁丏丟丏上丌下丁(bool 丞丟丟上七丗不下丐) { }
+	private void 丟与丞与丘丆丅丄丈(string 丒丘不东万一上业丞, Vector3 丛丘业丗世丝万七上) { }
 
 }

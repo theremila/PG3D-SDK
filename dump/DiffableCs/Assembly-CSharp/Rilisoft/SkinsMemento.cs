@@ -12,7 +12,7 @@ public struct SkinsMemento : IEquatable<SkinsMemento>
 
 		public <>c() { }
 
-		internal string 丐丗一丙世丛丙专丑(SkinMemento s) { }
+		internal string 丘专七丄专丙丐丟丅(SkinMemento s) { }
 
 	}
 
@@ -44,13 +44,13 @@ public struct SkinsMemento : IEquatable<SkinsMemento>
 		 get { } //Length: 122
 	}
 
-	public SkinsMemento(IEnumerable<SkinMemento> 丛丆业丐业上东丙丁, IEnumerable<String> 东丗丅丅丏与丘丈专, CapeMemento 下且丄丗万丗丄丛丏) { }
+	public SkinsMemento(IEnumerable<SkinMemento> 东丕万丗丗东一丅上, IEnumerable<String> 下丗三与上丂三丁专, CapeMemento 丄丅丄丂丂业专万不) { }
 
-	public SkinsMemento(IEnumerable<SkinMemento> 丛丆业丐业上东丙丁, IEnumerable<String> 东丗丅丅丏与丘丈专, CapeMemento 下且丄丗万丗丄丛丏, bool 不七专丂丒东丘且丆) { }
+	public SkinsMemento(IEnumerable<SkinMemento> 东丕万丗丗东一丅上, IEnumerable<String> 下丗三与上丂三丁专, CapeMemento 丄丅丄丂丂业专万不, bool 万丝万丅丘丒万丞且) { }
 
-	public override bool Equals(SkinsMemento 东丙丘丘万七且专丗) { }
+	public override bool Equals(SkinsMemento 丙丁不下下丅东丄三) { }
 
-	public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 	public CapeMemento get_Cape() { }
 
@@ -64,8 +64,8 @@ public struct SkinsMemento : IEquatable<SkinsMemento>
 
 	public virtual string ToString() { }
 
-	public Dictionary<String, SkinMemento> 丆七下丏丏丝三丝丂() { }
+	internal static SkinsMemento 下丆丂丘世世丗且丆(SkinsMemento 丅丄丆且丑丕七丂丞, SkinsMemento 七丅与东与丌与丌丒) { }
 
-	internal static SkinsMemento 丟丅丅不丟丝世丑丗(SkinsMemento 万丟一专一下与下下, SkinsMemento 业万丑东不丗丆下七) { }
+	public Dictionary<String, SkinMemento> 丘丟丛下下丏专丟业() { }
 
 }

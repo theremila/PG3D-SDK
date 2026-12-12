@@ -15,17 +15,17 @@ public sealed class StunWeaponComponent : WeaponComponent
 	[Tooltip("Slowdown speed multiplier. <1 slows, >1 speeds up.")]
 	private float stunCoeff; //Field offset: 0x60
 
-	public float 万丕丘世万丏丛丟丞
+	public float 一下且东丆七丅与专
 	{
 		 get { } //Length: 6
 	}
 
-	public float 上丗三万七丗丕丞丛
+	public float 万丕且丙专且不专丘
 	{
 		 get { } //Length: 6
 	}
 
-	public float 丛丗东且丅七丂万不
+	public float 世七丛丞三专且且世
 	{
 		 get { } //Length: 6
 	}
@@ -38,8 +38,8 @@ public sealed class StunWeaponComponent : WeaponComponent
 
 	public float get_StunTime() { }
 
-	internal void 丗丑七丟丐丝丐业一(Vector3 东三三丗七业东世专) { }
+	internal void 下丏与三下七丆丗丑(Vector3 世与七不业不三与丐) { }
 
-	private void 丛丘东且不且业专且(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑) { }
+	private void 丟丌下丛丏七丙丗丏(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
 
 }

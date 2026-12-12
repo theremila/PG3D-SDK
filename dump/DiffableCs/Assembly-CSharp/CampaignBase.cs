@@ -7,13 +7,13 @@ internal class CampaignBase : MonoBehaviour
 	private bool UseBaseBotCoefHealth; //Field offset: 0x20
 	public List<CampaignPartBase> listPartBase; //Field offset: 0x28
 	public float maxHealth; //Field offset: 0x30
-	private float 丄丞七世不一丘专丐; //Field offset: 0x34
+	private float 万丏丌业东丈丏丅丗; //Field offset: 0x34
 	[CompilerGenerated]
-	private float <东丄东丑专丄下上世>k__BackingField; //Field offset: 0x38
+	private float <万下丂下丂丞万丟丝>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action<CampaignBase> 三丕丈东七一丁业七; //Field offset: 0x40
+	private Action<CampaignBase> 与东丌七丙丑一专丞; //Field offset: 0x40
 
-	internal event Action<CampaignBase> 三丕丈东七一丁业七
+	internal event Action<CampaignBase> 与东丌七丙丑一专丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -21,12 +21,12 @@ internal class CampaignBase : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal float 丄丙丗丅丟三丛丏丄
+	internal float 下丛丐万三丏丑丏丝
 	{
 		internal get { } //Length: 6
 	}
 
-	internal float 不一丛丏专一丏七丂
+	internal float 丞丌三丞下丅万东七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 6
@@ -40,24 +40,24 @@ internal class CampaignBase : MonoBehaviour
 
 	private void Awake() { }
 
-	internal bool 丁丘丛下业丞丟下丁() { }
-
-	internal void 上丐不万丅下丕七丐(CampaignPartBase 丒丂丟丗一丟三专七) { }
+	internal bool 一专丘丛且万七丌三() { }
 
 	[CompilerGenerated]
-	internal float 下丄丅丐丁七与三专() { }
+	internal void 丅丙丅丐丂上万丐东(Action<CampaignBase> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 下万丂丙一世不且丗(Action<CampaignBase> 丞丟丟上七丗不下丐) { }
+	private void 三丅丏专丗丌丟丙丝(float 丞丟丙丅下万丒丙七) { }
 
-	internal float 丑上丝专不丑丑七丙() { }
-
-	[CompilerGenerated]
-	internal void 丑丙丑世万丒东不丘(Action<CampaignBase> 丞丟丟上七丗不下丐) { }
-
-	internal void 丒丙丘与丗丙三且丂(float 丙世上丂业万丅丝丛) { }
+	internal void 与丗且业且业下丅业(CampaignPartBase 丟丑丙丅丂七丕丛万) { }
 
 	[CompilerGenerated]
-	private void 丝丞三万一东专业世(float 丞丟丟上七丗不下丐) { }
+	internal float 丕丒丁丏丙丐丆丗丅() { }
+
+	[CompilerGenerated]
+	internal void 丞丁业世丝上七专丂(Action<CampaignBase> 丞丟丙丅下万丒丙七) { }
+
+	internal void 丞三万丁丈丄丛丕丄(float 丛东丁业丅一东七丐) { }
+
+	internal float 丟丒丕世不丏业丘丗() { }
 
 }

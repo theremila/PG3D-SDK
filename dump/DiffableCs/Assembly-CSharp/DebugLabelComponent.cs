@@ -6,10 +6,10 @@ internal sealed class DebugLabelComponent : MonoBehaviour
 	internal UILabel label; //Field offset: 0x20
 	[SerializeField]
 	internal UIDragScrollView dragScollView; //Field offset: 0x28
-	private Action 丗丏且上七丑丂丒专; //Field offset: 0x30
+	private Action 七丏与七丆丐丞丞下; //Field offset: 0x30
 
 	public DebugLabelComponent() { }
 
-	internal DebugLabelComponent 丙一丈丞上万丑业丝(string 三上上丒东丘丝一丅, UIScrollView 丄丈下丑丕丟丗且丛, Color 下三东上丆三丘丟丈 = null) { }
+	internal DebugLabelComponent 世丅专与且万丌丗七(string 丘业丑丕丕丅丙与不, UIScrollView 丘丁丌丟专丝业丙丒, Color 丘东专丑七丗丌业世 = null) { }
 
 }

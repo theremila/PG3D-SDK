@@ -11,14 +11,14 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany"sv, "class"sv, "StorePromotionInfoUIExpiry"sv, "internal sealed class StorePromotionInfoUIExpiry : StorePromotionInfoUI"sv, ""sv, 3, -1},
     {"PGCompany.StorePromotionInfoUIExpiry"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PGCompany.StorePromotionInfoUIExpiry.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"PGCompany.StorePromotionInfoUIExpiry.<>c"sv, "field"sv, "<>9__3_0"sv, "public static Predicate<丝万专丙丈上丏丞上> <>9__3_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"PGCompany.StorePromotionInfoUIExpiry.<>c"sv, "field"sv, "<>9__3_0"sv, "public static Predicate<丟丕丆丑丞丏世丂万> <>9__3_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.StorePromotionInfoUIExpiry.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.StorePromotionInfoUIExpiry.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.StorePromotionInfoUIExpiry.<>c"sv, "method"sv, "丒业丅丑且丌下七丙"sv, "internal bool 丒业丅丑且丌下七丙(丝万专丙丈上丏丞上 p) { }"sv, ""sv, 15, -1},
+    {"PGCompany.StorePromotionInfoUIExpiry.<>c"sv, "method"sv, "丁丁上丑丐东东不专"sv, "internal bool 丁丁上丑丐东东不专(丟丕丆丑丞丏世丂万 p) { }"sv, ""sv, 15, -1},
     {"PGCompany.StorePromotionInfoUIExpiry"sv, "field"sv, "_timeLabel"sv, "private UILabel _timeLabel; //Field offset: 0xB0"sv, "[SerializeField]"sv, 20, 176},
     {"PGCompany.StorePromotionInfoUIExpiry"sv, "field"sv, "_coefLable"sv, "private UILabel _coefLable; //Field offset: 0xB8"sv, "[SerializeField]"sv, 22, 184},
     {"PGCompany.StorePromotionInfoUIExpiry"sv, "method"sv, "StorePromotionInfoUIExpiry"sv, "public StorePromotionInfoUIExpiry() { }"sv, ""sv, 24, -1},
-    {"PGCompany.StorePromotionInfoUIExpiry"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "protected virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 26, -1},
-    {"PGCompany.StorePromotionInfoUIExpiry"sv, "method"sv, "且与丙与业且专一丟"sv, "private void 且与丙与业且专一丟() { }"sv, ""sv, 28, -1},
+    {"PGCompany.StorePromotionInfoUIExpiry"sv, "method"sv, "一东丛不业丅丐丗丄"sv, "private void 一东丛不业丅丐丗丄() { }"sv, ""sv, 26, -1},
+    {"PGCompany.StorePromotionInfoUIExpiry"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "protected virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 28, -1},
 }};
 }

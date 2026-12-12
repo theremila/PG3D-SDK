@@ -221,7 +221,7 @@ inline constexpr std::array<Declaration, 316> declarations{{
     {"UnityEngine.UIElements.BaseVerticalCollectionView"sv, "property"sv, "virtualizationController"sv, "internal CollectionVirtualizationController virtualizationController"sv, ""sv, 439, -1},
     {"UnityEngine.UIElements.BaseVerticalCollectionView.virtualizationController"sv, "accessor"sv, "get"sv, "internal get { } //Length: 64"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\", \"UnityEngine.HierarchyModule\"})]"sv, 442, -1},
     {"UnityEngine.UIElements.BaseVerticalCollectionView"sv, "property"sv, "virtualizationMethod"sv, "public CollectionVirtualizationMethod virtualizationMethod"sv, "[CreateProperty]"sv, 446, -1},
-    {"UnityEngine.UIElements.BaseVerticalCollectionView.virtualizationMethod"sv, "accessor"sv, "get"sv, "get { } //Length: 258"sv, ""sv, 448, -1},
+    {"UnityEngine.UIElements.BaseVerticalCollectionView.virtualizationMethod"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 448, -1},
     {"UnityEngine.UIElements.BaseVerticalCollectionView.virtualizationMethod"sv, "accessor"sv, "set"sv, "set { } //Length: 156"sv, ""sv, 449, -1},
     {"UnityEngine.UIElements.BaseVerticalCollectionView"sv, "method"sv, "BaseVerticalCollectionView"sv, "private static BaseVerticalCollectionView() { }"sv, ""sv, 452, -1},
     {"UnityEngine.UIElements.BaseVerticalCollectionView"sv, "method"sv, "BaseVerticalCollectionView"sv, "public BaseVerticalCollectionView() { }"sv, ""sv, 454, -1},

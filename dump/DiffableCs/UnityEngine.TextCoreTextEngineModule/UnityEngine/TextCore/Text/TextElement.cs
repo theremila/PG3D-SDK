@@ -26,7 +26,7 @@ public abstract class TextElement
 
 	public uint glyphIndex
 	{
-		 get { } //Length: 3212
+		 get { } //Length: 6
 		 set { } //Length: 4
 	}
 

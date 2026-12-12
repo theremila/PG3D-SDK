@@ -10,7 +10,7 @@ internal sealed class TemplateEventProgressViewComponentAdditionalMainReward : T
 	private List<GameObject> state_CanCollect; //Field offset: 0x68
 	[SerializeField]
 	private List<GameObject> state_Collected; //Field offset: 0x70
-	private 专一丒丁一丘丗专一 丑丄丝三丛丁丐丌上; //Field offset: 0x78
+	private 三七与丘丆丐丞丒丄 七专丆丕专七丑丌下; //Field offset: 0x78
 
 	public TemplateEventProgressViewComponentAdditionalMainReward() { }
 
@@ -18,8 +18,8 @@ internal sealed class TemplateEventProgressViewComponentAdditionalMainReward : T
 
 	public void U_TryGiveMainRewards() { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七一东丅丛丞东不丙 丈丟丌丞丕丛东丛丄) { }
+	private void 丆丁丙下万丛且丟一() { }
 
-	private void 业丕丗世与世专与丞() { }
+	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
 
 }

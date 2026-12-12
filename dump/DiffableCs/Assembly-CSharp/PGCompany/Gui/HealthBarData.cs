@@ -15,7 +15,7 @@ public class HealthBarData
 	[Space(10)]
 	public bool isNeedToUseThroughWall; //Field offset: 0x34
 	public bool isNeedToShowTeammate; //Field offset: 0x35
-	public 下丅丙丂丈上丌下丟 ShowingMaterialType; //Field offset: 0x38
+	public 丟丁专东下丈丕上丈 ShowingMaterialType; //Field offset: 0x38
 
 	public HealthBarData() { }
 

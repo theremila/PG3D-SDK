@@ -12,14 +12,14 @@ public class NewGameBalancePage : MonoBehaviour
 	protected UILabel _okLabel; //Field offset: 0x38
 	[SerializeField]
 	protected float _showTime; //Field offset: 0x40
-	private float 丑东三丈丞东丝丕专; //Field offset: 0x44
+	private float 下丞且专东丐丁丕丙; //Field offset: 0x44
 	[SerializeField]
 	protected UILabel _timeLeftLabel; //Field offset: 0x48
 	[SerializeField]
 	protected GameObject _timeLeftObject; //Field offset: 0x50
 	public bool TimeBlockingEnabled; //Field offset: 0x58
 
-	public override bool 与丒丅丐丝丟不专专
+	public override bool 丄丑三丄丌丐丝丌且
 	{
 		 get { } //Length: 3
 	}
@@ -36,12 +36,12 @@ public class NewGameBalancePage : MonoBehaviour
 
 	protected override void Update() { }
 
-	private void 上丟下丗丁丈丗上丛(bool 东丌上丑东世一一专) { }
+	private void 丏东七丄丟世丐丟三() { }
 
-	private void 下丑丌丐东上丂专三(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丛丅丛丁丏丐丈丟丙(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	protected override void 丑且丕丁业万丑丝丏() { }
+	protected override void 东丌丏丄丐专丕丛丗() { }
 
-	private void 业专丆东丂丄世丁且() { }
+	private void 丝丄三与七专丘东丑(bool 东七七丙世不丙丑丗) { }
 
 }

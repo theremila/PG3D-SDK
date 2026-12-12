@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DailyQuestsBannerController.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
     {""sv, "class"sv, "DailyQuestsBannerController"sv, "internal sealed class DailyQuestsBannerController : BannerWindow"sv, ""sv, 3, -1},
-    {"DailyQuestsBannerController"sv, "field"sv, "丒丘丆丒丟丕万东东"sv, "internal static DailyQuestsBannerController 丒丘丆丒丟丕万东东; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"DailyQuestsBannerController"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A0"sv, ""sv, 6, 416},
+    {"DailyQuestsBannerController"sv, "field"sv, "丑一三丏不丞上丅万"sv, "internal static DailyQuestsBannerController 丑一三丏不丞上丅万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"DailyQuestsBannerController"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0"sv, ""sv, 6, 416},
     {"DailyQuestsBannerController"sv, "field"sv, "blockingFon"sv, "public UISprite blockingFon; //Field offset: 0x1A8"sv, ""sv, 7, 424},
     {"DailyQuestsBannerController"sv, "field"sv, "DailyQuests"sv, "public DailyQuestItem[] DailyQuests; //Field offset: 0x1B0"sv, ""sv, 8, 432},
     {"DailyQuestsBannerController"sv, "field"sv, "inBannerSystem"sv, "public bool inBannerSystem; //Field offset: 0x1B8"sv, ""sv, 9, 440},
@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"DailyQuestsBannerController"sv, "method"sv, "Show"sv, "public void Show() { }"sv, ""sv, 26, -1},
     {"DailyQuestsBannerController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 28, -1},
     {"DailyQuestsBannerController"sv, "method"sv, "UpdateItems"sv, "public void UpdateItems() { }"sv, ""sv, 30, -1},
-    {"DailyQuestsBannerController"sv, "method"sv, "万丏丟丑丗丘上不专"sv, "private void 万丏丟丑丗丘上不专() { }"sv, ""sv, 32, -1},
-    {"DailyQuestsBannerController"sv, "method"sv, "丈且一丐一丅一不业"sv, "private void 丈且一丐一丅一不业(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 34, -1},
+    {"DailyQuestsBannerController"sv, "method"sv, "丂丒丑丗世业丟丒丙"sv, "private void 丂丒丑丗世业丟丒丙() { }"sv, ""sv, 32, -1},
+    {"DailyQuestsBannerController"sv, "method"sv, "丑丙丛丆三专丌专丌"sv, "private void 丑丙丛丆三专丌专丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 34, -1},
 }};
 }

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "WeaponTargetDetectorCompasCone"sv, "internal sealed class WeaponTargetDetectorCompasCone : WeaponTargetDetectorCompass"sv, ""sv, 3, -1},
     {"WeaponTargetDetectorCompasCone"sv, "field"sv, "coneAngle"sv, "private float coneAngle; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"WeaponTargetDetectorCompasCone"sv, "method"sv, "WeaponTargetDetectorCompasCone"sv, "public WeaponTargetDetectorCompasCone() { }"sv, ""sv, 8, -1},
-    {"WeaponTargetDetectorCompasCone"sv, "method"sv, "丄丆专东丙丗专且丙"sv, "internal virtual void 丄丆专东丙丗专且丙(List<Transform> 丒丞一丄丟丒上且丁) { }"sv, ""sv, 10, -1},
+    {"WeaponTargetDetectorCompasCone"sv, "method"sv, "丏丙万丈万丈上下丗"sv, "internal virtual void 丏丙万丈万丈上下丗(List<Transform> 七丙专上丈与丟万丝) { }"sv, ""sv, 10, -1},
 }};
 }

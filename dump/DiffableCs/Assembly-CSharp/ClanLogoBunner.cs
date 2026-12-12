@@ -14,8 +14,8 @@ internal class ClanLogoBunner : PGBehaviour
 	internal float distanceForShow; //Field offset: 0x70
 	[SerializeField]
 	internal bool NeedCalculateDistance; //Field offset: 0x74
-	private UITweener[] 三丌丁不丄业七丙丐; //Field offset: 0x78
-	private Transform 丘丗丘丙业丙丙丛丑; //Field offset: 0x80
+	private UITweener[] 丂三丌丞与丄丟丘丁; //Field offset: 0x78
+	private Transform 七三万丝一丘丕丌专; //Field offset: 0x80
 
 	public ClanLogoBunner() { }
 
@@ -23,6 +23,6 @@ internal class ClanLogoBunner : PGBehaviour
 
 	private void LateUpdate() { }
 
-	internal void 丙一丈丞上万丑业丝(ValueTuple<String, Texture2D> 业不上东丑丁且不丗) { }
+	internal void 世丅专与且万丌丗七(ValueTuple<String, Texture2D> 与丆丅丅业一业丏丆) { }
 
 }

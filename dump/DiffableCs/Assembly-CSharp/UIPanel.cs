@@ -4,58 +4,58 @@
 [ExecuteInEditMode]
 public class UIPanel : UIRect
 {
-	internal enum 上丑一丗且三丆丟东 : int
+	internal sealed class 一七丝丆七丅世丗丕 : MulticastDelegate
+	{
+
+		public 一七丝丆七丅世丗丕(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+
+		public override IAsyncResult BeginInvoke(UIPanel 与丛丆丌与丞丂丗丐, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+
+		public override void Invoke(UIPanel 与丛丆丌与丞丂丗丐) { }
+
+	}
+
+	internal enum 万丛上丏丏丘不丌七 : int
 	{
 		Automatic = 0,
 		StartAt = 1,
 		Explicit = 2,
 	}
 
-	internal sealed class 丌世丗下丂万世丝丒 : MulticastDelegate
+	internal sealed class 丒丂丈专丕丂三三丑 : MulticastDelegate
 	{
 
-		public 丌世丗下丂万世丝丒(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 丒丂丈专丕丂三三丑(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(UIPanel 三丄上丁丛七丝丄丛, AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
-
-		public override void Invoke(UIPanel 三丄上丁丛七丝丄丛) { }
-
-	}
-
-	internal sealed class 丐丕且丅与丌下三丝 : MulticastDelegate
-	{
-
-		public 丐丕且丅与丌下三丝(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
-
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
-
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
 		public override void Invoke() { }
 
 	}
 
-	internal sealed class 东且丆丈业丞丄丈一 : MulticastDelegate
+	internal sealed class 专丏丆丈丐业丙丌丐 : MulticastDelegate
 	{
 
-		public 东且丆丈业丞丄丈一(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 专丏丆丈丐业丙丌丐(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
 		public override void Invoke() { }
 
 	}
 
 	public static List<UIPanel> list; //Field offset: 0x0
-	private static Single[] 万丞丕东不不丗丅丙; //Field offset: 0x8
-	private static Vector3[] 丅业东世丞丒下上不; //Field offset: 0x10
-	private static int 丈丒丛且丅丐丗专丂; //Field offset: 0x18
-	public 丐丕且丅与丌下三丝 onGeometryUpdated; //Field offset: 0x98
-	public 东且丆丈业丞丄丈一 onRenderQueueUpdated; //Field offset: 0xA0
+	private static Single[] 丑东丟专丐丄一下七; //Field offset: 0x8
+	private static Vector3[] 丅三东丌丂丟一世丛; //Field offset: 0x10
+	private static int 丘七一与丒丑上一专; //Field offset: 0x18
+	public 丒丂丈专丕丂三三丑 onGeometryUpdated; //Field offset: 0x98
+	public 专丏丆丈丐业丙丌丐 onRenderQueueUpdated; //Field offset: 0xA0
 	public bool showInPanelTool; //Field offset: 0xA8
 	public bool generateNormals; //Field offset: 0xA9
 	public bool widgetsAreStatic; //Field offset: 0xAA
@@ -63,13 +63,13 @@ public class UIPanel : UIRect
 	public bool alwaysOnScreen; //Field offset: 0xAC
 	public bool anchorOffset; //Field offset: 0xAD
 	public bool softBorderPadding; //Field offset: 0xAE
-	public 上丑一丗且三丆丟东 renderQueue; //Field offset: 0xB0
+	public 万丛上丏丏丘不丌七 renderQueue; //Field offset: 0xB0
 	public int startingRenderQueue; //Field offset: 0xB4
 	public List<UIWidget> widgets; //Field offset: 0xB8
 	public List<UIDrawCall> drawCalls; //Field offset: 0xC0
 	public Matrix4x4 worldToLocal; //Field offset: 0xC8
 	public Vector4 drawCallClipRange; //Field offset: 0x108
-	public 丌世丗下丂万世丝丒 onClipMove; //Field offset: 0x118
+	public 一七丝丆七丅世丗丕 onClipMove; //Field offset: 0x118
 	[HideInInspector]
 	[SerializeField]
 	private Texture2D mClipTexture; //Field offset: 0x120
@@ -78,7 +78,7 @@ public class UIPanel : UIRect
 	private float mAlpha; //Field offset: 0x128
 	[HideInInspector]
 	[SerializeField]
-	private 丘丗丙丟丘东丅丐丝 mClipping; //Field offset: 0x12C
+	private 丙丆丙且东专丁且丈 mClipping; //Field offset: 0x12C
 	[HideInInspector]
 	[SerializeField]
 	private Vector4 mClipRange; //Field offset: 0x130
@@ -91,184 +91,184 @@ public class UIPanel : UIRect
 	[HideInInspector]
 	[SerializeField]
 	private int mSortingOrder; //Field offset: 0x14C
-	private bool 丂丐丌与丘丞丐丌丌; //Field offset: 0x150
-	private bool 与专丏丘且专丘上一; //Field offset: 0x151
+	private bool 东丕丝丌世丆丙丄丈; //Field offset: 0x150
+	private bool 丈丟丟丞且丝世丘丅; //Field offset: 0x151
 	[SerializeField]
 	private Vector2 mClipOffset; //Field offset: 0x154
-	private int 下丏专与丞三丛丆与; //Field offset: 0x15C
-	private int 丁七丙丈丐丄丗丁丑; //Field offset: 0x160
-	private int 三与丑丘丁丂业丙三; //Field offset: 0x164
-	private Vector2 丈丄专三丝丌丄丅丗; //Field offset: 0x168
-	private Vector2 三三七丘丌丆专丞专; //Field offset: 0x170
-	private bool 一万丆与丗万且丕且; //Field offset: 0x178
-	private bool 上下丟丘丅丐丑丕七; //Field offset: 0x179
-	private bool 与业东丒丁丕三三丟; //Field offset: 0x17A
-	private UIPanel 丏与丞丕七丒丘不丁; //Field offset: 0x180
-	internal Vector2 丘七上下丏丞业东丆; //Field offset: 0x188
-	private UIScrollView 丞且且丑下专万丘丆; //Field offset: 0x190
-	private 丏丏七丘与丑丕丐东 丈下上丌丆丝世上世; //Field offset: 0x198
-	private bool 上丌丐丘世丗丝丗丙; //Field offset: 0x1A0
+	private int 丌丁丞万下丟丘丞丙; //Field offset: 0x15C
+	private int 下丟七丒丏丐东业丌; //Field offset: 0x160
+	private int 丕丐丁丟丁且丟丛丗; //Field offset: 0x164
+	private Vector2 丝下东与世丁丂丗丑; //Field offset: 0x168
+	private Vector2 一丟下与丟丏不丏一; //Field offset: 0x170
+	private bool 东一丌丅一业丛丐上; //Field offset: 0x178
+	private bool 丛丅丕七不上丑与且; //Field offset: 0x179
+	private bool 丞专与丂丙丈丈丗丙; //Field offset: 0x17A
+	private UIPanel 丒丐丞丟下丆丞东丘; //Field offset: 0x180
+	internal Vector2 七东丈丐上三与丕丒; //Field offset: 0x188
+	private UIScrollView 与一世下丕专丁丅下; //Field offset: 0x190
+	private 丟且七丄一丄丙丅丕 丝丗不且丏万丄丘一; //Field offset: 0x198
+	private bool 丟三丈丝七三丌万丙; //Field offset: 0x1A0
 
-	[Obsolete("Use 'finalClipRegion' or 'baseClipRegion' instead")]
-	public Vector4 丁丑不丆不专丐三丂
+	public virtual Vector3[] 丁丗一丗业丅且专丟
 	{
-		 get { } //Length: 14
-		 set { } //Length: 30
+		 get { } //Length: 1501
 	}
 
-	public float 丂丈丛世丒丟丐一不
-	{
-		 get { } //Length: 103
-	}
-
-	public int 丄世一丏世与丟丝丑
-	{
-		 get { } //Length: 7
-		 set { } //Length: 208
-	}
-
-	public Texture2D 丆丒丙不丈业丙丏七
-	{
-		 get { } //Length: 8
-		 set { } //Length: 133
-	}
-
-	public bool 丆业丁三七世七东丞
-	{
-		 get { } //Length: 23
-	}
-
-	public Vector3 万上万丁丝丙丁一且
-	{
-		 get { } //Length: 725
-	}
-
-	public 丘丗丙丟丘东丅丐丝 丈丄三丕丒丒东丗业
-	{
-		 get { } //Length: 7
-		 set { } //Length: 32
-	}
-
-	public int 下丁三丏丑与七一专
-	{
-		 get { } //Length: 138
-	}
-
-	public virtual bool 丐七万丁丝世丏且丌
-	{
-		 get { } //Length: 11
-	}
-
-	public bool 丐与不丏丗专七丛且
+	public bool 丅丛丌丄七且丆丈上
 	{
 		 get { } //Length: 137
 	}
 
-	public Vector4 丐丕丙且专丑丕三丈
+	public static int 丆丆丌丅丆丅丄丘下
+	{
+		 get { } //Length: 252
+	}
+
+	public Vector3 万丙三万丈丈丂上东
+	{
+		 get { } //Length: 725
+	}
+
+	public Vector4 丈丈丐丈专不丐七丂
 	{
 		 get { } //Length: 212
 	}
 
-	[Obsolete("Use 'hasClipping' or 'hasCumulativeClipping' instead")]
-	public bool 丒丂世东万与一丞丟
-	{
-		 get { } //Length: 7
-	}
-
-	public int 丒且业丆丕丈丟丂丈
+	public int 三丑丘丒丂丟丄东上
 	{
 		 get { } //Length: 7
 		 set { } //Length: 22
 	}
 
-	public bool 丒丛不丏丄丒下丒丘
-	{
-		 get { } //Length: 8
-	}
-
-	public UIPanel 专专丏丗东东上不丁
-	{
-		 get { } //Length: 8
-	}
-
-	public virtual Vector3[] 且下丈不丘世丄专东
-	{
-		 get { } //Length: 1501
-	}
-
-	public float 丘丒下丛丒丂丅丄丐
-	{
-		 get { } //Length: 99
-	}
-
-	public Vector2 丘丛丏一丑丏丌丘东
+	public Vector2 丏专丙且丙丝万丑不
 	{
 		 get { } //Length: 25
 		 set { } //Length: 77
 	}
 
-	public static int 丙丈丁丄丆丏丟丐丁
+	public bool 丐丞一丄一业业丒上
 	{
-		 get { } //Length: 252
+		 get { } //Length: 23
 	}
 
-	public virtual Vector3[] 业上丒且且专丟丏下
-	{
-		 get { } //Length: 693
-	}
-
-	public Vector2 业丝丏丛丕丝专丝上
+	public Vector2 丒一下不丈专丂丏丙
 	{
 		 get { } //Length: 25
 		 set { } //Length: 183
 	}
 
-	public virtual float 丝上丏一与丘丅丞丈
+	public bool 专丞丟业业业丟业上
+	{
+		 get { } //Length: 8
+	}
+
+	public float 丗丅不丝万丝丂丁上
+	{
+		 get { } //Length: 99
+	}
+
+	public int 丗与东七丂丂不世万
+	{
+		 get { } //Length: 7
+		 set { } //Length: 208
+	}
+
+	public virtual float 丗丑丝丛不丄业丁万
 	{
 		 get { } //Length: 9
 		 set { } //Length: 249
 	}
 
-	public Vector4 丝丙丂不一丏七丆丌
+	public 丙丆丙且东专丁且丈 丗丝丗丕七丘丝丕丅
+	{
+		 get { } //Length: 7
+		 set { } //Length: 32
+	}
+
+	public virtual bool 丕丆且万丟丕东丆丅
+	{
+		 get { } //Length: 11
+	}
+
+	public Vector4 丕丙丑丅丄东丝丙下
 	{
 		 get { } //Length: 14
 		 set { } //Length: 307
 	}
 
-	public bool 丟丝一一业且丛丗世
+	public int 丘三丂七丘万东丒三
+	{
+		 get { } //Length: 138
+	}
+
+	public Texture2D 丙丌三丙下丄丑丒业
+	{
+		 get { } //Length: 8
+		 set { } //Length: 133
+	}
+
+	public bool 丙丕下丏专与不不丌
 	{
 		 get { } //Length: 141
+	}
+
+	[Obsolete("Use 'hasClipping' or 'hasCumulativeClipping' instead")]
+	public bool 业专丙丘专丌丝丏三
+	{
+		 get { } //Length: 7
+	}
+
+	public UIPanel 东丏丌丒专不丆下丒
+	{
+		 get { } //Length: 8
+	}
+
+	[Obsolete("Use 'finalClipRegion' or 'baseClipRegion' instead")]
+	public Vector4 东丏丟三丘专丁丘丙
+	{
+		 get { } //Length: 14
+		 set { } //Length: 30
+	}
+
+	public virtual Vector3[] 丞丏丐丘不丁丌丏丘
+	{
+		 get { } //Length: 693
+	}
+
+	public float 丟且丗与丙丛七丗万
+	{
+		 get { } //Length: 103
 	}
 
 	private static UIPanel() { }
 
 	public UIPanel() { }
 
-	public void AddWidget(UIWidget 三丝丏万丒丆丙丟丙) { }
+	public void AddWidget(UIWidget 丘丒业丂丙丆丒丂丝) { }
 
-	public bool Affects(UIWidget 三丝丏万丒丆丙丟丙) { }
+	public bool Affects(UIWidget 丘丒业丂丙丆丒丂丝) { }
 
 	protected virtual void Awake() { }
 
-	public override Vector3 CalculateConstrainOffset(Vector2 丘世丁丑丁世东三丌, Vector2 丄与丄丅丕世丝丆七) { }
+	public override Vector3 CalculateConstrainOffset(Vector2 万上丁丕丆丟不三丙, Vector2 丛丆丗专丗一世丙专) { }
 
-	public virtual float CalculateFinalAlpha(int 东且丟业上不丕且上) { }
+	public virtual float CalculateFinalAlpha(int 丞丟丌三上三一丏且) { }
 
-	public static int CompareFunc(UIPanel 丛一丑三一下丌世与, UIPanel 丆丅专一丑世丕丞丟) { }
+	public static int CompareFunc(UIPanel 专丈且七世丐不三丕, UIPanel 丂业上丁七丆丐七且) { }
 
-	public bool ConstrainTargetToBounds(Transform 下丑丞丛丛丏世丐丆, bool 不丒世三丟三丞专丐) { }
+	public bool ConstrainTargetToBounds(Transform 上世业且丁丝且丆丘, bool 丟三丘且丅专东丒丙) { }
 
-	public bool ConstrainTargetToBounds(Transform 下丑丞丛丛丏世丐丆, ref Bounds 上丞世且下丞丆与与, bool 不丒世三丟三丞专丐) { }
+	public bool ConstrainTargetToBounds(Transform 上世业且丁丝且丆丘, ref Bounds 不专七与丘世上下丙, bool 丟三丘且丅专东丒丙) { }
 
-	public bool FillDrawCall(UIDrawCall 丆东不丁丁丐丈上丕) { }
+	public bool FillDrawCall(UIDrawCall 一丁丁三七丙丏丂丗) { }
 
-	public static UIPanel Find(Transform 丛丝丄丒丝丘丗丟丝, bool 专世丝七丂丆且丞丗, int 丂丐丆上丐丙丒丞丂) { }
+	public static UIPanel Find(Transform 丝丏丗丛专不丅丗丘, bool 丄丟丑丐东不丈丝上, int 丒丑万一专丁丑丐丐) { }
 
-	public static UIPanel Find(Transform 丛丝丄丒丝丘丗丟丝, bool 专世丝七丂丆且丞丗) { }
+	public static UIPanel Find(Transform 丝丏丗丛专不丅丗丘, bool 丄丟丑丐东不丈丝上) { }
 
-	public static UIPanel Find(Transform 丛丝丄丒丝丘丗丟丝) { }
+	public static UIPanel Find(Transform 丝丏丗丛专不丅丗丘) { }
 
-	public UIDrawCall FindDrawCall(UIWidget 三丝丏万丒丆丙丟丙) { }
+	public UIDrawCall FindDrawCall(UIWidget 丘丒业丂丙丆丒丂丝) { }
 
 	public virtual float get_alpha() { }
 
@@ -280,7 +280,7 @@ public class UIPanel : UIRect
 
 	public Vector2 get_clipOffset() { }
 
-	public 丘丗丙丟丘东丅丐丝 get_clipping() { }
+	public 丙丆丙且东专丁且丈 get_clipping() { }
 
 	public Vector4 get_clipRange() { }
 
@@ -318,19 +318,19 @@ public class UIPanel : UIRect
 
 	public virtual Vector3[] get_worldCorners() { }
 
-	public virtual Vector3[] GetSides(Transform 万业丆万世七丅一一) { }
+	public virtual Vector3[] GetSides(Transform 下丕丙专丕丅且丅丝) { }
 
 	public Vector2 GetViewSize() { }
 
 	public Vector2 GetWindowSize() { }
 
-	public virtual void Invalidate(bool 业丈三三丁丄三世丞) { }
+	public virtual void Invalidate(bool 丝与且万东丄丛丗专) { }
 
-	public bool IsVisible(Vector3 丛一丑三一下丌世与, Vector3 丆丅专一丑世丕丞丟, Vector3 且丗丌东丕东丏三丙, Vector3 丈上丙业丅丈丏丑业) { }
+	public bool IsVisible(Vector3 专丈且七世丐不三丕, Vector3 丂业上丁七丆丐七且, Vector3 不丆上东丆东丘丆丒, Vector3 世七七丄丆丌丈丂上) { }
 
-	public bool IsVisible(Vector3 丘丒一东与世不丌与) { }
+	public bool IsVisible(Vector3 东丁不丄丆业丟丌丂) { }
 
-	public bool IsVisible(UIWidget 三丝丏万丒丆丙丟丙) { }
+	public bool IsVisible(UIWidget 丘丒业丂丙丆丒丂丝) { }
 
 	private void LateUpdate() { }
 
@@ -350,53 +350,53 @@ public class UIPanel : UIRect
 
 	public static void RefreshAllPanels() { }
 
-	public void RemoveWidget(UIWidget 三丝丏万丒丆丙丟丙) { }
+	public void RemoveWidget(UIWidget 丘丒业丂丙丆丒丂丝) { }
 
-	public virtual void set_alpha(float 丞丟丟上七丗不下丐) { }
+	public virtual void set_alpha(float 丞丟丙丅下万丒丙七) { }
 
-	public void set_baseClipRegion(Vector4 丞丟丟上七丗不下丐) { }
+	public void set_baseClipRegion(Vector4 丞丟丙丅下万丒丙七) { }
 
-	public void set_clipOffset(Vector2 丞丟丟上七丗不下丐) { }
+	public void set_clipOffset(Vector2 丞丟丙丅下万丒丙七) { }
 
-	public void set_clipping(丘丗丙丟丘东丅丐丝 丞丟丟上七丗不下丐) { }
+	public void set_clipping(丙丆丙且东专丁且丈 丞丟丙丅下万丒丙七) { }
 
-	public void set_clipRange(Vector4 丞丟丟上七丗不下丐) { }
+	public void set_clipRange(Vector4 丞丟丙丅下万丒丙七) { }
 
-	public void set_clipSoftness(Vector2 丞丟丟上七丗不下丐) { }
+	public void set_clipSoftness(Vector2 丞丟丙丅下万丒丙七) { }
 
-	public void set_clipTexture(Texture2D 丞丟丟上七丗不下丐) { }
+	public void set_clipTexture(Texture2D 丞丟丙丅下万丒丙七) { }
 
-	public void set_depth(int 丞丟丟上七丗不下丐) { }
+	public void set_depth(int 丞丟丙丅下万丒丙七) { }
 
-	public void set_sortingOrder(int 丞丟丟上七丗不下丐) { }
+	public void set_sortingOrder(int 丞丟丙丅下万丒丙七) { }
 
 	[ContextMenu("Set Dirty")]
 	public void SetDirty() { }
 
-	public virtual void SetRect(float 丈丞丗丞丞丂世丆丒, float 丅三丟丌不丙丙丆世, float 丘丒下丛丒丂丅丄丐, float 丂丈丛世丒丟丐一不) { }
+	public virtual void SetRect(float 丛丟丆丅丆丞丟丗丁, float 世下业丈东丟万丝丂, float 丗丅不丝万丝丂丁上, float 丟且丗与丙丛七丗万) { }
 
 	public void SortWidgets() { }
 
-	private void 七丝专且丕丈丏业丂() { }
+	private void 丁且世丙丈丕万与三() { }
 
-	private void 上东丝七且丝丆三丗() { }
+	private void 丂丑丟丙丞专一丏丒() { }
 
-	private void 下三且下一丑专丝专() { }
+	protected virtual void 丅丞丒万丛业丟专专() { }
 
-	private void 与不丆丌万专丌上专() { }
+	private void 丆东丛七一丞丟一丝() { }
 
-	protected virtual void 与且下丐丏且丗丛一() { }
+	private void 万丑丐丂世不丐专丐() { }
 
-	protected virtual void 世丛七丙世专丅丝一() { }
+	private void 丈丒丙专丐一丞丒与() { }
 
-	private void 东丛丞丟丙丐丙东世() { }
+	protected virtual void 下东三丏与专万且丟() { }
 
-	protected virtual void 丝丂一世丛三丘丏万() { }
+	protected virtual void 丌丑丒丑丗丗万丘丏() { }
 
-	private void 丞万丞不丝万丞上丑() { }
+	private void 丛专丕上世丛丙丝三() { }
 
-	private void 丟丈丘丏丑丘丅丕与() { }
+	private void 丞丗丂丆丆丐丗丏丂() { }
 
-	private void 丟丐丕丒上与丞下丒() { }
+	private void 丟丄丏丅丛丌丒七丈() { }
 
 }

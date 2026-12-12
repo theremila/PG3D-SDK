@@ -3,7 +3,7 @@ namespace PGCompany.AuthorizationScene.SteamNewGame;
 internal class SteamNewGameWindows : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌万七丅丞专不丌丗 : IEnumerator<Nullable`1<Boolean>>, IEnumerator, IDisposable
+	private sealed class 丌丙丞东东丆丐且丆 : IEnumerator<Nullable`1<Boolean>>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private Nullable<Boolean> <>2__current; //Field offset: 0x14
@@ -22,7 +22,7 @@ internal class SteamNewGameWindows : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌万七丅丞专不丌丗(int <>1__state) { }
+		public 丌丙丞东东丆丐且丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,15 +40,15 @@ internal class SteamNewGameWindows : MonoBehaviour
 
 	}
 
-	private static string 不不丟丟丈一上丁丐; //Field offset: 0x0
+	private static string 东专业世丗业不丘世; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _windowStart; //Field offset: 0x20
 	[Header("CubicId")]
 	[SerializeField]
 	private GameObject cubicIdDisabledLoginButton; //Field offset: 0x28
-	private bool 东丗七七丝丑丆三且; //Field offset: 0x30
-	private Nullable<Boolean> 丏丗丁丕一丝上丒丕; //Field offset: 0x31
-	private IDisposable 丒丑丙与丁专东丐丐; //Field offset: 0x38
+	private bool 专世丕上七与万不丞; //Field offset: 0x30
+	private Nullable<Boolean> 丅丁业一万一上丝丝; //Field offset: 0x31
+	private IDisposable 丝下丞丙下下与丙业; //Field offset: 0x38
 
 	public SteamNewGameWindows() { }
 
@@ -60,27 +60,27 @@ internal class SteamNewGameWindows : MonoBehaviour
 
 	public void U_Transfer() { }
 
-	[IteratorStateMachine(typeof(丌万七丅丞专不丌丗))]
-	internal IEnumerator<Nullable`1<Boolean>> 七一丞丘丒下丂丙丛() { }
+	private void 一丛世丏丙丟上丂丗(bool 丛丁丐丈不下丑丈丈) { }
 
-	private void 丄一下丙丆丂专丛丕() { }
+	private void 七专丕丝丅下一丟丆() { }
 
-	private void 丄上上丘丈丈丄三业() { }
+	internal static bool 丐丁七且丛丅丁丒丄(string 丙丁丆专丘丆与丌上) { }
 
-	private void 丅上丑丞丛丛丟丂丛() { }
+	[IteratorStateMachine(typeof(丌丙丞东东丆丐且丆))]
+	internal IEnumerator<Nullable`1<Boolean>> 专与丁专丗丌丅丈东() { }
 
-	private void 万丂一业不丙万丅业(bool 丐丈丗丗丟丟三丅丌) { }
+	private void 且业丗且丘业丗丈七() { }
 
-	internal static bool 下丂丄丝专丆三丅丆(string 丞丘下三丗且七丄丏) { }
+	private void 世下丛且不丄丘专世() { }
 
-	private void 丐丏丄世丕一丏下下() { }
+	private void 世丏丒三三与业下丟() { }
 
-	internal static void 丒丝丈丙三一丟丁丐() { }
+	private void 世丑一丌世丟丗丛不() { }
 
-	private void 丕业上丝不丕业丆业() { }
+	internal static void 世丝七丙丄专丛丘一() { }
 
-	private void 丙丈丗丄丕丐丁丄丗() { }
+	internal void 业丏丅七丟一丅世丝() { }
 
-	internal void 东丈世丐丐万下丑丞() { }
+	private void 丞丂丁丆不丝丛丏一() { }
 
 }

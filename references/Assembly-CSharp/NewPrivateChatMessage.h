@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NewPrivateChatMessage.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "NewPrivateChatMessage"sv, "public class NewPrivateChatMessage : MonoBehaviour"sv, ""sv, 3, -1},
-    {"NewPrivateChatMessage"sv, "field"sv, "丂世丘丁丈丕上三丏"sv, "private GameObject 丂世丘丁丈丕上三丏; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"NewPrivateChatMessage"sv, "field"sv, "下丘丁世与丘丝世专"sv, "private GameObject 下丘丁世与丘丝世专; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"NewPrivateChatMessage"sv, "method"sv, "NewPrivateChatMessage"sv, "public NewPrivateChatMessage() { }"sv, ""sv, 7, -1},
     {"NewPrivateChatMessage"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 9, -1},
     {"NewPrivateChatMessage"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},
-    {"NewPrivateChatMessage"sv, "method"sv, "丏丗业丗丆丑丈万丘"sv, "private void 丏丗业丗丆丑丈万丘() { }"sv, ""sv, 13, -1},
+    {"NewPrivateChatMessage"sv, "method"sv, "一丆与丄一业上丟上"sv, "private void 一丆与丄一业上丟上() { }"sv, ""sv, 13, -1},
 }};
 }

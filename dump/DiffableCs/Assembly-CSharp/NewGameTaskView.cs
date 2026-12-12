@@ -16,7 +16,7 @@ internal sealed class NewGameTaskView : PGBehaviour
 	private List<GameObject> devUI; //Field offset: 0x78
 	[SerializeField]
 	private GameObject button_GetReward; //Field offset: 0x80
-	private 丂丟丟一七丄丌且丘 丝不丌业东三且丏丕; //Field offset: 0x88
+	private 丄丌丈丄丘与业丕丄 丒丙丁世丈一不世专; //Field offset: 0x88
 
 	public NewGameTaskView() { }
 
@@ -28,8 +28,8 @@ internal sealed class NewGameTaskView : PGBehaviour
 
 	public void U_GiveReward() { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
+	internal void 丒丁万丄与丕一专丆() { }
 
-	internal void 丙一丈丞上万丑业丝(丂丟丟一七丄丌且丘 一专丂丏丝丞与不丐) { }
+	internal void 世丅专与且万丌丗七(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐) { }
 
 }

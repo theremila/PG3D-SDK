@@ -12,12 +12,12 @@ internal sealed class TemplateEventViewComonentTaskList : TemplateEventViewComon
 
 		public <>c() { }
 
-		internal bool 丅丆丈丂丞丝丄丝三(TemplateEventTaskView x) { }
+		internal bool 下丞丄丌丏丝丗且丟(TemplateEventTaskView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上世丐专丐专七万丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丟万不万丒丅丏上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class TemplateEventViewComonentTaskList : TemplateEventViewComon
 		}
 
 		[DebuggerHidden]
-		public 上世丐专丐专七万丛(int <>1__state) { }
+		public 丌丟万不万丒丅丏上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,9 +58,9 @@ internal sealed class TemplateEventViewComonentTaskList : TemplateEventViewComon
 	private TemplateEventTaskListView taskListView; //Field offset: 0x70
 	[SerializeField]
 	private TemplateEventTaskGroupListView taskGroupListView; //Field offset: 0x78
-	private Coroutine 业且丒丏丈丙丕七丗; //Field offset: 0x80
+	private Coroutine 三丞世丙丆东东一丂; //Field offset: 0x80
 
-	internal List<TemplateEventTaskView> 丒丕不丁丘专专丁万
+	internal List<TemplateEventTaskView> 丌东丅丝业丕丅丏丏
 	{
 		internal get { } //Length: 197
 	}
@@ -71,13 +71,13 @@ internal sealed class TemplateEventViewComonentTaskList : TemplateEventViewComon
 
 	protected virtual void OnEnable() { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
+	internal virtual void 丒丁万丄与丕一专丆() { }
 
-	private void 丏丈丘一世不丆与三(丛万丏东丑丒丏专丘 下万丝丛业丁一丕丁) { }
+	internal List<TemplateEventTaskView> 专丞丅不上丂丏丕上() { }
 
-	[IteratorStateMachine(typeof(上世丐专丐专七万丛))]
-	private IEnumerator 丘丂丝丌丌丂丅万丕() { }
+	[IteratorStateMachine(typeof(丌丟万不万丒丅丏上))]
+	private IEnumerator 丕丂丛七不丅七专丆() { }
 
-	internal List<TemplateEventTaskView> 东世丁下三丕下不三() { }
+	private void 世丙丂丒丌世丌丝丙(三下丒丞丗丛丒下丘 上业三三专丝世业世) { }
 
 }

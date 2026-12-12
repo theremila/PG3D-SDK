@@ -2,16 +2,16 @@
 
 public sealed class SettingsToggleButtons : MonoBehaviour
 {
-	private bool 丘下万丑世与万业专; //Field offset: 0x20
+	private bool 丏丘丑万丒丄且东丛; //Field offset: 0x20
 	[SerializeField]
 	private UIToggle _toggleVal; //Field offset: 0x28
 	public UIButton offButton; //Field offset: 0x30
 	public UIButton onButton; //Field offset: 0x38
 	public UIButton switchToggleButton; //Field offset: 0x40
 	[CompilerGenerated]
-	private EventHandler<丏一下丙三专东上上> 丁丝丟下丐丅丐上丕; //Field offset: 0x48
+	private EventHandler<丏不丒丒丕业丝业丟> 丑丌七丅丝上万下东; //Field offset: 0x48
 
-	public event EventHandler<丏一下丙三专东上上> 丁丝丟下丐丅丐上丕
+	public event EventHandler<丏不丒丒丕业丝业丟> 丑丌七丅丝上万下东
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -19,12 +19,12 @@ public sealed class SettingsToggleButtons : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	private UIToggle 丐世三东丕丄七丂丟
+	private UIToggle 丅专业丛上上丆下丞
 	{
 		private get { } //Length: 382
 	}
 
-	public bool 丝东一丆丞丅万专丅
+	public bool 丏业世丒不丛万丈三
 	{
 		 get { } //Length: 147
 		 set { } //Length: 540
@@ -33,30 +33,30 @@ public sealed class SettingsToggleButtons : MonoBehaviour
 	public SettingsToggleButtons() { }
 
 	[CompilerGenerated]
-	public void add_Clicked(EventHandler<丏一下丙三专东上上> 丞丟丟上七丗不下丐) { }
+	public void add_Clicked(EventHandler<丏不丒丒丕业丝业丟> 丞丟丙丅下万丒丙七) { }
 
 	public bool get_IsChecked() { }
 
 	[CompilerGenerated]
-	public void remove_Clicked(EventHandler<丏一下丙三专东上上> 丞丟丟上七丗不下丐) { }
+	public void remove_Clicked(EventHandler<丏不丒丒丕业丝业丟> 丞丟丙丅下万丒丙七) { }
 
-	public void set_IsChecked(bool 丞丟丟上七丗不下丐) { }
+	public void set_IsChecked(bool 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
-	[CompilerGenerated]
-	private void 丁丁丆丏万丛丑且丈(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 丆丌不丗丙丆且且业(bool 丗三丛丄与丁丆丗丆) { }
+
+	private void 万丂丗丆丝与丐三三() { }
 
 	[CompilerGenerated]
-	private void 丄不专丄丘丌万丈丝(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丑业东丄丒丙丐丁丄(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丈丅丕丘丄专与且不() { }
-
-	internal void 丑丆一与丏东业丏一(bool 丄丌万一专丁丆丕丄) { }
+	private UIToggle 世丑丄且丆丅专丗三() { }
 
 	[CompilerGenerated]
-	private void 丗丂丄丈丈丆丐丒丘(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 业丆专丝丕丝丞上丝(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private UIToggle 世丏丁丛丆上丈上丁() { }
+	[CompilerGenerated]
+	private void 丟丈下一丈丝与专丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 }

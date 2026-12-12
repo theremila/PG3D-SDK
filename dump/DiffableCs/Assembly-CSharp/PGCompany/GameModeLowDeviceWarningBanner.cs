@@ -2,15 +2,8 @@ namespace PGCompany;
 
 internal class GameModeLowDeviceWarningBanner : BannerWindow
 {
-	public enum 丒丛丗不丛丞万与业 : int
-	{
-		None = 0,
-		Warning = 1,
-		Block = 2,
-	}
-
 	[CompilerGenerated]
-	private sealed class 丝三丑丑丄丛丕丗丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丛东丆东丈丐丗下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -30,7 +23,7 @@ internal class GameModeLowDeviceWarningBanner : BannerWindow
 		}
 
 		[DebuggerHidden]
-		public 丝三丑丑丄丛丕丗丘(int <>1__state) { }
+		public 上丛东丆东丈丐丗下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -48,10 +41,17 @@ internal class GameModeLowDeviceWarningBanner : BannerWindow
 
 	}
 
-	internal static HashSet<String> 世一丁丅丑丁丌丂丘; //Field offset: 0x0
-	internal static HashSet<String> 丌下丆一丘专丌七丗; //Field offset: 0x8
-	internal static bool 万丑业丟丏丆丞一丞; //Field offset: 0x10
-	internal static bool 不丌丁丝世丘丆东业; //Field offset: 0x11
+	public enum 丏丝丙不丄与下丞专 : int
+	{
+		None = 0,
+		Warning = 1,
+		Block = 2,
+	}
+
+	internal static HashSet<String> 丌世丙上丑丏丈且与; //Field offset: 0x0
+	internal static HashSet<String> 丅丂丕上丆不一一丛; //Field offset: 0x8
+	internal static bool 丆丅丛丂下丕丑与丂; //Field offset: 0x10
+	internal static bool 丂丌下丞丘下丏丛丄; //Field offset: 0x11
 	[SerializeField]
 	private UILabel _messageLabel; //Field offset: 0x1A0
 	[SerializeField]
@@ -66,10 +66,10 @@ internal class GameModeLowDeviceWarningBanner : BannerWindow
 	private GameObject _buttonOkBlockType; //Field offset: 0x1C8
 	[SerializeField]
 	private GameObject _buttonContinueWarningType; //Field offset: 0x1D0
-	private IDisposable 丛专业丁不万丝三丞; //Field offset: 0x1D8
-	private TaskCompletionSource<Boolean> 丛丗丕丞丞丘丈丕与; //Field offset: 0x1E0
+	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x1D8
+	private TaskCompletionSource<Boolean> 丝丏专丟丐专丗一东; //Field offset: 0x1E0
 
-	internal Task 丗丒丄一上世丐东世
+	internal Task 丒七三丒丂世专丄世
 	{
 		internal get { } //Length: 64
 	}
@@ -86,27 +86,27 @@ internal class GameModeLowDeviceWarningBanner : BannerWindow
 
 	public void U_JustClose() { }
 
-	private void 七一万丆专世专丛丝() { }
+	[IteratorStateMachine(typeof(上丛东丆东丈丐丗下))]
+	internal static IEnumerator 丁下东且七下丛丞丆(Task 丆丂丄东丅丏丁丝丞, Action 七丏与七丆丐丞丞下) { }
 
-	internal static ValueTuple<Boolean, 丒丛丗不丛丞万与业> 七业丅丏丄丁三且东(业与东丞七丛万且丝 与下丝专丒上丅业丙, SceneInfo 三一丒丌丐万下与业, bool 万下丈丐丆万东万业) { }
+	internal Task 七丅丕丁东业一丏丈() { }
 
-	private static void 丈丂一丕业丗丆世世() { }
+	internal static ValueTuple<Boolean, 丏丝丙不丄与下丞专> 丅万丘万丐丟丁丐下(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, SceneInfo 丂上丂丑丝丂丛上丅, bool 丗丌专丗丒丆一上丙) { }
 
-	private static bool 上丐丒专专丈丗丗一(业与东丞七丛万且丝 与下丝专丒上丅业丙, SceneInfo 三一丒丌丐万下与业, bool 万下丈丐丆万东万业) { }
+	private static void 万丒丗丂丌丘丒东丞() { }
 
-	[IteratorStateMachine(typeof(丝三丑丑丄丛丕丗丘))]
-	internal static IEnumerator 下丁丟丟丐丁丙丂且(Task 三丛与世业上丅丂丂, Action 丗丏且上七丑丂丒专) { }
+	private static bool 万业丑东丂下一丑下(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, SceneInfo 丂上丂丑丝丂丛上丅, bool 丗丌专丗丒丆一上丙) { }
 
-	private static int 不丛万下丗且世世不() { }
+	private void 丏三下丑且不丁丂与() { }
 
-	private static bool 丑丛丙专与万丈万丙(业与东丞七丛万且丝 与下丝专丒上丅业丙, SceneInfo 三一丒丌丐万下与业) { }
+	internal static bool 丐与丙业丂丄万与丏(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, SceneInfo 丂上丂丑丝丂丛上丅, bool 丗丌专丗丒丆一上丙, Action 丏丅丗丝上丟丈丒丄) { }
 
-	internal static bool 丕丅丝丗丛丞丌世且(业与东丞七丛万且丝 与下丝专丒上丅业丙, SceneInfo 三一丒丌丐万下与业, bool 万下丈丐丆万东万业, Action 世万世丝三业丗丂丕) { }
+	private static int 世世丛丕丙丏不一丘() { }
 
-	private void 丙丏东丘东业丛丞丏() { }
+	private static bool 丘丈丅丒丆七丌丝丏(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, SceneInfo 丂上丂丑丝丂丛上丅) { }
 
-	internal Task 业丞丆丏丐三七丑丁() { }
+	private static void 丝丅丕丛业世万丕下() { }
 
-	private static void 丝上下丆且三丘丞世() { }
+	private void 丟丁丕丛丘丘专丒丂() { }
 
 }

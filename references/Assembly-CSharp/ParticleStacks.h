@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"ParticleStacks.NamedParticleStack"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"ParticleStacks.NamedParticleStack"sv, "field"sv, "stack"sv, "public ParticleStackController stack; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"ParticleStacks.NamedParticleStack"sv, "method"sv, "NamedParticleStack"sv, "public NamedParticleStack() { }"sv, ""sv, 10, -1},
-    {"ParticleStacks"sv, "field"sv, "下万丝丛业丁一丕丁"sv, "internal static ParticleStacks 下万丝丛业丁一丕丁; //Field offset: 0x0"sv, ""sv, 14, 0},
+    {"ParticleStacks"sv, "field"sv, "上业三三专丝世业世"sv, "internal static ParticleStacks 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"ParticleStacks"sv, "field"sv, "fireStack"sv, "public ParticleStackController fireStack; //Field offset: 0x20"sv, ""sv, 15, 32},
     {"ParticleStacks"sv, "field"sv, "lightningStack"sv, "public ParticleStackController lightningStack; //Field offset: 0x28"sv, ""sv, 16, 40},
     {"ParticleStacks"sv, "field"sv, "charmStack"sv, "public ParticleStackController charmStack; //Field offset: 0x30"sv, ""sv, 17, 48},
@@ -26,10 +26,10 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"ParticleStacks"sv, "field"sv, "moduleResistStack"sv, "public HitStackController moduleResistStack; //Field offset: 0x68"sv, ""sv, 24, 104},
     {"ParticleStacks"sv, "field"sv, "dragonPrefab"sv, "public GameObject dragonPrefab; //Field offset: 0x70"sv, ""sv, 25, 112},
     {"ParticleStacks"sv, "field"sv, "customStacks"sv, "public NamedParticleStack[] customStacks; //Field offset: 0x78"sv, ""sv, 26, 120},
-    {"ParticleStacks"sv, "field"sv, "专且丐丗不丟一七三"sv, "private Dictionary<String, ParticleStackController> 专且丐丗不丟一七三; //Field offset: 0x80"sv, ""sv, 27, 128},
+    {"ParticleStacks"sv, "field"sv, "万七丌丒专三丄丐丄"sv, "private Dictionary<String, ParticleStackController> 万七丌丒专三丄丐丄; //Field offset: 0x80"sv, ""sv, 27, 128},
     {"ParticleStacks"sv, "method"sv, "ParticleStacks"sv, "public ParticleStacks() { }"sv, ""sv, 29, -1},
     {"ParticleStacks"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 31, -1},
     {"ParticleStacks"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 33, -1},
-    {"ParticleStacks"sv, "method"sv, "丛丅丛万丆丟丏不上"sv, "internal ParticleStackController 丛丅丛万丆丟丏不上(string 丐下丄丆丏世丁一一) { }"sv, ""sv, 35, -1},
+    {"ParticleStacks"sv, "method"sv, "丏丂丞丂丘与丙丟丙"sv, "internal ParticleStackController 丏丂丞丂丘与丙丟丙(string 丞七专万丞丐一三丒) { }"sv, ""sv, 35, -1},
 }};
 }

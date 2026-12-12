@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/HFMAttentionArrow.cs
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "HFMAttentionArrow"sv, "internal sealed class HFMAttentionArrow : PGBehaviour"sv, ""sv, 3, -1},
     {"HFMAttentionArrow"sv, "field"sv, "particle"sv, "private ParticleSystem particle; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"HFMAttentionArrow"sv, "field"sv, "丕丏丙丗业丄业丗丈"sv, "private bool 丕丏丙丗业丄业丗丈; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"HFMAttentionArrow"sv, "field"sv, "丟丗丁丗丏世与丗丞"sv, "private bool 丟丗丁丗丏世与丗丞; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"HFMAttentionArrow"sv, "method"sv, "HFMAttentionArrow"sv, "public HFMAttentionArrow() { }"sv, ""sv, 9, -1},
     {"HFMAttentionArrow"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"HFMAttentionArrow"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},

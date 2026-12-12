@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClockSceneController.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "ClockSceneController"sv, "public class ClockSceneController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ClockSceneController"sv, "enum"sv, "丈丒丕丂一世丒一业"sv, "internal enum 丈丒丕丂一世丒一业 : int"sv, ""sv, 5, -1},
-    {"ClockSceneController.丈丒丕丂一世丒一业"sv, "enum_value"sv, "minutes"sv, "minutes = 0,"sv, ""sv, 7, -1},
-    {"ClockSceneController.丈丒丕丂一世丒一业"sv, "enum_value"sv, "hour"sv, "hour = 1,"sv, ""sv, 8, -1},
-    {"ClockSceneController"sv, "field"sv, "type"sv, "public 丈丒丕丂一世丒一业 type; //Field offset: 0x20"sv, ""sv, 11, 32},
-    {"ClockSceneController"sv, "field"sv, "三上丁丗丒上七丏丗"sv, "private Transform 三上丁丗丒上七丏丗; //Field offset: 0x28"sv, ""sv, 12, 40},
+    {"ClockSceneController"sv, "enum"sv, "三丛丂丂专丛丂丐丅"sv, "internal enum 三丛丂丂专丛丂丐丅 : int"sv, ""sv, 5, -1},
+    {"ClockSceneController.三丛丂丂专丛丂丐丅"sv, "enum_value"sv, "minutes"sv, "minutes = 0,"sv, ""sv, 7, -1},
+    {"ClockSceneController.三丛丂丂专丛丂丐丅"sv, "enum_value"sv, "hour"sv, "hour = 1,"sv, ""sv, 8, -1},
+    {"ClockSceneController"sv, "field"sv, "type"sv, "public 三丛丂丂专丛丂丐丅 type; //Field offset: 0x20"sv, ""sv, 11, 32},
+    {"ClockSceneController"sv, "field"sv, "丐世上丕万丝上丐世"sv, "private Transform 丐世上丕万丝上丐世; //Field offset: 0x28"sv, ""sv, 12, 40},
     {"ClockSceneController"sv, "field"sv, "bats"sv, "public DisableObjectFromTimer bats; //Field offset: 0x30"sv, ""sv, 13, 48},
-    {"ClockSceneController"sv, "field"sv, "下世丈上一丅与丄丑"sv, "private int 下世丈上一丅与丄丑; //Field offset: 0x38"sv, ""sv, 14, 56},
+    {"ClockSceneController"sv, "field"sv, "丂与丏丏丝七专丂丑"sv, "private int 丂与丏丏丝七专丂丑; //Field offset: 0x38"sv, ""sv, 14, 56},
     {"ClockSceneController"sv, "method"sv, "ClockSceneController"sv, "public ClockSceneController() { }"sv, ""sv, 16, -1},
     {"ClockSceneController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
     {"ClockSceneController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"ClockSceneController"sv, "method"sv, "不丁丌丌丁丘丈东丏"sv, "private void 不丁丌丌丁丘丈东丏() { }"sv, ""sv, 22, -1},
+    {"ClockSceneController"sv, "method"sv, "且丌丑丗业丁专专丑"sv, "private void 且丌丑丗业丁专专丑() { }"sv, ""sv, 22, -1},
 }};
 }

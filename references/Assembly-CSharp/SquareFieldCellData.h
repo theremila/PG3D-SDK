@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SquareFieldCellData.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "SquareFieldCellData"sv, "internal class SquareFieldCellData"sv, ""sv, 3, -1},
-    {"SquareFieldCellData"sv, "field"sv, "Position"sv, "internal Vector3 Position; //Field offset: 0x10"sv, "[JsonConverter(typeof(丝丒世丄丝上丄一丏))] [JsonProperty(\"p\")]"sv, 7, 16},
+    {"SquareFieldCellData"sv, "field"sv, "Position"sv, "internal Vector3 Position; //Field offset: 0x10"sv, "[JsonConverter(typeof(丘丈丙丁丄专上丛丗))] [JsonProperty(\"p\")]"sv, 7, 16},
     {"SquareFieldCellData"sv, "field"sv, "CellSize"sv, "internal SquareFieldCellSize CellSize; //Field offset: 0x1C"sv, "[JsonProperty(\"s\")]"sv, 9, 28},
     {"SquareFieldCellData"sv, "field"sv, "Rotation"sv, "internal int Rotation; //Field offset: 0x20"sv, "[JsonProperty(\"r\")]"sv, 11, 32},
     {"SquareFieldCellData"sv, "field"sv, "ServerLevel"sv, "internal int ServerLevel; //Field offset: 0x24"sv, "[JsonProperty(\"sl\")]"sv, 13, 36},

@@ -3,7 +3,7 @@
 internal class HeatGeneratorController : TurretController_MedStation
 {
 	[CompilerGenerated]
-	private sealed class 丕下业专丄万丟丈业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丌丟丈东丘丛丌丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class HeatGeneratorController : TurretController_MedStation
 		}
 
 		[DebuggerHidden]
-		public 丕下业专丄万丟丈业(int <>1__state) { }
+		public 丏丌丟丈东丘丛丌丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -45,46 +45,46 @@ internal class HeatGeneratorController : TurretController_MedStation
 	private float healPoints; //Field offset: 0x1D8
 	[SerializeField]
 	private float healTime; //Field offset: 0x1DC
-	private float 丆专丅且丂一丗东丆; //Field offset: 0x1E0
+	private float 丝且丏丘丄专七不东; //Field offset: 0x1E0
 	[Header("Armor Area")]
 	[SerializeField]
 	private float armorPoints; //Field offset: 0x1E4
 	[SerializeField]
 	private float armorTime; //Field offset: 0x1E8
-	private float 三三丑丟与丗丝万丞; //Field offset: 0x1EC
+	private float 丒丛丅丞丂丙世一丑; //Field offset: 0x1EC
 	[Header("Ammo Area")]
 	[SerializeField]
 	private int ammoPoints; //Field offset: 0x1F0
 	[SerializeField]
 	private float ammoTime; //Field offset: 0x1F4
-	private float 业丟三丛丗丕下三丁; //Field offset: 0x1F8
+	private float 丛丕世丐丑丁丑世万; //Field offset: 0x1F8
 	[Header("Damage Area")]
 	[SerializeField]
 	private float damageCooldown; //Field offset: 0x1FC
 	public float radius; //Field offset: 0x200
-	private bool 丅丅丟丑业丄丞丈不; //Field offset: 0x204
+	private bool 上丙丏七丁万丘丄丏; //Field offset: 0x204
 	public HeatShield heatShield; //Field offset: 0x208
-	private float 不丆丘世七丝三丑世; //Field offset: 0x210
+	private float 丞东一丁丁丝丌与三; //Field offset: 0x210
 	[CanBeNull]
-	private Coroutine 丑与丂丄不丐丒丌一; //Field offset: 0x218
+	private Coroutine 专丅丈丂丌丏一丗丏; //Field offset: 0x218
 
 	public HeatGeneratorController() { }
 
 	private void OnDisable() { }
 
-	public void UpdateInsideState(bool 上世丘世上丕一丆与) { }
+	public void UpdateInsideState(bool 丗丆丌与丏丄丈丑丝) { }
 
-	[IteratorStateMachine(typeof(丕下业专丄万丟丈业))]
-	protected IEnumerator 丄丏丝下专丐丌业丁() { }
+	protected void 万丝下丙丝丛丘万上() { }
 
-	protected virtual void 三业丈丝丑与上七丕() { }
+	protected virtual void 三一丅不七丕万世丌() { }
 
-	protected void 三丝不丛下一丈丟丕() { }
+	protected virtual void 不丅业且业不丒丏丕(string 丂丙与丄丒丄丐不世, AnimationClip 世丁专一万丐不丛丈) { }
 
-	protected virtual void 上丛丅丞丆丝不丆丟() { }
+	[IteratorStateMachine(typeof(丏丌丟丈东丘丛丌丕))]
+	protected IEnumerator 丏丝与三万业上丐丑() { }
 
-	protected virtual void 丌丙丗丐丆一东丂且() { }
+	protected virtual void 丒专丒丄丟丐丂丏丙() { }
 
-	protected virtual void 世丕丂丑万丝一丒丏(string 丞丐丄丅万丏不丟丆, AnimationClip 丞丌专丝万丟丄丁丂) { }
+	protected virtual void 丛丌不与专专丝专丏() { }
 
 }

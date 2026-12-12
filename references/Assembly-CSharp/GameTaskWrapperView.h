@@ -7,7 +7,7 @@
 namespace pg3d::sdk_reference::file_f199ea6f0420bb23f0e1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GameTaskWrapperView.cs"sv;
-inline constexpr std::array<Declaration, 32> declarations{{
+inline constexpr std::array<Declaration, 33> declarations{{
     {""sv, "class"sv, "GameTaskWrapperView"sv, "internal sealed class GameTaskWrapperView : PGBehaviour"sv, ""sv, 3, -1},
     {"GameTaskWrapperView"sv, "field"sv, "descriptionLabel"sv, "private UILabel descriptionLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"GameTaskWrapperView"sv, "field"sv, "titleLabel"sv, "private UILabel titleLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
@@ -22,23 +22,24 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"GameTaskWrapperView"sv, "field"sv, "button_GetReward"sv, "private GameObject button_GetReward; //Field offset: 0xA0"sv, "[SerializeField]"sv, 26, 160},
     {"GameTaskWrapperView"sv, "field"sv, "button_Transition"sv, "private GameObject button_Transition; //Field offset: 0xA8"sv, "[SerializeField]"sv, 28, 168},
     {"GameTaskWrapperView"sv, "field"sv, "devUI"sv, "private List<GameObject> devUI; //Field offset: 0xB0"sv, "[SerializeField]"sv, 30, 176},
-    {"GameTaskWrapperView"sv, "field"sv, "丈丏一丌下丘与丝丆"sv, "private 下丝一丞丌丁丝下上 丈丏一丌下丘与丝丆; //Field offset: 0xB8"sv, ""sv, 31, 184},
-    {"GameTaskWrapperView"sv, "property"sv, "万丁丁上丙专东丙上"sv, "internal GameObject 万丁丁上丙专东丙上"sv, ""sv, 33, -1},
-    {"GameTaskWrapperView.万丁丁上丙专东丙上"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 35, -1},
-    {"GameTaskWrapperView"sv, "property"sv, "丈且不不东丕丆丞丒"sv, "internal 下丝一丞丌丁丝下上 丈且不不东丕丆丞丒"sv, ""sv, 38, -1},
-    {"GameTaskWrapperView.丈且不不东丕丆丞丒"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 40, -1},
-    {"GameTaskWrapperView"sv, "property"sv, "丙一七丝一丘丞七丂"sv, "internal GameObject 丙一七丝一丘丞七丂"sv, ""sv, 43, -1},
-    {"GameTaskWrapperView.丙一七丝一丘丞七丂"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 45, -1},
+    {"GameTaskWrapperView"sv, "field"sv, "不丅专与丁七且丄丝"sv, "private 三七上上丛丘下丝三 不丅专与丁七且丄丝; //Field offset: 0xB8"sv, ""sv, 31, 184},
+    {"GameTaskWrapperView"sv, "property"sv, "万丁丞丑不丏丑丐丗"sv, "internal GameObject 万丁丞丑不丏丑丐丗"sv, ""sv, 33, -1},
+    {"GameTaskWrapperView.万丁丞丑不丏丑丐丗"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 35, -1},
+    {"GameTaskWrapperView"sv, "property"sv, "丌丆丛下丂上丌专丁"sv, "internal GameObject 丌丆丛下丂上丌专丁"sv, ""sv, 38, -1},
+    {"GameTaskWrapperView.丌丆丛下丂上丌专丁"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 40, -1},
+    {"GameTaskWrapperView"sv, "property"sv, "丙丞丑丏下万下丞丗"sv, "internal 三七上上丛丘下丝三 丙丞丑丏下万下丞丗"sv, ""sv, 43, -1},
+    {"GameTaskWrapperView.丙丞丑丏下万下丞丗"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 45, -1},
     {"GameTaskWrapperView"sv, "method"sv, "GameTaskWrapperView"sv, "public GameTaskWrapperView() { }"sv, ""sv, 48, -1},
     {"GameTaskWrapperView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 50, -1},
     {"GameTaskWrapperView"sv, "method"sv, "U_DevComplete"sv, "public void U_DevComplete() { }"sv, ""sv, 52, -1},
     {"GameTaskWrapperView"sv, "method"sv, "U_DevIncrement"sv, "public void U_DevIncrement() { }"sv, ""sv, 54, -1},
     {"GameTaskWrapperView"sv, "method"sv, "U_GiveReward"sv, "public void U_GiveReward() { }"sv, ""sv, 56, -1},
     {"GameTaskWrapperView"sv, "method"sv, "U_Transition"sv, "public void U_Transition() { }"sv, ""sv, 58, -1},
-    {"GameTaskWrapperView"sv, "method"sv, "丅不丆丛一三且与丘"sv, "internal GameObject 丅不丆丛一三且与丘() { }"sv, ""sv, 60, -1},
-    {"GameTaskWrapperView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 62, -1},
-    {"GameTaskWrapperView"sv, "method"sv, "下丐丕不丟丞丅且专"sv, "internal 下丝一丞丌丁丝下上 下丐丕不丟丞丅且专() { }"sv, ""sv, 64, -1},
-    {"GameTaskWrapperView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(下丝一丞丌丁丝下上 上丄丟与丌丌一丟丐) { }"sv, ""sv, 66, -1},
-    {"GameTaskWrapperView"sv, "method"sv, "丞世丕专丞丙丗万丐"sv, "internal GameObject 丞世丕专丞丙丗万丐() { }"sv, ""sv, 68, -1},
+    {"GameTaskWrapperView"sv, "method"sv, "七丅七且丁丄世丌丐"sv, "internal 三七上上丛丘下丝三 七丅七且丁丄世丌丐() { }"sv, ""sv, 60, -1},
+    {"GameTaskWrapperView"sv, "method"sv, "丄万丅丈七丘丕一丑"sv, "internal GameObject 丄万丅丈七丘丕一丑() { }"sv, ""sv, 62, -1},
+    {"GameTaskWrapperView"sv, "method"sv, "丈东丛丈专下丁三东"sv, "internal GameObject 丈东丛丈专下丁三东() { }"sv, ""sv, 64, -1},
+    {"GameTaskWrapperView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆() { }"sv, ""sv, 66, -1},
+    {"GameTaskWrapperView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(三七上上丛丘下丝三 丛且万丆业丞丘丌上) { }"sv, ""sv, 68, -1},
+    {"GameTaskWrapperView"sv, "method"sv, "东丟丁世上丞丈丑丛"sv, "internal static bool 东丟丁世上丞丈丑丛(bool 丛丞丒一下上丁丛上, bool 丅丌丁丆丗丈丁丅丕, bool 丝丂上丅专世丈丒丒) { }"sv, ""sv, 70, -1},
 }};
 }

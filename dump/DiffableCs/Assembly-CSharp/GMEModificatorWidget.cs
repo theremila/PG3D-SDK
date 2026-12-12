@@ -8,7 +8,7 @@ internal abstract class GMEModificatorWidget : MonoBehaviour
 	protected UILabel description; //Field offset: 0x28
 	[SerializeField]
 	protected ModificatorType _myModType; //Field offset: 0x30
-	protected 且丕丝不丐七一一丂 丌一万丞一丟丝丛专; //Field offset: 0x38
+	protected 三丞丙丒丐丐丛世一 丟七丘丗上丏丄丒专; //Field offset: 0x38
 
 	protected GMEModificatorWidget() { }
 
@@ -16,12 +16,12 @@ internal abstract class GMEModificatorWidget : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetModificator(且丕丝不丐七一一丂 万丞丏与丟丑下丗丐) { }
+	public void SetModificator(三丞丙丒丐丐丛世一 上七世丌专丁丂七丝) { }
 
 	protected void Start() { }
 
-	protected abstract void 丄且丛三三丟丄丆与() { }
+	protected abstract void 下丞丗业丙丘丌上丗() { }
 
-	protected abstract void 与丕丆万丏不丘丒丘() { }
+	protected abstract void 丐丄丌不且丁丛丛世() { }
 
 }

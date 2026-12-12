@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"InGameScoreContainerController"sv, "field"sv, "firstPlaceMarker"sv, "private GameObject firstPlaceMarker; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"InGameScoreContainerController"sv, "field"sv, "winningBlue"sv, "private GameObject winningBlue; //Field offset: 0x30"sv, "[Header(\"Team\")] [SerializeField]"sv, 12, 48},
     {"InGameScoreContainerController"sv, "field"sv, "winningRed"sv, "private GameObject winningRed; //Field offset: 0x38"sv, "[SerializeField]"sv, 14, 56},
-    {"InGameScoreContainerController"sv, "field"sv, "三丟丌丂丗世下东丗"sv, "private bool 三丟丌丂丗世下东丗; //Field offset: 0x40"sv, ""sv, 15, 64},
-    {"InGameScoreContainerController"sv, "field"sv, "且丅丘三下下丞丆上"sv, "private bool 且丅丘三下下丞丆上; //Field offset: 0x41"sv, ""sv, 16, 65},
-    {"InGameScoreContainerController"sv, "field"sv, "丛与丛丛丛与东丌丝"sv, "private bool 丛与丛丛丛与东丌丝; //Field offset: 0x42"sv, ""sv, 17, 66},
-    {"InGameScoreContainerController"sv, "field"sv, "丄不丈且一丁丈一与"sv, "private KeyValuePair<Int32, String> 丄不丈且一丁丈一与; //Field offset: 0x48"sv, ""sv, 18, 72},
+    {"InGameScoreContainerController"sv, "field"sv, "丞丁下丙丘丂丏丄丆"sv, "private bool 丞丁下丙丘丂丏丄丆; //Field offset: 0x40"sv, ""sv, 15, 64},
+    {"InGameScoreContainerController"sv, "field"sv, "丟丕万丆丂与业世丙"sv, "private bool 丟丕万丆丂与业世丙; //Field offset: 0x41"sv, ""sv, 16, 65},
+    {"InGameScoreContainerController"sv, "field"sv, "丂丕与与丐且七丈丈"sv, "private bool 丂丕与与丐且七丈丈; //Field offset: 0x42"sv, ""sv, 17, 66},
+    {"InGameScoreContainerController"sv, "field"sv, "与丌上丁丐世丗七上"sv, "private KeyValuePair<Int32, String> 与丌上丁丐世丗七上; //Field offset: 0x48"sv, ""sv, 18, 72},
     {"InGameScoreContainerController"sv, "method"sv, "InGameScoreContainerController"sv, "public InGameScoreContainerController() { }"sv, ""sv, 20, -1},
     {"InGameScoreContainerController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 22, -1},
     {"InGameScoreContainerController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 24, -1},
-    {"InGameScoreContainerController"sv, "method"sv, "万丑丄丑专丑且丝万"sv, "private string 万丑丄丑专丑且丝万(int 丞不丟丛丁世业丒与) { }"sv, ""sv, 26, -1},
+    {"InGameScoreContainerController"sv, "method"sv, "且东丁丏丏七丛丒丑"sv, "private string 且东丁丏丏七丛丒丑(int 世丌业丘且万丐丛丗) { }"sv, ""sv, 26, -1},
 }};
 }

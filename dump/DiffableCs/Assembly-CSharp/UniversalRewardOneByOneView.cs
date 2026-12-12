@@ -3,22 +3,22 @@
 internal sealed class UniversalRewardOneByOneView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不一业东上且丅丌丁
+	private sealed class 丟丙七业上不丕三万
 	{
-		public 丁丁专丙丐东与丛丅 itemReward; //Field offset: 0x10
+		public 不丟丄三丞丑丛丏丘 itemReward; //Field offset: 0x10
 		public UniversalRewardOneByOneView <>4__this; //Field offset: 0x18
 
-		public 不一业东上且丅丌丁() { }
+		public 丟丙七业上不丕三万() { }
 
-		internal void 丞业丙丐不丝上丙丙() { }
+		internal void 业丌丐丒丝丝且丈丛() { }
 
 	}
 
 	public static bool IsActive; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 专丅丑丐专且万丞丗; //Field offset: 0x50
+	private Action 丈丆丛下下丞丅下且; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丏丝丈丟丁丆专丂专; //Field offset: 0x58
+	private Action 丗丗丐丈丗丅业上一; //Field offset: 0x58
 	[SerializeField]
 	private ItemRewardView rewardView; //Field offset: 0x60
 	[SerializeField]
@@ -51,11 +51,11 @@ internal sealed class UniversalRewardOneByOneView : PGBehaviour
 	private AudioClip coolnessThree; //Field offset: 0xC8
 	[SerializeField]
 	private AudioClip coolnessFour; //Field offset: 0xD0
-	private 丗丏丑与丌丆丟专万 丕丞一丒三丌专世且; //Field offset: 0xD8
-	private int 丄丏东丞丙世东丐三; //Field offset: 0xE0
-	private float 一下七下丝丈丂丂七; //Field offset: 0xE4
+	private 下丒丏丘东万专丙且 丘丌丕丘丈丗丝且三; //Field offset: 0xD8
+	private int 七三世丑东丗丞三丐; //Field offset: 0xE0
+	private float 丘不丕上丙专上丒丞; //Field offset: 0xE4
 
-	internal event Action 丏丝丈丟丁丆专丂专
+	internal event Action 丈丆丛下下丞丅下且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -63,7 +63,7 @@ internal sealed class UniversalRewardOneByOneView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 专丅丑丐专且万丞丗
+	internal event Action 丗丗丐丈丗丅业上一
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -75,33 +75,33 @@ internal sealed class UniversalRewardOneByOneView : PGBehaviour
 
 	public void End() { }
 
-	public void Setup(丗丏丑与丌丆丟专万 丄上丆且七与丙丕业) { }
+	public void Setup(下丒丏丘东万专丙且 丛丁丐与与丞丏丄东) { }
 
 	public void U_MoveNext() { }
 
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal void 丁丂丘且与一世丛丒(Action 丞丟丟上七丗不下丐) { }
+	internal void 丂上不丕丛不上丅丐(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丄丅丅且丂丘丆上业() { }
 
 	[CompilerGenerated]
-	internal void 丁丕丗丕且丘丐丆业(Action 丞丟丟上七丗不下丐) { }
+	private void 丄业丛丄上丂丐上丄() { }
+
+	private void 丆丑丏丑丄丁丗东丌(不丟丄三丞丑丛丏丘 与丟丒下上世丒丗上) { }
+
+	private void 三一丘专上上丑丆丏() { }
 
 	[CompilerGenerated]
-	internal void 丆上东下且丐丅丑世(Action 丞丟丟上七丗不下丐) { }
+	internal void 与丁不丛丙丆一万丁(Action 丞丟丙丅下万丒丙七) { }
+
+	private void 丏万丞丝丟下下且业(不丟丄三丞丑丛丏丘 三丕丝丈丞丟丞丂与) { }
 
 	[CompilerGenerated]
-	private void 丒丙丌上七丙丝一七() { }
-
-	private void 世三丗丄不丞丛三与(丁丁专丙丐东与丛丅 丐丄丗丑丗丁丆万丁) { }
+	internal void 丞丂业不丒丆丗与丛(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal void 丙丒七一一丗丝丞三(Action 丞丟丟上七丗不下丐) { }
-
-	private void 丛丞丝且丌万丙三丗(丁丁专丙丐东与丛丅 丌世丏一世丁不丏丐) { }
-
-	private void 丝丂下丈丝下丂三丟() { }
-
-	private void 丟三丒丘丒一丞丅丑() { }
+	internal void 丟丐丒丘丄丝丆丟丟(Action 丞丟丙丅下万丒丙七) { }
 
 }

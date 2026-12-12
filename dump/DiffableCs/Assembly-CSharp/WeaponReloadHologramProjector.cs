@@ -3,24 +3,13 @@
 internal class WeaponReloadHologramProjector : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 专丟丂丛世上丒丈丗
-	{
-		public TurretController_HologramProjector hologram; //Field offset: 0x10
-
-		public 专丟丂丛世上丒丈丗() { }
-
-		internal bool 七丒丛与三丂丛丝丞() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业丛丗丕丏七不丑专 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丟业丌丟丒一丂丞 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public WeaponReloadHologramProjector <>4__this; //Field offset: 0x28
-		private 专丟丂丛世上丒丈丗 <>8__1; //Field offset: 0x30
+		private 下丌丒三丗万万丈丅 <>8__1; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -35,7 +24,7 @@ internal class WeaponReloadHologramProjector : WeaponReloadEffect
 		}
 
 		[DebuggerHidden]
-		public 业丛丗丕丏七不丑专(int <>1__state) { }
+		public 丄丟业丌丟丒一丂丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -59,6 +48,17 @@ internal class WeaponReloadHologramProjector : WeaponReloadEffect
 
 	}
 
+	[CompilerGenerated]
+	private sealed class 下丌丒三丗万万丈丅
+	{
+		public TurretController_HologramProjector hologram; //Field offset: 0x10
+
+		public 下丌丒三丗万万丈丅() { }
+
+		internal bool 且丙世丅七专丏丗一() { }
+
+	}
+
 	[Header("Hologram settings")]
 	[SerializeField]
 	private string hologramPrefabName; //Field offset: 0x38
@@ -69,9 +69,9 @@ internal class WeaponReloadHologramProjector : WeaponReloadEffect
 
 	public WeaponReloadHologramProjector() { }
 
-	[IteratorStateMachine(typeof(业丛丗丕丏七不丑专))]
-	private IEnumerable 七东丞三丟与不丅丅() { }
+	internal virtual void 一丞三丞丘丅丆丐丂() { }
 
-	internal virtual void 丏万丛丄丗丄与专上() { }
+	[IteratorStateMachine(typeof(丄丟业丌丟丒一丂丞))]
+	private IEnumerable 丕一丘与三一三丙不() { }
 
 }

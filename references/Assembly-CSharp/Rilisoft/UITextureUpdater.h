@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/UITextureUpdater.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft"sv, "class"sv, "UITextureUpdater"sv, "internal class UITextureUpdater : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.UITextureUpdater"sv, "field"sv, "万不丆且三丘世丁且"sv, "private UIBasicSprite 万不丆且三丘世丁且; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.UITextureUpdater"sv, "field"sv, "万丅丄下丒万下丂世"sv, "private bool 万丅丄下丒万下丂世; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.UITextureUpdater"sv, "field"sv, "丑丏专丄丁世一丑世"sv, "private UIBasicSprite 丑丏专丄丁世一丑世; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.UITextureUpdater"sv, "field"sv, "丛丐丗丞丁专丌丘东"sv, "private bool 丛丐丗丞丁专丌丘东; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"Rilisoft.UITextureUpdater"sv, "field"sv, "_texturePath"sv, "private string _texturePath; //Field offset: 0x30"sv, "[SerializeField]"sv, 8, 48},
-    {"Rilisoft.UITextureUpdater"sv, "property"sv, "七三丆三七丟世丈丑"sv, "private UIBasicSprite 七三丆三七丟世丈丑"sv, ""sv, 10, -1},
-    {"Rilisoft.UITextureUpdater.七三丆三七丟世丈丑"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 12, -1},
+    {"Rilisoft.UITextureUpdater"sv, "property"sv, "东丙万不丕三丈一丞"sv, "private UIBasicSprite 东丙万不丕三丈一丞"sv, ""sv, 10, -1},
+    {"Rilisoft.UITextureUpdater.东丙万不丕三丈一丞"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 12, -1},
     {"Rilisoft.UITextureUpdater"sv, "method"sv, "UITextureUpdater"sv, "public UITextureUpdater() { }"sv, ""sv, 15, -1},
     {"Rilisoft.UITextureUpdater"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
     {"Rilisoft.UITextureUpdater"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.UITextureUpdater"sv, "method"sv, "丁业丂丞东且丗丅与"sv, "private UIBasicSprite 丁业丂丞东且丗丅与() { }"sv, ""sv, 21, -1},
+    {"Rilisoft.UITextureUpdater"sv, "method"sv, "丛丈丈丗丁丁丝丆上"sv, "private UIBasicSprite 丛丈丈丗丁丁丝丆上() { }"sv, ""sv, 21, -1},
 }};
 }

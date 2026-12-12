@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/GamepadSettingsContr
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "GamepadSettingsController"sv, "public class GamepadSettingsController : MonoBehaviour"sv, ""sv, 3, -1},
     {"GamepadSettingsController"sv, "field"sv, "backBtn"sv, "public UIButton backBtn; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GamepadSettingsController"sv, "field"sv, "世丅丘丁丗三丗丄丗"sv, "private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"GamepadSettingsController"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"GamepadSettingsController"sv, "method"sv, "GamepadSettingsController"sv, "public GamepadSettingsController() { }"sv, ""sv, 8, -1},
     {"GamepadSettingsController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 10, -1},
-    {"GamepadSettingsController"sv, "method"sv, "丛丛东与丑丗丝万丗"sv, "private void 丛丛东与丑丗丝万丗(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }"sv, ""sv, 12, -1},
-    {"GamepadSettingsController"sv, "method"sv, "丝丟三丐三且丒丙丅"sv, "private void 丝丟三丐三且丒丙丅() { }"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"GamepadSettingsController"sv, "method"sv, "丁丘丂与丄丑丝丅丄"sv, "private void 丁丘丂与丄丑丝丅丄() { }"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"GamepadSettingsController"sv, "method"sv, "与丁世丑丑丌丐丕不"sv, "private void 与丁世丑丑丌丐丕不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 15, -1},
 }};
 }

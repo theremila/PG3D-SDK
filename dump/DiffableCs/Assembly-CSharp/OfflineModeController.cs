@@ -7,14 +7,14 @@ public class OfflineModeController : GameModeController
 
 	public virtual void AfterInitialization() { }
 
-	internal virtual void 一丛业不与丂丛丈专() { }
+	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
 
-	internal void 丁丒万上丘丅丐丟东(GameObject 丝丆丈丌丟丄丑下丌) { }
+	internal void 丄丌丅丅上丙丙丑丝(GameObject 一丐丈世丐世丙丙一) { }
 
-	protected virtual void 丂丐丂丒不上与丌丗() { }
+	protected virtual void 丗丝丙丘业丌丙一不() { }
 
-	protected virtual void 不丏丐业丄丈专丏丌(bool 万丁丝丝丄且丆不业) { }
+	internal virtual void 且丁世丗丝一丄丛丛() { }
 
-	protected virtual void 丑丙且丏丐丘丟三七() { }
+	protected virtual void 丕丝丒七丝丗东业专() { }
 
 }

@@ -11,14 +11,14 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany"sv, "class"sv, "OfferWallBanner"sv, "internal sealed class OfferWallBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.OfferWallBanner"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PGCompany.OfferWallBanner.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"PGCompany.OfferWallBanner.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<丁万与丁东丝不三丙, Boolean> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"PGCompany.OfferWallBanner.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<丑一丏丛丅丅丘丟不, Boolean> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.OfferWallBanner.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.OfferWallBanner.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.OfferWallBanner.<>c"sv, "method"sv, "丛丛下万丝世业丄世"sv, "internal bool 丛丛下万丝世业丄世(丁万与丁东丝不三丙 pl) { }"sv, ""sv, 15, -1},
+    {"PGCompany.OfferWallBanner.<>c"sv, "method"sv, "丒丄丁上三不下丁与"sv, "internal bool 丒丄丁上三不下丁与(丑一丏丛丅丅丘丟不 pl) { }"sv, ""sv, 15, -1},
     {"PGCompany.OfferWallBanner"sv, "field"sv, "offerWallView"sv, "private OfferWallView offerWallView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 20, 424},
     {"PGCompany.OfferWallBanner"sv, "method"sv, "OfferWallBanner"sv, "public OfferWallBanner() { }"sv, ""sv, 22, -1},
     {"PGCompany.OfferWallBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 24, -1},
     {"PGCompany.OfferWallBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 26, -1},
-    {"PGCompany.OfferWallBanner"sv, "method"sv, "丑丆丗且丄丑丅丝丏"sv, "private void 丑丆丗且丄丑丅丝丏() { }"sv, ""sv, 28, -1},
+    {"PGCompany.OfferWallBanner"sv, "method"sv, "丐丝不一丞万丛与丝"sv, "private void 丐丝不一丞万丛与丝() { }"sv, ""sv, 28, -1},
 }};
 }

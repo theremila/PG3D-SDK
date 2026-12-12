@@ -8,14 +8,14 @@ public class VipRewardView : MonoBehaviour
 
 	public VipRewardView() { }
 
-	public void SetVipType(上业丈丌丆丆且丕丒 丆一且丛与丁丁不丆) { }
+	public void SetVipType(与七丙丒三上世东丞 业丙业丁下丅七不世) { }
 
-	private void 万丂丝丝三且丘上业() { }
+	private void 三丄万丒七上东丟丟() { }
 
-	private void 三丒世且丂丂丑丟世() { }
+	private void 下不丈丟万世丅世丌() { }
 
-	private void 上丏丕丆丂不三业丑() { }
+	private void 不丏东丟丐丈上东不() { }
 
-	private void 丐七且三丑丄丘丗丛() { }
+	private void 且丛东丁丕七专不丑() { }
 
 }

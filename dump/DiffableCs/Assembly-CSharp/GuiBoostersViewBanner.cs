@@ -2,8 +2,8 @@
 
 internal sealed class GuiBoostersViewBanner : PGBehaviour
 {
-	private const float 丌丆丟东丕丙七丝丗; //Field offset: 0x0
-	private const float 丐丈丝丗七丆丑与丙; //Field offset: 0x0
+	private const float 且万丙与且万一三万; //Field offset: 0x0
+	private const float 世丄专丕上丄丄丏丂; //Field offset: 0x0
 	[SerializeField]
 	private GameObject gemBooster; //Field offset: 0x50
 	[SerializeField]
@@ -12,8 +12,8 @@ internal sealed class GuiBoostersViewBanner : PGBehaviour
 	private UILabel boosterCountLabel; //Field offset: 0x60
 	[SerializeField]
 	private UISprite progressBar; //Field offset: 0x68
-	private float 丑丅丑一万不上上丐; //Field offset: 0x70
-	private bool 丁丏丗世上丗丗丄七; //Field offset: 0x74
+	private float 丗丒丗丞上丌丅丟且; //Field offset: 0x70
+	private bool 与世丌七万丘丟丐丕; //Field offset: 0x74
 
 	public GuiBoostersViewBanner() { }
 
@@ -27,6 +27,6 @@ internal sealed class GuiBoostersViewBanner : PGBehaviour
 
 	private void Update() { }
 
-	private void 且丘丟丅丈业业上丁(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	private void 世下丞丏七丂丑丙丘(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
 }

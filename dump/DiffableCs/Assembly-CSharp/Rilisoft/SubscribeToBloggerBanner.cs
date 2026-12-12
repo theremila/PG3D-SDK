@@ -1,14 +1,14 @@
 namespace Rilisoft;
 
-internal class SubscribeToBloggerBanner : MonoBehaviour, 丞业丐不丙丙丒丏东<丘丌丑专七专七世丈>
+internal class SubscribeToBloggerBanner : MonoBehaviour, 丕世丆丐万丆三业丒<丝丒七不丟丄丕下丄>
 {
 	[SerializeField]
 	private PriceView _reward; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丘丌丑专七专七世丈 <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x28
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x30
+	private 丝丒七不丟丄丕下丄 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x28
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x30
 
-	public private override 丘丌丑专七专七世丈 与丐七与下丞丘丘丐
+	public private override 丝丒七不丟丄丕下丄 东三丕东丟万世专丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ internal class SubscribeToBloggerBanner : MonoBehaviour, 丞业丐不丙丙丒�
 	public SubscribeToBloggerBanner() { }
 
 	[CompilerGenerated]
-	public override 丘丌丑专七专七世丈 get_Context() { }
+	public override 丝丒七不丟丄丕下丄 get_Context() { }
 
 	public void Hide() { }
 
@@ -29,11 +29,11 @@ internal class SubscribeToBloggerBanner : MonoBehaviour, 丞业丐不丙丙丒�
 
 	private void OnEnable() { }
 
-	public override void Setup(丘丌丑专七专七世丈 丁与丆丞且丄七下与) { }
+	public override void Setup(丝丒七不丟丄丕下丄 丁丝七丟丅丑丁丛丌) { }
 
 	public void Subscribe() { }
 
 	[CompilerGenerated]
-	private void 丁丐七丂丄丌与不丒(丘丌丑专七专七世丈 丞丟丟上七丗不下丐) { }
+	private void 丁丘丈丝丐丗下七丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
 
 }

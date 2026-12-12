@@ -3,7 +3,7 @@ namespace PGCompany.Weapons;
 internal class PiercingGrenadeController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙七丐且三上丝丁三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丅世丂丆三丝丈丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal class PiercingGrenadeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙七丐且三上丝丁三(int <>1__state) { }
+		public 不丅世丂丆三丝丈丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,7 +44,7 @@ internal class PiercingGrenadeController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丛三不丐专业上丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丘丙丗丟丅丘专丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -66,7 +66,7 @@ internal class PiercingGrenadeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟丛三不丐专业上丗(int <>1__state) { }
+		public 丞丘丙丗丟丅丘专丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -84,24 +84,24 @@ internal class PiercingGrenadeController : MonoBehaviour
 
 	}
 
-	private bool 丟与丑不七不丑丁丛; //Field offset: 0x20
-	private float 万丄丙丈丁丈丁丑丁; //Field offset: 0x24
-	private List<Collider> 丞丐丅且丏丞丁丞丙; //Field offset: 0x28
-	private Collider[] 丟东丏丑丂专上业丄; //Field offset: 0x30
-	private Vector3 丗丁丏东丅丌丗世七; //Field offset: 0x38
-	private Vector3 丐万与丘丝丟丆业不; //Field offset: 0x44
-	private bool 丝丒丂丕不丏一丛丝; //Field offset: 0x50
-	private Rigidbody 丅丗且丝丄丈丑三一; //Field offset: 0x58
-	private Collider 丐一世专丗万上丌丕; //Field offset: 0x60
-	private float 东丑三丞丒七丈丙一; //Field offset: 0x68
-	private float 丄丆一丑丗丆业丒丟; //Field offset: 0x6C
-	private int 三丏丕丂丕丅丏丞且; //Field offset: 0x70
+	private bool 万丄上万丈丙丅下丝; //Field offset: 0x20
+	private float 丞丝且丏丛业丂丏三; //Field offset: 0x24
+	private List<Collider> 丞丆上丕下上丛丏丌; //Field offset: 0x28
+	private Collider[] 专七丁丒丟丗丟丙丁; //Field offset: 0x30
+	private Vector3 丆丝丅不丄丆丈丝丘; //Field offset: 0x38
+	private Vector3 丘丂丘世专业丐丂且; //Field offset: 0x44
+	private bool 与上专丑世丁丌丄丛; //Field offset: 0x50
+	private Rigidbody 专丐下万丞世丑丟丘; //Field offset: 0x58
+	private Collider 丏丘丆丄丂七丁丄丕; //Field offset: 0x60
+	private float 一丟业丂丌丝丙丂七; //Field offset: 0x68
+	private float 东丐万不上丛丗丙上; //Field offset: 0x6C
+	private int 丅丂丅丐丞丁世且丌; //Field offset: 0x70
 	[CompilerGenerated]
-	private Action<Vector3, Vector3> 不丕丆丕丌丝丑下丄; //Field offset: 0x78
+	private Action<Vector3, Vector3> 且丗丗丐丌世东世且; //Field offset: 0x78
 	[CompilerGenerated]
-	private Action<Vector3, Vector3> 丌丅上万丘丒丐三东; //Field offset: 0x80
+	private Action<Vector3, Vector3> 万丟丝丏丂丕专丗东; //Field offset: 0x80
 
-	internal event Action<Vector3, Vector3> 丌丅上万丘丒丐三东
+	internal event Action<Vector3, Vector3> 万丟丝丏丂丕专丗东
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 186
@@ -109,7 +109,7 @@ internal class PiercingGrenadeController : MonoBehaviour
 		internal remove { } //Length: 186
 	}
 
-	internal event Action<Vector3, Vector3> 不丕丆丕丌丝丑下丄
+	internal event Action<Vector3, Vector3> 且丗丗丐丌世东世且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -117,7 +117,7 @@ internal class PiercingGrenadeController : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal bool 丟三万三下丝丒丌丛
+	internal bool 丕丄丗丐丘七丌丝丂
 	{
 		internal get { } //Length: 5
 	}
@@ -132,36 +132,36 @@ internal class PiercingGrenadeController : MonoBehaviour
 
 	private void OnDrawGizmos() { }
 
-	internal void 丅丂丌丟丈七丟七丟(RaycastHit 丅丞下三丝丕万丙三, Vector3 丐万三东丄丞丑丅专, float 与业丕丁下丁业丁丟, Vector3 下世丕世丄丏丈三丅) { }
+	private void 一丂不丐丕丂丈东丅(bool 丞丟丙丅下万丒丙七, List<Collider> 下丟丏世万丆七与丑) { }
+
+	[IteratorStateMachine(typeof(丞丘丙丗丟丅丘专丞))]
+	private IEnumerator 一丞专丂万丆丅且丑(float 丘丗丙上且三丒丏丛, Vector3 上丁丄东专丅丂丏下, Vector3 丒丐丈丒丛专丙丘不) { }
 
 	[CompilerGenerated]
-	internal void 万丒丝丒专丒三业世(Action<Vector3, Vector3> 丞丟丟上七丗不下丐) { }
+	internal void 丂专丕丒东丁世丟三(Action<Vector3, Vector3> 丞丟丙丅下万丒丙七) { }
+
+	[IteratorStateMachine(typeof(不丅世丂丆三丝丈丂))]
+	private IEnumerator 下七丌丂一丏丘七东(float 丘丗丙上且三丒丏丛, Vector3 上丁丄东专丅丂丏下, Vector3 丒丐丈丒丛专丙丘不) { }
+
+	private void 不丘三丆丝丆丑丏东(Vector3 丙丗丙丁丁丒一丟丞, Vector3 上丅丟丂丌东丛下丝, Vector3 丈一且丈丁东丑丁丐, Vector3 丆与一与一丅丕丅且, Vector3 丄丟丄下三业万丐不) { }
+
+	internal void 与丈七丟世丕专上专(RaycastHit 世丗丏丂七丂一丟世, Vector3 东丐丙丌七丄丝世丄, float 丘专丘丝世不丏丝且, Vector3 丙丗丙丁丁丒一丟丞) { }
+
+	private bool 丑业万丈与专丞上丄(Vector3 丘丕专世丒不丗丒丛, Collider 丟世丈与丒与丄丘丞, Vector3 东丐丙丌七丄丝世丄, out Vector3 丒一丑丝丌丄丗七丕, out Vector3 丙丗东丆丌丄丑专丑) { }
 
 	[CompilerGenerated]
-	internal void 上丒丑上丞丟丆丑丌(Action<Vector3, Vector3> 丞丟丟上七丗不下丐) { }
+	internal void 丒三一丂且丕丏丞丄(Action<Vector3, Vector3> 丞丟丙丅下万丒丙七) { }
 
-	private bool 上专丏丐世不三万丈(Vector3 世丗下丁万丗与丂丂, Collider 丅专丗丏丛丘下万东, Vector3 丐万三东丄丞丑丅专, out Vector3 万且世丙业丂丒丏丆, out Vector3 丌世丗丛七不且丞世) { }
+	internal void 丗世七丘上丐且丏且(float 东万不七三丕丄丕下, int 丘世丑丄上丄丄三丆) { }
 
-	private Vector3 下万且丕上丏业丌三(Collider 丕丈丞丝丝丞丆丌且, Vector3 丐万三东丄丞丑丅专) { }
+	private Vector3 丕丑丕专丛丙丑专丈(Collider 丙丅丝一一丈丝上下, Vector3 东丐丙丌七丄丝世丄) { }
 
-	internal void 下世丆丏丕丁且丛丐(float 丑业专丆丅上丒丗丒, int 丞专丘七丟丙与丘丆) { }
-
-	[CompilerGenerated]
-	internal void 丌丌丁丞世与丑专丒(Action<Vector3, Vector3> 丞丟丟上七丗不下丐) { }
-
-	internal bool 丌丘七下世且丗丐丝() { }
+	internal bool 丛业且一下丏丌丄丘() { }
 
 	[CompilerGenerated]
-	internal void 且东丂与丞丄万丐丏(Action<Vector3, Vector3> 丞丟丟上七丗不下丐) { }
+	internal void 丝丂七丈丂丗丂丏东(Action<Vector3, Vector3> 丞丟丙丅下万丒丙七) { }
 
-	private void 丝丂丗且丁专东下世(Vector3 下世丕世丄丏丈三丅, Vector3 丟不丐三且丒且丙丕, Vector3 七丑丝且丒七丒上丒, Vector3 丞丑丙丆丝东丛丑丟, Vector3 专丁业专一丈丑丒丄) { }
-
-	private void 丝与丘万丈丄丛丞丑(bool 丞丟丟上七丗不下丐, List<Collider> 东丕专一丂丗东业丝) { }
-
-	[IteratorStateMachine(typeof(丙七丐且三上丝丁三))]
-	private IEnumerator 丞专丄丏东丏与丛丛(float 丄专丄世与与丆丏丙, Vector3 三三丟丝丕丝上丕专, Vector3 丌丘七丞丐丝丟丛世) { }
-
-	[IteratorStateMachine(typeof(丟丛三不丐专业上丗))]
-	private IEnumerator 丞丝丄丅三丅丐丕丕(float 丄专丄世与与丆丏丙, Vector3 三三丟丝丕丝上丕专, Vector3 丌丘七丞丐丝丟丛世) { }
+	[CompilerGenerated]
+	internal void 丟下上东丕东七三丗(Action<Vector3, Vector3> 丞丟丙丅下万丒丙七) { }
 
 }

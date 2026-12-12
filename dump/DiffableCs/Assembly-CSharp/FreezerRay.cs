@@ -2,14 +2,14 @@
 
 public class FreezerRay : MonoBehaviour
 {
-	private float 丑丞丅世丆下一丝丝; //Field offset: 0x20
+	private float 与丁丌且上七世丟丈; //Field offset: 0x20
 	public float lifetime; //Field offset: 0x24
-	private Transform 下且丞东丂丗业下丁; //Field offset: 0x28
+	private Transform 丑丗丗东丏丒丗丛一; //Field offset: 0x28
 	public float timeLeft; //Field offset: 0x30
 	public bool needToConsiderRotation; //Field offset: 0x34
-	private WeaponSounds 世世丈下丆丟丆业下; //Field offset: 0x38
+	private WeaponSounds 丙一下丒丗万一三丐; //Field offset: 0x38
 
-	public float 三丝丕丈业丈丆丘上
+	public float 丐七七丙丁丐丕与且
 	{
 		 set { } //Length: 156
 	}
@@ -22,12 +22,12 @@ public class FreezerRay : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_Length(float 丞丟丟上七丗不下丐) { }
+	public void set_Length(float 丞丟丙丅下万丒丙七) { }
 
-	public void UpdatePosition(float 业下不三丐上丘丈万) { }
+	public void UpdatePosition(float 七丏丈丅丝丌且丂下) { }
 
-	internal void 且世东丛丙七且丅丄(WeaponSounds 丐丑丏丅与下丙一丞, Transform 不东与下七丙且且一, float 业下不三丐上丘丈万) { }
+	private void 丂丘丅丞与丐七与且() { }
 
-	private void 东丐丙与不万七东下() { }
+	internal void 不丛丘丝丗丌丈丅不(WeaponSounds 业七丏不东丞东万丂, Transform 丛丄丞且上三丈专万, float 七丏丈丅丝丌且丂下) { }
 
 }

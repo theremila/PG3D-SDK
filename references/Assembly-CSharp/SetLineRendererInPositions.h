@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "SetLineRendererInPositions"sv, "internal sealed class SetLineRendererInPositions : PGBehaviour"sv, ""sv, 3, -1},
     {"SetLineRendererInPositions"sv, "field"sv, "_lineRenderer"sv, "private LineRenderer _lineRenderer; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"SetLineRendererInPositions"sv, "field"sv, "_timeLife"sv, "private float _timeLife; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"SetLineRendererInPositions"sv, "field"sv, "丘丒与不丙丛下万丕"sv, "private float 丘丒与不丙丛下万丕; //Field offset: 0x5C"sv, ""sv, 9, 92},
-    {"SetLineRendererInPositions"sv, "field"sv, "丈万业丕丙丝丌丏不"sv, "private MiniPoolMonoBehaviour 丈万业丕丙丝丌丏不; //Field offset: 0x60"sv, ""sv, 10, 96},
+    {"SetLineRendererInPositions"sv, "field"sv, "一丗丂世丐与与丅三"sv, "private float 一丗丂世丐与与丅三; //Field offset: 0x5C"sv, ""sv, 9, 92},
+    {"SetLineRendererInPositions"sv, "field"sv, "丌丗丒丑丘三与丈丆"sv, "private MiniPoolMonoBehaviour 丌丗丒丑丘三与丈丆; //Field offset: 0x60"sv, ""sv, 10, 96},
     {"SetLineRendererInPositions"sv, "method"sv, "SetLineRendererInPositions"sv, "public SetLineRendererInPositions() { }"sv, ""sv, 12, -1},
     {"SetLineRendererInPositions"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"SetLineRendererInPositions"sv, "method"sv, "丁丗丈丕一不丟丞丒"sv, "internal void 丁丗丈丕一不丟丞丒(MiniPoolMonoBehaviour 下丌丐且下丞一丆一) { }"sv, ""sv, 16, -1},
-    {"SetLineRendererInPositions"sv, "method"sv, "万上且不东上一世一"sv, "internal void 万上且不东上一世一(float 与丒丘一丌不万万丘) { }"sv, ""sv, 18, -1},
-    {"SetLineRendererInPositions"sv, "method"sv, "丛丞业丄丐丅下丗东"sv, "internal void 丛丞业丄丐丅下丗东(Vector3[] 与丐丐丅丒丕丝丐丕) { }"sv, ""sv, 20, -1},
+    {"SetLineRendererInPositions"sv, "method"sv, "丏下丟丂丂世下丁丈"sv, "internal void 丏下丟丂丂世下丁丈(float 丏一丒上丛丝丏三丌) { }"sv, ""sv, 16, -1},
+    {"SetLineRendererInPositions"sv, "method"sv, "丙丌东一七与业丌丄"sv, "internal void 丙丌东一七与业丌丄(MiniPoolMonoBehaviour 丞丈下丞丟万丒丒世) { }"sv, ""sv, 18, -1},
+    {"SetLineRendererInPositions"sv, "method"sv, "丝丈下丒不丗丈与丛"sv, "internal void 丝丈下丒不丗丈与丛(Vector3[] 丐专丆丁一丁丘三丝) { }"sv, ""sv, 20, -1},
 }};
 }

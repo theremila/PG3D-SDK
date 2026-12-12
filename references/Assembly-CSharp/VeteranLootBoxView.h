@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"VeteranLootBoxView"sv, "field"sv, "progressLabel"sv, "private UILabel progressLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
     {"VeteranLootBoxView"sv, "field"sv, "progressBar"sv, "private List<UISprite> progressBar; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"VeteranLootBoxView"sv, "method"sv, "VeteranLootBoxView"sv, "public VeteranLootBoxView() { }"sv, ""sv, 10, -1},
-    {"VeteranLootBoxView"sv, "method"sv, "丁丙一丄丙一丟万三"sv, "protected virtual void 丁丙一丄丙一丟万三() { }"sv, ""sv, 12, -1},
-    {"VeteranLootBoxView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 14, -1},
-    {"VeteranLootBoxView"sv, "method"sv, "丐丅世丙丌丞一一与"sv, "private void 丐丅世丙丌丞一一与() { }"sv, ""sv, 16, -1},
-    {"VeteranLootBoxView"sv, "method"sv, "丕东东丆且丛业丆万"sv, "private void 丕东东丆且丛业丆万(丞上丁丐丟丛上丄万 且丄丐丄丒丌东丙万) { }"sv, ""sv, 18, -1},
-    {"VeteranLootBoxView"sv, "method"sv, "东与丌丘丗丙丁丙丈"sv, "protected virtual void 东与丌丘丗丙丁丙丈() { }"sv, ""sv, 20, -1},
+    {"VeteranLootBoxView"sv, "method"sv, "丄丕丁丑丁不世丑丟"sv, "protected virtual void 丄丕丁丑丁不世丑丟() { }"sv, ""sv, 12, -1},
+    {"VeteranLootBoxView"sv, "method"sv, "上丂丘丘七七丞丄东"sv, "private void 上丂丘丘七七丞丄东() { }"sv, ""sv, 14, -1},
+    {"VeteranLootBoxView"sv, "method"sv, "丐万丅下下丗丒世丝"sv, "protected virtual void 丐万丅下下丗丒世丝() { }"sv, ""sv, 16, -1},
+    {"VeteranLootBoxView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
+    {"VeteranLootBoxView"sv, "method"sv, "丕丟一丟七不丗丑一"sv, "private void 丕丟一丟七不丗丑一(一东丌丆丆一上万丄 丕世上丌丆丌丑丆且) { }"sv, ""sv, 20, -1},
 }};
 }

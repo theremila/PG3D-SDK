@@ -6,8 +6,8 @@ internal sealed class PumpkinHuntingPlayerCounter : MonoBehaviour
 	private TextMesh _counterText; //Field offset: 0x20
 	[SerializeField]
 	private Player_move_c playerOwner; //Field offset: 0x28
-	private Renderer 东丅上东丂业丝三丅; //Field offset: 0x30
-	private bool 丆丕丅丑丏丈丁丘丌; //Field offset: 0x38
+	private Renderer 业丞丂东专三七丘丒; //Field offset: 0x30
+	private bool 三一万丟丕业丞丐丟; //Field offset: 0x38
 
 	public PumpkinHuntingPlayerCounter() { }
 
@@ -17,10 +17,10 @@ internal sealed class PumpkinHuntingPlayerCounter : MonoBehaviour
 
 	internal void Update() { }
 
-	internal void 丅三丝世万一东与丄(int 且丌丑丟丟一世不丙) { }
+	internal void 不丛丘丝丗丌丈丅不(bool 丞丟丙丅下万丒丙七 = true) { }
 
-	internal void 且世东丛丙七且丅丄(bool 丞丟丟上七丗不下丐 = true) { }
+	internal void 与专丒丌丛下一上丁(int 丗丟世下不不丂丄丁) { }
 
-	private void 丝丛丏万东三丂丙业(string 一丈不丕丒三丙丆七, int 丏丟七东上上且丑且, int 且丌丑丟丟一世不丙) { }
+	private void 丐三与东丂世丝业一(string 丁一丐东丝下专丛丘, int 一丏上丌丈丈丘万丁, int 丗丟世下不不丂丄丁) { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_e7941721482b836ba59e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SlotInfo.cs"sv;
 inline constexpr std::array<Declaration, 35> declarations{{
-    {""sv, "class"sv, "SlotInfo"sv, "public class SlotInfo : 专丅丅丘下上万丐丕"sv, ""sv, 3, -1},
-    {"SlotInfo"sv, "field"sv, "_countGift"sv, "private 丁丕三丟业丟七专不 _countGift; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {""sv, "class"sv, "SlotInfo"sv, "public class SlotInfo : 丈世丒与丂上丂丞丛"sv, ""sv, 3, -1},
+    {"SlotInfo"sv, "field"sv, "_countGift"sv, "private 丑丑丗丂丝丗丕三专 _countGift; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"SlotInfo"sv, "field"sv, "gifts"sv, "public List<GiftCategory> gifts; //Field offset: 0x18"sv, "[HideInInspector]"sv, 7, 24},
     {"SlotInfo"sv, "field"sv, "gift"sv, "public GiftInfo gift; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"SlotInfo"sv, "field"sv, "index"sv, "public int index; //Field offset: 0x28"sv, "[HideInInspector]"sv, 10, 40},
@@ -31,17 +31,17 @@ inline constexpr std::array<Declaration, 35> declarations{{
     {"SlotInfo.PositionInScroll"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 43, -1},
     {"SlotInfo.PositionInScroll"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 45, -1},
     {"SlotInfo"sv, "method"sv, "SlotInfo"sv, "public SlotInfo() { }"sv, ""sv, 48, -1},
-    {"SlotInfo"sv, "method"sv, "SlotInfo"sv, "public SlotInfo(SlotInfo 东上业丞丂丕一丕丌) { }"sv, ""sv, 50, -1},
+    {"SlotInfo"sv, "method"sv, "SlotInfo"sv, "public SlotInfo(SlotInfo 丒丞三丘且丗丕丂七) { }"sv, ""sv, 50, -1},
     {"SlotInfo"sv, "method"sv, "get_category"sv, "public GiftCategory get_category() { }"sv, ""sv, 52, -1},
     {"SlotInfo"sv, "method"sv, "get_CountGift"sv, "public int get_CountGift() { }"sv, ""sv, 54, -1},
     {"SlotInfo"sv, "method"sv, "get_GiftCategoryType"sv, "public override GiftCategoryType get_GiftCategoryType() { }"sv, ""sv, 56, -1},
     {"SlotInfo"sv, "method"sv, "get_HasParts"sv, "public bool get_HasParts() { }"sv, ""sv, 58, -1},
     {"SlotInfo"sv, "method"sv, "get_PositionInScroll"sv, "public override int get_PositionInScroll() { }"sv, "[CompilerGenerated]"sv, 61, -1},
-    {"SlotInfo"sv, "method"sv, "set_CountGift"sv, "public void set_CountGift(int 丞丟丟上七丗不下丐) { }"sv, ""sv, 63, -1},
-    {"SlotInfo"sv, "method"sv, "set_PositionInScroll"sv, "public void set_PositionInScroll(int 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 66, -1},
-    {"SlotInfo"sv, "method"sv, "七丘七丅丟丌丌丝丒"sv, "public void 七丘七丅丟丌丌丝丒() { }"sv, ""sv, 68, -1},
-    {"SlotInfo"sv, "method"sv, "七丘七丅丟丌丌丝丒"sv, "internal void 七丘七丅丟丌丌丝丒(SlotInfo 七丛丂下丘丘下世上) { }"sv, ""sv, 70, -1},
-    {"SlotInfo"sv, "method"sv, "丅丁不丏丌世丁业丄"sv, "internal void 丅丁不丏丌世丁业丄(GiftCategoryType 专万丁丌且丌万丟丘) { }"sv, ""sv, 72, -1},
-    {"SlotInfo"sv, "method"sv, "丑丐丒丒不世丟丆丌"sv, "public bool 丑丐丒丒不世丟丆丌() { }"sv, ""sv, 74, -1},
+    {"SlotInfo"sv, "method"sv, "set_CountGift"sv, "public void set_CountGift(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 63, -1},
+    {"SlotInfo"sv, "method"sv, "set_PositionInScroll"sv, "public void set_PositionInScroll(int 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 66, -1},
+    {"SlotInfo"sv, "method"sv, "丕丂七丐业丌三丅东"sv, "public void 丕丂七丐业丌三丅东() { }"sv, ""sv, 68, -1},
+    {"SlotInfo"sv, "method"sv, "丕丂七丐业丌三丅东"sv, "internal void 丕丂七丐业丌三丅东(SlotInfo 专丈一丑下丆不丟丛) { }"sv, ""sv, 70, -1},
+    {"SlotInfo"sv, "method"sv, "丘丘丝丈丟丈丄丌丐"sv, "public bool 丘丘丝丈丟丈丄丌丐() { }"sv, ""sv, 72, -1},
+    {"SlotInfo"sv, "method"sv, "丞东三丁丕丒丈丗丝"sv, "internal void 丞东三丁丕丒丈丗丝(GiftCategoryType 丐丄丈业丆七丆不丕) { }"sv, ""sv, 74, -1},
 }};
 }

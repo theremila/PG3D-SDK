@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"StickyTurretShot"sv, "field"sv, "audioSource"sv, "private AudioSource audioSource; //Field offset: 0x78"sv, "[SerializeField]"sv, 17, 120},
     {"StickyTurretShot"sv, "method"sv, "StickyTurretShot"sv, "public StickyTurretShot() { }"sv, ""sv, 19, -1},
     {"StickyTurretShot"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 21, -1},
-    {"StickyTurretShot"sv, "method"sv, "三丕丁丕与丛丏丙万"sv, "private void 三丕丁丕与丛丏丙万(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑, float 七丒丙一丝三丆丑丅, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, string 丅不丗丘丗丒业丏丈) { }"sv, ""sv, 23, -1},
-    {"StickyTurretShot"sv, "method"sv, "丟丗丁丒丑一丏丟不"sv, "internal void 丟丗丁丒丑一丏丟不(Transform 下丑丞丛丛丏世丐丆, float 七丒丙一丝三丆丑丅, 东与一丈丄丅丒丟丁 且丗三七不丁丝一丐, string 丅不丗丘丗丒业丏丈, bool 丌丐上丟三丐丛丕丛) { }"sv, ""sv, 25, -1},
+    {"StickyTurretShot"sv, "method"sv, "丁丌丝丘丈丑丑一且"sv, "private void 丁丌丝丘丈丑丑一且(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏, float 上三丏丁丅下丝上专, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, string 丗丌丒丛丝丏上丘丕) { }"sv, ""sv, 23, -1},
+    {"StickyTurretShot"sv, "method"sv, "丝丁世丘世上七丙丑"sv, "internal void 丝丁世丘世上七丙丑(Transform 上世业且丁丝且丆丘, float 上三丏丁丅下丝上专, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, string 丗丌丒丛丝丏上丘丕, bool 丘丌三丝丆丙一专丈) { }"sv, ""sv, 25, -1},
 }};
 }

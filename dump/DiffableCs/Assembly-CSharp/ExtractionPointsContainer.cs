@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class ExtractionPointsContainer : VTableHolder, 三上丏丆东丙下丂丐
+internal sealed class ExtractionPointsContainer : VTableHolder, 丌三业丗丞与丕下丅
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,69 +12,69 @@ internal sealed class ExtractionPointsContainer : VTableHolder, 三上丏丆东�
 
 		public <>c() { }
 
-		internal int 丄丛丆丁丝一七丏东(Player_move_c p) { }
+		internal int 丆丞丏丈丆丏上丙与(Player_move_c p) { }
 
 	}
 
-	private enum 一七丞业与丌丕上丒 : int
+	[CompilerGenerated]
+	private sealed class 丐丞万上丏丐丈不丌
+	{
+		public int playerId; //Field offset: 0x10
+
+		public 丐丞万上丏丐丈不丌() { }
+
+		internal bool 东丗世丈丁丟丈丒丏(Player_move_c p) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 专与丑丑上丒丈业丁
+	{
+		public int photonOwnerId; //Field offset: 0x10
+
+		public 专与丑丑上丒丈业丁() { }
+
+		internal bool 丂丗七丁专丂丞专丏(Player_move_c p) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 且丞丞丁丕一丕下丟
+	{
+		public int photonOwnerId; //Field offset: 0x10
+
+		public 且丞丞丁丕一丕下丟() { }
+
+		internal bool 下丟专丞丕丘丈专与(Player_move_c p) { }
+
+	}
+
+	private enum 丞专丅不丁世丛不一 : int
 	{
 		notActivated = 0,
 		activated = 1,
 		finished = 2,
 	}
 
-	[CompilerGenerated]
-	private sealed class 万丞且丙东丏丕丛丛
-	{
-		public int photonOwnerId; //Field offset: 0x10
-
-		public 万丞且丙东丏丕丛丛() { }
-
-		internal bool 丄且丏丛丙丐丑丐专(Player_move_c p) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈丕丙上丅丛世丛丘
-	{
-		public int photonOwnerId; //Field offset: 0x10
-
-		public 丈丕丙上丅丛世丛丘() { }
-
-		internal bool 不丕丁丄万东丑丏下(Player_move_c p) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上一下丏不丝丑且丒
-	{
-		public int playerId; //Field offset: 0x10
-
-		public 上一下丏不丝丑且丒() { }
-
-		internal bool 丄七丘丅丛丗世不丕(Player_move_c p) { }
-
-	}
-
-	private static ExtractionPointsContainer 下万丝丛业丁一丕丁; //Field offset: 0x0
-	private 一七丞业与丌丕上丒 丛丆专丅与不一丗与; //Field offset: 0x30
+	private static ExtractionPointsContainer 上业三三专丝世业世; //Field offset: 0x0
+	private 丞专丅不丁世丛不一 丒丐丝丝不丆一丏丕; //Field offset: 0x30
 	[SerializeField]
 	private List<ExtractionPoint> extractionPoints; //Field offset: 0x38
-	private bool 万丙丝三与丟丈丆丌; //Field offset: 0x40
-	private List<Player_move_c> 三一丌且一丏丄丏与; //Field offset: 0x48
-	private ExtractionPoint 上丒丂丆丒一丄丟丑; //Field offset: 0x50
+	private bool 东专丙丛上一丞万丏; //Field offset: 0x40
+	private List<Player_move_c> 丙丑不下丒上丏丂丙; //Field offset: 0x48
+	private ExtractionPoint 下丞丟三东业丟丐一; //Field offset: 0x50
 
-	internal static ExtractionPointsContainer 丒丘丆丒丟丕万东东
-	{
-		internal get { } //Length: 54
-	}
-
-	internal static bool 丘丕与三丂丏丈业七
+	internal static bool 上丌丆丐丁七丌丗丏
 	{
 		internal get { } //Length: 149
 	}
 
-	internal static bool 丝业丟丌下丆万丆丗
+	internal static ExtractionPointsContainer 丑一三丏不丞上丅万
+	{
+		internal get { } //Length: 54
+	}
+
+	internal static bool 丞上不丘丛世丈丆丏
 	{
 		internal get { } //Length: 149
 	}
@@ -85,48 +85,48 @@ internal sealed class ExtractionPointsContainer : VTableHolder, 三上丏丆东�
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	private void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 丝丏丅不七丐一七丕) { }
+	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 丂丝世丏丘三丞丒丂) { }
 
 	private void Update() { }
 
-	internal void 一丛丗业世丄七丆丙(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	private void 丁丘世丆丈不丆丅不(bool 丞丟丙丅下万丒丙七) { }
 
-	internal void 丁丕丗东丅丄丆丐万() { }
+	private void 丅丝丄丞丘丐上业丈() { }
 
-	internal static bool 丂万与丄丗丄且丟丂() { }
+	internal static bool 丆丏丙专丙不丌丌丞() { }
 
-	private void 丆业丘丈下丅不一丌(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	internal void 丆且与三世丐丐丈丑() { }
 
-	internal void 三七丈专东世一丁业() { }
+	internal static bool 万丈万丞业东丘七丅() { }
 
-	private void 三丈丟七丕丄丞丟丁(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	internal void 万下万万与丆丁上丒() { }
 
-	private void 下专万丆丂丁丒且业(int 丝丐丏且专世且丄东) { }
+	internal void 上丂一三丏丕与丒丛(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	private void 丏丑丁丐丂且丝业丄() { }
+	internal static ExtractionPointsContainer 丌丗丆丌不丑丝世下() { }
 
-	internal static ExtractionPointsContainer 丑下与丕一丈丅丁丛() { }
+	private void 不七丗丞丝丂一专丟(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	private void 丒丟不丘世丄三专丝(int 丝丐丏且专世且丄东) { }
+	private void 丏丈业丁丆丄丞丄上(Int32[] 丒一三丏丘一丌世丐) { }
 
-	internal void 专丄专丕丂丈与三丘() { }
+	private void 专万丅一丐业丌丗万(int 丗且丗丐下丈丞且丑) { }
 
-	private void 专丞万丏三丅业世丄(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	private void 丗丈丝七东与不丒丐() { }
 
-	private void 且丆丛下丗不三且且(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	internal void 世业丅丌丘丐且丑三() { }
 
-	internal static bool 且丕丕丕丅东与丙丒() { }
+	private void 丘丒丞丙丑丟丂专与(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	private void 世丏世丕丝万丘丗丙() { }
+	internal void 业丂专下上业丆丌与() { }
 
-	private void 丛下丂丙七丙丙与丈(bool 丞丟丟上七丗不下丐) { }
+	private void 丛丈与丘东丆丕丗且(int 丗且丗丐下丈丞且丑) { }
 
-	internal bool 东丗七丄丒不万丝丟(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	private void 东不丒且三丞丒万丅(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	internal void 丝丂万丛丈下下专丝() { }
+	private void 丝丄丛上万丁丟丌丛(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	private void 丟丅下世不世不上丐(Int32[] 世上丆丞丆丑上丒上) { }
+	internal bool 丟丞丟与丟丝丁丄丙(Player_move_c 一丐丈世丐世丙丙一) { }
 
 }

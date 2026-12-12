@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/MoveToTargetCurrentA
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "MoveToTargetCurrentAiState"sv, "internal class MoveToTargetCurrentAiState : CurrentAiState"sv, ""sv, 3, -1},
     {"MoveToTargetCurrentAiState"sv, "method"sv, "MoveToTargetCurrentAiState"sv, "public MoveToTargetCurrentAiState() { }"sv, ""sv, 6, -1},
-    {"MoveToTargetCurrentAiState"sv, "method"sv, "丛丄一世丆七丆东丛"sv, "internal virtual 丈东丁三与丕丘三丅 丛丄一世丆七丆东丛(丈东丁三与丕丘三丅 与万丙丕丕丆丞上丆) { }"sv, ""sv, 8, -1},
+    {"MoveToTargetCurrentAiState"sv, "method"sv, "丙丁与专且丙丂上丏"sv, "internal virtual 与丐东七丂丅丈丆下 丙丁与专且丙丂上丏(与丐东七丂丅丈丆下 不不丅丟丅不东丒不) { }"sv, ""sv, 8, -1},
 }};
 }

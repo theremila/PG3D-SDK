@@ -22,12 +22,12 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UIForwardEvents"sv, "method"sv, "UIForwardEvents"sv, "public UIForwardEvents() { }"sv, ""sv, 17, -1},
     {"UIForwardEvents"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 19, -1},
     {"UIForwardEvents"sv, "method"sv, "OnDoubleClick"sv, "private void OnDoubleClick() { }"sv, ""sv, 21, -1},
-    {"UIForwardEvents"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 丏丟七东上上且丑且) { }"sv, ""sv, 23, -1},
-    {"UIForwardEvents"sv, "method"sv, "OnDrop"sv, "private void OnDrop(GameObject 上且不丌万丒丛一丆) { }"sv, ""sv, 25, -1},
-    {"UIForwardEvents"sv, "method"sv, "OnHover"sv, "private void OnHover(bool 三丛与业业三丛丒三) { }"sv, ""sv, 27, -1},
-    {"UIForwardEvents"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丏不七丁丑丞东丁下) { }"sv, ""sv, 29, -1},
-    {"UIForwardEvents"sv, "method"sv, "OnScroll"sv, "private void OnScroll(float 丏丟七东上上且丑且) { }"sv, ""sv, 31, -1},
-    {"UIForwardEvents"sv, "method"sv, "OnSelect"sv, "private void OnSelect(bool 丑上七丁万丙不丈丟) { }"sv, ""sv, 33, -1},
+    {"UIForwardEvents"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }"sv, ""sv, 23, -1},
+    {"UIForwardEvents"sv, "method"sv, "OnDrop"sv, "private void OnDrop(GameObject 丂丄丝丂业一丝丆丟) { }"sv, ""sv, 25, -1},
+    {"UIForwardEvents"sv, "method"sv, "OnHover"sv, "private void OnHover(bool 业世丐东丐丗丞万丌) { }"sv, ""sv, 27, -1},
+    {"UIForwardEvents"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 上丝上丏丟丑万丘丂) { }"sv, ""sv, 29, -1},
+    {"UIForwardEvents"sv, "method"sv, "OnScroll"sv, "private void OnScroll(float 一丏上丌丈丈丘万丁) { }"sv, ""sv, 31, -1},
+    {"UIForwardEvents"sv, "method"sv, "OnSelect"sv, "private void OnSelect(bool 不业业丏不丅下丌七) { }"sv, ""sv, 33, -1},
     {"UIForwardEvents"sv, "method"sv, "OnSubmit"sv, "private void OnSubmit() { }"sv, ""sv, 35, -1},
 }};
 }

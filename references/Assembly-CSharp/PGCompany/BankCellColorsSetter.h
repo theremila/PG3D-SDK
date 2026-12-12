@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/BankCellColorsSetter.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany"sv, "class"sv, "BankCellColorsSetter"sv, "internal class BankCellColorsSetter : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.BankCellColorsSetter"sv, "class"sv, "丗丏与丂丝与丗三东"sv, "private sealed class 丗丏与丂丝与丗三东"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PGCompany.BankCellColorsSetter.丗丏与丂丝与丗三东"sv, "field"sv, "real"sv, "public int real; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PGCompany.BankCellColorsSetter.丗丏与丂丝与丗三东"sv, "method"sv, "丗丏与丂丝与丗三东"sv, "public 丗丏与丂丝与丗三东() { }"sv, ""sv, 10, -1},
-    {"PGCompany.BankCellColorsSetter.丗丏与丂丝与丗三东"sv, "method"sv, "一丂丐丝业丛业丄丁"sv, "internal bool 一丂丐丝业丛业丄丁(BankCellColorsSetterData d) { }"sv, ""sv, 12, -1},
+    {"PGCompany.BankCellColorsSetter"sv, "class"sv, "不一丏丅丗上丐丐丏"sv, "private sealed class 不一丏丅丗上丐丐丏"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PGCompany.BankCellColorsSetter.不一丏丅丗上丐丐丏"sv, "field"sv, "real"sv, "public int real; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PGCompany.BankCellColorsSetter.不一丏丅丗上丐丐丏"sv, "method"sv, "不一丏丅丗上丐丐丏"sv, "public 不一丏丅丗上丐丐丏() { }"sv, ""sv, 10, -1},
+    {"PGCompany.BankCellColorsSetter.不一丏丅丗上丐丐丏"sv, "method"sv, "与丗且丆东丈丏下三"sv, "internal bool 与丗且丆东丈丏下三(BankCellColorsSetterData d) { }"sv, ""sv, 12, -1},
     {"PGCompany.BankCellColorsSetter"sv, "field"sv, "_data"sv, "private List<BankCellColorsSetterData> _data; //Field offset: 0x20"sv, "[SerializeField]"sv, 17, 32},
     {"PGCompany.BankCellColorsSetter"sv, "method"sv, "BankCellColorsSetter"sv, "public BankCellColorsSetter() { }"sv, ""sv, 19, -1},
-    {"PGCompany.BankCellColorsSetter"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(int 丗下丁三丐万丅下丈) { }"sv, ""sv, 21, -1},
+    {"PGCompany.BankCellColorsSetter"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 丒丏丆一丞丛丘丙丐) { }"sv, ""sv, 21, -1},
 }};
 }

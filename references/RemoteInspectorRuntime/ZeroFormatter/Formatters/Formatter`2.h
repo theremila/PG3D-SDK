@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"ZeroFormatter.Formatters.Formatter"sv, "field"sv, "defaultFormatter"sv, "private static Formatter<TTypeResolver, T> defaultFormatter; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ZeroFormatter.Formatters.Formatter"sv, "property"sv, "Default"sv, "public private static Formatter<TTypeResolver, T> Default"sv, ""sv, 7, -1},
     {"ZeroFormatter.Formatters.Formatter.Default"sv, "accessor"sv, "get"sv, "get { } //Length: 153"sv, ""sv, 9, -1},
-    {"ZeroFormatter.Formatters.Formatter.Default"sv, "accessor"sv, "set"sv, "private set { } //Length: 336"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Formatters.Formatter.Default"sv, "accessor"sv, "set"sv, "private set { } //Length: 594"sv, ""sv, 10, -1},
     {"ZeroFormatter.Formatters.Formatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 13, -1},
     {"ZeroFormatter.Formatters.Formatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 15, -1},
     {"ZeroFormatter.Formatters.Formatter"sv, "method"sv, "Formatter`2"sv, "private static Formatter`2() { }"sv, ""sv, 18, -1},

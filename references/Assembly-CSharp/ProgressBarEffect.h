@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"ProgressBarEffect"sv, "field"sv, "particleSystem"sv, "public ParticleSystem particleSystem; //Field offset: 0x40"sv, "[Header(\"Particle System Reference\")]"sv, 12, 64},
     {"ProgressBarEffect"sv, "field"sv, "currentMax"sv, "public float currentMax; //Field offset: 0x48"sv, ""sv, 13, 72},
     {"ProgressBarEffect"sv, "method"sv, "ProgressBarEffect"sv, "public ProgressBarEffect() { }"sv, ""sv, 15, -1},
-    {"ProgressBarEffect"sv, "method"sv, "EmitDamageChunk"sv, "public void EmitDamageChunk(float 下业丟三专三与丂丏) { }"sv, ""sv, 17, -1},
-    {"ProgressBarEffect"sv, "method"sv, "EmitDamageChunk"sv, "public void EmitDamageChunk(float 下上不三丞丄丒东一, float 丝七丙丈丄丒丌世丞) { }"sv, ""sv, 19, -1},
+    {"ProgressBarEffect"sv, "method"sv, "EmitDamageChunk"sv, "public void EmitDamageChunk(float 三专丏丅丒与丐丗专) { }"sv, ""sv, 17, -1},
+    {"ProgressBarEffect"sv, "method"sv, "EmitDamageChunk"sv, "public void EmitDamageChunk(float 丞丞七丕丏丌丗业三, float 丒丅丕上丘丞丘丈丘) { }"sv, ""sv, 19, -1},
     {"ProgressBarEffect"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 21, -1},
     {"ProgressBarEffect"sv, "method"sv, "TestEmit"sv, "public void TestEmit() { }"sv, "[ContextMenu(\"test\")]"sv, 24, -1},
 }};

@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 public sealed class AdvertisementController : MonoBehaviour
 {
-	internal enum 丌三丞世丂丈不丌专 : int
+	internal enum 丏丏丁不下专且丆东 : int
 	{
 		Idle = 0,
 		Checking = 1,
@@ -13,27 +13,27 @@ public sealed class AdvertisementController : MonoBehaviour
 		Closed = 6,
 	}
 
-	private Texture2D 三丘丆万业世丝世丅; //Field offset: 0x20
-	private UnityWebRequest 丒东丌三丑三丕万专; //Field offset: 0x28
-	private 丌三丞世丂丈不丌专 丈不专丝专丈丕丅三; //Field offset: 0x30
-	private float 东丑专不上且丒丕下; //Field offset: 0x34
-	private UnityWebRequest 丘丙丅丏丙三且丞三; //Field offset: 0x38
+	private Texture2D 世丅丂业丁丄丑业丑; //Field offset: 0x20
+	private UnityWebRequest 丄业丁丝一丕且丈与; //Field offset: 0x28
+	private 丏丏丁不下专且丆东 业丑专丛三世丈丞丟; //Field offset: 0x30
+	private float 丗丁七丒丌丝与一七; //Field offset: 0x34
+	private UnityWebRequest 丑丏丘丕丌不一不丛; //Field offset: 0x38
 	public bool updateBanner; //Field offset: 0x40
 	public bool updateFromMultiBanner; //Field offset: 0x41
 
-	internal bool 下丛丏丑丕丗丂丗丞
-	{
-		internal get { } //Length: 22
-	}
-
-	public Texture2D 业七一世丘东丘东上
+	public Texture2D 丂丄丐丘丟三丏丌丂
 	{
 		 get { } //Length: 5
 	}
 
-	public 丌三丞世丂丈不丌专 丛丅丏万丁丌世丒世
+	public 丏丏丁不下专且丆东 丏丈世丟丑丑丟丅上
 	{
 		 get { } //Length: 4
+	}
+
+	internal bool 丙丛业丗丄丝丄丞丑
+	{
+		internal get { } //Length: 22
 	}
 
 	public AdvertisementController() { }
@@ -42,7 +42,7 @@ public sealed class AdvertisementController : MonoBehaviour
 
 	public Texture2D get_AdvertisementTexture() { }
 
-	public 丌三丞世丂丈不丌专 get_CurrentState() { }
+	public 丏丏丁不下专且丆东 get_CurrentState() { }
 
 	private void OnDestroy() { }
 
@@ -50,6 +50,6 @@ public sealed class AdvertisementController : MonoBehaviour
 
 	private void Update() { }
 
-	internal bool 丌东世且业丟业丂丄() { }
+	internal bool 丁且万丏丅丁丙丈丘() { }
 
 }

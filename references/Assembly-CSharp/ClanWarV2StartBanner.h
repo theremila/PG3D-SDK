@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"ClanWarV2StartBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
     {"ClanWarV2StartBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
     {"ClanWarV2StartBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 16, -1},
-    {"ClanWarV2StartBanner"sv, "method"sv, "与丏丁丛丐七丕下不"sv, "private void 与丏丁丛丐七丕下不() { }"sv, ""sv, 18, -1},
+    {"ClanWarV2StartBanner"sv, "method"sv, "业丅丄与世世丝丗一"sv, "private void 业丅丄与世世丝丗一() { }"sv, ""sv, 18, -1},
 }};
 }

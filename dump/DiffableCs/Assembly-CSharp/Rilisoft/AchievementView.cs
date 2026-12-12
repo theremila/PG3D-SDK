@@ -2,10 +2,10 @@ namespace Rilisoft;
 
 public class AchievementView : MonoBehaviour
 {
-	private static Dictionary<String, Texture> 丕万丌丌三丝万丅丗; //Field offset: 0x0
+	private static Dictionary<String, Texture> 且丞万三三不丙丄丕; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<AchievementView> 丄一一东丐丑世丕丗; //Field offset: 0x8
-	private 丐丞世世下丐丗丈丅 丗丌丟上丑丛丗丘三; //Field offset: 0x20
+	private static Action<AchievementView> 丟不丙东下丟丏丒专; //Field offset: 0x8
+	private 业丑上丛业世丘业丕 丘丏丈丌三丌丄业七; //Field offset: 0x20
 	[SerializeField]
 	private UISprite _spriteIcon; //Field offset: 0x28
 	[SerializeField]
@@ -17,7 +17,7 @@ public class AchievementView : MonoBehaviour
 	[SerializeField]
 	private UITexture _textureBackground; //Field offset: 0x48
 
-	internal static event Action<AchievementView> 丄一一东丐丑世丕丗
+	internal static event Action<AchievementView> 丟不丙东下丟丏丒专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -25,7 +25,7 @@ public class AchievementView : MonoBehaviour
 		internal remove { } //Length: 261
 	}
 
-	public 丐丞世世下丐丗丈丅 丐丞世世下丐丗丈丅
+	public 业丑上丛业世丘业丕 业丑上丛业世丘业丕
 	{
 		 get { } //Length: 5
 		 set { } //Length: 625
@@ -37,24 +37,24 @@ public class AchievementView : MonoBehaviour
 
 	private void Awake() { }
 
-	public 丐丞世世下丐丗丈丅 get_Achievement() { }
+	public 业丑上丛业世丘业丕 get_Achievement() { }
 
 	private void OnClick() { }
 
 	private void OnDestroy() { }
 
-	public void set_Achievement(丐丞世世下丐丗丈丅 丞丟丟上七丗不下丐) { }
+	public void set_Achievement(业丑上丛业世丘业丕 丞丟丙丅下万丒丙七) { }
+
+	private void 丆上丄丛丙专万丂丆() { }
+
+	private void 上不丈世丞三下且下(bool 丏丛丒下万一丂三业, bool 下丙丌丐三丞世丆下) { }
+
+	internal static Texture 丑东且上丗且丄七上(业丑上丛业世丘业丕 丄丝业东丌丁一专丛) { }
 
 	[CompilerGenerated]
-	internal static void 丌一丑丁丈丞丐七丅(Action<AchievementView> 丞丟丟上七丗不下丐) { }
-
-	private void 丌万一东丁丕丂丅上(bool 丙不丙丟专不七且一, bool 与丘业七丒一万七业) { }
+	internal static void 世业三与丏丏不丗不(Action<AchievementView> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 专丕七丛丞一一不丈(Action<AchievementView> 丞丟丟上七丗不下丐) { }
-
-	internal static Texture 业丙东七丆丁丂不丁(丐丞世世下丐丗丈丅 丗丙业丝丟东上业丂) { }
-
-	private void 丛世不不丝专七丅一() { }
+	internal static void 业下丛丟丈丞丈且丝(Action<AchievementView> 丞丟丙丅下万丒丙七) { }
 
 }

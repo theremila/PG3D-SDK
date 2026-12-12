@@ -2,8 +2,8 @@
 
 internal sealed class ClanInteractiveSlideTutorial : PGBehaviour
 {
-	private String[] 丟丟丏丑丒丐丄丌上; //Field offset: 0x50
-	private String[] 丒丏丕丞丟上丟且丘; //Field offset: 0x58
+	private String[] 东丌丑丈丛丄丂丏丘; //Field offset: 0x50
+	private String[] 业世一丒丌七丘不业; //Field offset: 0x58
 	[SerializeField]
 	private CharactersCorousel CharactersCorousel; //Field offset: 0x60
 
@@ -17,6 +17,6 @@ internal sealed class ClanInteractiveSlideTutorial : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 东一丏丂丑丏丂一下(int 丟丝万丏丟丑丈丗业) { }
+	private void 丂与不专万世专丑丟(int 三丄丛丛丌丂三丂丏) { }
 
 }

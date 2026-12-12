@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SkinsManagerPixlGun.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "SkinsManagerPixlGun"sv, "internal sealed class SkinsManagerPixlGun : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SkinsManagerPixlGun"sv, "field"sv, "且且与不丐丑丑丂丟"sv, "internal static SkinsManagerPixlGun 且且与不丐丑丑丂丟; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"SkinsManagerPixlGun"sv, "field"sv, "丛丆业丐业上东丙丁"sv, "private readonly Hashtable 丛丆业丐业上东丙丁; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"SkinsManagerPixlGun"sv, "field"sv, "丄丆丅丒丝丌业丌丕"sv, "internal static SkinsManagerPixlGun 丄丆丅丒丝丌业丌丕; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"SkinsManagerPixlGun"sv, "field"sv, "东丕万丗丗东一丅上"sv, "private readonly Hashtable 东丕万丗丗东一丅上; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"SkinsManagerPixlGun"sv, "method"sv, "SkinsManagerPixlGun"sv, "private static SkinsManagerPixlGun() { }"sv, ""sv, 8, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "SkinsManagerPixlGun"sv, "public SkinsManagerPixlGun() { }"sv, ""sv, 10, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 12, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
-    {"SkinsManagerPixlGun"sv, "method"sv, "丏东世丂丈丂丂上丆"sv, "internal object 丏东世丂丈丂丂上丆(string 下上不丝与一专丑丐) { }"sv, ""sv, 20, -1},
-    {"SkinsManagerPixlGun"sv, "method"sv, "丟丘东丑丞三丗上丙"sv, "private void 丟丘东丑丞三丗上丙(Scene 与丙丄丄万专丈丄丅, LoadSceneMode 与丘东丑丛上不丌丏) { }"sv, ""sv, 22, -1},
+    {"SkinsManagerPixlGun"sv, "method"sv, "不万上业三丐丂丕丐"sv, "private void 不万上业三丐丂丕丐(Scene 丐东丕且东丑万丑丆, LoadSceneMode 丗东万丌业东丞丌丌) { }"sv, ""sv, 20, -1},
+    {"SkinsManagerPixlGun"sv, "method"sv, "不不且丄万丙上一三"sv, "internal object 不不且丄万丙上一三(string 东丕一丐下丝丄丌丅) { }"sv, ""sv, 22, -1},
 }};
 }

@@ -12,12 +12,12 @@ internal sealed class FortBossSpawnMob : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 七不丑丗一丈东下东(BaseBot x) { }
+		internal bool 东丕丞七专丗丁丞丝(BaseBot x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丏丟业七丒不丗丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟世丌丗丆业丐丘且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ internal sealed class FortBossSpawnMob : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丏丟业七丒不丗丐(int <>1__state) { }
+		public 丟世丌丗丆业丐丘且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,14 +55,14 @@ internal sealed class FortBossSpawnMob : PGBehaviour
 
 	}
 
-	private const string 丐专下三业业三东与; //Field offset: 0x0
+	private const string 丄三丆东丐丙上东丁; //Field offset: 0x0
 	[SerializeField]
 	private List<String> _spawnBot; //Field offset: 0x50
 	public int maxCountSpawnMob; //Field offset: 0x58
 	public float timeForSpawnMob; //Field offset: 0x5C
-	private List<BaseBot> 世七丑丟丗丘丛专丝; //Field offset: 0x60
-	private Coroutine 丞丙丁与丑业丏丑丌; //Field offset: 0x68
-	private BaseBot 丒丂丌七丞丄丂七丐; //Field offset: 0x70
+	private List<BaseBot> 丁下丈丁丛丁丕七丑; //Field offset: 0x60
+	private Coroutine 七业丆三不与丌不丙; //Field offset: 0x68
+	private BaseBot 丕丕七丝上专丕丐丆; //Field offset: 0x70
 
 	public FortBossSpawnMob() { }
 
@@ -70,15 +70,15 @@ internal sealed class FortBossSpawnMob : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丆世七世丛丅万丛上() { }
+	private void 丈下一丑三丆丟上一(string 世丅上东东下丒万丟) { }
 
-	private void 丌丁世下丒丂丈业下(BotAiController 丙万丆专丟丟丒上丒) { }
+	private void 丑丝丝丑丂下丈三丟(BotAiController 与丐一丏丌丄业丄一) { }
 
-	internal void 丗一下下丅丅丞不丑() { }
+	internal void 专七丁丄万丒丛三一() { }
 
-	private void 丘丆丙丘丄丄丝且丄(string 丐丛丘丏丈万丗丛且) { }
+	[IteratorStateMachine(typeof(丟世丌丗丆业丐丘且))]
+	private IEnumerator 丙三丄丑不丅丌丝丞() { }
 
-	[IteratorStateMachine(typeof(丌丏丟业七丒不丗丐))]
-	private IEnumerator 丝与丟业下丟丒下丑() { }
+	private void 丞丛丟与丟丄丘丌与() { }
 
 }

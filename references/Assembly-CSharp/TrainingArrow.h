@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/TrainingArrow.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TrainingArrow"sv, "internal sealed class TrainingArrow : MonoBehaviour"sv, ""sv, 3, -1},
     {"TrainingArrow"sv, "field"sv, "arrowDelta"sv, "public Vector2 arrowDelta; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"TrainingArrow"sv, "field"sv, "丅专东丁丞上业丝丁"sv, "private Vector2 丅专东丁丞上业丝丁; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"TrainingArrow"sv, "field"sv, "与丑三与丞上丄下丐"sv, "private RectTransform 与丑三与丞上丄下丐; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"TrainingArrow"sv, "field"sv, "丄丐与丆丕丟下丗丆"sv, "private Tweener 丄丐与丆丕丟下丗丆; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"TrainingArrow"sv, "field"sv, "且丅业丅丂丛丐丈不"sv, "private Vector2 且丅业丅丂丛丐丈不; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"TrainingArrow"sv, "field"sv, "丈上世丐且三丌下世"sv, "private RectTransform 丈上世丐且三丌下世; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"TrainingArrow"sv, "field"sv, "丒丗万丟丑世丂丒丛"sv, "private Tweener 丒丗万丟丑世丂丒丛; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"TrainingArrow"sv, "method"sv, "TrainingArrow"sv, "public TrainingArrow() { }"sv, ""sv, 10, -1},
     {"TrainingArrow"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"TrainingArrow"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"TrainingArrow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"TrainingArrow"sv, "method"sv, "SetAnchoredPosition"sv, "public void SetAnchoredPosition(Vector3 三三丟丝丕丝上丕专) { }"sv, ""sv, 18, -1},
-    {"TrainingArrow"sv, "method"sv, "东不丞东丂不丄不丕"sv, "private void 东不丞东丂不丄不丕() { }"sv, ""sv, 20, -1},
+    {"TrainingArrow"sv, "method"sv, "SetAnchoredPosition"sv, "public void SetAnchoredPosition(Vector3 上丁丄东专丅丂丏下) { }"sv, ""sv, 18, -1},
+    {"TrainingArrow"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 20, -1},
 }};
 }

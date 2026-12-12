@@ -2,14 +2,14 @@
 
 internal class FpcShoppingAreaStateController : AreaBase
 {
-	public 东丘丞丁丘上丞丅丛 defaultState; //Field offset: 0x60
+	public 与丁丙一丂不丂丗丈 defaultState; //Field offset: 0x60
 	public GameObject availableBorder; //Field offset: 0x68
 	public GameObject boughteBorder; //Field offset: 0x70
 	public GameObject notavailableBorder; //Field offset: 0x78
 	[CompilerGenerated]
-	private 东丘丞丁丘上丞丅丛 <丏专丙丙丅世丌专丂>k__BackingField; //Field offset: 0x80
+	private 与丁丙一丂不丂丗丈 <丑丂丘丛三丐丘丄不>k__BackingField; //Field offset: 0x80
 
-	internal 东丘丞丁丘上丞丅丛 丌三丞世丂丈不丌专
+	internal 与丁丙一丂不丂丗丈 丏丏丁不下专且丆东
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -21,12 +21,12 @@ internal class FpcShoppingAreaStateController : AreaBase
 
 	protected virtual void Awake() { }
 
-	internal void 丑丁七丙丙上丏丒丐(东丘丞丁丘上丞丅丛 三丌丌丗丅万与万且) { }
+	internal void 丏丆丒丘三丑丙不丑(与丁丙一丂不丂丗丈 上丕丆世丁三世丘丙) { }
 
 	[CompilerGenerated]
-	internal 东丘丞丁丘上丞丅丛 丕丂丒丌丅专丅东业() { }
+	private void 丒三三丈业丙且丌丝(与丁丙一丂不丂丗丈 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	private void 世丏丞不万下三世丄(东丘丞丁丘上丞丅丛 丞丟丟上七丗不下丐) { }
+	internal 与丁丙一丂不丂丗丈 专业一丄丅丌丑丄丏() { }
 
 }

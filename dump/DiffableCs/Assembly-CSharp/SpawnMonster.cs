@@ -2,21 +2,21 @@
 
 public class SpawnMonster : MonoBehaviour
 {
-	private float 与丂下不丂丝与丈丙; //Field offset: 0x20
-	private float 东七丂不丘丘与丟丐; //Field offset: 0x24
-	private GameObject 丏丄丟丑专丄与下丄; //Field offset: 0x28
-	private Rect 丞下丙丝丂丘三丄丆; //Field offset: 0x30
-	private NavMeshAgent 丂丙且丗与上上丆丒; //Field offset: 0x40
-	private Sounds 丟上丟不下丒丌下下; //Field offset: 0x48
-	private Vector2 与东不丅专丛丟世丗; //Field offset: 0x50
+	private float 丑丟丅丕丗丕下丐丌; //Field offset: 0x20
+	private float 上丗三丄丏丘丂专业; //Field offset: 0x24
+	private GameObject 丂丄专丈丗丆丘丒上; //Field offset: 0x28
+	private Rect 丂丘丙丞世三丅丌不; //Field offset: 0x30
+	private NavMeshAgent 丑丟丏七丂丄东专丟; //Field offset: 0x40
+	private Sounds 丅世丟丟丘丕万丑下; //Field offset: 0x48
+	private Vector2 上丘一丈丒专丅下丅; //Field offset: 0x50
 	public GameObject[] _targetCyclePoints; //Field offset: 0x58
-	private Vector3 丌丒丂丟丅丝业业丅; //Field offset: 0x60
-	private float 丑丌丐丝上下丅一丕; //Field offset: 0x6C
-	private float 专下丗丈丆业且丘丕; //Field offset: 0x70
+	private Vector3 丅一丅与丗丒业丞丕; //Field offset: 0x60
+	private float 丟上三丅万与丘东一; //Field offset: 0x6C
+	private float 丂丁丑不业丅丒丐上; //Field offset: 0x70
 	public bool isCycle; //Field offset: 0x74
 	public bool shouldMove; //Field offset: 0x75
 
-	public bool 丅丕丂丐下万丒东上
+	public bool 丑业丂丆与世丝丆丝
 	{
 		 get { } //Length: 5
 		 set { } //Length: 95
@@ -28,12 +28,12 @@ public class SpawnMonster : MonoBehaviour
 
 	public bool get_ShouldMove() { }
 
-	public void set_ShouldMove(bool 丞丟丟上七丗不下丐) { }
+	public void set_ShouldMove(bool 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丒万丝丗且丄万业万() { }
+	private void 东丕丙丘三一专下丂() { }
 
 }

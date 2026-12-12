@@ -2,19 +2,19 @@
 
 internal sealed class GotToNextLevel : MonoBehaviour
 {
-	internal static GotToNextLevel 下万丝丛业丁一丕丁; //Field offset: 0x0
-	private static string 丁不丄丄一业七丛专; //Field offset: 0x8
+	internal static GotToNextLevel 上业三三专丝世业世; //Field offset: 0x0
+	private static string 丁丕丂丄丞且不丐丛; //Field offset: 0x8
 	[SerializeField]
 	private string nextSceneName; //Field offset: 0x20
-	private Action 丒丝与丆丐下一丑丂; //Field offset: 0x28
-	private GameObject 万丑与上七丌丟丗丄; //Field offset: 0x30
-	private Player_move_c 丈丅丁丒丁世业丑丟; //Field offset: 0x38
-	private bool 丄丛丑丌丟万丑丐丆; //Field offset: 0x40
+	private Action 丕丆丝丛丗东且下丕; //Field offset: 0x28
+	private GameObject 丆丁丅丕业丄丝丆丛; //Field offset: 0x30
+	private Player_move_c 丌丏丗专丘东一丟丒; //Field offset: 0x38
+	private bool 丗下丗不业丘丗丅丒; //Field offset: 0x40
 	[CompilerGenerated]
-	private EventHandler 丟上丂三丙丐三且丑; //Field offset: 0x48
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x50
+	private EventHandler 东丂丏业上丛一丙丘; //Field offset: 0x48
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x50
 
-	public event EventHandler 丟上丂三丙丐三且丑
+	public event EventHandler 东丂丏业上丛一丙丘
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -25,7 +25,7 @@ internal sealed class GotToNextLevel : MonoBehaviour
 	public GotToNextLevel() { }
 
 	[CompilerGenerated]
-	public void add_Invoked(EventHandler 丞丟丟上七丗不下丐) { }
+	public void add_Invoked(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	private void Awake() { }
 
@@ -42,21 +42,21 @@ internal sealed class GotToNextLevel : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_Invoked(EventHandler 丞丟丟上七丗不下丐) { }
+	public void remove_Invoked(EventHandler 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丄丅东且业专丆丂下() { }
+	internal static void 丅丁与丗丞丐丐丄丛() { }
+
+	private void 丆丘下业丄丞丕丟丕() { }
+
+	private void 丒丈不且东丅下丐丂() { }
 
 	[CompilerGenerated]
-	private void 上丘丂丞丄东丁丞三() { }
+	private void 丙丈下丙丈丙丏且东() { }
 
-	private void 与且丂下丟三丟丏丆() { }
-
-	private void 与且丅与丏七专丘一() { }
-
-	internal static void 丑万丁七丑丆丙丕丌() { }
+	private void 丞丈丑业丏世丌且与() { }
 
 }

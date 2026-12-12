@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExplosionAttackTurretRocket.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "ExplosionAttackTurretRocket"sv, "internal sealed class ExplosionAttackTurretRocket : BaseAttackTurretRocket"sv, ""sv, 3, -1},
-    {"ExplosionAttackTurretRocket"sv, "field"sv, "下丅下丏丕丐丟丟丂"sv, "private bool 下丅下丏丕丐丟丟丂; //Field offset: 0xB0"sv, ""sv, 5, 176},
+    {"ExplosionAttackTurretRocket"sv, "field"sv, "丅与丞一丁丏三丏丒"sv, "private bool 丅与丞一丁丏三丏丒; //Field offset: 0xB0"sv, ""sv, 5, 176},
     {"ExplosionAttackTurretRocket"sv, "method"sv, "ExplosionAttackTurretRocket"sv, "public ExplosionAttackTurretRocket() { }"sv, ""sv, 7, -1},
-    {"ExplosionAttackTurretRocket"sv, "method"sv, "不丑丘丝丙丅不丘丕"sv, "protected virtual void 不丑丘丝丙丅不丘丕(Collider 东丙丘丘万七且专丗) { }"sv, ""sv, 9, -1},
-    {"ExplosionAttackTurretRocket"sv, "method"sv, "丏丗丒丌业丞丕丒丆"sv, "protected virtual void 丏丗丒丌业丞丕丒丆(Collision 丁丛东不丁丙下丞丝) { }"sv, ""sv, 11, -1},
-    {"ExplosionAttackTurretRocket"sv, "method"sv, "丏丕东丏一丗丒与专"sv, "protected virtual void 丏丕东丏一丗丒与专(Vector3 三三丟丝丕丝上丕专) { }"sv, ""sv, 13, -1},
-    {"ExplosionAttackTurretRocket"sv, "method"sv, "丛且一丒不丐且丐丌"sv, "private void 丛且一丒不丐且丐丌(东与一丈丄丅丒丟丁 一丙丈丅丑一世丛丑) { }"sv, ""sv, 15, -1},
+    {"ExplosionAttackTurretRocket"sv, "method"sv, "七丞专万丛与丅丌丕"sv, "private void 七丞专万丛与丅丌丕(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }"sv, ""sv, 9, -1},
+    {"ExplosionAttackTurretRocket"sv, "method"sv, "丄丝丅丈与丟丏丘丘"sv, "protected virtual void 丄丝丅丈与丟丏丘丘(Vector3 上丁丄东专丅丂丏下) { }"sv, ""sv, 11, -1},
+    {"ExplosionAttackTurretRocket"sv, "method"sv, "不丟且三专业业丗丝"sv, "protected virtual void 不丟且三专业业丗丝(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 13, -1},
+    {"ExplosionAttackTurretRocket"sv, "method"sv, "丗丞东世世世丏丌丞"sv, "protected virtual void 丗丞东世世世丏丌丞(Collision 丞丒丅丞三丝丅丆与) { }"sv, ""sv, 15, -1},
 }};
 }

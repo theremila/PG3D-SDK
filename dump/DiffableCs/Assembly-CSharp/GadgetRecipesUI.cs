@@ -17,7 +17,7 @@ public class GadgetRecipesUI : MonoBehaviour
 	public float delta; //Field offset: 0x50
 	public float epsilon; //Field offset: 0x54
 
-	private bool 且丏丗丗东丘丘上丅
+	private bool 丕世丂丅丐业世丟七
 	{
 		private get { } //Length: 104
 		private set { } //Length: 102
@@ -27,14 +27,14 @@ public class GadgetRecipesUI : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void ScrollTo(float 丝不丗丙丏丌万丌丂) { }
+	public void ScrollTo(float 丌丅与丙丈三丟不三) { }
 
 	private void Update() { }
 
-	private bool 丘丂丑丆丐丙丟丝丛() { }
+	private bool 不丟三丂丝丟丆丁万() { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private void 丒丂丈丗三丐不下且(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 丞丙丞丗万丒一丆丁(bool 丞丟丟上七丗不下丐) { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
 }

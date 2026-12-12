@@ -3,7 +3,7 @@
 internal sealed class MapProgressCellView : BaseProgressCellView
 {
 	[CompilerGenerated]
-	private static Action<MapProgressCellView> 不上专一丁丄丟丗丏; //Field offset: 0x0
+	private static Action<MapProgressCellView> 丈丈丁丕一与丐丞丁; //Field offset: 0x0
 	[SerializeField]
 	internal Transform pointerPoint; //Field offset: 0x88
 	[SerializeField]
@@ -36,9 +36,9 @@ internal sealed class MapProgressCellView : BaseProgressCellView
 	private List<GameObject> state_Reward_CanCollect; //Field offset: 0xF8
 	[SerializeField]
 	private List<GameObject> state_Completed; //Field offset: 0x100
-	private 且丑丂丙与丏丅丂丟 世且一丅与丝丐丙丞; //Field offset: 0x108
+	private 丟丗丞丅且丆丝丟丕 七丐世万丝东与丈丑; //Field offset: 0x108
 
-	internal static event Action<MapProgressCellView> 不上专一丁丄丟丗丏
+	internal static event Action<MapProgressCellView> 丈丈丁丕一与丐丞丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -46,7 +46,7 @@ internal sealed class MapProgressCellView : BaseProgressCellView
 		internal remove { } //Length: 215
 	}
 
-	internal 且丑丂丙与丏丅丂丟 丕丁一七丕丗业一与
+	internal 丟丗丞丅且丆丝丟丕 丄丛丄下丗世与业丕
 	{
 		internal get { } //Length: 8
 	}
@@ -61,20 +61,20 @@ internal sealed class MapProgressCellView : BaseProgressCellView
 
 	public void U_Unlock() { }
 
-	[CompilerGenerated]
-	internal static void 丆上丁丂丐丝丅丞丑(Action<MapProgressCellView> 丞丟丟上七丗不下丐) { }
+	private void 七丆丕丈丈丈丒丑丝(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 东东丒丟丄丗丁丁丑) { }
 
-	internal virtual void 三丄丕丟丕三业丞丝() { }
-
-	private void 上万上世东三三世丏(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁) { }
-
-	private void 丐丆业丂上丁东丈丈(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, 丏丄上丑丆丏丝丘业 不七一一与丗丈丕丗) { }
-
-	internal 且丑丂丙与丏丅丂丟 且丈丝丅与世一丙与() { }
+	private void 丌与与万万丕丕丗专(与丙丐丄丟万丏专东 丗丞丏与万业丘专业) { }
 
 	[CompilerGenerated]
-	internal static void 世业且且一世丛丅丟(Action<MapProgressCellView> 丞丟丟上七丗不下丐) { }
+	internal static void 丐与丆丅丕丁丙一且(Action<MapProgressCellView> 丞丟丙丅下万丒丙七) { }
 
-	internal virtual void 丙一丈丞上万丑业丝(七世丒丂不万上丅东 丐下丝丁丁丏丆万丁, BaseProgressView 且丘专下丄丝丌丒丝) { }
+	internal 丟丗丞丅且丆丝丟丕 丐丕丂上丂业丏丆万() { }
+
+	[CompilerGenerated]
+	internal static void 丑丆丒丑且丗丑一丛(Action<MapProgressCellView> 丞丟丙丅下万丒丙七) { }
+
+	internal virtual void 丒丁万丄与丕一专丆() { }
+
+	internal virtual void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }
 
 }

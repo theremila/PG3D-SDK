@@ -1,19 +1,9 @@
 //Type is in global namespace
 
-internal sealed class TeamDuelController : MonoBehaviour, 三上丏丆东丙下丂丐
+internal sealed class TeamDuelController : MonoBehaviour, 丌三业丗丞与丕下丅
 {
-	internal enum 三下丕丐丙丅七下下 : int
-	{
-		None = 0,
-		Start = 1,
-		Playing = 2,
-		FinishedRound = 3,
-		NewRound = 4,
-		Finished = 5,
-	}
-
 	[CompilerGenerated]
-	private sealed class 丒丂丙上丝丄丌丙下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丅丙丞丁万丆丘丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -32,7 +22,7 @@ internal sealed class TeamDuelController : MonoBehaviour, 三上丏丆东丙下�
 		}
 
 		[DebuggerHidden]
-		public 丒丂丙上丝丄丌丙下(int <>1__state) { }
+		public 丅丅丙丞丁万丆丘丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,7 +41,7 @@ internal sealed class TeamDuelController : MonoBehaviour, 三上丏丆东丙下�
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝下丟丅世专丁丆丄 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丌丘丆业不万一丝 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -73,7 +63,7 @@ internal sealed class TeamDuelController : MonoBehaviour, 三上丏丆东丙下�
 		}
 
 		[DebuggerHidden]
-		public 丝下丟丅世专丁丆丄(int <>1__state) { }
+		public 丏丌丘丆业不万一丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -97,54 +87,64 @@ internal sealed class TeamDuelController : MonoBehaviour, 三上丏丆东丙下�
 
 	}
 
-	internal static TeamDuelController 下万丝丛业丁一丕丁; //Field offset: 0x0
-	private const int 且丂一下三丙丞一丝; //Field offset: 0x0
-	private const float 丞丆世丛且丏丅丁三; //Field offset: 0x0
-	private const float 丞业七万一丞丂上丝; //Field offset: 0x0
-	private const float 七丗与丄三万丟丄专; //Field offset: 0x0
-	private const float 丄丗且三上丙下三丈; //Field offset: 0x0
-	private const int 业业不丆丌三东丑七; //Field offset: 0x0
-	private const int 与丁丐丂丘丘丘丟世; //Field offset: 0x0
+	internal enum 且丒丁且三丗三上专 : int
+	{
+		None = 0,
+		Start = 1,
+		Playing = 2,
+		FinishedRound = 3,
+		NewRound = 4,
+		Finished = 5,
+	}
+
+	internal static TeamDuelController 上业三三专丝世业世; //Field offset: 0x0
+	private const int 丘丗丙七丝不一丛万; //Field offset: 0x0
+	private const float 丏世丅丐丒不七丆丆; //Field offset: 0x0
+	private const float 业丏丝不业丆上丌丝; //Field offset: 0x0
+	private const float 与业丙丆丕丕万与丛; //Field offset: 0x0
+	private const float 丟下丐一丁不丕丝与; //Field offset: 0x0
+	private const int 三丌下丁丁丂七丁世; //Field offset: 0x0
+	private const int 丞业世下丙丆丗丄三; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Int32> 七丝丙丄丝丗三一丁; //Field offset: 0x8
-	public 三下丕丐丙丅七下下 roomStatus; //Field offset: 0x20
-	private float 丞丌丙丞丏丞丘三世; //Field offset: 0x24
-	private bool 丒丅丏且丌丗丕丛丝; //Field offset: 0x28
-	private float 专一与七丘丛丄世不; //Field offset: 0x2C
-	private float 三世丏东与且世七丌; //Field offset: 0x30
-	private float 丙七丅七丄万丂丕丄; //Field offset: 0x34
-	private float 丐丂上业且东七丁丕; //Field offset: 0x38
-	private PhotonView 丞万下且丄与上且丙; //Field offset: 0x40
+	private static Action<Int32> 丌丘丌业万丘丛七与; //Field offset: 0x8
+	public 且丒丁且三丗三上专 roomStatus; //Field offset: 0x20
+	private float 丂东世丕且一丞丁丈; //Field offset: 0x24
+	private bool 丅下丄与丄丄且丈丙; //Field offset: 0x28
+	private float 丛下东业丅丑丙丝不; //Field offset: 0x2C
+	private float 丝世不下丛丕丁丂丏; //Field offset: 0x30
+	private float 万丟丂丌丕东丈七东; //Field offset: 0x34
+	private float 丁丑一丁丅丝与丞丝; //Field offset: 0x38
+	private PhotonView 世丄与丛丌丑且世业; //Field offset: 0x40
 	[HideInInspector]
 	public bool betsEnabled; //Field offset: 0x48
 	[SerializeField]
 	internal List<NetworkStartTable> blueTeam; //Field offset: 0x50
 	[SerializeField]
 	internal List<NetworkStartTable> redTeam; //Field offset: 0x58
-	public List<丆与丘万丌丒丒丌丁> connectingBlueTeam; //Field offset: 0x60
-	public List<丆与丘万丌丒丒丌丁> connectingRedTeam; //Field offset: 0x68
-	internal List<NetworkStartTable> 丟三丒一丆业丗丈三; //Field offset: 0x70
-	private List<丆与丘万丌丒丒丌丁> 丐丅丛七丏丈丟七且; //Field offset: 0x78
+	public List<丐下丏丘三丙上三三> connectingBlueTeam; //Field offset: 0x60
+	public List<丐下丏丘三丙上三三> connectingRedTeam; //Field offset: 0x68
+	internal List<NetworkStartTable> 丞丟丘丏丈七丂且丒; //Field offset: 0x70
+	private List<丐下丏丘三丙上三三> 下上不丈丐丄丅丅丌; //Field offset: 0x78
 	public bool playerStarted; //Field offset: 0x80
 	public int myTeamInDuel; //Field offset: 0x84
-	private bool 一丂且丈丏万下东七; //Field offset: 0x88
-	private string 万丕丁不不丆丒丁丟; //Field offset: 0x90
+	private bool 专丑丝丈丁丄万丌丟; //Field offset: 0x88
+	private string 丗丂丈丗专专丂丙丄; //Field offset: 0x90
 	public int roundsPlayed; //Field offset: 0x98
-	private Int32[] 丙丒丌业丙上丈丁与; //Field offset: 0xA0
+	private Int32[] 丝丄丌丞丗丁丁丝丝; //Field offset: 0xA0
 	public bool finalRound; //Field offset: 0xA8
-	private bool 丙丌丐丕且丈世东丐; //Field offset: 0xA9
+	private bool 丕丈丙三下丗万东一; //Field offset: 0xA9
 	public bool isGo; //Field offset: 0xAA
 	public bool showGoInterface; //Field offset: 0xAB
 	public bool goInterfaceShowed; //Field offset: 0xAC
-	private bool 丟东丌丄丑丏世丐丅; //Field offset: 0xAD
-	private float 丟万丅业丌万丆一与; //Field offset: 0xB0
+	private bool 下丐丗与业丏丆丟丟; //Field offset: 0xAD
+	private float 丝丐丐丁丕丑丑且丙; //Field offset: 0xB0
 	public bool myPlayerDead; //Field offset: 0xB4
 	public bool roundEndFade; //Field offset: 0xB5
-	private float 丑不业东丈丗丙丙丐; //Field offset: 0xB8
-	private bool 丏东三丏丕专下丈专; //Field offset: 0xBC
+	private float 与丑丈丐一丝丗丘丘; //Field offset: 0xB8
+	private bool 丟丒丅丄丛三丑丂不; //Field offset: 0xBC
 	public bool spectatorModeStarted; //Field offset: 0xBD
 
-	internal static event Action<Int32> 七丝丙丄丝丗三一丁
+	internal static event Action<Int32> 丌丘丌业万丘丛七与
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -152,56 +152,56 @@ internal sealed class TeamDuelController : MonoBehaviour, 三上丏丆东丙下�
 		internal remove { } //Length: 223
 	}
 
-	public bool 丄丒丘丏丗丂丒丏丗
-	{
-		 get { } //Length: 26
-	}
-
-	public TeamDuelUI 三与丆专丙业丄丗不
-	{
-		 get { } //Length: 151
-	}
-
-	public int 上七丟丕丁一专丝丞
+	public int 丁丈丕丏七丙丌丏七
 	{
 		 get { } //Length: 229
 	}
 
-	public int 下丝万专丅丛丝世七
-	{
-		 get { } //Length: 229
-	}
-
-	public float 丌丞丆专丒不丘丑丗
+	public float 丁上丙丌不业丆丒丗
 	{
 		 get { } //Length: 6
 	}
 
-	public bool 与丄丘万东丝东东丒
+	public bool 丆一丈东丟丛丘丘丆
+	{
+		 get { } //Length: 64
+	}
+
+	public TeamDuelUI 丆丘丒丞上万东丝下
+	{
+		 get { } //Length: 151
+	}
+
+	public bool 丌丁且丕业专三丟且
+	{
+		 get { } //Length: 67
+	}
+
+	private static int 不三三丄丁与且丙丅
+	{
+		private get { } //Length: 102
+	}
+
+	public bool 与丒七东业丘丙世丑
+	{
+		 get { } //Length: 26
+	}
+
+	public bool 丑丂下丑丞七丑下上
 	{
 		 get { } //Length: 393
 		 set { } //Length: 369
 	}
 
-	public bool 丑丑专万丗不丐丌丌
-	{
-		 get { } //Length: 67
-	}
-
-	public bool 世丄丌丐丂不丁丆丈
-	{
-		 get { } //Length: 64
-	}
-
-	private static int 丘且丒丄上丞丁丕专
-	{
-		private get { } //Length: 102
-	}
-
-	public 三下丕丐丙丅七下下 丝丌丛世丆丗专丟丂
+	public 且丒丁且三丗三上专 专世丅一不丘上丏世
 	{
 		 get { } //Length: 260
 		 set { } //Length: 365
+	}
+
+	public int 丘丗上丄丞丏上丟丘
+	{
+		 get { } //Length: 229
 	}
 
 	public TeamDuelController() { }
@@ -220,7 +220,7 @@ internal sealed class TeamDuelController : MonoBehaviour, 三上丏丆东丙下�
 
 	public int get_redTeamWins() { }
 
-	public 三下丕丐丙丅七下下 get_roomStatusGlobal() { }
+	public 且丒丁且三丗三上专 get_roomStatusGlobal() { }
 
 	public bool get_spawnSide() { }
 
@@ -228,86 +228,86 @@ internal sealed class TeamDuelController : MonoBehaviour, 三上丏丆东丙下�
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
 	public bool OnMyPlayerKilled() { }
 
-	private void OnPhotonPlayerConnected(丆与丘万丌丒丒丌丁 丝丆丈丌丟丄丑下丌) { }
+	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
 
-	public void set_roomStatusGlobal(三下丕丐丙丅七下下 丞丟丟上七丗不下丐) { }
+	public void set_roomStatusGlobal(且丒丁且三丗三上专 丞丟丙丅下万丒丙七) { }
 
-	public void set_spawnSide(bool 丞丟丟上七丗不下丐) { }
+	public void set_spawnSide(bool 丞丟丙丅下万丒丙七) { }
 
 	private void Update() { }
 
-	private void 丂丝丐丟东丘世丝上() { }
+	private int 丂丏丏丁万丞丗一万() { }
 
-	private int 七一丑专丅丟万丈丕() { }
+	private void 七专七三一不丆三丞() { }
 
-	private void 七丘且不丒业与丝与() { }
+	private static int 丅丑丌丟三丘丞丞丌() { }
 
-	internal void 丄丘且七丁丈上丁丆() { }
+	internal void 丅专丑丒上一三丏丄(float 业丏丝不业丆上丌丝) { }
 
-	private int 丅丛丁丞专丝丙丂东() { }
+	internal void 丆专丏丛丅丁万丕下() { }
 
-	private void 丆上丝丒丙丐世丌丐(bool 且丞丘丕丂专丙丝丝 = false) { }
+	private void 万上专丄专丐丟丒丐() { }
 
-	private void 丆丐丈丈世丐一丟丆() { }
+	internal void 三丅世东丑丙世丘丈() { }
 
-	private bool 万业七上丙丆丄且专() { }
-
-	internal void 三丄丐下丑丒三业丂() { }
-
-	private static int 三丞丝丛丞丄丌丈下() { }
-
-	[IteratorStateMachine(typeof(丒丂丙上丝丄丌丙下))]
-	private IEnumerator 上丟丒丐不丁一丙世() { }
-
-	private void 下丂丟不丏丌丒下丝(int 丏丗丛一丝丏业丟丈, int 不丗丅丈与丒且丂丛, int 上丙丁专丐丘一与丘, int 丙丐丐丄丙业三业丂, Int32[] 丈下丞上丄丌丆丌丅) { }
-
-	internal void 下丄专丆丈丅丄丛丁() { }
-
-	[IteratorStateMachine(typeof(丝下丟丅世专丁丆丄))]
-	internal IEnumerable 下丄专丆丈丅丄丛丁(float 丄专丄世与与丆丏丙) { }
-
-	internal void 下专丕丑七东七七丏(float 且丆万一且东丘丒一) { }
-
-	private void 不丏丐业丄丈专丏丌() { }
-
-	private void 不丏丝丅丂七丙丌丐(三下丕丐丙丅七下下 丁丁世丛专且丈与丙) { }
-
-	private void 不世业丑万与丝丐丁() { }
-
-	internal void 不东丑丟丁万丏一丈() { }
-
-	internal void 与下一丆下万与丘丌(int 丒丌丈丑三丂丘丘丐, int 丟丆万丝丁丕丗三丛, int 丆丕丗丝丟且万丕下) { }
-
-	internal void 丏丏丗业东七东丛万(float 丞业七万一丞丂上丝) { }
-
-	internal void 丐一丁丟三不丕丐三(UISprite[] 且上丐丈上东丂业世) { }
+	internal void 三上三丛丂丛丂专丟() { }
 
 	[CompilerGenerated]
-	internal static void 丒不丞丐世七不丐业(Action<Int32> 丞丟丟上七丗不下丐) { }
+	internal static void 下万不丘丂丙一业丛(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
-	private void 丒专下丂丛丅丞丕东(float 丞丐丞丕丙丟丐专丛, float 丞业七万一丞丂上丝) { }
+	[IteratorStateMachine(typeof(丅丅丙丞丁万丆丘丕))]
+	private IEnumerator 下丗丕七七丛下丘丏() { }
+
+	private void 不丂三丁东丘丆丛三() { }
+
+	private void 与丈丑丆七丘世丁丝() { }
+
+	internal void 丑丛丝丘世东丝丏东(UISprite[] 丘丅丁丁丝丅丒丂丅) { }
+
+	private bool 丒七下丈丆丑丌丒丌() { }
+
+	internal void 专三丒丛丞丗不丅丏(float 丞万下上丒七丅丒丒) { }
+
+	internal void 且丅下三丈下且业丝() { }
+
+	private void 丕丁业专丕丄丝与上(float 丙世万丟丞丅上与丂, float 业丏丝不业丆上丌丝) { }
+
+	private void 丕丂下丑丟上一专丅(bool 一丕丝且丌业丕不业) { }
+
+	internal void 丕丕丌业与丄丂丟丏() { }
+
+	private bool 丕世丘丐丘与丙丁且() { }
 
 	[CompilerGenerated]
-	internal static void 丗丂丟丑丐不一三丆(Action<Int32> 丞丟丟上七丗不下丐) { }
+	internal static void 世丅且丐丕业丄丗业(Action<Int32> 丞丟丙丅下万丒丙七) { }
 
-	internal void 丕丝丞丂丁世丟上丑() { }
+	internal void 世丈世且丗一丅与一(int 丏东丂丘世不丝丙一, int 上世丗丕丈丗下丝丕, int 丘七丕且世七丕专丛) { }
 
-	internal void 世丂专不丕不丄东丛(float 丞业七万一丞丂上丝) { }
+	private void 世三三丗三丌丘且丕() { }
 
-	private void 丙丑丑丕丘丗丙丟丟() { }
+	private int 世丌丏丐且丒一万丈() { }
 
-	internal void 业丌丒丑三三且丞三() { }
+	private void 世与丆丑丐丑专与丏() { }
 
-	private bool 业丘丒且丗专东丛丝() { }
+	internal void 丘丅东丌丄专丅业上(float 业丏丝不业丆上丌丝) { }
 
-	private void 丛丛一丐丟丈万丝丙() { }
+	private void 业丒丆下丑万七业下(int 不丑世丅丝丐丏丘丂, int 丒三一与丏丙东一不, int 上业与上丝东丛与丁, int 丕丏丟世丐丒七且三, Int32[] 下丟丏丘丅丞丘丞下) { }
 
-	internal void 丝与丏丈不丅万万丁() { }
+	[IteratorStateMachine(typeof(丏丌丘丆业不万一丝))]
+	internal IEnumerable 丛七丅一上且万三丅(float 丘丗丙上且三丒丏丛) { }
 
-	private void 丝丙丕丏世世丐丘丙(bool 下丛万丄丈一丗丘丕) { }
+	internal void 丛七丅一上且万三丅() { }
+
+	private void 东丗七且丗丙丅东丂(且丒丁且三丗三上专 上丌丗不丏业丙且丂) { }
+
+	private void 东丗与世丝丆丒丂与() { }
+
+	internal void 丝上下专丆丅丙世丘() { }
+
+	private void 丟丄万不丕丅丄丙丝(bool 丌不丐丆东丛丆世丑 = false) { }
 
 }

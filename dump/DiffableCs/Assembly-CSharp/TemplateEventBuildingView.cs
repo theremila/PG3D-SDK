@@ -11,7 +11,19 @@ internal sealed class TemplateEventBuildingView : PGBehaviour
 
 	}
 
-	internal enum 丈丈东下丐丕丌一丏 : int
+	[CompilerGenerated]
+	private sealed class 不丞丆丗丞丒丂专丟
+	{
+		public 下丏丘丌丑东丞丅东 tag; //Field offset: 0x10
+		public 丞丅丑丙丅丄丛丞丁 lockParams; //Field offset: 0x18
+
+		public 不丞丆丗丞丒丂专丟() { }
+
+		internal bool 丙七丒下专业丕丕丝(与万丒丆丟丏丂丘万 x) { }
+
+	}
+
+	internal enum 丑丁丛不丗丑业丏丐 : int
 	{
 		None = 0,
 		Sequential = 1,
@@ -19,25 +31,13 @@ internal sealed class TemplateEventBuildingView : PGBehaviour
 		UnlockProgress = 3,
 	}
 
-	[CompilerGenerated]
-	private sealed class 下丅不业丆不丕丑丌
-	{
-		public 且丏丕上丗丝下三丞 tag; //Field offset: 0x10
-		public 丐三一万丒专丕七业 lockParams; //Field offset: 0x18
-
-		public 下丅不业丆不丕丑丌() { }
-
-		internal bool 丑与丛丏下一万丑丟(七一东丅丛丞东不丙 x) { }
-
-	}
-
 	[SerializeField]
 	private List<TemplateEventBuildingProgressEntry> buildingProgressEntries; //Field offset: 0x50
 	[SerializeField]
-	private 丈丈东下丐丕丌一丏 buildingType; //Field offset: 0x58
-	private 丛万丏东丑丒丏专丘 丛业专与一丕丌丙与; //Field offset: 0x60
+	private 丑丁丛不丗丑业丏丐 buildingType; //Field offset: 0x58
+	private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x60
 
-	internal 丛万丏东丑丒丏专丘 丌且不丄丘丌不下上
+	internal 三下丒丞丗丛丒下丘 丏丌下丆专世上丕业
 	{
 		internal get { } //Length: 5
 	}
@@ -46,10 +46,10 @@ internal sealed class TemplateEventBuildingView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	internal 丛万丏东丑丒丏专丘 丗丅丑丏七专业业丆() { }
+	internal 三下丒丞丗丛丒下丘 丗不丐不丝与上专丙() { }
 
-	internal void 丙一丈丞上万丑业丝(丛万丏东丑丒丏专丘 丑专一丁上不丑丛三) { }
+	internal void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
 
 }

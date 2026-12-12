@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class InventoryItemModuleChestInfo : InventoryItemInfo
 {
 	[CompilerGenerated]
-	private sealed class 丗丏丅丅丁丐丈丘丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业世且一丕丅丂一丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class InventoryItemModuleChestInfo : InventoryItemInfo
 		}
 
 		[DebuggerHidden]
-		public 丗丏丅丅丁丐丈丘丝(int <>1__state) { }
+		public 业世且一丕丅丂一丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,12 +41,12 @@ internal sealed class InventoryItemModuleChestInfo : InventoryItemInfo
 
 	}
 
-	private KeyValuePair<Int64, String> 业丁上丂丘丑万丙丌; //Field offset: 0x50
+	private KeyValuePair<Int64, String> 丝万丛丆与丘一七上; //Field offset: 0x50
 	[SerializeField]
 	private UIButton boostButton; //Field offset: 0x60
 	[SerializeField]
 	private UILabel boostLabel; //Field offset: 0x68
-	private 七不丒东一丐万丞东 上东万丝丆丒丗不丘; //Field offset: 0x70
+	private 丈丑丏世一丆丒丝丁 丌七丌东丆三丑三丂; //Field offset: 0x70
 	[SerializeField]
 	private PropertiesLayout propertiesLayout; //Field offset: 0x78
 	[SerializeField]
@@ -59,9 +59,9 @@ internal sealed class InventoryItemModuleChestInfo : InventoryItemInfo
 	private CurrencyUI openNowItemPriceUI; //Field offset: 0x98
 	[SerializeField]
 	private UILabel maxOpenTime; //Field offset: 0xA0
-	private Coroutine 上丒丙且丟丟丁丏丑; //Field offset: 0xA8
+	private Coroutine 丗丘丟丂专丞丑上万; //Field offset: 0xA8
 
-	private static CultureInfo 上专东下丏万下一七
+	private static CultureInfo 上丕且丑丗丄丈丒丘
 	{
 		private get { } //Length: 64
 	}
@@ -80,35 +80,35 @@ internal sealed class InventoryItemModuleChestInfo : InventoryItemInfo
 
 	public void OnStartOpenPressed() { }
 
-	public virtual void Setup(丆东丛万七一丗与七 丁与丆丞且丄七下与) { }
+	public virtual void Setup(丟七世丄一世一丘上 丁丝七丟丅丑丁丛丌) { }
 
 	private void Start() { }
 
 	protected virtual void UpdateView() { }
 
-	private void 一与丑丈丈丛上一且() { }
+	private void 一丟且丞专丟丛丞丟() { }
 
-	private void 丁一丕丅丐专七丙丒() { }
+	private void 丂丝丄丞万业下七万(丈丑丏世一丆丒丝丁 丑且丁世丙下七丏丝) { }
 
-	private void 丄丗且不丒丐且丐丛(七不丒东一丐万丞东 丏丆一丌专丁丙东丞) { }
+	private void 七与丑丟丑丘丏丒不() { }
 
-	private void 三万丛一东丂丆丗丗() { }
+	private void 丄万七丆下专上丁不() { }
 
-	private void 上丏丟三丂专丐丑丙() { }
+	[IteratorStateMachine(typeof(业世且一丕丅丂一丝))]
+	private IEnumerator 丅七丏不不专不万丟() { }
 
-	private static CultureInfo 丏一三丈丝与一丐丂() { }
+	private void 丐万丛丆丐丁丗丄丐() { }
 
-	private void 丏东丄专丐一万业丌() { }
+	private void 丑丄丁专丞东三丝下() { }
 
-	private void 丐丂丙丁丕不丆丁七() { }
+	private void 丕丒东专专专三丘下() { }
 
-	private void 丕丏丟丄专丆丄专丝() { }
+	private void 丘专丈三丛丅丈丐丈() { }
 
-	[IteratorStateMachine(typeof(丗丏丅丅丁丐丈丘丝))]
-	private IEnumerator 丙丄丌丈丁三丛丟丘() { }
+	private static CultureInfo 业丛三业丅三下丞业() { }
 
-	private void 丙丘与丛七七丒丆专() { }
+	private void 东丙与丅七丕丑七丏(丈丑丏世一丆丒丝丁 丑且丁世丙下七丏丝, List<OfferItem> 丗丂下丐东下一三丅) { }
 
-	private void 丟七东世丌丈丘丒丄(七不丒东一丐万丞东 丏丆一丌专丁丙东丞, List<OfferItem> 下专万丞丌丘不不丂) { }
+	private void 丝专东丒万万丟丟不() { }
 
 }

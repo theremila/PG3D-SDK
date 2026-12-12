@@ -4,17 +4,17 @@ namespace UniqueEffects.Outline;
 [DisallowMultipleComponent]
 public sealed class OutlineOnlyRenderer : MonoBehaviour
 {
-	private static readonly HashSet<Renderer> 丕丂丂丏东丘丗东丞; //Field offset: 0x0
-	private Renderer 世与丆丏丘上丗与丆; //Field offset: 0x20
-	private bool 七丟丈丆丆丕上东东; //Field offset: 0x28
-	private ShadowCastingMode 丁业不七不丁丗七丘; //Field offset: 0x2C
-	private bool 丄丑业下丂丂东万万; //Field offset: 0x30
+	private static readonly HashSet<Renderer> 丛与丛且丅丘三丌七; //Field offset: 0x0
+	private Renderer 丒丑丆丗丙丟丁上丂; //Field offset: 0x20
+	private bool 世丒与丝丂丗丅丗丘; //Field offset: 0x28
+	private ShadowCastingMode 不与三丞与世丑丝丒; //Field offset: 0x2C
+	private bool 丞丘丞丏且丐丂丏业; //Field offset: 0x30
 
 	private static OutlineOnlyRenderer() { }
 
 	public OutlineOnlyRenderer() { }
 
-	public static bool IsOutlineOnly(Renderer 丂且上丘业上不丌丟) { }
+	public static bool IsOutlineOnly(Renderer 丌业丕丐三丒丙丕丕) { }
 
 	private void OnDisable() { }
 

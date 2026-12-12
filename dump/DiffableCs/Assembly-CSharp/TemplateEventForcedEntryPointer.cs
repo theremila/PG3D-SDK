@@ -2,30 +2,30 @@
 
 internal sealed class TemplateEventForcedEntryPointer : PGBehaviour
 {
-	private const string 三丁与一丙丌丁与丏; //Field offset: 0x0
-	private const string 丘东丟丈丁丆专丒丕; //Field offset: 0x0
-	private const string 丞不丕丅丒丄上专丘; //Field offset: 0x0
-	private const string 丟一丄不不丘三世丙; //Field offset: 0x0
-	private const float 丒丂丝七业丙下上丒; //Field offset: 0x0
-	private const float 丕丞丐东丈世丒丟丄; //Field offset: 0x0
-	private readonly List<UIButton> 下丁丆丞丟东丟丐丈; //Field offset: 0x50
-	private readonly List<SlidesScrollController> 一七丝业三丂丟一且; //Field offset: 0x58
-	private readonly List<SimpleTween> 丒丕丑上丞丒专丅一; //Field offset: 0x60
-	private readonly Dictionary<UIBasicSprite, Single> 丘业丟丟与丟丆丁丆; //Field offset: 0x68
-	private readonly List<GameObject> 丘丄丅丄丞专丅丄丂; //Field offset: 0x70
-	private Action 丈丒丄丕不丈上业丑; //Field offset: 0x78
-	private Action 上一且丈丂丁丙丕丝; //Field offset: 0x80
-	private float 专专丅与丈东丂丁世; //Field offset: 0x88
-	private float 丗丒七且丕丈丕丑丄; //Field offset: 0x8C
-	private float 一丂丐丂丛专丘万丂; //Field offset: 0x90
-	private bool 不三万丒丗丐丗丒下; //Field offset: 0x94
-	private TutorialBlockScreenUI 世一丐丌丙业专三丛; //Field offset: 0x98
-	private TutorialHintWidgetFrame 三专丗且丘丅一不丂; //Field offset: 0xA0
-	private UIPanel 丙丝丐丁丛丐丁不上; //Field offset: 0xA8
-	private UIWidget 丑三丐东丙丆下丐七; //Field offset: 0xB0
-	private UIWidget 三丛下与不万业丌上; //Field offset: 0xB8
+	private const string 下丆七丈丐与业三丐; //Field offset: 0x0
+	private const string 丕丙下东丄丈丑万东; //Field offset: 0x0
+	private const string 丟丒丕丘下世丂世丑; //Field offset: 0x0
+	private const string 丙丕丑丒丐丂丕丞丅; //Field offset: 0x0
+	private const float 东丂不丒专丝万丅与; //Field offset: 0x0
+	private const float 丘业丈世丞万一丅业; //Field offset: 0x0
+	private readonly List<UIButton> 丏丘丝丕东丏与与丄; //Field offset: 0x50
+	private readonly List<SlidesScrollController> 丕专丅丘丅丕专丝一; //Field offset: 0x58
+	private readonly List<SimpleTween> 丙专丑丂东丈丄丅丁; //Field offset: 0x60
+	private readonly Dictionary<UIBasicSprite, Single> 不上不丕丐业一丘丅; //Field offset: 0x68
+	private readonly List<GameObject> 上丂丏丝与世不三万; //Field offset: 0x70
+	private Action 丐一东下上丒下丝且; //Field offset: 0x78
+	private Action 丄丞七丈丘丌东丑丅; //Field offset: 0x80
+	private float 万丈丄一丝丛丐丙万; //Field offset: 0x88
+	private float 丙不丐不丛丗丞丆七; //Field offset: 0x8C
+	private float 丟上丐丝世万业上丆; //Field offset: 0x90
+	private bool 丅一丛丏东七丒丈丂; //Field offset: 0x94
+	private TutorialBlockScreenUI 丂丙七丞万丐丞上与; //Field offset: 0x98
+	private TutorialHintWidgetFrame 丑七与丂东丆七专丗; //Field offset: 0xA0
+	private UIPanel 丂东丏七不丂丈丟且; //Field offset: 0xA8
+	private UIWidget 丑丂丛上专一丑丑丒; //Field offset: 0xB0
+	private UIWidget 丘业不丄丌世专不丆; //Field offset: 0xB8
 
-	internal bool 下丟丕且万七丒与丟
+	internal bool 专丂丒且丙丙丕一且
 	{
 		internal get { } //Length: 8
 	}
@@ -36,36 +36,36 @@ internal sealed class TemplateEventForcedEntryPointer : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private bool 七且丛业丞下丈丘丘() { }
+	private void 一上上丑一丒上丛上(Transform 丞丆世丗专丛三专丆) { }
 
-	private bool 丅业上业丏丙丌且丏(Vector3 丑丌且丆丛丞与丌丒) { }
+	private UIWidget 一丛丏且世丝丏丑万() { }
 
-	internal void 丈丁且丝丌丂丙丄下() { }
+	private static GameObject 丂丆丕丁丌丛世丁一(string 丈专丘丄丈丛东丛丞) { }
 
-	internal bool 丈万丏丂丈三丁丝丟() { }
+	private void 丆丆一丂丙东丘丒丟() { }
 
-	private void 三丂丄一丘丗东丆丏(Transform 且上丕丂丘下丌东丌) { }
+	private void 丈业丆丏丗丒丐丆三(GameObject 专专丞业丄业丅丛丂) { }
 
-	private void 三七下丝且七下丆万() { }
+	private bool 下丟丟丏专丘万丅丁() { }
 
-	private static bool 三丕丟丒与且丄下丒(UIButton 不丌丕三丛丘万丙丐) { }
+	internal static TemplateEventForcedEntryPointer 丌不七丈丞丐丈丞三(Transform 丞丆世丗专丛三专丆, TemplateEventView 丄且且丙上丄专丐业, Action 丛丕丞一丟丞世丞丂, Action 丄丟上丝且一丌丞七, bool 丆丏丝上丈丂丑世一) { }
 
-	private UIWidget 上丘七世专丞上丒丞() { }
+	private void 丌世丐业丛丑丏丈三() { }
 
-	private void 下丌丟丅丒不丐不世() { }
+	private static int 不丞丆丗业丕丈丒丙(Transform 丞丆世丗专丛三专丆) { }
 
-	private bool 与与世丏上业丄且丄() { }
+	private bool 丐丗丐丗丁且丙丅专() { }
 
-	private static GameObject 丏丘丐上丄丐与丟丏(string 丟丅上丕丟丌世丛丐) { }
+	internal bool 丒专且下且丈丟与世() { }
 
-	internal static TemplateEventForcedEntryPointer 世丄丅丄七三不丅且(Transform 且上丕丂丘下丌东丌, TemplateEventView 丕下丐万丂业上七七, Action 丄丝丆丐且上丈丆丁, Action 与丙丗丗丄东丄丙丞, bool 业一丕丗丕丌丕丌丈) { }
+	private static bool 且上丝丑丄不世丂且(UIButton 丑丑东且上不丅丛丙) { }
 
-	private void 世丟且丌丗丑丈专一(GameObject 丐丐丏丐七丌东丛万) { }
+	internal void 丕一丌丐世上丗一专() { }
 
-	private bool 丙一丈丞上万丑业丝(TemplateEventView 丕下丐万丂业上七七, Action 丄丝丆丐且上丈丆丁, Action 与丙丗丗丄东丄丙丞, GameObject 一万业专丕丝世东丟, GameObject 丗丅丑万不丝丈丁万, int 丒丙丑丈丟上丅丛丅) { }
+	private bool 丕上丂丝丑丕一丅且(Vector3 丅丞丗丄不丙丞上一) { }
 
-	private void 丙丝东丏不丈丆万东(bool 下丗丗丒丘世丘丛丞) { }
+	private bool 世丅专与且万丌丗七(TemplateEventView 丄且且丙上丄专丐业, Action 丛丕丞一丟丞世丞丂, Action 丄丟上丝且一丌丞七, GameObject 丅东丈丕丝丅丞丘不, GameObject 业丝上上丈与丘丆业, int 万丁且丈一上丝丞三) { }
 
-	private static int 丞丂丑丅七丝七丙丆(Transform 且上丕丂丘下丌东丌) { }
+	private void 丛丕东丑一丐丂丐丄(bool 丐丑丒下丁丞上上丑) { }
 
 }

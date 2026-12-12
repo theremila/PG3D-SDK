@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
     {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 12, -1},
     {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "ToGameModeChristmas2023"sv, "public void ToGameModeChristmas2023() { }"sv, ""sv, 14, -1},
-    {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "丑三丂丄且三丕丆丆"sv, "private void 丑三丂丄且三丕丆丆() { }"sv, ""sv, 16, -1},
+    {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "丘专丟丈丂一丏丐万"sv, "private void 丘专丟丈丂一丏丐万() { }"sv, ""sv, 16, -1},
 }};
 }

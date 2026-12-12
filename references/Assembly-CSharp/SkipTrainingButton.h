@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SkipTrainingButton.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "SkipTrainingButton"sv, "public class SkipTrainingButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SkipTrainingButton"sv, "field"sv, "丑三丏三丒丗丕丞丅"sv, "private static Action 丑三丏三丒丗丕丞丅; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"SkipTrainingButton"sv, "event"sv, "丑三丏三丒丗丕丞丅"sv, "internal static event Action 丑三丏三丒丗丕丞丅"sv, ""sv, 8, -1},
-    {"SkipTrainingButton.丑三丏三丒丗丕丞丅"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"SkipTrainingButton.丑三丏三丒丗丕丞丅"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"SkipTrainingButton"sv, "field"sv, "丈丝丞上上丕丙世东"sv, "private static Action 丈丝丞上上丕丙世东; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"SkipTrainingButton"sv, "event"sv, "丈丝丞上上丕丙世东"sv, "internal static event Action 丈丝丞上上丕丙世东"sv, ""sv, 8, -1},
+    {"SkipTrainingButton.丈丝丞上上丕丙世东"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"SkipTrainingButton.丈丝丞上上丕丙世东"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
     {"SkipTrainingButton"sv, "method"sv, "SkipTrainingButton"sv, "public SkipTrainingButton() { }"sv, ""sv, 16, -1},
     {"SkipTrainingButton"sv, "method"sv, "OnClick"sv, "protected override void OnClick() { }"sv, ""sv, 18, -1},
-    {"SkipTrainingButton"sv, "method"sv, "丁丑万丞与丙丁丅业"sv, "internal static void 丁丑万丞与丙丁丅业(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"SkipTrainingButton"sv, "method"sv, "丐丒丙且业丄丞丕业"sv, "internal static void 丐丒丙且业丄丞丕业(Action 丞丟丟上七丗不下丐) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"SkipTrainingButton"sv, "method"sv, "丑丆丆三万丂丕丑东"sv, "internal static void 丑丆丆三万丂丕丑东(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"SkipTrainingButton"sv, "method"sv, "丝丂丝七丐丑业丄不"sv, "internal static void 丝丂丝七丐丑业丄不(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

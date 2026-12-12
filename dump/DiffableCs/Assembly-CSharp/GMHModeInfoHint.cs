@@ -2,10 +2,10 @@
 
 internal sealed class GMHModeInfoHint : MonoBehaviour
 {
-	private HintPopup 丙七丐东丑丆与丟丅; //Field offset: 0x20
-	private Action<String, MonoBehaviour> 且丅不业丝东丒丙专; //Field offset: 0x28
-	private string 丄上业丆丑七且丞不; //Field offset: 0x30
-	private 丝丈丑丑丈三丗上三 专丗丁专丑丒三丗上; //Field offset: 0x38
+	private HintPopup 一丞业丏丟丛丅万丟; //Field offset: 0x20
+	private Action<String, MonoBehaviour> 丄丟上丘丗下丟丁一; //Field offset: 0x28
+	private string 丟丆丙丁丗上丄东丆; //Field offset: 0x30
+	private 万丌丘丂三与丒不丂 且一专丛丗丌业且丟; //Field offset: 0x38
 	[SerializeField]
 	private UIBasicSprite comingSoonBg; //Field offset: 0x40
 	[SerializeField]
@@ -15,12 +15,12 @@ internal sealed class GMHModeInfoHint : MonoBehaviour
 	[SerializeField]
 	private GameObject comingSoonReminderIsTurnedOn; //Field offset: 0x58
 
-	private HintPopup 丐一丝丑不一丏下万
+	private HintPopup 万丁东专丂丌七丈丆
 	{
 		private get { } //Length: 287
 	}
 
-	internal 丝丈丑丑丈三丗上三 丗丗丟且丙万与丕丄
+	internal 万丌丘丂三与丒不丂 丒业丌东丒上丑丑三
 	{
 		internal get { } //Length: 5
 	}
@@ -33,28 +33,28 @@ internal sealed class GMHModeInfoHint : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal 丝丈丑丑丈三丗上三 一丈丂丆上业业且万() { }
+	private HintPopup 丁丂丁世下丒丐丂丗() { }
 
-	internal void 一丟丗丞丝丞丝丘丈(丝丈丑丑丈三丗上三 丁七丝丌丞三丕七丏) { }
+	internal void 丁且且与丟与上丌下(下丕丈与丅且东丄丟 丗一专丁不丘下丞东) { }
 
-	internal void 丁万七下下丝三丟三(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
+	private void 丂丅与丟且丒丐万丛() { }
 
-	internal void 丅丐世丈业东且丘丟(上一七丟且丗丟世丗 丛丄丏丛丟丐不丞丐) { }
+	internal void 七七万丆下丌丈丂世(下丕丈与丅且东丄丟 丗一专丁不丘下丞东) { }
 
-	internal void 丆三且丟业丝丁丑丝(不丕丏丞世七东丁丘 东丂三丑不东一丛丙) { }
+	internal void 七丞东万且不丈东丄(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	private HintPopup 万丕丙丕世丏一东丅() { }
+	internal void 丈丄丏丝一丘三且丌(丒下一世丗丕与丅万 丐且丈丑丏丌专丂不) { }
 
-	internal void 三丒且丘丗丌丄丙丟(上一七丟且丗丟世丗 丛丄丏丛丟丐不丞丐) { }
+	internal void 丈世东与丌万丙丘丁(Action<String, MonoBehaviour> 丄丟上丘丗下丟丁一, string 丟丆丙丁丗上丄东丆) { }
 
-	private void 三丕丞丌东丗与专丏() { }
+	internal void 三丒丑丕丅与丑丌丒(下丕丈与丅且东丄丟 丗一专丁不丘下丞东) { }
 
-	internal void 下丙丝业与东丒丏不(Action<String, MonoBehaviour> 且丅不业丝东丒丙专, string 丄上业丆丑七且丞不) { }
+	internal void 丌丁丙丟不丁丟丗丗(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛) { }
 
-	internal void 丏丐世丞专世丗丌业(上一七丟且丗丟世丗 丛丄丏丛丟丐不丞丐) { }
+	private void 与丞上丗丝丙丈世丆() { }
 
-	private void 丒丏丌丁丟一丙七丄() { }
+	internal void 丒东丌世丛一且丟丂(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }
 
-	internal void 专丏三不丈一且丁丗(业与东丞七丛万且丝 丝丁业丂与丏丅丙丝) { }
+	internal 万丌丘丂三与丒不丂 且丕丙丈丈丈丗丞下() { }
 
 }

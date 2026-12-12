@@ -3,7 +3,7 @@
 internal sealed class KeyMappingNewButtonApplyerView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专丑丈丘丞丘丙一丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅万丙万丙丕丛业丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class KeyMappingNewButtonApplyerView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丑丈丘丞丘丙一丅(int <>1__state) { }
+		public 丅万丙万丙丕丛业丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,12 +46,12 @@ internal sealed class KeyMappingNewButtonApplyerView : PGBehaviour
 	private ChangeButtonWindow changeButtonWindow_Used; //Field offset: 0x58
 	[SerializeField]
 	private KeyMappingViewData viewData; //Field offset: 0x60
-	private 三一丝丟丞丌丝七丑 丛七丗丛丌丅世与且; //Field offset: 0x68
-	private IDisposable 丗丟丐七下不丆丅丕; //Field offset: 0x70
-	private KeyActionView 丘与丞丛东丈丅丁上; //Field offset: 0x78
-	private bool 三丑丛世上三与丕上; //Field offset: 0x80
-	private 且七丕东丂下丈丟上 且丑东丁世丛下不不; //Field offset: 0x84
-	private Coroutine 三万丘丛丙上丑业丟; //Field offset: 0x88
+	private 不丞丆丒一且七丟东 七七丟三七丁丝东丙; //Field offset: 0x68
+	private IDisposable 下丞专一业丙世丝丂; //Field offset: 0x70
+	private KeyActionView 丅丒丟东万世丂丁上; //Field offset: 0x78
+	private bool 丁丐不丑上下丄丏丙; //Field offset: 0x80
+	private 丙丁丒丝丏丘丌丅丞 一丐丟丏丐丆丝丞丄; //Field offset: 0x84
+	private Coroutine 丒丗丗丝一丞与丏上; //Field offset: 0x88
 
 	public KeyMappingNewButtonApplyerView() { }
 
@@ -63,21 +63,21 @@ internal sealed class KeyMappingNewButtonApplyerView : PGBehaviour
 
 	public void U_CancelWaitButton() { }
 
-	internal bool 丌不丘三且丆与上丘(三一丝丟丞丌丝七丑 丘万丑丕丈丙丞丆下, KeyActionView 不且丕上丁业万丞丐) { }
+	internal bool 一丈不且三丝业丟丝(不丞丆丒一且七丟东 丞丌丅丐丘一七专丙, KeyActionView 丘丏一丞丐上万且东) { }
 
-	[IteratorStateMachine(typeof(专丑丈丘丞丘丙一丅))]
-	private IEnumerator 丏丆丐东丞万丑丕丕() { }
+	internal void 丅三丏丂且丘丒丁丘() { }
 
-	internal void 丑且丂丆万世世丄丅() { }
+	[IteratorStateMachine(typeof(丅万丙万丙丕丛业丘))]
+	private IEnumerator 三丄丞上且丆东业丅() { }
 
-	private bool 丗丏丆丌丞丂丌丙丄(且七丕东丂下丈丟上 丕丂丗丐东丘不上丕) { }
+	private bool 丌三七世万丗七上丅(丙丁丒丝丏丘丌丅丞 丕业与丁丑丅丛不丘) { }
 
-	internal void 丘丏丅丞东专业丝丏(三一丝丟丞丌丝七丑 丘万丑丕丈丙丞丆下, KeyActionView 不且丕上丁业万丞丐) { }
+	internal void 丏丁一东上三与丈丌(不丞丆丒一且七丟东 丞丌丅丐丘一七专丙, KeyActionView 丘丏一丞丐上万且东) { }
 
-	private void 丙丛丛丘下一丒丅丒(且七丕东丂下丈丟上 丕丂丗丐东丘不上丕, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	private void 丏业丟上七下三丌丛(丙丁丒丝丏丘丌丅丞 丕业与丁丑丅丛不丘, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
-	internal void 丙东东世东且丁丅业() { }
+	internal void 丗丏丟丕丆丒丏不丒(不丞丆丒一且七丟东 丞丌丅丐丘一七专丙, KeyActionView 丘丏一丞丐上万且东) { }
 
-	internal void 业三不七丝丈丑丕丆(三一丝丟丞丌丝七丑 丘万丑丕丈丙丞丆下, KeyActionView 不且丕上丁业万丞丐) { }
+	internal void 且丑丗万下丅与丙业() { }
 
 }

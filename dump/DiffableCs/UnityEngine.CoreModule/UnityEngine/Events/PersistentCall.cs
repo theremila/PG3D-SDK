@@ -33,7 +33,7 @@ internal class PersistentCall : ISerializationCallbackReceiver
 
 	public PersistentListenerMode mode
 	{
-		 get { } //Length: 3212
+		 get { } //Length: 6
 	}
 
 	public object target

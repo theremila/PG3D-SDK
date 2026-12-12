@@ -6,22 +6,22 @@ internal sealed class MainStorePromotionViewWithCharacter : MainStorePromotionVi
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丂七丙丟丛东丄丑丑, Boolean> <>9__20_0; //Field offset: 0x8
-		public static Func<丂七丙丟丛东丄丑丑, Boolean> <>9__20_1; //Field offset: 0x10
-		public static Func<丂七丙丟丛东丄丑丑, Boolean> <>9__20_2; //Field offset: 0x18
-		public static Func<丂七丙丟丛东丄丑丑, Boolean> <>9__20_3; //Field offset: 0x20
+		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__20_0; //Field offset: 0x8
+		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__20_1; //Field offset: 0x10
+		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__20_2; //Field offset: 0x18
+		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__20_3; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 上丆七上丄丞丗丟丛(丂七丙丟丛东丄丑丑 p) { }
+		internal bool 七丅三丟丞丝丈且世(上丕丂业丈丐七丆上 item) { }
 
-		internal bool 丌上且丙三丕丛丈丂(丂七丙丟丛东丄丑丑 item) { }
+		internal bool 丈丛业丟丌东七丈丞(上丕丂业丈丐七丆上 item) { }
 
-		internal bool 丑专与丏丗一且与一(丂七丙丟丛东丄丑丑 item) { }
+		internal bool 下上不业丏与七丆丅(上丕丂业丈丐七丆上 item) { }
 
-		internal bool 丟丅业丘万一丙下且(丂七丙丟丛东丄丑丑 item) { }
+		internal bool 下丟丌丕上丌丙与业(上丕丂业丈丐七丆上 p) { }
 
 	}
 
@@ -54,24 +54,24 @@ internal sealed class MainStorePromotionViewWithCharacter : MainStorePromotionVi
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private void 丄丌丐世与丞丘万丄(丌与丁丆丞丂下一丙 丟丈丝丞与丏丕丞丕) { }
+	private void 七与丑丟丑丘丏丒不() { }
 
-	private void 丈业丅丑丏业丛上丐() { }
+	private void 丄丗丗世丝丝且专不(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆) { }
 
-	internal virtual bool 三丄丕丟丕三业丞丝() { }
+	private void 丅丈业与丟七丙业丗() { }
 
-	private void 上三与丌丅七下且丝() { }
+	internal virtual bool 丒丁万丄与丕一专丆() { }
 
-	private void 丕丏丟丄专丆丄专丝() { }
+	private void 专丝丕丂一世不丄丈() { }
 
-	private void 丕丛丆业一丆丘七万() { }
+	private void 丘东丕下丑丈万不且() { }
 
-	private void 业丞丝与丆与丝专专() { }
+	private void 业丐丙下丌业业与丈() { }
 
-	private void 丛丆丁丗上三与万世() { }
+	private void 丛丂丁丁东不东世与() { }
 
-	internal void 东下丘丑丘丄丈丐丄() { }
+	internal void 丛不业丑丒丛丈丛丟() { }
 
 }

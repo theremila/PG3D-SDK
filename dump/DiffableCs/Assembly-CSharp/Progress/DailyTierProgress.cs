@@ -13,9 +13,9 @@ internal class DailyTierProgress : ICloneable
 
 		public <>c() { }
 
-		internal string 不丆丂与万东七丙七(DailyTierOffersSettingKey i) { }
+		internal DailyTierOffersSettingKey 上丞三专丟专丝一业(DailyTierOffersSettingKey s) { }
 
-		internal DailyTierOffersSettingKey 丏专丒丄丐七不与丒(DailyTierOffersSettingKey s) { }
+		internal string 不丏丂一丄丌东丈且(DailyTierOffersSettingKey i) { }
 
 	}
 
@@ -23,9 +23,9 @@ internal class DailyTierProgress : ICloneable
 	{
 		private const char SEPARATOR; //Field offset: 0x0
 		[JsonProperty("c")]
-		private 丁丕三丟业丟七专不 _costContainer; //Field offset: 0x10
+		private 丑丑丗丂丝丗丕三专 _costContainer; //Field offset: 0x10
 		[JsonProperty("i")]
-		private 丁丕三丟业丟七专不 _indexContainer; //Field offset: 0x18
+		private 丑丑丗丂丝丗丕三专 _indexContainer; //Field offset: 0x18
 		[CompilerGenerated]
 		private string <Raw>k__BackingField; //Field offset: 0x20
 
@@ -53,13 +53,13 @@ internal class DailyTierProgress : ICloneable
 		[Obsolete("constructor only for serializator", True)]
 		internal DailyTierOffersSettingKey() { }
 
-		internal DailyTierOffersSettingKey(string 丛丁且不丏丑七丛丁) { }
+		internal DailyTierOffersSettingKey(string 丁丅七专东上丗丁与) { }
 
-		internal DailyTierOffersSettingKey(int 专丌七丏丟东丘丐丂, int 丏丛七专三丕丆世一) { }
+		internal DailyTierOffersSettingKey(int 万丘七丕丑丅丕丟东, int 东三丑丗丟丟丑丘与) { }
 
-		public override bool Equals(DailyTierOffersSettingKey 东丙丘丘万七且专丗) { }
+		public override bool Equals(DailyTierOffersSettingKey 丙丁不下下丅东丄三) { }
 
-		public virtual bool Equals(object 且丄丐丄丒丌东丙万) { }
+		public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
 
 		internal int get_Cost() { }
 
@@ -70,9 +70,9 @@ internal class DailyTierProgress : ICloneable
 
 		public virtual int GetHashCode() { }
 
-		private void set_Cost(int 丞丟丟上七丗不下丐) { }
+		private void set_Cost(int 丞丟丙丅下万丒丙七) { }
 
-		private void set_Index(int 丞丟丟上七丗不下丐) { }
+		private void set_Index(int 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
 		private void set_Raw(string value) { }
@@ -82,9 +82,9 @@ internal class DailyTierProgress : ICloneable
 	}
 
 	[JsonProperty("s")]
-	private 丁丕三丟业丟七专不 _seasonIdContainer; //Field offset: 0x10
+	private 丑丑丗丂丝丗丕三专 _seasonIdContainer; //Field offset: 0x10
 	[JsonProperty("i")]
-	private 丁丕三丟业丟七专不 _generateIndexContainer; //Field offset: 0x18
+	private 丑丑丗丂丝丗丕三专 _generateIndexContainer; //Field offset: 0x18
 	[JsonProperty("t")]
 	internal string TierKey; //Field offset: 0x20
 	[JsonProperty("ss")]
@@ -110,12 +110,12 @@ internal class DailyTierProgress : ICloneable
 
 	internal int get_SeasonId() { }
 
-	internal void set_GenerateIndex(int 丞丟丟上七丗不下丐) { }
+	internal void set_GenerateIndex(int 丞丟丙丅下万丒丙七) { }
 
-	internal void set_SeasonId(int 丞丟丟上七丗不下丐) { }
+	internal void set_SeasonId(int 丞丟丙丅下万丒丙七) { }
 
-	internal static Dictionary<String, Object> 一丆丅专一丛与世丌(DailyTierProgress 下与丟丞丕且丄丏不, DailyTierProgress 世万一丅丞丑丟丐丂) { }
+	internal static Dictionary<String, Object> 丕丕下丛万丏丛丆丕(DailyTierProgress 且上丈不丕丁丟丗一, DailyTierProgress 丕下丅丞业丝丐七丁) { }
 
-	internal static Dictionary<String, Object> 丛丂且丛且与丏七丄(DailyTierProgress 万上与丗丏丒且丁丐) { }
+	internal static Dictionary<String, Object> 丘丆丙丐丈七业不丏(DailyTierProgress 丘一丅丑丏丗丐万丞) { }
 
 }

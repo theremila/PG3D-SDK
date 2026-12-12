@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlmanachEndlessScrollCell.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {""sv, "class"sv, "AlmanachEndlessScrollCell"sv, "public class AlmanachEndlessScrollCell : EndlessScrollCell"sv, ""sv, 3, -1},
-    {"AlmanachEndlessScrollCell"sv, "field"sv, "丌丝丘一丛世丘丌业"sv, "internal 丑万丌丟七丙丈丕万 丌丝丘一丛世丘丌业; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"AlmanachEndlessScrollCell"sv, "field"sv, "丞丌丐丑丟与丈丟三"sv, "internal 且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"AlmanachEndlessScrollCell"sv, "field"sv, "spacing"sv, "private int spacing; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"AlmanachEndlessScrollCell"sv, "field"sv, "mainWidget"sv, "private UIWidget mainWidget; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"AlmanachEndlessScrollCell"sv, "field"sv, "texture"sv, "private UITextureMasked texture; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
@@ -31,9 +31,9 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"AlmanachEndlessScrollCell"sv, "method"sv, "AlmanachEndlessScrollCell"sv, "public AlmanachEndlessScrollCell() { }"sv, ""sv, 43, -1},
     {"AlmanachEndlessScrollCell"sv, "method"sv, "AlternativeBuyButtonPressed"sv, "public void AlternativeBuyButtonPressed() { }"sv, ""sv, 45, -1},
     {"AlmanachEndlessScrollCell"sv, "method"sv, "OnSelectStateUpdate"sv, "public virtual void OnSelectStateUpdate() { }"sv, ""sv, 47, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "上万丕下丒丌万丏业"sv, "private void 上万丕下丒丌万丏业() { }"sv, ""sv, 49, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "不丒丄且下且不与丆"sv, "private void 不丒丄且下且不与丆(丑万丌丟七丙丈丕万 丌丝丘一丛世丘丌业) { }"sv, ""sv, 51, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(丑万丌丟七丙丈丕万 丌丝丘一丛世丘丌业) { }"sv, ""sv, 53, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "丙下东业丕与业丑丈"sv, "private void 丙下东业丕与业丑丈() { }"sv, ""sv, 55, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "七业上丆一丈丌丕世"sv, "private void 七业上丆一丈丌丕世(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }"sv, ""sv, 49, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "与世不丞且丐丂丗世"sv, "private void 与世不丞且丐丂丗世() { }"sv, ""sv, 51, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "丒不丘业丕世业丅丗"sv, "private void 丒不丘业丕世业丅丗() { }"sv, ""sv, 53, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }"sv, ""sv, 55, -1},
 }};
 }

@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.Gui.ScalerByCameraDistance"sv, "field"sv, "scalerCurve"sv, "private AnimationCurve scalerCurve; //Field offset: 0x38"sv, "[SerializeField]"sv, 16, 56},
     {"PGCompany.Gui.ScalerByCameraDistance"sv, "field"sv, "scaleByFOV"sv, "private bool scaleByFOV; //Field offset: 0x40"sv, "[SerializeField]"sv, 18, 64},
     {"PGCompany.Gui.ScalerByCameraDistance"sv, "field"sv, "defaultFOV"sv, "private float defaultFOV; //Field offset: 0x44"sv, "[SerializeField]"sv, 20, 68},
-    {"PGCompany.Gui.ScalerByCameraDistance"sv, "field"sv, "与世东万丂丒丏东丒"sv, "private float 与世东万丂丒丏东丒; //Field offset: 0x48"sv, ""sv, 21, 72},
+    {"PGCompany.Gui.ScalerByCameraDistance"sv, "field"sv, "丗万丙世丞业丝不且"sv, "private float 丗万丙世丞业丝不且; //Field offset: 0x48"sv, ""sv, 21, 72},
     {"PGCompany.Gui.ScalerByCameraDistance"sv, "method"sv, "ScalerByCameraDistance"sv, "public ScalerByCameraDistance() { }"sv, ""sv, 23, -1},
     {"PGCompany.Gui.ScalerByCameraDistance"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 25, -1},
 }};

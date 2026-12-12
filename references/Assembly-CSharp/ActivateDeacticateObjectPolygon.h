@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"ActivateDeacticateObjectPolygon"sv, "method"sv, "ActivateDeacticateObjectPolygon"sv, "public ActivateDeacticateObjectPolygon() { }"sv, ""sv, 8, -1},
     {"ActivateDeacticateObjectPolygon"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"ActivateDeacticateObjectPolygon"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 12, -1},
-    {"ActivateDeacticateObjectPolygon"sv, "method"sv, "丈丐丁丝万丆丙专丕"sv, "private void 丈丐丁丝万丆丙专丕(bool 丘丄丌丂丒与丟万下) { }"sv, ""sv, 14, -1},
+    {"ActivateDeacticateObjectPolygon"sv, "method"sv, "丄丂东丁丙丑丞上丛"sv, "private void 丄丂东丁丙丑丞上丛(bool 丄三与丕丄且丑丐专) { }"sv, ""sv, 14, -1},
 }};
 }

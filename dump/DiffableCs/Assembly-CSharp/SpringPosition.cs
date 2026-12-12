@@ -3,14 +3,14 @@
 [AddComponentMenu("NGUI/Tween/Spring Position")]
 public class SpringPosition : MonoBehaviour
 {
-	internal sealed class 丟丄三世且丅丏且万 : MulticastDelegate
+	internal sealed class 三世丌丌丛不丄专丅 : MulticastDelegate
 	{
 
-		public 丟丄三世且丅丏且万(object 业丌丑业下丑丄丑丛, IntPtr 东专丝丛下下专丁丗) { }
+		public 三世丌丌丛不丄专丅(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 丑一丁丒丈丂丕丛丘, object 业丌丑业下丑丄丑丛) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
 
-		public override void EndInvoke(IAsyncResult 丐丈丗丗丟丟三丅丌) { }
+		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
 
 		public override void Invoke() { }
 
@@ -22,25 +22,25 @@ public class SpringPosition : MonoBehaviour
 	public bool worldSpace; //Field offset: 0x30
 	public bool ignoreTimeScale; //Field offset: 0x31
 	public bool updateScrollView; //Field offset: 0x32
-	public 丟丄三世且丅丏且万 onFinished; //Field offset: 0x38
+	public 三世丌丌丛不丄专丅 onFinished; //Field offset: 0x38
 	[HideInInspector]
 	[SerializeField]
 	private GameObject eventReceiver; //Field offset: 0x40
 	[HideInInspector]
 	[SerializeField]
 	public string callWhenFinished; //Field offset: 0x48
-	private Transform 七丘七丘丁丁专丄七; //Field offset: 0x50
-	private float 与上业业不七三丁且; //Field offset: 0x58
-	private UIScrollView 业与丒丏丂丙丅专丕; //Field offset: 0x60
+	private Transform 七三业专丙丄丝上丈; //Field offset: 0x50
+	private float 丑与七业下丛上业丂; //Field offset: 0x58
+	private UIScrollView 丁丈且丁丛三丒世下; //Field offset: 0x60
 
 	public SpringPosition() { }
 
-	public static SpringPosition Begin(GameObject 上且不丌万丒丛一丆, Vector3 丝不丗丙丏丌万丌丂, float 丈丞世业三丕丒丘三) { }
+	public static SpringPosition Begin(GameObject 丂丄丝丂业一丝丆丟, Vector3 丌丅与丙丈三丟不三, float 专且下业丞丟丝且丛) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 不丏丐且三丝丁丅丙() { }
+	private void 丞不丗丄丆不丛下丕() { }
 
 }

@@ -29,10 +29,10 @@ internal sealed class SPViewComonentAdvertPromotion : SPViewComponentBase
 
 	public SPViewComonentAdvertPromotion() { }
 
-	public virtual void Setup(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
-	private void 下丆丐丆万不上丗丞(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
+	private void 丐下七丙不三丅七万() { }
 
-	private void 丐东丑丟丒与丘丁丆() { }
+	private void 业丁丟丛丈东丛上丒(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 }

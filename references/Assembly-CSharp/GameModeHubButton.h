@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"GameModeHubButton"sv, "field"sv, "tapRewardView"sv, "private InventoryItemView tapRewardView; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"GameModeHubButton"sv, "method"sv, "GameModeHubButton"sv, "public GameModeHubButton() { }"sv, ""sv, 10, -1},
     {"GameModeHubButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"GameModeHubButton"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 14, -1},
+    {"GameModeHubButton"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆() { }"sv, ""sv, 14, -1},
 }};
 }

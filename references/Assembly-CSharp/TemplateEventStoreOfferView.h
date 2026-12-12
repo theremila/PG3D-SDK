@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventStoreOfferView.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TemplateEventStoreOfferView"sv, "internal sealed class TemplateEventStoreOfferView : PGBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventStoreOfferView"sv, "field"sv, "七一丌丐丛丘丘丟专"sv, "private const string 七一丌丐丛丘丘丟专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TemplateEventStoreOfferView"sv, "field"sv, "不丆东丂上丏丄三一"sv, "private const string 不丆东丂上丏丄三一; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"TemplateEventStoreOfferView"sv, "field"sv, "simpleBunner"sv, "private SimpleBunner simpleBunner; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"TemplateEventStoreOfferView"sv, "field"sv, "messageLabel"sv, "private UILabel messageLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
-    {"TemplateEventStoreOfferView"sv, "field"sv, "下且丞不丘丟丒与丂"sv, "private 丂七丙丟丛东丄丑丑 下且丞不丘丟丒与丂; //Field offset: 0x60"sv, ""sv, 10, 96},
+    {"TemplateEventStoreOfferView"sv, "field"sv, "三与丂丁下丂丅丁丅"sv, "private 上丕丂业丈丐七丆上 三与丂丁下丂丅丁丅; //Field offset: 0x60"sv, ""sv, 10, 96},
     {"TemplateEventStoreOfferView"sv, "method"sv, "TemplateEventStoreOfferView"sv, "public TemplateEventStoreOfferView() { }"sv, ""sv, 12, -1},
     {"TemplateEventStoreOfferView"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 14, -1},
-    {"TemplateEventStoreOfferView"sv, "method"sv, "Show"sv, "public void Show(丂七丙丟丛东丄丑丑 丞东丙丄丑丈专丝丆) { }"sv, ""sv, 16, -1},
+    {"TemplateEventStoreOfferView"sv, "method"sv, "Show"sv, "public void Show(上丕丂业丈丐七丆上 丕丑丂丛业丅东丐丙) { }"sv, ""sv, 16, -1},
     {"TemplateEventStoreOfferView"sv, "method"sv, "U_Close"sv, "public void U_Close() { }"sv, ""sv, 18, -1},
     {"TemplateEventStoreOfferView"sv, "method"sv, "U_ToStore"sv, "public void U_ToStore() { }"sv, ""sv, 20, -1},
-    {"TemplateEventStoreOfferView"sv, "method"sv, "丞丟世下丂丄丞上丕"sv, "private static 丟丛一丂万一一世上 丞丟世下丂丄丞上丕(丂七丙丟丛东丄丑丑 丞东丙丄丑丈专丝丆) { }"sv, ""sv, 22, -1},
+    {"TemplateEventStoreOfferView"sv, "method"sv, "丌三丒与丕丁丑丐丌"sv, "private static 丐世且东丐一丛丂丐 丌三丒与丕丁丑丐丌(上丕丂业丈丐七丆上 丕丑丂丛业丅东丐丙) { }"sv, ""sv, 22, -1},
 }};
 }

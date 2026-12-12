@@ -3,7 +3,7 @@
 internal class WeaponAoeUltimateAbility : WeaponUltimateAbility
 {
 	[CompilerGenerated]
-	private sealed class 与业且丐丌丙丛丗且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丑丄丙一与业上丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class WeaponAoeUltimateAbility : WeaponUltimateAbility
 		}
 
 		[DebuggerHidden]
-		public 与业且丐丌丙丛丗且(int <>1__state) { }
+		public 丅丑丄丙一与业上丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,7 +50,7 @@ internal class WeaponAoeUltimateAbility : WeaponUltimateAbility
 	[SerializeField]
 	internal float damageRadius; //Field offset: 0xC0
 	[SerializeField]
-	internal 丞丗丄丛七丘世世丕 typeDead; //Field offset: 0xC4
+	internal 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0xC4
 	[SerializeField]
 	internal bool isPoison; //Field offset: 0xC8
 	[SerializeField]
@@ -62,15 +62,15 @@ internal class WeaponAoeUltimateAbility : WeaponUltimateAbility
 	[Range(0, 1)]
 	public float electricShockCoeff; //Field offset: 0xDC
 	public float electricShockTime; //Field offset: 0xE0
-	private Coroutine 丆业下丛世丝丅上丛; //Field offset: 0xE8
+	private Coroutine 丞丘丗专丞丄专丑丝; //Field offset: 0xE8
 
 	public WeaponAoeUltimateAbility() { }
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(与业且丐丌丙丛丗且))]
-	private IEnumerator 丂丟丙丕下七上丘丑(WeaponSounds 世世丈下丆丟丆业下) { }
+	internal virtual void 专丌丑丞丑丒东且上(WeaponSounds 丙一下丒丗万一三丐) { }
 
-	internal virtual void 丕丙丐丒丙丑业丟且(WeaponSounds 世世丈下丆丟丆业下) { }
+	[IteratorStateMachine(typeof(丅丑丄丙一与业上丘))]
+	private IEnumerator 丙丒上一丆业丟丞不(WeaponSounds 丙一下丒丗万一三丐) { }
 
 }

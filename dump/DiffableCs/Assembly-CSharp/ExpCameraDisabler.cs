@@ -2,7 +2,7 @@
 
 internal sealed class ExpCameraDisabler : PGBehaviour
 {
-	private bool 丛专丙且丐丄丘丘不; //Field offset: 0x50
+	private bool 且业与世丟专一丄三; //Field offset: 0x50
 
 	public ExpCameraDisabler() { }
 

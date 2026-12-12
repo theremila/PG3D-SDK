@@ -3,7 +3,7 @@
 internal sealed class MutationTable : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅三世且不丗上丈丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丞丒丁业丛不丐丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class MutationTable : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丅三世且不丗上丈丒(int <>1__state) { }
+		public 丅丞丒丁业丛不丐丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class MutationTable : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛世丝万与上与丌一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘业丄丟且专下丑七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ internal sealed class MutationTable : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛世丝万与上与丌一(int <>1__state) { }
+		public 丘业丄丟且专下丑七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -94,20 +94,20 @@ internal sealed class MutationTable : MonoBehaviour
 	private SimpleTweenePlayer winBlueTween; //Field offset: 0x50
 	[SerializeField]
 	private SimpleTweenePlayer winRedTween; //Field offset: 0x58
-	private ObjectListEnabler 丆丛丈丈丌七东丏业; //Field offset: 0x60
-	private ObjectListEnabler 丙业下丙与丞丄丞且; //Field offset: 0x68
-	private int 七世丏三丞万丑业丁; //Field offset: 0x70
-	private int 世七下丟万丝丛丅丏; //Field offset: 0x74
-	private int 丒丟丞专七万与丝万; //Field offset: 0x78
-	private List<Int32> 与丟丅丗丌东丄丕丕; //Field offset: 0x80
-	private List<Int32> 丒丘丞下下丁丒一三; //Field offset: 0x88
+	private ObjectListEnabler 丘上丆丑与丏万丏丐; //Field offset: 0x60
+	private ObjectListEnabler 丗丆丒丆万下丂丞丁; //Field offset: 0x68
+	private int 丌三万东丒丄三一丝; //Field offset: 0x70
+	private int 丂丌丐丕丑丙丈三丆; //Field offset: 0x74
+	private int 一一丁丁丞丌丁上专; //Field offset: 0x78
+	private List<Int32> 万且丌三丌丐丂丕丛; //Field offset: 0x80
+	private List<Int32> 丘丏且丘三丅丝世丄; //Field offset: 0x88
 
-	internal List<Int32> 丄丅丗东下万丄丙丕
+	internal List<Int32> 丁专下万丆万一七与
 	{
 		internal get { } //Length: 8
 	}
 
-	internal List<Int32> 且丐丅业丈丅丆丘丕
+	internal List<Int32> 与丈丂下丐不与丁丟
 	{
 		internal get { } //Length: 8
 	}
@@ -118,36 +118,36 @@ internal sealed class MutationTable : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private bool 丅丆万万东不下业丅(丟一丌业丒三东七业 丙丐丂丙三丞丈七三) { }
+	[IteratorStateMachine(typeof(丘业丄丟且专下丑七))]
+	private IEnumerator 一与上丘专丗下丛丛() { }
 
-	private void 丆丞上丕丁万丗专一() { }
+	internal List<Int32> 丂丄万丝丄丈丙丕下() { }
 
-	internal void 丈丌丘丘丙丆三丐丂(bool 丌丆丝丌丁东一丁丅, NetworkStartTable[] 上丛且丐丅一丂丑万, 丟一丌业丒三东七业[] 业丈业下丟丅丟七且) { }
+	private void 丂丞丅丞丈丌丕且下() { }
 
-	private void 与丏丂丞丛丅丄上丌(NetworkStartTable 上不丝三丟丟上丟业, 丟一丌业丒三东七业 丙丐丂丙三丞丈七三, int 丐上丞且万不世丂且) { }
+	[IteratorStateMachine(typeof(丅丞丒丁业丛不丐丄))]
+	private IEnumerator 七丐丝与丆丒丝丄丌() { }
 
-	private void 丏一丅丌业丛丏丗三() { }
+	private void 丄丏丙万一业丞三丝() { }
 
-	[IteratorStateMachine(typeof(丛世丝万与上与丌一))]
-	private IEnumerator 丒丘业丗东丟丘丁丆() { }
+	internal void 丅万不万丏丄世丝丙(bool 三一一丝万丒丒三丆, NetworkStartTable[] 业丕丞丅上丑不丒丝, 丆不一专万丒下上丅[] 丛丑东丄丝丂丈丗丝) { }
 
-	private void 专丝专上丛丝丄七一() { }
+	internal List<Int32> 上不且丛丈丅丟万丈() { }
 
-	internal List<Int32> 丗东上丅丒丗七丞丄() { }
+	private void 不丞丝丌丕丛三一丞() { }
 
-	private void 丕三丑丗丛丌下三七(int 万丄丐丟丁专与丒丛, int 丕与丙不丑上丒丄丌, bool 丌丆丝丌丁东一丁丅) { }
+	private void 与丗不东与七丝丝七(NetworkStartTable 丅丙丅丑上丂东丑丝, 丆不一专万丒下上丅 丛丐且丛丙丛丅丗丙, int 业与丏丆业与丏丟丟) { }
 
-	private bool 世丞东且业丐下丕下() { }
+	private void 丑丂不丕丝且三丌丈(int 七丞不专丒丁上东丞, int 业丙丆丄丏丌丝丂丏, bool 三一一丝万丒丒三丆) { }
 
-	private void 丘三丘一丞丏不丟丞() { }
+	private void 专东与丙丂七三丕丝() { }
 
-	[IteratorStateMachine(typeof(丅三世且不丗上丈丒))]
-	private IEnumerator 丘不一世与丒丙丛东() { }
+	private bool 且丑丑万丅丁丂万丛(丆不一专万丒下上丅 丛丐且丛丙丛丅丗丙) { }
 
-	internal void 丘丗丒丙丈丛丂上丅(int 丏丗丛一丝丏业丟丈) { }
+	internal void 丕丌丝丝丆与三丘丒(int 不丑世丅丝丐丏丘丂) { }
 
-	private void 丙丑且丅业专丐丕丂() { }
+	private bool 业且业世丗上丛下丕() { }
 
-	internal List<Int32> 丞业万业丆丙丞上上() { }
+	private void 业业上业业丛东丁丞() { }
 
 }

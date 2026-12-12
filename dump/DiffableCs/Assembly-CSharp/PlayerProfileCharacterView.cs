@@ -6,28 +6,39 @@ internal sealed class PlayerProfileCharacterView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static 丌丈丙丕与丐东业丝 <>9__65_0; //Field offset: 0x8
-		public static 丌丈丙丕与丐东业丝 <>9__74_1; //Field offset: 0x10
-		public static 丌丈丙丕与丐东业丝 <>9__74_0; //Field offset: 0x18
+		public static 且丂与三七丕丗丟丘 <>9__65_0; //Field offset: 0x8
+		public static 且丂与三七丕丗丟丘 <>9__74_1; //Field offset: 0x10
+		public static 且丂与三七丕丗丟丘 <>9__74_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 七丈下丐丆丆丂丂丞() { }
+		internal void 专丕专丒业丅一万业() { }
 
-		internal void 丒丄丂丐丛丆丈与世() { }
+		internal void 丗三丄与不丐丗丝丑() { }
 
-		internal void 丟丐丙丁东且丕丒丗() { }
+		internal void 丛丟七东丕丞丌业东() { }
 
 	}
 
-	internal class 丁丒世丌丞丝三丟与 : EventArgs
+	[CompilerGenerated]
+	private sealed class 三丏东丕丒丐东丞丘
+	{
+		public string desiredPrefabName; //Field offset: 0x10
+
+		public 三丏东丕丒丐东丞丘() { }
+
+		internal bool 丞世丁丐丘丒与丌丗(三东不丁丟丛专一丝 w) { }
+
+	}
+
+	internal class 业丞丟且三一丐丅丟 : EventArgs
 	{
 		[CompilerGenerated]
-		private string <专三丘丝业丟与世三>k__BackingField; //Field offset: 0x10
+		private string <丈丅丏世万丝丄丟丕>k__BackingField; //Field offset: 0x10
 
-		public private string 东三丒丘丄万专丙丈
+		public private string 丙与丁丆业万丛业丗
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -35,24 +46,13 @@ internal sealed class PlayerProfileCharacterView : PGBehaviour
 			private set { } //Length: 13
 		}
 
-		public 丁丒世丌丞丝三丟与(string 丁丌万丑丁且三丁丒) { }
+		public 业丞丟且三一丐丅丟(string 万丐丑丛丘业不上丑) { }
 
 		[CompilerGenerated]
-		public string 丄三丛不丕丂与丞东() { }
+		private void 一丌不丙丈丐丈丕东(string 丞丟丙丅下万丒丙七) { }
 
 		[CompilerGenerated]
-		private void 丘且万专丏与丗丟丗(string 丞丟丟上七丗不下丐) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下丁丏丐丝丟丌丄一
-	{
-		public string desiredPrefabName; //Field offset: 0x10
-
-		public 下丁丏丐丝丟丌丄一() { }
-
-		internal bool 不专丑业七不上丕业(丁不上丒丝丏东丈丅 w) { }
+		public string 丂丏丕七丅不与丄万() { }
 
 	}
 
@@ -100,24 +100,24 @@ internal sealed class PlayerProfileCharacterView : PGBehaviour
 	private GameObject devChangeServerGameObject; //Field offset: 0xF0
 	[SerializeField]
 	private ProfileBackDisabler _backDisabler; //Field offset: 0xF8
-	private GameObject 丐丟丌世业丕丈丛丆; //Field offset: 0x100
-	private GameObject 丘丆丏丞丅东丗丅丞; //Field offset: 0x108
-	private int 不下世一丈丛丒一丒; //Field offset: 0x110
-	private bool 丄专与丆万与丏丁丑; //Field offset: 0x114
+	private GameObject 丛丁东丘丏丒丂丈七; //Field offset: 0x100
+	private GameObject 上下不丟丕一不丏三; //Field offset: 0x108
+	private int 丂丌丂业丆丝东丂专; //Field offset: 0x110
+	private bool 不上不与上三丘下丐; //Field offset: 0x114
 	[CompilerGenerated]
-	private Action<String> 丕东丐丁且丆丌丞三; //Field offset: 0x118
+	private Action<String> 丁丐丁三三丐不与丅; //Field offset: 0x118
 	[CompilerGenerated]
-	private EventHandler<丁丒世丌丞丝三丟与> 与丄三丈丈与丑丘丐; //Field offset: 0x120
-	private Nullable<Rect> 业世丗不下丟丄七丅; //Field offset: 0x128
-	private float 丛丟丅上丝丄丂世业; //Field offset: 0x13C
-	private float 丝专丄丁丄丘丛丕丏; //Field offset: 0x140
-	private Quaternion 丞三丙丈世丅世丒丄; //Field offset: 0x144
-	private bool 七丗不且丙丑丅丐丕; //Field offset: 0x154
-	private string 与不丘丛与丟且丏三; //Field offset: 0x158
+	private EventHandler<业丞丟且三一丐丅丟> 不丄丑东丝丁世丞丆; //Field offset: 0x120
+	private Nullable<Rect> 一丒不丌丌丝丞七丒; //Field offset: 0x128
+	private float 七业万丁丐丌与丁丌; //Field offset: 0x13C
+	private float 丂丄业丕丟专丈丆丞; //Field offset: 0x140
+	private Quaternion 专七丁丛七丐万丂上; //Field offset: 0x144
+	private bool 业丄丕丞与且不丆丌; //Field offset: 0x154
+	private string 且三丒三丑丗下万业; //Field offset: 0x158
 	[CompilerGenerated]
-	private string <丝丄丒丐世且丛丒丛>k__BackingField; //Field offset: 0x160
+	private string <丌丁丏丘三不与七一>k__BackingField; //Field offset: 0x160
 
-	public event EventHandler<丁丒世丌丞丝三丟与> 与丄三丈丈与丑丘丐
+	public event Action<String> 丁丐丁三三丐不与丅
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -125,7 +125,7 @@ internal sealed class PlayerProfileCharacterView : PGBehaviour
 		 remove { } //Length: 186
 	}
 
-	public event Action<String> 丕东丐丁且丆丌丞三
+	public event EventHandler<业丞丟且三一丐丅丟> 不丄丑东丝丁世丞丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -133,12 +133,17 @@ internal sealed class PlayerProfileCharacterView : PGBehaviour
 		 remove { } //Length: 186
 	}
 
-	public UILabel 七丟丙下丏一且丑专
+	internal bool 一丄丝不与上丗丄丌
 	{
-		 get { } //Length: 8
+		internal get { } //Length: 131
 	}
 
-	private string 上下丑下丌丆不一丌
+	private bool 丂丐丁丈丕万丕丐七
+	{
+		private get { } //Length: 25
+	}
+
+	private string 三与与业世七丄不且
 	{
 		[CompilerGenerated]
 		private get { } //Length: 8
@@ -146,54 +151,49 @@ internal sealed class PlayerProfileCharacterView : PGBehaviour
 		private set { } //Length: 19
 	}
 
-	internal bool 下与丌专丂丕丆丗丒
+	internal bool 三丞丏丙与三丁丘业
 	{
 		internal get { } //Length: 8
 	}
 
-	public UIInputRilisoft 丐丟丘且丏下丏丙丁
-	{
-		 get { } //Length: 8
-	}
-
-	internal bool 丑丘丟丅专丁丞三丈
-	{
-		internal get { } //Length: 131
-	}
-
-	internal CharacterView 专丆丁与丁七丑三一
-	{
-		internal get { } //Length: 8
-	}
-
-	private bool 丗丏丏丏与不丒专丅
-	{
-		private get { } //Length: 25
-	}
-
-	internal string 丕与万三世丆丙丛丕
-	{
-		internal get { } //Length: 8
-	}
-
-	private string 业一丕丗丌丙丕与丒
+	private string 下上一一丞丒丏丞下
 	{
 		private get { } //Length: 171
 		private set { } //Length: 252
 	}
 
-	internal int 丝丂丕专丆业丆丑七
+	internal int 下丐且且丆丆丁丝丐
 	{
 		internal get { } //Length: 167
+	}
+
+	internal CharacterView 专丟东丄不丟丛七丛
+	{
+		internal get { } //Length: 8
+	}
+
+	internal string 世丐丏专丝七七丄丐
+	{
+		internal get { } //Length: 8
+	}
+
+	public UIInputRilisoft 业不丒丈丞上三丗丛
+	{
+		 get { } //Length: 8
+	}
+
+	public UILabel 丟下万专丌丟丂丘下
+	{
+		 get { } //Length: 8
 	}
 
 	public PlayerProfileCharacterView() { }
 
 	[CompilerGenerated]
-	public void add_CopyMyIdButtonClickEvent(Action<String> 丞丟丟上七丗不下丐) { }
+	public void add_CopyMyIdButtonClickEvent(Action<String> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void add_NicknameInput(EventHandler<丁丒世丌丞丝三丟与> 丞丟丟上七丗不下丐) { }
+	public void add_NicknameInput(EventHandler<业丞丟且三一丐丅丟> 丞丟丙丅下万丒丙七) { }
 
 	public UIInputRilisoft get_nicknameInputLink() { }
 
@@ -208,10 +208,10 @@ internal sealed class PlayerProfileCharacterView : PGBehaviour
 	public void OnSubmit() { }
 
 	[CompilerGenerated]
-	public void remove_CopyMyIdButtonClickEvent(Action<String> 丞丟丟上七丗不下丐) { }
+	public void remove_CopyMyIdButtonClickEvent(Action<String> 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	public void remove_NicknameInput(EventHandler<丁丒世丌丞丝三丟与> 丞丟丟上七丗不下丐) { }
+	public void remove_NicknameInput(EventHandler<业丞丟且三一丐丅丟> 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
@@ -219,69 +219,69 @@ internal sealed class PlayerProfileCharacterView : PGBehaviour
 
 	private void Update() { }
 
-	private void 一丆丒丘丌丞专丞丕() { }
+	internal void 一专下丞丆且丗且丌() { }
 
-	private void 一丕丒与业三丕专丂(PlayerData 丙丄丄丏万丏丑业丘, bool 丒丆丈丆三丐丆上丄 = true) { }
+	internal CharacterView 七不万且丒下丅丆三() { }
 
-	internal void 一业丑万且丝丘七丑(string 东丆丒丕下不丂东丛) { }
-
-	[CompilerGenerated]
-	private string 丂丆丈丒丌七一丆丆() { }
-
-	private void 丂下丄与丑丁丁丈业(string 三丟三丛业丈丅专世) { }
-
-	internal void 丂丛专上丐丐丟丗丄() { }
-
-	internal void 七不三上丟丄丈上东(PlayerData 丙丄丄丏万丏丑业丘, string 一世丕丝丒上丒上下) { }
-
-	private string 丅丂丘丑一一不不三() { }
-
-	internal bool 丅丈一且丏业丕东丞() { }
-
-	private bool 丅丌一与丝丝丆一丆() { }
-
-	internal int 丅与丛丞丝丑丏不丕() { }
-
-	private void 丆丄丁丁世万丗上一(bool 丒丆丈丆三丐丆上丄 = true) { }
-
-	private void 万丕丂丌丁与丆专丛(int 丙丗丞丐丘丅东东丘) { }
-
-	private void 丈下七丐业丑丈万丘(string 不丏业丘一丝业丄万) { }
-
-	private void 三万万世丄上丆丞世(PlayerData 丙丄丄丏万丏丑业丘) { }
-
-	internal CharacterView 三东丏三丅东世三丐() { }
-
-	internal string 上丑世丌不丛丝丛且() { }
-
-	private void 下世三丈丝世丈丞专(PlayerData 丙丄丄丏万丏丑业丘) { }
-
-	private void 丌丁丛丘丛丟丅丆东(string 丕丅七丏专丏丌丗丄) { }
-
-	internal bool 不丄丄业丑下丟丐丑() { }
+	private bool 丄丌丁丞且丒一与丒() { }
 
 	[CompilerGenerated]
-	private void 丏专丕万丌丄丛上东() { }
+	private void 万下丗丏专万丘丛上(string 丞丟丙丅下万丒丙七) { }
 
-	private void 丐丕丅丝世丕上且丙() { }
+	internal int 丈丄丐丘丘丘业业丂() { }
 
-	internal void 丑丈七丂一且丁世丕() { }
+	private void 丈上丟丗业丒专上丐(PlayerData 丐丏丅上丟丂丘丏业) { }
 
-	internal void 丒丆三丞不丏丄丄万() { }
+	private void 丈丐丛丁丑东丗丘丕(string 丆丛下丈丆丈业一世) { }
 
-	private void 专丞丘三东不三丗万() { }
+	internal void 三丅上一业丛丂丙专(string 上丑丂丒丙丁丙丘世) { }
 
-	private void 丕丞丁丁下丄丏丛丞() { }
+	internal string 上世丂丂丞东丟丒业() { }
 
-	internal void 世万丘丁丄丝丟丘业(bool 丒与丝丘丌一且丒丟) { }
+	internal void 下丝丝丅东世七丛丕() { }
 
-	private void 世丏丕丄丈丁七丌三(string 丞丟丟上七丗不下丐) { }
+	private void 丌丙东丑丟丛丁东万(string 丞丟丙丅下万丒丙七) { }
 
-	internal void 丙一丈丞上万丑业丝(PlayerData 丙丄丄丏万丏丑业丘, string 一世丕丝丒上丒上下, bool 丒丆丈丆三丐丆上丄 = true) { }
+	private void 丑三丏丁丁且丆且万(int 上万丈与且专下丟东) { }
+
+	internal void 丑丒丏七丄丌万七丏(PlayerData 丐丏丅上丟丂丘丏业, string 万丒丁丒东下一丁丑) { }
+
+	private void 丒七下丅丏与三万丁(string 且丌丏丒世丏丞专丝) { }
+
+	private void 丗丌丛丌丁丈丆丗丌() { }
+
+	private void 丕丕不业与业丝丆不(bool 丌下丏丝丑丁丄丆丘 = true) { }
+
+	internal void 丕业丁丌三丏丛丘下() { }
+
+	private void 丕业且一丛且与丁丕(PlayerData 丐丏丅上丟丂丘丏业, bool 丌下丏丝丑丁丄丆丘 = true) { }
+
+	internal void 世丅专与且万丌丗七(PlayerData 丐丏丅上丟丂丘丏业, string 万丒丁丒东下一丁丑, bool 丌下丏丝丑丁丄丆丘 = true) { }
 
 	[CompilerGenerated]
-	private void 丝且丆一丏丑丂丒丑(string 丞丟丟上七丗不下丐) { }
+	private string 丘上丛丟万且丒丘丏() { }
 
-	internal void 丟丆与下与一丞丈丞() { }
+	private void 丘世丂上万丗世丂专() { }
+
+	internal void 丙七丂丌专世与丈上() { }
+
+	internal void 业与丅万丙丐业丒一(bool 一下丕丝丒且一丞与) { }
+
+	private void 业东丛丞丙不丛丙与() { }
+
+	private void 丛丁丅丟一丙丆与一(PlayerData 丐丏丅上丟丂丘丏业) { }
+
+	private string 丛不丒丝丝三丒丘丐() { }
+
+	private void 东丐专丂七丏丞世丞(string 不丂丄丝丛世业与上) { }
+
+	internal bool 东丘丞丙七丌丕专与() { }
+
+	private void 丞丆下丂三丑丝丞东() { }
+
+	[CompilerGenerated]
+	private void 丞丘业丆丁丛东七丈() { }
+
+	internal bool 丞丙丂万世七三七丛() { }
 
 }

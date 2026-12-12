@@ -34,7 +34,7 @@ internal sealed class SelectionControlMode : PGBehaviour
 	[SerializeField]
 	private GameObject advancedExtraLabel; //Field offset: 0xC0
 
-	public static bool 丂专丘丐一丑且丛丂
+	public static bool 上丂业丂且世丘上七
 	{
 		 get { } //Length: 161
 	}
@@ -51,13 +51,13 @@ internal sealed class SelectionControlMode : PGBehaviour
 
 	public void SetAdvanced() { }
 
-	public void SetAdvancedActive(bool 丈丞丗丞丞丂世丆丒) { }
+	public void SetAdvancedActive(bool 丛丟丆丅丆丞丟丗丁) { }
 
 	public void SetOnlyAdvancedStyle() { }
 
 	public void SetSimple() { }
 
-	public void SetSimpleActive(bool 丈丞丗丞丞丂世丆丒) { }
+	public void SetSimpleActive(bool 丛丟丆丅丆丞丟丗丁) { }
 
 	public void SetSimpleAndAdvancedStyle() { }
 

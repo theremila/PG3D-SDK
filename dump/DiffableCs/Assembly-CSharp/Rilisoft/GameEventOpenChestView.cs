@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 public class GameEventOpenChestView : MonoBehaviour
 {
-	private int 专丌业丝丏丅丗丄丆; //Field offset: 0x20
+	private int 丝丝与丙东专不丞且; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _headerLabel; //Field offset: 0x28
 	[SerializeField]
@@ -18,6 +18,6 @@ public class GameEventOpenChestView : MonoBehaviour
 
 	private void OnClick() { }
 
-	public void Set(int 与丘丘丏且业丛且丅, string 丞东丙丄丑丈专丝丆, int 东不丅丞丞一与丗一 = 1) { }
+	public void Set(int 丞丒且丗丂丐丗丞丏, string 丕丑丂丛业丅东丐丙, int 一丐丘丅丛丑丆丈丞 = 1) { }
 
 }

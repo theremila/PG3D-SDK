@@ -3,13 +3,13 @@
 public class PurchaseSettingsBanner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆上与丆丞三七下七
+	private sealed class 七丌不丑与东丕与丄
 	{
 		public Action handler; //Field offset: 0x10
 
-		public 丆上与丆丞三七下七() { }
+		public 七丌不丑与东丕与丄() { }
 
-		internal void 丅丅与一万丕丁丏丄(object _, EventArgs _) { }
+		internal void 丒丆丌与业丑世丈丙(object _, EventArgs _) { }
 
 	}
 
@@ -23,9 +23,9 @@ public class PurchaseSettingsBanner : MonoBehaviour
 	private ButtonHandler _clickAghanimButton; //Field offset: 0x38
 	[SerializeField]
 	private ButtonHandler _clickStoreButton; //Field offset: 0x40
-	private bool 丝丏丘三且丕丂丕万; //Field offset: 0x48
-	private bool 丝与丕东丛一且丑丑; //Field offset: 0x49
-	private bool 丗东下丂丆万丟丄丒; //Field offset: 0x4A
+	private bool 丘丞丌丙丂丘丒丙丘; //Field offset: 0x48
+	private bool 一丏一且丄世丐丒上; //Field offset: 0x49
+	private bool 上丌丘与一丞丐丒丐; //Field offset: 0x4A
 
 	public PurchaseSettingsBanner() { }
 
@@ -43,8 +43,8 @@ public class PurchaseSettingsBanner : MonoBehaviour
 
 	public void U_Hide() { }
 
-	private void 丐丏三与丂丂丟丕丒(string 业三丘专七丄丛丘丝) { }
+	private void 专丗丘丟东丛业丗世(ButtonHandler 上世业且丁丝且丆丘, Action 万丒下丒且丌业万七) { }
 
-	private void 丙与下且丄业丑丛丈(ButtonHandler 下丑丞丛丛丏世丐丆, Action 丅丒万丁专丁丑世丂) { }
+	private void 世业万丘世丆丗丅专(string 丑丅丌丈一丕不丘丆) { }
 
 }

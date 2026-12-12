@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.UI.UIGotoMainStore"sv, "field"sv, "_mainStoreSection"sv, "private string _mainStoreSection; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
     {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "UIGotoMainStore"sv, "public UIGotoMainStore() { }"sv, ""sv, 8, -1},
     {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "U_Click"sv, "public void U_Click() { }"sv, ""sv, 10, -1},
-    {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "一专丘东且丁丕丗丛"sv, "protected virtual void 一专丘东且丁丕丗丛() { }"sv, ""sv, 12, -1},
-    {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "且七且丈东三丅一丛"sv, "private void 且七且丈东三丅一丛() { }"sv, ""sv, 14, -1},
+    {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "丒世丕丞丛丂三丒丆"sv, "protected virtual void 丒世丕丞丛丂三丒丆() { }"sv, ""sv, 12, -1},
+    {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "丕丗丘三丟丌不东丄"sv, "private void 丕丗丘三丟丌不东丄() { }"sv, ""sv, 14, -1},
 }};
 }

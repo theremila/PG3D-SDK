@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BlinkReloadButton.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "BlinkReloadButton"sv, "internal sealed class BlinkReloadButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BlinkReloadButton"sv, "field"sv, "且丒丄丂丄丞丛丛丞"sv, "internal static bool 且丒丄丂丄丞丛丛丞; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"BlinkReloadButton"sv, "field"sv, "上丈下丟丘下丄丗业"sv, "internal static bool 上丈下丟丘下丄丗业; //Field offset: 0x1"sv, ""sv, 6, 1},
-    {"BlinkReloadButton"sv, "field"sv, "丏丙丏丙丑一丘丏丞"sv, "private bool 丏丙丏丙丑一丘丏丞; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"BlinkReloadButton"sv, "field"sv, "丕丌丄东丐下下丌且"sv, "private float 丕丌丄东丐下下丌且; //Field offset: 0x24"sv, ""sv, 8, 36},
+    {"BlinkReloadButton"sv, "field"sv, "丄丕丐且不与与世丄"sv, "internal static bool 丄丕丐且不与与世丄; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BlinkReloadButton"sv, "field"sv, "丞丁且一丗三万七丆"sv, "internal static bool 丞丁且一丗三万七丆; //Field offset: 0x1"sv, ""sv, 6, 1},
+    {"BlinkReloadButton"sv, "field"sv, "下丙丒丟万不丏丕丞"sv, "private bool 下丙丒丟万不丏丕丞; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"BlinkReloadButton"sv, "field"sv, "丆丛丈丆丐丛三万丆"sv, "private float 丆丛丈丆丐丛三万丆; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"BlinkReloadButton"sv, "field"sv, "maxTimerBlink"sv, "public float maxTimerBlink; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"BlinkReloadButton"sv, "field"sv, "blinkColor"sv, "public Color blinkColor; //Field offset: 0x2C"sv, ""sv, 10, 44},
     {"BlinkReloadButton"sv, "field"sv, "unBlinkColor"sv, "public Color unBlinkColor; //Field offset: 0x3C"sv, ""sv, 11, 60},

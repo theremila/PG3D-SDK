@@ -12,6 +12,6 @@ internal class FortGuardMob_Melee : FortGuardMob
 
 	public virtual void Shot() { }
 
-	private bool 七万丑丅东三丕与丕() { }
+	private bool 丞丛丘丕世与一丛丐() { }
 
 }

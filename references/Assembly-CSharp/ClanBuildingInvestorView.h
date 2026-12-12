@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ClanBuildingInvestorView"sv, "field"sv, "rankIcon"sv, "private UISprite rankIcon; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ClanBuildingInvestorView"sv, "field"sv, "playerName"sv, "private UILabel playerName; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"ClanBuildingInvestorView"sv, "field"sv, "investmentView"sv, "private InventoryItemView investmentView; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"ClanBuildingInvestorView"sv, "field"sv, "下丝下丞丅丘丗丄下"sv, "private 丌丞丛且七丘且丂业 下丝下丞丅丘丗丄下; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"ClanBuildingInvestorView"sv, "field"sv, "东一下丂丙七丝丞丞"sv, "private 一丑上丅丌丛上三丝 东一下丂丙七丝丞丞; //Field offset: 0x68"sv, ""sv, 11, 104},
     {"ClanBuildingInvestorView"sv, "method"sv, "ClanBuildingInvestorView"sv, "public ClanBuildingInvestorView() { }"sv, ""sv, 13, -1},
-    {"ClanBuildingInvestorView"sv, "method"sv, "Setup"sv, "public void Setup(丌丞丛且七丘且丂业 下丝下丞丅丘丗丄下) { }"sv, ""sv, 15, -1},
+    {"ClanBuildingInvestorView"sv, "method"sv, "Setup"sv, "public void Setup(一丑上丅丌丛上三丝 东一下丂丙七丝丞丞) { }"sv, ""sv, 15, -1},
 }};
 }

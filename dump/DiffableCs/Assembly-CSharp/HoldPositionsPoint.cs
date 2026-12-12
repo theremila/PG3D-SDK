@@ -12,11 +12,11 @@ internal sealed class HoldPositionsPoint : BaseHoldPositionsPoint
 
 		public <>c() { }
 
-		internal int 丘专丞丟丂与丝丆丒(NetworkStartTable player) { }
+		internal int 上丞丕与丄七丗丒丑(NetworkStartTable player) { }
 
 	}
 
-	internal enum 三东一一七一不丛丙 : int
+	internal enum 专丒丏丒丈上东丆七 : int
 	{
 		Starting = 0,
 		ForTeam1 = 1,
@@ -25,92 +25,92 @@ internal sealed class HoldPositionsPoint : BaseHoldPositionsPoint
 	}
 
 	public int index; //Field offset: 0x88
-	private double 不丑丕七丒丗丒丒三; //Field offset: 0x90
-	private double 万与万专丐丕丛丙丙; //Field offset: 0x98
-	public 三东一一七一不丛丙 myPointType; //Field offset: 0xA0
-	private HoldPositionsController 丘丛丞丂万丌丙丛专; //Field offset: 0xA8
-	private float 丂丟丈丐丕七专丆丘; //Field offset: 0xB0
+	private double 与一丐丈丄丈东丕丌; //Field offset: 0x90
+	private double 丕下丄一丟三下七且; //Field offset: 0x98
+	public 专丒丏丒丈上东丆七 myPointType; //Field offset: 0xA0
+	private HoldPositionsController 丒上丝丘丐丗丈丙丙; //Field offset: 0xA8
+	private float 丏丁丐世丅丌丈与东; //Field offset: 0xB0
 
-	protected virtual bool 丂万三一丏丛丏丂丂
-	{
-		 get { } //Length: 33
-	}
-
-	public virtual string 七丗东万一丛丆专东
+	public virtual string 一丕丒丈与丈丆丑专
 	{
 		 get { } //Length: 121
 	}
 
-	public bool 三丙专专下不丂丞丘
-	{
-		 get { } //Length: 187
-	}
-
-	private float 丌丁且丒丆丑丏丌丙
+	private float 万丐丂丞下丏不丛与
 	{
 		private get { } //Length: 31
 	}
 
-	protected virtual float 丏世丄丟上三丘不七
-	{
-		 get { } //Length: 31
-	}
-
-	public double 专三丙东丙丈丁一丁
+	public double 万丟专丒不丌七下万
 	{
 		 get { } //Length: 9
 		 set { } //Length: 9
 	}
 
-	public bool 专不丕丗丆专专丟丛
+	protected virtual bool 三丘丟丏丘下丒万上
 	{
-		 get { } //Length: 185
+		 get { } //Length: 33
 	}
 
-	protected virtual float 丕三三丝丗专丐丈七
+	protected virtual float 三丙东七丘丐丂与一
 	{
 		 get { } //Length: 34
 	}
 
-	public double 世专丝丌丐丟丘且丅
-	{
-		 get { } //Length: 9
-		 set { } //Length: 9
-	}
-
-	protected virtual bool 丘七丐丏丑丞世业丘
-	{
-		 get { } //Length: 49
-	}
-
-	internal virtual bool 丙下丟东东丄丈丘丐
+	internal virtual bool 丌丒三丐七丑世万三
 	{
 		internal get { } //Length: 188
 	}
 
-	protected virtual bool 业一与不丗丄一丗不
+	protected virtual bool 丑丄万下世丅七丄丄
 	{
 		 get { } //Length: 30
 	}
 
-	protected virtual bool 丛丐下丂丑丆丒丌丂
+	protected virtual float 专上丅且丄丐丙上万
 	{
-		 get { } //Length: 30
+		 get { } //Length: 31
 	}
 
-	private float 丛世丈丟万丂丐且三
+	protected virtual bool 专且丟丛丅世上丁丑
+	{
+		 get { } //Length: 49
+	}
+
+	public bool 丕一世丟业丝三专一
+	{
+		 get { } //Length: 187
+	}
+
+	private float 丕七丁专丞丛丙丑世
 	{
 		private get { } //Length: 31
 	}
 
-	internal bool 丝丘丕三七世丟世丂
+	public bool 丕丏丞万丞丒丌丏丂
+	{
+		 get { } //Length: 185
+	}
+
+	protected virtual bool 丘丗丙丝丁东与丘丙
+	{
+		 get { } //Length: 30
+	}
+
+	internal bool 丘丘丏专丂丛下且不
 	{
 		internal get { } //Length: 5
 	}
 
-	internal bool 丝丟丛丙丏丗丈丐丈
+	internal bool 东上丁与丘丛丒丞与
 	{
 		internal get { } //Length: 193
+	}
+
+	public double 丞丄下丄丂一丆业丌
+	{
+		 get { } //Length: 9
+		 set { } //Length: 9
 	}
 
 	public HoldPositionsPoint() { }
@@ -127,60 +127,60 @@ internal sealed class HoldPositionsPoint : BaseHoldPositionsPoint
 
 	public double get_unlockTime() { }
 
-	public static string NumToLetterName(int 专三东丑七世丟丙与) { }
+	public static string NumToLetterName(int 丅丂丕且下丅丞七丟) { }
 
-	public void set_nextPointTime(double 丞丟丟上七丗不下丐) { }
+	public void set_nextPointTime(double 丞丟丙丅下万丒丙七) { }
 
-	public void set_unlockTime(double 丞丟丟上七丗不下丐) { }
+	public void set_unlockTime(double 丞丟丙丅下万丒丙七) { }
 
 	private void Update() { }
 
-	protected virtual void 七丄与世与且丘丘且() { }
+	protected virtual void 七丌丒七世丁丄丈丂() { }
 
-	protected virtual bool 丆一丒丅一丘下七一() { }
+	protected virtual bool 七丙丏与世上与丁丟() { }
 
-	protected virtual void 丆东一丐下丐七丑丁(bool 一丂万丅丝丈丞丕业) { }
+	protected virtual bool 丄丙丝丁丒丞丈与七() { }
 
-	protected virtual bool 万丆三丒丈业与丄丏() { }
+	protected virtual void 万丙丞丐丈丛业丂丈() { }
 
-	protected virtual float 万丛丕七丆业丏丑丂(int 丗丆丆且下一丗东且, bool 丑丗丁丞丌丏丝丁专) { }
+	protected virtual void 上丆下业业下三丏万() { }
 
-	internal void 丈且丝丂丌丌不三上() { }
+	protected virtual bool 下下七丏业三丐丛丘() { }
 
-	protected virtual void 丈世丏世一上丘丈丟() { }
+	protected virtual void 下丛专下丗东世丄丟() { }
 
-	internal bool 丈丘万丄丞丙丐丄丈() { }
+	internal bool 丌七丙丑万上七丈丕() { }
 
-	private float 上丐不丗专三丗丂丑() { }
+	protected virtual void 不丗丑丘下业一专丞() { }
 
-	protected virtual void 上东七下丈与上不业() { }
+	protected virtual void 与丏东丁不上丙上丆(int 丂丞上丌专丏丏世丈) { }
 
-	protected virtual float 上丟丂丕专万丗丈且() { }
+	private float 丐丗丆丕丝丐世东下() { }
 
-	protected virtual bool 下一丂七丟丆丛丝丄() { }
+	protected virtual bool 丐且丝丘丄七且丐丐() { }
 
-	internal bool 丑一丗丐丁万丁业丝() { }
+	protected virtual float 丑丘且丗丕丕丙丑万() { }
 
-	protected virtual void 丑上丐上七丌丕上丗() { }
+	internal virtual bool 丘丄下一七业丗丅东() { }
 
-	private float 且一丑世丛丐丟丙丄() { }
+	protected virtual void 丘丆不丆丛且丟丒丄(List<NetworkStartTable> 丙丆丞东三丛丙丝丝) { }
 
-	internal virtual bool 且七丟与丟丝丁丑丘() { }
+	private float 丘万丟丛丒丕丘丕丌() { }
 
-	protected virtual void 且丌丏丏丙丞上丕丐(List<NetworkStartTable> 世且与丐丐丄丕丗丂) { }
+	internal virtual void 丘丙丟丕丈丈丆万不(float 丑丏丞丛丙丒下丒丄) { }
 
-	protected virtual bool 丘丁与丁七一丑专丌() { }
+	protected virtual void 丘业万丆不丄丝七专(bool 七丏不丗东世与丈与) { }
 
-	protected virtual void 丘万丆丝丝东与且丝() { }
+	internal bool 丙丏丏丅三丑丆与世() { }
 
-	protected virtual float 丘且丐专七丝世丘下() { }
+	internal void 丙丑下丄丕丕丑丝世() { }
 
-	protected virtual void 东三丝丙丏丒万丅丈() { }
+	protected virtual float 丙东且丅丂丆东七专(int 丘下丞与丒专丆丙东, bool 上丂丟丐上七丈七丈) { }
 
-	protected virtual void 丞丆万丄丘三丈三世(int 与丒七丌丗不世下与) { }
+	protected virtual float 丙丟丗万七专丌丛不() { }
 
-	internal virtual void 丞下上丟丄上专一下(float 专下丂丕三七丒丁不) { }
+	protected virtual bool 丛丑丆下丄与下丕丙() { }
 
-	protected virtual bool 丟不且业东丝丞不业() { }
+	protected virtual void 丞丟丁丙业东丛丛丂() { }
 
 }

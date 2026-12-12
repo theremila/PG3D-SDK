@@ -2,7 +2,7 @@
 
 public class GamepadUiController : PGBehaviour
 {
-	internal static GamepadUiController 丒丘丆丒丟丕万东东; //Field offset: 0x0
+	internal static GamepadUiController 丑一三丏不丞上丅万; //Field offset: 0x0
 	[SerializeField]
 	internal Camera RendererCamera; //Field offset: 0x50
 	[SerializeField]

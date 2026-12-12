@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SetScalePreviews.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "SetScalePreviews"sv, "public class SetScalePreviews : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"SetScalePreviews"sv, "field"sv, "上丈丝丄丗丆丆丐万"sv, "private const float 上丈丝丄丗丆丆丐万; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"SetScalePreviews"sv, "field"sv, "下丐丑专上丄七七下"sv, "private const float 下丐丑专上丄七七下; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"SetScalePreviews"sv, "field"sv, "myScrollPanel"sv, "public UIPanel myScrollPanel; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"SetScalePreviews"sv, "field"sv, "useCustompWidth"sv, "public bool useCustompWidth; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"SetScalePreviews"sv, "field"sv, "customWidth"sv, "public float customWidth; //Field offset: 0x2C"sv, ""sv, 9, 44},
-    {"SetScalePreviews"sv, "field"sv, "丑东一丐丛丝丌丌与"sv, "private float 丑东一丐丛丝丌丌与; //Field offset: 0x30"sv, ""sv, 10, 48},
+    {"SetScalePreviews"sv, "field"sv, "丅且丞丌丂丆丑上且"sv, "private float 丅且丞丌丂丆丑上且; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"SetScalePreviews"sv, "method"sv, "SetScalePreviews"sv, "public SetScalePreviews() { }"sv, ""sv, 12, -1},
     {"SetScalePreviews"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 14, -1},
     {"SetScalePreviews"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 16, -1},

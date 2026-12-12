@@ -10,15 +10,15 @@ public class AmphibianView : HoverCarView
 	private GameObject waterVfx; //Field offset: 0x108
 	[SerializeField]
 	private GameObject[] windVfx; //Field offset: 0x110
-	internal float 一且与万丌三不且丟; //Field offset: 0x118
-	private float 业丈丒与不丟丄丏丟; //Field offset: 0x11C
+	internal float 三丛丑专丕丒丟丂丑; //Field offset: 0x118
+	private float 丞丐丑七丆丏世上不; //Field offset: 0x11C
 
 	public AmphibianView() { }
 
 	protected virtual void Update() { }
 
-	private void 丈丂丁且丛万上丄丛() { }
+	private void 不丄丑一且一丙丏丁() { }
 
-	internal virtual void 丕丘东万丑丆七丙丅(HoverCarEngine 七七三三世丁三丌丂) { }
+	internal virtual void 东丂丈丅且专丐丂万(HoverCarEngine 丅业丄丁丕万丏三东) { }
 
 }

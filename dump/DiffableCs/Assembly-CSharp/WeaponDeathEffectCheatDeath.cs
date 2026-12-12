@@ -1,20 +1,20 @@
 //Type is in global namespace
 
-internal class WeaponDeathEffectCheatDeath : WeaponDeathEffect, 下不业丕丁丞丞丗丛
+internal class WeaponDeathEffectCheatDeath : WeaponDeathEffect, 下丘丝三丐一且丟丞
 {
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"time", "cooldown", "invincibilityDuration"})]
-	private static readonly Dictionary<String, ValueTuple`3<Single, Single, Single>> 万丞丘一且业丐东丄; //Field offset: 0x0
+	private static readonly Dictionary<String, ValueTuple`3<Single, Single, Single>> 丐三三丁丟七丁丛东; //Field offset: 0x0
 	[SerializeField]
 	private float _cooldownInSeconds; //Field offset: 0x28
 	[SerializeField]
 	private float _invincibilityDuration; //Field offset: 0x2C
 
-	internal float 丂业丙丐丅丙丐丌业
+	internal float 丘丘东三丞上下一丘
 	{
 		internal get { } //Length: 6
 	}
 
-	internal float 丆丂丞丘三丗丁三且
+	internal float 丝丞七不丗三丌丅专
 	{
 		internal get { } //Length: 6
 	}
@@ -23,20 +23,20 @@ internal class WeaponDeathEffectCheatDeath : WeaponDeathEffect, 下不业丕丁�
 
 	public WeaponDeathEffectCheatDeath() { }
 
-	private static string 丈丛丑东且丄与七专(int 丈万丞世丏丝东丅业, string 丄万上丆与丘且一丆) { }
+	internal static void 一丅丞丂世丟丗七丌() { }
 
-	internal static void 上丈且丁丛丞丁丞丑() { }
+	private override bool 丁七丈丑下上上七丑(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	internal static bool 不丌丞且东丘下专丂(int 丈万丞世丏丝东丅业, string 丄万上丆与丘且一丆) { }
+	internal static void 丄丞丑万丛丂上丕丗(int 七丛丆且丙丟丈丁东, string 一丐丅世丑丑丙丞且, float 不不不丁丒丑丁东一, float 丈东专丈且丐丝丅丗) { }
 
-	internal float 丏丝丝世丆业丆专七() { }
+	private static string 丕丏下丏丕丂万丟万(int 七丛丆且丙丟丈丁东, string 一丐丅世丑丑丙丞且) { }
 
-	internal static bool 丑丙丐不丏丘业丞丑(int 丈万丞世丏丝东丅业, string 丄万上丆与丘且一丆) { }
+	internal static bool 丙丆丑丟丝丗丅丘且(int 七丛丆且丙丟丈丁东, string 一丐丅世丑丑丙丞且) { }
 
-	private override bool 丒上丗业且下丑万下(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	internal float 东三丞上下丆下丅丛() { }
 
-	internal static void 专与丞东丟丞上一丄(int 丈万丞世丏丝东丅业, string 丄万上丆与丘且一丆, float 东丙且丛丞丙三不丝, float 丗丝上业丑丙且丁丙) { }
+	internal static bool 丞东丙三业丑下且丗(int 七丛丆且丙丟丈丁东, string 一丐丅世丑丑丙丞且) { }
 
-	internal float 丙丕丟丞七丗丏丆丂() { }
+	internal float 丟七丛丘丗丆世七上() { }
 
 }

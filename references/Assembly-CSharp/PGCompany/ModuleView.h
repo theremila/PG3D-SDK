@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.ModuleView"sv, "field"sv, "_propertySprite"sv, "private UISprite _propertySprite; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PGCompany.ModuleView"sv, "field"sv, "_itemView"sv, "private InventoryItemView _itemView; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PGCompany.ModuleView"sv, "field"sv, "_propertyUI"sv, "private PropertyUI _propertyUI; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
-    {"PGCompany.ModuleView"sv, "field"sv, "丕丌东丐七与丆丕专"sv, "private 且丑一丄丄丁丌丆丕 丕丌东丐七与丆丕专; //Field offset: 0x40"sv, ""sv, 13, 64},
+    {"PGCompany.ModuleView"sv, "field"sv, "丝丄丒东丕东丐丈丙"sv, "private 丞丙丄不东丘下丕丆 丝丄丒东丕东丐丈丙; //Field offset: 0x40"sv, ""sv, 13, 64},
     {"PGCompany.ModuleView"sv, "method"sv, "ModuleView"sv, "public ModuleView() { }"sv, ""sv, 15, -1},
-    {"PGCompany.ModuleView"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 17, -1},
-    {"PGCompany.ModuleView"sv, "method"sv, "丙一丈丞上万丑业丝"sv, "internal void 丙一丈丞上万丑业丝(且丑一丄丄丁丌丆丕 世丂丛丂世上丂丂丂) { }"sv, ""sv, 19, -1},
+    {"PGCompany.ModuleView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆() { }"sv, ""sv, 17, -1},
+    {"PGCompany.ModuleView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丞丙丄不东丘下丕丆 下三丄丐丁与业丝丐) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -4,13 +4,13 @@ public class GameStageEventController : MonoBehaviour
 {
 	[SerializeField]
 	private UILabel eventLabel; //Field offset: 0x20
-	private float 丂三且专丝与下东丘; //Field offset: 0x28
+	private float 丛丈丅丝丐世丘丆下; //Field offset: 0x28
 
 	public GameStageEventController() { }
 
 	private void Awake() { }
 
-	public void Show(string 三上上丒东丘丝一丅, float 与丒丘一丌不万万丘, bool 丆且丕丏三丕万三三 = true) { }
+	public void Show(string 丘业丑丕丕丅丙与不, float 丏一丒上丛丝丏三丌, bool 丛丘丐三七丑丕丘丅 = true) { }
 
 	private void Update() { }
 

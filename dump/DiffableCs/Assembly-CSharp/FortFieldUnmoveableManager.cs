@@ -12,24 +12,24 @@ internal sealed class FortFieldUnmoveableManager : PGBehaviour
 
 		public FortCraftUnmoveablePlaces() { }
 
-		internal void 业下丅下与丑丒丗丄(GameObject 丆不丙上专丂三专丙) { }
+		private int 上丁丕丐且丘丅丌世() { }
 
-		private int 东丗丆丄且丑丌丘与() { }
+		internal void 上丝丘丑专丄下与上(GameObject 不专丅与丟东三三与) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丟丂丛世上丒丈丗
+	private sealed class 下丌丒三丗万万丈丅
 	{
 		public string subcategoryName; //Field offset: 0x10
 
-		public 专丟丂丛世上丒丈丗() { }
+		public 下丌丒三丗万万丈丅() { }
 
-		internal bool 丄一下万一丏丘与丙(FortCraftUnmoveablePlaces x) { }
+		internal bool 上丁丌三下丌一丆三(FortCraftUnmoveablePlaces x) { }
 
 	}
 
-	internal static FortFieldUnmoveableManager 下万丝丛业丁一丕丁; //Field offset: 0x0
+	internal static FortFieldUnmoveableManager 上业三三专丝世业世; //Field offset: 0x0
 	[SerializeField]
 	private List<FortCraftUnmoveablePlaces> unmoveablePlaces; //Field offset: 0x50
 
@@ -37,6 +37,6 @@ internal sealed class FortFieldUnmoveableManager : PGBehaviour
 
 	private void Awake() { }
 
-	internal void 丐丕世丏专万丄东与(string 丌丂丗下不丛丆下丕, GameObject 丆不丙上专丂三专丙) { }
+	internal void 七丂且世七丗万且丆(string 丝丗一万东三与丟万, GameObject 不专丅与丟东三三与) { }
 
 }

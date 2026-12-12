@@ -14,20 +14,20 @@ internal class ModuleContextCluesController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丈丂丘世丕丗七上且(ModuleContextCluesScreen x) { }
+		internal void 丁丐丂丐七三丟三丞(ModuleContextCluesBase x) { }
 
-		internal void 上且七丗丁三丏丅丗(ModuleContextCluesBase x) { }
+		internal bool 丂丄七三七丌丁一下(ModuleContextCluesScreen x) { }
 
-		internal void 丒丒且丏丗丄且下一(ModuleContextCluesBase x) { }
+		internal void 丝丏丄丂七业丒丞世(ModuleContextCluesBase x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 不丕丝丗丄丕丛一丐; //Field offset: 0x0
-	private List<ModuleContextCluesBase> 丐丛丕丛专丕丙丝三; //Field offset: 0x20
-	private List<ModuleContextCluesScreen> 丞东业且上丘万万丈; //Field offset: 0x28
+	private static Action 丏丑七且丗下丗且与; //Field offset: 0x0
+	private List<ModuleContextCluesBase> 丒丕且丁丅下丑与丝; //Field offset: 0x20
+	private List<ModuleContextCluesScreen> 丞万丕丗丙与丞专七; //Field offset: 0x28
 
-	internal static event Action 不丕丝丗丄丕丛一丐
+	internal static event Action 丏丑七且丗下丗且与
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -44,14 +44,14 @@ internal class ModuleContextCluesController : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	internal static void 丂且丈丄丂且上专丐(Action 丞丟丟上七丗不下丐) { }
-
-	internal bool 三世丒丅丙世专东一() { }
+	private void 万东专东且世下丂丅(ModuleContextCluesBase 丛丟丆丅丆丞丟丗丁) { }
 
 	[CompilerGenerated]
-	private void 丌丆下丄且丂丘丆七(ModuleContextCluesBase 丈丞丗丞丞丂世丆丒) { }
+	internal static void 三丘丆与不丛丞下不(Action 丞丟丙丅下万丒丙七) { }
 
 	[CompilerGenerated]
-	internal static void 丛一丁丕且丁丂与七(Action 丞丟丟上七丗不下丐) { }
+	internal static void 不丌丏丁业万丑丌下(Action 丞丟丙丅下万丒丙七) { }
+
+	internal bool 与丝上丄丏丄世丈丑() { }
 
 }

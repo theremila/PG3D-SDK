@@ -12,12 +12,12 @@ internal sealed class TurretControllerScene_Minigun : TurretControllerScene_Towe
 
 		public <>c() { }
 
-		internal int 三丕丗业丏丙专丗丈(RaycastHit hit, RaycastHit raycastHit) { }
+		internal int 丄万业丕七与丄丈世(RaycastHit hit, RaycastHit raycastHit) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业业一专丅专丒东东 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丂丄丛万上丝下且 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ internal sealed class TurretControllerScene_Minigun : TurretControllerScene_Towe
 		}
 
 		[DebuggerHidden]
-		public 业业一专丅专丒东东(int <>1__state) { }
+		public 专丂丄丛万上丝下且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -72,17 +72,17 @@ internal sealed class TurretControllerScene_Minigun : TurretControllerScene_Towe
 	public Vector3 maxSpeedRotator; //Field offset: 0x2C8
 	public Vector3 downSpeedRotator; //Field offset: 0x2D4
 	public float dissipation; //Field offset: 0x2E0
-	private Coroutine 丌丞三丅丂丗万丛一; //Field offset: 0x2E8
+	private Coroutine 东丏丐丐七丒丗上上; //Field offset: 0x2E8
 
 	public TurretControllerScene_Minigun() { }
 
 	public virtual void Deactivate() { }
 
-	[IteratorStateMachine(typeof(业业一专丅专丒东东))]
-	private IEnumerable 一世丅丁丈丙丂东丏(float 丄专丄世与与丆丏丙) { }
+	[IteratorStateMachine(typeof(专丂丄丛万上丝下且))]
+	private IEnumerable 上丕七丝不三丒丆一(float 丘丗丙上且三丒丏丛) { }
 
-	protected virtual void 丛不丈三丁东丏且丛() { }
+	protected virtual void 与丗丕三与丏丞七丒() { }
 
-	protected virtual void 丟丗丁丒丑一丏丟不() { }
+	protected virtual void 丝丁世丘世上七丙丑() { }
 
 }

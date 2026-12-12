@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UniversalMiniBannerData"sv, "field"sv, "EndTime"sv, "public int EndTime; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UniversalMiniBannerData"sv, "field"sv, "SortWeight"sv, "public float SortWeight; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"UniversalMiniBannerData"sv, "field"sv, "ShowTime"sv, "public float ShowTime; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"UniversalMiniBannerData"sv, "field"sv, "tag"sv, "public 且丏丕上丗丝下三丞 tag; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"UniversalMiniBannerData"sv, "field"sv, "tag"sv, "public 下丏丘丌丑东丞丅东 tag; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UniversalMiniBannerData"sv, "method"sv, "UniversalMiniBannerData"sv, "public UniversalMiniBannerData() { }"sv, ""sv, 11, -1},
 }};
 }

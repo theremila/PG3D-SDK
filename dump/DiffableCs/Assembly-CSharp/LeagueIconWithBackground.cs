@@ -7,9 +7,9 @@ public sealed class LeagueIconWithBackground : PGBehaviour
 	[SerializeField]
 	private UISprite _background; //Field offset: 0x58
 	[CompilerGenerated]
-	private RatingLeague <一下丁不丒上下一三>k__BackingField; //Field offset: 0x60
+	private RatingLeague <丕丌东业丂下丝世丕>k__BackingField; //Field offset: 0x60
 
-	internal RatingLeague 世丛丁丄丞丟丄与与
+	internal RatingLeague 丌丟七上丈丌且丂丑
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -19,12 +19,12 @@ public sealed class LeagueIconWithBackground : PGBehaviour
 
 	public LeagueIconWithBackground() { }
 
-	public void Setup(RatingLeague 专丏不专丅世丙丂丘) { }
+	public void Setup(RatingLeague 丟丅丄与专上丆丙三) { }
 
 	[CompilerGenerated]
-	private void 三专与丈丄丑丗丗丂(RatingLeague 丞丟丟上七丗不下丐) { }
+	internal RatingLeague 丅丏丑丂丏一丐下丞() { }
 
 	[CompilerGenerated]
-	internal RatingLeague 丛丌丛三丒丘丆丁丟() { }
+	private void 丝丄丂下不丞与丟丈(RatingLeague 丞丟丙丅下万丒丙七) { }
 
 }

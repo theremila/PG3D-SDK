@@ -3,16 +3,16 @@
 public class ShopCategoryButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<ShopCategoryButton> 与丅丝丕且万丈一业; //Field offset: 0x0
+	private static Action<ShopCategoryButton> 不且丌丐丐丟丗丗丗; //Field offset: 0x0
 	[SerializeField]
 	public UIBasicSprite icon; //Field offset: 0x20
 	public GameObject emptyIcon; //Field offset: 0x28
 	public Transform modelPoint; //Field offset: 0x30
 	[SerializeField]
 	private GameObject normalSprite; //Field offset: 0x38
-	private int 丏丄七丑丞丛丝三万; //Field offset: 0x40
+	private int 万业且丏且与丌丅丛; //Field offset: 0x40
 
-	internal static event Action<ShopCategoryButton> 与丅丝丕且万丈一业
+	internal static event Action<ShopCategoryButton> 不且丌丐丐丟丗丗丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -22,7 +22,7 @@ public class ShopCategoryButton : MonoBehaviour
 
 	public ShopCategoryButton() { }
 
-	public void EnableNormalSprite(UIToggle 丛上一世丂丄不丛丐) { }
+	public void EnableNormalSprite(UIToggle 丒丐丕三丌丛丂一七) { }
 
 	public Texture GetTexture() { }
 
@@ -30,20 +30,20 @@ public class ShopCategoryButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetIcon(Texture 丅东不丄与丕丗一丌) { }
+	public void SetIcon(Texture 丈丐丑业丘东丆不丒) { }
 
 	private void Start() { }
 
-	private void 丆丙不丒下东丈丁不() { }
+	[CompilerGenerated]
+	internal static void 三丛丄丆丂七丁丐丗(Action<ShopCategoryButton> 丞丟丙丅下万丒丙七) { }
 
-	internal int 丈丄丂不丆丒丝且丄() { }
+	private void 丏万万七三丟丝且丅() { }
+
+	internal bool 丒不丄丒丑丟丝丒丄(int 丁专七世丈一丐丌丙) { }
+
+	internal int 丒丗丟丁丟不丟丌丈() { }
 
 	[CompilerGenerated]
-	internal static void 三丂且丏丐东丈丞与(Action<ShopCategoryButton> 丞丟丟上七丗不下丐) { }
-
-	[CompilerGenerated]
-	internal static void 且丒丛业东丏丈丞丈(Action<ShopCategoryButton> 丞丟丟上七丗不下丐) { }
-
-	internal bool 丙下丘七七丁东丄丗(int 业七丟丛丏丞专丒丂) { }
+	internal static void 丟与一三丟七东丞丘(Action<ShopCategoryButton> 丞丟丙丅下万丒丙七) { }
 
 }

@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"FortBearTrapsController"sv, "method"sv, "Deactivate"sv, "public virtual void Deactivate() { }"sv, ""sv, 11, -1},
     {"FortBearTrapsController"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 13, -1},
     {"FortBearTrapsController"sv, "method"sv, "StartDeactivate"sv, "public virtual void StartDeactivate() { }"sv, ""sv, 15, -1},
-    {"FortBearTrapsController"sv, "method"sv, "丌且丁丈世丕世上丁"sv, "private void 丌且丁丈世丕世上丁() { }"sv, ""sv, 17, -1},
+    {"FortBearTrapsController"sv, "method"sv, "丒丏不丁一不上东一"sv, "private void 丒丏不丁一不上东一() { }"sv, ""sv, 17, -1},
 }};
 }

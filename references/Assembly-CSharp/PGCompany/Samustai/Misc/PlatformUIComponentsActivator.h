@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/M
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "PlatformUIComponentsActivator"sv, "public class PlatformUIComponentsActivator : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.Misc.PlatformUIComponentsActivator"sv, "field"sv, "_uiComponents"sv, "private UIBasicSprite[] _uiComponents; //Field offset: 0x20"sv, "[SerializeField] [Tooltip(\"Components to deactivate on non-mobile platforms\")]"sv, 7, 32},
-    {"PGCompany.Samustai.Misc.PlatformUIComponentsActivator"sv, "field"sv, "万万丙丏丙丂丑专下"sv, "private bool 万万丙丏丙丂丑专下; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"PGCompany.Samustai.Misc.PlatformUIComponentsActivator"sv, "field"sv, "不丅丈七丗上业与丆"sv, "private bool 不丅丈七丗上业与丆; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"PGCompany.Samustai.Misc.PlatformUIComponentsActivator"sv, "method"sv, "PlatformUIComponentsActivator"sv, "public PlatformUIComponentsActivator() { }"sv, ""sv, 10, -1},
     {"PGCompany.Samustai.Misc.PlatformUIComponentsActivator"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
 }};

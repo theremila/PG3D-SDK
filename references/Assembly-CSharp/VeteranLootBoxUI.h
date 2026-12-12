@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/VeteranLootBoxUI.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "VeteranLootBoxUI"sv, "internal class VeteranLootBoxUI : LootBoxUI"sv, ""sv, 3, -1},
-    {"VeteranLootBoxUI"sv, "field"sv, "世丁丗七丘且丂丟七"sv, "private static VeteranLootBoxUI 世丁丗七丘且丂丟七; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"VeteranLootBoxUI"sv, "field"sv, "丅丑丂下丐丞且丞丒"sv, "private static VeteranLootBoxUI 丅丑丂下丐丞且丞丒; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"VeteranLootBoxUI"sv, "field"sv, "_3dCameras"sv, "private List<Camera> _3dCameras; //Field offset: 0xE8"sv, "[SerializeField]"sv, 7, 232},
-    {"VeteranLootBoxUI"sv, "property"sv, "丈丛丟丗七丑丏丐丘"sv, "internal static bool 丈丛丟丗七丑丏丐丘"sv, ""sv, 9, -1},
-    {"VeteranLootBoxUI.丈丛丟丗七丑丏丐丘"sv, "accessor"sv, "get"sv, "internal get { } //Length: 102"sv, ""sv, 11, -1},
+    {"VeteranLootBoxUI"sv, "property"sv, "下丌丅东丑丁东世与"sv, "internal static bool 下丌丅东丑丁东世与"sv, ""sv, 9, -1},
+    {"VeteranLootBoxUI.下丌丅东丑丁东世与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 102"sv, ""sv, 11, -1},
     {"VeteranLootBoxUI"sv, "method"sv, "VeteranLootBoxUI"sv, "public VeteranLootBoxUI() { }"sv, ""sv, 14, -1},
     {"VeteranLootBoxUI"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
     {"VeteranLootBoxUI"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
-    {"VeteranLootBoxUI"sv, "method"sv, "上丘丁万丑丒丐丁业"sv, "internal void 上丘丁万丑丒丐丁业() { }"sv, ""sv, 20, -1},
-    {"VeteranLootBoxUI"sv, "method"sv, "丒三丌丌丈一丏丂不"sv, "internal static bool 丒三丌丌丈一丏丂不() { }"sv, ""sv, 22, -1},
+    {"VeteranLootBoxUI"sv, "method"sv, "下丟丌世丑业七丘丂"sv, "internal void 下丟丌世丑业七丘丂() { }"sv, ""sv, 20, -1},
+    {"VeteranLootBoxUI"sv, "method"sv, "丘丏丗与业丂丞丈丟"sv, "internal static bool 丘丏丗与业丂丞丈丟() { }"sv, ""sv, 22, -1},
 }};
 }

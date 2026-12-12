@@ -2,17 +2,17 @@
 
 public class WallBloodParticle : MonoBehaviour
 {
-	private float 丐丅一丒七丐丄丛丌; //Field offset: 0x20
-	private float 丟丁丆丛丞丆丒七丐; //Field offset: 0x24
+	private float 丏东一丒丒丗东且世; //Field offset: 0x20
+	private float 东丄丞丏专不世且丄; //Field offset: 0x24
 	public bool isUseMine; //Field offset: 0x28
-	private Transform 上万业丄业丝万丐丈; //Field offset: 0x30
+	private Transform 丙业丝业专丂且与一; //Field offset: 0x30
 	public ParticleSystem myParticleSystem; //Field offset: 0x38
 
 	public WallBloodParticle() { }
 
 	private void Start() { }
 
-	public void StartShowParticle(Vector3 丝不丗丙丏丌万丌丂, Quaternion 丒七丂专东丝丄丛与, bool 一东丙丙丛东上丝丗) { }
+	public void StartShowParticle(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, bool 丏万不丙丕丈不丅三) { }
 
 	private void Update() { }
 

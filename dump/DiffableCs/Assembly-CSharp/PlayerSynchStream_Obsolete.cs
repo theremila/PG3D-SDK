@@ -2,55 +2,55 @@
 
 internal sealed class PlayerSynchStream_Obsolete : VTableHolder
 {
-	private struct 业丐丒丆丌与专专世
+	private struct 与丆万上丅丗丟丑丆
 	{
-		public Vector3 丗丝丑丛业丟下专丏; //Field offset: 0x0
-		public Quaternion 世专丛一丘丕丙不万; //Field offset: 0xC
-		public Quaternion 丞丗丟丅丙丈丗世丝; //Field offset: 0x1C
-		public int 丒三下万丌丈不丈丆; //Field offset: 0x2C
-		public bool 与专丁丒丛且丅丒下; //Field offset: 0x30
-		public double 下三下与不一专三东; //Field offset: 0x38
-		public bool 业丄一丈丕丌丏七东; //Field offset: 0x40
-		public byte 三且且丂丂万丒且专; //Field offset: 0x41
-		public Quaternion 丈丕一丑专业不世七; //Field offset: 0x44
-		public bool 丁且专丄丟下丈丂丝; //Field offset: 0x54
-		public bool 丑丛丁世丟丌世丛专; //Field offset: 0x55
+		public Vector3 与业丟丌丗丗上丒业; //Field offset: 0x0
+		public Quaternion 丐丈丞丂丂丘丄丆世; //Field offset: 0xC
+		public Quaternion 丕丛与业丂专丆丝丐; //Field offset: 0x1C
+		public int 专丂丁丞丙世丘丈三; //Field offset: 0x2C
+		public bool 一丐丙丕丁丑丟丅世; //Field offset: 0x30
+		public double 丆丛丏丕丅丟丞丘世; //Field offset: 0x38
+		public bool 丘与丑丟不丏丅业丄; //Field offset: 0x40
+		public byte 七上东下丙三丙丄丞; //Field offset: 0x41
+		public Quaternion 下丆丐不万丏丈丕丁; //Field offset: 0x44
+		public bool 业丞丑且丁一丄与万; //Field offset: 0x54
+		public bool 丑丑万上丝一丝丕上; //Field offset: 0x55
 
 	}
 
-	private bool 万世丑丂丘一下且丌; //Field offset: 0x30
-	private bool 丛且世丛丕丛丅与丁; //Field offset: 0x31
-	internal int 丛万丛三丘丞丆东与; //Field offset: 0x34
-	internal float 丄丅丐丑丗丕万丙丁; //Field offset: 0x38
-	internal bool 一业东业下丑上不丄; //Field offset: 0x3C
-	private Vector3 东丂与不丕丏丒丛丞; //Field offset: 0x40
-	private double 丁丞万东七下业世丈; //Field offset: 0x50
-	private Quaternion 与丄一丌万且不三万; //Field offset: 0x58
-	private Quaternion 丄丕与丄丂丝丘专三; //Field offset: 0x68
+	private bool 世丆三丟丑下丏丛万; //Field offset: 0x30
+	private bool 丏万丁万不七丕丆丑; //Field offset: 0x31
+	internal int 世上丒丈上丂东七丂; //Field offset: 0x34
+	internal float 丝业与不一丕世丐三; //Field offset: 0x38
+	internal bool 专丂丆业丄丗与丗丏; //Field offset: 0x3C
+	private Vector3 一且丆丐丐丟下七丄; //Field offset: 0x40
+	private double 世丁与丝万与丕上丗; //Field offset: 0x50
+	private Quaternion 丆丒万丂下丑且丆丟; //Field offset: 0x58
+	private Quaternion 与下丘丙丒丁丑丝世; //Field offset: 0x68
 	[SerializeField]
 	internal Player_move_c playerMovec; //Field offset: 0x78
-	internal bool 丒丆丆世丐丄丐丏不; //Field offset: 0x80
-	private Transform 上万业丄业丝万丐丈; //Field offset: 0x88
-	private double 丟丄丈且丛丒丈丘丝; //Field offset: 0x90
+	internal bool 业丘丙丅丅与上丛丂; //Field offset: 0x80
+	private Transform 丙业丝业专丂且与一; //Field offset: 0x88
+	private double 丐东丆下业专丏丞丛; //Field offset: 0x90
 	public FirstPersonControlSharp personController; //Field offset: 0x98
-	private 业丐丒丆丌与专专世[] 丕与三专丝丁丌丒丑; //Field offset: 0xA0
-	private int 不与丗不丏丞丆下丗; //Field offset: 0xA8
-	private 丞丄丞丄七丁且丏丝 丞丑丙丏丂三丗丈丟; //Field offset: 0xB0
-	private bool 三丏七丕丝丄世丟七; //Field offset: 0xB8
+	private 与丆万上丅丗丟丑丆[] 一丘专上丌丑丒丁丘; //Field offset: 0xA0
+	private int 丒丗业丗丟丙丁一丆; //Field offset: 0xA8
+	private 一万丈且丝下丞丗且 丐与丞专丂下丁上丛; //Field offset: 0xB0
+	private bool 丑丒一丈且业丈丌丐; //Field offset: 0xB8
 	[SerializeField]
 	internal SkinName skinName; //Field offset: 0xC0
-	internal bool 与专丁丒丛且丅丒下; //Field offset: 0xC8
-	internal bool 不丌丑丒丛万万业丅; //Field offset: 0xC9
-	internal bool 丁且专丄丟下丈丂丝; //Field offset: 0xCA
-	internal bool 丑丛丁世丟丌世丛专; //Field offset: 0xCB
-	private bool 丆丐丙丅业丙三丛丅; //Field offset: 0xCC
-	private bool 丌丐上丟三丐丛丕丛; //Field offset: 0xCD
-	private bool 丂不丅万丙丐丝不东; //Field offset: 0xCE
-	private Transform 丁上丗与丂丂七丈丁; //Field offset: 0xD0
-	private Vector3 丂丁丞丑世东丛丌下; //Field offset: 0xD8
-	private bool 不丅丐世丄丒业不业; //Field offset: 0xE4
+	internal bool 一丐丙丕丁丑丟丅世; //Field offset: 0xC8
+	internal bool 丗上不丈丁上丗丝业; //Field offset: 0xC9
+	internal bool 业丞丑且丁一丄与万; //Field offset: 0xCA
+	internal bool 丑丑万上丝一丝丕上; //Field offset: 0xCB
+	private bool 七丆丈与丒世丒丆丆; //Field offset: 0xCC
+	private bool 丘丌三丝丆丙一专丈; //Field offset: 0xCD
+	private bool 丙丗业丛不万丆东丅; //Field offset: 0xCE
+	private Transform 丒丅业丘丄上丏下一; //Field offset: 0xD0
+	private Vector3 丟丞且丏丁丈世丈丐; //Field offset: 0xD8
+	private bool 丐丒丘丌丅丘丂丛丞; //Field offset: 0xE4
 
-	private bool 专丆丂且丆丛上万丑
+	private bool 丐丑丟丒业丏万丅丂
 	{
 		private get { } //Length: 50
 	}
@@ -61,18 +61,18 @@ internal sealed class PlayerSynchStream_Obsolete : VTableHolder
 
 	private void LateUpdate() { }
 
-	private void OnPhotonSerializeView(万万丐专世丟七丝丏 丁万丟丐与丌丒丒丅, 丙专三丏丌丒业一且 世丐丗丙丙丒丒丏丄) { }
+	private void OnPhotonSerializeView(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗, 业且东丕三丁丟与世 丄丞专且世丞丗丘万) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 三丝丁上丏东丙丆丈(Vector3 丗丝丑丛业丟下专丏, Quaternion 世专丛一丘丕丙不万, Quaternion 丞丗丟丅丙丈丗世丝, double 下三下与不一专三东, int 丈万且三与与丟下丞, bool 丝业丄万丗丂丂下丗, bool 万丕上丂丕丐三专丕, byte 丛丌且丏一丏下丛丂, Vector3 丟丒下丕丒丁东一丒, bool 下丐丙下丐丁丝丑专, bool 三一丛丛三与七丙且) { }
+	internal void 万三丈专丐且丆上丗() { }
 
-	internal void 丑丆丏丕专丞一丄下() { }
+	private void 三世世东三丂三不丕(Vector3 与业丟丌丗丗上丒业, Quaternion 丐丈丞丂丂丘丄丆世, Quaternion 丕丛与业丂专丆丝丐, double 丆丛丏丕丅丟丞丘世, int 东丑丅丈专上丄丗丌, bool 丕一一丑七丐丆丑丅, bool 且不丗世丝专不丗丆, byte 丆下世世丝专上世丌, Vector3 下丆七业丅丅一丂下, bool 业东丛七丙丗丆丒丐, bool 一丄专丗丟业万丞三) { }
 
-	internal void 丒丙东专丙丄丙丞丂() { }
+	private bool 丐上丛丂上丛下丒不() { }
 
-	private bool 专一丆丙丙丌丐丏丅() { }
+	internal void 世丛丁一不与丞世且() { }
 
 }

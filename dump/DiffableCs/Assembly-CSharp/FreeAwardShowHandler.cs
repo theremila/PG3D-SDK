@@ -13,12 +13,57 @@ internal sealed class FreeAwardShowHandler : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丞业且万业丟丝丆丛(Transform r) { }
+		internal bool 业一丂丌丂三丂丐不(Transform r) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丗丝丘丏丆丕世东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆东七丐丒丞东丄丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public FreeAwardShowHandler <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丆东七丐丒丞东丄丑(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	private enum 丈不丄丄丑丘世与丑 : int
+	{
+		None = 0,
+		Gems = 1,
+		Trygun = 2,
+	}
+
+	[CompilerGenerated]
+	private sealed class 上丆丛丟专不丟丂丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -40,52 +85,7 @@ internal sealed class FreeAwardShowHandler : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丗丝丘丏丆丕世东(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private enum 丕丆丄丑三世世丑不 : int
-	{
-		None = 0,
-		Gems = 1,
-		Trygun = 2,
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛丁丑且丗东丈丗专 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public FreeAwardShowHandler <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丛丁丑且丗东丈丗专(int <>1__state) { }
+		public 上丆丛丟专不丟丂丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -104,7 +104,7 @@ internal sealed class FreeAwardShowHandler : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞丐丌丑丛丏丐丛丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丕丞丆一丘下丛丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -125,7 +125,7 @@ internal sealed class FreeAwardShowHandler : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丐丌丑丛丏丐丛丞(int <>1__state) { }
+		public 且丕丞丆一丘下丛丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -144,16 +144,16 @@ internal sealed class FreeAwardShowHandler : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static FreeAwardShowHandler <专业东丑丐丘丈丞丟>k__BackingField; //Field offset: 0x0
-	private static Color 东与丆丕丂丅丞与万; //Field offset: 0x8
-	private static Color 丁专不三七七业不丙; //Field offset: 0x18
-	private bool 丑丒丘七世专丂且业; //Field offset: 0x20
-	private 丕丆丄丑三世世丑不 丛与丒丞丛丐业丙丁; //Field offset: 0x24
-	private Collider 三丐东丒丙丌丞丘丝; //Field offset: 0x28
+	private static FreeAwardShowHandler <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
+	private static Color 不丗丌丌上丑丘丆丒; //Field offset: 0x8
+	private static Color 丒丄丝丈丁上世丂东; //Field offset: 0x18
+	private bool 丟一丛丅一七丛且万; //Field offset: 0x20
+	private 丈不丄丄丑丘世与丑 世业万上丒丌上丟丌; //Field offset: 0x24
+	private Collider 万下丞丄丛丗丞不丛; //Field offset: 0x28
 	[SerializeField]
 	private TextMeshBounds _headerTextTimer; //Field offset: 0x30
-	private 丕丆丄丑三世世丑不 丆丒与丝丘万丝丆丞; //Field offset: 0x38
-	private CancellationTokenSource 丈业丘丟丞专丒不丌; //Field offset: 0x40
+	private 丈不丄丄丑丘世与丑 东丗丝丄丘万丙一与; //Field offset: 0x38
+	private CancellationTokenSource 上丘丆不专丑丐丏丟; //Field offset: 0x40
 	public GameObject chestModelGems; //Field offset: 0x48
 	public GameObject freeAwardGuiPrefab; //Field offset: 0x50
 	public TextMeshBounds HeaderTextGems; //Field offset: 0x58
@@ -161,21 +161,21 @@ internal sealed class FreeAwardShowHandler : MonoBehaviour
 	private GameObject _chestModelTrygun; //Field offset: 0x60
 	[SerializeField]
 	private TextMeshBounds _headerTextTrygun; //Field offset: 0x68
-	private BoxCollider 下与且世丐丄七丌丌; //Field offset: 0x70
-	private readonly ValueTuple<Vector3, Vector3> 丗丆丁丙丒丂业且丁; //Field offset: 0x78
-	private readonly ValueTuple<Vector3, Vector3> 七丂上丒丆且丛丑丈; //Field offset: 0x90
+	private BoxCollider 丆万不丐世丑丅专丏; //Field offset: 0x70
+	private readonly ValueTuple<Vector3, Vector3> 丌丐丌丙丂与丗专丕; //Field offset: 0x78
+	private readonly ValueTuple<Vector3, Vector3> 不丞丐且丐世丒丙丗; //Field offset: 0x90
 
-	private TextMeshBounds 丈东下与丏业丅一东
+	private static bool 丄世丒不与丆丂三一
+	{
+		private get { } //Length: 64
+	}
+
+	private TextMeshBounds 与不丕业丐业七丗东
 	{
 		private get { } //Length: 5
 	}
 
-	private Collider 不万上丏业丂丆东不
-	{
-		private get { } //Length: 5
-	}
-
-	internal static FreeAwardShowHandler 丒丘丆丒丟丕万东东
+	internal static FreeAwardShowHandler 丑一三丏不丞上丅万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
@@ -183,15 +183,15 @@ internal sealed class FreeAwardShowHandler : MonoBehaviour
 		private set { } //Length: 105
 	}
 
-	public bool 丗丁丗丌专丂丄丒东
+	private Collider 且丆丝丛丑丂丙丁丏
+	{
+		private get { } //Length: 5
+	}
+
+	public bool 东丗世丐丆世上万世
 	{
 		 get { } //Length: 127
 		 set { } //Length: 133
-	}
-
-	private static bool 丕丄丌丟丘丙丞上丂
-	{
-		private get { } //Length: 64
 	}
 
 	private static FreeAwardShowHandler() { }
@@ -210,73 +210,73 @@ internal sealed class FreeAwardShowHandler : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_IsInteractable(bool 丞丟丟上七丗不下丐) { }
+	public void set_IsInteractable(bool 丞丟丙丅下万丒丙七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一丂丂三专丒不丞丁() { }
+	internal static void 丁七业业丙丐七丄万(bool 丑一丆不丆丘丟东丐) { }
 
-	private void 一丘万专丙上丆丏与(丕丆丄丑三世世丑不 万丄丑丌丛一丞丒丙, Nullable<DateTime> 不丐丈丑业丝且三世) { }
+	private void 丁不丑丕业东丄七世() { }
 
-	private void 一丞不丐丛万丙丌七(bool 专丝上丄丑丁丈丑与, GameObject 世丆丙且三不丘与丞) { }
+	[IteratorStateMachine(typeof(上丆丛丟专不丟丂丐))]
+	private IEnumerator 丂七丄丂丞下丝与丞(DateTime 万丂世丑丄丂专丈且, float 丁丈丏丕丂丈丙东专, CancellationToken 丝世丄三丅下七丙上) { }
 
-	private static void 丁丁丐东丛丟业一丙(string 丒丈且丘丁丅丗且三) { }
+	private void 丂世丗三丑丁丛丂丗(丈不丄丄丑丘世与丑 丒丐丛丗丈丁业丒世, Nullable<DateTime> 万丂世丑丄丂专丈且) { }
 
-	private void 丂东丈丁业东丕丂下(bool 丟丗丞与丁丟丟下丂) { }
+	private void 七丄丑丅丄世丝丙专(bool 丟丌丗万丌下丅丁不, GameObject 与与且东一丂七丕专) { }
 
-	private void 丅丆丏丘丈丝下一七() { }
+	private static void 丄三丏丞丅东专丞与(string 世丑丞丄一与丞业专) { }
 
-	private TextMeshBounds 万丑丅业丈万丏七与() { }
+	private TextMeshBounds 丄世三业丑业丗丄专() { }
 
-	private void 上上且丙丂专一丅丈(bool 丟丗丞与丁丟丟下丂) { }
+	private void 丅丆丘三丛七丁且丗(bool 世东丘丙丙下丄丄一) { }
 
-	private bool 下丛丂丗丛丑上丕世() { }
+	private bool 万丗丁丗丘与丏丏专() { }
 
-	[IteratorStateMachine(typeof(丞丐丌丑丛丏丐丛丞))]
-	private IEnumerator 丌丌丐丑丆丗丙三丗(DateTime 不丐丈丑业丝且三世, float 上丁丂丟丁丌丘丟丗, CancellationToken 且丑三丗不丒与丘七) { }
+	[IteratorStateMachine(typeof(且丕丞丆一丘下丛丄))]
+	private IEnumerator 三丆下世七丏丂丙专(DateTime 万丂世丑丄丂专丈且, float 丁丈丏丕丂丈丙东专, CancellationToken 丝世丄三丅下七丙上) { }
 
-	internal static void 不三不丒丈丙丘丁丒(bool 丅丒丞丈七丗丏与与) { }
+	private void 三业丑丄丁下丏丝七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private static bool 不丌世丘丂丅丕丙专() { }
+	private static bool 下世丝丘与丞丁丐丄() { }
 
-	private void 丏丂丞三下丙丌丛丕(object 丂且一丙丅丄丆丕下, 一丏丏丈东丒且上丂 三丆专丒丆丙丗丕上) { }
-
-	[CompilerGenerated]
-	[IteratorStateMachine(typeof(丛丁丑且丗东丈丗专))]
-	private IEnumerator 丐丐丏丛丅丐一万丛() { }
-
-	private void 丑三丂丄且三丕丆丆(bool 下丛万丄丈一丗丘丕, string 三上上丒东丘丝一丅) { }
+	private void 下丝世不丗丘丈上三(bool 丅上丅丞与丂专丗三) { }
 
 	[CompilerGenerated]
-	internal static FreeAwardShowHandler 丑下与丕一丈丅丁丛() { }
-
-	private void 专与丕万丁丁丕丕万(丕丆丄丑三世世丑不 万丄丑丌丛一丞丒丙) { }
+	internal static FreeAwardShowHandler 丌丗丆丌不丑丝世下() { }
 
 	[CompilerGenerated]
-	private static void 丗丕丑丞丒世丁丕三(FreeAwardShowHandler 丞丟丟上七丗不下丐) { }
+	private static void 丌且丏丗且丞丐丟东(FreeAwardShowHandler 丞丟丙丅下万丒丙七) { }
+
+	private void 不丈丕丅三丞丆丝丞(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+
+	private void 与与丘丝丛上丏与丈(丈不丄丄丑丘世与丑 丒丐丛丗丈丁业丒世, DateTime 万丂世丑丄丂专丈且, float 丒丑丕丗七东丏丑丞) { }
+
+	private void 丐一且丕丅丏专且与(丈不丄丄丑丘世与丑 丒丐丛丗丈丁业丒世) { }
+
+	private void 丐下一丏东业下丟业() { }
+
+	private void 丒丏三丂丄丆丄丈丙() { }
 
 	[CompilerGenerated]
-	internal static bool 丗丞东丗七丌丘上下(string 丐下下丅三丞丒丞丏, out string 七丗不下丒七七业丐) { }
+	[IteratorStateMachine(typeof(丆东七丐丒丞东丄丑))]
+	private IEnumerator 丗一上丁丝东丙与丙() { }
 
-	private void 丕万丒世丕下丂上不(丕丆丄丑三世世丑不 万丄丑丌丛一丞丒丙, DateTime 不丐丈丑业丝且三世, float 三丏丐与丈丄万三丑) { }
+	internal static bool 且丂丏丈业丈东丟丌(out string 丁丗丄丂一丗万三一) { }
 
-	private void 世丁一三丑专丘丕世(bool 与业丌丗三丆丏丙丞) { }
+	private void 世丌业专丐丙丘丌上(bool 丒丕三丗七且丑丄且 = false) { }
 
-	private void 世三丄丟丁三一一世(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	[CompilerGenerated]
+	internal static bool 世且一丕丗业丈东三(string 七与万丐东且下丆丒, out string 丟东东丟丗丛丝世丐) { }
 
-	private void 丘丄丄丑不丘丕丐丞(bool 丗丁丈丒丕三丗东丅 = false) { }
+	private void 丘专丟丈丂一丏丐万(bool 一丕丝且丌业丕不业, string 丘业丑丕丕丅丙与不) { }
 
-	private Collider 丘丆一专下丟丆丝丕() { }
+	private void 丘丕丆不丝丆不丌一(bool 丅上丅丞与丂专丗三) { }
 
-	private void 丙丌丁丂且丄一与丞() { }
+	private void 丙不丅丂丛丆丈三丆(GameObject 丄业丑业丂丕下丈与) { }
 
-	internal static bool 业丁丅丞专丞丗丌丂(out string 且与丆丐业丗丒丟丝) { }
-
-	private void 丝不丈万七上三丄丙(GameObject 丐丗丟丌丌丘丐丅丄) { }
-
-	[IteratorStateMachine(typeof(下丗丝丘丏丆丕世东))]
-	private IEnumerator 丟三丑丙与丞不丞业(DateTime 不丐丈丑业丝且三世, float 上丁丂丟丁丌丘丟丗, CancellationToken 且丑三丗不丒与丘七) { }
+	private Collider 业三丟丐不东丐丄丄() { }
 
 }

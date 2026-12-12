@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"BasePointSpawnExtractionMobSettings"sv, "field"sv, "numMobs"sv, "public int numMobs; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"BasePointSpawnExtractionMobSettings"sv, "field"sv, "spawnTime"sv, "public int spawnTime; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"BasePointSpawnExtractionMobSettings"sv, "method"sv, "BasePointSpawnExtractionMobSettings"sv, "public BasePointSpawnExtractionMobSettings() { }"sv, ""sv, 10, -1},
-    {"BasePointSpawnExtractionMobSettings"sv, "method"sv, "丁下丁东丗上世下上"sv, "internal override String[] 丁下丁东丗上世下上() { }"sv, ""sv, 12, -1},
+    {"BasePointSpawnExtractionMobSettings"sv, "method"sv, "丅与丅丁丐一丟丆业"sv, "internal override String[] 丅与丅丁丐一丟丆业() { }"sv, ""sv, 12, -1},
 }};
 }

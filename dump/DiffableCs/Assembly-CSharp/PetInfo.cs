@@ -2,38 +2,38 @@
 
 public class PetInfo
 {
-	internal enum 丁业三丅丕丆丁丑世 : int
-	{
-		Durability = 0,
-		Attack = 1,
-		Cooldown = 2,
-	}
-
-	internal enum 万丈丑丟万世上丘与 : int
-	{
-		Ground = 0,
-		Flying = 1,
-	}
-
-	internal enum 丒丙与东丞丄一且专 : int
+	internal enum 万丌丙丆下世七丆丟 : int
 	{
 		Healing = 0,
 		Flamethrower = 1,
 		Poison = 2,
 	}
 
-	private 丁丕三丟业丟七专不 _indexContainer; //Field offset: 0x10
+	internal enum 丗丁丞丛丑丗丛丙丂 : int
+	{
+		Durability = 0,
+		Attack = 1,
+		Cooldown = 2,
+	}
+
+	internal enum 丞业七丗丅丆三丛东 : int
+	{
+		Ground = 0,
+		Flying = 1,
+	}
+
+	private 丑丑丗丂丝丗丕三专 _indexContainer; //Field offset: 0x10
 	public string AlternativeId; //Field offset: 0x18
 	public float AnimationAttackMoment; //Field offset: 0x20
 	public float AttackDistance; //Field offset: 0x24
 	public float AttackStopDistance; //Field offset: 0x28
-	public 万丈丑丟万世上丘与 Behaviour; //Field offset: 0x2C
+	public 丞业七丗丅丆三丛东 Behaviour; //Field offset: 0x2C
 	public int criticalHitChance; //Field offset: 0x30
 	public float criticalHitCoef; //Field offset: 0x34
 	public int DamagePartsCount; //Field offset: 0x38
 	public float disablerDuration; //Field offset: 0x3C
 	public bool DoNotDropFromEgg; //Field offset: 0x40
-	public List<不上丗丞七丟丛万丄> Effects; //Field offset: 0x48
+	public List<丑不七丐万三业七丟> Effects; //Field offset: 0x48
 	public float explosionDamageMultiplier; //Field offset: 0x50
 	public float explosionDelay; //Field offset: 0x54
 	public float explosionImpulse; //Field offset: 0x58
@@ -49,7 +49,7 @@ public class PetInfo
 	public float MaxToOwnerDistance; //Field offset: 0xA0
 	public float MinToOwnerDistance; //Field offset: 0xA4
 	public float OffenderDetectRange; //Field offset: 0xA8
-	public List<丛上一丛世丅与业一> Parameters; //Field offset: 0xB0
+	public List<丝丆丂丌丅专上丗世> Parameters; //Field offset: 0xB0
 	public bool petDisablerExplode; //Field offset: 0xB8
 	public bool petExplode; //Field offset: 0xB9
 	public int poisonCount; //Field offset: 0xBC
@@ -57,7 +57,7 @@ public class PetInfo
 	public bool poisonEnabled; //Field offset: 0xC4
 	public float poisonTime; //Field offset: 0xC8
 	[SerializeField]
-	public 丒世丐丟丄且丝丙丛 poisonType; //Field offset: 0xCC
+	public 丁不丕三丈下上丏丒 poisonType; //Field offset: 0xCC
 	[SerializeField]
 	public ItemRarity Rarity; //Field offset: 0xD0
 	public float TargetDetectRange; //Field offset: 0xD4
@@ -129,12 +129,12 @@ public class PetInfo
 
 	internal float get_SpeedModif() { }
 
-	public void set_Index(int 丞丟丟上七丗不下丐) { }
+	public void set_Index(int 丞丟丙丅下万丒丙七) { }
 
-	internal static string 万丒丒丆丘一七丐丞(string 丘且万东丕丏丑三丁) { }
+	internal static ValueTuple<Vector3, Vector3> 七丗丅万丁与丟专丏(PetInfo 与丛丘丑丒不丏丐丟, Vector3 丘业下丙丅东丕丐丅) { }
 
-	internal string 东丌业丆丝且丘丁不() { }
+	internal static string 丆专下丘丆丁东丁七(string 丒专一丗万丈丗不东) { }
 
-	internal static ValueTuple<Vector3, Vector3> 丝万丟一丑丝不丂一(PetInfo 业下七丕上上一业上, Vector3 丂丛丁丆丏丑东丛业) { }
+	internal string 万丛丒上专丈丕丅上() { }
 
 }

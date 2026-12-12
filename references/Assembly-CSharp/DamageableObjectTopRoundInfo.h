@@ -8,20 +8,20 @@ namespace pg3d::sdk_reference::file_0619a088a9fcc053f746 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DamageableObjectTopRoundInfo.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {""sv, "class"sv, "DamageableObjectTopRoundInfo"sv, "internal sealed class DamageableObjectTopRoundInfo : PGBehaviour, 丈丞丏与不丂丌且不"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "DamageableObjectTopRoundInfo"sv, "internal sealed class DamageableObjectTopRoundInfo : PGBehaviour, 世丁上与丂万业东丌"sv, ""sv, 3, -1},
     {"DamageableObjectTopRoundInfo"sv, "field"sv, "_damageableObject"sv, "private DamageableObject _damageableObject; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"DamageableObjectTopRoundInfo"sv, "field"sv, "世丆丕丆世三业上丛"sv, "private string 世丆丕丆世三业上丛; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"DamageableObjectTopRoundInfo"sv, "field"sv, "丏丙丏七万不丟丙世"sv, "private string 丏丙丏七万不丟丙世; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"DamageableObjectTopRoundInfo"sv, "field"sv, "_iconName"sv, "private string _iconName; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
-    {"DamageableObjectTopRoundInfo"sv, "field"sv, "东丁丝与丂东丅万与"sv, "private int 东丁丝与丂东丅万与; //Field offset: 0x68"sv, ""sv, 10, 104},
+    {"DamageableObjectTopRoundInfo"sv, "field"sv, "上丏丄丙丏丏丈与丝"sv, "private int 上丏丄丙丏丏丈与丝; //Field offset: 0x68"sv, ""sv, 10, 104},
     {"DamageableObjectTopRoundInfo"sv, "method"sv, "DamageableObjectTopRoundInfo"sv, "public DamageableObjectTopRoundInfo() { }"sv, ""sv, 12, -1},
     {"DamageableObjectTopRoundInfo"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"DamageableObjectTopRoundInfo"sv, "method"sv, "GetIndexMiniPool"sv, "public override int GetIndexMiniPool() { }"sv, ""sv, 16, -1},
     {"DamageableObjectTopRoundInfo"sv, "method"sv, "GetInfo"sv, "public override string GetInfo() { }"sv, ""sv, 18, -1},
     {"DamageableObjectTopRoundInfo"sv, "method"sv, "GetNameSprite"sv, "public override string GetNameSprite() { }"sv, ""sv, 20, -1},
     {"DamageableObjectTopRoundInfo"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 22, -1},
-    {"DamageableObjectTopRoundInfo"sv, "method"sv, "SetIndexMiniPool"sv, "public override void SetIndexMiniPool(int 丏丛七专三丕丆世一) { }"sv, ""sv, 24, -1},
-    {"DamageableObjectTopRoundInfo"sv, "method"sv, "一丁丐丞不丄丆丅东"sv, "internal void 一丁丐丞不丄丆丅东(DamageableObject 丏专专丏丌丒丑丗业) { }"sv, ""sv, 26, -1},
-    {"DamageableObjectTopRoundInfo"sv, "method"sv, "丆万丄丏丁下下东与"sv, "private void 丆万丄丏丁下下东与() { }"sv, ""sv, 28, -1},
-    {"DamageableObjectTopRoundInfo"sv, "method"sv, "丕丁丆丑丕丕业业业"sv, "private void 丕丁丆丑丕丕业业业() { }"sv, ""sv, 30, -1},
+    {"DamageableObjectTopRoundInfo"sv, "method"sv, "SetIndexMiniPool"sv, "public override void SetIndexMiniPool(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 24, -1},
+    {"DamageableObjectTopRoundInfo"sv, "method"sv, "丌世丐丏丌丌且丆不"sv, "internal void 丌世丐丏丌丌且丆不(DamageableObject 上下专七丆丙丞丄与) { }"sv, ""sv, 26, -1},
+    {"DamageableObjectTopRoundInfo"sv, "method"sv, "且丂丕丕丄丐七上丝"sv, "private void 且丂丕丕丄丐七上丝() { }"sv, ""sv, 28, -1},
+    {"DamageableObjectTopRoundInfo"sv, "method"sv, "世丞丅丈丄不丝世丁"sv, "private void 世丞丅丈丄不丝世丁() { }"sv, ""sv, 30, -1},
 }};
 }

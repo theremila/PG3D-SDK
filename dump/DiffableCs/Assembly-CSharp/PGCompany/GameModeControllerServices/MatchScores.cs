@@ -1,25 +1,25 @@
 namespace PGCompany.GameModeControllerServices;
 
-public class MatchScores : PhotonEventBehaviour, 三上丏丆东丙下丂丐
+public class MatchScores : PhotonEventBehaviour, 丌三业丗丞与丕下丅
 {
-	internal enum 丁上且丏丕东丆丟不 : int
+	internal enum 丗专业上丛专且且下 : int
 	{
 		UpdatePlayerScore = 0,
 		ResetAllScores = 1,
 		UpdateTeamScore = 2,
 	}
 
-	internal Action<String, Int32> 七且丄与丕丄一丑丒; //Field offset: 0x30
-	private Dictionary<String, Int32> 丆三丆丞丙丆业专丑; //Field offset: 0x38
+	internal Action<String, Int32> 下世丞丟丌下丟丈与; //Field offset: 0x30
+	private Dictionary<String, Int32> 丅丈丞丞专丝业丈东; //Field offset: 0x38
 
 	public MatchScores() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	private void 丆丏不不丐万七丌与(string 丞且丗万丞专丂丟丁, int 丞世丁丌东专丑丈与) { }
+	internal int 丄下下丏丛丛丟丕丐(string 丘专丝丄一三不丁丂) { }
 
-	protected override void 丈与下专丈东下丘丒() { }
+	private void 上与万丂丑丝丟丄丐(string 丘专丝丄一三不丁丂, int 丛东丌丒且且丟丙丗) { }
 
-	internal int 与且丆专下丒丅丟业(string 丞且丗万丞专丂丟丁) { }
+	protected override void 且不丝丒丏且不丏丄() { }
 
 }

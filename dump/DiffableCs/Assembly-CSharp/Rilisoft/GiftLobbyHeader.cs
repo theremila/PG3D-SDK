@@ -23,6 +23,6 @@ public class GiftLobbyHeader : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丏丗丄丌一三一丏丘() { }
+	private void 丅下丝下丙丒丅丙丛() { }
 
 }

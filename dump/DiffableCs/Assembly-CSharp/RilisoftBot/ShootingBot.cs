@@ -1,11 +1,11 @@
 namespace RilisoftBot;
 
-internal class ShootingBot : BaseShootingBot, 丛且与一丙丄丌三下, 丆一丗丁与不丝世丟, 上三丆且丅丌丏丒专
+internal class ShootingBot : BaseShootingBot, 世世且丙业丄万与七, 丈丒三上丕业七上丙, 丏专丙丂一不丟丙且
 {
-	private const float 丁丙丞丁丄丛丐丅丒; //Field offset: 0x0
-	private float 上丒东且丞丑专上丌; //Field offset: 0x378
+	private const float 业丐丂专丈专丂丐丁; //Field offset: 0x0
+	private float 七丛丕专世丝东下世; //Field offset: 0x378
 	public float angle; //Field offset: 0x37C
-	private List<Transform> 一上丕下东不业东丐; //Field offset: 0x380
+	private List<Transform> 丏丄丟与丝上丏丆下; //Field offset: 0x380
 	public float damagePerHitMin; //Field offset: 0x388
 	public GameObject effectExplosion; //Field offset: 0x390
 	public float force; //Field offset: 0x398
@@ -23,38 +23,38 @@ internal class ShootingBot : BaseShootingBot, 丛且与一丙丄丌三下, 丆�
 	private SphereCollider headCollider; //Field offset: 0x3B8
 	[SerializeField]
 	private BoxCollider bodyCollider; //Field offset: 0x3C0
-	private bool 丈丆丏上丅丗丛丕与; //Field offset: 0x3C8
+	private bool 丅丟丝世丄与七不丅; //Field offset: 0x3C8
 
-	internal bool 一一专上世丆东丏丒
+	public override float 一专下三与下不丗丑
 	{
-		internal set { } //Length: 7
+		 get { } //Length: 9
+		 set { } //Length: 9
 	}
 
-	public override bool 丈丕万丕世且丁丏丁
-	{
-		 get { } //Length: 8
-		 set { } //Length: 7
-	}
-
-	public override GameObject 上丗丕丘丝三丒丞与
+	public override GameObject 丁下丒丒丗丙上丞丒
 	{
 		 get { } //Length: 8
 		 set { } //Length: 19
 	}
 
-	public override float 丌世不丙丑丛丗且丗
+	public override bool 丂丌下东且三东万丏
+	{
+		 get { } //Length: 8
+		 set { } //Length: 7
+	}
+
+	internal bool 丈丆丛丙丒丕与不东
+	{
+		internal set { } //Length: 7
+	}
+
+	public override float 丒丟丛上丒丒三丞一
 	{
 		 get { } //Length: 9
 		 set { } //Length: 9
 	}
 
-	public override float 与丝丄丐丟与丄与七
-	{
-		 get { } //Length: 9
-		 set { } //Length: 9
-	}
-
-	public override float 丒三一东丁七丙丄丝
+	public override float 丗下不丞万丕丆丗业
 	{
 		 get { } //Length: 9
 		 set { } //Length: 9
@@ -72,42 +72,42 @@ internal class ShootingBot : BaseShootingBot, 丛且与一丙丄丌三下, 丆�
 
 	public override float get_p_speedBullet() { }
 
-	public virtual bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public virtual bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
-	public override void set_p_damagePerHitMin(float 丞丟丟上七丗不下丐) { }
+	public override void set_p_damagePerHitMin(float 丞丟丙丅下万丒丙七) { }
 
-	public override void set_p_effectExplosion(GameObject 丞丟丟上七丗不下丐) { }
+	public override void set_p_effectExplosion(GameObject 丞丟丙丅下万丒丙七) { }
 
-	public override void set_p_isProjectileExplosion(bool 丞丟丟上七丗不下丐) { }
+	public override void set_p_isProjectileExplosion(bool 丞丟丙丅下万丒丙七) { }
 
-	public override void set_p_radiusExplosion(float 丞丟丟上七丗不下丐) { }
+	public override void set_p_radiusExplosion(float 丞丟丙丅下万丒丙七) { }
 
-	public override void set_p_speedBullet(float 丞丟丟上七丗不下丐) { }
+	public override void set_p_speedBullet(float 丞丟丙丅下万丒丙七) { }
 
-	public void SetActiveHeadBodyCollider(bool 东丂下丁丕丆丄一丒) { }
+	public void SetActiveHeadBodyCollider(bool 丅丐丛丛丞丟万丆丕) { }
 
-	private float 丅上丅与丞且专丌且() { }
+	protected virtual void 一丑丄丁丌东丘专万(int 与丕下不丆且丈一丒) { }
 
-	internal void 丆与三丟丛丄丘丏业(bool 丞丟丟上七丗不下丐) { }
+	private BulletForBot 丁业三世丐业业上丘() { }
 
-	protected virtual void 丈丂丗丙丆丘万下三() { }
+	protected virtual void 丁业丏且丄丘三三三() { }
 
-	private BulletForBot 丈丒丞丌上丒丕万丘() { }
+	private void 丈丅丄丂三丝专丙丁(Vector3 三丟世丏丅三丐丄万, Vector3 丞丂丕七丏上三丐丁, bool 不丞丑丟丙东东世上 = false, float 丘丄丏丙丞三丝东丝 = 0, float 丄万不丞业丒丝一丞 = 2, float 下丁丁专丒万丘下丆 = 10) { }
 
-	private void 丈专一专专丟三万丐(Vector3 丙东上丐丞丝丐业丟, Vector3 下不丙三丌下丑丅丁, bool 与丁丄丑丘不丗一丏, bool 丑丑业下专丌世丐丞 = false, float 丘丐丂丂与与丆不上 = 0, float 丆丗丅丅三专东丅丒 = 2, float 丈上七丗丕下丙丗上 = 10) { }
+	private BulletForBot 丈丈丘丏丁丘三丗丄() { }
 
-	protected virtual void 丏丞丁东且丈丆丐丛(int 丘丞下丌丏丝丞丞丙) { }
+	private void 丈丟丐万世丏一专丙(GameObject 上世业且丁丝且丆丘, Vector3 丒丘丘丘丕丌丐丁丛, bool 丏且东丂业专丝丁与) { }
 
-	protected virtual void 丑东丆不丅丆丙丛丙() { }
+	protected virtual void 上上与丛专丏丒丆业() { }
 
-	private float 丘不丅上丅丗丑丝丏(Transform 下丑丞丛丛丏世丐丆, Vector3 三三丟丝丕丝上丕专) { }
+	private void 上丏世丅丝专业丏丆(Vector3 三丟世丏丅三丐丄万, Vector3 丞丂丕七丏上三丐丁, bool 丏且东丂业专丝丁与, bool 丛且丑丐上业业丑不 = false, float 丘丄丏丙丞三丝东丝 = 0, float 丄万不丞业丒丝一丞 = 2, float 下丁丁专丒万丘下丆 = 10) { }
 
-	private BulletForBot 丙专丗丌不丙业丄丕() { }
+	private float 不丂丄专丄丒丛丏丕() { }
 
-	protected virtual void 业万丙丛丆丂上下专(Transform 丙东上丐丞丝丐业丟, GameObject 下丑丞丛丛丏世丐丆, bool 丑丑业下专丌世丐丞 = false, float 丘丐丂丂与与丆不上 = 0, float 丆丗丅丅三专东丅丒 = 2, float 丈上七丗丕下丙丗上 = 10) { }
+	protected virtual void 与东丌下丛且丂丗丁(Transform 三丟世丏丅三丐丄万, GameObject 上世业且丁丝且丆丘, bool 丛且丑丐上业业丑不 = false, float 丘丄丏丙丞三丝东丝 = 0, float 丄万不丞业丒丝一丞 = 2, float 下丁丁专丒万丘下丆 = 10) { }
 
-	private void 东丙上丝丗一丁丙下(Vector3 丙东上丐丞丝丐业丟, Vector3 下不丙三丌下丑丅丁, bool 一丐丙丑丙且丄业七 = false, float 丘丐丂丂与与丆不上 = 0, float 丆丗丅丅三专东丅丒 = 2, float 丈上七丗丕下丙丗上 = 10) { }
+	internal void 丑万丞丐一专丙丁七(bool 丞丟丙丅下万丒丙七) { }
 
-	private void 丝七七三且丕丙丁丟(GameObject 下丑丞丛丛丏世丐丆, Vector3 丂丟与丝丁丛丈不丏, bool 与丁丄丑丘不丗一丏) { }
+	private float 丘丛丕丒丌三丒世一(Transform 上世业且丁丝且丆丘, Vector3 上丁丄东专丅丂丏下) { }
 
 }

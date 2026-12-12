@@ -19,12 +19,12 @@ public sealed class SocketOptions
 	private TimeSpan <Timeout>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	private bool <AutoConnect>k__BackingField; //Field offset: 0x48
-	private 东上丒东万丌世业丙<String, String> additionalQueryParams; //Field offset: 0x50
+	private 丘丑丗丕丂丗丄丝丝<String, String> additionalQueryParams; //Field offset: 0x50
 	[CompilerGenerated]
 	private bool <QueryParamsOnlyForHandshake>k__BackingField; //Field offset: 0x58
 	private string BuiltQueryParams; //Field offset: 0x60
 
-	public 东上丒东万丌世业丙<String, String> AdditionalQueryParams
+	public 丘丑丗丕丂丗丄丝丝<String, String> AdditionalQueryParams
 	{
 		 get { } //Length: 5
 		 set { } //Length: 270
@@ -110,11 +110,11 @@ public sealed class SocketOptions
 
 	public SocketOptions() { }
 
-	private void AdditionalQueryParams_CollectionChanged(object sender, 丈且业丅与与专丙一 e) { }
+	private void AdditionalQueryParams_CollectionChanged(object sender, 丈下丟七不上与不丏 e) { }
 
 	internal string BuildQueryParams() { }
 
-	public 东上丒东万丌世业丙<String, String> get_AdditionalQueryParams() { }
+	public 丘丑丗丕丂丗丄丝丝<String, String> get_AdditionalQueryParams() { }
 
 	[CompilerGenerated]
 	public bool get_AutoConnect() { }
@@ -145,7 +145,7 @@ public sealed class SocketOptions
 	[CompilerGenerated]
 	public TimeSpan get_Timeout() { }
 
-	public void set_AdditionalQueryParams(东上丒东万丌世业丙<String, String> value) { }
+	public void set_AdditionalQueryParams(丘丑丗丕丂丗丄丝丝<String, String> value) { }
 
 	[CompilerGenerated]
 	public void set_AutoConnect(bool value) { }

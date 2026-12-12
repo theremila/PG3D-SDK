@@ -2,19 +2,19 @@
 
 internal class NGUIMaterialPool : MonoBehaviour
 {
-	internal class 世不丅世专丘不丂与
+	internal class 丞丛丄丅丟三下一丞
 	{
-		public Material 丒丐丘丞七丅丁丙丛; //Field offset: 0x10
-		public bool 万万业七东丈丙丙专; //Field offset: 0x18
+		public Material 丑业三丛丞丝丑丈三; //Field offset: 0x10
+		public bool 丆丟三丌上三不下一; //Field offset: 0x18
 
-		public 世不丅世专丘不丂与() { }
+		public 丞丛丄丅丟三下一丞() { }
 
 	}
 
-	internal static NGUIMaterialPool 下万丝丛业丁一丕丁; //Field offset: 0x0
-	internal static Int32[] 一丛下丄丄丟丄丅且; //Field offset: 0x8
-	public Dictionary<String, List`1<世不丅世专丘不丂与>> _pool; //Field offset: 0x20
-	private Dictionary<String, Shader> 丂上丆丝丆丙丛丗且; //Field offset: 0x28
+	internal static NGUIMaterialPool 上业三三专丝世业世; //Field offset: 0x0
+	internal static Int32[] 一丐丟丆丏万丈丁丏; //Field offset: 0x8
+	public Dictionary<String, List`1<丞丛丄丅丟三下一丞>> _pool; //Field offset: 0x20
+	private Dictionary<String, Shader> 不丛丛丐世不丌丒上; //Field offset: 0x28
 
 	private static NGUIMaterialPool() { }
 
@@ -22,20 +22,20 @@ internal class NGUIMaterialPool : MonoBehaviour
 
 	private void Awake() { }
 
-	internal bool 一丞世丑丛世三丄三(string 丘七七七丙与一一丂, Material 丒丐丘丞七丅丁丙丛) { }
+	internal Material 万丟丑丙丒丌世且不(string 丒不丈七东东丑且上, Material 业丌上丒丙世七丒丙) { }
 
-	internal Material 丂丅万下丆丕东丛丝(string 丘七七七丙与一一丂, Material 不七丈丏一东不不丆) { }
+	internal Material 万丟丑丙丒丌世且不(string 丒不丈七东东丑且上, Shader 万专丝丌丙东丅专丌) { }
 
-	internal Material 丂丅万下丆丕东丛丝(string 丘七七七丙与一一丂, Shader 丛三丂一丄丕丙三丙) { }
+	private Material 万丟丑丙丒丌世且不(string 丒不丈七东东丑且上) { }
 
-	private Material 丂丅万下丆丕东丛丝(string 丘七七七丙与一一丂) { }
+	private List<丞丛丄丅丟三下一丞> 丑东丕丁世丞下丛丞(string 丒不丈七东东丑且上) { }
 
-	internal Shader 丌三丞世三丙万丂丈(string 丘七七七丙与一一丂) { }
+	internal Shader 丙丕丘丈丞丄丒丛丆(string 丒不丈七东东丑且上) { }
 
-	private List<世不丅世专丘不丂与> 丒东下万丁不上丏丈(string 丘七七七丙与一一丂) { }
+	internal bool 业丆七丁业不丞七丟(string 丒不丈七东东丑且上, Material 丑业三丛丞丝丑丈三) { }
 
-	internal Material 专丝丄不丛丘不丑不(string 丘七七七丙与一一丂, Material 万东专世七业与丞七) { }
+	internal Material 业业东丐丈丛丒万与(string 丒不丈七东东丑且上, Material 丈丝丁业东一丘丙与) { }
 
-	internal Material 专丝丄不丛丘不丑不(string 丘七七七丙与一一丂, Shader 丛三丂一丄丕丙三丙) { }
+	internal Material 业业东丐丈丛丒万与(string 丒不丈七东东丑且上, Shader 万专丝丌丙东丅专丌) { }
 
 }

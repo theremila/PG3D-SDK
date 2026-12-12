@@ -19,8 +19,8 @@ internal class TaskBookLobbyButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丘丄丗不且丘丙三丈() { }
+	private void 丌东丏世下丄七丛三() { }
 
-	private void 丘丗丞丑业丒上丄丒() { }
+	private void 丏丘世丁丞七丙丌丅() { }
 
 }

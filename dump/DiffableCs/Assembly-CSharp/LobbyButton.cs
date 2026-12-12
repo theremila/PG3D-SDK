@@ -2,7 +2,7 @@
 
 internal sealed class LobbyButton : PGBehaviour
 {
-	public enum 丅丞丙丗业东丌丈丄 : int
+	public enum 不且丛丗丑丝丈万东 : int
 	{
 		None = 0,
 		Active = 1,
@@ -12,7 +12,7 @@ internal sealed class LobbyButton : PGBehaviour
 		LockedByResources = 5,
 	}
 
-	public enum 丟丛丕东丅丅丄万不 : int
+	public enum 丐上丘与丛业三不丟 : int
 	{
 		None = 0,
 		Armory = 1,
@@ -55,7 +55,7 @@ internal sealed class LobbyButton : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action<丟丛丕东丅丅丄万不> 丞丘一丂下丆丆丐丞; //Field offset: 0x0
+	private static Action<丐上丘与丛业三不丟> 丒专丗且丗丕丐丗世; //Field offset: 0x0
 	[SerializeField]
 	private bool updateViewOnEnable; //Field offset: 0x50
 	[SerializeField]
@@ -81,13 +81,13 @@ internal sealed class LobbyButton : PGBehaviour
 	[SerializeField]
 	private UIBasicSprite additinalIcon; //Field offset: 0xA8
 	[SerializeField]
-	private 丟丛丕东丅丅丄万不 _buttonType; //Field offset: 0xB0
+	private 丐上丘与丛业三不丟 _buttonType; //Field offset: 0xB0
 	[SerializeField]
 	private GameObject _rewardGameModeContainer; //Field offset: 0xB8
-	private 丅丞丙丗业东丌丈丄 丙丙丙东丛丆万丑万; //Field offset: 0xC0
-	private 且丘专专丛万丝丐业 丝丌万丙丑七且专丕; //Field offset: 0xC8
+	private 不且丛丗丑丝丈万东 万东丈三丑上丌丌世; //Field offset: 0xC0
+	private 丞丈万丆丕丁不丁丝 上且与丈业丑丘不丝; //Field offset: 0xC8
 
-	internal static event Action<丟丛丕东丅丅丄万不> 丞丘一丂下丆丆丐丞
+	internal static event Action<丐上丘与丛业三不丟> 丒专丗且丗丕丐丗世
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -95,29 +95,29 @@ internal sealed class LobbyButton : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal int 丁东丌丑丗丁丝丄丆
+	internal 丐上丘与丛业三不丟 一丌丆丒业丗丛丂上
 	{
-		internal get { } //Length: 45
+		internal get { } //Length: 7
 	}
 
-	internal bool 与丙丐丒丆且且三丆
+	internal 不且丛丗丑丝丈万东 七丑丘丅丘丌业上丆
+	{
+		internal get { } //Length: 7
+	}
+
+	internal bool 丒丑丕丌丁专不与丗
 	{
 		internal get { } //Length: 13
 	}
 
-	internal 丅丞丙丗业东丌丈丄 丏丅丆万七丑东丞世
-	{
-		internal get { } //Length: 7
-	}
-
-	internal 丟丛丕东丅丅丄万不 丗七丈三东丏丈丒万
-	{
-		internal get { } //Length: 7
-	}
-
-	internal 且丘专专丛万丝丐业 且丘专专丛万丝丐业
+	internal 丞丈万丆丕丁不丁丝 丞丈万丆丕丁不丁丝
 	{
 		internal get { } //Length: 160
+	}
+
+	internal int 丟丐丑丈丛丈丒丄且
+	{
+		internal get { } //Length: 45
 	}
 
 	public LobbyButton() { }
@@ -128,36 +128,36 @@ internal sealed class LobbyButton : PGBehaviour
 
 	public void U_Click() { }
 
+	internal bool 七一业丙丒丞丕丞丑() { }
+
+	internal 不且丛丗丑丝丈万东 丄丂丛丕丑业业且与() { }
+
+	internal bool 丄丑三丄丌丐丝丌且() { }
+
+	private void 丄且丂丙东丙丈三万() { }
+
+	internal int 丄丛丞丄丒且丗丆上() { }
+
+	internal 丞丈万丆丕丁不丁丝 丅丑丘丏与丘丑丙丑() { }
+
+	private void 丆丁丙下万丛且丟一() { }
+
 	[CompilerGenerated]
-	internal static void 七七丏上丐且丏丈丐(Action<丟丛丕东丅丅丄万不> 丞丟丟上七丗不下丐) { }
+	internal static void 三下专丘丅丑丘丘七(Action<丐上丘与丛业三不丟> 丞丟丙丅下万丒丙七) { }
 
-	private void 七世丅丟不丝丟与下() { }
+	private void 上丄丞丛世丛丐丅丕(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+
+	internal 丐上丘与丛业三不丟 上专丛丐丐且丕万丝() { }
+
+	private void 丏丟丝业丐丒下丐丌() { }
+
+	internal void 丒丁万丄与丕一专丆() { }
+
+	private void 专专丕丕丕丏丛不丈() { }
 
 	[CompilerGenerated]
-	internal static void 丄七丈东丄丌东丘丞(Action<丟丛丕东丅丅丄万不> 丞丟丟上七丗不下丐) { }
+	internal static void 丘业万与丕丑丑丄丂(Action<丐上丘与丛业三不丟> 丞丟丙丅下万丒丙七) { }
 
-	internal void 三丄丕丟丕三业丞丝() { }
-
-	private void 丌丞丙丞丌丛丌丝丌() { }
-
-	internal 丟丛丕东丅丅丄万不 不丘一丞丌业一业七() { }
-
-	internal bool 与丒丅丐丝丟不专专() { }
-
-	private void 丗丒丞上东丐丗丕丄() { }
-
-	internal 丅丞丙丗业东丌丈丄 丗丛不与丈丅与下业() { }
-
-	private void 丘丌丗专丑业且万丈(object 丂且一丙丅丄丆丕下, 一丏丏丈东丒且上丂 三丆专丒丆丙丗丕上) { }
-
-	internal bool 丙万丁世世丁业丘丄() { }
-
-	internal int 丙三丆且丏丟丗丈丁() { }
-
-	private void 丙上丙不丟上丗上丈() { }
-
-	private void 业丕丗世与世专与丞() { }
-
-	internal 且丘专专丛万丝丐业 丞一丐不丑不丕丗丄() { }
+	private void 丘丛丙东且丐丝丐不() { }
 
 }

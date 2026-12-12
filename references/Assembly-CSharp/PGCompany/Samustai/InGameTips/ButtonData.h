@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/InGameTips/ButtonData.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.Samustai.InGameTips"sv, "class"sv, "ButtonData"sv, "public class ButtonData"sv, ""sv, 3, -1},
-    {"PGCompany.Samustai.InGameTips.ButtonData"sv, "field"sv, "buttonType"sv, "public 丈丘一东万一专丕丆 buttonType; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"PGCompany.Samustai.InGameTips.ButtonData"sv, "field"sv, "buttonType"sv, "public 丂丏丘丞丁东丄专专 buttonType; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"PGCompany.Samustai.InGameTips.ButtonData"sv, "field"sv, "Sprite"sv, "public Sprite Sprite; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"PGCompany.Samustai.InGameTips.ButtonData"sv, "field"sv, "Texture"sv, "public Texture Texture; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"PGCompany.Samustai.InGameTips.ButtonData"sv, "field"sv, "TextName"sv, "public string TextName; //Field offset: 0x28"sv, ""sv, 8, 40},

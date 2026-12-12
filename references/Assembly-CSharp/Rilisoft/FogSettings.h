@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Rilisoft.FogSettings"sv, "field"sv, "Mode"sv, "public FogMode Mode; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Rilisoft.FogSettings"sv, "field"sv, "Start"sv, "public float Start; //Field offset: 0x2C"sv, ""sv, 9, 44},
     {"Rilisoft.FogSettings"sv, "method"sv, "FogSettings"sv, "public FogSettings() { }"sv, ""sv, 11, -1},
-    {"Rilisoft.FogSettings"sv, "method"sv, "万丞一专丟不七丂三"sv, "public void 万丞一专丟不七丂三() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.FogSettings"sv, "method"sv, "上业丄专丏上上与丗"sv, "internal static FogSettings 上业丄专丏上上与丗() { }"sv, ""sv, 15, -1},
+    {"Rilisoft.FogSettings"sv, "method"sv, "万丒丟与丈丁丆上下"sv, "internal static FogSettings 万丒丟与丈丁丆上下() { }"sv, ""sv, 13, -1},
+    {"Rilisoft.FogSettings"sv, "method"sv, "上丝丑丂丕不丒上丕"sv, "public void 上丝丑丂丕不丒上丕() { }"sv, ""sv, 15, -1},
 }};
 }

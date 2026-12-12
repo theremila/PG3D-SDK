@@ -2,23 +2,23 @@ namespace PGCompany;
 
 public sealed class TutorialResourceUI : PGBehaviour
 {
-	private static int 丟丞世万丏丑且下下; //Field offset: 0x0
-	private string 世丏且上丌丒丟东丞; //Field offset: 0x50
-	private Transform 丟且业下七丑丕专业; //Field offset: 0x58
-	private Vector3 丞丈丒丈丗三丈丌七; //Field offset: 0x60
-	private string 且且一丁下专丄丁丘; //Field offset: 0x70
+	private static int 丌东丏丑专上丁业丆; //Field offset: 0x0
+	private string 丕丑丆丝丞世丞丕丞; //Field offset: 0x50
+	private Transform 专万丝丐丄丝与丌世; //Field offset: 0x58
+	private Vector3 丒世丒丐七世丞丅专; //Field offset: 0x60
+	private string 丅三丗丘丑丆上丕业; //Field offset: 0x70
 
-	internal static bool 万世业下丑世下业东
+	internal static bool 丁不七且丞世一三与
 	{
 		internal get { } //Length: 57
 	}
 
-	public Transform 专与上与丕丏与丐丛
+	public string 七丗丅与七一不丐丆
 	{
 		 get { } //Length: 5
 	}
 
-	public string 丕丂专丑与世丌万专
+	public Transform 丈不丐丝上丟丟丞七
 	{
 		 get { } //Length: 5
 	}
@@ -35,14 +35,14 @@ public sealed class TutorialResourceUI : PGBehaviour
 
 	private void Update() { }
 
-	private Vector3 一丑丒万七上丛上丘() { }
+	private void 万与丏专上且丐丗丁() { }
 
-	private void 丁业东丟一且上丅丒() { }
+	private Vector3 丑丂丈丕丐丑下丞丐() { }
 
-	private void 丌丆丗丒丆丘不且与() { }
+	internal static bool 且丕丕丈一下业下丅() { }
 
-	internal static bool 丐丕且丞丅与丄上万() { }
+	internal void 世丅专与且万丌丗七(string 丟丆丙丁丗上丄东丆, Transform 三丞不业业丆七丞业, string 丐三不东七三业丄丕) { }
 
-	internal void 丙一丈丞上万丑业丝(string 丄上业丆丑七且丞不, Transform 丁丈丂丐丝丗丝丒丞, string 丁丅丐且丂一专且丈) { }
+	private void 东丆丄丒丕丗丈丑丛() { }
 
 }

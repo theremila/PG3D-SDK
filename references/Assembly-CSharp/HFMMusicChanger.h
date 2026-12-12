@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"HFMMusicChanger"sv, "field"sv, "monsterMusic"sv, "private AudioClip monsterMusic; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"HFMMusicChanger"sv, "method"sv, "HFMMusicChanger"sv, "public HFMMusicChanger() { }"sv, ""sv, 10, -1},
     {"HFMMusicChanger"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
-    {"HFMMusicChanger"sv, "method"sv, "丗万上不东丞业丘不"sv, "private void 丗万上不东丞业丘不(bool 丛上丌东丕下丟万丗) { }"sv, ""sv, 14, -1},
+    {"HFMMusicChanger"sv, "method"sv, "丞丙丟丛下上丆三丆"sv, "private void 丞丙丟丛下上丆三丆(bool 一丄丞一万丞不丝丛) { }"sv, ""sv, 14, -1},
 }};
 }

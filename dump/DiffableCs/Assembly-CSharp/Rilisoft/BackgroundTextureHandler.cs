@@ -8,8 +8,8 @@ public class BackgroundTextureHandler : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private Texture2D 丄丕丑丏东丞丘东丞() { }
+	private Texture2D 丌丆丐丟丐世专专丅() { }
 
-	private void 丅专丗丏丏丞东丅丌() { }
+	private void 丗世世丌丂丟业且丕() { }
 
 }

@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-public class PlayerBotController : MonoBehaviour, 三上丏丆东丙下丂丐
+public class PlayerBotController : MonoBehaviour, 丌三业丗丞与丕下丅
 {
 	[CompilerGenerated]
-	private sealed class 丝专丛不丛专专三丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与东丞专丝丅丁丄东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class PlayerBotController : MonoBehaviour, 三上丏丆东丙下丂丐
 		}
 
 		[DebuggerHidden]
-		public 丝专丛不丛专专三丒(int <>1__state) { }
+		public 与东丞专丝丅丁丄东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,8 +40,8 @@ public class PlayerBotController : MonoBehaviour, 三上丏丆东丙下丂丐
 
 	}
 
-	internal PhotonView 丞万下且丄与上且丙; //Field offset: 0x20
-	internal PlayerBotInstance 丅七丕下丈丅世丝世; //Field offset: 0x28
+	internal PhotonView 世丄与丛丌丑且世业; //Field offset: 0x20
+	internal PlayerBotInstance 丌丂丌一丏下丆专丑; //Field offset: 0x28
 	public GameObject playerGameObject; //Field offset: 0x30
 	[SerializeField]
 	internal PlayerBotEntity player; //Field offset: 0x38
@@ -49,17 +49,17 @@ public class PlayerBotController : MonoBehaviour, 三上丏丆东丙下丂丐
 	internal PlayerBotWear wear; //Field offset: 0x40
 	[SerializeField]
 	internal PlayerBotMovement movement; //Field offset: 0x48
-	internal AIBotController 业丂丘业下丟丒丘丗; //Field offset: 0x50
-	private ObjectOnDamagePoisonParams 万业业且丙丏丈与丝; //Field offset: 0x58
+	internal AIBotController 丛业丆丄上世三丙丏; //Field offset: 0x50
+	private ObjectOnDamagePoisonParams 东七丁丘丂东丅丒丐; //Field offset: 0x58
 
-	internal ObjectOnDamagePoisonParams 三一与万专且丌专丌
-	{
-		internal get { } //Length: 161
-	}
-
-	internal bool 丌丐上丟三丐丛丕丛
+	internal bool 丘丌三丝丆丙一专丈
 	{
 		internal get { } //Length: 29
+	}
+
+	internal ObjectOnDamagePoisonParams 丙丑丟且丗丕丞业丟
+	{
+		internal get { } //Length: 161
 	}
 
 	public PlayerBotController() { }
@@ -68,39 +68,39 @@ public class PlayerBotController : MonoBehaviour, 三上丏丆东丙下丂丐
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丏丛七专三丕丆世一, Object[] 丌丗与丈丂下丂丛七) { }
+	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
 
 	private void Start() { }
 
-	private void 丂丙下丒丆上丕丑丅(PlayerSynchStream 丑丕丏三丑七东丈丏) { }
+	private void 丂丌丌世下丙丈丈丗(int 上丕丆世丁三世丘丙) { }
 
-	[IteratorStateMachine(typeof(丝专丛不丛专专三丒))]
-	internal IEnumerator 丈丂丗丙丆丘万下三() { }
+	internal static PlayerBotController 丅东丕且七专世下专(PhotonView 丘丁丌丟专丝业丙丒) { }
 
-	private void 三三丆世与丌丁七不(byte 丅丘不丗东丛丒丏丗, byte 丄上业丆丑七且丞不) { }
+	private void 丈丛三下上丂丕丁丛(Player_move_c 世丘专丅丝丙丘丘丛) { }
 
-	internal void 丐丝丑丒与不丑丄三() { }
+	private void 三丅业丙且丌一三专(FirstPersonControlSharp 丈丑丞丌东与且七业) { }
 
-	internal void 丑专丅东丐上丘丒上(Player_move_c 丝丆丈丌丟丄丑下丌) { }
+	private void 上万丒且万丐不三三(SkinName 丘丝丝丞上丛丁上丙) { }
 
-	internal static PlayerBotController 专丆丙丏丑与丗丈丐(PhotonView 丄丈下丑丕丟丗且丛) { }
+	[IteratorStateMachine(typeof(与东丞专丝丅丁丄东))]
+	internal IEnumerator 上上与丛专丏丒丆业() { }
 
-	internal void 丗专丛丁丄丏下下不(int 丅丘不丗东丛丒丏丗, int 丄上业丆丑七且丞不) { }
+	private void 上丒丟丕东丟丗七万(PlayerSynchStream 万丕业丆丏上七东世) { }
 
-	private void 且七丗丁丐丏丈丟丑(FirstPersonControlSharp 丟下丘丐丐丝丄丄与) { }
+	internal void 丏丟丒七丕丅丆丘三(Player_move_c 一丐丈世丐世丙丙一) { }
 
-	internal void 世丅丙丁丝七丟丄丝() { }
+	internal void 丗丁丘不丗丗东世丛() { }
 
-	internal ObjectOnDamagePoisonParams 业丅丐东且上丂丁丅() { }
+	internal void 丗丆丗丗万丌与专丏() { }
 
-	internal void 业丐丞丕丕三业且丕() { }
+	private void 且上丐丁丘丕丄丞万(byte 丆丟与丈丄丅与且下, byte 丟丆丙丁丗上丄东丆) { }
 
-	private void 东业丆七丁业一业丞(int 三丌丌丗丅万与万且) { }
+	internal ObjectOnDamagePoisonParams 且丒丅丗丑与丘丟丘() { }
 
-	private void 丝丆与丘丕世丆丝丟(Player_move_c 万丗不丟丛丙业丒丟) { }
+	internal void 丙三且丁且不三世业(int 丆丟与丈丄丅与且下, int 丟丆丙丁丗上丄东丆) { }
 
-	private void 丞丘东丁不下一丘下(SkinName 丐世丈上业丁与丆专) { }
+	internal bool 丙下专丗丈七七丌丌() { }
 
-	internal bool 丟不丐丛专东下丄一() { }
+	internal void 东丑丕且丛丈丟丏丘() { }
 
 }

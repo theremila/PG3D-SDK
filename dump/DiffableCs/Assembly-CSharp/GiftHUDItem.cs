@@ -1,47 +1,9 @@
 //Type is in global namespace
 
-public class GiftHUDItem : MonoBehaviour, 专丅丅丘下上万丐丕
+public class GiftHUDItem : MonoBehaviour, 丈世丒与丂上丂丞丛
 {
 	[CompilerGenerated]
-	private sealed class 丐丏专丗下丌且七专 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public GiftHUDItem <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丐丏专丗下丌且七专(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛丑丂丈丈七丟丞丝 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丐东丛丁万专丅不 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -65,7 +27,7 @@ public class GiftHUDItem : MonoBehaviour, 专丅丅丘下上万丐丕
 		}
 
 		[DebuggerHidden]
-		public 丛丑丂丈丈七丟丞丝(int <>1__state) { }
+		public 丌丐东丛丁万专丅不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -89,11 +51,49 @@ public class GiftHUDItem : MonoBehaviour, 专丅丅丘下上万丐丕
 
 	}
 
-	private static HashSet<GiftCategoryType> 七上上丒丅丄丝丄丗; //Field offset: 0x0
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x20
-	private 与万丄下丁东且丗七 世丆丕丆世三业上丛; //Field offset: 0x28
+	[CompilerGenerated]
+	private sealed class 世上上世丟丐业丟丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public GiftHUDItem <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 世上上世丟丐业丟丂(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	private static HashSet<GiftCategoryType> 丘万丌丕丏丛丙丕丑; //Field offset: 0x0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private 且丁三且专丛丐丅丆 丏丙丏七万不丟丙世; //Field offset: 0x28
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private SlotInfo _slotInfo; //Field offset: 0x30
 	public BoxCollider colliderForDrag; //Field offset: 0x38
 	[SerializeField]
@@ -113,10 +113,10 @@ public class GiftHUDItem : MonoBehaviour, 专丅丅丘下上万丐丕
 	[SerializeField]
 	private GameObject MythicSprite; //Field offset: 0x80
 	[SerializeField]
-	[七世与丄专丌丁七东]
+	[丐丂丅东东丂丂丄丆]
 	private string nameAndCountGift; //Field offset: 0x88
 	public UILabel[] nameGift; //Field offset: 0x90
-	private Vector3 丝丟丟业丄一丘丐丂; //Field offset: 0x98
+	private Vector3 丗丏世丝下东丟丛上; //Field offset: 0x98
 	public GameObject parentForSkin; //Field offset: 0xA8
 	public GameObject PartIndicator; //Field offset: 0xB0
 	public UILabel PartsCountLabel; //Field offset: 0xB8
@@ -131,10 +131,10 @@ public class GiftHUDItem : MonoBehaviour, 专丅丅丘下上万丐丕
 	private GameObject RarePartSprite; //Field offset: 0xF8
 	[SerializeField]
 	private GameObject RareSprite; //Field offset: 0x100
-	private Vector3 一业丅世丑丁丝专丌; //Field offset: 0x108
+	private Vector3 且丌下丛下七丁上丘; //Field offset: 0x108
 	public Shader shaderForSkin; //Field offset: 0x118
 	public Material[] UpgradeCellAnimMaterials; //Field offset: 0x120
-	private Transform 丒丝世丏一丘上丌丌; //Field offset: 0x128
+	private Transform 丑丕且与丐丟丛丘三; //Field offset: 0x128
 	public UISprite sprIcon; //Field offset: 0x130
 	[SerializeField]
 	private UIBasicSprite textureIcon; //Field offset: 0x138
@@ -142,26 +142,26 @@ public class GiftHUDItem : MonoBehaviour, 专丅丅丘下上万丐丕
 	private GameObject UncommonPartSprite; //Field offset: 0x140
 	[SerializeField]
 	private GameObject UncommonSprite; //Field offset: 0x148
-	private int 丑丂丏丑丗上丅丒丆; //Field offset: 0x150
-	private bool 丞专七上丟丟丌丕丏; //Field offset: 0x154
-	private GiftCategoryType 丕万丕丐丁丛业丙丙; //Field offset: 0x158
+	private int 丗业与与丞与下东丒; //Field offset: 0x150
+	private bool 丛与万丈一丘丟丌丙; //Field offset: 0x154
+	private GiftCategoryType 丆专丟专丕丈丗丟一; //Field offset: 0x158
 
-	public override GiftCategoryType 一专万且丞丈丗一下
+	public override GiftCategoryType 七丞丗丁三业丐东丈
 	{
 		 get { } //Length: 7
 	}
 
-	internal SlotInfo 下一与上丞丙三丟与
-	{
-		internal get { } //Length: 5
-	}
-
-	public override int 丐丄丐丕丛丗丟下丘
+	public override int 丈丛丁丌丘丟且丄丙
 	{
 		 get { } //Length: 26
 	}
 
-	internal UIBasicSprite 专万丑丏丕丞丟丘万
+	internal SlotInfo 不下与三东丌一业三
+	{
+		internal get { } //Length: 5
+	}
+
+	internal UIBasicSprite 丒丟丑丐丏丟三丗丅
 	{
 		internal get { } //Length: 119
 	}
@@ -186,45 +186,45 @@ public class GiftHUDItem : MonoBehaviour, 专丅丅丘下上万丐丕
 
 	private void Update() { }
 
-	internal UIBasicSprite 一业专不丈业专丗丈() { }
+	internal void 一丙丏七丅丈且与业() { }
 
-	private void 丂丐业不丌丞丄丒丌() { }
+	internal void 七丈七丁丕七丛下丏(SlotInfo 丒丞三丘且丗丕丂七) { }
+
+	[IteratorStateMachine(typeof(丌丐东丛丁万专丅不))]
+	private IEnumerable 七东业丟世丂与丐丅(float 丘丗丙上且三丒丏丛, float 专不丆业丘世万且丆) { }
 
 	[CompilerGenerated]
-	private void 七丅丌不不丗下与丏() { }
+	private void 丅七丌一丙丈丑世丙() { }
 
-	private string 丄丁丙丗上专万丝万(int 丘三丘万丐与丐丂丗) { }
+	internal void 万丏丆丟丄专丈丞丗(SlotInfo 上不业丏三丘与丙不) { }
 
-	private void 丅一上业七与三丕丒(string 三上上丒东丘丝一丅) { }
+	private static string 三三与丙且丘丏丙东(string 丙不业世丁丝丒丟下, CategoryNames 丌世丄上丅丐上丛丑, int 丕丁丒上上东上一丐 = 0) { }
 
-	internal void 丆下丙丛丐丛丈丈丅() { }
+	private void 上丏三专万丄丁丘不(bool 丘上一丟世业丅丈丗) { }
 
-	internal void 丆丐东与丒世丞丞丘(SlotInfo 丈丕丂不一丑丁丕丗) { }
+	private string 下丁上一丐丒丞丗世(int 丝三丘丂丛丙专丛丏) { }
 
-	internal void 不与丛丝丈下万丝且(SlotInfo 丈丕丂不一丑丁丕丗) { }
+	internal void 丌专丗丌东且丘东下(float 丘丗丙上且三丒丏丛 = 0, float 专不丆业丘世万且丆 = 0) { }
 
-	internal SlotInfo 丏丐下丆丅丒三丏上() { }
+	[IteratorStateMachine(typeof(世上上世丟丐业丟丂))]
+	private IEnumerator 丒丌丁丁丏丘丌且东() { }
 
-	internal void 丏丑业丘且丅丅丐七(float 丄专丄世与与丆丏丙 = 0, float 上下上丟业丁专丑上 = 0) { }
+	private void 丒丛丛下丑与与丄丕(string 丘业丑丕丕丅丙与不) { }
 
-	private string 丐丗丈丅丟上丄丂丐(int 丘三丘万丐与丐丂丗, out int 世丝丂不下丏上丂丝) { }
+	private void 世丈丁上丛丐丝丏与(ItemRarity 下丐丆且丆与丝丁上, bool 丂下丗丟丞丝丄丄丙 = false) { }
 
-	internal void 丐且丑丕与丛三三万(与万丄下丁东且丗七 世丐丗丙丙丒丒丏丄, bool 不丘丙丅三东七丏丏) { }
+	private void 世丞业丄丗丅丏不丂() { }
 
-	[IteratorStateMachine(typeof(丐丏专丗下丌且七专))]
-	private IEnumerator 丒丂与丘与丟丛丌且() { }
+	internal void 世丞东丟不下东丛丁(SlotInfo 上不业丏三丘与丙不) { }
 
-	[IteratorStateMachine(typeof(丛丑丂丈丈七丟丞丝))]
-	private IEnumerable 丙上丈上一丄且丕丏(float 丄专丄世与与丆丏丙, float 上下上丟业丁专丑上) { }
+	private string 丙三专丅七丏丌丄丏(int 丝三丘丂丛丙专丛丏, out int 丙丄与丛丂丌且丏丙) { }
 
-	private void 业丗丏丁丛七丌丝且(ItemRarity 丟不世丕丗七丟丘丕, bool 一丆丘丒丒丂世一丟 = false) { }
+	internal SlotInfo 丙专丐三丞丂丞丘丟() { }
 
-	private void 东丈丄上丐业且丒丗(bool 不丘丙丅三东七丏丏) { }
+	internal void 业万丝不一东丝世万(且丁三且专丛丐丅丆 丄丞专且世丞丗丘万, bool 丘上一丟世业丅丈丗) { }
 
-	internal void 丝丁不万丁丛万丝一(SlotInfo 东上业丞丂丕一丕丌) { }
+	private void 丛丈丏丄丅与丅下丒(UIScrollView 丕丙丝万丘丞丞丄丑, Vector3 丙丌丁三丈万丆一下) { }
 
-	private void 丟丅不丈世三东不丑(UIScrollView 丏丘一且丛七下三下, Vector3 业丞丞七丕丛丏一丗) { }
-
-	private static string 丟丐丗东丗丈丅丂丐(string 丕丅专丒丗丘七丑三, CategoryNames 丕丈丞丐丆丙丛丁专, int 丝业丟丙丏丕丌丅丏 = 0) { }
+	internal UIBasicSprite 丟三丕丟丟丝丘不万() { }
 
 }

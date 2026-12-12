@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/DeadAllPlayerConditi
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DeadAllPlayerCondition"sv, "internal sealed class DeadAllPlayerCondition : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"DeadAllPlayerCondition"sv, "method"sv, "DeadAllPlayerCondition"sv, "public DeadAllPlayerCondition() { }"sv, ""sv, 6, -1},
-    {"DeadAllPlayerCondition"sv, "method"sv, "丁与万丙七七专与三"sv, "private void 丁与万丙七七专与三(Player_move_c 万丗不丟丛丙业丒丟) { }"sv, ""sv, 8, -1},
-    {"DeadAllPlayerCondition"sv, "method"sv, "不丆与丅丟丑七下丝"sv, "internal virtual void 不丆与丅丟丑七下丝(Object[] 一万丒下丑丕丗丙丙) { }"sv, ""sv, 10, -1},
-    {"DeadAllPlayerCondition"sv, "method"sv, "且不丆丒丑一丑下丞"sv, "internal virtual void 且不丆丒丑一丑下丞() { }"sv, ""sv, 12, -1},
-    {"DeadAllPlayerCondition"sv, "method"sv, "丘且专与丑丐丗业丏"sv, "internal virtual void 丘且专与丑丐丗业丏() { }"sv, ""sv, 14, -1},
+    {"DeadAllPlayerCondition"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }"sv, ""sv, 8, -1},
+    {"DeadAllPlayerCondition"sv, "method"sv, "三丛丑丈丘世专丈下"sv, "internal virtual void 三丛丑丈丘世专丈下() { }"sv, ""sv, 10, -1},
+    {"DeadAllPlayerCondition"sv, "method"sv, "东丝与丒且东丟万专"sv, "private void 东丝与丒且东丟万专(Player_move_c 世丘专丅丝丙丘丘丛) { }"sv, ""sv, 12, -1},
+    {"DeadAllPlayerCondition"sv, "method"sv, "丝丝丙万一丏丛丁世"sv, "internal virtual void 丝丝丙万一丏丛丁世() { }"sv, ""sv, 14, -1},
 }};
 }

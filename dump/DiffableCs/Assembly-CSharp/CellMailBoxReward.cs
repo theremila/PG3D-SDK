@@ -12,24 +12,24 @@ internal class CellMailBoxReward : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丆三丙丑一业丅丂专(UIPanel p) { }
+		internal void 丕丒与丏丐丁业不业(UIPanel p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丈且丞丁不丄丟丌
+	private sealed class 丘且万上丂丘万丐丛
 	{
 		public CellMailBoxReward <>4__this; //Field offset: 0x10
 		public WeaponSounds ws; //Field offset: 0x18
 
-		public 丆丈且丞丁不丄丟丌() { }
+		public 丘且万上丂丘万丐丛() { }
 
-		internal void 丌丄丛丗下东上丘下(GameObject manipulateObject, Vector3 pos, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
+		internal void 丟丁丂丒丁与丌丘丆(GameObject manipulateObject, Vector3 pos, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
 
 	}
 
 	[CompilerGenerated]
-	private OfferItem <丁丆丛丒丛万丈万万>k__BackingField; //Field offset: 0x50
+	private OfferItem <丅且丘丅上丘丏万且>k__BackingField; //Field offset: 0x50
 	[SerializeField]
 	private UITextureMasked Texture; //Field offset: 0x58
 	[SerializeField]
@@ -38,7 +38,7 @@ internal class CellMailBoxReward : PGBehaviour
 	private UILabel currencyText; //Field offset: 0x68
 	[SerializeField]
 	private GameObject collectedBanner; //Field offset: 0x70
-	private ArmoryInfoScreenController 丕丞丒七丏东丙业丆; //Field offset: 0x78
+	private ArmoryInfoScreenController 丏丄丕丛丙一丐与丕; //Field offset: 0x78
 	[SerializeField]
 	private GameObject previewHolder; //Field offset: 0x80
 	[Header("Effect disabling cell.")]
@@ -53,12 +53,12 @@ internal class CellMailBoxReward : PGBehaviour
 	[SerializeField]
 	private UIWidget myWidget; //Field offset: 0xA0
 
-	internal OfferItem 上七上丌世丑丐东丕
+	internal OfferItem 下丘丕业且丅且下丏
 	{
 		internal get { } //Length: 5
 	}
 
-	private OfferItem 丗丕一且丕丂一专丟
+	private OfferItem 世丄丞万上丞丞丄丆
 	{
 		[CompilerGenerated]
 		private get { } //Length: 5
@@ -74,18 +74,18 @@ internal class CellMailBoxReward : PGBehaviour
 
 	public void PreviewReward() { }
 
-	[CompilerGenerated]
-	private void 丄世丗丐且丒丛万上(OfferItem 丞丟丟上七丗不下丐) { }
+	internal void 丂一丒丄丄丑丏丄且(bool 下丆丞七与丈丂七上) { }
 
-	private void 丄业丝丑业专丑丙丘() { }
-
-	internal void 万丁丞且不三业世业(bool 丏七丄丞丞丘东丝一) { }
-
-	internal void 上业丌丞丌丕且上东(OfferItem 七丙丑且三业丙业丁, bool 丁丌且丙丑丐丅丛丆) { }
+	internal OfferItem 三不丐丝与七万世丘() { }
 
 	[CompilerGenerated]
-	private OfferItem 与丅丗丗一丕万丕丝() { }
+	private OfferItem 丌丁丌丒丈三丐三丒() { }
 
-	internal OfferItem 东专丌三丁丗丒丈业() { }
+	[CompilerGenerated]
+	private void 丑丌丝万丝上且且丁(OfferItem 丞丟丙丅下万丒丙七) { }
+
+	private void 丝丅丛丛下三丝丛丆() { }
+
+	internal void 丟丕丙丅丂一丞专丌(OfferItem 丏丅丙丐丐丗业上丐, bool 丐丙专一东丟丕丑丞) { }
 
 }

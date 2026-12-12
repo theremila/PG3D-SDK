@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"FortPortalForPlayerController"sv, "field"sv, "myDublicatePortal"sv, "public FortPortalForPlayerController myDublicatePortal; //Field offset: 0xD8"sv, ""sv, 5, 216},
     {"FortPortalForPlayerController"sv, "field"sv, "myPointOut"sv, "public Transform myPointOut; //Field offset: 0xE0"sv, ""sv, 6, 224},
     {"FortPortalForPlayerController"sv, "method"sv, "FortPortalForPlayerController"sv, "public FortPortalForPlayerController() { }"sv, ""sv, 8, -1},
-    {"FortPortalForPlayerController"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 东丙丘丘万七且专丗) { }"sv, ""sv, 10, -1},
+    {"FortPortalForPlayerController"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 10, -1},
 }};
 }

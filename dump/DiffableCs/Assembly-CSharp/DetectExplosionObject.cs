@@ -2,7 +2,7 @@
 
 internal sealed class DetectExplosionObject : BaseExplosionObject
 {
-	private bool 下丌世丒丆丘丏丞丆; //Field offset: 0x88
+	private bool 丐业专东上丗世不七; //Field offset: 0x88
 	[Header("Detect settings")]
 	public float durationBeforeExplosion; //Field offset: 0x8C
 
@@ -10,14 +10,14 @@ internal sealed class DetectExplosionObject : BaseExplosionObject
 
 	private void Awake() { }
 
-	private void OnCollisionEnter(Collision 丌世丏丗丒业丙丘丙) { }
+	private void OnCollisionEnter(Collision 丛不丌丐丕丕东丌丘) { }
 
-	private void OnTriggerEnter(Collider 丌世丏丗丒业丙丘丙) { }
+	private void OnTriggerEnter(Collider 丛不丌丐丕丕东丌丘) { }
 
-	private void 丈丘丏丂东下丕丘一(GameObject 丌世丏丗丒业丙丘丙) { }
+	private void 七下与丑丝东丅与下(bool 丂东丛丂上业一丘丛) { }
 
-	private void 业世丅丁丅丘世丗一(bool 丈丅丘丈丏且东下丑) { }
+	protected virtual void 世丆与世丑丕下万丟() { }
 
-	protected virtual void 丛丏上且丝东下丕丑() { }
+	private void 丝且且丛丅丛丆下与(GameObject 丛不丌丐丕丕东丌丘) { }
 
 }

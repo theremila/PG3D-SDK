@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EndlessScrollBar.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "EndlessScrollBar"sv, "public class EndlessScrollBar : MonoBehaviour"sv, ""sv, 3, -1},
-    {"EndlessScrollBar"sv, "field"sv, "丂丐丂不丑丏七丌一"sv, "private EndlessScroll 丂丐丂不丑丏七丌一; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"EndlessScrollBar"sv, "field"sv, "丏一上丗丆业丞丙丁"sv, "private EndlessScrollDynamic 丏一上丗丆业丞丙丁; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"EndlessScrollBar"sv, "field"sv, "丞丝七世丈七丘世丙"sv, "private EndlessScroll 丞丝七世丈七丘世丙; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"EndlessScrollBar"sv, "field"sv, "丗丛东一丆下丗丟丙"sv, "private EndlessScrollDynamic 丗丛东一丆下丗丟丙; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"EndlessScrollBar"sv, "field"sv, "start"sv, "public Transform start; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"EndlessScrollBar"sv, "field"sv, "end"sv, "public Transform end; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"EndlessScrollBar"sv, "field"sv, "thumb"sv, "public Transform thumb; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"EndlessScrollBar"sv, "field"sv, "lerpFactor"sv, "public float lerpFactor; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"EndlessScrollBar"sv, "field"sv, "_value"sv, "public float _value; //Field offset: 0x4C"sv, ""sv, 11, 76},
-    {"EndlessScrollBar"sv, "property"sv, "丕丒丘丈丟三丄丘不"sv, "public float 丕丒丘丈丟三丄丘不"sv, ""sv, 13, -1},
-    {"EndlessScrollBar.丕丒丘丈丟三丄丘不"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 15, -1},
+    {"EndlessScrollBar"sv, "property"sv, "三下下丐丄七丏上下"sv, "public float 三下下丐丄七丏上下"sv, ""sv, 13, -1},
+    {"EndlessScrollBar.三下下丐丄七丏上下"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 15, -1},
     {"EndlessScrollBar"sv, "method"sv, "EndlessScrollBar"sv, "public EndlessScrollBar() { }"sv, ""sv, 18, -1},
     {"EndlessScrollBar"sv, "method"sv, "get_Value"sv, "public float get_Value() { }"sv, ""sv, 20, -1},
-    {"EndlessScrollBar"sv, "method"sv, "Init"sv, "public void Init(EndlessScroll 丂丐丂不丑丏七丌一) { }"sv, ""sv, 22, -1},
-    {"EndlessScrollBar"sv, "method"sv, "Init"sv, "public void Init(EndlessScrollDynamic 丏一上丗丆业丞丙丁) { }"sv, ""sv, 24, -1},
+    {"EndlessScrollBar"sv, "method"sv, "Init"sv, "public void Init(EndlessScroll 丞丝七世丈七丘世丙) { }"sv, ""sv, 22, -1},
+    {"EndlessScrollBar"sv, "method"sv, "Init"sv, "public void Init(EndlessScrollDynamic 丗丛东一丆下丗丟丙) { }"sv, ""sv, 24, -1},
     {"EndlessScrollBar"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 26, -1},
-    {"EndlessScrollBar"sv, "method"sv, "丟丙东业世一上丆与"sv, "private Vector3 丟丙东业世一上丆与() { }"sv, ""sv, 28, -1},
+    {"EndlessScrollBar"sv, "method"sv, "丗丗丈下丗万丆丁丄"sv, "private Vector3 丗丗丈下丗万丆丁丄() { }"sv, ""sv, 28, -1},
 }};
 }

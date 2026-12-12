@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/ItemPropertiesViewCo
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ItemPropertiesViewComponent"sv, "internal sealed class ItemPropertiesViewComponent : ItemViewComponent"sv, ""sv, 3, -1},
     {"ItemPropertiesViewComponent"sv, "field"sv, "efficencyPropertyUI"sv, "private ItemPropertiesLayout efficencyPropertyUI; //Field offset: 0x98"sv, "[SerializeField]"sv, 6, 152},
-    {"ItemPropertiesViewComponent"sv, "field"sv, "propertiesToShow"sv, "public List<专丗上丘丈丑东丁丛> propertiesToShow; //Field offset: 0xA0"sv, ""sv, 7, 160},
+    {"ItemPropertiesViewComponent"sv, "field"sv, "propertiesToShow"sv, "public List<丌丐丙丝与丈丛丕七> propertiesToShow; //Field offset: 0xA0"sv, ""sv, 7, 160},
     {"ItemPropertiesViewComponent"sv, "method"sv, "ItemPropertiesViewComponent"sv, "public ItemPropertiesViewComponent() { }"sv, ""sv, 9, -1},
-    {"ItemPropertiesViewComponent"sv, "method"sv, "七丕一丄丑丁一东上"sv, "private List<丘专丅丕丁丁丌丆丒> 七丕一丄丑丁一东上() { }"sv, ""sv, 11, -1},
-    {"ItemPropertiesViewComponent"sv, "method"sv, "三丄丕丟丕三业丞丝"sv, "internal virtual void 三丄丕丟丕三业丞丝() { }"sv, ""sv, 13, -1},
+    {"ItemPropertiesViewComponent"sv, "method"sv, "三万丑丏三丂七丗丌"sv, "private List<丁丝且丞丅与一丗下> 三万丑丏三丂七丗丌() { }"sv, ""sv, 11, -1},
+    {"ItemPropertiesViewComponent"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 13, -1},
 }};
 }

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DevFillFortField.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "DevFillFortField"sv, "internal sealed class DevFillFortField : PGBehaviour"sv, ""sv, 3, -1},
-    {"DevFillFortField"sv, "enum"sv, "下东且丄下万且七与"sv, "internal enum 下东且丄下万且七与 : int"sv, "[Flags]"sv, 6, -1},
-    {"DevFillFortField.下东且丄下万且七与"sv, "enum_value"sv, "Default"sv, "Default = 1,"sv, ""sv, 8, -1},
-    {"DevFillFortField.下东且丄下万且七与"sv, "enum_value"sv, "Medium"sv, "Medium = 2,"sv, ""sv, 9, -1},
-    {"DevFillFortField.下东且丄下万且七与"sv, "enum_value"sv, "Strong"sv, "Strong = 4,"sv, ""sv, 10, -1},
-    {"DevFillFortField"sv, "field"sv, "fortType"sv, "public 下东且丄下万且七与 fortType; //Field offset: 0x50"sv, ""sv, 13, 80},
+    {"DevFillFortField"sv, "enum"sv, "万丏丌三丅丏丞且一"sv, "internal enum 万丏丌三丅丏丞且一 : int"sv, "[Flags]"sv, 6, -1},
+    {"DevFillFortField.万丏丌三丅丏丞且一"sv, "enum_value"sv, "Default"sv, "Default = 1,"sv, ""sv, 8, -1},
+    {"DevFillFortField.万丏丌三丅丏丞且一"sv, "enum_value"sv, "Medium"sv, "Medium = 2,"sv, ""sv, 9, -1},
+    {"DevFillFortField.万丏丌三丅丏丞且一"sv, "enum_value"sv, "Strong"sv, "Strong = 4,"sv, ""sv, 10, -1},
+    {"DevFillFortField"sv, "field"sv, "fortType"sv, "public 万丏丌三丅丏丞且一 fortType; //Field offset: 0x50"sv, ""sv, 13, 80},
     {"DevFillFortField"sv, "method"sv, "DevFillFortField"sv, "public DevFillFortField() { }"sv, ""sv, 15, -1},
     {"DevFillFortField"sv, "method"sv, "U_FillFort"sv, "public void U_FillFort() { }"sv, ""sv, 17, -1},
 }};

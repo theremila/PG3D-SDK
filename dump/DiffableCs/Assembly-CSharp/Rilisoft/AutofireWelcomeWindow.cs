@@ -12,13 +12,13 @@ public class AutofireWelcomeWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 不丅丄万丁且七丘丆() { }
+		internal void 丄上丈且丟丒丑丅丝() { }
 
 	}
 
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x1A0
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0
 
-	internal static bool 丙丑丈丛丑万丗丈专
+	internal static bool 下丕七东七丞丒丑丌
 	{
 		internal get { } //Length: 3
 	}
@@ -39,6 +39,6 @@ public class AutofireWelcomeWindow : BannerWindow
 
 	public virtual void Show() { }
 
-	internal static bool 丞丈不丐丐丈丄上且() { }
+	internal static bool 专丁且丆丑下业丏专() { }
 
 }

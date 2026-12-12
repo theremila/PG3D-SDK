@@ -3,7 +3,7 @@
 public class WeaponReloadDamageRocketEffect : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 丁万丌丁丑丆万业丆 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆下丙业专万丛丂丙 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class WeaponReloadDamageRocketEffect : WeaponReloadEffect
 		}
 
 		[DebuggerHidden]
-		public 丁万丌丁丑丆万业丆(int <>1__state) { }
+		public 丆下丙业专万丛丂丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,13 +53,13 @@ public class WeaponReloadDamageRocketEffect : WeaponReloadEffect
 	private float damageRadius; //Field offset: 0x3C
 	[SerializeField]
 	private float damageMultiplier; //Field offset: 0x40
-	private Coroutine 丞丞与一丗世万专丈; //Field offset: 0x48
+	private Coroutine 丈东业世丁丅丅丅丙; //Field offset: 0x48
 
 	public WeaponReloadDamageRocketEffect() { }
 
-	[IteratorStateMachine(typeof(丁万丌丁丑丆万业丆))]
-	private IEnumerable 七丌三丆万一丝东丕() { }
+	internal virtual void 一丞三丞丘丅丆丐丂() { }
 
-	internal virtual void 丏万丛丄丗丄与专上() { }
+	[IteratorStateMachine(typeof(丆下丙业专万丛丂丙))]
+	private IEnumerable 丟且丕业与丁丕七丅() { }
 
 }

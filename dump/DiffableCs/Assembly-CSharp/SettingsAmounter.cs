@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal sealed class SettingsAmounter : PGBehaviour, 与丒丝三丕下丕丏与
+internal sealed class SettingsAmounter : PGBehaviour, 丅丘万万丂丗丟丞且
 {
 	[CompilerGenerated]
-	private sealed class 丌丁万丑三丑世丏专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东七丗丐丒丗万丒业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -27,7 +27,7 @@ internal sealed class SettingsAmounter : PGBehaviour, 与丒丝三丕下丕丏�
 		}
 
 		[DebuggerHidden]
-		public 丌丁万丑三丑世丏专(int <>1__state) { }
+		public 东七丗丐丒丗万丒业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,11 +55,11 @@ internal sealed class SettingsAmounter : PGBehaviour, 与丒丝三丕下丕丏�
 	private int _value; //Field offset: 0x60
 	[SerializeField]
 	private int defaultValue; //Field offset: 0x64
-	private IEnumerator 七上不业丄三丛丗丆; //Field offset: 0x68
+	private IEnumerator 丟丙丏一三东丙专一; //Field offset: 0x68
 
 	public SettingsAmounter() { }
 
-	public void AddToValue(int 一丞下三丏丅下丑丘) { }
+	public void AddToValue(int 丁丌不上丏丆东万东) { }
 
 	public void CheckValue() { }
 
@@ -67,13 +67,13 @@ internal sealed class SettingsAmounter : PGBehaviour, 与丒丝三丕下丕丏�
 
 	public override bool IsDefault() { }
 
-	public override void Set(object 丌东丐丄丄世下世万) { }
+	public override void Set(object 丈业丑丏丟丝丞世丕) { }
 
 	public override void SetDefault() { }
 
-	public override void SetReadonly(bool 丈丞丗丞丞丂世丆丒) { }
+	public override void SetReadonly(bool 丛丟丆丅丆丞丟丗丁) { }
 
-	public void SetValue(int 一丞下三丏丅下丑丘) { }
+	public void SetValue(int 丁丌不上丏丆东万东) { }
 
 	private void Start() { }
 
@@ -87,11 +87,11 @@ internal sealed class SettingsAmounter : PGBehaviour, 与丒丝三丕下丕丏�
 
 	public int Value() { }
 
-	private void 丁业丘不万丘丁东与() { }
+	private void 丄东丑丙丙丆丂下丅(int 丐丅丙丗与业丌上丅) { }
 
-	[IteratorStateMachine(typeof(丌丁万丑三丑世丏专))]
-	private IEnumerator 丌丒业丛上丄七丒不(int 丟丑东不丟万丒三下) { }
+	private void 丈丟万丝丑丗上业丗() { }
 
-	private void 丘万下丈丆丙丒丂丗(int 丟丑东不丟万丒三下) { }
+	[IteratorStateMachine(typeof(东七丗丐丒丗万丒业))]
+	private IEnumerator 不且丝丐丐上三丙丗(int 丐丅丙丗与业丌上丅) { }
 
 }

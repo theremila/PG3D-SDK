@@ -7,24 +7,24 @@ public class ClanTestMatchBanner : MonoBehaviour
 	public ButtonHandler cancelBtn; //Field offset: 0x30
 	public ButtonHandler squadBtn; //Field offset: 0x38
 	public ButtonHandler backgroundBtn; //Field offset: 0x40
-	private Action 丄丅丙下丕世世丒且; //Field offset: 0x48
-	private IDisposable 世丅丘丁丗三丗丄丗; //Field offset: 0x50
+	private Action 丈上丆丛丑与丁丄丑; //Field offset: 0x48
+	private IDisposable 专上业且专丐专一丄; //Field offset: 0x50
 
 	public ClanTestMatchBanner() { }
 
 	private void Awake() { }
 
-	private void 丁丈丕专丏且丞东丆(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	internal void 丁丄丟丅世丂丄七丛(bool 丌丛丈七丅丛世一七, Action 下丈丗丄三丞丅丁丂) { }
 
-	internal void 不丅三丘一不丏丏不(bool 丁丙丙专三不上丙万, Action 丌丑万七丙业丘不东) { }
+	private void 丁丌丙丅丐丞丑丐丄() { }
 
-	internal void 不丝丁万上丌丘丅不() { }
+	private void 丂丆三上下丁不东丒(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
-	private void 丐丆丟丐上丄七专丄() { }
+	internal void 上世七不丏丆丝丑丒() { }
+
+	private void 丒业丑万世丛丗丐丑(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
 
 	[CompilerGenerated]
-	private void 丗丝丆丟丄与丏下与() { }
-
-	private void 东丟东丑丟丆与专丒(object 丂且一丙丅丄丆丕下, EventArgs 三丆专丒丆丙丗丕上) { }
+	private void 丟不一丞且且丑丗万() { }
 
 }

@@ -3,7 +3,7 @@
 public class TouchPadInJoystick : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不东丁丆丄上丝专万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丑一丈丅业下丞丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class TouchPadInJoystick : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不东丁丆丄上丝专万(int <>1__state) { }
+		public 丅丑一丈丅业下丞丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,49 +41,49 @@ public class TouchPadInJoystick : MonoBehaviour
 
 	}
 
-	private bool 业丄业一丕丕与丒丂; //Field offset: 0x20
-	private bool 且万丆一专丟丄丞丁; //Field offset: 0x21
-	private List<GadgetCategory> 丂丛上丁三七丄且丑; //Field offset: 0x28
+	private bool 丏丘丈丌丏万丌业丛; //Field offset: 0x20
+	private bool 世丞下三一丙丗丞丆; //Field offset: 0x21
+	private List<GadgetCategory> 丛丁丆业丈丏不丟万; //Field offset: 0x28
 	public LeftFireTouchButton fireTouch; //Field offset: 0x30
 	public VehicleSpawnTouchButton vehicleSpawnTouch; //Field offset: 0x38
-	private bool 与丟丄丒丌丞丝丏丏; //Field offset: 0x40
+	private bool 丂丏丙丄丈七丝丅丞; //Field offset: 0x40
 	public GameObject joystickSprite; //Field offset: 0x48
 	public Transform jumpSprite; //Field offset: 0x50
 	public VehiclePedalTouchButton leftPedalVehicle; //Field offset: 0x58
-	private bool 世丅丅丟万丒丑丟丐; //Field offset: 0x60
-	private bool 丑丕丅丐丗丄丆丏丌; //Field offset: 0x61
+	private bool 丒上丐丌且丑丈丌丈; //Field offset: 0x60
+	private bool 丐业丂丏不万丙东三; //Field offset: 0x61
 	public VehiclePedalTouchButton rightPedalVehicle; //Field offset: 0x68
 	public GadgetTouchButton additionalGadgetButton; //Field offset: 0x70
-	private Rect 丕丐丗丑丑一丒丝丗; //Field offset: 0x78
+	private Rect 丈三丅业且下业三丐; //Field offset: 0x78
 	public List<TouchButton> listTouchButtons; //Field offset: 0x88
 	[CompilerGenerated]
-	private bool <不丌丌丄东三丙上丝>k__BackingField; //Field offset: 0x90
-	private List<TouchButton> 专丗丛丙专三丂丂丌; //Field offset: 0x98
+	private bool <丂丕世不丗丒东丏丈>k__BackingField; //Field offset: 0x90
+	private List<TouchButton> 上与丟下丌丁七丒与; //Field offset: 0x98
 	[SerializeField]
 	private Transform _uiRoot; //Field offset: 0xA0
 	[SerializeField]
 	private UIPanel _uiPanel; //Field offset: 0xA8
 	[SerializeField]
 	private BoxCollider _collider; //Field offset: 0xB0
-	private UIAnchor 丞丁业丐一下丒且丑; //Field offset: 0xB8
-	private bool 丄丆东丟丏不且丘万; //Field offset: 0xC0
+	private UIAnchor 丘万上上丆丒丏万一; //Field offset: 0xB8
+	private bool 丒上世上世三丏丈丕; //Field offset: 0xC0
 
-	internal bool 七丝丛丞与丅与万丅
+	internal bool 下万丂丑一上下丄与
 	{
 		internal get { } //Length: 175
 	}
 
-	private Player_move_c 万丗不丟丛丙业丒丟
-	{
-		private get { } //Length: 96
-	}
-
-	internal bool 丐三丐一丕丛丙丂下
+	internal bool 丐世丈不丘丙且丒丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
+	}
+
+	private Player_move_c 世丘专丅丝丙丘丘丛
+	{
+		private get { } //Length: 96
 	}
 
 	public TouchPadInJoystick() { }
@@ -98,45 +98,45 @@ public class TouchPadInJoystick : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 丆世丆丒不丟丝不丌) { }
+	private void OnPress(bool 丘东丌丌丌万丕丗丝) { }
 
 	private void OnPressure(float pressure) { }
 
-	public void SetJoystickActive(bool 下丛万丄丈一丗丘丕) { }
+	public void SetJoystickActive(bool 一丕丝且丌业丕不业) { }
 
 	private void Update() { }
 
 	public void UpdateButtonsPosition() { }
 
-	internal void 丅世丞七丗丝丌世丒() { }
+	private Player_move_c 丁丄下丁东丟与三丆() { }
 
-	internal void 下丛东东与丞且一丟(bool 丂丘丆丞业丟丈下丄 = false) { }
+	private void 丂丞专丑丙丄万一丞() { }
 
-	[IteratorStateMachine(typeof(不东丁丆丄上丝专万))]
-	private IEnumerator 与丄万丅东世七丘丌() { }
+	private bool 丅丐丘丕丑丄丏万丒(float 丞丐东丙丟丞丙丆不, float 业丆丗专丅丕下丙丑, float 丑丅丕三上丘东三丄) { }
 
-	internal bool 丏丕上丁且东丑一不(bool 丆世丆丒不丟丝不丌) { }
-
-	[CompilerGenerated]
-	internal bool 丐业丘七专丙丑丆下() { }
+	private void 不下不丅三丒万三丁() { }
 
 	[CompilerGenerated]
-	private void 丐东丈丁东丒业丟上(bool 丞丟丟上七丗不下丐) { }
+	internal bool 不丌丅业丄丆上一丁() { }
 
-	internal bool 丒东丛丁三丂丌业与() { }
+	internal bool 与丟丅七丅丁丂丏下() { }
 
-	private Player_move_c 专万不与丒七丛丝丅() { }
+	internal TouchButton 丏丑与东丆丝七丈丞(bool 丘东丌丌丌万丕丗丝) { }
 
-	private void 且丁丌丑丂万丙三丏() { }
+	[CompilerGenerated]
+	private void 丏丛且丈不东专上丛(bool 丞丟丙丅下万丒丙七) { }
 
-	private bool 世一丄丟与丁丏下不(float 丝丌三七丘丄丈丐专, float 且丑丗丟丗丅丏丝丂, float 丆专业丁不丛丕世丈) { }
+	internal bool 专丂不丏上丌东丝丞(bool 丘东丌丌丌万丕丗丝) { }
 
-	private bool 业不丛上丛丂丏丈丙() { }
+	internal void 丗丝不业丏丕七与专(bool 专丘丄丘丑不一一且 = false) { }
 
-	internal TouchButton 业丏世丒专丛丌上上(bool 丆世丆丒不丟丝不丌) { }
+	internal void 业丑丞丑一不丌世专() { }
 
-	private void 丝丈丗丟丈丘丕世丟() { }
+	private bool 丛丘丒丅丒丂世不丞() { }
 
-	private void 丟丕丆丑与专七丌丝(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	[IteratorStateMachine(typeof(丅丑一丈丅业下丞丁))]
+	private IEnumerator 丛丝丕丟丕丈不丌三() { }
+
+	private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
 }

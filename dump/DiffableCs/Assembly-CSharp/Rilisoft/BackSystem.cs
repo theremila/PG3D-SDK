@@ -2,60 +2,60 @@ namespace Rilisoft;
 
 internal sealed class BackSystem : MonoBehaviour
 {
-	public sealed class 一丁丁与东丗丙东丂 : IDisposable
+	public sealed class 世丑丕丂世丌丙丗丁 : IDisposable
 	{
-		internal static Action<String> 丆丆丑丄丆业丆丆东; //Field offset: 0x0
-		private Action 三丐东丙丛丐丙万且; //Field offset: 0x10
-		private LinkedListNode<一丁丁与东丗丙东丂> 丌丛三丒丑丙业丕丌; //Field offset: 0x18
+		internal static Action<String> 不世丁丙丗丞丁丅丙; //Field offset: 0x0
+		private Action 上丂下丈上丂丗丞与; //Field offset: 0x10
+		private LinkedListNode<世丑丕丂世丌丙丗丁> 丈丗东丂丝丏东丘东; //Field offset: 0x18
 		[CompilerGenerated]
-		private readonly string <与丌丄专东业上丐丑>k__BackingField; //Field offset: 0x20
+		private readonly string <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x20
 
-		public string 与丐七与下丞丘丘丐
+		public bool 丘丌三丒丘一丞丝上
+		{
+			 get { } //Length: 9
+		}
+
+		public string 东三丕东丟万世专丆
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
 		}
 
-		public bool 丛万下丝丄丛丈丑丐
-		{
-			 get { } //Length: 9
-		}
-
-		internal 一丁丁与东丗丙东丂(Action 丑一丁丒丈丂丕丛丘, string 丁与丆丞且丄七下与, LinkedList<一丁丁与东丗丙东丂> 且不世丌丄丘丁丄丈) { }
+		internal 世丑丕丂世丌丙丗丁(Action 东七下丆且丗东丏丞, string 丁丝七丟丅丑丁丛丌, LinkedList<世丑丕丂世丌丙丗丁> 丞世丟丐丄丆一不丞) { }
 
 		public override void Dispose() { }
 
-		public void 万上下丄丏万丆上业() { }
+		public void 丈丑丆丛丘丅一丄丏() { }
 
-		public bool 丐丑丗业丏丌七丆丛() { }
+		public bool 丏不丝丌丅丈与丕万() { }
 
 		[CompilerGenerated]
-		public string 丙上丞丕世丆三丟与() { }
+		public string 业丝下三丝万丐丈万() { }
 
 	}
 
-	private static readonly 世丟七丐丕上专万丘<BackSystem> 丝丞丛丆东丐且丌丌; //Field offset: 0x0
-	internal static Action<String> 丆丆丑丄丆业丆丆东; //Field offset: 0x8
-	private readonly LinkedList<一丁丁与东丗丙东丂> 与丐丗丞下丗丐丄丕; //Field offset: 0x20
+	private static readonly 丅专丈万七丝下东专<BackSystem> 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	internal static Action<String> 不世丁丙丗丞丁丅丙; //Field offset: 0x8
+	private readonly LinkedList<世丑丕丂世丌丙丗丁> 丗丟丑业丅七丑不丒; //Field offset: 0x20
 
-	internal static bool 万与丘丆丌丆不下丆
-	{
-		internal get { } //Length: 3
-	}
-
-	internal static BackSystem 丒丘丆丒丟丕万东东
-	{
-		internal get { } //Length: 111
-	}
-
-	private static bool 丕丄丌丟丘丙丞上丂
+	private static bool 丄世丒不与丆丂三一
 	{
 		private get { } //Length: 3
 	}
 
-	internal 一丁丁与东丗丙东丂 丝丙上丏与业世丁且
+	internal static bool 丈丁丂丟丝下丂丑丂
+	{
+		internal get { } //Length: 3
+	}
+
+	internal 世丑丕丂世丌丙丗丁 丌世与丏丛丄丕业丁
 	{
 		internal get { } //Length: 96
+	}
+
+	internal static BackSystem 丑一三丏不丞上丅万
+	{
+		internal get { } //Length: 111
 	}
 
 	private static BackSystem() { }
@@ -66,32 +66,32 @@ internal sealed class BackSystem : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public IDisposable Register(Action 丑一丁丒丈丂丕丛丘, string 丁与丆丞且丄七下与) { }
+	public IDisposable Register(Action 东七下丆且丗东丏丞, string 丁丝七丟丅丑丁丛丌) { }
 
 	public virtual string ToString() { }
 
-	internal bool 一丗且丟丗且丁丌丕(一丁丁与东丗丙东丂 丕三丗丑一丁丟丒不) { }
+	private static BackSystem 丂东丏东丆与丞丞丟() { }
 
-	private static BackSystem 丄万丆下东丛丛不丘() { }
+	internal bool 丂丝业丁丝丞丌上丗(世丑丕丂世丌丙丗丁 三丞业丗丟且万东丒) { }
 
-	private void 丅东丒业一且上丗丏() { }
+	private void 七丂丑丕东且七丈丘() { }
 
-	internal static bool 万世丕丗丛丏丈七业() { }
+	internal 世丑丕丂世丌丙丗丁 三且丒世丕丙且丁一() { }
 
-	internal 一丁丁与东丗丙东丂 不丅丏丟丏丞丅丈业() { }
+	internal static bool 上七丅丌丁丐丑丛业() { }
 
-	private static bool 不丌世丘丂丅丕丙专() { }
+	private static bool 下世丝丘与丞丁丐丄() { }
 
-	private object 丏业业专丁丗且丈一() { }
+	internal static BackSystem 丌丗丆丌不丑丝世下() { }
 
-	internal static BackSystem 丑下与丕一丈丅丁丛() { }
+	private object 丒丟下丌丕三丈丈业() { }
 
-	private static bool 丑丘且丘丁万丈丛与() { }
+	private void 专丂万丞业丙丄丝世() { }
 
-	private void 丑丛不业丈丟下丂丟() { }
+	private static bool 业丆丆业丝丝丈丛丒() { }
 
-	internal void 丒丑丑丌丑丘丄丒丗() { }
+	internal void 丛丏丗丄丙上丁三丄() { }
 
-	private void 丟丕丆丑与专七丌丝(七丐世下丑丆丁丛丕 丗丏且上七丑丂丒专, 丗万丘丝丈丕七一一 不丌丕三丛丘万丙丐) { }
+	private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
 
 }

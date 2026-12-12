@@ -9,19 +9,19 @@ internal class ItemLootBoxView : PGBehaviour
 	[SerializeField]
 	private LootBoxDropInfoView lootBoxDropInfoView; //Field offset: 0x60
 	[CompilerGenerated]
-	private 丐上万世丆丕丌上且 <一丅丞丁丟丆且丅丏>k__BackingField; //Field offset: 0x68
+	private 与与丂丝丝下丌丅上 <万丏世丞丄万丅丄专>k__BackingField; //Field offset: 0x68
 
-	internal 丆东丛万七一丗与七 丁丏丙丑万丌丑三七
+	internal 丟七世丄一世一丘上 七丆丅东丟丅丛丈丒
 	{
 		internal get { } //Length: 15
 	}
 
-	internal 丂七丙丟丛东丄丑丑 丘丗丏世丞丘丙万世
+	internal 上丕丂业丈丐七丆上 丗业三丂丑丗丏一丂
 	{
 		internal get { } //Length: 66
 	}
 
-	internal 丐上万世丆丕丌上且 丙丒业一丅丄下丟丐
+	internal 与与丂丝丝下丌丅上 丟且不丗一丈三丑丏
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -41,30 +41,30 @@ internal class ItemLootBoxView : PGBehaviour
 
 	public override void U_OpenChestUI() { }
 
-	protected override void 丁丙一丄丙一丟万三() { }
+	[CompilerGenerated]
+	private void 一丗丕上不七三丆丏(与与丂丝丝下丌丅上 丞丟丙丅下万丒丙七) { }
+
+	protected override void 丄丕丁丑丁不世丑丟() { }
+
+	internal 丟七世丄一世一丘上 丅上且丏一万丗东专() { }
+
+	internal override void 下与丄丟丛丈七丗上() { }
+
+	internal override void 与丑丘且丟丅三七丗(上丕丂业丈丐七丆上 丏丘三丟上与丈与丁) { }
+
+	protected override void 丐万丅下下丗丒世丝() { }
+
+	internal 上丕丂业丈丐七丆上 丐丝万丟丙丅丁丅万() { }
+
+	internal override void 丒丁万丄与丕一专丆() { }
+
+	internal override void 世丅专与且万丌丗七(与与丂丝丝下丌丅上 下丏丕专丕丞世与丄) { }
+
+	internal override void 世丅专与且万丌丗七(丟七世丄一世一丘上 丛不丒专丄万丄专丑) { }
+
+	internal override void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
 
 	[CompilerGenerated]
-	private void 丅丝丞一万丛上丘丁(丐上万世丆丕丌上且 丞丟丟上七丗不下丐) { }
-
-	internal override void 丈一丂丕丗丗丟不丟() { }
-
-	internal override void 三丄丕丟丕三业丞丝() { }
-
-	internal 丆东丛万七一丗与七 三万丂丆与丘上丈一() { }
-
-	internal override void 专丌丞东丅丏不上丄(丂七丙丟丛东丄丑丑 下不丌三下丐丐丟丌) { }
-
-	internal override void 丙一丈丞上万丑业丝(丆东丛万七一丗与七 万丟世丌丅丝一丐万) { }
-
-	internal override void 丙一丈丞上万丑业丝(丂七丙丟丛东丄丑丑 丗丞丟业丑丗上丞丛) { }
-
-	internal override void 丙一丈丞上万丑业丝(丐上万世丆丕丌上且 上专丘丙丐一丂丒丗) { }
-
-	protected override void 东与丌丘丗丙丁丙丈() { }
-
-	[CompilerGenerated]
-	internal 丐上万世丆丕丌上且 丞丆丂丏丞一丈专专() { }
-
-	internal 丂七丙丟丛东丄丑丑 丞上丝专丂专且丒丝() { }
+	internal 与与丂丝丝下丌丅上 丛丑丕七丌万且丏丞() { }
 
 }

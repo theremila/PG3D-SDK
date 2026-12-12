@@ -12,12 +12,12 @@ internal sealed class LootBoxRewardsView_Roulette : LootBoxRewardsView
 
 		public <>c() { }
 
-		internal void 丂且丛东丅与与三丆(UIRect x) { }
+		internal void 丞丝业丝且三丟下不(UIRect x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑东丏丘丞丂丟丒丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄三七专丆丌东丅专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -38,7 +38,7 @@ internal sealed class LootBoxRewardsView_Roulette : LootBoxRewardsView
 		}
 
 		[DebuggerHidden]
-		public 丑东丏丘丞丂丟丒丏(int <>1__state) { }
+		public 丄三七专丆丌东丅专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -57,24 +57,24 @@ internal sealed class LootBoxRewardsView_Roulette : LootBoxRewardsView
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘丈不不丝丞且三丌
+	private sealed class 丄丑丆业东丗七万丑
 	{
-		public 上万业丂丑丒下业丁 reward; //Field offset: 0x10
+		public 专丗三丛丗不丟且专 reward; //Field offset: 0x10
 
-		public 丘丈不不丝丞且三丌() { }
+		public 丄丑丆业东丗七万丑() { }
 
-		internal bool 丌丆世业丆丂丁丐世(LootBoxRewardView x) { }
+		internal bool 丁丗丄丟丗七丟且丂(LootBoxRewardView x) { }
 
-		internal bool 世丛丑不丞丏丄专丄(LootBoxRewardView x) { }
+		internal bool 丕与丒世不业且丐业(LootBoxRewardView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 东丌下一一丒丙丕丝; //Field offset: 0x118
+	private Action 丕丏东丁丆专东丛且; //Field offset: 0x118
 	[CompilerGenerated]
-	private Action 丕丘下上万丝东丞上; //Field offset: 0x120
+	private Action 与下一世丟丑丑丑七; //Field offset: 0x120
 	[CompilerGenerated]
-	private Action<上万业丂丑丒下业丁> 丆业丆东丞丐三丂丞; //Field offset: 0x128
+	private Action<专丗三丛丗不丟且专> 丐丘七与丟丌丏丑不; //Field offset: 0x128
 	[SerializeField]
 	private AudioClip onSelectItemClip; //Field offset: 0x130
 	[SerializeField]
@@ -116,15 +116,23 @@ internal sealed class LootBoxRewardsView_Roulette : LootBoxRewardsView
 	public int countForMiltipyer; //Field offset: 0x1B4
 	public float deltaMiltipyer; //Field offset: 0x1B8
 	public float maxFinalStepTime; //Field offset: 0x1BC
-	private List<KeyValuePair`2<LootBoxRewardView, 上万业丂丑丒下业丁>> 下丁专丞丂丒丙丄丈; //Field offset: 0x1C0
-	private float 万丕丁丏丁丛东丁丈; //Field offset: 0x1C8
-	private float 下专世丌丝上丒丑丞; //Field offset: 0x1CC
-	private KeyValuePair<LootBoxRewardView, 上万业丂丑丒下业丁> 下丑丞丛丛丏世丐丆; //Field offset: 0x1D0
-	private Nullable<Vector3> 丏三丑七世丑丏上世; //Field offset: 0x1E0
-	private Nullable<Vector3> 专丂丕丟丅丅丘专丗; //Field offset: 0x1F0
-	private float 丙且东丆丌丐丁丄三; //Field offset: 0x200
+	private List<KeyValuePair`2<LootBoxRewardView, 专丗三丛丗不丟且专>> 丒不丒丑一丆上丟丝; //Field offset: 0x1C0
+	private float 且丝万丏世丗丏三丝; //Field offset: 0x1C8
+	private float 下丐丝业丏与上丄丈; //Field offset: 0x1CC
+	private KeyValuePair<LootBoxRewardView, 专丗三丛丗不丟且专> 上世业且丁丝且丆丘; //Field offset: 0x1D0
+	private Nullable<Vector3> 丁与上丟丈丗东丅万; //Field offset: 0x1E0
+	private Nullable<Vector3> 丙与丈丅丞三上丄业; //Field offset: 0x1F0
+	private float 万一三丕丝丛东丝丘; //Field offset: 0x200
 
-	internal event Action<上万业丂丑丒下业丁> 丆业丆东丞丐三丂丞
+	internal event Action 与下一世丟丑丑丑七
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 162
+		[CompilerGenerated]
+		internal remove { } //Length: 162
+	}
+
+	internal event Action<专丗三丛丗不丟且专> 丐丘七与丟丌丏丑不
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 186
@@ -132,7 +140,7 @@ internal sealed class LootBoxRewardsView_Roulette : LootBoxRewardsView
 		internal remove { } //Length: 186
 	}
 
-	internal event Action 丕丘下上万丝东丞上
+	internal event Action 丕丏东丁丆专东丛且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -140,27 +148,19 @@ internal sealed class LootBoxRewardsView_Roulette : LootBoxRewardsView
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 东丌下一一丒丙丕丝
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 162
-		[CompilerGenerated]
-		internal remove { } //Length: 162
-	}
-
-	internal float 丂且丕丝业且丏丆七
+	internal float 七丕丗丆丟世不丂丞
 	{
 		internal get { } //Length: 112
 	}
 
-	internal 丂七丙丟丛东丄丑丑 七且丞丕三丘丟专丏
+	internal float 下丕丑不丐上丂丝丗
+	{
+		internal get { } //Length: 112
+	}
+
+	internal 上丕丂业丈丐七丆上 丕万丌丌丏丞丕丞丌
 	{
 		internal get { } //Length: 210
-	}
-
-	internal float 丞业东上丙丒业丞且
-	{
-		internal get { } //Length: 112
 	}
 
 	public LootBoxRewardsView_Roulette() { }
@@ -173,62 +173,62 @@ internal sealed class LootBoxRewardsView_Roulette : LootBoxRewardsView
 
 	public void SetFinalTargetPosition() { }
 
-	private void 丁丄丘专丄丒七世丁() { }
+	private void 一丄丏不丑东丞丗丐() { }
 
 	[CompilerGenerated]
-	private void 丂丛不丘世业万一世() { }
+	internal void 万丄一业丟丙丆专丄(Action<专丗三丛丗不丟且专> 丞丟丙丅下万丒丙七) { }
+
+	private void 丈丂七七丂与丅与不() { }
+
+	private void 下丐丒且丈丅不丟丄() { }
+
+	private void 丌不且丆世丕丐上一(Nullable<KeyValuePair`2<LootBoxRewardView, 专丗三丛丗不丟且专>> 与丟丒下上世丒丗上) { }
 
 	[CompilerGenerated]
-	internal void 丄世丒丈丈世与与专(Action 丞丟丟上七丗不下丐) { }
+	internal void 丌丏上丄不三丘下丙(Action 丞丟丙丅下万丒丙七) { }
 
-	private float 丅丂万丁业业上丟丗(LootBoxRewardView 下丑丞丛丛丏世丐丆) { }
+	internal float 与万丛万下丕丄丝且() { }
 
-	[IteratorStateMachine(typeof(丑东丏丘丞丂丟丒丏))]
-	protected virtual IEnumerator 丅丕万丂丅专丂丐丈() { }
+	internal 上丕丂业丈丐七丆上 丏丘丗世一不业不丄() { }
 
-	private void 丆丁东丘丙三丞丌丞() { }
+	private void 丏丙丞三丆丅业丗上() { }
 
-	internal 丂七丙丟丛东丄丑丑 丈世上与丅世且一丘() { }
+	private float 丒世丁丁专丌业丄世(LootBoxRewardView 上世业且丁丝且丆丘) { }
 
-	internal float 下万下丘东丆丌丑丒() { }
+	protected virtual void 专七业七丐专世丅丄() { }
 
-	[CompilerGenerated]
-	internal void 下上丝丟丗丙三丏不(Action 丞丟丟上七丗不下丐) { }
-
-	private void 不丑丈业丏丄丄世丙() { }
-
-	protected virtual void 不丞丈与丙七丌上一() { }
-
-	protected virtual void 丐丆丄万丅一丒丄业() { }
+	internal virtual void 专丞丁东与专不丄丏() { }
 
 	[CompilerGenerated]
-	internal void 丐与世丙丘东东丏下(Action 丞丟丟上七丗不下丐) { }
+	private void 且丛丑丗丟东丁世丄() { }
 
-	private void 丑丞丁丏丕丗丒丄下() { }
+	internal virtual void 世丅专与且万丌丗七(与与丂丝丝下丌丅上 下丏丕专丕丞世与丄) { }
 
-	[CompilerGenerated]
-	internal void 专丌上世专丕丛上丈(Action<上万业丂丑丒下业丁> 丞丟丟上七丗不下丐) { }
-
-	internal virtual void 专丛与丝七东丛不一() { }
-
-	internal float 专丞一万丛丅丈丐丌() { }
-
-	private float 丕丗丅丏下七丅丛丗() { }
-
-	internal virtual void 丙一丈丞上万丑业丝(丐上万世丆丕丌上且 上专丘丙丐一丂丒丗) { }
+	private void 世丛丐不丒丅丗不一() { }
 
 	[CompilerGenerated]
-	internal void 丙丄万丐丄专丁丌丅(Action<上万业丂丑丒下业丁> 丞丟丟上七丗不下丐) { }
+	internal void 丙丄丈丗丏丄且世三(Action<专丗三丛丗不丟且专> 丞丟丙丅下万丒丙七) { }
 
-	private void 丙上丑丟专一丝一丞() { }
+	protected virtual void 丙丗丗不丐且与且万() { }
 
-	private void 东下丘丑丘丄丈丐丄() { }
+	private void 业丕丛上上业且丌不() { }
+
+	private void 丛不业丑丒丛丈丛丟() { }
+
+	internal float 丛丙丕丑三七专不下() { }
 
 	[CompilerGenerated]
-	internal void 东丗丙东丒丘丛丕丄(Action 丞丟丟上七丗不下丐) { }
+	internal void 丝丒不丆丙与丘丝三(Action 丞丟丙丅下万丒丙七) { }
 
-	private void 丞丗丐丟丞万东丑三(Nullable<KeyValuePair`2<LootBoxRewardView, 上万业丂丑丒下业丁>> 丐丄丗丑丗丁丆万丁) { }
+	private float 丝丞世三下丗丏丟丆() { }
 
-	private void 丞丟世七丂丆东丁专() { }
+	[CompilerGenerated]
+	internal void 丞专丐丅丈丈丅万丈(Action 丞丟丙丅下万丒丙七) { }
+
+	[CompilerGenerated]
+	internal void 丟丁丄丘丕丟业丐丞(Action 丞丟丙丅下万丒丙七) { }
+
+	[IteratorStateMachine(typeof(丄三七专丆丌东丅专))]
+	protected virtual IEnumerator 丟七万丄丏丈丘丗丛() { }
 
 }

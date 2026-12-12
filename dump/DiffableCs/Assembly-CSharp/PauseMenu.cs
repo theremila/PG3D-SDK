@@ -2,10 +2,10 @@
 
 public class PauseMenu : MonoBehaviour
 {
-	private Toggle 三丞与丌丏七不丂丕; //Field offset: 0x20
-	private float 一专丝丝业丗丌丒丒; //Field offset: 0x28
-	private float 与且丗丗且三一丒丝; //Field offset: 0x2C
-	private bool 丟丆丈七上丘丌丝丆; //Field offset: 0x30
+	private Toggle 下一东丁丄丗丞一丂; //Field offset: 0x20
+	private float 丛世丁丄丕丛与丙丏; //Field offset: 0x28
+	private float 丑不丙世一不丈丙丆; //Field offset: 0x2C
+	private bool 丑丙万丝丐丝丙丝与; //Field offset: 0x30
 
 	public PauseMenu() { }
 
@@ -17,6 +17,6 @@ public class PauseMenu : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丌丕三丐丄三上丝丁() { }
+	private void 丘丌东不丝丟丆丏一() { }
 
 }

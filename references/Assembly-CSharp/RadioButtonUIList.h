@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "RadioButtonUIList"sv, "internal sealed class RadioButtonUIList : PGBehaviour"sv, ""sv, 3, -1},
     {"RadioButtonUIList"sv, "field"sv, "_pool"sv, "private MiniPoolMonoBehaviour _pool; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"RadioButtonUIList"sv, "field"sv, "_layout"sv, "private WidgetLayout _layout; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"RadioButtonUIList"sv, "field"sv, "专下与业业三丅七丈"sv, "private List<RadioButtonUI> 专下与业业三丅七丈; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"RadioButtonUIList"sv, "field"sv, "丑三丟丘丈丑且丟一"sv, "private List<RadioButtonUI> 丑三丟丘丈丑且丟一; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"RadioButtonUIList"sv, "method"sv, "RadioButtonUIList"sv, "public RadioButtonUIList() { }"sv, ""sv, 11, -1},
-    {"RadioButtonUIList"sv, "method"sv, "丆万七丁丆专丆丁丏"sv, "internal void 丆万七丁丆专丆丁丏(int 东丄上且丙丟东专丟, int 丈东且下专丁与一丑) { }"sv, ""sv, 13, -1},
-    {"RadioButtonUIList"sv, "method"sv, "不丗丌万丟万万丞丂"sv, "internal void 不丗丌万丟万万丞丂(int 东丄上且丙丟东专丟, int 丙与上上万业一丂丅) { }"sv, ""sv, 15, -1},
-    {"RadioButtonUIList"sv, "method"sv, "专丛与丝七东丛不一"sv, "internal void 专丛与丝七东丛不一() { }"sv, ""sv, 17, -1},
-    {"RadioButtonUIList"sv, "method"sv, "业丁丞上丅丕专三丄"sv, "internal void 业丁丞上丅丕专三丄(int 且丌丑丟丟一世不丙) { }"sv, ""sv, 19, -1},
+    {"RadioButtonUIList"sv, "method"sv, "一丄丝东丛丈丂丙丝"sv, "internal void 一丄丝东丛丈丂丙丝(int 与丘不丟丅丈丅丆一, int 丈三丟丘世且丐丂丑) { }"sv, ""sv, 13, -1},
+    {"RadioButtonUIList"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(int 丗丟世下不不丂丄丁) { }"sv, ""sv, 15, -1},
+    {"RadioButtonUIList"sv, "method"sv, "专丞丁东与专不丄丏"sv, "internal void 专丞丁东与专不丄丏() { }"sv, ""sv, 17, -1},
+    {"RadioButtonUIList"sv, "method"sv, "世丒东丏丟丛丏丂丗"sv, "internal void 世丒东丏丟丛丏丂丗(int 与丘不丟丅丈丅丆一, int 丟丟丟三丘丄丘丑上) { }"sv, ""sv, 19, -1},
 }};
 }

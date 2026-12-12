@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SorryWeaponAndArmorBanner.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "SorryWeaponAndArmorBanner"sv, "public class SorryWeaponAndArmorBanner : BannerWindow"sv, ""sv, 3, -1},
-    {"SorryWeaponAndArmorBanner"sv, "field"sv, "七不下丑丌七丒丆下"sv, "private 丁丕三丟业丟七专不 七不下丑丌七丒丆下; //Field offset: 0x1A0"sv, ""sv, 5, 416},
-    {"SorryWeaponAndArmorBanner"sv, "field"sv, "上东丕丈丞丅丅且丗"sv, "private 丁丕三丟业丟七专不 上东丕丈丞丅丅且丗; //Field offset: 0x1A8"sv, ""sv, 6, 424},
+    {"SorryWeaponAndArmorBanner"sv, "field"sv, "丆专丞丅不万下不丑"sv, "private 丑丑丗丂丝丗丕三专 丆专丞丅不万下不丑; //Field offset: 0x1A0"sv, ""sv, 5, 416},
+    {"SorryWeaponAndArmorBanner"sv, "field"sv, "丆下业三丅丘丌丌丌"sv, "private 丑丑丗丂丝丗丕三专 丆下业三丅丘丌丌丌; //Field offset: 0x1A8"sv, ""sv, 6, 424},
     {"SorryWeaponAndArmorBanner"sv, "field"sv, "gemsContainer"sv, "public UIWidget gemsContainer; //Field offset: 0x1B0"sv, ""sv, 7, 432},
     {"SorryWeaponAndArmorBanner"sv, "field"sv, "goldContainer"sv, "public UIWidget goldContainer; //Field offset: 0x1B8"sv, ""sv, 8, 440},
     {"SorryWeaponAndArmorBanner"sv, "field"sv, "labelGemsCompensations"sv, "public UILabel[] labelGemsCompensations; //Field offset: 0x1C0"sv, ""sv, 9, 448},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"SorryWeaponAndArmorBanner"sv, "method"sv, "SorryWeaponAndArmorBanner"sv, "public SorryWeaponAndArmorBanner() { }"sv, ""sv, 14, -1},
     {"SorryWeaponAndArmorBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 16, -1},
     {"SorryWeaponAndArmorBanner"sv, "method"sv, "SorryWeaponAndArmorExitClick"sv, "public void SorryWeaponAndArmorExitClick() { }"sv, ""sv, 18, -1},
-    {"SorryWeaponAndArmorBanner"sv, "method"sv, "三丐世丁上丛丕丛专"sv, "private void 三丐世丁上丛丕丛专() { }"sv, ""sv, 20, -1},
+    {"SorryWeaponAndArmorBanner"sv, "method"sv, "不丗丆丝丆丗丐世三"sv, "private void 不丗丆丝丆丗丐世三() { }"sv, ""sv, 20, -1},
 }};
 }

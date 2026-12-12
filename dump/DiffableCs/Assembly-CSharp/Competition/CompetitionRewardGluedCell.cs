@@ -17,22 +17,22 @@ internal sealed class CompetitionRewardGluedCell : PGBehaviour
 	private UISprite _rewardGradientOpaqueSprite; //Field offset: 0x78
 	[SerializeField]
 	private UISprite _rewardGradientTransparencySprite; //Field offset: 0x80
-	private List<InventoryItemView> 世丆丌丝丝丂万丆与; //Field offset: 0x88
-	private 上七丞丑丝丗丅不七 丆三万丟丛丄世丟丏; //Field offset: 0x90
+	private List<InventoryItemView> 上丝丙且七丙丘丅丑; //Field offset: 0x88
+	private 业丑不丐丁下不丙丛 上丗七丑丂业丟三丁; //Field offset: 0x90
 	public UIWidget widget; //Field offset: 0x98
 
 	public CompetitionRewardGluedCell() { }
 
 	private void OnDisable() { }
 
-	private void 丂丂丄丕万世丝上丅(int 三三三丛丒丂丙丟丒) { }
+	private void 一不丅丙不七丞专丂(int 下丁专七丏东不世世) { }
 
-	internal void 丙一丈丞上万丑业丝(上七丞丑丝丗丅不七 世丝一丏万丝丁丒丆) { }
+	private void 丄丞三三不七丂专丈(业丑不丐丁下不丙丛 不丗业丅丈丞三丙丟) { }
 
-	private void 丙丅且丌世丞业丘丏(List<丂七丙丟丛东丄丑丑> 丗丞丟业丑丗上丞丛) { }
+	private void 上不丛丌专一丐丄丙(int 丗丟世下不不丂丄丁, List<T> 下世丑丙丕丁丁丄三, T 丄业丑业丂丕下丈与, Transform 不丘丗世丛丗丈不丏) { }
 
-	private void 丝下丐丆丒一丁丐专(int 且丌丑丟丟一世不丙, List<T> 丄世万不上丌不丗丅, T 丐丗丟丌丌丘丐丅丄, Transform 三业丆丁丞下丒丌万) { }
+	internal void 世丅专与且万丌丗七(业丑不丐丁下不丙丛 不丗业丅丈丞三丙丟) { }
 
-	private void 丟三丘丁与丏丞丑专(上七丞丑丝丗丅不七 世丝一丏万丝丁丒丆) { }
+	private void 丟世丛世与丅一与丘(List<上丕丂业丈丐七丆上> 丗下一东丒丟丙七东) { }
 
 }

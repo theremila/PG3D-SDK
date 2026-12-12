@@ -3,8 +3,8 @@
 internal sealed class PathCreatorWindow : PGBehaviour
 {
 	public static PathCreatorWindow instance; //Field offset: 0x0
-	internal FirstPersonControlSharp 上丐丁丝丒丅丄丕丛; //Field offset: 0x50
-	private bool 丗丙丕丛业专丂一丂; //Field offset: 0x58
+	internal FirstPersonControlSharp 丆丂三丌且丅丞丌丄; //Field offset: 0x50
+	private bool 不世一一丄世丌三且; //Field offset: 0x58
 	[SerializeField]
 	internal UILabel statRecord; //Field offset: 0x60
 	[SerializeField]
@@ -22,8 +22,8 @@ internal sealed class PathCreatorWindow : PGBehaviour
 	[SerializeField]
 	[Space]
 	private GameObject closeButton; //Field offset: 0x98
-	private Collider 万业专下丌专丕丌东; //Field offset: 0xA0
-	private UIButton 一不七下丄业且丘七; //Field offset: 0xA8
+	private Collider 丙且丒三丛上世丈上; //Field offset: 0xA0
+	private UIButton 下与丛丅丙丕业三丛; //Field offset: 0xA8
 
 	public PathCreatorWindow() { }
 
@@ -39,7 +39,7 @@ internal sealed class PathCreatorWindow : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void SaveRecord(bool 一且丞丐丘三不丙下 = true) { }
+	public void SaveRecord(bool 专七丏丏与与丟丑世 = true) { }
 
 	public void StartBots() { }
 
@@ -55,8 +55,8 @@ internal sealed class PathCreatorWindow : PGBehaviour
 
 	private void Update() { }
 
-	private void 丈丌丝东专丐丅丗上() { }
+	private void 东不丐专丒万专丄丗() { }
 
-	private void 东不丞东丂不丄不丕() { }
+	private void 丝丞丄下丝且丞丙丒() { }
 
 }

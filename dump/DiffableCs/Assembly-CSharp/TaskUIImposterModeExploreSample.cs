@@ -3,7 +3,7 @@
 internal sealed class TaskUIImposterModeExploreSample : TaskUIImposterModeAbstract
 {
 	[CompilerGenerated]
-	private sealed class 上世上丗不丒丗丅丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丂丂上丙专丞丗丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal sealed class TaskUIImposterModeExploreSample : TaskUIImposterModeAbstra
 		}
 
 		[DebuggerHidden]
-		public 上世上丗不丒丗丅丘(int <>1__state) { }
+		public 世丂丂上丙专丞丗丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class TaskUIImposterModeExploreSample : TaskUIImposterModeAbstra
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丛丘万业业七丗丙世() { }
+		private void 丞且下七且丒三且专() { }
 
 	}
 
@@ -87,12 +87,12 @@ internal sealed class TaskUIImposterModeExploreSample : TaskUIImposterModeAbstra
 	private AudioClip fillerClip; //Field offset: 0x118
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0x120
-	private List<TaskUIImposterNumButton> 丁世上世丄下丑一三; //Field offset: 0x128
-	private int 东丕丞丗七下丂业与; //Field offset: 0x130
-	private long 丄不丈丝三下万丛三; //Field offset: 0x138
-	private bool 且专世丙七世丏丙丗; //Field offset: 0x140
-	private PlayerTaskImposterMode 一丆丝丕丌下世丅丈; //Field offset: 0x148
-	private Coroutine 下业丅丂与业丂东丆; //Field offset: 0x150
+	private List<TaskUIImposterNumButton> 七丕丌专丟上丝丈丈; //Field offset: 0x128
+	private int 丗丞丛丘丆专丗丈丅; //Field offset: 0x130
+	private long 丑丌与丆丌万丌七下; //Field offset: 0x138
+	private bool 丅丅世丞下且丏丌专; //Field offset: 0x140
+	private PlayerTaskImposterMode 与三丑丕万丒上不丄; //Field offset: 0x148
+	private Coroutine 丆丝万七丌业丛丏丈; //Field offset: 0x150
 
 	public TaskUIImposterModeExploreSample() { }
 
@@ -104,23 +104,23 @@ internal sealed class TaskUIImposterModeExploreSample : TaskUIImposterModeAbstra
 
 	public void U_StartExplore() { }
 
-	[IteratorStateMachine(typeof(上世上丗不丒丗丅丘))]
-	private IEnumerator 丁七业丁三业丏东丞() { }
+	protected virtual void 一丅世丏丛丆丌丈且() { }
 
-	private void 丅万三与不丝丏丒丄(TaskUIImposterNumButton 丌东丁一业业三万且) { }
+	private void 丂丛丆与一丄丂丘丂() { }
 
-	private void 丅丑丕丝丌丈丛丟专() { }
+	private bool 万丏一丕丌业丑丝上(Vector3 上丁丄东专丅丂丏下) { }
 
-	private void 丅东专万丐不业丘且() { }
+	private void 丈三丒丁丂丝丏业三() { }
 
-	private bool 丐丆丝丙上丁且丙且(Vector3 三三丟丝丕丝上丕专) { }
+	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
 
-	protected virtual void 丑万丙丈与丒丆丘七() { }
+	[IteratorStateMachine(typeof(世丂丂上丙专丞丗丞))]
+	private IEnumerator 丑丟丟丕一丈丛丁丟() { }
 
-	protected virtual void 丕丙七万丛业丑万万() { }
+	private void 专一丁七丑丑丞东丗() { }
 
-	private bool 世专与三丑丌与业世(TaskUIImposterNumButton 丌东丁一业业三万且) { }
+	private bool 世专万丌东丆丌丅丅(TaskUIImposterNumButton 上一与丁与与丗不下) { }
 
-	private void 丘丑丛世东上丐三上() { }
+	private void 丞东上丘专世丞丛丘(TaskUIImposterNumButton 上一与丁与与丗不下) { }
 
 }

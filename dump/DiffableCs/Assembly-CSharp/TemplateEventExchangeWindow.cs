@@ -12,29 +12,29 @@ internal sealed class TemplateEventExchangeWindow : PGBehaviour
 
 		public <>c() { }
 
-		internal void 世东丂且下丘专丝丌(GameObject x) { }
+		internal void 丅丞东丛专丆上丒且(GameObject x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丗丏丙业丅万丁丛
+	private sealed class 丌丙丌丌丄业丛丞丕
 	{
-		public 丁业不丑丌丂丑东丏 purchaseParams; //Field offset: 0x10
+		public 丆丈丐万丌三万丗丈 purchaseParams; //Field offset: 0x10
 
-		public 丅丗丏丙业丅万丁丛() { }
+		public 丌丙丌丌丄业丛丞丕() { }
 
-		internal bool 上丈且丟丙丙丘丗丆(七世丒丂不万上丅东 cell) { }
+		internal bool 专丅丝丅万丝丄上一(与丙丐丄丟万丏专东 cell) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丅东丕丟丈丁丘丒
+	private sealed class 丏下不与与丝丄丌万
 	{
-		public 丁业不丑丌丂丑东丏 purchaseParams; //Field offset: 0x10
+		public 丆丈丐万丌三万丗丈 purchaseParams; //Field offset: 0x10
 
-		public 下丅东丕丟丈丁丘丒() { }
+		public 丏下不与与丝丄丌万() { }
 
-		internal bool 丑与丛丏下一万丑丟(七世丒丂不万上丅东 cell) { }
+		internal bool 丙七丒下专业丕丕丝(与丙丐丄丟万丏专东 cell) { }
 
 	}
 
@@ -58,17 +58,17 @@ internal sealed class TemplateEventExchangeWindow : PGBehaviour
 	private Color canBuyColor; //Field offset: 0x90
 	[SerializeField]
 	private Color cantBuyColor; //Field offset: 0xA0
-	private int 三丛东丞丛丑丙丙丌; //Field offset: 0xB0
-	private 与丁丛丈不七一东世 丂丁一与丞丂丏丛不; //Field offset: 0xB8
+	private int 与丄丕东丆丘丌丛丝; //Field offset: 0xB0
+	private 丈丌三丏丂上丟东丒 业丆一丈丑与丄一丂; //Field offset: 0xB8
 
-	private 丁丕三丟业丟七专不 七三丆丂丈丆丐上丐
-	{
-		private get { } //Length: 140
-	}
-
-	private 丂七丙丟丛东丄丑丑 丅丑业东与丑丛丆三
+	private 上丕丂业丈丐七丆上 丌丐丙丒世丂七丁世
 	{
 		private get { } //Length: 81
+	}
+
+	private 丑丑丗丂丝丗丕三专 丟下七不三丂七丛丐
+	{
+		private get { } //Length: 140
 	}
 
 	public TemplateEventExchangeWindow() { }
@@ -81,7 +81,7 @@ internal sealed class TemplateEventExchangeWindow : PGBehaviour
 
 	public void OpenWindow() { }
 
-	public void SetTemplateEventProgressWheel(与丁丛丈不七一东世 三三丟丛业丆专业东) { }
+	public void SetTemplateEventProgressWheel(丈丌三丏丂上丟东丒 丑丞下丄与下东三丈) { }
 
 	public void U_BuySpins() { }
 
@@ -89,14 +89,14 @@ internal sealed class TemplateEventExchangeWindow : PGBehaviour
 
 	public void U_OnPlusPress() { }
 
-	private void 三丄丕丟丕三业丞丝() { }
+	private 上丕丂业丈丐七丆上 丅丅丂丁且且丟丈一() { }
 
-	private void 与上丁丂丏下丟一丅(丂七丙丟丛东丄丑丑 丄丅业丌丙丅上丏丆) { }
+	private void 不且下业丂丒丕万丝() { }
 
-	private void 丑丐七不东东丂专万() { }
+	private 丑丑丗丂丝丗丕三专 丐上丘丟丟万与丂丅() { }
 
-	private 丂七丙丟丛东丄丑丑 丒丌丗一丕东一丁万() { }
+	private void 丒丁万丄与丕一专丆() { }
 
-	private 丁丕三丟业丟七专不 丞丈丘丁与丛不丒与() { }
+	private void 丒与一丒与丆丛专丌(上丕丂业丈丐七丆上 丑与丝七业丈东七下) { }
 
 }

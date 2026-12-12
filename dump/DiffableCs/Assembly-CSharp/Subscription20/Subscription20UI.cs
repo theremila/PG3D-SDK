@@ -3,18 +3,18 @@ namespace Subscription20;
 internal sealed class Subscription20UI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丁上丕下丘丕丅七
+	private sealed class 丟丈丐七丈丁丈丛丅
 	{
-		public 丈丟丘丄万万丑上丅 promotionType; //Field offset: 0x10
+		public 丒且丂丄下丞丟丟丙 promotionType; //Field offset: 0x10
 
-		public 丒丁上丕下丘丕丅七() { }
+		public 丟丈丐七丈丁丈丛丅() { }
 
-		internal bool 丈丑丕丟丈丁与丂不(StorePromotionConfig config) { }
+		internal bool 丈丙七世丙丂丞丛丒(StorePromotionConfig config) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 专业专上万世丏丂丘; //Field offset: 0x50
+	private Action 丝世丑丝不丝且一丏; //Field offset: 0x50
 	[SerializeField]
 	private Transform loadedPromotionViewsHolder; //Field offset: 0x58
 	[SerializeField]
@@ -22,15 +22,15 @@ internal sealed class Subscription20UI : PGBehaviour
 	[SerializeField]
 	private MainStorePromotionInfoUI subscriptionInfo; //Field offset: 0x68
 	[CompilerGenerated]
-	private 丈丟丘丄万万丑上丅 <丄且丟专三业丄与丁>k__BackingField; //Field offset: 0x70
-	private PromotionViewAbstract 丕世丘丈丝世专丐七; //Field offset: 0x78
-	private SubscriptionOfferBannerUI 不丏丝丂丟丗丅丙与; //Field offset: 0x80
-	private 丙世丈丂三丂丕与一 丁专丏丅万万丗丌东; //Field offset: 0x88
-	private 丌与丁丆丞丂下一丙 丌丂专一丄丅丛不丑; //Field offset: 0x90
-	private Dictionary<String, PromotionViewAbstract> 丕丁业不丂上丛丞丂; //Field offset: 0x98
-	private Dictionary<String, SubscriptionOfferBannerUI> 世丒丘业一与丛丙且; //Field offset: 0xA0
+	private 丒且丂丄下丞丟丟丙 <丒丐上丁丙丌专丗丏>k__BackingField; //Field offset: 0x70
+	private PromotionViewAbstract 东不且丕丏不丑丞业; //Field offset: 0x78
+	private SubscriptionOfferBannerUI 丕七专与丟万丆丄东; //Field offset: 0x80
+	private 丞不丈万丞丗丏丐专 丐丁丒丐丑丙上丈丒; //Field offset: 0x88
+	private 丁万丟丒丒丕一丂丝 世丅丄与丕丝丁专下; //Field offset: 0x90
+	private Dictionary<String, PromotionViewAbstract> 丟一丏丐丘下丛丐丐; //Field offset: 0x98
+	private Dictionary<String, SubscriptionOfferBannerUI> 丗丞不丐丘丕丟七丐; //Field offset: 0xA0
 
-	internal event Action 专业专上万世丏丂丘
+	internal event Action 丝世丑丝不丝且一丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -38,12 +38,12 @@ internal sealed class Subscription20UI : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 丙世丈丂三丂丕与一 一丁丁与东丗丙东丂
+	internal 丁万丟丒丒丕一丂丝 丁万丟丒丒丕一丂丝
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 丈丟丘丄万万丑上丅 万七丗与丝丑丞业丗
+	internal 丒且丂丄下丞丟丟丙 丕万丂下世丆丏丛下
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -51,7 +51,7 @@ internal sealed class Subscription20UI : PGBehaviour
 		private set { } //Length: 4
 	}
 
-	internal 丌与丁丆丞丂下一丙 丌与丁丆丞丂下一丙
+	internal 丞不丈万丞丗丏丐专 世丑丕丂世丌丙丗丁
 	{
 		internal get { } //Length: 8
 	}
@@ -64,40 +64,40 @@ internal sealed class Subscription20UI : PGBehaviour
 
 	public void U_WarningDialog_Resubscribe() { }
 
-	internal bool 丂丕七丛丏一丗不东(丙世丈丂三丂丕与一 丕三丗丑一丁丟丒不, 丈丟丘丄万万丑上丅 丛丒且丘七丌丞丆下, 专东东万丗丅丒丁下 三三三丛丒丂丙丟丒) { }
+	private void 丁丗丄业丞东丐万且(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
 
 	[CompilerGenerated]
-	internal void 丂丝丟七丄丅丂丐丙(Action 丞丟丟上七丗不下丐) { }
+	internal 丒且丂丄下丞丟丟丙 丁丛丗一丕下丛丆一() { }
 
-	internal void 丅丘丌丁丛世丝上万() { }
-
-	[CompilerGenerated]
-	internal void 丆丂丙丌七丆丙丟丄(Action 丞丟丟上七丗不下丐) { }
-
-	internal 丙世丈丂三丂丕与一 丈下专丒不丆专丕丄() { }
-
-	internal 丌与丁丆丞丂下一丙 丈不下专七丈一丄世() { }
-
-	internal void 下丈丝丐三丕七丂丗() { }
+	internal void 丅三丏丂且丘丒丁丘() { }
 
 	[CompilerGenerated]
-	private void 丌丕丆且上丆且与且(丈丟丘丄万万丑上丅 丞丟丟上七丗不下丐) { }
+	internal void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
 
-	internal void 丑且丂丆万世世丄丅() { }
+	private void 丆丌丒丆丗丙丒丟丐(丞不丈万丞丗丏丐专 丕世上丌丆丌丑丆且) { }
 
-	private void 且丑丄丆丟丈一丝丄(丙世丈丂三丂丕与一 且丄丐丄丒丌东丙万) { }
+	internal bool 丈丘丈丐且与丗三丈(丞不丈万丞丗丏丐专 三丞业丗丟且万东丒, 丒且丂丄下丞丟丟丙 丝丟专丁丙业丘丄丘, 丏丁与丁一七丏与与 下丁专七丏东不世世) { }
 
-	private void 且丙万上万丈且且世(丌与丁丆丞丂下一丙 三丏丌丁上丟且丁丈) { }
+	private void 上丗丐丏丘三东东七() { }
 
-	private SubscriptionOfferBannerUI 世下业下丏业丑丁世(string 七丕万丛丒丗丟丝丑) { }
+	internal void 下丏丆丆业丆世丂丄() { }
 
-	private void 世丗丞三下不丑东丑() { }
+	private SubscriptionOfferBannerUI 与丟下下丈丒业丘世(string 不丗丕专丅丟丙丛丂) { }
 
 	[CompilerGenerated]
-	internal 丈丟丘丄万万丑上丅 业万丘丑丟与下不丞() { }
+	private void 专丁丟丑不丅丌丅上(丒且丂丄下丞丟丟丙 丞丟丙丅下万丒丙七) { }
 
-	private void 丛丝丞丗丅丟丝下且() { }
+	private void 专丙丙丟丄丏丄一三(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆) { }
 
-	private void 东丘丝丘丛丛丕丟丌(丌与丁丆丞丂下一丙 丟丈丝丞与丏丕丞丕) { }
+	private void 丗丟丙世专丙上丗丟() { }
+
+	[CompilerGenerated]
+	internal void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+
+	internal 丞不丈万丞丗丏丐专 丛丘丙下三下丒丐东() { }
+
+	internal void 东丛七丐一上丏丂丟() { }
+
+	internal 丁万丟丒丒丕一丂丝 丟不专丐丂三与东七() { }
 
 }

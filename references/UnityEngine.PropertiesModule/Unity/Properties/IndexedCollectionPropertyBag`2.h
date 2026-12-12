@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"Unity.Properties.IndexedCollectionPropertyBag.ListElementProperty"sv, "property"sv, "IsReadOnly"sv, "public virtual bool IsReadOnly"sv, ""sv, 15, -1},
     {"Unity.Properties.IndexedCollectionPropertyBag.ListElementProperty.IsReadOnly"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 17, -1},
     {"Unity.Properties.IndexedCollectionPropertyBag.ListElementProperty"sv, "property"sv, "Name"sv, "public virtual string Name"sv, ""sv, 20, -1},
-    {"Unity.Properties.IndexedCollectionPropertyBag.ListElementProperty.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 184"sv, ""sv, 22, -1},
+    {"Unity.Properties.IndexedCollectionPropertyBag.ListElementProperty.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 33"sv, ""sv, 22, -1},
     {"Unity.Properties.IndexedCollectionPropertyBag.ListElementProperty"sv, "method"sv, "ListElementProperty"sv, "public ListElementProperty() { }"sv, ""sv, 25, -1},
     {"Unity.Properties.IndexedCollectionPropertyBag.ListElementProperty"sv, "method"sv, "get_Index"sv, "public override int get_Index() { }"sv, ""sv, 27, -1},
     {"Unity.Properties.IndexedCollectionPropertyBag.ListElementProperty"sv, "method"sv, "get_IsReadOnly"sv, "public virtual bool get_IsReadOnly() { }"sv, ""sv, 29, -1},
