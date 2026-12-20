@@ -2,6 +2,11 @@
 
 Managed declaration dump and C++17 metadata references for Pixel Gun 3D.
 
+## Discontinued
+
+This repository is no longer maintained and will not receive updates for future game versions.
+It stays public (unarchived) so you can still fork, star, or use it as a reference alongside [PG3D-Internal](https://github.com/theremila/PG3D-Internal).
+
 - `dump/DiffableCs/`: all assemblies, types, members, attributes and field offsets.
 - `references/`: generated headers; start with [index.h](references/index.h).
 - `revision.json`: matching GameAssembly and metadata hashes.
